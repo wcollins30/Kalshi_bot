@@ -104,7 +104,7 @@ def pick(d: dict, *keys):
     return None
 
 
-def list_settled_markets(series: str) -> list[dict]:
+def list_settled_markets(series: str, extra: dict | None = None) -> list[dict]:
     out: list[dict] = []
     for path in ("/markets", "/historical/markets"):
         cursor = None
@@ -113,9 +113,16 @@ def list_settled_markets(series: str) -> list[dict]:
             params = {"series_ticker": series, "status": "settled", "limit": 1000}
             if path == "/historical/markets":
                 params.pop("status")
+            if extra:
+                params.update(extra)
             if cursor:
                 params["cursor"] = cursor
             res = kalshi(path, params)
+            if (not res or "__error__" in res) and extra and not cursor:
+                log(f"  {path}: filter not accepted, retrying without it")
+                extra = None
+                params = {k: v for k, v in params.items() if k not in ("min_close_ts", "max_close_ts")}
+                res = kalshi(path, params)
             if not res or "__error__" in res:
                 log(f"  {path}: {res.get('__error__') if res else 'no response'} {res.get('__text__', '') if res else ''}")
                 break

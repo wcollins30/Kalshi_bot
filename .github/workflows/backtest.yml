@@ -1,0 +1,44 @@
+name: Weather backtest
+
+on:
+  workflow_dispatch:
+    inputs:
+      city:
+        description: "City (NYC, CHI, MIA, LAX, AUS, DEN)"
+        default: "NYC"
+      days:
+        description: "Days of history"
+        default: "365"
+  push:
+    branches: [main]
+    paths:
+      - "backtest/**.py"
+      - ".github/workflows/backtest.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: backtest
+  cancel-in-progress: false
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Run backtest
+        run: python backtest/weather_backtest.py --city "${{ github.event.inputs.city || 'NYC' }}" --days "${{ github.event.inputs.days || '365' }}"
+      - name: Save results
+        run: |
+          git config user.name "kalshi-paper-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add backtest/results
+          git commit -m "Backtest results $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]" || echo "no changes"
+          git pull --rebase origin main
+          git push

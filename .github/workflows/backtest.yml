@@ -19,6 +19,7 @@ on:
     branches: [main]
     paths:
       - "backtest/**.py"
+      - "backtest/runs.txt"
       - ".github/workflows/backtest.yml"
 
 permissions:
@@ -39,7 +40,15 @@ jobs:
           python-version: "3.12"
       - run: pip install requests
       - name: Run backtest
-        run: python backtest/weather_backtest.py --city "${{ github.event.inputs.city || 'NYC' }}" --days "${{ github.event.inputs.days || '365' }}" --decision-hour "${{ github.event.inputs.decision_hour || '17' }}" --day-offset "${{ github.event.inputs.day_offset || '-1' }}"
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python backtest/weather_backtest.py --city "${{ github.event.inputs.city }}" --days "${{ github.event.inputs.days }}" --decision-hour "${{ github.event.inputs.decision_hour }}" --day-offset "${{ github.event.inputs.day_offset }}"
+          else
+            while read -r args; do
+              [ -z "$args" ] && continue
+              echo "::group::$args"; python backtest/weather_backtest.py $args; echo "::endgroup::"
+            done < backtest/runs.txt
+          fi
       - name: Save results
         run: |
           git config user.name "kalshi-paper-bot"

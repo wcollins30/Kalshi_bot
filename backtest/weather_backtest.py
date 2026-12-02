@@ -186,7 +186,7 @@ def actual_highs(acis_sid: str, start: dt.date, end: dt.date) -> dict[dt.date, i
     return out
 
 
-def forecast_highs(lat: float, lon: float, std_offset: int, start: dt.date, end: dt.date) -> dict[dt.date, dict]:
+def forecast_highs(lat: float, lon: float, std_offset: int, start: dt.date, end: dt.date, lead: int = 1) -> dict[dt.date, dict]:
     """Daily max of hourly temperature forecast made ~1 day earlier, per model.
 
     Uses the NWS climate day (local standard time midnight to midnight).
@@ -195,7 +195,7 @@ def forecast_highs(lat: float, lon: float, std_offset: int, start: dt.date, end:
     params = {
         "latitude": lat,
         "longitude": lon,
-        "hourly": "temperature_2m_previous_day1",
+        "hourly": f"temperature_2m_previous_day{lead}",
         "temperature_unit": "fahrenheit",
         "timezone": "GMT",
         "start_date": (start - dt.timedelta(days=1)).isoformat(),
@@ -209,9 +209,9 @@ def forecast_highs(lat: float, lon: float, std_offset: int, start: dt.date, end:
     times = [dt.datetime.fromisoformat(t) for t in h["time"]]
     per_model = {}
     for m in MODELS:
-        key = f"temperature_2m_previous_day1_{m}"
+        key = f"temperature_2m_previous_day{lead}_{m}"
         if key not in h and len(MODELS) == 1:
-            key = "temperature_2m_previous_day1"
+            key = f"temperature_2m_previous_day{lead}"
         if key in h:
             per_model[m] = h[key]
     log(f"  forecast models returned: {list(per_model)}")
@@ -267,9 +267,11 @@ def taker_fee(contracts: int, price: float, coef: float) -> float:
 # ---------------------------------------------------------------- main
 
 def run(city: str, days: int, decision_hour_local: int, stake: float, min_edge: float,
-        fee_coef: float, window: int, min_hist: int, max_trades_per_event: int, day_offset: int = 0) -> None:
+        fee_coef: float, window: int, min_hist: int, max_trades_per_event: int, day_offset: int = 0, lead: int = 1) -> None:
     cfg = CITIES[city]
-    tag = city if day_offset == 0 and decision_hour_local == 7 else f"{city}_d{day_offset}_h{decision_hour_local}"
+    tag = city if day_offset == 0 and decision_hour_local == 7 and lead == 1 else f"{city}_d{day_offset}_h{decision_hour_local}"
+    if lead != 1:
+        tag += f"_L{lead}"
     outdir = os.path.join(os.path.dirname(__file__), "results", tag)
     os.makedirs(outdir, exist_ok=True)
     log(f"=== {city} ({cfg['series']}) ===")
@@ -301,7 +303,7 @@ def run(city: str, days: int, decision_hour_local: int, stake: float, min_edge: 
     hist_end = max(by_event)
     actual = actual_highs(cfg["acis"], hist_start, hist_end)
     log(f"  actual highs: {len(actual)} days from ACIS station {cfg['acis']}")
-    fc = forecast_highs(cfg["lat"], cfg["lon"], cfg["std_offset"], hist_start, hist_end)
+    fc = forecast_highs(cfg["lat"], cfg["lon"], cfg["std_offset"], hist_start, hist_end, lead)
     log(f"  forecast highs: {len(fc)} days")
 
     def fc_mean(d):
@@ -432,7 +434,7 @@ def run(city: str, days: int, decision_hour_local: int, stake: float, min_edge: 
         "",
         f"Run: {dt.datetime.utcnow().isoformat(timespec='minutes')}Z. Paper only.",
         f"Window: {min(by_event)} to {max(by_event)} ({len(by_event)} days with settled markets).",
-        f"Decision time: {decision_hour_local}:00 local standard time, {abs(day_offset)} day(s) {'before' if day_offset < 0 else 'after' if day_offset > 0 else 'on'} the day. Forecast: models' run ~24h earlier ({', '.join(MODELS)}), "
+        f"Decision time: {decision_hour_local}:00 local standard time, {abs(day_offset)} day(s) {'before' if day_offset < 0 else 'after' if day_offset > 0 else 'on'} the day. Forecast: models' run ~{24*lead}h earlier ({', '.join(MODELS)}), "
         f"bias and spread from the prior {window} days of errors.",
         f"Rules: ${stake:.0f} per trade, taker fee coef {fee_coef}, buy at ask, need edge >= {min_edge:.2f}/contract after fee, "
         f"max {max_trades_per_event} trades per day.",
@@ -450,6 +452,14 @@ def run(city: str, days: int, decision_hour_local: int, stake: float, min_edge: 
     ]
     for s, v in sorted(by_side.items()):
         lines.append(f"- {s}: {v[0]} trades, won {v[1]}, P&L ${v[2]:,.2f} on ${v[3]:,.2f}")
+    if trades:
+        import random
+        random.seed(7)
+        pl = [t["pnl"] for t in trades]
+        bs = sorted(sum(random.choice(pl) for _ in pl) for _ in range(3000))
+        lines.append(f"- Luck check (resampling trades 3,000x): 5th pct ${bs[150]:,.0f}, median ${bs[1500]:,.0f}, "
+                     f"95th pct ${bs[2850]:,.0f}; chance of a loss {sum(b < 0 for b in bs) / 30:.0f}%")
+        lines.append(f"- Top 10 trades made ${sum(sorted(pl)[-10:]):,.2f} of the total")
     lines += ["", "## By month", "| Month | Trades | P&L | Risked |", "|---|---|---|---|"]
     for k, v in sorted(by_month.items()):
         lines.append(f"| {k} | {v[0]} | ${v[1]:,.2f} | ${v[2]:,.2f} |")
@@ -470,10 +480,11 @@ if __name__ == "__main__":
     ap.add_argument("--window", type=int, default=45)
     ap.add_argument("--min-hist", type=int, default=20)
     ap.add_argument("--max-trades", type=int, default=2)
+    ap.add_argument("--lead", type=int, default=1, help="forecast made N days earlier (1 or 2)")
     ap.add_argument("--day-offset", type=int, default=0, help="-1 = decide the evening before")
     a = ap.parse_args()
     try:
-        run(a.city, a.days, a.decision_hour, a.stake, a.min_edge, a.fee_coef, a.window, a.min_hist, a.max_trades, a.day_offset)
+        run(a.city, a.days, a.decision_hour, a.stake, a.min_edge, a.fee_coef, a.window, a.min_hist, a.max_trades, a.day_offset, a.lead)
     except Exception as e:
         log(f"FAILED: {type(e).__name__}: {e}")
         outdir = os.path.join(os.path.dirname(__file__), "results", a.city)

@@ -1,0 +1,2 @@
+# Settings used for every city in the city sweep (leak-free: 10 pm the evening before)
+--decision-hour 22 --day-offset -1

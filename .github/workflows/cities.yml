@@ -1,0 +1,39 @@
+name: City sweep backtest
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "backtest/cities.txt"
+      - ".github/workflows/cities.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  city:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        city: [CHI, MIA, LAX, AUS, DEN]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Backtest ${{ matrix.city }}
+        run: |
+          args=$(grep -v '^#' backtest/cities.txt | head -1)
+          python backtest/weather_backtest.py --city ${{ matrix.city }} $args
+      - name: Save results
+        run: |
+          git config user.name "kalshi-paper-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add backtest/results
+          git commit -m "City backtest ${{ matrix.city }} $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]" || echo "no changes"
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push && break; sleep $((RANDOM % 20 + 5)); done

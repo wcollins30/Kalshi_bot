@@ -9,6 +9,12 @@ on:
       days:
         description: "Days of history"
         default: "365"
+      decision_hour:
+        description: "Decision hour, local standard time"
+        default: "7"
+      day_offset:
+        description: "0 = morning of, -1 = the day before"
+        default: "0"
   push:
     branches: [main]
     paths:
@@ -33,7 +39,7 @@ jobs:
           python-version: "3.12"
       - run: pip install requests
       - name: Run backtest
-        run: python backtest/weather_backtest.py --city "${{ github.event.inputs.city || 'NYC' }}" --days "${{ github.event.inputs.days || '365' }}"
+        run: python backtest/weather_backtest.py --city "${{ github.event.inputs.city || 'NYC' }}" --days "${{ github.event.inputs.days || '365' }}" --decision-hour "${{ github.event.inputs.decision_hour || '17' }}" --day-offset "${{ github.event.inputs.day_offset || '-1' }}"
       - name: Save results
         run: |
           git config user.name "kalshi-paper-bot"

@@ -267,9 +267,10 @@ def taker_fee(contracts: int, price: float, coef: float) -> float:
 # ---------------------------------------------------------------- main
 
 def run(city: str, days: int, decision_hour_local: int, stake: float, min_edge: float,
-        fee_coef: float, window: int, min_hist: int, max_trades_per_event: int) -> None:
+        fee_coef: float, window: int, min_hist: int, max_trades_per_event: int, day_offset: int = 0) -> None:
     cfg = CITIES[city]
-    outdir = os.path.join(os.path.dirname(__file__), "results", city)
+    tag = city if day_offset == 0 and decision_hour_local == 7 else f"{city}_d{day_offset}_h{decision_hour_local}"
+    outdir = os.path.join(os.path.dirname(__file__), "results", tag)
     os.makedirs(outdir, exist_ok=True)
     log(f"=== {city} ({cfg['series']}) ===")
 
@@ -341,7 +342,8 @@ def run(city: str, days: int, decision_hour_local: int, stake: float, min_edge: 
         mu = f + bias
 
         # decision time: event day at decision_hour_local (local standard time)
-        decision = dt.datetime(d.year, d.month, d.day, decision_hour_local, tzinfo=dt.timezone.utc) \
+        dd0 = d + dt.timedelta(days=day_offset)
+        decision = dt.datetime(dd0.year, dd0.month, dd0.day, decision_hour_local, tzinfo=dt.timezone.utc) \
             - dt.timedelta(hours=cfg["std_offset"])
         ts = int(decision.timestamp())
 
@@ -430,7 +432,7 @@ def run(city: str, days: int, decision_hour_local: int, stake: float, min_edge: 
         "",
         f"Run: {dt.datetime.utcnow().isoformat(timespec='minutes')}Z. Paper only.",
         f"Window: {min(by_event)} to {max(by_event)} ({len(by_event)} days with settled markets).",
-        f"Decision time: {decision_hour_local}:00 local standard time on the day. Forecast: models' run ~24h earlier ({', '.join(MODELS)}), "
+        f"Decision time: {decision_hour_local}:00 local standard time, {abs(day_offset)} day(s) {'before' if day_offset < 0 else 'after' if day_offset > 0 else 'on'} the day. Forecast: models' run ~24h earlier ({', '.join(MODELS)}), "
         f"bias and spread from the prior {window} days of errors.",
         f"Rules: ${stake:.0f} per trade, taker fee coef {fee_coef}, buy at ask, need edge >= {min_edge:.2f}/contract after fee, "
         f"max {max_trades_per_event} trades per day.",
@@ -468,9 +470,10 @@ if __name__ == "__main__":
     ap.add_argument("--window", type=int, default=45)
     ap.add_argument("--min-hist", type=int, default=20)
     ap.add_argument("--max-trades", type=int, default=2)
+    ap.add_argument("--day-offset", type=int, default=0, help="-1 = decide the evening before")
     a = ap.parse_args()
     try:
-        run(a.city, a.days, a.decision_hour, a.stake, a.min_edge, a.fee_coef, a.window, a.min_hist, a.max_trades)
+        run(a.city, a.days, a.decision_hour, a.stake, a.min_edge, a.fee_coef, a.window, a.min_hist, a.max_trades, a.day_offset)
     except Exception as e:
         log(f"FAILED: {type(e).__name__}: {e}")
         outdir = os.path.join(os.path.dirname(__file__), "results", a.city)

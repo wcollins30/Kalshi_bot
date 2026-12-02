@@ -116,6 +116,9 @@ def run(city: str, days: int, hours: list[int], stake: float, fee_coef: float,
     wb.log(f"  check: days where official high < floor(max METAR): {below} of {sum(1 for d in actual if d in day_max)}")
 
     trades, seen = [], 0
+    stats = {"no_quote": 0, "empty_candle": 0, "no_price": 0}
+    buckets = {"<0.90": 0, "0.90-0.95": 0, "0.95-0.98": 0, "0.98-0.99": 0, ">=0.99": 0}
+    early_buckets = dict(buckets)
     for d in sorted(by_event):
         for h in hours:
             decision_utc = dt.datetime(d.year, d.month, d.day, h) - dt.timedelta(hours=off)
@@ -137,13 +140,25 @@ def run(city: str, days: int, hours: list[int], stake: float, fee_coef: float,
                 seen += 1
                 q = wb.candle_quote(cfg["series"], m["ticker"], ts)
                 time.sleep(0.06)
-                if not q or q.get("empty"):
+                if not q:
+                    stats["no_quote"] += 1
+                    continue
+                if q.get("empty"):
+                    stats["empty_candle"] += 1
                     continue
                 if side == "NO":
                     price = None if q.get("bid") is None else round(1 - q["bid"], 2)
                 else:
                     price = q.get("ask")
-                if price is None or price > max_price or price < 0.5:
+                if price is None:
+                    stats["no_price"] += 1
+                    continue
+                bk = ("<0.90" if price < 0.90 else "0.90-0.95" if price < 0.95 else "0.95-0.98" if price < 0.98
+                      else "0.98-0.99" if price < 0.99 else ">=0.99")
+                buckets[bk] += 1
+                if h == hours[0]:
+                    early_buckets[bk] += 1
+                if price > max_price or price < 0.5:
                     continue
                 c = max(int(stake // price), 1)
                 fee = wb.taker_fee(c, price, fee_coef)
@@ -176,6 +191,9 @@ def run(city: str, days: int, hours: list[int], stake: float, fee_coef: float,
     days_with = len({t["date"] for t in trades})
     prices = sorted(t["price"] for t in trades)
     med = prices[len(prices) // 2] if prices else None
+    wb.log(f"  quote stats: {stats}")
+    wb.log(f"  price to buy the decided side, all hours: {buckets}")
+    wb.log(f"  same, first decision hour only: {early_buckets}")
     lines = [
         f"# Dead-bracket backtest: {city} ({cfg['series']})",
         "",

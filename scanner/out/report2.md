@@ -2,9 +2,9 @@
 
 ## (a) The 14 sports series that passed round 1
 
-Recent 90 days, all bets: 2762 bets, won 87.6% vs 83.9% needed, +4.5%, chance it's a loser 0%
-Recent 90 days, dropping bets placed after the outcome was effectively known (0 dropped): 2762 bets, won 87.6% vs 83.9% needed, +4.5%, chance it's a loser 0%
-Prior 90 days (never seen), clean bets: 2237 bets, won 84.5% vs 83.9% needed, +0.6%, chance it's a loser 39%
+Recent 90 days, all bets: 2761 bets, won 87.8% vs 83.9% needed, +4.8%, chance it's a loser 0%
+Recent 90 days, dropping bets placed after the outcome was effectively known (0 dropped): 2761 bets, won 87.8% vs 83.9% needed, +4.8%, chance it's a loser 0%
+Prior 90 days (never seen), clean bets: 2240 bets, won 84.4% vs 84.0% needed, +0.3%, chance it's a loser 44%
 
 | Series | Recent, clean | Prior 90 days, clean |
 |---|---|---|
@@ -14,19 +14,19 @@ Prior 90 days (never seen), clean bets: 2237 bets, won 84.5% vs 83.9% needed, +0
 | KXMLBGAME | 97 bets, +3.1% | 89 bets, +1.1% |
 | KXMLSTOTAL | 264 bets, +8.6% | 237 bets, +0.1% |
 | KXNBASPREAD | 198 bets, +2.9% | 265 bets, +4.6% |
-| KXSAUDIPLGAME | 315 bets, -2.3% | 240 bets, +1.7% |
+| KXSAUDIPLGAME | 314 bets, +0.0% | 248 bets, +2.3% |
 | KXSERIEAGAME | 315 bets, +3.6% | 113 bets, +7.2% |
 | KXSERIECGAME | 242 bets, +6.6% | 167 bets, +2.3% |
 | KXSUPERLIGGAME | 286 bets, +6.5% | 174 bets, -9.4% |
 | KXT20MATCH | 100 bets, -1.2% | 62 bets, +6.9% |
 | KXTESTMATCH | 102 bets, +6.8% | 69 bets, +7.7% |
-| KXVALORANTGAME | 81 bets, +5.5% | 164 bets, +4.2% |
+| KXVALORANTGAME | 81 bets, +5.5% | 159 bets, -0.4% |
 | KXWT20MATCH | 107 bets, +6.4% | 89 bets, +5.0% |
 
 By timing (recent + prior, clean):
-- 24h before close: 1466 bets, won 85.3% vs 82.6% needed, +3.0%, chance it's a loser 2%
-- 6h before close: 1688 bets, won 85.8% vs 82.9% needed, +3.3%, chance it's a loser 0%
-- 1h before close: 1845 bets, won 87.4% vs 85.8% needed, +2.0%, chance it's a loser 7%
+- 24h before close: 1463 bets, won 85.4% vs 82.7% needed, +3.1%, chance it's a loser 2%
+- 6h before close: 1691 bets, won 85.8% vs 82.9% needed, +3.4%, chance it's a loser 0%
+- 1h before close: 1847 bets, won 87.4% vs 85.8% needed, +1.9%, chance it's a loser 9%
 
 ## (b) Non-sports series (clean bets only)
 

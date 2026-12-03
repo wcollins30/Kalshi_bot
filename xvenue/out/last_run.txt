@@ -1,0 +1,3 @@
+2026-12-03T21:21+00:00 polymarket=69 kalshi=19145 pairs=0 locked_edge>0=0
+sample kalshi: Pittsburgh wins Pittsburgh || Jacksonville wins Jacksonville || Green Bay wins Green Bay || Buffalo wins Buffalo || Kansas City wins Kansas City
+sample polymarket: Xi Jinping out before 2027? || Will Gavin Newsom win the 2028 Democratic presidential nomination? || Will Alexandria Ocasio-Cortez win the 2028 Democratic presidential nomination? || Will Pete Buttigieg win the 2028 Democratic presidential nomination? || Will Josh Shapiro win the 2028 Democratic presidential nomination?

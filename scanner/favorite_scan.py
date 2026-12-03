@@ -7,14 +7,35 @@ sys.path.insert(0, os.path.join(H, "..", "backtest")); sys.path.insert(0, os.pat
 import weather_backtest as wb
 from collect import hourly_candles
 
-def main(shard, nshards, per_series, days):
-    top = [l.strip() for l in open(os.path.join(H, "out", "top.txt")) if l.strip()]
+def main(shard, nshards, per_series, days, top_file="top.txt", skip_days=0, tag=""):
+    top = [l.strip() for l in open(os.path.join(H, "out", top_file)) if l.strip()]
     mine = [s for i, s in enumerate(top) if i % nshards == shard]
-    since = int((dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)).timestamp())
+    until_dt = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=skip_days)
+    since = int((until_dt - dt.timedelta(days=days)).timestamp()); until = int(until_dt.timestamp())
     bets, t0 = [], time.time()
     for s in mine:
-        res = wb.kalshi("/markets", {"series_ticker": s, "status": "settled", "min_close_ts": since, "limit": 1000})
-        ms = [m for m in ((res or {}).get("markets", []) if res and "__error__" not in res else []) if m.get("result") in ("yes", "no")]
+        ms = []
+        def _in(m):
+            try: c = int(dt.datetime.fromisoformat(m["close_time"].replace("Z", "+00:00")).timestamp())
+            except Exception: return False
+            return since <= c <= until and m.get("result") in ("yes", "no")
+        for path in ("/markets", "/historical/markets"):
+            cursor = None
+            for _ in range(30):
+                params = {"series_ticker": s, "min_close_ts": since, "max_close_ts": until, "limit": 1000}
+                if path == "/markets": params["status"] = "settled"
+                if cursor: params["cursor"] = cursor
+                res = wb.kalshi(path, params)
+                if not res or "__error__" in res: break
+                ms += [m for m in res.get("markets", []) if _in(m)]
+                cursor = res.get("cursor")
+                if not cursor or len(ms) >= per_series * 3: break
+            if len(ms) >= per_series * 3: break
+        seen = set(); ms = [m for m in ms if not (m["ticker"] in seen or seen.add(m["ticker"]))]
+        def _ct(m):
+            try: return int(dt.datetime.fromisoformat(m["close_time"].replace("Z", "+00:00")).timestamp())
+            except Exception: return 0
+        ms = [m for m in ms if since <= _ct(m) <= until]
         random.Random(5).shuffle(ms)
         n = 0
         for m in ms[:per_series]:
@@ -25,6 +46,13 @@ def main(shard, nshards, per_series, days):
                 continue
             cs = hourly_candles(s, m["ticker"], max(o, c - 50 * 3600), c + 3600) or []
             n += 1; time.sleep(0.03)
+            # when was the outcome effectively known? first hour from which the mid stayed >=97c or <=3c to the end
+            mids = [(x[0], (x[1] + x[2]) / 2) for x in cs if x[0] and x[1] is not None and x[2] is not None]
+            decided = None
+            for k in range(len(mids)):
+                if all(v >= 0.97 for _, v in mids[k:]) or all(v <= 0.03 for _, v in mids[k:]):
+                    decided = mids[k][0]; break
+            exp = m.get("expected_expiration_time") or ""
             for hrs in (24, 6, 1):
                 ts = c - hrs * 3600
                 q = [x for x in cs if x[0] and x[0] <= ts and ts - x[0] <= 7200 and x[1] is not None and x[2] is not None]
@@ -36,9 +64,10 @@ def main(shard, nshards, per_series, days):
                         k = max(int(10 // price), 1); fee = wb.taker_fee(k, price, 0.07)
                         bets.append(dict(series=s, event=m.get("event_ticker"), ticker=m["ticker"], close=c, hrs=hrs, side=side,
                                          price=price, won=int(won), fee=fee, contracts=k,
-                                         pnl=round(k * ((1 - price) if won else -price) - fee, 4), cost=round(k * price + fee, 4)))
+                                         pnl=round(k * ((1 - price) if won else -price) - fee, 4), cost=round(k * price + fee, 4),
+                                         ts=ts, decided=decided or '', after_decided=int(bool(decided and ts >= decided)), expected_exp=exp))
         print(f"  {s}: {len(ms)} settled, {n} sampled, {(time.time()-t0)/60:.0f} min", flush=True)
-    with open(os.path.join(H, "out", f"fav_{shard}.csv"), "w", newline="") as fh:
+    with open(os.path.join(H, "out", f"fav{tag}_{shard}.csv"), "w", newline="") as fh:
         if bets:
             w = csv.DictWriter(fh, fieldnames=list(bets[0])); w.writeheader(); w.writerows(bets)
 
@@ -46,4 +75,5 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--shard", type=int, default=0); ap.add_argument("--nshards", type=int, default=1)
     ap.add_argument("--per-series", type=int, default=150); ap.add_argument("--days", type=int, default=90)
-    a = ap.parse_args(); main(a.shard, a.nshards, a.per_series, a.days)
+    ap.add_argument("--top-file", default="top.txt"); ap.add_argument("--skip-days", type=int, default=0); ap.add_argument("--tag", default="")
+    a = ap.parse_args(); main(a.shard, a.nshards, a.per_series, a.days, a.top_file, a.skip_days, a.tag)

@@ -5,7 +5,8 @@ on:
   push:
     branches: [main]
     paths:
-      - "scanner/*.py"
+      - "scanner/scan_series.py"
+      - "scanner/pick_top.py"
       - ".github/workflows/scanner.yml"
 
 permissions:

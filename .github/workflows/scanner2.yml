@@ -1,0 +1,60 @@
+name: Scanner round 2 (sports check + non-sports)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scanner/favorite_scan.py"
+      - "scanner/out/top_*.txt"
+      - ".github/workflows/scanner2.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  fav:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { tag: _s14, file: top_sports14.txt, skip: 0, shard: 0, n: 2 }
+          - { tag: _s14, file: top_sports14.txt, skip: 0, shard: 1, n: 2 }
+          - { tag: _s14old, file: top_sports14.txt, skip: 90, shard: 0, n: 2 }
+          - { tag: _s14old, file: top_sports14.txt, skip: 90, shard: 1, n: 2 }
+          - { tag: _ns, file: top_nonsports.txt, skip: 0, shard: 0, n: 10 }
+          - { tag: _ns, file: top_nonsports.txt, skip: 0, shard: 1, n: 10 }
+          - { tag: _ns, file: top_nonsports.txt, skip: 0, shard: 2, n: 10 }
+          - { tag: _ns, file: top_nonsports.txt, skip: 0, shard: 3, n: 10 }
+          - { tag: _ns, file: top_nonsports.txt, skip: 0, shard: 4, n: 10 }
+          - { tag: _ns, file: top_nonsports.txt, skip: 0, shard: 5, n: 10 }
+          - { tag: _ns, file: top_nonsports.txt, skip: 0, shard: 6, n: 10 }
+          - { tag: _ns, file: top_nonsports.txt, skip: 0, shard: 7, n: 10 }
+          - { tag: _ns, file: top_nonsports.txt, skip: 0, shard: 8, n: 10 }
+          - { tag: _ns, file: top_nonsports.txt, skip: 0, shard: 9, n: 10 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - run: python scanner/favorite_scan.py --top-file ${{ matrix.file }} --skip-days ${{ matrix.skip }} --tag ${{ matrix.tag }} --shard ${{ matrix.shard }} --nshards ${{ matrix.n }}
+      - uses: actions/upload-artifact@v4
+        with: { name: "fav${{ matrix.tag }}-${{ matrix.shard }}", path: "scanner/out/fav${{ matrix.tag }}_${{ matrix.shard }}.csv" }
+
+  save:
+    needs: fav
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: scanner/out, merge-multiple: true }
+      - name: Commit
+        run: |
+          git config user.name "kalshi-paper-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add scanner/out
+          git commit -qm "Scanner round 2 $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]" || exit 0
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q && break; sleep $((RANDOM % 15 + 5)); done

@@ -176,6 +176,7 @@ def run(series: str, days: int, stake: float, coef: float, max_markets: int, bud
         step = len(keep) / max_markets
         keep = [keep[int(i * step)] for i in range(max_markets)]
         wb.log(f"  sampled evenly down to {len(keep)} markets")
+    random.Random(11).shuffle(keep)  # so a time-budget stop still leaves an even sample
 
     rows = []
     paths = {}
@@ -317,7 +318,7 @@ if __name__ == "__main__":
     ap.add_argument("--days", type=int, default=180)
     ap.add_argument("--stake", type=float, default=10.0)
     ap.add_argument("--fee-coef", type=float, default=0.07)
-    ap.add_argument("--max-markets", type=int, default=16000)
+    ap.add_argument("--max-markets", type=int, default=20000)
     ap.add_argument("--budget-min", type=float, default=95.0, help="stop fetching after this many minutes")
     ap.add_argument("--strike-band", type=float, default=0.01, help="KXBTCD: strikes within this fraction of final price")
     a = ap.parse_args()

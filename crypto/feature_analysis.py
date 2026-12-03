@@ -25,7 +25,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "backtest"))
 import weather_backtest as wb  # noqa: E402
 
 WINDOW = {"KXBTC15M": 10, "KXBTCD": 30}
-LO, HI = 0.77, 0.85
+LO, HI = 0.77, 0.85  # overridden by --lo/--hi
 
 
 def coinbase_minutes(start: dt.datetime, end: dt.datetime) -> dict[int, float]:
@@ -89,7 +89,7 @@ def predict(w, x):
     return 1 / (1 + math.exp(-max(min(z, 30), -30)))
 
 
-def run(series: str, stake: float, coef: float) -> None:
+def run(series: str, stake: float, coef: float, tag: str = "") -> None:
     base = os.path.join(os.path.dirname(__file__), "results", "late_favorite", series)
     per = load_quotes(os.path.join(base, "quotes.csv.gz"))
     wb.log(f"=== Feature analysis {series}: {len(per)} markets with quotes ===")
@@ -165,6 +165,10 @@ def run(series: str, stake: float, coef: float) -> None:
     wb.log(f"  bets (first touch {LO * 100:.0f}-{HI * 100:.0f}c in last {win} min): {len(bets)}; "
            f"train {len(train)} to {train[-1]['close'][:10] if train else '-'}, test {len(test)}")
 
+    def fee_c(p):
+        c = max(int(stake // p), 1)
+        return wb.taker_fee(c, p, coef) / c
+
     def pnl(b):
         c = max(int(stake // b["price"]), 1)
         fee = wb.taker_fee(c, b["price"], coef)
@@ -177,10 +181,10 @@ def run(series: str, stake: float, coef: float) -> None:
         roi = sum(a for a, _ in p) / sum(c for _, c in p) * 100
         wr = sum(b["won"] for b in bs) / len(bs)
         se = math.sqrt(wr * (1 - wr) / len(bs))
-        be = sum(b["price"] for b in bs) / len(bs) + 0.012
+        be = sum(b["price"] + fee_c(b["price"]) for b in bs) / len(bs)
         return f"{len(bs)} bets, win {wr:.1%} (±{1.96 * se:.1%}), break-even ~{be:.1%}, ${sum(a for a, _ in p):,.0f} ({roi:+.1f}%)"
 
-    rep = [f"# What separates winning ~80c bets? ({series})", "",
+    rep = [f"# What separates winning {LO * 100:.0f}-{HI * 100:.0f}c bets? ({series})", "",
            f"One bet per market: first minute in the last {win} minutes a side's ask is {LO * 100:.0f}-{HI * 100:.0f}c. "
            f"${stake:.0f} per bet, taker fee. Train = oldest 2/3, test = newest 1/3 (never used to pick anything).", "",
            f"- All bets, train: {stats(train)}", f"- All bets, test: {stats(test)}", "",
@@ -217,19 +221,27 @@ def run(series: str, stake: float, coef: float) -> None:
         w = logistic_fit([vec(b) for b in tr], [1.0 if b["won"] else 0.0 for b in tr])
         rep += ["## Combined model (logistic regression, fit on train only)",
                 "Weights (+ = more likely to win): " + ", ".join(f"{fn} {wt:+.2f}" for fn, wt in zip(use, w[1:])), ""]
-        for margin in (0.0, 0.02, 0.04, 0.06):
-            pick_tr = [b for b in tr if predict(w, vec(b)) > b["price"] + 0.012 + margin]
-            pick_te = [b for b in te if predict(w, vec(b)) > b["price"] + 0.012 + margin]
+        for margin in ((0.0, 0.005, 0.01, 0.02) if LO >= 0.9 else (0.0, 0.02, 0.04, 0.06)):
+            pick_tr = [b for b in tr if predict(w, vec(b)) > b["price"] + fee_c(b["price"]) + margin]
+            pick_te = [b for b in te if predict(w, vec(b)) > b["price"] + fee_c(b["price"]) + margin]
             rep.append(f"- Bet only when model says win chance > price + fee + {margin:.2f}: "
                        f"train {stats(pick_tr)} | **test {stats(pick_te)}**")
         rep.append("")
-    with open(os.path.join(base, "bets_features.csv"), "w", newline="") as fh:
+    losers = [b for b in bets if not b["won"]]
+    if losers and len(losers) <= 120:
+        rep += ["## Every losing bet (look for what they share)", "",
+                "| close | side | price | min left | spread | mom3 | z | vol30 | btc_ret5 |", "|---|---|---|---|---|---|---|---|---|"]
+        for b in losers:
+            rep.append(f"| {b['close'][:16]} | {b['side']} | {b['price']} | {b['mins_left']} | {b['spread']} | {b['mom3']} | "
+                       f"{b['z']} | {b['vol30']} | {b['btc_ret5']} |")
+        rep.append("")
+    with open(os.path.join(base, f"bets_features{tag}.csv"), "w", newline="") as fh:
         if bets:
             wr_ = csv.DictWriter(fh, fieldnames=list(bets[0]))
             wr_.writeheader()
             wr_.writerows(bets)
     rep += ["", "## Data log", "```"] + wb.LOG + ["```"]
-    with open(os.path.join(base, "features.md"), "w") as fh:
+    with open(os.path.join(base, f"features{tag}.md"), "w") as fh:
         fh.write("\n".join(rep) + "\n")
     print("\n".join(rep))
 
@@ -244,13 +256,17 @@ if __name__ == "__main__":
     ap.add_argument("--series", default="KXBTC15M")
     ap.add_argument("--stake", type=float, default=10.0)
     ap.add_argument("--fee-coef", type=float, default=0.07)
+    ap.add_argument("--lo", type=float, default=0.77)
+    ap.add_argument("--hi", type=float, default=0.85)
     a = ap.parse_args()
+    LO, HI = a.lo, a.hi
+    tag = "" if (a.lo, a.hi) == (0.77, 0.85) else f"_{round(a.lo * 100)}_{round(a.hi * 100)}"
     try:
-        run(a.series, a.stake, a.fee_coef)
+        run(a.series, a.stake, a.fee_coef, tag)
     except Exception as e:
         import traceback
         wb.log(f"FAILED: {type(e).__name__}: {e}\n{traceback.format_exc()[-1500:]}")
         base = os.path.join(os.path.dirname(__file__), "results", "late_favorite", a.series)
         os.makedirs(base, exist_ok=True)
-        with open(os.path.join(base, "features.md"), "w") as fh:
+        with open(os.path.join(base, f"features{tag}.md"), "w") as fh:
             fh.write("# Feature analysis failed\n\n```\n" + "\n".join(wb.LOG) + "\n```\n")

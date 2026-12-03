@@ -1,4 +1,4 @@
-name: Gas order books (live recorder)
+name: Gas order books + paper trader (live)
 
 on:
   workflow_dispatch:
@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - "gas/record_books.py"
+      - "gas/paper_trader.py"
       - ".github/workflows/gas_live.yml"
 
 permissions:
@@ -27,7 +28,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests
-      - run: python gas/record_books.py
+      - run: python gas/paper_trader.py
       - name: Save snapshot
         run: |
           git config user.name "kalshi-paper-bot"

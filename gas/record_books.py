@@ -63,6 +63,7 @@ def main():
     print(f"{now.isoformat()}: {len(rows)} open gas markets recorded -> {path}")
     for x in wb.LOG[-5:]:
         print(x)
+    return rows
 
 
 if __name__ == "__main__":

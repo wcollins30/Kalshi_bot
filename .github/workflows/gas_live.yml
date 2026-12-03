@@ -1,5 +1,7 @@
 name: Gas order books + paper trader (live)
 
+# A single job loops every 15 minutes for ~5.5 hours, then starts its own replacement
+# (GitHub's own cron is unreliable for frequent schedules; it stays on as a backup).
 on:
   workflow_dispatch:
   schedule:
@@ -13,6 +15,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: gas-live
@@ -21,18 +24,29 @@ concurrency:
 jobs:
   record:
     runs-on: ubuntu-latest
-    timeout-minutes: 14
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install requests
-      - run: python gas/paper_trader.py
-      - name: Save snapshot
+      - name: Snapshot every 15 minutes
         run: |
           git config user.name "kalshi-paper-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add gas/live
-          git commit -qm "Gas books $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]" || exit 0
-          for i in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q && break; sleep $((RANDOM % 15 + 5)); done
+          end=$(( $(date +%s) + 330*60 ))
+          while [ $(date +%s) -lt $end ]; do
+            git pull -q --rebase origin main || true
+            python gas/paper_trader.py || echo "snapshot failed"
+            git add gas/live
+            if git commit -qm "Gas books $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"; then
+              for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && break; sleep $((RANDOM % 15 + 5)); done
+            fi
+            now=$(date +%s); sleep $(( 900 - now % 900 + 60 ))
+          done
+      - name: Start the next run
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run gas_live.yml --ref main

@@ -1,0 +1,59 @@
+name: Polymarket trader persistence data
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "polymarket/collect.py"
+      - ".github/workflows/polymarket.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  wallets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - run: python polymarket/collect.py wallets --n 1000
+      - uses: actions/upload-artifact@v4
+        with: { name: wallets, path: polymarket/out/wallets.csv }
+
+  positions:
+    needs: wallets
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - uses: actions/download-artifact@v4
+        with: { name: wallets, path: polymarket/out }
+      - run: python polymarket/collect.py positions --shard ${{ matrix.shard }} --nshards 10 --since 2026-03-01
+      - uses: actions/upload-artifact@v4
+        with: { name: "pos-${{ matrix.shard }}", path: "polymarket/out/positions_${{ matrix.shard }}.csv.gz" }
+
+  save:
+    needs: positions
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: polymarket/out, merge-multiple: true }
+      - name: Commit
+        run: |
+          git config user.name "kalshi-paper-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add polymarket/out
+          git commit -qm "Polymarket positions $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]" || exit 0
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q && break; sleep $((RANDOM % 15 + 5)); done

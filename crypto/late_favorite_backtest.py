@@ -261,6 +261,15 @@ def run(series: str, days: int, stake: float, coef: float, max_markets: int, bud
         all_trades += ts
     report.append("")
 
+    report.append("## Strategy: never buy below 60c (buy the favorite whenever its ask is 60-95c)")
+    for c in checks:
+        ts = [trade(r, sd, p, w) for r in by_chk[c] for sd, p, w in sides(r) if 0.60 <= p <= 0.95]
+        report += summarize(ts, f"{c} min left")
+        for t in ts:
+            t["strategy"] = f"floor60_{c}m"
+        all_trades += ts
+    report.append("")
+
     report.append(f"## Strategy: first time a side's ask hits 80-85c in the last {window} minutes (one trade per market)")
     per_mkt: dict[str, list] = {}
     for r in rows:

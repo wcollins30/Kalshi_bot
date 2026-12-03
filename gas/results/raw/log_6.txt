@@ -1,0 +1,20 @@
+daily gas series found: 51
+shard 6/8: ['KXAAAGASDCO', 'KXAAAGASDIL', 'KXAAAGASDMI', 'KXAAAGASDNH', 'KXAAAGASDPA', 'KXAAAGASDVT']
+  /markets: 986 markets
+  /historical/markets: 339 markets
+  KXAAAGASDCO: 1186 markets, 58 days of values, 570 candle requests, 3 min
+  /markets: 865 markets
+  /historical/markets: 763 markets
+  KXAAAGASDIL: 1509 markets, 77 days of values, 760 candle requests, 9 min
+  /markets: 1066 markets
+  /historical/markets: 618 markets
+  KXAAAGASDMI: 1525 markets, 65 days of values, 640 candle requests, 13 min
+  /markets: 646 markets
+  /historical/markets: 0 markets
+  KXAAAGASDNH: 646 markets, 38 days of values, 370 candle requests, 14 min
+  /markets: 843 markets
+  /historical/markets: 594 markets
+  KXAAAGASDPA: 1318 markets, 74 days of values, 730 candle requests, 19 min
+  /markets: 622 markets
+  /historical/markets: 0 markets
+  KXAAAGASDVT: 622 markets, 36 days of values, 340 candle requests, 21 min

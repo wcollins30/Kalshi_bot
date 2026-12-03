@@ -2,8 +2,6 @@ name: Polymarket idea scan
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "41 12 * * *"
   push:
     branches: [main]
     paths:

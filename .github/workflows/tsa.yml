@@ -1,0 +1,30 @@
+name: TSA markets data
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "tsa/collect.py"
+      - ".github/workflows/tsa.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  tsa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - run: python tsa/collect.py
+      - name: Commit
+        run: |
+          git config user.name "kalshi-paper-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add tsa/out
+          git commit -qm "TSA data $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]" || exit 0
+          for k in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && break; sleep $((RANDOM % 15 + 5)); done

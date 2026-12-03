@@ -3,7 +3,7 @@ name: Scanner round 2 (sports check + non-sports)
 on:
   workflow_dispatch:
   schedule:
-    - cron: "23 7 * * 1"
+    - cron: "23 7 * * *"
   push:
     branches: [main]
     paths:

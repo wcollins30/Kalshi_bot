@@ -60,8 +60,9 @@ def main():
     df = pd.concat(frames)
     for c in ("open", "high", "low", "close"): df[c] = df[c].astype("float32")
     df["volume"] = df["volume"].fillna(0).astype("int64")
-    df.to_parquet(os.path.join(H, "ohlc.parquet"), index=False, compression="zstd")
-    print(f"saved {df['ticker'].nunique()} tickers, {len(df)} rows, {os.path.getsize(os.path.join(H, 'ohlc.parquet')) / 1e6:.1f} MB")
+    name = sys.argv[2] if len(sys.argv) > 2 else "ohlc.parquet"
+    df.to_parquet(os.path.join(H, name), index=False, compression="zstd")
+    print(f"saved {df['ticker'].nunique()} tickers, {len(df)} rows, {os.path.getsize(os.path.join(H, name)) / 1e6:.1f} MB")
 
 if __name__ == "__main__":
     main()

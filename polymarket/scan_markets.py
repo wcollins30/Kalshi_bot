@@ -67,7 +67,7 @@ longs = sorted([r for r in rows if ok(r) and r["neg_risk"] and r["n_in_event"] >
 os.makedirs(OUT, exist_ok=True)
 stamp = now.strftime("%Y-%m-%d")
 with open(os.path.join(OUT, f"markets_{stamp}.csv"), "w", newline="") as fh:
-    w = csv.DictWriter(fh, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
+    w = csv.DictWriter(fh, fieldnames=list(rows[0]) + ["fav_side", "fav_price"], restval=""); w.writeheader(); w.writerows(rows)
 L = [f"# Polymarket idea scan — {now.strftime('%Y-%m-%d %H:%M')} UTC", "", f"{len(events)} events, {len(rows)} open markets (politics, elections, world). Candidates only: each needs research before it's a bet.", ""]
 L += ["## 1. Favorites in quieter markets (80-97c side, spread <= 4c, settles in 2-75 days)", "", "| Market | Favored side | Price | Spread | Days left | Liquidity | 24h vol | 1-week move |", "|---|---|---|---|---|---|---|---|"]
 L += [f"| {r['question'][:90]} | {r['fav_side']} | {r['fav_price']*100:.0f}c | {r['spread']*100:.0f}c | {r['days']:.0f} | ${r['liquidity']:,} | ${r['vol24']:,} | {r['w1']*100:+.0f}c |" for r in fav[:60]]

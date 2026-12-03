@@ -3,7 +3,7 @@ name: Stock prices (all US listed)
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 23 * * 1-5"
+    - cron: "17 23 * * 5"
   push:
     branches: [main]
     paths:

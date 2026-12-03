@@ -1,0 +1,39 @@
+name: BTC late-favorite backtest
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "crypto/late_favorite_backtest.py"
+      - "crypto/late_runs.txt"
+      - ".github/workflows/late_favorite.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  late:
+    runs-on: ubuntu-latest
+    timeout-minutes: 115
+    strategy:
+      fail-fast: false
+      matrix:
+        series: [KXBTC15M, KXBTCD]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Backtest ${{ matrix.series }}
+        run: |
+          days=$(grep "^${{ matrix.series }} " crypto/late_runs.txt | awk '{print $2}')
+          python crypto/late_favorite_backtest.py --series ${{ matrix.series }} --days ${days:-180}
+      - name: Save results
+        run: |
+          git config user.name "kalshi-paper-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add crypto/results/late_favorite
+          git commit -m "Late-favorite ${{ matrix.series }} $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]" || echo "no changes"
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push && break; sleep $((RANDOM % 20 + 5)); done

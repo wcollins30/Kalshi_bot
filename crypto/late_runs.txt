@@ -1,0 +1,3 @@
+# series days  (one line per series; edit and push to re-run)
+KXBTC15M 3
+KXBTCD 3

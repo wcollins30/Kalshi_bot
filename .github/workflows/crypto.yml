@@ -5,7 +5,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "crypto/**.py"
+      - "crypto/btc_backtest.py"
       - ".github/workflows/crypto.yml"
 
 permissions:

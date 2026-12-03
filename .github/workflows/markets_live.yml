@@ -1,0 +1,52 @@
+name: Live paper trader (all categories) + hourly arbitrage scan
+
+# One job loops every 15 minutes for ~5.5 hours, then starts its replacement.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "11 */6 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "scanner/favorite_paper.py"
+      - "scanner/arb_scan.py"
+      - "scanner/live_series.txt"
+      - ".github/workflows/markets_live.yml"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: markets-live
+  cancel-in-progress: false
+
+jobs:
+  loop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - name: Every 15 minutes (arbitrage scan every hour)
+        run: |
+          git config user.name "kalshi-paper-bot"
+          git config user.email "actions@users.noreply.github.com"
+          end=$(( $(date +%s) + 330*60 )); i=0
+          while [ $(date +%s) -lt $end ]; do
+            git pull -q --rebase origin main || true
+            python scanner/favorite_paper.py || echo "paper failed"
+            if [ $((i % 4)) -eq 0 ]; then python scanner/arb_scan.py 300 || echo "arb failed"; fi
+            git add scanner/live scanner/arb
+            if git commit -qm "Live paper + arb $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"; then
+              for k in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && break; sleep $((RANDOM % 15 + 5)); done
+            fi
+            i=$((i+1)); now=$(date +%s); sleep $(( 900 - now % 900 + 120 ))
+          done
+      - name: Start the next run
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run markets_live.yml --ref main

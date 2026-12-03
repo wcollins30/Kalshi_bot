@@ -1,0 +1,78 @@
+name: Kalshi scanner (favorite bias everywhere)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scanner/*.py"
+      - ".github/workflows/scanner.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  map:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - run: python scanner/scan_series.py --shard ${{ matrix.shard }} --nshards 8
+      - uses: actions/upload-artifact@v4
+        with: { name: "series-${{ matrix.shard }}", path: "scanner/out/series_${{ matrix.shard }}.csv" }
+
+  pick:
+    needs: map
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "series-*", path: scanner/out, merge-multiple: true }
+      - run: python scanner/pick_top.py 150
+      - uses: actions/upload-artifact@v4
+        with: { name: "picked", path: "scanner/out/top.txt\nscanner/out/series_all.csv" }
+
+  fav:
+    needs: pick
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - uses: actions/download-artifact@v4
+        with: { name: picked, path: scanner/out }
+      - run: python scanner/favorite_scan.py --shard ${{ matrix.shard }} --nshards 10
+      - uses: actions/upload-artifact@v4
+        with: { name: "fav-${{ matrix.shard }}", path: "scanner/out/fav_${{ matrix.shard }}.csv" }
+
+  save:
+    needs: fav
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: scanner/out, merge-multiple: true }
+      - name: Commit results
+        run: |
+          rm -f scanner/out/series_[0-9]*.csv
+          git config user.name "kalshi-paper-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add scanner/out
+          git commit -qm "Scanner results $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]" || exit 0
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q && break; sleep $((RANDOM % 15 + 5)); done

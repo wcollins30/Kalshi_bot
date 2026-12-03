@@ -1,0 +1,31 @@
+name: Gas markets
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "gas/**.py"
+      - ".github/workflows/gas.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  gas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python gas/discover.py
+      - name: Save results
+        run: |
+          git config user.name "kalshi-paper-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add gas/results
+          git commit -m "Gas results $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]" || echo "no changes"
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push && break; sleep $((RANDOM % 20 + 5)); done

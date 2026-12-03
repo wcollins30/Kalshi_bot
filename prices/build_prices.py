@@ -26,28 +26,37 @@ def universe():
 def main():
     tick = universe()
     print(f"universe: {len(tick)} tickers", flush=True)
-    frames = []
-    for i in range(0, len(tick), 200):
-        batch = tick[i:i + 200]
-        for attempt in range(3):
-            try:
-                d = yf.download(batch, start=START, auto_adjust=True, progress=False, group_by="ticker", threads=True)
-                break
-            except Exception as e:
-                print("retry", e); time.sleep(10)
-        else:
-            continue
+    frames, done = [], set()
+
+    def fetch(batch):
+        try:
+            d = yf.download(batch, start=START, auto_adjust=True, progress=False, group_by="ticker", threads=False)
+        except Exception as e:
+            print("batch error", str(e)[:120]); return
         for t in batch:
             try:
-                x = d[t].dropna(how="all")
+                x = d[t].dropna(how="all") if len(batch) > 1 else d.dropna(how="all")
             except KeyError:
                 continue
+            if isinstance(x.columns, pd.MultiIndex):
+                x.columns = x.columns.get_level_values(-1)
             if x.empty: continue
             x = x.reset_index().rename(columns=str.lower)
             x["ticker"] = t
             frames.append(x[["date", "ticker", "open", "high", "low", "close", "volume"]])
-        print(f"  {i + len(batch)}/{len(tick)}", flush=True)
-        time.sleep(1)
+            done.add(t)
+
+    todo = tick
+    for rnd in range(5):
+        print(f"pass {rnd + 1}: {len(todo)} tickers to fetch", flush=True)
+        for i in range(0, len(todo), 80):
+            fetch(todo[i:i + 80])
+            time.sleep(4)
+            if i % 800 == 0: print(f"  {i}/{len(todo)}, have {len(done)}", flush=True)
+        todo = [t for t in tick if t not in done]
+        if not todo: break
+        time.sleep(90)
+    print(f"missing after retries: {len(todo)}", flush=True)
     df = pd.concat(frames)
     for c in ("open", "high", "low", "close"): df[c] = df[c].astype("float32")
     df["volume"] = df["volume"].fillna(0).astype("int64")

@@ -12,3 +12,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-03T20:53:08+00:00,KXDIESELD,KXDIESELD-26DEC04,KXDIESELD-26DEC04-T5.540,"Will Diesel Price on December 4, 2026 be above $5.540?",YES,0.77,12,0.15,9.39,1172.73,0.02,8.1,open,,,
 2026-12-03T20:53:08+00:00,KXRAIN,KXRAIN-26DEC03,KXRAIN-26DEC03-TPA,"Will it rain in Tampa on Dec 3, 2026?",NO,0.98,10,0.02,9.82,614.0,0.02,8.1,open,,,
 2026-12-03T20:53:08+00:00,KXRAIN,KXRAIN-26DEC03,KXRAIN-26DEC03-SDF,"Will it rain in Louisville on Dec 3, 2026?",YES,0.73,13,0.18,9.67,61.0,0.04,8.1,open,,,
+2026-12-03T21:02:01+00:00,KXRAIN,KXRAIN-26DEC03,KXRAIN-26DEC03-NOLA,"Will it rain in New Orleans on Dec 3, 2026?",YES,0.94,10,0.04,9.44,10.0,0.01,9.0,open,,,

@@ -15,17 +15,25 @@ def toks(s):
     return set(words)
 
 def poly_markets():
-    out = []
-    for off in range(0, 40000, 500):
-        try: r = S.get(G + "/markets", params={"closed": "false", "active": "true", "limit": 500, "offset": off, "liquidity_num_min": 1000}, timeout=40).json()
-        except Exception as e: print("poly err", e); time.sleep(3); continue
+    out, seen = [], set()
+    for off in range(0, 20000, 100):
+        try:
+            r = S.get(G + "/events", params={"closed": "false", "active": "true", "limit": 100, "offset": off}, timeout=40).json()
+        except Exception as e:
+            print("poly err", off, e); time.sleep(3); continue
         if not r: break
-        for m in r:
-            bb, ba = m.get("bestBid"), m.get("bestAsk")
-            if bb is None or ba is None: continue
-            out.append(dict(q=m.get("question") or "", end=m.get("endDate"), bid=float(bb), ask=float(ba), liq=float(m.get("liquidity") or 0), slug=m.get("slug")))
-        if len(r) < 500: break
-        time.sleep(0.2)
+        for e in r:
+            for m in e.get("markets") or []:
+                if m.get("closed") or m.get("slug") in seen: continue
+                bb, ba = m.get("bestBid"), m.get("bestAsk")
+                if bb is None or ba is None: continue
+                liq = float(m.get("liquidity") or 0)
+                if liq < 500: continue
+                seen.add(m.get("slug"))
+                out.append(dict(q=(m.get("question") or "") + " " + (m.get("groupItemTitle") or ""), end=m.get("endDate") or e.get("endDate"),
+                                bid=float(bb), ask=float(ba), liq=liq, slug=m.get("slug")))
+        if len(r) < 100: break
+        time.sleep(0.15)
     return out
 
 def kalshi_markets(n_series):

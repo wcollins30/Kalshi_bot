@@ -1,0 +1,13 @@
+
+=== KXBTC15M: 10170 markets
+ 10 min left | pay the ask: 4772 bets, P&L $-245 (-0.5%) | post a bid: 2831 bets, P&L $-3,659 (-13.4%), filled 2831/4772, win 69.8%
+  8 min left | pay the ask: 5578 bets, P&L $31 (+0.1%) | post a bid: 2973 bets, P&L $-4,066 (-14.2%), filled 2973/5578, win 70.6%
+  5 min left | pay the ask: 5015 bets, P&L $-548 (-1.1%) | post a bid: 2278 bets, P&L $-4,206 (-19.3%), filled 2278/5015, win 68.2%
+  3 min left | pay the ask: 3543 bets, P&L $-1,252 (-3.7%) | post a bid: 1201 bets, P&L $-4,062 (-35.3%), filled 1201/3543, win 55.0%
+
+=== KXBTCD: 13771 markets
+ 30 min left | pay the ask: 3800 bets, P&L $-403 (-1.1%) | post a bid: 2649 bets, P&L $-1,454 (-5.7%), filled 2649/3800, win 80.1%
+ 20 min left | pay the ask: 3114 bets, P&L $138 (+0.5%) | post a bid: 1971 bets, P&L $-965 (-5.1%), filled 1971/3114, win 80.3%
+ 15 min left | pay the ask: 2679 bets, P&L $290 (+1.1%) | post a bid: 1659 bets, P&L $-787 (-5.0%), filled 1659/2679, win 80.4%
+ 10 min left | pay the ask: 2075 bets, P&L $227 (+1.1%) | post a bid: 1107 bets, P&L $-895 (-8.5%), filled 1107/2075, win 77.8%
+  5 min left | pay the ask: 1384 bets, P&L $-76 (-0.6%) | post a bid: 631 bets, P&L $-962 (-15.9%), filled 631/1384, win 70.7%

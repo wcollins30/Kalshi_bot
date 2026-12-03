@@ -18,11 +18,16 @@ def poly_markets():
     out, seen = [], set()
     for off in range(0, 20000, 100):
         try:
-            r = S.get(G + "/events", params={"closed": "false", "active": "true", "limit": 100, "offset": off}, timeout=40).json()
+            r = S.get(G + "/events", params={"closed": "false", "active": "true", "limit": 100, "offset": off, "order": "volume24hr", "ascending": "false"}, timeout=40).json()
         except Exception as e:
             print("poly err", off, e); time.sleep(3); continue
+        if isinstance(r, dict):
+            r = r.get("data") or r.get("events") or []
+        if not isinstance(r, list):
+            print("poly unexpected response:", str(r)[:200]); break
         if not r: break
         for e in r:
+            if not isinstance(e, dict): continue
             for m in e.get("markets") or []:
                 if m.get("closed") or m.get("slug") in seen: continue
                 bb, ba = m.get("bestBid"), m.get("bestAsk")

@@ -14,7 +14,7 @@ shard 6/8: ['KXAAAGASDCO', 'KXAAAGASDIL', 'KXAAAGASDMI', 'KXAAAGASDNH', 'KXAAAGA
   KXAAAGASDNH: 646 markets, 38 days of values, 370 candle requests, 14 min
   /markets: 843 markets
   /historical/markets: 594 markets
-  KXAAAGASDPA: 1318 markets, 74 days of values, 730 candle requests, 19 min
+  KXAAAGASDPA: 1318 markets, 74 days of values, 730 candle requests, 20 min
   /markets: 622 markets
   /historical/markets: 0 markets
   KXAAAGASDVT: 622 markets, 36 days of values, 340 candle requests, 21 min

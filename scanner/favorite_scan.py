@@ -5,6 +5,7 @@ import argparse, csv, datetime as dt, os, random, sys, time
 H = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(H, "..", "backtest")); sys.path.insert(0, os.path.join(H, "..", "gas"))
 import weather_backtest as wb
+HOURS, MAX_GAP, LO, HI = (24, 6, 1), 0.05, 0.70, 0.98
 from collect import hourly_candles
 
 def main(shard, nshards, per_series, days, top_file="top.txt", skip_days=0, tag=""):
@@ -53,19 +54,19 @@ def main(shard, nshards, per_series, days, top_file="top.txt", skip_days=0, tag=
                 if all(v >= 0.97 for _, v in mids[k:]) or all(v <= 0.03 for _, v in mids[k:]):
                     decided = mids[k][0]; break
             exp = m.get("expected_expiration_time") or ""
-            for hrs in (24, 6, 1):
+            for hrs in HOURS:
                 ts = c - hrs * 3600
                 q = [x for x in cs if x[0] and x[0] <= ts and ts - x[0] <= 7200 and x[1] is not None and x[2] is not None]
                 if not q: continue
-                _, bid, ask, _, _ = q[-1]
-                if ask - bid > 0.05: continue
+                _, bid, ask, _, hvol = q[-1]
+                if ask - bid > MAX_GAP: continue
                 for side, price, won in (("YES", ask, m["result"] == "yes"), ("NO", round(1 - bid, 4), m["result"] == "no")):
-                    if 0.70 <= price <= 0.98:
+                    if LO <= price <= HI:
                         k = max(int(10 // price), 1); fee = wb.taker_fee(k, price, 0.07)
                         bets.append(dict(series=s, event=m.get("event_ticker"), ticker=m["ticker"], close=c, hrs=hrs, side=side,
                                          price=price, won=int(won), fee=fee, contracts=k,
                                          pnl=round(k * ((1 - price) if won else -price) - fee, 4), cost=round(k * price + fee, 4),
-                                         ts=ts, decided=decided or '', after_decided=int(bool(decided and ts >= decided)), expected_exp=exp))
+                                         ts=ts, decided=decided or '', after_decided=int(bool(decided and ts >= decided)), expected_exp=exp, gap=round(ask - bid, 4), hour_volume=hvol))
         print(f"  {s}: {len(ms)} settled, {n} sampled, {(time.time()-t0)/60:.0f} min", flush=True)
     with open(os.path.join(H, "out", f"fav{tag}_{shard}.csv"), "w", newline="") as fh:
         if bets:
@@ -75,5 +76,8 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--shard", type=int, default=0); ap.add_argument("--nshards", type=int, default=1)
     ap.add_argument("--per-series", type=int, default=150); ap.add_argument("--days", type=int, default=90)
+    ap.add_argument("--wide", action="store_true", help="hours 48/36/24/12/6/1, prices 50-99c, gaps up to 10c")
     ap.add_argument("--top-file", default="top.txt"); ap.add_argument("--skip-days", type=int, default=0); ap.add_argument("--tag", default="")
-    a = ap.parse_args(); main(a.shard, a.nshards, a.per_series, a.days, a.top_file, a.skip_days, a.tag)
+    a = ap.parse_args()
+    if a.wide: HOURS, MAX_GAP, LO, HI = (48, 36, 24, 12, 6, 1), 0.10, 0.50, 0.99
+    main(a.shard, a.nshards, a.per_series, a.days, a.top_file, a.skip_days, a.tag)

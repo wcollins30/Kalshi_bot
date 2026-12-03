@@ -1,0 +1,63 @@
+name: Confirm promising categories (older windows + setting variations)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scanner/out/top_confirm.txt"
+      - ".github/workflows/confirm.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  fav:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { skip: 0, shard: 0 }
+          - { skip: 0, shard: 1 }
+          - { skip: 0, shard: 2 }
+          - { skip: 90, shard: 0 }
+          - { skip: 90, shard: 1 }
+          - { skip: 90, shard: 2 }
+          - { skip: 180, shard: 0 }
+          - { skip: 180, shard: 1 }
+          - { skip: 180, shard: 2 }
+          - { skip: 270, shard: 0 }
+          - { skip: 270, shard: 1 }
+          - { skip: 270, shard: 2 }
+          - { skip: 360, shard: 0 }
+          - { skip: 360, shard: 1 }
+          - { skip: 360, shard: 2 }
+          - { skip: 450, shard: 0 }
+          - { skip: 450, shard: 1 }
+          - { skip: 450, shard: 2 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - run: python scanner/favorite_scan.py --wide --top-file top_confirm.txt --skip-days ${{ matrix.skip }} --tag _conf${{ matrix.skip }} --shard ${{ matrix.shard }} --nshards 3 --per-series 300
+      - uses: actions/upload-artifact@v4
+        with: { name: "conf-${{ matrix.skip }}-${{ matrix.shard }}", path: "scanner/out/fav_conf${{ matrix.skip }}_${{ matrix.shard }}.csv" }
+
+  save:
+    needs: fav
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: scanner/out, merge-multiple: true }
+      - name: Commit
+        run: |
+          git config user.name "kalshi-paper-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add scanner/out
+          git commit -qm "Confirm run $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]" || exit 0
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q && break; sleep $((RANDOM % 15 + 5)); done

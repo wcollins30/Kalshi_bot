@@ -1,0 +1,31 @@
+name: Kalshi vs Polymarket gap finder (on change)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "xvenue/gap_finder.py"
+      - ".github/workflows/xvenue.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  gaps:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - run: python xvenue/gap_finder.py
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "kalshi-paper-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add xvenue/out
+          git commit -qm "Gap finder $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]" || exit 0
+          for k in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && break; sleep $((RANDOM % 15 + 5)); done

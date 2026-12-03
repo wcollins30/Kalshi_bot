@@ -55,7 +55,11 @@ def days(x):
     except Exception: return None
 
 def main():
-    P, K = poly_markets(), kalshi_markets(400)
+    try:
+        P = poly_markets()
+    except Exception as e:
+        print("polymarket fetch crashed:", e); P = []
+    K = kalshi_markets(400)
     print(f"polymarket {len(P)} markets, kalshi {len(K)} markets", flush=True)
     idx = {}
     for i, p in enumerate(P):
@@ -86,6 +90,10 @@ def main():
                               locked_edge=round(1 - best, 3), poly_liq=round(p["liq"])))
     pairs.sort(key=lambda x: (-x["locked_edge"], -x["match"]))
     os.makedirs(os.path.join(H, "out"), exist_ok=True)
+    with open(os.path.join(H, "out", "last_run.txt"), "w") as fh:
+        fh.write(f"{now.isoformat(timespec='minutes')} polymarket={len(P)} kalshi={len(K)} pairs={len(pairs)} locked_edge>0={sum(x['locked_edge'] > 0 for x in pairs)}\n")
+        fh.write("sample kalshi: " + " || ".join(k["q"][:80] for k in K[:5]) + "\n")
+        fh.write("sample polymarket: " + " || ".join(p["q"][:80] for p in P[:5]) + "\n")
     if pairs:
         with open(os.path.join(H, "out", "pairs_latest.csv"), "w", newline="") as fh:
             w = csv.DictWriter(fh, fieldnames=list(pairs[0])); w.writeheader(); w.writerows(pairs[:1500])

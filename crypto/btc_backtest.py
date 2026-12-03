@@ -105,7 +105,7 @@ def prob_above(spot: float, strike: float, sigma_annual: float, hours: float) ->
 
 
 def run(days: int, hours_et: list[int], stake: float, min_edge: float, fee_coef: float,
-        max_trades: int, models: list[str]) -> None:
+        max_trades: int, models: list[str], band: float = 0.03) -> None:
     wb.log(f"=== BTC daily ({SERIES}), last {days} days, decisions {hours_et} ET ===")
     s = wb.kalshi(f"/series/{SERIES}")
     if s and "__error__" not in s:
@@ -114,19 +114,28 @@ def run(days: int, hours_et: list[int], stake: float, min_edge: float, fee_coef:
                f"sources {str(si.get('settlement_sources'))[:200]}")
     today = dt.datetime.now(dt.timezone.utc)
     first = today - dt.timedelta(days=days)
-    markets = wb.list_settled_markets(SERIES, {"min_close_ts": int(first.timestamp())})
-
     events: dict[str, list[dict]] = {}
-    for m in markets:
-        ct = m.get("close_time") or m.get("expiration_time")
-        if not ct or m.get("result") not in ("yes", "no"):
-            continue
-        close = dt.datetime.fromisoformat(ct.replace("Z", "+00:00"))
-        loc = close.astimezone(ET)
-        if loc.hour != 17 or loc.minute != 0 or close < first:  # daily 5 pm ET events only
-            continue
-        m["_close"] = close
-        events.setdefault(m["event_ticker"], []).append(m)
+    d = (today.astimezone(ET) - dt.timedelta(days=1)).date()
+    misses = 0
+    while d >= first.astimezone(ET).date():
+        et_ = f"{SERIES}-{d.strftime('%y%b%d').upper()}17"
+        ms = []
+        for path in ("/markets", "/historical/markets"):
+            res = wb.kalshi(path, {"event_ticker": et_, "limit": 1000})
+            if res and "__error__" not in res and res.get("markets"):
+                ms = res["markets"]
+                break
+        if not ms:
+            misses += 1
+        for m in ms:
+            ct = m.get("close_time") or m.get("expiration_time")
+            if not ct or m.get("result") not in ("yes", "no"):
+                continue
+            m["_close"] = dt.datetime.fromisoformat(ct.replace("Z", "+00:00"))
+            events.setdefault(et_, []).append(m)
+        d -= dt.timedelta(days=1)
+        time.sleep(0.05)
+    wb.log(f"  event lookups with no markets: {misses}")
     st_types = {}
     for ms in events.values():
         for m in ms:
@@ -180,6 +189,8 @@ def run(days: int, hours_et: list[int], stake: float, min_edge: float, fee_coef:
                 if k is None:
                     continue
                 st = m.get("strike_type")
+                if abs(float(k) / spot - 1) > band:
+                    continue
                 q = wb.candle_quote(SERIES, m["ticker"], ts)
                 time.sleep(0.05)
                 if not q or q.get("empty") or q.get("bid") is None or q.get("ask") is None:
@@ -287,9 +298,10 @@ if __name__ == "__main__":
     ap.add_argument("--min-edge", type=float, default=0.05)
     ap.add_argument("--fee-coef", type=float, default=0.07)
     ap.add_argument("--max-trades", type=int, default=1)
+    ap.add_argument("--band", type=float, default=0.03, help="only strikes within this fraction of spot")
     a = ap.parse_args()
     try:
-        run(a.days, [int(x) for x in a.hours.split(",")], a.stake, a.min_edge, a.fee_coef, a.max_trades, ["iv", "rv"])
+        run(a.days, [int(x) for x in a.hours.split(",")], a.stake, a.min_edge, a.fee_coef, a.max_trades, ["iv", "rv"], a.band)
     except Exception as e:
         import traceback
         wb.log(f"FAILED: {type(e).__name__}: {e}\n{traceback.format_exc()[-1500:]}")

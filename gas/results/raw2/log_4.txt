@@ -1,0 +1,28 @@
+gas series (non-daily-ladder): 69; shard 4: ['KXAAAGASCDCA', 'KXAAAGASCDID', 'KXAAAGASCDME', 'KXAAAGASCDNE', 'KXAAAGASCDOR', 'KXAAAGASCDVA', 'KXAAAGASM', 'KXAAAGASMINCA', 'KXAAAGASY']
+  /markets: 115 markets
+  /historical/markets: 0 markets
+  KXAAAGASCDCA: 115 markets, 115 candle requests, 0 min
+  /markets: 100 markets
+  /historical/markets: 0 markets
+  KXAAAGASCDID: 100 markets, 100 candle requests, 1 min
+  /markets: 100 markets
+  /historical/markets: 0 markets
+  KXAAAGASCDME: 100 markets, 100 candle requests, 1 min
+  /markets: 95 markets
+  /historical/markets: 0 markets
+  KXAAAGASCDNE: 95 markets, 95 candle requests, 2 min
+  /markets: 95 markets
+  /historical/markets: 0 markets
+  KXAAAGASCDOR: 95 markets, 95 candle requests, 2 min
+  /markets: 95 markets
+  /historical/markets: 0 markets
+  KXAAAGASCDVA: 95 markets, 95 candle requests, 3 min
+  /markets: 97 markets
+  /historical/markets: 461 markets
+  KXAAAGASM: 522 markets, 522 candle requests, 8 min
+  /markets: 0 markets
+  /historical/markets: 8 markets
+  KXAAAGASMINCA: 8 markets, 8 candle requests, 8 min
+  /markets: 0 markets
+  /historical/markets: 0 markets
+  KXAAAGASY: 0 markets, 0 candle requests, 8 min

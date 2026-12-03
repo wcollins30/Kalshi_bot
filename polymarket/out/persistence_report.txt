@@ -1,0 +1,50 @@
+volume_usdc looks cumulative in 100% of steps (median wallet)
+
+=== Rank on 2026-06-01..2026-08-31, score on 2026-08-31..2026-11-30 (518 wallets active >= $50,000 in both)
+-- grouped by dollar profit in the first window
+              n     A_median  B_median_pnl  B_profitable  B_median_roi
+pnl_A                                                                 
+bottom 20%  104 -368,034.315   -53,930.345         0.337        -0.017
+2nd         103     -719.532     5,617.810         0.631         0.003
+3rd         104   33,950.673    22,756.073         0.731         0.005
+4th         103  145,854.415    49,301.902         0.709         0.007
+top 20%     104  396,362.733    93,602.093         0.654         0.008
+   rank correlation first vs second window (pnl): +0.25
+-- grouped by profit per $ traded in the first window
+              n  A_median  B_median_pnl  B_profitable  B_median_roi
+roi_A                                                              
+bottom 20%  104    -0.048   -40,119.607         0.337        -0.026
+2nd         103    -0.000    13,483.227         0.641         0.002
+3rd         104     0.006    30,871.751         0.769         0.005
+4th         103     0.018    26,005.877         0.709         0.011
+top 20%     104     0.066    27,156.299         0.606         0.015
+   rank correlation first vs second window (roi): +0.22
+-- top 20 by profit in first window: 13 profitable in second; 10 still in top 100 of 518; median second-window profit $221,338; median margin +1.10%
+
+=== Rank on 2026-03-01..2026-05-31, score on 2026-05-31..2026-08-31 (574 wallets active >= $50,000 in both)
+-- grouped by dollar profit in the first window
+              n     A_median  B_median_pnl  B_profitable  B_median_roi
+pnl_A                                                                 
+bottom 20%  115 -111,396.314   -11,798.327         0.426        -0.009
+2nd         115    3,282.720    13,244.741         0.748         0.004
+3rd         114   33,280.313    25,506.869         0.746         0.005
+4th         115  117,335.409    65,204.690         0.748         0.008
+top 20%     115  392,044.457    81,641.352         0.652         0.011
+   rank correlation first vs second window (pnl): +0.22
+-- grouped by profit per $ traded in the first window
+              n  A_median  B_median_pnl  B_profitable  B_median_roi
+roi_A                                                              
+bottom 20%  115    -0.027   -11,798.327         0.443        -0.009
+2nd         115     0.001    16,155.482         0.730         0.002
+3rd         114     0.008    34,658.219         0.825         0.006
+4th         115     0.020    81,641.352         0.730         0.014
+top 20%     115     0.068    18,874.840         0.591         0.014
+   rank correlation first vs second window (roi): +0.20
+-- top 20 by profit in first window: 9 profitable in second; 9 still in top 100 of 574; median second-window profit $-183,817; median margin -2.47%
+
+Median profit per $ traded, all active wallets Sep-Nov: +0.39%; top quintile by Jun-Aug margin -> Sep-Nov margin +1.54%
+
+=== Copyability (Jun-Aug traits -> Sep-Nov results)
+  slow: 173 wallets, trades/day median 59, $/trade median $767 | top-margin fifth (35): Jun-Aug margin +11.4% -> Sep-Nov margin +0.68%, profitable 54%
+medium: 172 wallets, trades/day median 272, $/trade median $316 | top-margin fifth (35): Jun-Aug margin +6.2% -> Sep-Nov margin +1.11%, profitable 57%
+  fast: 173 wallets, trades/day median 2,622, $/trade median $60 | top-margin fifth (35): Jun-Aug margin +2.7% -> Sep-Nov margin +1.59%, profitable 86%

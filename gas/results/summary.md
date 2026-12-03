@@ -46,3 +46,12 @@ The market already knows. Where the market's prices put the 50/50 line, compared
 Traders are pricing from real-time station prices (the data AAA's average is built from), so by midday the next AAA
 number is close to known. A trend model on yesterday's AAA values is ~10x less precise and loses ~68% of money risked.
 Any edge here needs real-time station data, not AAA history.
+
+## Lead: favorites are underpriced (Dec 3, 2026) — gas/favorite_check.py
+Buying the favorite side at the ask, day before, only when the bid-ask spread is 5c or less, $10/bet:
+- 21:00 ET, 70-98c: 2,970 bets over 222 days, win 96.6% vs ~94.5% break-even, +3.0% of money risked; both halves +, national and states +.
+- 17:00 ET, 90-98c: 2,765 bets, win 98.2%, +1.9%; 12:00 ET similar (+2%).
+- Bootstrapped by day (bets on the same day move together): chance of a loss ~0% in nearly every cut.
+Caveats: hourly-candle quotes, not the live order book (unknown depth; the real ask may be worse); state daily "above"
+markets ended Nov 14 (now 5-bracket "change" markets, untested); national alone is ~2 bets/day.
+Next: test the new state change markets + weekly; record live order books; then paper-trade live.

@@ -34,9 +34,12 @@ def main(n_series):
                 q.append((m, b, a))
             ladder = [x for x in q if x[0].get("strike_type") in ("greater", "greater_or_equal") and x[0].get("floor_strike") is not None]
             ladder.sort(key=lambda x: float(x[0]["floor_strike"]))
+            if len({float(x[0]["floor_strike"]) for x in ladder}) < max(3, len(ladder)):
+                ladder = []  # not one ladder: repeated strikes mean different questions (e.g. rain in different cities)
             for i in range(len(ladder)):
                 for j in range(i + 1, len(ladder)):
                     lo, hi = ladder[i], ladder[j]
+                    if float(hi[0]["floor_strike"]) <= float(lo[0]["floor_strike"]): continue
                     cost = lo[2] + (1 - hi[1]) + fee(lo[2]) + fee(1 - hi[1])
                     if cost < 0.995 and hi[1] > 0:
                         hits.append(dict(time=now, kind="ladder", series=s, event=e.get("event_ticker"), legs=f"YES {lo[0]['ticker']} @{lo[2]} + NO {hi[0]['ticker']} @{round(1 - hi[1], 2)}",

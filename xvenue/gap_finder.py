@@ -11,7 +11,7 @@ now = dt.datetime.now(dt.timezone.utc)
 
 def toks(s):
     s = (s or "").lower().replace("$", " ").replace(",", "")
-    words = [w for w in re.findall(r"[a-z][a-z\.\-']+|\d+(?:\.\d+)?", s) if w not in STOP and len(w) > 1]
+    words = [w for w in re.findall(r"[a-z][a-z\.\-']+|\d+(?:\.\d+)?", s) if (w[0].isdigit() and w not in ("2025", "2026", "2027")) or (w not in STOP and len(w) > 1)]
     return set(words)
 
 def poly_markets():
@@ -89,7 +89,7 @@ def main():
         for i, c in cand.items():
             p = P[i]
             j = c / len(kt | p["t"])
-            if j < 0.45: continue
+            if j < 0.6: continue
             nk = {w for w in kt if w[0].isdigit()}; np_ = {w for w in p["t"] if w[0].isdigit()}
             if nk != np_: continue  # numbers (strikes, years, dates) must agree
             if kd and p["d"] and abs((kd - p["d"]).total_seconds()) > 3 * 86400: continue
@@ -97,6 +97,7 @@ def main():
             c1 = k["ask"] + (1 - p["bid"]); c2 = p["ask"] + (1 - k["bid"])
             fee = wb.taker_fee(100, min(k["ask"], 1 - k["bid"]), 0.07) / 100
             best = min(c1, c2) + fee
+            if abs((k["bid"] + k["ask"]) / 2 - (p["bid"] + p["ask"]) / 2) > 0.15: continue  # a huge gap is almost always a mismatched question
             pairs.append(dict(time=now.isoformat(timespec="minutes"), match=round(j, 2), kalshi=k["q"][:110], k_ticker=k["ticker"],
                               k_bid=k["bid"], k_ask=k["ask"], poly=p["q"][:110], poly_slug=p["slug"], p_bid=p["bid"], p_ask=p["ask"],
                               mid_gap=round((k["bid"] + k["ask"]) / 2 - (p["bid"] + p["ask"]) / 2, 3), locked_cost=round(best, 3),

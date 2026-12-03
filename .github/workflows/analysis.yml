@@ -1,0 +1,39 @@
+name: Feature analysis
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "crypto/analysis_runs.txt"
+      - ".github/workflows/analysis.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  features:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        line: [1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Analyse line ${{ matrix.line }}
+        run: |
+          set -- $(grep -v '^#' crypto/analysis_runs.txt | grep . | sed -n "${{ matrix.line }}p")
+          [ -z "$1" ] && { echo "no run on this line"; exit 0; }
+          python crypto/feature_analysis.py --series $1 --lo $2 --hi $3
+      - name: Save results
+        run: |
+          git config user.name "kalshi-paper-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add crypto/results/late_favorite
+          git commit -m "Feature analysis ${{ matrix.line }} $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]" || echo "no changes"
+          for i in 1 2 3 4 5 6; do git pull --rebase origin main && git push && break; sleep $((RANDOM % 20 + 5)); done

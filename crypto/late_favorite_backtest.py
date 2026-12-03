@@ -120,7 +120,7 @@ def summarize(trades: list[dict], label: str) -> list[str]:
 
 
 def run(series: str, days: int, stake: float, coef: float, max_markets: int, budget_min: float,
-        strike_band: float) -> None:
+        strike_band: float, skip_days: int = 0) -> None:
     checks, window = PRESETS[series]
     t0 = time.time()
     wb.log(f"=== Late-favorite backtest {series}, last {days} days, checkpoints {checks} min left ===")
@@ -128,8 +128,9 @@ def run(series: str, days: int, stake: float, coef: float, max_markets: int, bud
     if s and "__error__" not in s:
         si = s.get("series", s)
         wb.log(f"  series: {si.get('title')} | fee {si.get('fee_type')} x{si.get('fee_multiplier')}")
-    now = dt.datetime.now(dt.timezone.utc)
+    now = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=skip_days)
     first = now - dt.timedelta(days=days)
+    wb.log(f"  window {first.date()} to {now.date()}")
     ms = wb.list_settled_markets(series, {"min_close_ts": int(first.timestamp())})
     keep = []
     for m in ms:
@@ -204,7 +205,7 @@ def run(series: str, days: int, stake: float, coef: float, max_markets: int, bud
             wb.log(f"  {i}/{len(keep)} markets, {len(rows)} minute quotes, {(time.time() - t0) / 60:.0f} min elapsed")
     wb.log(f"  candle requests {fetched}, empty {empty}, minute quotes {len(rows)}")
 
-    base = os.path.join(os.path.dirname(__file__), "results", "late_favorite", series)
+    base = os.path.join(os.path.dirname(__file__), "results", "late_favorite", series + (f"_skip{skip_days}" if skip_days else ""))
     os.makedirs(base, exist_ok=True)
     with gzip.open(os.path.join(base, "quotes.csv.gz"), "wt", newline="") as fh:
         if rows:
@@ -320,10 +321,11 @@ if __name__ == "__main__":
     ap.add_argument("--fee-coef", type=float, default=0.07)
     ap.add_argument("--max-markets", type=int, default=20000)
     ap.add_argument("--budget-min", type=float, default=95.0, help="stop fetching after this many minutes")
+    ap.add_argument("--skip-days", type=int, default=0, help="end the window this many days ago (out-of-sample)")
     ap.add_argument("--strike-band", type=float, default=0.01, help="KXBTCD: strikes within this fraction of final price")
     a = ap.parse_args()
     try:
-        run(a.series, a.days, a.stake, a.fee_coef, a.max_markets, a.budget_min, a.strike_band)
+        run(a.series, a.days, a.stake, a.fee_coef, a.max_markets, a.budget_min, a.strike_band, a.skip_days)
     except Exception as e:
         import traceback
         wb.log(f"FAILED: {type(e).__name__}: {e}\n{traceback.format_exc()[-1500:]}")

@@ -1,0 +1,5 @@
+# series lo hi  (winner-vs-loser feature analysis; one job per line)
+KXBTC15M 0.77 0.85
+KXBTC15M 0.95 0.99
+KXBTCD 0.77 0.85
+KXBTCD 0.95 0.99

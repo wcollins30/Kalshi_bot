@@ -1,6 +1,6 @@
 # Backtest: NYC daily high (KXHIGHNY)
 
-Run: 2026-12-04T15:01Z. Paper only.
+Run: 2026-12-04T16:38Z. Paper only.
 Window: 2025-12-04 to 2026-12-03 (365 days with settled markets).
 Decision time: 22:00 local standard time, 1 day(s) before the day. Forecast: models' run ~24h earlier (gfs_seamless, ecmwf_ifs025, icon_seamless, gem_seamless), bias and spread from the prior 45 days of errors.
 Rules: $10 per trade, taker fee coef 0.07, buy at ask, need edge >= 0.05/contract after fee, max 2 trades per day.

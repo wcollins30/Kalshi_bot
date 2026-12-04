@@ -31,3 +31,5 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-04T05:02:01+00:00,KXRAIN,KXRAIN-26DEC04,KXRAIN-26DEC04-ATL,"Will it rain in Atlanta on Dec 4, 2026?",YES,0.92,10,0.06,9.26,503.0,0.01,24.0,open,,,
 2026-12-04T05:02:01+00:00,KXTRUTHSOCIALD,KXTRUTHSOCIALD-26DEC04,KXTRUTHSOCIALD-26DEC04-B17,"Will Donald Trump make between 15 and 19 Truth Social posts on Dec 4, 2026?",NO,0.92,10,0.06,9.26,250.0,0.04,23.9,open,,,
 2026-12-04T05:02:01+00:00,KXTRUTHSOCIALD,KXTRUTHSOCIALD-26DEC04,KXTRUTHSOCIALD-26DEC04-B12,"Will Donald Trump make between 10 and 14 Truth Social posts on Dec 4, 2026?",NO,0.87,11,0.09,9.66,250.0,0.05,23.9,open,,,
+2026-12-04T05:17:00+00:00,KXRAIN,KXRAIN-26DEC04,KXRAIN-26DEC04-EWR,"Will it rain in Newark on Dec 4, 2026?",YES,0.94,10,0.04,9.44,30.0,0.01,23.7,open,,,
+2026-12-04T05:17:00+00:00,KXRAIN,KXRAIN-26DEC04,KXRAIN-26DEC04-BOS,"Will it rain in Boston on Dec 4, 2026?",NO,0.98,10,0.02,9.82,527.0,0.01,23.7,open,,,

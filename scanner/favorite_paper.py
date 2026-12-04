@@ -1,16 +1,18 @@
 """Live PAPER trader: the favorite rule on every Kalshi series in scanner/live_series.txt (politics, elections,
 rain, diesel, TSA...). Same rule the scanner tested: buy the side whose ask is 70-98c when the bid-ask gap is <= 5c,
 1 to 24 hours before the market closes, once per market, $10 per trade, only if enough contracts sit at that price.
+Rain bets also log the forecast at entry (fc_pop/fc_mm Open-Meteo, nws_pop NWS); data only.
 Ledger: scanner/live/paper_trades.csv  Summary: scanner/live/paper_summary.md. No keys, no orders."""
 import csv, datetime as dt, os, sys, time
 H = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(H, "..", "backtest")); sys.path.insert(0, os.path.join(H, "..", "gas"))
 import weather_backtest as wb
 from record_books import levels
+import rain_forecast
 
 LEDGER = os.path.join(H, "live", "paper_trades.csv")
 FIELDS = ["opened", "series", "event", "ticker", "title", "side", "price", "contracts", "fee", "cost", "qty_at_price", "spread",
-          "hours_left", "status", "result", "pnl", "settled"]
+          "hours_left", "status", "result", "pnl", "settled", "fc_pop", "fc_mm", "nws_pop"]
 STAKE, MAX_GAP = 10.0, 0.05
 
 def ledger():
@@ -51,7 +53,8 @@ def main():
                 new.append(dict(opened=now.isoformat(timespec="seconds"), series=s, event=m.get("event_ticker"), ticker=m["ticker"],
                                 title=(m.get("title") or "")[:100] + (" | " + m["subtitle"] if m.get("subtitle") else ""), side=side,
                                 price=price, contracts=c, fee=fee, cost=round(c * price + fee, 2), qty_at_price=qty,
-                                spread=round(yask - ybid, 4), hours_left=round(hrs, 1), status="open", result="", pnl="", settled=""))
+                                spread=round(yask - ybid, 4), hours_left=round(hrs, 1), status="open", result="", pnl="", settled="",
+                                **(rain_forecast.forecast(m["ticker"]) if s == "KXRAIN" else {})))
                 have.add(m["ticker"]); break
     led += new
     os.makedirs(os.path.dirname(LEDGER), exist_ok=True)
@@ -66,6 +69,9 @@ def main():
         for t in done: by.setdefault(t["series"], []).append(t)
         for s, xs in sorted(by.items()):
             L.append(f"  - {s}: {len(xs)} trades, won {sum(float(t['pnl']) > 0 for t in xs)}, P&L ${sum(float(t['pnl']) for t in xs):,.2f}")
+        for side, label in (("YES", "rain"), ("NO", "no rain")):
+            xs = [t for t in by.get("KXRAIN", []) if t["side"] == side]
+            if xs: L.append(f"    - KXRAIN '{label}' bets: {len(xs)} trades, won {sum(float(t['pnl']) > 0 for t in xs)}, P&L ${sum(float(t['pnl']) for t in xs):,.2f}")
     else:
         L.append("- No settled trades yet.")
     L.append(f"- Open: {sum(t['status'] == 'open' for t in led)}")

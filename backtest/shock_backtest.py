@@ -74,7 +74,7 @@ def collect(shard, nshards):
 
 def report():
     import numpy as np, pandas as pd
-    d = pd.concat([pd.read_csv(f) for f in glob.glob(os.path.join(OUT, "shocks_*.csv")) if os.path.getsize(f) > 10]).drop_duplicates("ticker")
+    d = pd.concat([pd.read_csv(f) for f in glob.glob(os.path.join(OUT, "shocks_*.csv")) if os.path.getsize(f) > 10]).drop_duplicates("ticker").reset_index(drop=True)
     def trade(r, kind):
         fell = r.move < 0
         buy_yes = fell if kind == "fade" else not fell

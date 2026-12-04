@@ -75,7 +75,7 @@ def collect(shard, nshards):
 
 def report():
     import numpy as np, pandas as pd
-    d = pd.concat([pd.read_csv(f, low_memory=False) for f in glob.glob(os.path.join(OUT, "econcc_*.csv")) if os.path.getsize(f) > 10]).drop_duplicates("ticker")
+    d = pd.concat([pd.read_csv(f, low_memory=False) for f in glob.glob(os.path.join(OUT, "econcc_*.csv")) if os.path.getsize(f) > 10]).drop_duplicates("ticker").reset_index(drop=True)
     d["y"] = (d.result == "yes").astype(int)
 
     def bets(x, hrs, lo, hi, max_gap):

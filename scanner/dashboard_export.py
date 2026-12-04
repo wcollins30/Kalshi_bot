@@ -4,7 +4,7 @@ import csv, os
 H = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(H, "..")
 SOURCES = [("Favorite rule", os.path.join(H, "live", "paper_trades.csv")),
            ("Gas trader", os.path.join(ROOT, "gas", "live", "paper_trades.csv")),
-           ("Rain model", os.path.join(H, "live", "rain_model_trades.csv"))]
+           ("Rain storm filter", os.path.join(H, "live", "rain_model_trades.csv"))]
 NAMES = {"KXRAIN": "Rain", "KXTRUMPAPPROVE": "Trump approval", "KXTRUTHSOCIALD": "Truth Social", "KXDIESELD": "Diesel",
          "KXTSAD": "TSA daily", "KXTSAW": "TSA weekly", "KXAAAGASD": "Gas daily (national)", "KXAAAGASW": "Gas weekly",
          "KXRT": "Rotten Tomatoes", "KXHOUSERACE": "House races"}
@@ -14,7 +14,7 @@ FIELDS = ["system", "category", "opened", "settled", "ticker", "title", "side", 
 
 def category(system, r):
     s = r.get("series") or ""
-    if system == "Rain model": return "Rain"
+    if system == "Rain storm filter": return "Rain"
     if system == "Gas trader" and s.startswith("KXAAAGASCD"): return "Gas state change"
     return NAMES.get(s, s or "Other")
 
@@ -25,7 +25,7 @@ def main():
         if not os.path.exists(path): continue
         for r in csv.DictReader(open(path)):
             cat = category(system, r)
-            title = r.get("title") or r.get("subtitle") or (f"Rain in {r.get('city')} on {r.get('day')}" if system == "Rain model" else "")
+            title = r.get("title") or r.get("subtitle") or (f"Rain in {r.get('city')} on {r.get('day')}" if system == "Rain storm filter" else "")
             bet_on = ("Rain" if r["side"] == "YES" else "No rain") if cat == "Rain" else r["side"]
             settled = r.get("status") == "settled"
             won = "" if not settled else ("1" if (r.get("result") == "yes") == (r["side"] == "YES") else "0")

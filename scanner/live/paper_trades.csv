@@ -62,3 +62,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-04T14:47:00+00:00,KXDIESELD,KXDIESELD-26DEC05,KXDIESELD-26DEC05-T5.515,"Will Diesel Price on December 5, 2026 be above $5.515?",NO,0.83,12,0.12,10.08,2000.0,0.03,14.2,open,,,,,,
 2026-12-04T15:17:01+00:00,KXRAIN,KXRAIN-26DEC04,KXRAIN-26DEC04-SFO,"Will it rain in San Francisco on Dec 4, 2026?",NO,0.83,12,0.12,10.08,25.0,0.01,16.7,open,,,,29,0.0,36
 2026-12-04T15:17:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC04,KXTRUMPAPPROVE-26DEC04-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 4, 2026?",NO,0.87,11,0.09,9.66,207.5,0.05,2.7,open,,,,,,
+2026-12-04T15:32:00+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC04,KXTRUMPAPPROVE-26DEC04-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 4, 2026?",YES,0.83,12,0.12,10.08,100.0,0.02,2.4,open,,,,,,

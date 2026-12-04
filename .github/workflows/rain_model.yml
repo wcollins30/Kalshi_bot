@@ -1,0 +1,58 @@
+name: Rain model backtest (forecasts choose the bets)
+
+# Collects every settled rain market's prices (4 shards), then fits and grades the forecast model month by month.
+# Also refreshes scanner/out/rain_model.json, which the live rain-model paper trader uses.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "backtest/rain_collect.py"
+      - "backtest/rain_model.py"
+      - "scanner/rain_features.py"
+      - ".github/workflows/rain_model.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rain-model
+  cancel-in-progress: true
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - run: python backtest/rain_collect.py ${{ matrix.shard }} 4
+      - uses: actions/upload-artifact@v4
+        with: { name: "rain-quotes-${{ matrix.shard }}", path: "scanner/out/rain_quotes_${{ matrix.shard }}.csv" }
+
+  model:
+    needs: collect
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: scanner/out, merge-multiple: true }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests pandas numpy scikit-learn
+      - run: python backtest/rain_model.py
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "kalshi-paper-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add scanner/out/rain_quotes_*.csv scanner/out/rain_features.csv scanner/out/rain_model_report.md scanner/out/rain_model_bets.csv scanner/out/rain_model.json 2>/dev/null
+          git commit -qm "Rain model backtest $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]" || exit 0
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q && break; sleep $((RANDOM % 15 + 5)); done

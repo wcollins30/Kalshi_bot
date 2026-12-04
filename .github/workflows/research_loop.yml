@@ -47,7 +47,7 @@ jobs:
             if git commit -qm "Research loop $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"; then
               for k in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && break; sleep $((RANDOM % 15 + 5)); done
             fi
-            [ $pass -eq 1 ] && sleep 9900
+            if [ $pass -eq 1 ]; then sleep 9900; fi
           done
       - name: Start the next run
         if: always()

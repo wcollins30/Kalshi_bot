@@ -68,3 +68,5 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-04T21:17:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC05,KXTRUMPAPPROVE-26DEC05-U38.0,"Will Trump's RCP approval average be below 38.0 on Dec 5, 2026?",NO,0.98,10,0.02,9.82,15.86,0.04,20.7,open,,,,,,
 2026-12-04T21:17:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC05,KXTRUMPAPPROVE-26DEC05-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 5, 2026?",NO,0.98,10,0.02,9.82,16.86,0.05,20.7,open,,,,,,
 2026-12-04T21:17:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC05,KXTRUMPAPPROVE-26DEC05-A38.6,"Will Trump's RCP approval average be above 38.6 on Dec 5, 2026?",NO,0.98,10,0.02,9.82,15.86,0.05,20.7,open,,,,,,
+2026-12-04T22:02:00+00:00,KXTSAD,KXTSAD-26DEC04,KXTSAD-26DEC04-T2400000,"At least 2,400,000 passengers TSA passenger screenings on December 04, 2026?",NO,0.71,14,0.21,10.15,53.0,0.03,13.9,open,,,,,,
+2026-12-04T22:02:00+00:00,KXTSAD,KXTSAD-26DEC04,KXTSAD-26DEC04-T2300000,"At least 2,300,000 passengers TSA passenger screenings on December 04, 2026?",YES,0.95,10,0.04,9.54,20.0,0.05,13.9,open,,,,,,

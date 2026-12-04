@@ -1,0 +1,277 @@
+series,category,ticker,title,result,shock_ts,hours_to_close,before,after,move,entry_bid,entry_ask,mid_24h,mid_72h
+KXMAYORLA,Elections,KXMAYORLA-26-KBAS,Who will win Los Angeles Mayoral Election?,no,1793768400,37,0.575,0.076,-0.498,0.045,0.048,0.0035,
+KXMAYORLA,Elections,KXMAYORLA-26-NRAM,Who will win Los Angeles Mayoral Election?,yes,1793768400,37,0.425,0.923,0.498,0.95,0.951,0.9964999999999999,
+KXAAAGASW,Economics,KXAAAGASW-26JAN12-2.812,Will average **gas prices** be above $2.812?,no,1767794400,111,0.52,0.225,-0.295,0.23,0.28,0.405,0.025
+KXAAAGASW,Economics,KXAAAGASW-26JAN19-2.830,Will average **gas prices** be above $2.830?,no,1768575600,62,0.73,0.285,-0.445,0.17,0.25,0.025,
+KXAAAGASW,Economics,KXAAAGASW-26JAN19-2.850,Will average **gas prices** be above $2.850?,no,1768503600,82,0.44,0.105,-0.335,0.07,0.15,0.01,0.025
+KXAAAGASW,Economics,KXAAAGASW-26MAR02-3.008,Will average **gas prices** be above $3.008?,no,1772301600,35,0.025,0.295,0.27,0.14,0.19,0.05,
+KXAAAGASW,Economics,KXAAAGASW-26JAN05-2.825,Will average **gas prices** be above $2.825?,no,1767110400,133,0.205,0.67,0.465,0.66,0.7,0.5700000000000001,0.22
+KXAAAGASW,Economics,KXAAAGASW-26NOV23-3.6400,Will average **gas prices** be above $3.6400?,no,1794913200,138,0.905,0.395,-0.51,0.39,0.4,0.365,0.035
+KXAAAGASW,Economics,KXAAAGASW-26MAR02-2.998,Will average **gas prices** be above $2.998?,no,1772280000,41,0.035,0.285,0.25,0.32,0.39,0.29000000000000004,
+KXAAAGASW,Economics,KXAAAGASW-26APR13-4.140,Will average **gas prices** be above $4.140?,no,1775610000,123,0.895,0.645,-0.25,0.73,0.79,0.6950000000000001,0.02
+KXAAAGASW,Economics,KXAAAGASW-26OCT26-4.2800,Will average **gas prices** be above $4.2800?,yes,1792526400,128,0.355,0.045,-0.31,0.03,0.04,0.04,0.985
+KXAAAGASW,Economics,KXAAAGASW-26NOV09-4.0200,Will average **gas prices** be above $4.0200?,no,1793775600,118,0.575,0.875,0.3,0.85,0.86,0.665,0.015
+KXAAAGASW,Economics,KXAAAGASW-26NOV30-3.5200,Will average **gas prices** be above $3.5200?,no,1795550400,129,0.55,0.3,-0.25,0.2,0.21,0.015,0.035
+KXAAAGASW,Economics,KXAAAGASW-26FEB16-2.932,Will average **gas prices** be above $2.932?,no,1770922800,82,0.91,0.505,-0.405,0.54,0.56,0.29000000000000004,0.2
+KXAAAGASW,Economics,KXAAAGASW-26NOV16-3.8200,Will average **gas prices** be above $3.8200?,no,1794326400,133,0.755,0.455,-0.3,0.54,0.56,0.155,0.015
+KXAAAGASW,Economics,KXAAAGASW-26OCT26-4.3000,Will average **gas prices** be above $4.3000?,no,1792684800,84,0.025,0.395,0.37,0.47,0.49,0.505,0.015
+KXAAAGASW,Economics,KXAAAGASW-26MAY11-4.540,Will average **gas prices** be above $4.540?,no,1778068800,112,0.775,0.315,-0.46,0.52,0.53,0.665,0.015
+KXAAAGASW,Economics,KXAAAGASW-26MAY11-4.530,Will average **gas prices** be above $4.530?,no,1778274000,55,0.815,0.335,-0.48,0.27,0.31,0.07,
+KXAAAGASW,Economics,KXAAAGASW-26APR13-4.100,Will average **gas prices** be above $4.100?,yes,1775876400,49,0.98,0.725,-0.255,0.7,0.71,0.96,
+KXAAAGASW,Economics,KXAAAGASW-26NOV23-3.6300,Will average **gas prices** be above $3.6300?,yes,1795179600,64,0.7,0.39,-0.31,0.37,0.4,0.8300000000000001,
+KXAAAGASW,Economics,KXAAAGASW-26NOV02-4.1800,Will average **gas prices** be above $4.1800?,no,1793214000,106,0.81,0.535,-0.275,0.54,0.55,0.19,0.01
+KXAAAGASW,Economics,KXAAAGASW-26NOV16-3.8100,Will average **gas prices** be above $3.8100?,yes,1794639600,46,0.345,0.78,0.435,0.68,0.73,0.935,
+KXAAAGASW,Economics,KXAAAGASW-26NOV30-3.5000,Will average **gas prices** be above $3.5000?,yes,1795564800,125,0.845,0.575,-0.27,0.64,0.65,0.345,0.965
+KXAAAGASW,Economics,KXAAAGASW-26JUL13-3.900,Will average **gas prices** be above $3.900?,no,1783526400,108,0.02,0.345,0.325,0.23,0.32,0.645,0.05
+KXAAAGASW,Economics,KXAAAGASW-26NOV09-4.0100,Will average **gas prices** be above $4.0100?,no,1793980800,61,0.625,0.31,-0.315,0.27,0.29,0.32,
+KXAAAGASW,Economics,KXAAAGASW-26APR13-4.120,Will average **gas prices** be above $4.120?,yes,1775833200,61,0.955,0.635,-0.32,0.73,0.74,0.4,
+KXAAAGASW,Economics,KXAAAGASW-26APR20-4.060,Will average **gas prices** be above $4.060?,no,1776337200,89,0.745,0.475,-0.27,0.46,0.5,0.33499999999999996,0.015
+KXAAAGASW,Economics,KXAAAGASW-26MAR02-2.988,Will average **gas prices** be above $2.988?,yes,1771966800,128,0.315,0.59,0.275,0.54,0.55,0.6699999999999999,0.125
+KXAAAGASW,Economics,KXAAAGASW-25DEC29-2.855,Will average **gas prices** be above $2.855?,no,1766610000,104,0.395,0.145,-0.25,0.13,0.19,0.06999999999999999,0.03
+KXAAAGASW,Economics,KXAAAGASW-26APR13-4.160,Will average **gas prices** be above $4.160?,no,1775610000,123,0.89,0.48,-0.41,0.37,0.41,0.475,0.01
+KXAAAGASW,Economics,KXAAAGASW-26APR06-4.140,Will average **gas prices** be above $4.140?,no,1775167200,78,0.445,0.765,0.32,0.66,0.71,0.42,0.01
+KXAAAGASW,Economics,KXAAAGASW-26OCT05-4.3800,Will average **gas prices** be above $4.3800?,no,1790686800,135,0.815,0.55,-0.265,0.4,0.42,0.28500000000000003,0.325
+KXAAAGASW,Economics,KXAAAGASW-26MAR30-4.020,Will average **gas prices** be above $4.020?,no,1774393200,125,0.73,0.44,-0.29,0.55,0.58,0.095,0.06
+KXAAAGASW,Economics,KXAAAGASW-26APR20-4.050,Will average **gas prices** be above $4.050?,no,1776434400,62,0.6,0.345,-0.255,0.15,0.17,0.14,
+KXAAAGASW,Economics,KXAAAGASW-26MAR30-4.000,Will average **gas prices** be above $4.000?,no,1774443600,111,0.9,0.465,-0.435,0.46,0.5,0.28500000000000003,0.11499999999999999
+KXAAAGASW,Economics,KXAAAGASW-26APR06-4.100,Will average **gas prices** be above $4.100?,yes,1774965600,134,0.495,0.745,0.25,0.7,0.75,0.84,0.975
+KXAAAGASW,Economics,KXAAAGASW-26OCT19-4.3000,Will average **gas prices** be above $4.3000?,no,1791896400,135,0.88,0.545,-0.335,0.54,0.55,0.395,0.555
+KXSENMAJ,Elections,KXSENMAJ-27-CSCH,Who will win the U.S. Senate Majority Leader election for the 120th Congress?,yes,1793779200,656,0.605,0.86,0.255,0.82,0.88,0.84,0.855
+KXCPI,Economics,KXCPI-25JUL-T0.2,Will CPI rise more than 0.2% in July 2025?,no,1752609600,664,0.41,0.66,0.25,0.65,0.66,0.605,0.61
+KXCPI,Economics,KXCPI-25NOV-T0.2,Will CPI rise more than 0.2% in November 2025?,no,1763751600,642,0.625,0.155,-0.47,0.15,0.19,0.11499999999999999,0.14
+KXCPI,Economics,KXCPI-25JUN-T0.2,Will CPI rise more than 0.2% in June 2025?,yes,1751047200,426,0.49,0.2,-0.29,0.47,0.5,0.405,0.47
+KXCPI,Economics,KXCPI-26OCT-T0.2,Will CPI rise more than 0.2% in October 2026?,yes,1791986400,647,0.575,0.235,-0.34,0.33,0.36,0.5,0.565
+KXCPI,Economics,KXCPI-25JUN-T0.1,Will CPI rise more than 0.1% in June 2025?,yes,1751047200,426,0.815,0.555,-0.26,0.81,0.83,0.8200000000000001,0.805
+KXCPI,Economics,KXCPI-25NOV-T0.3,Will CPI rise more than 0.3% in November 2025?,no,1763758800,640,0.31,0.03,-0.28,0.01,0.05,0.035,0.035
+KXCPI,Economics,KXCPI-26APR-T0.5,Will CPI rise more than 0.5% in April 2026?,yes,1776189600,666,0.705,0.43,-0.275,0.41,0.42,0.395,0.365
+KXCPI,Economics,KXCPI-26APR-T0.6,Will CPI rise more than 0.6% in April 2026?,no,1776193200,665,0.475,0.2,-0.275,0.14,0.2,0.20500000000000002,0.16
+KXCPI,Economics,KXCPI-25DEC-T0.2,Will CPI rise more than 0.2% in December 2025?,yes,1766498400,503,0.735,0.435,-0.3,0.43,0.44,0.5,0.515
+KXCPI,Economics,KXCPI-26JUN-T-0.1,Will CPI rise more than -0.1% in June 2026?,no,1781578800,681,0.685,0.425,-0.26,0.38,0.48,0.355,0.275
+KXCPI,Economics,KXCPI-26FEB-T0.2,Will CPI rise more than 0.2% in February 2026?,yes,1773129600,28,0.565,0.18,-0.385,0.4,0.43,0.61,
+KXCPI,Economics,KXCPI-26MAR-T0.6,Will CPI rise more than 0.6% in March 2026?,yes,1773313200,697,0.25,0.635,0.385,0.62,0.65,0.645,0.81
+KXCPI,Economics,KXCPI-26MAR-T0.9,Will CPI rise more than 0.9% in March 2026?,no,1773892800,536,0.295,0.55,0.255,0.6,0.63,0.385,0.435
+KXSTATELEG,Elections,KXSTATELEG-TXSENA26-D,Who will win the Texas Senate?,no,1793768400,64,0.045,0.325,0.28,0.14,0.19,0.015,
+KXSTATELEG,Elections,KXSTATELEG-NCSEN26-D,Who will win the North Carolina State Senate?,no,1793772000,446,0.275,0.585,0.31,0.1,0.2,0.035,0.02
+KXSTATELEG,Elections,KXSTATELEG-TXSENA26-R,Who will win the Texas Senate?,yes,1793768400,64,0.965,0.7,-0.265,0.84,0.87,0.985,
+KXSTATELEG,Elections,KXSTATELEG-NCHOUSE26-R,Who will win the North Carolina State House?,no,1793757600,67,0.435,0.075,-0.36,0.02,0.12,0.005,
+KXSTATELEG,Elections,KXSTATELEG-NCSEN26-R,Who will win the North Carolina State Senate?,yes,1793851200,424,0.015,0.93,0.915,0.91,0.95,0.895,0.965
+KXSTATELEG,Elections,KXSTATELEG-TXHOUS26-R,Who will win the Texas House of Representatives?,no,1793772000,63,0.72,0.095,-0.625,0.02,0.05,0.015,
+KXSTATELEG,Elections,KXSTATELEG-NHSEN26-D,Who will win the New Hampshire State Senate?,yes,1793833200,47,0.425,0.905,0.48,0.87,0.94,0.95,
+KXSTATELEG,Elections,KXSTATELEG-TXHOUS26-D,Who will win the Texas House of Representatives?,yes,1793772000,63,0.235,0.905,0.67,0.96,0.97,0.985,
+KXSTATELEG,Elections,KXSTATELEG-AKHOUSE26-R,Who will win the Alaska State House?,no,1793944800,667,0.63,0.37,-0.26,0.36,0.39,0.315,0.105
+KXSTATELEG,Elections,KXSTATELEG-GAHOUSE26-D,Who will win the Georgia State House?,yes,1793768400,119,0.285,0.96,0.675,0.94,0.98,0.97,0.985
+KXNEWZEALANDPARLI,Elections,KXNEWZEALANDPARLI-26DEC31-NAT,Will National win the next New Zealand general election?,no,1794042000,473,0.67,0.936,0.267,0.97,0.981,0.8995,0.9105000000000001
+KXNEWZEALANDPARLI,Elections,KXNEWZEALANDPARLI-26DEC31-LAB,Will Labour win the next New Zealand general election?,yes,1794042000,473,0.32,0.052,-0.268,0.019,0.03,0.0775,0.08549999999999999
+KXDIESELW,Economics,KXDIESELW-26NOV30-T5.60,"Will Diesel Price on November 30, 2026 be above $5.60?",yes,1795593600,117,0.655,0.405,-0.25,0.84,0.86,0.43,0.805
+KXDIESELW,Economics,KXDIESELW-26NOV09-T6.18,"Will Diesel Price on November 9, 2026 be above $6.18?",no,1793725200,132,0.475,0.745,0.27,0.74,0.75,0.295,0.195
+KXDIESELW,Economics,KXDIESELW-26NOV09-T6.20,"Will Diesel Price on November 9, 2026 be above $6.20?",no,1793707200,137,0.36,0.67,0.31,0.6,0.63,0.5700000000000001,0.07500000000000001
+KXDIESELW,Economics,KXDIESELW-26NOV30-T5.64,"Will Diesel Price on November 30, 2026 be above $5.64?",no,1795536000,133,0.475,0.185,-0.29,0.18,0.21,0.08,0.1
+KXDIESELW,Economics,KXDIESELW-26NOV09-T6.16,"Will Diesel Price on November 9, 2026 be above $6.16?",yes,1793746800,126,0.585,0.905,0.32,0.88,0.89,0.425,0.545
+KXDIESELW,Economics,KXDIESELW-26NOV23-T5.84,"Will Diesel Price on November 23, 2026 be above $5.84?",no,1795014000,110,0.475,0.17,-0.305,0.16,0.2,0.07500000000000001,0.01
+KXDIESELW,Economics,KXDIESELW-26NOV23-T5.82,"Will Diesel Price on November 23, 2026 be above $5.82?",no,1795014000,110,0.655,0.345,-0.31,0.39,0.4,0.315,0.22
+KXDIESELW,Economics,KXDIESELW-26NOV09-T6.14,"Will Diesel Price on November 9, 2026 be above $6.14?",yes,1793815200,107,0.915,0.605,-0.31,0.6,0.61,0.845,0.985
+KXDIESELW,Economics,KXDIESELW-26NOV30-T5.62,"Will Diesel Price on November 30, 2026 be above $5.62?",yes,1795525200,136,0.75,0.46,-0.29,0.44,0.45,0.11,0.135
+KXDIESELW,Economics,KXDIESELW-26NOV23-T5.80,"Will Diesel Price on November 23, 2026 be above $5.80?",yes,1795014000,110,0.925,0.57,-0.355,0.63,0.64,0.645,0.985
+KXDIESELW,Economics,KXDIESELW-26NOV09-T6.22,"Will Diesel Price on November 9, 2026 be above $6.22?",no,1793707200,137,0.25,0.56,0.31,0.48,0.51,0.375,0.065
+KXDIESELW,Economics,KXDIESELW-26NOV16-T6.02,"Will Diesel Price on November 16, 2026 be above $6.02?",no,1794337200,130,0.575,0.27,-0.305,0.27,0.29,0.405,0.045
+KXDIESELW,Economics,KXDIESELW-26NOV30-T5.58,"Will Diesel Price on November 30, 2026 be above $5.58?",yes,1795608000,113,0.875,0.505,-0.37,0.39,0.41,0.695,0.995
+KXDIESELW,Economics,KXDIESELW-26NOV09-T6.24,"Will Diesel Price on November 9, 2026 be above $6.24?",no,1793707200,137,0.215,0.48,0.265,0.34,0.36,0.18,0.01
+KXDIESELW,Economics,KXDIESELW-26NOV16-T5.98,"Will Diesel Price on November 16, 2026 be above $5.98?",yes,1794488400,88,0.855,0.555,-0.3,0.65,0.66,0.855,0.985
+KXDIESELW,Economics,KXDIESELW-26NOV16-T6.00,"Will Diesel Price on November 16, 2026 be above $6.00?",no,1794481200,90,0.745,0.355,-0.39,0.3,0.33,0.21000000000000002,0.45499999999999996
+KXDIESELW,Economics,KXDIESELW-26SEP21-T6.54,"Will Diesel Price on September 21, 2026 be above $6.54?",no,1789570800,111,0.13,0.625,0.495,0.6,0.65,0.5700000000000001,0.48
+KXDIESELW,Economics,KXDIESELW-26NOV02-T6.32,"Will Diesel Price on November 2, 2026 be above $6.32?",no,1793113200,134,0.935,0.55,-0.385,0.71,0.72,0.485,0.115
+KXDIESELW,Economics,KXDIESELW-26NOV09-T6.12,"Will Diesel Price on November 9, 2026 be above $6.12?",yes,1793854800,96,0.97,0.715,-0.255,0.72,0.73,0.965,0.995
+KXDIESELW,Economics,KXDIESELW-26NOV09-T6.26,"Will Diesel Price on November 9, 2026 be above $6.26?",no,1793793600,113,0.46,0.135,-0.325,0.12,0.13,0.035,0.01
+KXDIESELW,Economics,KXDIESELW-26SEP21-T6.52,"Will Diesel Price on September 21, 2026 be above $6.52?",no,1789570800,111,0.2,0.665,0.465,0.67,0.7,0.665,0.73
+KXDIESELW,Economics,KXDIESELW-26OCT05-T6.36,"Will Diesel Price on October 5, 2026 be above $6.36?",no,1790679600,139,0.94,0.485,-0.455,0.47,0.5,0.38,0.185
+KXDIESELW,Economics,KXDIESELW-26SEP28-T6.50,"Will Diesel Price on September 28, 2026 be above $6.50?",no,1790172000,112,0.57,0.27,-0.3,0.24,0.28,0.28500000000000003,0.05
+KXDIESELW,Economics,KXDIESELW-26SEP28-T6.48,"Will Diesel Price on September 28, 2026 be above $6.48?",no,1790172000,112,0.6,0.35,-0.25,0.33,0.37,0.41000000000000003,0.07
+KXDIESELW,Economics,KXDIESELW-26OCT19-T6.34,"Will Diesel Price on October 19, 2026 be above $6.34?",no,1791907200,134,0.2,0.46,0.26,0.54,0.56,0.755,0.315
+KXDIESELW,Economics,KXDIESELW-26OCT19-T6.32,"Will Diesel Price on October 19, 2026 be above $6.32?",no,1791910800,133,0.31,0.65,0.34,0.65,0.73,0.8400000000000001,0.485
+KXDIESELW,Economics,KXDIESELW-26SEP21-T6.50,"Will Diesel Price on September 21, 2026 be above $6.50?",yes,1789570800,111,0.28,0.795,0.515,0.75,0.79,0.835,0.845
+KXDIESELW,Economics,KXDIESELW-26NOV16-T6.04,"Will Diesel Price on November 16, 2026 be above $6.04?",no,1794402000,112,0.375,0.12,-0.255,0.1,0.13,0.025,0.01
+KXDIESELW,Economics,KXDIESELW-26OCT12-T6.26,"Will Diesel Price on October 12, 2026 be above $6.26?",yes,1791327600,127,0.385,0.11,-0.275,0.1,0.12,0.16999999999999998,0.59
+KXDIESELW,Economics,KXDIESELW-26OCT05-T6.34,"Will Diesel Price on October 5, 2026 be above $6.34?",no,1790679600,139,0.955,0.565,-0.39,0.56,0.57,0.5800000000000001,0.29000000000000004
+KXDIESELW,Economics,KXDIESELW-26NOV02-T6.30,"Will Diesel Price on November 2, 2026 be above $6.30?",no,1793120400,132,0.97,0.69,-0.28,0.65,0.67,0.69,0.33999999999999997
+KXDIESELW,Economics,KXDIESELW-26SEP21-T6.44,"Will Diesel Price on September 21, 2026 be above $6.44?",yes,1789495200,132,0.315,0.6,0.285,0.62,0.67,0.935,0.965
+KXDIESELW,Economics,KXDIESELW-26SEP28-T6.46,"Will Diesel Price on September 28, 2026 be above $6.46?",no,1790182800,109,0.665,0.35,-0.315,0.37,0.41,0.32,0.345
+KXDIESELW,Economics,KXDIESELW-26OCT12-T6.22,"Will Diesel Price on October 12, 2026 be above $6.22?",yes,1791320400,129,0.615,0.325,-0.29,0.4,0.44,0.6799999999999999,0.915
+KXDIESELW,Economics,KXDIESELW-26SEP28-T6.40,"Will Diesel Price on September 28, 2026 be above $6.40?",yes,1790078400,138,0.87,0.6,-0.27,0.59,0.61,0.745,0.8200000000000001
+KXDIESELW,Economics,KXDIESELW-26SEP28-T6.44,"Will Diesel Price on September 28, 2026 be above $6.44?",yes,1790182800,109,0.715,0.435,-0.28,0.48,0.51,0.71,0.6
+KXDIESELW,Economics,KXDIESELW-26NOV09-T6.28,"Will Diesel Price on November 9, 2026 be above $6.28?",no,1793793600,113,0.41,0.115,-0.295,0.11,0.12,0.015,0.01
+KXDIESELW,Economics,KXDIESELW-26SEP14-T6.04,"Will Diesel Price on September 14, 2026 be above $6.04?",yes,1788886800,133,0.025,0.285,0.26,0.28,0.29,0.595,0.965
+KXDIESELW,Economics,KXDIESELW-26NOV23-T5.86,"Will Diesel Price on November 23, 2026 be above $5.86?",no,1795017600,109,0.385,0.095,-0.29,0.08,0.09,0.015,0.01
+KXDIESELW,Economics,KXDIESELW-26NOV02-T6.40,"Will Diesel Price on November 2, 2026 be above $6.40?",no,1793102400,137,0.58,0.3,-0.28,0.14,0.18,0.025,0.025
+KXDIESELW,Economics,KXDIESELW-26SEP14-T5.96,"Will Diesel Price on September 14, 2026 be above $5.96?",yes,1788865200,139,0.43,0.69,0.26,0.68,0.7,0.7050000000000001,0.99
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26SEP28-2.8,Anthropic market share this week?,no,1790182800,107,0.085,0.43,0.345,0.44,0.48,0.395,0.15500000000000003
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26SEP28-2.7,Anthropic market share this week?,no,1790164800,112,0.2,0.535,0.335,0.65,0.67,0.71,0.8049999999999999
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26SEP21-2.85,Anthropic market share this week?,no,1789671600,81,0.335,0.62,0.285,0.67,0.71,0.625,0.01
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26OCT19-4.5,Anthropic market share this week?,yes,1791993600,118,0.65,0.315,-0.335,0.18,0.24,0.2,0.5700000000000001
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26SEP21-2.75,Anthropic market share this week?,no,1789552800,114,0.255,0.545,0.29,0.54,0.61,0.705,0.895
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26SEP21-2.65,Anthropic market share this week?,yes,1789552800,114,0.34,0.655,0.315,0.64,0.67,0.74,0.955
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26SEP28-2.9,Anthropic market share this week?,no,1790179200,108,0.04,0.32,0.28,0.33,0.37,0.155,0.025
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26NOV23-6.8,Anthropic market share this week?,no,1794934800,132,0.295,0.04,-0.255,0.05,0.07,0.015,0.015
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26OCT12-2.9,Anthropic market share this week?,yes,1791324000,136,0.085,0.55,0.465,0.59,0.66,0.96,0.995
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26OCT26-5.4,Anthropic market share this week?,yes,1792620000,102,0.105,0.38,0.275,0.42,0.46,0.565,0.09
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26NOV23-6.0,Anthropic market share this week?,no,1794931200,133,0.725,0.275,-0.45,0.27,0.3,0.22,0.16
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26NOV23-5.6,Anthropic market share this week?,no,1794931200,133,0.885,0.635,-0.25,0.62,0.66,0.55,0.22999999999999998
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26OCT05-2.5,Anthropic market share this week?,no,1790805600,112,0.48,0.73,0.25,0.71,0.73,0.615,0.025
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26SEP21-3.05,Anthropic market share this week?,no,1789664400,83,0.07,0.33,0.26,0.31,0.35,0.045,0.015
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26NOV23-5.9,Anthropic market share this week?,no,1794931200,133,0.775,0.365,-0.41,0.36,0.39,0.29500000000000004,0.23500000000000001
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26NOV23-5.8,Anthropic market share this week?,no,1794931200,133,0.815,0.455,-0.36,0.45,0.48,0.43,0.29500000000000004
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26NOV16-6.0,Anthropic market share this week?,yes,1794340800,129,0.305,0.555,0.25,0.55,0.56,0.755,0.925
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26NOV23-6.4,Anthropic market share this week?,no,1794931200,133,0.515,0.095,-0.42,0.09,0.1,0.034999999999999996,0.02
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26OCT12-2.8,Anthropic market share this week?,yes,1791309600,140,0.125,0.53,0.405,0.31,0.35,0.73,0.995
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26NOV23-6.3,Anthropic market share this week?,no,1794931200,133,0.565,0.135,-0.43,0.11,0.14,0.08,0.015
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26OCT05-2.7,Anthropic market share this week?,no,1790874000,93,0.32,0.05,-0.27,0.03,0.05,0.045,0.005
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26OCT12-2.6,Anthropic market share this week?,yes,1791309600,140,0.225,0.92,0.695,0.64,0.68,0.94,0.995
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26OCT12-2.5,Anthropic market share this week?,yes,1791309600,140,0.315,0.94,0.625,0.73,0.74,0.975,0.995
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26OCT12-3.3,Anthropic market share this week?,yes,1791493200,89,0.59,0.895,0.305,0.93,0.95,0.94,0.995
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26SEP28-2.6,Anthropic market share this week?,yes,1790136000,120,0.35,0.63,0.28,0.66,0.69,0.88,0.965
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26SEP28-2.5,Anthropic market share this week?,yes,1790107200,128,0.265,0.525,0.26,0.51,0.52,0.895,0.975
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26NOV23-6.1,Anthropic market share this week?,no,1794931200,133,0.675,0.2,-0.475,0.19,0.23,0.195,0.065
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26OCT26-5.0,Anthropic market share this week?,yes,1792558800,119,0.48,0.16,-0.32,0.13,0.23,0.925,0.8999999999999999
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26OCT26-4.9,Anthropic market share this week?,yes,1792598400,108,0.505,0.775,0.27,0.77,0.78,0.975,0.96
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26OCT26-4.8,Anthropic market share this week?,yes,1792551600,121,0.66,0.36,-0.3,0.15,0.21,0.965,0.99
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26NOV16-6.3,Anthropic market share this week?,no,1794416400,108,0.21,0.485,0.275,0.48,0.49,0.725,0.32
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26OCT12-2.7,Anthropic market share this week?,yes,1791309600,140,0.165,0.675,0.51,0.75,0.79,0.91,0.995
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26OCT12-2.3,Anthropic market share this week?,yes,1791309600,140,0.555,0.965,0.41,0.96,0.97,0.985,0.995
+KXANTHSHARE,Science and Technology,KXANTHSHARE-26OCT12-2.4,Anthropic market share this week?,yes,1791316800,138,0.43,0.8,0.37,0.9,0.96,0.985,0.995
+KXDIESELMON,Economics,KXDIESELMON-26NOV30-T5.60,"Will Diesel Price on November 30, 2026 be above $5.60?",yes,1795464000,153,0.905,0.65,-0.255,0.64,0.67,0.6799999999999999,0.425
+KXDIESELMON,Economics,KXDIESELMON-26OCT31-T6.40,"Will Diesel Price on October 31, 2026 be above $6.40?",no,1790949600,688,0.68,0.42,-0.26,0.24,0.27,0.36,0.41000000000000003
+KXDIESELMON,Economics,KXDIESELMON-26NOV30-T5.70,"Will Diesel Price on November 30, 2026 be above $5.70?",no,1795021200,276,0.755,0.425,-0.33,0.53,0.54,0.415,0.355
+KXDIESELMON,Economics,KXDIESELMON-26OCT31-T6.30,"Will Diesel Price on October 31, 2026 be above $6.30?",yes,1790953200,687,0.685,0.34,-0.345,0.35,0.38,0.505,0.365
+KXDIESELMON,Economics,KXDIESELMON-26NOV30-T6.00,"Will Diesel Price on November 30, 2026 be above $6.00?",no,1793638800,660,0.885,0.63,-0.255,0.57,0.61,0.735,0.525
+KXDIESELMON,Economics,KXDIESELMON-26NOV30-T5.90,"Will Diesel Price on November 30, 2026 be above $5.90?",no,1793628000,663,0.935,0.68,-0.255,0.75,0.76,0.785,0.665
+KXDIESELMON,Economics,KXDIESELMON-26NOV30-T5.80,"Will Diesel Price on November 30, 2026 be above $5.80?",no,1793851200,601,0.925,0.655,-0.27,0.58,0.62,0.805,0.755
+KXDIESELMON,Economics,KXDIESELMON-26OCT31-T6.50,"Will Diesel Price on October 31, 2026 be above $6.50?",no,1790953200,687,0.55,0.18,-0.37,0.19,0.22,0.31,0.18
+KXDIESELMON,Economics,KXDIESELMON-26OCT31-T6.80,"Will Diesel Price on October 31, 2026 be above $6.80?",no,1790953200,687,0.37,0.1,-0.27,0.06,0.08,0.14500000000000002,0.11
+KXDIESELMON,Economics,KXDIESELMON-26OCT31-T6.60,"Will Diesel Price on October 31, 2026 be above $6.60?",no,1790938800,691,0.475,0.21,-0.265,0.18,0.25,0.165,0.24
+KXDIESELMON,Economics,KXDIESELMON-26SEP30-T6.40,"Will Diesel Price on September 30, 2026 be above $6.40?",yes,1788282000,685,0.055,0.36,0.305,0.34,0.44,0.21500000000000002,0.06
+KXDIESELMON,Economics,KXDIESELMON-26OCT31-T6.20,"Will Diesel Price on October 31, 2026 be above $6.20?",yes,1790953200,687,0.765,0.435,-0.33,0.45,0.48,0.615,0.45499999999999996
+KXDIESELMON,Economics,KXDIESELMON-26SEP30-T6.60,"Will Diesel Price on September 30, 2026 be above $6.60?",no,1788278400,686,0.03,0.28,0.25,0.24,0.32,0.145,0.04
+KXDIESELMON,Economics,KXDIESELMON-26NOV30-T6.10,"Will Diesel Price on November 30, 2026 be above $6.10?",no,1793617200,666,0.81,0.52,-0.29,0.47,0.51,0.6699999999999999,0.365
+KXDIESELMON,Economics,KXDIESELMON-26OCT31-T6.10,"Will Diesel Price on October 31, 2026 be above $6.10?",yes,1790956800,686,0.845,0.585,-0.26,0.57,0.61,0.6950000000000001,0.71
+KXDIESELMON,Economics,KXDIESELMON-26OCT31-T6.70,"Will Diesel Price on October 31, 2026 be above $6.70?",no,1790953200,687,0.455,0.105,-0.35,0.1,0.12,0.23500000000000001,0.115
+KXDIESELMON,Economics,KXDIESELMON-26NOV30-T6.30,"Will Diesel Price on November 30, 2026 be above $6.30?",no,1793617200,666,0.59,0.3,-0.29,0.25,0.29,0.4,0.08499999999999999
+KXDIESELMON,Economics,KXDIESELMON-26NOV30-T6.20,"Will Diesel Price on November 30, 2026 be above $6.20?",no,1793620800,665,0.64,0.37,-0.27,0.35,0.39,0.5700000000000001,0.20500000000000002
+KXDIESELMON,Economics,KXDIESELMON-26SEP30-T6.50,"Will Diesel Price on September 30, 2026 be above $6.50?",no,1788285600,684,0.045,0.32,0.275,0.22,0.32,0.13,0.05
+KXDIESELMON,Economics,KXDIESELMON-26SEP30-T6.20,"Will Diesel Price on September 30, 2026 be above $6.20?",yes,1788274800,687,0.08,0.415,0.335,0.43,0.52,0.28,0.36
+KXDIESELMON,Economics,KXDIESELMON-26SEP30-T6.70,"Will Diesel Price on September 30, 2026 be above $6.70?",no,1789221600,424,0.04,0.31,0.27,0.28,0.34,0.20500000000000002,0.16
+KXDIESELMON,Economics,KXDIESELMON-26SEP30-T6.90,"Will Diesel Price on September 30, 2026 be above $6.90?",no,1789282800,407,0.14,0.435,0.295,0.51,0.57,0.22,0.39
+KXDIESELMON,Economics,KXDIESELMON-26OCT31-T6.00,"Will Diesel Price on October 31, 2026 be above $6.00?",yes,1790956800,686,0.95,0.7,-0.25,0.69,0.71,0.775,0.72
+KXDIESELMON,Economics,KXDIESELMON-26SEP30-T6.45,"Will Diesel Price on September 30, 2026 be above $6.45?",no,1790352000,110,0.48,0.175,-0.305,0.14,0.18,0.33999999999999997,0.07
+KXDIESELMON,Economics,KXDIESELMON-26SEP30-T7.00,"Will Diesel Price on September 30, 2026 be above $7.00?",no,1789282800,407,0.135,0.425,0.29,0.49,0.58,0.195,0.385
+KXDIESELMON,Economics,KXDIESELMON-26SEP30-T6.80,"Will Diesel Price on September 30, 2026 be above $6.80?",no,1789221600,424,0.045,0.295,0.25,0.26,0.35,0.2,0.08
+KXDIESELMON,Economics,KXDIESELMON-26SEP30-T7.20,"Will Diesel Price on September 30, 2026 be above $7.20?",no,1789286400,406,0.13,0.405,0.275,0.36,0.45,0.195,0.245
+KXDIESELMON,Economics,KXDIESELMON-26OCT31-T5.90,"Will Diesel Price on October 31, 2026 be above $5.90?",yes,1791424800,556,0.68,0.94,0.26,0.92,0.95,0.745,0.815
+KXDIESELMON,Economics,KXDIESELMON-26NOV30-T6.40,"Will Diesel Price on November 30, 2026 be above $6.40?",no,1793617200,666,0.475,0.21,-0.265,0.17,0.21,0.29000000000000004,0.035
+KXDIESELMON,Economics,KXDIESELMON-26SEP30-T6.00,"Will Diesel Price on September 30, 2026 be above $6.00?",yes,1788264000,690,0.1,0.385,0.285,0.4,0.5,0.43,0.385
+KXDIESELMON,Economics,KXDIESELMON-26NOV30-T6.50,"Will Diesel Price on November 30, 2026 be above $6.50?",no,1793620800,665,0.41,0.13,-0.28,0.11,0.15,0.21000000000000002,0.035
+KXDIESELMON,Economics,KXDIESELMON-26SEP30-T5.90,"Will Diesel Price on September 30, 2026 be above $5.90?",yes,1788264000,690,0.14,0.465,0.325,0.47,0.57,0.48,0.63
+KXTOKENUSE,Science and Technology,KXTOKENUSE-26NOV23-T214,"Will OpenRouter token usage for Nov 16–22, 2026 be above 214T tokens?",no,1795240800,47,0.995,0.06,-0.935,0.02,0.03,0.28,
+KXTOKENUSE,Science and Technology,KXTOKENUSE-26NOV23-T217,"Will OpenRouter token usage for Nov 16–22, 2026 be above 217T tokens?",no,1795226400,51,0.98,0.68,-0.3,0.02,0.07,0.18,
+KXTOKENUSE,Science and Technology,KXTOKENUSE-26NOV23-T230,"Will OpenRouter token usage for Nov 16–22, 2026 be above 230T tokens?",no,1795276800,37,0.975,0.105,-0.87,0.08,0.12,0.015,
+KXTOKENUSE,Science and Technology,KXTOKENUSE-26NOV23-T227,"Will OpenRouter token usage for Nov 16–22, 2026 be above 227T tokens?",no,1795255200,43,0.985,0.055,-0.93,0.03,0.05,0.02,
+KXTOKENUSE,Science and Technology,KXTOKENUSE-26NOV23-T220,"Will OpenRouter token usage for Nov 16–22, 2026 be above 220T tokens?",no,1795276800,37,0.98,0.12,-0.86,0.19,0.21,0.034999999999999996,
+KXTOKENUSE,Science and Technology,KXTOKENUSE-26NOV23-T238,"Will OpenRouter token usage for Nov 16–22, 2026 be above 238T tokens?",no,1795233600,49,0.995,0.07,-0.925,0.01,0.07,0.025,
+KXTOKENUSE,Science and Technology,KXTOKENUSE-26NOV23-T224,"Will OpenRouter token usage for Nov 16–22, 2026 be above 224T tokens?",no,1795237200,48,0.99,0.04,-0.95,0.02,0.05,0.02,
+KXTOKENUSE,Science and Technology,KXTOKENUSE-26OCT12-T170,"Will OpenRouter token usage for Oct 5–11, 2026 be above 170 T tokens?",yes,1791327600,125,0.855,0.165,-0.69,0.12,0.2,0.14,0.28
+KXTOKENUSE,Science and Technology,KXTOKENUSE-26OCT19-T168,"Will OpenRouter token usage for Oct 12–18, 2026 be above 168T tokens?",no,1792202400,50,0.865,0.5,-0.365,0.46,0.54,0.065,
+KXTOKENUSE,Science and Technology,KXTOKENUSE-26OCT12-T168,"Will OpenRouter token usage for Oct 5–11, 2026 be above 168 T tokens?",yes,1791320400,127,0.875,0.435,-0.44,0.12,0.21,0.33999999999999997,0.33999999999999997
+KXTOKENUSE,Science and Technology,KXTOKENUSE-26AUG31-T122,Will the total number of tokens included in OpenRouter's AI Model Rankings for August 24 t,no,1787868000,78,0.68,0.285,-0.395,0.22,0.28,0.11499999999999999,0.01
+KXTOKENUSE,Science and Technology,KXTOKENUSE-26AUG31-T124,Will the total number of tokens included in OpenRouter's AI Model Rankings for August 24 t,no,1787868000,78,0.675,0.14,-0.535,0.08,0.16,0.1,0.005
+KXTOKENUSE,Science and Technology,KXTOKENUSE-26NOV09-T207,"Will OpenRouter token usage for Nov 2–8, 2026 be above 207T tokens?",yes,1794056400,40,0.675,0.925,0.25,0.93,0.97,0.9550000000000001,
+KXTOKENUSE,Science and Technology,KXTOKENUSE-26NOV23-T310,"Will OpenRouter token usage for Nov 16–22, 2026 be above 310T tokens?",no,1795273200,38,0.9,0.09,-0.81,0.04,0.13,0.015,
+KXTOKENUSE,Science and Technology,KXTOKENUSE-26NOV09-T223,"Will OpenRouter token usage for Nov 2–8, 2026 be above 223T tokens?",no,1793865600,93,0.39,0.13,-0.26,0.08,0.17,0.06,0.01
+KXTOKENUSE,Science and Technology,KXTOKENUSE-26SEP21-T132,"Will OpenRouter total token usage for Sep 14–20, 2026 be above 132T tokens?",no,1789552800,114,0.415,0.09,-0.325,0.06,0.08,0.07500000000000001,0.07
+KXAAAGASMINM,Economics,KXAAAGASMINM-26NOV30-3.50,"Will average gas prices go below $3.50 by Nov 30, 2026?",no,1795615200,111,0.31,0.58,0.27,0.58,0.6,0.655,0.025
+KXAAAGASMINM,Economics,KXAAAGASMINM-26NOV30-3.55,"Will average gas prices go below $3.55 by Nov 30, 2026?",yes,1794884400,252,0.19,0.45,0.26,0.41,0.49,0.45499999999999996,0.815
+KXAAAGASMINM,Economics,KXAAAGASMINM-26OCT31-4.15,"Will average gas prices go below $4.15 by Oct 31, 2026?",no,1791608400,503,0.43,0.15,-0.28,0.12,0.18,0.185,0.175
+KXAAAGASMINM,Economics,KXAAAGASMINM-26NOV30-3.60,"Will average gas prices go below $3.60 by Nov 30, 2026?",yes,1794402000,337,0.24,0.57,0.33,0.54,0.61,0.375,0.41500000000000004
+KXAAAGASMINM,Economics,KXAAAGASMINM-26OCT31-4.20,"Will average gas prices go below $4.20 by Oct 31, 2026?",yes,1791676800,484,0.5,0.175,-0.325,0.15,0.22,0.32499999999999996,0.315
+KXAAAGASMINM,Economics,KXAAAGASMINM-26OCT31-4.25,"Will average gas prices go below $4.25 by Oct 31, 2026?",yes,1790866800,651,0.75,0.345,-0.405,0.33,0.35,0.435,0.45999999999999996
+KXAAAGASMINM,Economics,KXAAAGASMINM-26OCT31-4.10,"Will average gas prices go below $4.10 by Oct 31, 2026?",no,1792562400,238,0.075,0.335,0.26,0.31,0.37,0.08,0.025
+KXAAAGASMINM,Economics,KXAAAGASMINM-26NOV30-3.65,"Will average gas prices go below $3.65 by Nov 30, 2026?",yes,1794351600,291,0.245,0.66,0.415,0.62,0.68,0.725,0.59
+KXAAAGASMINM,Economics,KXAAAGASMINM-26SEP30-4.00,"Will average gas prices go below $4.00 by Sep 30, 2026?",no,1789002000,493,0.455,0.07,-0.385,0.06,0.12,0.07,0.08
+KXAAAGASMINM,Economics,KXAAAGASMINM-26NOV30-3.90,"Will average gas prices go below $3.90 by Nov 30, 2026?",yes,1793674800,253,0.185,0.45,0.265,0.44,0.51,0.7,0.765
+KXAAAGASMINM,Economics,KXAAAGASMINM-26NOV30-4.00,"Will average gas prices go below $4.00 by Nov 30, 2026?",yes,1793682000,176,0.435,0.77,0.335,0.7,0.77,0.7150000000000001,0.995
+KXAAAGASMINM,Economics,KXAAAGASMINM-26NOV30-3.80,"Will average gas prices go below $3.80 by Nov 30, 2026?",yes,1793833200,304,0.2,0.475,0.275,0.42,0.49,0.56,0.6399999999999999
+KXAAAGASMINM,Economics,KXAAAGASMINM-26NOV30-4.05,"Will average gas prices go below $4.05 by Nov 30, 2026?",yes,1793682000,110,0.53,0.86,0.33,0.79,0.87,0.8200000000000001,0.995
+KXAAAGASMINM,Economics,KXAAAGASMINM-26OCT31-4.30,"Will average gas prices go below $4.30 by Oct 31, 2026?",yes,1790866800,431,0.8,0.47,-0.33,0.48,0.53,0.695,0.71
+KXAAAGASMINM,Economics,KXAAAGASMINM-26NOV30-3.75,"Will average gas prices go below $3.75 by Nov 30, 2026?",yes,1794351600,208,0.59,0.905,0.315,0.86,0.95,0.905,0.88
+KXAAAGASMINM,Economics,KXAAAGASMINM-26SEP30-3.95,"Will average gas prices go below $3.95 by Sep 30, 2026?",no,1789002000,493,0.4,0.08,-0.32,0.04,0.12,0.035,0.08
+KXAAAGASMINM,Economics,KXAAAGASMINM-26SEP30-3.85,"Will average gas prices go below $3.85 by Sep 30, 2026?",no,1789016400,489,0.295,0.03,-0.265,0.03,0.04,0.025,0.04
+KXAAAGASMINM,Economics,KXAAAGASMINM-26SEP30-3.90,"Will average gas prices go below $3.90 by Sep 30, 2026?",no,1789016400,489,0.305,0.03,-0.275,0.02,0.04,0.025,0.04
+KXHOUSEWINSTATE,Elections,KXHOUSEWINSTATE-NCD-E5,Will Democrats win exactly 5 seats in the 2026 U.S. House of Representatives elections in ,no,1793761200,38,0.355,0.045,-0.31,0.0,0.02,0.005,
+KXHOUSEWINSTATE,Elections,KXHOUSEWINSTATE-NCD-A7,Will Democrats win more than 7 seats in the 2026 U.S. House of Representatives elections i,yes,1793772000,35,0.205,0.93,0.725,0.97,0.99,0.985,
+KXHOUSEWINSTATE,Elections,KXHOUSEWINSTATE-NJD-A10,Will Democrats win more than 10 seats in the 2026 U.S. House of Representatives elections ,yes,1793768400,42,0.345,0.95,0.605,0.96,0.98,0.985,
+KXHOUSEWINSTATE,Elections,KXHOUSEWINSTATE-NJD-E10,Will Democrats win exactly 10 seats in the 2026 U.S. House of Representatives elections in,no,1793768400,42,0.605,0.065,-0.54,0.01,0.03,0.01,
+KXHOUSEWINSTATE,Elections,KXHOUSEWINSTATE-SCD-E2,Will Democrats win exactly 2 seats in the 2026 U.S. House of Representatives elections in ,yes,1793772000,178,0.36,0.845,0.485,0.92,0.93,0.975,0.96
+KXHOUSEWINSTATE,Elections,KXHOUSEWINSTATE-SCD-E1,Will Democrats win exactly 1 seats in the 2026 U.S. House of Representatives elections in ,no,1793772000,178,0.585,0.05,-0.535,0.01,0.04,0.015,
+KXHOUSEWINSTATE,Elections,KXHOUSEWINSTATE-OHD-E8,Will Democrats win exactly 8 seats in the 2026 U.S. House of Representatives elections in ,yes,1793782800,35,0.11,0.965,0.855,0.96,0.97,0.98,
+KXHOUSEWINSTATE,Elections,KXHOUSEWINSTATE-TND-E0,Will Democrats win exactly 0 seats in the 2026 U.S. House of Representatives elections in ,no,1793818800,478,0.795,0.055,-0.74,0.03,0.08,0.025,0.045
+KXHOUSEWINSTATE,Elections,KXHOUSEWINSTATE-AZD-E5,Will Democrats win exactly 5 seats in the 2026 U.S. House of Representatives elections in ,yes,1793818800,119,0.485,0.065,-0.42,0.09,0.15,0.895,0.9199999999999999
+KXHOUSEWINSTATE,Elections,KXHOUSEWINSTATE-NYD-E19,Will Democrats win exactly 19 seats in the 2026 U.S. House of Representatives elections in,no,1793833200,42,0.325,0.065,-0.26,0.03,0.04,0.015,
+KXTOPMODEL,Science and Technology,KXTOPMODEL-26FEB28-GEMI,What will be the top AI model this month?,no,1770415200,521,0.745,0.055,-0.69,0.05,0.1,0.11499999999999999,0.045
+KXTOPMODEL,Science and Technology,KXTOPMODEL-26APR30-CLAUT,What will be the top AI model this month?,yes,1776218400,372,0.69,0.295,-0.395,0.4,0.46,0.47,0.725
+KXTOPMODEL,Science and Technology,KXTOPMODEL-26JUL31-CLAU5,What will be the top AI model this month?,no,1785250800,71,0.895,0.055,-0.84,0.05,0.07,0.14500000000000002,
+KXTOPMODEL,Science and Technology,KXTOPMODEL-26FEB28-CLAU6,What will be the top AI model this month?,yes,1771480800,225,0.065,0.485,0.42,0.47,0.55,0.56,0.5800000000000001
+KXTOPMODEL,Science and Technology,KXTOPMODEL-26FEB28-CLAUT,What will be the top AI model this month?,no,1770843600,402,0.82,0.56,-0.26,0.56,0.59,0.66,0.715
+KXTOPMODEL,Science and Technology,KXTOPMODEL-25NOV-GE25P,What will be the top AI model this month?,no,1762938000,438,0.93,0.605,-0.325,0.6,0.61,0.43000000000000005,0.20500000000000002
+KXTOPMODEL,Science and Technology,KXTOPMODEL-26JUL31-CLAUT,What will be the top AI model this month?,no,1785128400,105,0.815,0.13,-0.685,0.18,0.19,0.015,0.005
+KXTOPMODEL,Science and Technology,KXTOPMODEL-26MAR21-CLAUT,Top AI model this week?,yes,1773874800,63,0.145,0.74,0.595,0.73,0.76,0.81,
+KXTOPMODEL,Science and Technology,KXTOPMODEL-26FEB14-CLAU,What will be the top AI model this week?,no,1770670800,114,0.885,0.175,-0.71,0.13,0.15,0.125,0.15500000000000003
+KXTOPMODEL,Science and Technology,KXTOPMODEL-26MAR21-CLAU,Top AI model this week?,no,1773874800,63,0.855,0.235,-0.62,0.23,0.24,0.135,
+KXTOPMODEL,Science and Technology,KXTOPMODEL-25AUG-GE25P,What will be the top AI model this month?,yes,1754593200,571,0.195,0.585,0.39,0.47,0.56,0.405,0.625
+KXTOPMODEL,Science and Technology,KXTOPMODEL-26MAY31-CLAUT,What will be the top AI model this month?,yes,1779584400,181,0.955,0.695,-0.26,0.67,0.68,0.815,0.86
+KXCABOUT,Politics,KXCABOUT-29JAN-KNOE,Will Kristi Noem be the first person to leave the Trump Cabinet?,yes,1772730000,49,0.215,0.505,0.29,0.62,0.66,0.995,
+KXCABOUT,Politics,KXCABOUT-26MAR-LCDR,Will Lori Chavez-DeRemer be the next person to leave the Trump Cabinet?,no,1774234800,255,0.265,0.615,0.35,0.81,0.85,0.535,0.505
+KXCABOUT,Politics,KXCABOUT-26MAY22-PHEG,Will Pete Hegseth be the next person to leave the Trump Cabinet?,no,1793854800,38,0.36,0.615,0.255,0.64,0.69,0.51,
+KXCABOUT,Politics,KXCABOUT-26APR-LCDR,Will Lori Chavez-DeRemer be the next person to leave the Trump Cabinet?,yes,1776355200,102,0.305,0.555,0.25,0.58,0.62,0.615,0.535
+KXCABOUT,Politics,KXCABOUT-26MAY22-SWIL,Will Susie Wiles be the next person to leave the Trump Cabinet?,yes,1792162800,508,0.055,0.305,0.25,0.33,0.34,0.28,0.22
+KXHEGSETHIMPEACH,Politics,KXHEGSETHIMPEACH-27JUL01-26NOV21,"Will Pete Hegseth be impeached before Nov 21, 2026?",no,1794265200,270,0.56,0.825,0.265,0.81,0.83,0.16,0.005
+KXTRUMPVH,Politics,KXTRUMPVH-26NOV06-T37.6,Will Donald Trump's VoteHub approval polling average be above 37.6% at 10:00 AM ET on Nov ,yes,1793462400,143,0.065,0.645,0.58,0.63,0.64,0.6,0.635
+KXTRUMPVH,Politics,KXTRUMPVH-26NOV20-T38.5,Will Donald Trump's VoteHub approval polling average be above 38.5% at 10:00 AM ET on Nov ,no,1794672000,143,0.365,0.105,-0.26,0.1,0.11,0.11499999999999999,0.175
+KXTRUMPVH,Politics,KXTRUMPVH-26SEP04-T38.6,Will Donald Trump's VoteHub approval polling average be above 38.6% at 10:00 AM ET on Sep ,yes,1788224400,85,0.495,0.205,-0.29,0.2,0.21,0.20500000000000002,0.745
+KXTRUMPVH,Politics,KXTRUMPVH-26OCT30-T37.1,Will Donald Trump's VoteHub approval polling average be above 37.1% at 10:00 AM ET on Oct ,yes,1792897200,131,0.685,0.355,-0.33,0.39,0.4,0.385,0.54
+KXTRUMPVH,Politics,KXTRUMPVH-26OCT16-T36.9,Will Donald Trump's VoteHub approval polling average be above 36.9% at 10:00 AM ET on Oct ,yes,1791986400,48,0.345,0.69,0.345,0.72,0.73,0.665,
+KXTRUMPVH,Politics,KXTRUMPVH-26DEC04-T36.3,Will Donald Trump's VoteHub approval polling average be above 36.3% at 10:00 AM ET on Dec ,no,1795888800,141,0.465,0.17,-0.295,0.14,0.17,0.14500000000000002,0.33999999999999997
+KXTRUMPVH,Politics,KXTRUMPVH-26SEP25-T38.6,Will Donald Trump's VoteHub approval polling average be above 38.6% at 10:00 AM ET on Sep ,no,1790107200,66,0.375,0.085,-0.29,0.08,0.09,0.035,
+KXTRUMPVH,Politics,KXTRUMPVH-26JUL10-T40.2,Will Donald Trump's VoteHub approval polling average be above 40.2% at 10:00 AM ET on Jul ,yes,1783357200,93,0.755,0.5,-0.255,0.5,0.51,0.485,0.825
+KXTRUMPVH,Politics,KXTRUMPVH-26OCT02-T37.7,Will Donald Trump's VoteHub approval polling average be above 37.7% at 10:00 AM ET on Oct ,no,1790712000,66,0.475,0.215,-0.26,0.23,0.32,0.265,
+KXTRUMPVH,Politics,KXTRUMPVH-26NOV13-T38.4,Will Donald Trump's VoteHub approval polling average be above 38.4% at 10:00 AM ET on Nov ,yes,1794488400,26,0.265,0.59,0.325,0.59,0.63,0.905,
+KXTRUMPVH,Politics,KXTRUMPVH-26JUL03-T39.4,Will Donald Trump's VoteHub approval polling average be above 39.4% at 10:00 AM ET on Jul ,yes,1782777600,86,0.605,0.865,0.26,0.84,0.88,0.85,0.965
+KXTRUMPVH,Politics,KXTRUMPVH-26AUG21-T38.7,Will Donald Trump's VoteHub approval polling average be above 38.7% at 10:00 AM ET on Aug ,no,1787076000,68,0.425,0.69,0.265,0.68,0.7,0.5700000000000001,
+KXTRUMPVH,Politics,KXTRUMPVH-26OCT09-T36.9,Will Donald Trump's VoteHub approval polling average be above 36.9% at 10:00 AM ET on Oct ,no,1791212400,95,0.235,0.725,0.49,0.64,0.68,0.355,0.155
+KXTRUMPVH,Politics,KXTRUMPVH-26AUG07-T38.1,Will Donald Trump's VoteHub approval polling average be above 38.1% at 10:00 AM ET on Aug ,yes,1785603600,141,0.715,0.465,-0.25,0.46,0.47,0.47,0.47
+KXTRUMPVH,Politics,KXTRUMPVH-26NOV27-T37.0,Will Donald Trump's VoteHub approval polling average be above 37.0% at 10:00 AM ET on Nov ,no,1795287600,140,0.68,0.28,-0.4,0.26,0.3,0.315,0.155
+KXTRUMPVH,Politics,KXTRUMPVH-26SEP18-T38.6,Will Donald Trump's VoteHub approval polling average be above 38.6% at 10:00 AM ET on Sep ,no,1789326000,115,0.15,0.615,0.465,0.61,0.62,0.24000000000000002,0.175
+KXTRUMPVH,Politics,KXTRUMPVH-26AUG28-T38.4,Will Donald Trump's VoteHub approval polling average be above 38.4% at 10:00 AM ET on Aug ,yes,1787626800,83,0.51,0.26,-0.25,0.24,0.32,0.41500000000000004,0.795
+KXKSSENGOVCOMBO,Elections,KXKSSENGOVCOMBO-26NOV-REPDEM,Will Kansas Governor winner be Republican party and Kansas Senate winner be Democratic par,no,1793757600,213,0.355,0.065,-0.29,0.12,0.22,0.01,0.02
+KXKSSENGOVCOMBO,Elections,KXKSSENGOVCOMBO-26NOV-DEMDEM,Will Kansas Governor winner be Democratic party and Kansas Senate winner be Democratic par,yes,1793757600,213,0.275,0.805,0.53,0.76,0.85,0.97,0.975
+KXCPICOMBO,Economics,KXCPICOMBO-25DEC-0129,Will CPI be Above 0.1% AND YOYCPI be Above 2.9% for Dec 2025?,no,1766070000,622,0.345,0.07,-0.275,0.03,0.11,0.09,0.15000000000000002
+KXCPICOMBO,Economics,KXCPICOMBO-25DEC-027,Will CPI be Above 0% AND YOYCPI be Above 2.7% for Dec 2025?,no,1766066400,623,0.83,0.12,-0.71,0.17,0.23,0.46499999999999997,0.47
+KXCPICOMBO,Economics,KXCPICOMBO-26JULB-N0101,Will Headline be -0.1% or below AND Core be 0.1% or below for Jul 2026?,no,1784138400,666,0.33,0.035,-0.295,0.03,0.1,0.07500000000000001,0.055
+KXLIKUDCOUNT,Elections,KXLIKUDCOUNT-26OCT27-A24,Will Likud win above 24 seats in the 2026 Israeli legislative election?,yes,1793134800,54,0.34,0.69,0.35,0.74,0.82,0.975,
+KXLIKUDCOUNT,Elections,KXLIKUDCOUNT-26OCT27-A23,Will Likud win above 23 seats in the 2026 Israeli legislative election?,yes,1792706400,173,0.485,0.2,-0.285,0.23,0.24,0.445,0.33999999999999997
+KXRHOUSEWON,Elections,KXRHOUSEWON-26NOV03-AL190,Will the number of U.S. House seats won by Republican Party candidates be at least 190 in ,no,1793757600,695,0.575,0.12,-0.455,0.05,0.07,0.005,0.005
+KXRHOUSEWON,Elections,KXRHOUSEWON-26NOV03-AL186,Will the number of U.S. House seats won by Republican Party candidates be at least 186 in ,no,1793761200,694,0.645,0.085,-0.56,0.02,0.09,0.015,0.01
+KXRHOUSEWON,Elections,KXRHOUSEWON-26NOV03-AL182,Will the number of U.S. House seats won by Republican Party candidates be at least 182 in ,no,1793761200,694,0.795,0.165,-0.63,0.07,0.16,0.015,0.015
+KXRHOUSEWON,Elections,KXRHOUSEWON-26NOV03-AL194,Will the number of U.S. House seats won by Republican Party candidates be at least 194 in ,no,1793757600,695,0.46,0.11,-0.35,0.0,0.01,0.005,0.005
+KXRHOUSEWON,Elections,KXRHOUSEWON-26NOV03-AL198,Will the number of U.S. House seats won by Republican Party candidates be at least 198 in ,no,1793757600,695,0.355,0.055,-0.3,0.01,0.02,0.005,0.005
+KXRHOUSEWON,Elections,KXRHOUSEWON-26NOV03-AL178,Will the number of U.S. House seats won by Republican Party candidates be at least 178 in ,no,1793826000,676,0.89,0.08,-0.81,0.04,0.11,0.030000000000000002,0.015
+KXCAGOVLAMAYOR,Elections,KXCAGOVLAMAYOR-26NOV-BAS-BEC,Will Los Angeles Mayor be Karen Bass wins AND California Governor be Xavier Becerra wins f,no,1793768400,39,0.615,0.075,-0.54,0.05,0.08,0.005,
+KXCAGOVLAMAYOR,Elections,KXCAGOVLAMAYOR-26NOV-RAM-BEC,Will Los Angeles Mayor be Nithya Raman wins AND California Governor be Xavier Becerra wins,yes,1793768400,39,0.4,0.91,0.51,0.91,0.95,0.995,
+KXVOTEBR1,Elections,KXVOTEBR1-BRPRES26FBOL-39,Will Flávio Bolsonaro receive at least 39% of the popular vote in the first round of the 2,yes,1789653600,440,0.46,0.76,0.3,0.8,0.81,0.87,0.8
+KXVOTEBR1,Elections,KXVOTEBR1-BRPRES26LULA-44,Will Luiz Inácio Lula da Silva receive at least 44% of the popular vote in the first round,yes,1791151200,25,0.645,0.935,0.29,0.9,0.98,,
+KXVOTEBR1,Elections,KXVOTEBR1-BRPRES26FBOL-42,Will Flávio Bolsonaro receive at least 42% of the popular vote in the first round of the 2,yes,1791147600,25,0.56,0.9,0.34,0.91,0.97,0.98,
+KXVOTEBR1,Elections,KXVOTEBR1-BRPRES26LULA-42,Will Luiz Inácio Lula da Silva receive at least 42% of the popular vote in the first round,yes,1791151200,25,0.66,0.91,0.25,0.98,0.99,,
+KXLOCALLAW,Politics,KXLOCALLAW-CAAANG-26OCT01,Will the Anaheim Angels naming bill become law?,no,1788868800,544,0.995,0.285,-0.71,0.15,0.23,0.015,0.015
+KXLOCALLAW,Politics,KXLOCALLAW-CAJEWISH-26OCT01,Will California recognize Jewish identity as an ethnicity?,no,1788890400,538,0.84,0.03,-0.81,0.01,0.04,0.09,0.075
+KXKYBOURBONBARRELS,Economics,KXKYBOURBONBARRELS-26DEC31-T17.0,"Will the number of Bourbon barrels aging in Kentucky for January 1, 2026 be above 17.0 mil",no,1795446000,55,0.42,0.05,-0.37,0.0,0.01,0.005,
+KXTRYFIRECOOK,Politics,KXTRYFIRECOOK-27JAN01-26NOV01,Will the President try to fire the Lisa Cook as member of the Board of Governors of the Fe,yes,1791687600,70,0.07,0.33,0.26,0.29,0.36,0.19,
+KXZAISHARE,Science and Technology,KXZAISHARE-26OCT12-14.1,Z.ai market share this week?,no,1791385200,119,0.845,0.085,-0.76,0.08,0.09,0.735,0.060000000000000005
+KXZAISHARE,Science and Technology,KXZAISHARE-26OCT12-8.9,Z.ai market share this week?,yes,1791309600,140,0.29,0.97,0.68,0.87,0.95,0.985,0.995
+KXATTYGENIA,Elections,KXATTYGENIA-26-R,Will the Republican party win the Attorney General race in Iowa?,no,1793761200,40,0.675,0.18,-0.495,0.14,0.2,0.0045,
+KXATTYGENIA,Elections,KXATTYGENIA-26-D,Will the Democratic party win the Attorney General race in Iowa?,yes,1793761200,40,0.335,0.82,0.485,0.85,0.86,0.993,

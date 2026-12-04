@@ -1,0 +1,198 @@
+series,category,ticker,title,result,shock_ts,hours_to_close,before,after,move,entry_bid,entry_ask,mid_24h,mid_72h
+KXDHOUSESEATS,Elections,KXDHOUSESEATS-27-249,Will the Democratic party win above 249 House seats in the 120th Congress?,yes,1793750400,544,0.295,0.585,0.29,0.44,0.45,0.991,0.9875
+KXAAAGASM,Economics,KXAAAGASM-25JUN30-3.20,Will average **gas prices** be above $3.20?,no,1749780000,410,0.295,0.55,0.255,0.6,0.61,0.51,0.475
+KXAAAGASM,Economics,KXAAAGASM-25JUL31-3.15,Will average **gas prices** be above $3.15?,no,1752937200,277,0.575,0.3,-0.275,0.28,0.3,0.29000000000000004,0.255
+KXAAAGASM,Economics,KXAAAGASM-25OCT31-3.05,Will average **gas prices** be above $3.05?,no,1760112000,492,0.75,0.485,-0.265,0.45,0.51,0.39,0.6
+KXAAAGASM,Economics,KXAAAGASM-25JUN30-3.15,Will average **gas prices** be above $3.15?,yes,1749783600,409,0.57,0.825,0.255,0.72,0.75,0.79,0.785
+KXAAAGASM,Economics,KXAAAGASM-25AUG31-3.20,Will average **gas prices** be above $3.20?,no,1756306800,85,0.3,0.565,0.265,0.57,0.62,0.255,0.03
+KXAAAGASM,Economics,KXAAAGASM-25JUN30-3.35,Will average **gas prices** be above $3.35?,no,1750622400,176,0.065,0.33,0.265,0.3,0.33,0.025,0.005
+KXAAAGASM,Economics,KXAAAGASM-25SEP30-3.15,Will average **gas prices** be above $3.15?,no,1758049200,321,0.34,0.59,0.25,0.55,0.59,0.675,0.62
+KXAAAGASM,Economics,KXAAAGASM-25AUG31-3.15,Will average **gas prices** be above $3.15?,yes,1755723600,247,0.17,0.425,0.255,0.3,0.34,0.53,0.72
+KXAAAGASM,Economics,KXAAAGASM-25OCT31-3.10,Will average **gas prices** be above $3.10?,no,1760112000,492,0.51,0.26,-0.25,0.23,0.29,0.22499999999999998,0.365
+KXAAAGASM,Economics,KXAAAGASM-26NOV30-3.50,Will average **gas prices** be above $3.50?,yes,1794877200,316,0.965,0.665,-0.3,0.66,0.67,0.7,0.505
+KXAAAGASM,Economics,KXAAAGASM-26MAR31-4.00,Will average **gas prices** be above $4.00?,yes,1772852400,577,0.205,0.47,0.265,0.54,0.57,0.53,0.395
+KXAAAGASM,Economics,KXAAAGASM-26MAR31-4.10,Will average **gas prices** be above $4.10?,no,1772892000,566,0.175,0.525,0.35,0.48,0.54,0.46499999999999997,0.265
+KXAAAGASM,Economics,KXAAAGASM-26MAY31-4.40,Will average **gas prices** be above $4.40?,no,1778158800,567,0.755,0.49,-0.265,0.51,0.52,0.66,0.7
+KXAAAGASM,Economics,KXAAAGASM-26APR30-4.20,Will average **gas prices** be above $4.20?,yes,1775610000,531,0.89,0.47,-0.42,0.39,0.44,0.635,0.505
+KXAAAGASM,Economics,KXAAAGASM-26JAN31-2.90,Will average **gas prices** be above $2.90?,no,1769191200,179,0.175,0.425,0.25,0.39,0.44,0.45999999999999996,0.79
+KXAAAGASM,Economics,KXAAAGASM-25DEC31-2.85,Will average **gas prices** be above $2.85?,no,1765904400,348,0.455,0.165,-0.29,0.16,0.22,0.39,0.215
+KXAAAGASM,Economics,KXAAAGASM-26APR30-4.10,Will average **gas prices** be above $4.10?,yes,1775606400,532,0.905,0.5,-0.405,0.84,0.85,0.735,0.615
+KXAAAGASM,Economics,KXAAAGASM-26MAY31-4.45,Will average **gas prices** be above $4.45?,no,1779616800,162,0.82,0.38,-0.44,0.49,0.5,0.425,0.005
+KXAAAGASM,Economics,KXAAAGASM-25NOV30-3.05,Will average **gas prices** be above $3.05?,no,1763744400,204,0.785,0.525,-0.26,0.5,0.53,0.33999999999999997,0.28
+KXAAAGASM,Economics,KXAAAGASM-25NOV30-3.00,Will average **gas prices** be above $3.00?,yes,1764219600,72,0.805,0.525,-0.28,0.5,0.55,0.28500000000000003,
+KXAAAGASM,Economics,KXAAAGASM-26MAR31-3.90,Will average **gas prices** be above $3.90?,yes,1772856000,576,0.24,0.57,0.33,0.49,0.5,0.675,0.435
+KXAAAGASM,Economics,KXAAAGASM-26MAR31-4.50,Will average **gas prices** be above $4.50?,no,1773104400,507,0.38,0.105,-0.275,0.08,0.09,0.095,0.175
+KXAAAGASM,Economics,KXAAAGASM-26MAR31-4.40,Will average **gas prices** be above $4.40?,no,1773104400,507,0.45,0.135,-0.315,0.13,0.16,0.11,0.22499999999999998
+KXAAAGASM,Economics,KXAAAGASM-26APR30-4.30,Will average **gas prices** be above $4.30?,no,1775149200,659,0.485,0.765,0.28,0.76,0.78,0.755,0.825
+KXAAAGASM,Economics,KXAAAGASM-26MAR31-4.20,Will average **gas prices** be above $4.20?,no,1772917200,559,0.19,0.45,0.26,0.44,0.49,0.415,0.185
+KXAAAGASM,Economics,KXAAAGASM-26JUL31-4.10,Will average **gas prices** be above $4.10?,yes,1783540800,536,0.055,0.405,0.35,0.37,0.38,0.14500000000000002,0.135
+KXAAAGASM,Economics,KXAAAGASM-26OCT31-4.20,Will average **gas prices** be above $4.20?,no,1792476000,262,0.695,0.415,-0.28,0.51,0.54,0.425,0.915
+KXAAAGASM,Economics,KXAAAGASM-25OCT31-3.00,Will average **gas prices** be above $3.00?,yes,1761062400,228,0.62,0.94,0.32,0.86,0.89,0.99,0.98
+KXAAAGASM,Economics,KXAAAGASM-26MAY31-4.60,Will average **gas prices** be above $4.60?,no,1778061600,594,0.715,0.425,-0.29,0.4,0.47,0.44999999999999996,0.46499999999999997
+KXHORMUZWEEKLY,Politics,KXHORMUZWEEKLY-26NOV15-T15,"Will there be more than 15 transit calls through the Strait of Hormuz from Nov 9, 2026 to ",yes,1794117600,224,0.51,0.915,0.405,0.91,0.92,0.915,0.925
+KXHORMUZWEEKLY,Politics,KXHORMUZWEEKLY-26JUL12-T150,"Will there be more than 150 transit calls through the Strait of Hormuz from Jul 6, 2026 to",no,1783476000,155,0.805,0.555,-0.25,0.55,0.58,0.655,0.395
+KXHORMUZWEEKLY,Politics,KXHORMUZWEEKLY-26JUL26-T50,"Will there be more than 50 transit calls through the Strait of Hormuz from Jul 20, 2026 to",no,1784642400,335,0.31,0.61,0.3,0.58,0.66,0.605,0.475
+KXHORMUZWEEKLY,Politics,KXHORMUZWEEKLY-26JUL12-T175,"Will there be more than 175 transit calls through the Strait of Hormuz from Jul 6, 2026 to",no,1783465200,158,0.72,0.42,-0.3,0.4,0.41,0.37,0.165
+KXHORMUZWEEKLY,Politics,KXHORMUZWEEKLY-26JUL26-T60,"Will there be more than 60 transit calls through the Strait of Hormuz from Jul 20, 2026 to",no,1784653200,332,0.145,0.58,0.435,0.54,0.6,0.375,0.225
+KXHORMUZWEEKLY,Politics,KXHORMUZWEEKLY-26NOV22-T15,"Will there be more than 15 transit calls through the Strait of Hormuz from Nov 16, 2026 to",yes,1794967200,156,0.935,0.62,-0.315,0.63,0.66,0.545,0.665
+KXHORMUZWEEKLY,Politics,KXHORMUZWEEKLY-26APR26-T30,"Will there be more than 30 transit calls through the Strait of Hormuz from Apr 20, 2026 to",yes,1776873600,141,0.81,0.56,-0.25,0.54,0.55,0.375,0.475
+KXHORMUZWEEKLY,Politics,KXHORMUZWEEKLY-26JUL19-T50,"Will there be more than 50 transit calls through the Strait of Hormuz from Jul 13, 2026 to",yes,1783774800,240,0.62,0.955,0.335,0.95,0.96,0.735,0.525
+KXHORMUZWEEKLY,Politics,KXHORMUZWEEKLY-26MAY10-T20,"Will there be more than 20 transit calls through the Strait of Hormuz from May 4, 2026 to ",no,1778241600,97,0.86,0.575,-0.285,0.58,0.62,0.435,0.28500000000000003
+KXHORMUZWEEKLY,Politics,KXHORMUZWEEKLY-26JUL19-T75,"Will there be more than 75 transit calls through the Strait of Hormuz from Jul 13, 2026 to",yes,1783774800,240,0.5,0.835,0.335,0.84,0.85,0.485,0.31
+KXHORMUZWEEKLY,Politics,KXHORMUZWEEKLY-26NOV15-T20,"Will there be more than 20 transit calls through the Strait of Hormuz from Nov 9, 2026 to ",no,1794798000,35,0.485,0.79,0.305,0.78,0.81,0.7,
+KXHORMUZWEEKLY,Politics,KXHORMUZWEEKLY-26JUL05-T200,"Will there be more than 200 transit calls through the Strait of Hormuz from Jun 29, 2026 t",yes,1782921600,141,0.205,0.755,0.55,0.76,0.8,0.765,0.755
+KXHORMUZWEEKLY,Politics,KXHORMUZWEEKLY-26MAY10-T40,"Will there be more than 40 transit calls through the Strait of Hormuz from May 4, 2026 to ",no,1778079600,142,0.865,0.605,-0.26,0.66,0.69,0.41000000000000003,0.11499999999999999
+KXHORMUZWEEKLY,Politics,KXHORMUZWEEKLY-26MAY24-T40,"Will there be more than 40 transit calls through the Strait of Hormuz from May 18, 2026 to",yes,1779685200,56,0.59,0.29,-0.3,0.29,0.31,0.325,
+KXHORMUZWEEKLY,Politics,KXHORMUZWEEKLY-26NOV29-T13,"Will there be more than 13 transit calls through the Strait of Hormuz from Nov 23, 2026 to",no,1795975200,44,0.805,0.53,-0.275,0.52,0.54,0.61,
+KXHORMUZWEEKLY,Politics,KXHORMUZWEEKLY-26JUL26-T40,"Will there be more than 40 transit calls through the Strait of Hormuz from Jul 20, 2026 to",no,1784642400,335,0.425,0.735,0.31,0.71,0.79,0.815,0.605
+KXHORMUZWEEKLY,Politics,KXHORMUZWEEKLY-26OCT25-T20,"Will there be more than 20 transit calls through the Strait of Hormuz from Oct 19, 2026 to",yes,1792544400,156,0.675,0.925,0.25,0.91,0.93,0.895,0.885
+KXHORMUZWEEKLY,Politics,KXHORMUZWEEKLY-26JUL12-T200,"Will there be more than 200 transit calls through the Strait of Hormuz from Jul 6, 2026 to",no,1783458000,160,0.535,0.23,-0.305,0.19,0.23,0.11,0.04
+KXHORMUZWEEKLY,Politics,KXHORMUZWEEKLY-26APR26-T50,"Will there be more than 50 transit calls through the Strait of Hormuz from Apr 20, 2026 to",no,1776888000,137,0.715,0.325,-0.39,0.32,0.33,0.235,0.14500000000000002
+KXHORMUZWEEKLY,Politics,KXHORMUZWEEKLY-26APR26-T40,"Will there be more than 40 transit calls through the Strait of Hormuz from Apr 20, 2026 to",no,1776888000,137,0.805,0.475,-0.33,0.46,0.49,0.28500000000000003,0.20500000000000002
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26SEP21-25.3,DeepSeek market share this week?,yes,1789664400,83,0.765,0.43,-0.335,0.38,0.39,0.215,0.76
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26OCT19-24.1,DeepSeek market share this week?,yes,1791939600,133,0.895,0.57,-0.325,0.6,0.64,0.42000000000000004,0.56
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26OCT19-24.4,DeepSeek market share this week?,no,1791939600,133,0.86,0.465,-0.395,0.46,0.47,0.33999999999999997,0.31
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26OCT12-22.4,DeepSeek market share this week?,yes,1791367200,124,0.64,0.925,0.285,0.89,0.96,0.96,0.925
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26OCT12-22.2,DeepSeek market share this week?,yes,1791309600,140,0.215,0.97,0.755,0.96,0.98,0.985,0.975
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26OCT12-24.6,DeepSeek market share this week?,no,1791385200,119,0.095,0.565,0.47,0.48,0.5,0.07,0.025
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26OCT26-26.4,DeepSeek market share this week?,yes,1792526400,128,0.26,0.625,0.365,0.67,0.7,0.91,0.87
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26OCT05-22.0,DeepSeek market share this week?,no,1790715600,137,0.74,0.395,-0.345,0.39,0.4,0.32,0.15500000000000003
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26OCT19-23.9,DeepSeek market share this week?,yes,1791939600,133,0.91,0.66,-0.25,0.68,0.72,0.51,0.81
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26OCT19-24.7,DeepSeek market share this week?,no,1791939600,133,0.82,0.34,-0.48,0.33,0.37,0.195,0.24
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26OCT05-23.0,DeepSeek market share this week?,no,1790715600,137,0.52,0.195,-0.325,0.23,0.24,0.065,0.025
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26SEP28-24.1,DeepSeek market share this week?,yes,1790096400,131,0.605,0.87,0.265,0.91,0.93,0.89,0.945
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26SEP28-24.9,DeepSeek market share this week?,no,1790092800,132,0.43,0.74,0.31,0.7,0.74,0.7,0.64
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26OCT26-24.6,DeepSeek market share this week?,yes,1792512000,132,0.665,0.915,0.25,0.87,0.9,0.995,0.995
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26OCT26-27.7,DeepSeek market share this week?,no,1792544400,123,0.145,0.4,0.255,0.39,0.45,0.79,0.095
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26OCT12-21.9,DeepSeek market share this week?,yes,1791324000,136,0.295,0.96,0.665,0.93,0.95,0.985,0.97
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26OCT19-25.0,DeepSeek market share this week?,no,1791939600,133,0.745,0.29,-0.455,0.28,0.3,0.16,0.105
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26OCT26-25.5,DeepSeek market share this week?,yes,1792508400,133,0.455,0.71,0.255,0.66,0.7,0.935,0.995
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26OCT26-25.3,DeepSeek market share this week?,yes,1792508400,133,0.5,0.775,0.275,0.78,0.79,0.965,0.995
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26OCT26-24.8,DeepSeek market share this week?,yes,1792508400,133,0.61,0.89,0.28,0.87,0.9,0.975,0.995
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26NOV16-30.8,DeepSeek market share this week?,yes,1794499200,85,0.595,0.855,0.26,0.81,0.86,0.955,0.995
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26NOV30-27.4,DeepSeek market share this week?,yes,1795586400,119,0.48,0.915,0.435,0.87,0.93,0.735,0.995
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26NOV16-30.3,DeepSeek market share this week?,yes,1794499200,85,0.685,0.94,0.255,0.93,0.95,0.96,0.995
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26NOV16-31.2,DeepSeek market share this week?,yes,1794582000,62,0.47,0.72,0.25,0.68,0.78,0.985,
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26OCT26-25.0,DeepSeek market share this week?,yes,1792508400,133,0.57,0.845,0.275,0.85,0.87,0.975,0.995
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26SEP21-24.7,DeepSeek market share this week?,yes,1789668000,82,0.885,0.58,-0.305,0.54,0.58,0.46499999999999997,0.99
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26OCT19-25.7,DeepSeek market share this week?,no,1791939600,133,0.545,0.07,-0.475,0.07,0.08,0.055,0.015
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26SEP28-25.2,DeepSeek market share this week?,no,1790359200,58,0.565,0.285,-0.28,0.22,0.26,0.005,
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26NOV30-28.5,DeepSeek market share this week?,yes,1795615200,111,0.205,0.505,0.3,0.47,0.52,0.405,0.865
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26NOV16-32.4,DeepSeek market share this week?,no,1794614400,53,0.18,0.465,0.285,0.47,0.48,0.060000000000000005,
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26SEP28-25.4,DeepSeek market share this week?,no,1790362800,57,0.445,0.18,-0.265,0.14,0.17,0.005,
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26SEP21-24.3,DeepSeek market share this week?,yes,1789671600,81,0.925,0.63,-0.295,0.53,0.56,0.825,0.99
+KXDEEPSHARE,Science and Technology,KXDEEPSHARE-26NOV23-28.5,DeepSeek market share this week?,no,1794942000,130,0.865,0.455,-0.41,0.4,0.43,0.07500000000000001,0.005
+KXMEGATSUNAMICOMBO,Elections,KXMEGATSUNAMICOMBO-27FEB-240H54S,Will Democrats hold 240 or more seats in the House after the 2026 midterms AND hold 54 or ,yes,1793757600,541,0.385,0.87,0.485,0.94,0.96,0.985,0.985
+HOUSEAZ2,Elections,HOUSEAZ2-26-R,Will Republican win the House race for AZ-2?,yes,1793757600,136,0.575,0.295,-0.28,0.24,0.25,0.705,0.9764999999999999
+HOUSEAZ2,Elections,HOUSEAZ2-26-D,Will Democratic win the House race for AZ-2?,no,1793757600,136,0.425,0.71,0.285,0.74,0.76,0.3,0.0245
+KXHORMUZPEAK,Politics,KXHORMUZPEAK-26NOV15-T5,Will the highest single-day number of transit calls through the Strait of Hormuz be more t,yes,1794675600,69,0.685,0.435,-0.25,0.32,0.35,0.315,
+KXHORMUZPEAK,Politics,KXHORMUZPEAK-26SEP20-T5,Will the highest single-day number of transit calls through the Strait of Hormuz be more t,yes,1789610400,131,0.945,0.69,-0.255,0.67,0.71,0.595,0.77
+KXHORMUZPEAK,Politics,KXHORMUZPEAK-26NOV15-T6,Will the highest single-day number of transit calls through the Strait of Hormuz be more t,no,1794164400,211,0.16,0.475,0.315,0.47,0.48,0.44999999999999996,0.425
+KXHORMUZPEAK,Politics,KXHORMUZPEAK-26JUL19-T15,Will the highest single-day number of transit calls through the Strait of Hormuz be more t,yes,1784152800,135,0.635,0.89,0.255,0.83,0.87,0.795,0.785
+KXHORMUZPEAK,Politics,KXHORMUZPEAK-26OCT11-T6,Will the highest single-day number of transit calls through the Strait of Hormuz be more t,yes,1791331200,157,0.615,0.365,-0.25,0.36,0.37,0.33999999999999997,0.265
+KXHORMUZPEAK,Politics,KXHORMUZPEAK-26OCT18-T6,Will the highest single-day number of transit calls through the Strait of Hormuz be more t,yes,1792368000,37,0.345,0.075,-0.27,0.09,0.14,0.08499999999999999,
+KXHORMUZPEAK,Politics,KXHORMUZPEAK-26JUL19-T20,Will the highest single-day number of transit calls through the Strait of Hormuz be more t,no,1784044800,165,0.48,0.03,-0.45,0.37,0.4,0.595,0.415
+KXTRUMPPHOTO,Politics,KXTRUMPPHOTO-26MAY09,Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 7,yes,1778126400,82,0.345,0.665,0.32,0.68,0.69,0.72,0.995
+KXTRUMPPHOTO,Politics,KXTRUMPPHOTO-26MAY24,Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 7,no,1779476400,67,0.515,0.215,-0.3,0.26,0.27,0.095,
+KXTRUMPPHOTO,Politics,KXTRUMPPHOTO-26NOV15-2-5,Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 5,no,1794542400,83,0.4,0.135,-0.265,0.11,0.16,0.015,0.015
+KXTRUMPPHOTO,Politics,KXTRUMPPHOTO-26MAY17,Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 7,no,1778889600,62,0.445,0.135,-0.31,0.14,0.15,0.215,
+KXTRUMPPHOTO,Politics,KXTRUMPPHOTO-26NOV01-7,Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 7,yes,1793322000,86,0.975,0.58,-0.395,0.57,0.6,0.79,0.995
+KXTRUMPPHOTO,Politics,KXTRUMPPHOTO-26JUN28-5,Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 5,no,1782183600,155,0.65,0.28,-0.37,0.27,0.28,0.325,0.175
+KXTRUMPPHOTO,Politics,KXTRUMPPHOTO-26NOV01-6,Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 6,no,1793318400,87,0.025,0.45,0.425,0.38,0.42,0.16,0.005
+KXTRUMPPHOTO,Politics,KXTRUMPPHOTO-26NOV15-2-4,Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 4,no,1794456000,107,0.17,0.45,0.28,0.43,0.52,0.495,0.02
+KXTRUMPPHOTO,Politics,KXTRUMPPHOTO-26APR18,Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 7,no,1776189600,116,0.695,0.295,-0.4,0.29,0.3,0.025,0.01
+KXTRUMPPHOTO,Politics,KXTRUMPPHOTO-26NOV22-7,Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 7,no,1795284000,45,0.425,0.875,0.45,0.85,0.89,0.75,
+KXTRUMPPHOTO,Politics,KXTRUMPPHOTO-26JUN28-7,Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 7,yes,1782475200,74,0.145,0.395,0.25,0.33,0.36,0.275,0.995
+KXTRUMPPHOTO,Politics,KXTRUMPPHOTO-26JUL05-4,Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 4,no,1783047600,83,0.04,0.43,0.39,0.42,0.44,0.41000000000000003,0.005
+KXTRUMPPHOTO,Politics,KXTRUMPPHOTO-26OCT18-7,Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 7,yes,1791921600,127,0.495,0.905,0.41,0.92,0.96,0.775,0.95
+KXTRUMPPHOTO,Politics,KXTRUMPPHOTO-26JUL19-7,Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 7,no,1784347200,58,0.515,0.23,-0.285,0.22,0.23,0.005,
+KXTRUMPPHOTO,Politics,KXTRUMPPHOTO-26NOV08-2-6,Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 6,no,1793808000,119,0.395,0.11,-0.285,0.07,0.12,0.095,0.475
+KXTRUMPPHOTO,Politics,KXTRUMPPHOTO-26JUL05-6,Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 6,no,1783015200,92,0.475,0.2,-0.275,0.21,0.25,0.005,0.005
+KXTRUMPPHOTO,Politics,KXTRUMPPHOTO-26NOV22-6,Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 6,yes,1795284000,45,0.465,0.13,-0.335,0.12,0.15,0.22,
+KXTRUMPPHOTO,Politics,KXTRUMPPHOTO-26JUN28-6,Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 6,no,1782183600,155,0.08,0.39,0.31,0.42,0.43,0.41500000000000004,0.5
+KXTRUMPPHOTO,Politics,KXTRUMPPHOTO-26OCT11-7,Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 7,no,1791428400,107,0.65,0.955,0.305,0.92,0.98,0.935,0.97
+KXTRUMPPHOTO,Politics,KXTRUMPPHOTO-26SEP27-7,Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 7,yes,1790046000,155,0.025,0.35,0.325,0.33,0.4,0.375,0.95
+KXTRUMPPHOTO,Politics,KXTRUMPPHOTO-26OCT18-6,Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 6,no,1791921600,127,0.35,0.095,-0.255,0.03,0.07,0.215,0.04
+KXTRUMPPHOTO,Politics,KXTRUMPPHOTO-26JUL12-4,Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 4,no,1783724400,63,0.025,0.335,0.31,0.34,0.35,0.005,
+KXTRUMPPHOTO,Politics,KXTRUMPPHOTO-26JUL26-6,Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 6,yes,1784955600,57,0.295,0.55,0.255,0.52,0.53,0.72,
+KXTRUMPPHOTO,Politics,KXTRUMPPHOTO-26JUN21-4,Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 4,no,1781607600,147,0.505,0.23,-0.275,0.22,0.24,0.135,0.015
+KXTRUMPPHOTO,Politics,KXTRUMPPHOTO-26SEP20-4,Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 4,no,1789682400,88,0.355,0.635,0.28,0.63,0.65,0.815,0.005
+KXTRUMPPHOTO,Politics,KXTRUMPPHOTO-26NOV29-6,Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 6,no,1795813200,66,0.05,0.39,0.34,0.36,0.41,0.15,
+KXTRUMPPHOTO,Politics,KXTRUMPPHOTO-26NOV29-5,Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 5,yes,1795813200,66,0.3,0.565,0.265,0.55,0.6,0.83,
+HOUSEME2,Elections,HOUSEME2-26-D,Will Democratic win the House race for ME-2?,no,1793754000,210,0.415,0.7,0.285,0.62,0.72,0.0075,0.0015
+HOUSEME2,Elections,HOUSEME2-26-R,Will Republican win the House race for ME-2?,yes,1793754000,210,0.585,0.295,-0.29,0.27,0.36,0.988,0.998
+KXU3,Economics,KXU3-26AUG-T4.2,Will the unemployment rate (U-3) be above 4.2% in August?,no,1786122000,667,0.6,0.35,-0.25,0.34,0.36,0.31,0.44
+KXU3,Economics,KXU3-26SEP-T4.2,Will the unemployment rate (U-3) be above 4.2% in September?,no,1788534000,669,0.54,0.265,-0.275,0.25,0.26,0.215,0.155
+KXSTATEBALLOTMEASURE,Elections,KXSTATEBALLOTMEASURE-CO-I110,Will Initiative #110 pass?,yes,1793736000,71,0.395,0.655,0.26,0.68,0.7,0.905,
+KXSTATEBALLOTMEASURE,Elections,KXSTATEBALLOTMEASURE-AZ-P144,Will Proposition 144 pass?,no,1793775600,57,0.575,0.045,-0.53,0.01,0.02,0.025,
+KXSTATEBALLOTMEASURE,Elections,KXSTATEBALLOTMEASURE-CO-P136,Will Proposition 136 pass?,no,1793822400,47,0.605,0.06,-0.545,0.1,0.18,0.025,
+KXSTATEBALLOTMEASURE,Elections,KXSTATEBALLOTMEASURE-WA-IL26638,Will Initiative No. IL26-638 pass?,yes,1793833200,39,0.63,0.935,0.305,0.93,0.97,0.98,
+KXSTATEBALLOTMEASURE,Elections,KXSTATEBALLOTMEASURE-AK-BM2,Will Ballot Measure 2 pass?,no,1793804400,239,0.41,0.12,-0.29,0.1,0.14,0.095,0.1
+KXSTATEBALLOTMEASURE,Elections,KXSTATEBALLOTMEASURE-AR-SJR15,Will SJR 15 pass?,no,1793602800,61,0.58,0.325,-0.255,0.32,0.33,0.28,
+KXSTATEBALLOTMEASURE,Elections,KXSTATEBALLOTMEASURE-AZ-P320,Will Proposition 320 pass?,no,1793106000,316,0.52,0.805,0.285,0.8,0.82,0.6000000000000001,0.61
+KXSTATEBALLOTMEASURE,Elections,KXSTATEBALLOTMEASURE-CO-I109,Will Initiative #109 pass?,yes,1793818800,43,0.62,0.925,0.305,0.91,0.94,0.96,
+KXSTATEBALLOTMEASURE,Elections,KXSTATEBALLOTMEASURE-MA-Q5,Will Question 5 pass?,no,1793815200,44,0.71,0.2,-0.51,0.07,0.17,0.005,
+KXTRUMPNOMNUM,Politics,KXTRUMPNOMNUM-26AUG16-T1,Will there be at least 1 presidential nominations sent to the Senate in the week of Aug 16,no,1786971600,145,0.4,0.11,-0.29,0.08,0.14,0.135,0.05500000000000001
+KXTRUMPNOMNUM,Politics,KXTRUMPNOMNUM-26NOV08-T30,Will there be at least 30 presidential nominations sent to the Senate in the week of Nov 8,yes,1794006000,137,0.28,0.55,0.27,0.48,0.58,0.515,0.21
+KXTRUMPNOMNUM,Politics,KXTRUMPNOMNUM-26NOV08-T10,Will there be at least 10 presidential nominations sent to the Senate in the week of Nov 8,yes,1794013200,135,0.48,0.91,0.43,0.87,0.93,0.89,0.995
+KXTRUMPNOMNUM,Politics,KXTRUMPNOMNUM-26NOV29-T1,"Will there be at least 1 presidential nomination sent to the Senate in the week of Nov 29,",yes,1795924800,42,0.63,0.895,0.265,0.88,0.91,0.885,
+KXTRUMPNOMNUM,Politics,KXTRUMPNOMNUM-26NOV08-T20,Will there be at least 20 presidential nominations sent to the Senate in the week of Nov 8,yes,1794006000,137,0.42,0.82,0.4,0.75,0.84,0.765,0.9450000000000001
+KXTRUMPNOMNUM,Politics,KXTRUMPNOMNUM-26NOV15-T6,Will there be at least 6 presidential nominations sent to the Senate in the week of Nov 15,no,1795215600,40,0.565,0.26,-0.305,0.13,0.19,0.045,
+KXTRUMPNOMNUM,Politics,KXTRUMPNOMNUM-26SEP27-T10,Will there be at least 10 presidential nominations sent to the Senate in the week of Sep 2,yes,1790629200,128,0.065,0.96,0.895,0.98,1.0,0.985,0.995
+KXTRUMPNOMNUM,Politics,KXTRUMPNOMNUM-26JUL26-T2,Will there be at least 2 presidential nominations sent to the Senate in the week of Jul 26,no,1785420000,72,0.73,0.355,-0.375,0.32,0.38,0.04,
+KXMOONVSPEND,Science and Technology,KXMOONVSPEND-30NOV26-T7P9,Moonshot AI Vercel share of AI Gateway spend across the top labs above 7.9%,no,1795917600,51,0.6,0.34,-0.26,0.31,0.37,0.045000000000000005,
+KXMOONVSPEND,Science and Technology,KXMOONVSPEND-16OCT26-T8P5,Moonshot AI Vercel share of AI Gateway spend across the top labs above 8.5%,no,1792036800,48,0.505,0.25,-0.255,0.39,0.42,,
+KXTRUMPNUMSTATES,Politics,KXTRUMPNUMSTATES-26AUG01-E9,Will the number of distinct US states Donald Trump has visited (per VISITAREA rules) be ex,no,1784559600,176,0.265,0.61,0.345,0.62,0.63,0.545,0.32999999999999996
+KXTRUMPNUMSTATES,Politics,KXTRUMPNUMSTATES-26SEP-AL8,Will the number of distinct US states Donald Trump has visited (per VISITAREA rules) be at,yes,1789794000,297,0.69,0.425,-0.265,0.4,0.48,0.255,0.27
+KXTRUMPNUMSTATES,Politics,KXTRUMPNUMSTATES-26SEP01-AL9,Will the number of distinct US states Donald Trump has visited (per VISITAREA rules) be at,yes,1787324400,262,0.555,0.845,0.29,0.82,0.87,0.88,0.9
+KXTRUMPNUMSTATES,Politics,KXTRUMPNUMSTATES-26AUG01-E10,Will the number of distinct US states Donald Trump has visited (per VISITAREA rules) be ex,yes,1784664000,258,0.085,0.39,0.305,0.38,0.4,0.51,0.64
+KXTRUMPNUMSTATES,Politics,KXTRUMPNUMSTATES-26SEP15-AL23,Will the number of distinct US states Donald Trump has visited (per VISITAREA rules) be at,no,1792684800,239,0.365,0.625,0.26,0.62,0.63,0.605,0.565
+KXTRUMPNUMSTATES,Politics,KXTRUMPNUMSTATES-26SEP-AL9,Will the number of distinct US states Donald Trump has visited (per VISITAREA rules) be at,no,1790352000,142,0.315,0.735,0.42,0.8,0.9,0.85,0.86
+KXTRUMPNUMSTATES,Politics,KXTRUMPNUMSTATES-26SEP15-AL24,Will the number of distinct US states Donald Trump has visited (per VISITAREA rules) be at,no,1792663200,245,0.17,0.425,0.255,0.42,0.43,0.305,0.21500000000000002
+KXTRUMPNUMSTATES,Politics,KXTRUMPNUMSTATES-26AUG01-E8,Will the number of distinct US states Donald Trump has visited (per VISITAREA rules) be ex,no,1784224800,269,0.455,0.75,0.295,0.73,0.77,0.30000000000000004,0.495
+KXTRUMPNUMSTATES,Politics,KXTRUMPNUMSTATES-26NOV01-AL6,Will the number of distinct US states Donald Trump has visited (per VISITAREA rules) be at,no,1794236400,520,0.64,0.37,-0.27,0.38,0.43,0.395,0.395
+KXTRUMPNUMSTATES,Politics,KXTRUMPNUMSTATES-26SEP15-AL22,Will the number of distinct US states Donald Trump has visited (per VISITAREA rules) be at,yes,1791219600,533,0.625,0.315,-0.31,0.28,0.36,0.47,0.645
+KXTRUMPNUMSTATES,Politics,KXTRUMPNUMSTATES-26SEP15-AL19,Will the number of distinct US states Donald Trump has visited (per VISITAREA rules) be at,yes,1790823600,516,0.37,0.62,0.25,0.58,0.66,0.6699999999999999,0.885
+KXTRUMPNUMSTATES,Politics,KXTRUMPNUMSTATES-26SEP15-AL20,Will the number of distinct US states Donald Trump has visited (per VISITAREA rules) be at,yes,1790866800,513,0.295,0.55,0.255,0.51,0.59,0.515,0.835
+KXTRUMPNUMSTATES,Politics,KXTRUMPNUMSTATES-26SEP15-AL18,Will the number of distinct US states Donald Trump has visited (per VISITAREA rules) be at,yes,1790719200,520,0.31,0.56,0.25,0.51,0.59,0.61,0.8049999999999999
+KXTRUMPNUMSTATES,Politics,KXTRUMPNUMSTATES-26JUN01-T4,Will the number of distinct US states Donald Trump has visited (per VISITAREA rules) be ex,no,1779195600,313,0.345,0.085,-0.26,0.06,0.12,0.07500000000000001,0.065
+KXTRUMPNUMSTATES,Politics,KXTRUMPNUMSTATES-26JUN01-T5,Will the number of distinct US states Donald Trump has visited (per VISITAREA rules) be ex,yes,1779987600,93,0.58,0.89,0.31,0.87,0.91,0.865,0.925
+KXTRUMPNUMSTATES,Politics,KXTRUMPNUMSTATES-26MAY01-T4,"Will the number of states Trump visits be exactly 4 before May 1, 2026?",no,1777233600,114,0.725,0.095,-0.63,0.02,0.08,0.035,0.21000000000000002
+KXISRFIRSTMANDATE,Politics,KXISRFIRSTMANDATE-27-BNET,Will it be reported by The Times of Israel that the President of Israel gives Benjamin Net,no,1793145600,279,0.285,0.62,0.335,0.62,0.65,0.585,0.30000000000000004
+KXISRFIRSTMANDATE,Politics,KXISRFIRSTMANDATE-27-GEIS,Will it be reported by The Times of Israel that the President of Israel gives Gadi Eisenko,yes,1793145600,279,0.675,0.385,-0.29,0.37,0.39,0.43,0.675
+KXREDDESTDSEN,Elections,KXREDDESTDSEN-27JAN03-KS,Will Kansas be the state with the highest 2024 Trump-minus-Harris presidential margin amon,no,1793761200,348,0.34,0.045,-0.295,0.0,0.01,0.015,0.005
+KXREDDESTDSEN,Elections,KXREDDESTDSEN-27JAN03-MS,Will Mississippi be the state with the highest 2024 Trump-minus-Harris presidential margin,yes,1793811600,334,0.08,0.875,0.795,0.85,0.92,0.955,0.935
+KXAAAGASED,Economics,KXAAAGASED-26NOV03-4.25,Will average **gas prices** be above $4.25?,no,1791302400,661,0.575,0.22,-0.355,0.21,0.24,0.39,0.41500000000000004
+KXAAAGASED,Economics,KXAAAGASED-26NOV03-4.20,Will average **gas prices** be above $4.20?,no,1793293200,108,0.63,0.235,-0.395,0.03,0.13,0.07500000000000001,0.035
+KXMAMDANIEO,Politics,KXMAMDANIEO-26SEP12-T0,"Will Mamdani sign above 0 executive orders between Sep 6, 2026 and Sep 12, 2026?",yes,1788807600,53,0.945,0.125,-0.82,0.12,0.13,0.125,
+KXMAMDANIEO,Politics,KXMAMDANIEO-26JUN06-T0,"Will Mamdani sign above 0 executive orders between May 31, 2026 and Jun 6, 2026?",no,1780354800,135,0.165,0.565,0.4,0.39,0.4,0.255,0.065
+KXMAMDANIEO,Politics,KXMAMDANIEO-26OCT24-T0,"Will Mamdani sign above 0 executive orders between Oct 18, 2026 and Oct 24, 2026?",no,1792490400,124,0.855,0.18,-0.675,0.16,0.2,0.165,0.035
+KXMAMDANIEO,Politics,KXMAMDANIEO-26OCT03-T0,"Will Mamdani sign above 0 executive orders between Sep 27, 2026 and Oct 3, 2026?",no,1790658000,129,0.055,0.51,0.455,0.5,0.52,0.23,0.07500000000000001
+KXMAMDANIEO,Politics,KXMAMDANIEO-26SEP05-T0,"Will Mamdani sign above 0 executive orders between Aug 30, 2026 and Sep 5, 2026?",yes,1788534000,25,0.075,0.895,0.82,0.85,0.89,0.995,
+KXMAMDANIEO,Politics,KXMAMDANIEO-26APR04-T0,"Will Mamdani sign above 0 executive orders between Mar 29, 2026 and Apr 4, 2026?",no,1775235600,45,0.675,0.265,-0.41,0.23,0.29,0.055,
+KXTRUMPHUANGBACK,Politics,KXTRUMPHUANGBACK-27JAN01-26DEC01,"Will Trump call for Jensen Huang to be reinstated as Nvidia CEO before Dec 1, 2026?",yes,1794931200,132,0.59,0.235,-0.355,0.51,0.53,0.20500000000000002,0.11499999999999999
+KXOAIPERSONALAGENT,Science and Technology,KXOAIPERSONALAGENT-27JAN01-26OCT01,"Will OpenAI release a personal AI agent before Oct 1, 2026?",no,1790467200,100,0.115,0.67,0.555,0.59,0.63,0.62,0.255
+KXLUTNICKOUT,Politics,KXLUTNICKOUT-26SEP-26DEC01,"Will Howard Lutnick be out as Commerce Secretary before Dec 1, 2026?",no,1794614400,413,0.55,0.26,-0.29,0.27,0.28,0.20500000000000002,0.065
+KXLUTNICKOUT,Politics,KXLUTNICKOUT-26MAY01,Will Howard Lutnick leaves Commerce Secretary in before May?,no,1775178000,675,0.045,0.525,0.48,0.29,0.32,0.165,0.125
+KXMINLEAD120,Elections,KXMINLEAD120-26NOV30-SSCA,Will Steve Scalise win the House Minority Leader election for the 120th Congress?,no,1793808000,148,0.13,0.385,0.255,0.35,0.4,0.325,0.23
+KXBRPRESIDENT2,Elections,KXBRPRESIDENT2-BRPRES26-2-FBOL,Will Flávio Bolsonaro finish 2nd in the first round of the 2026 Brazilian presidential ele,no,1791147600,25,0.735,0.1,-0.635,0.02,0.05,,
+KXBRPRESIDENT2,Elections,KXBRPRESIDENT2-BRPRES26-2-LSIL,Will Luiz Inácio Lula da Silva finish 2nd in the first round of the 2026 Brazilian preside,yes,1791147600,25,0.255,0.87,0.615,0.95,0.98,0.995,
+KXRIEMANNRES,Science and Technology,KXRIEMANNRES-40-27JAN01,Will the Riemann Hypothesis be resolved before 2027?,yes,1795212000,89,0.015,0.91,0.895,0.73,0.78,0.825,0.78
+KXRIEMANNRES,Science and Technology,KXRIEMANNRES-40-28JAN01,Will the Riemann Hypothesis be resolved before 2028?,yes,1795201200,92,0.06,0.85,0.79,0.84,0.91,0.935,0.9199999999999999
+KXRIEMANNRES,Science and Technology,KXRIEMANNRES-40-29JAN01,Will the Riemann Hypothesis be resolved before 2029?,yes,1795194000,94,0.085,0.94,0.855,0.9,0.98,0.925,0.935
+KXRIEMANNRES,Science and Technology,KXRIEMANNRES-40-30JAN01,Will the Riemann Hypothesis be resolved before 2030?,yes,1795201200,92,0.205,0.905,0.7,0.91,0.96,0.935,0.925
+KXRIEMANNRES,Science and Technology,KXRIEMANNRES-40-35JAN01,Will the Riemann Hypothesis be resolved before 2035?,yes,1795190400,95,0.44,0.95,0.51,0.91,0.98,0.9550000000000001,0.96
+KXRIEMANNRES,Science and Technology,KXRIEMANNRES-40-40JAN01,Will the Riemann Hypothesis be resolved before 2040?,yes,1795190400,95,0.575,0.95,0.375,0.92,0.98,0.9550000000000001,0.95
+KXTRUMPAIRENAME,Politics,KXTRUMPAIRENAME-26SEP-OCT01,"Will Trump officially rename AI before Oct 1, 2026?",yes,1790096400,172,0.055,0.4,0.345,0.31,0.35,0.28500000000000003,0.30500000000000005
+KXTRUMPAIRENAME,Politics,KXTRUMPAIRENAME-26SEP-NOV01,"Will Trump officially rename AI before Nov 1, 2026?",yes,1790096400,172,0.27,0.64,0.37,0.49,0.54,0.475,0.385
+KXVOTEHEGSETHIMPEACH,Politics,KXVOTEHEGSETHIMPEACH-26OCT-NOV14,Will the House vote on impeaching Pete Hegseth?,yes,1793232000,311,0.68,0.405,-0.275,0.4,0.41,0.405,0.415
+KXVOTEHEGSETHIMPEACH,Politics,KXVOTEHEGSETHIMPEACH-26OCT-JAN01,Will the House vote on impeaching Pete Hegseth?,yes,1793890800,128,0.605,0.865,0.26,0.81,0.83,0.655,0.865
+KXVOTEHEGSETHIMPEACH,Politics,KXVOTEHEGSETHIMPEACH-26OCT-NOV21,Will the House vote on impeaching Pete Hegseth?,yes,1793916000,121,0.455,0.715,0.26,0.68,0.71,0.73,0.845
+KXSENATEWITHIN5,Elections,KXSENATEWITHIN5-26NOV03-FL,Will the 2026 U.S. Senate special election in Florida be decided by 5 percentage points or,yes,1793829600,306,0.555,0.95,0.395,0.93,0.99,0.985,0.99
+KXSENATEWITHIN5,Elections,KXSENATEWITHIN5-26NOV03-SC,Will the 2026 U.S. Senate general election in South Carolina be decided by 5 percentage po,yes,1793829600,166,0.635,0.96,0.325,0.95,0.97,0.995,0.995
+KXSENATEWITHIN5,Elections,KXSENATEWITHIN5-26NOV03-MS,Will the 2026 U.S. Senate general election in Mississippi be decided by 5 percentage point,yes,1793790000,653,0.37,0.95,0.58,0.91,0.99,0.995,0.99
+KXLAMAYORMOV,Elections,KXLAMAYORMOV-26NOV03-NRAM-P11,Will the margin of victory for Nithya Raman in the 2026 Los Angeles mayoral election be be,no,1794258000,436,0.375,0.07,-0.305,0.06,0.09,0.08,0.155
+KXDSENATEWON,Elections,KXDSENATEWON-26NOV03-AL22,Will the number of U.S. Senate seats won by Democratic Party candidates be at least 22 in ,yes,1793804400,325,0.095,0.74,0.645,0.87,0.89,0.89,0.945
+KXDSENATEWON,Elections,KXDSENATEWON-26NOV03-AL21,Will the number of U.S. Senate seats won by Democratic Party candidates be at least 21 in ,yes,1793761200,337,0.22,0.745,0.525,0.85,0.86,0.96,0.985
+KXUSCHINAAIHOTLINE,Politics,KXUSCHINAAIHOTLINE-27-26OCT01,"Will the U.S. and China agree to establish an AI hotline before Oct 1, 2026?",yes,1790442000,96,0.145,0.5,0.355,0.39,0.49,0.33,0.30000000000000004
+KXUSCHINAAIHOTLINE,Politics,KXUSCHINAAIHOTLINE-27-27JAN01,"Will the U.S. and China agree to establish an AI hotline before Jan 1, 2027?",yes,1790470800,88,0.52,0.78,0.26,0.75,0.83,0.7949999999999999,0.795

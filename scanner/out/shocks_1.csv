@@ -1,0 +1,232 @@
+series,category,ticker,title,result,shock_ts,hours_to_close,before,after,move,entry_bid,entry_ask,mid_24h,mid_72h
+SENATEAK,Elections,SENATEAK-26-R,Will Republicans win the Senate race in Alaska?,no,1793808000,323,0.305,0.046,-0.259,0.062,0.069,0.0595,0.03
+SENATEAK,Elections,SENATEAK-26-D,Will Democratics win the Senate race in Alaska?,yes,1793808000,323,0.695,0.957,0.262,0.933,0.934,0.9424999999999999,0.9695
+KXBRPRES,Elections,KXBRPRES-26-FBOL,Will Flávio Bolsonaro win the 2026 Brazilian presidential election?,no,1791147600,508,0.605,0.865,0.26,0.83,0.84,0.825,0.835
+KXBRPRES,Elections,KXBRPRES-26-LULA,Will Luiz Inácio Lula da Silva win the 2026 Brazilian presidential election?,yes,1791147600,508,0.405,0.14,-0.265,0.17,0.18,0.175,0.165
+KXAKSENATE,Elections,KXAKSENATE-26NOV03-DSUL,Will Dan Sullivan win the 2026 Alaska Senate race?,no,1793772000,333,0.315,0.058,-0.257,0.11,0.12,0.0605,0.027
+KXAKSENATE,Elections,KXAKSENATE-26NOV03-MPEL,Will Mary Peltola win the 2026 Alaska Senate race?,yes,1793808000,323,0.695,0.952,0.257,0.936,0.943,0.9395,0.9635
+KXTRUMPADMINLEAVE,Politics,KXTRUMPADMINLEAVE-26DEC31-SWIL,Will Susie WIles leaves Chief of Staff in before 2027?,yes,1793815200,59,0.365,0.62,0.255,0.62,0.63,0.475,
+KXTRUMPADMINLEAVE,Politics,KXTRUMPADMINLEAVE-26DEC31-SMIL,Will Stephen Miller leaves Deputy Chief of Staff in before 2027?,yes,1793995200,67,0.255,0.949,0.694,0.955,0.956,0.9615,
+KXTRUMPADMINLEAVE,Politics,KXTRUMPADMINLEAVE-26DEC31-TBLA,Will Todd Blanche leaves Deputy Attorney General in before 2027?,yes,1785733200,182,0.585,0.86,0.275,0.85,0.86,0.9145000000000001,0.903
+KXTRUMPADMINLEAVE,Politics,KXTRUMPADMINLEAVE-26DEC31-PBON,Will Pam Bondi leaves Attorney General in before 2027?,yes,1775109600,132,0.465,0.715,0.25,0.69,0.73,0.995,0.995
+KXTRUMPADMINLEAVE,Politics,KXTRUMPADMINLEAVE-26DEC31-KNOE,Will Kristi Noem leaves Secretary of Homeland Security in before 2027?,yes,1772733600,456,0.52,0.77,0.25,0.99,1.0,0.995,0.995
+KXMIDTERMMOV,Elections,KXMIDTERMMOV-MISEND-P3,Will the margin of victory for Democrats in the U.S. Senate election in Michigan be at lea,yes,1793764800,470,0.61,0.9,0.29,0.86,0.89,0.9984999999999999,0.999
+KXMIDTERMMOV,Elections,KXMIDTERMMOV-MISEND-P5,Will the margin of victory for Democrats in the U.S. Senate election in Michigan be at lea,yes,1793757600,472,0.475,0.845,0.37,0.59,0.67,0.9895,0.996
+KXMIDTERMMOV,Elections,KXMIDTERMMOV-MISEND-P4,Will the margin of victory for Democrats in the U.S. Senate election in Michigan be at lea,yes,1793757600,472,0.565,0.898,0.333,0.8,0.89,0.9935,0.998
+KXMIDTERMMOV,Elections,KXMIDTERMMOV-MISEND-P6,Will the margin of victory for Democrats in the U.S. Senate election in Michigan be at lea,yes,1793757600,472,0.415,0.695,0.28,0.22,0.23,0.9795,0.995
+KXMIDTERMMOV,Elections,KXMIDTERMMOV-MISEND-P7,Will the margin of victory for Democrats in the U.S. Senate election in Michigan be at lea,yes,1793757600,472,0.325,0.635,0.31,0.13,0.14,0.85,0.9445
+KXMIDTERMMOV,Elections,KXMIDTERMMOV-FLSENR-P8,Will the margin of victory for Republicans in the U.S. Senate election in Florida be at le,no,1793757600,325,0.32,0.04,-0.28,0.0,0.084,0.0015,0.01
+KXMIDTERMMOV,Elections,KXMIDTERMMOV-MISEND-P3.5,Will the margin of victory for Democrats in the U.S. Senate election in Michigan be at lea,yes,1793757600,472,0.61,0.879,0.269,0.84,0.88,0.9944999999999999,0.9984999999999999
+KXMIDTERMMOV,Elections,KXMIDTERMMOV-MISEND-P5.5,Will the margin of victory for Democrats in the U.S. Senate election in Michigan be at lea,yes,1793757600,472,0.44,0.755,0.315,0.64,0.65,0.9904999999999999,0.9964999999999999
+KXMIDTERMMOV,Elections,KXMIDTERMMOV-FLSENR-P6,Will the margin of victory for Republicans in the U.S. Senate election in Florida be at le,no,1793754000,326,0.455,0.125,-0.33,0.05,0.06,0.0035,0.006
+KXMIDTERMMOV,Elections,KXMIDTERMMOV-FLGOVR-P3,Will the margin of victory for Republicans in the governor election in Florida be at least,no,1793757600,325,0.455,0.038,-0.417,0.003,0.039,0.013000000000000001,0.0095
+KXMIDTERMMOV,Elections,KXMIDTERMMOV-MISEND-P4.5,Will the margin of victory for Democrats in the U.S. Senate election in Michigan be at lea,yes,1793757600,472,0.51,0.85,0.34,0.6,0.67,0.9904999999999999,0.9975
+KXMIDTERMMOV,Elections,KXMIDTERMMOV-FLGOVR-P0.5,Will the margin of victory for Republicans in the governor election in Florida be at least,yes,1793757600,325,0.64,0.95,0.31,0.956,0.978,0.99,0.9995
+KXMIDTERMMOV,Elections,KXMIDTERMMOV-MISEND-P2.5,Will the margin of victory for Democrats in the U.S. Senate election in Michigan be at lea,yes,1793772000,468,0.69,0.947,0.257,0.981,0.995,0.9975,0.9984999999999999
+KXMIDTERMMOV,Elections,KXMIDTERMMOV-MESEND-P3,Will the margin of victory for Democrats in the U.S. Senate election in Maine be at least ,yes,1793768400,473,0.505,0.77,0.265,0.921,0.978,0.9924999999999999,0.9764999999999999
+KXMIDTERMMOV,Elections,KXMIDTERMMOV-FLSENR-P7.5,Will the margin of victory for Republicans in the U.S. Senate election in Florida be at le,no,1793757600,325,0.35,0.042,-0.308,0.0,0.095,0.0015,0.015
+KXMIDTERMMOV,Elections,KXMIDTERMMOV-MSSENR-P7,Will the margin of victory for Republicans in the U.S. Senate election in Mississippi be a,no,1793768400,186,0.465,0.085,-0.38,0.0,0.074,0.0015,0.0025
+KXMIDTERMMOV,Elections,KXMIDTERMMOV-AKSENMPEL-P4.5,Will the margin of victory for Mary Peltola in the U.S. Senate election in Alaska be at le,no,1794416400,293,0.535,0.23,-0.305,0.22,0.3,0.38,0.555
+KXMIDTERMMOV,Elections,KXMIDTERMMOV-MISEND-P8,Will the margin of victory for Democrats in the U.S. Senate election in Michigan be at lea,no,1793757600,472,0.265,0.565,0.3,0.12,0.22,0.069,0.0195
+KXMIDTERMMOV,Elections,KXMIDTERMMOV-FLSENR-P5,Will the margin of victory for Republicans in the U.S. Senate election in Florida be at le,no,1793754000,326,0.545,0.08,-0.465,0.0,0.01,0.007,0.001
+KXSPACEXCOUNT,Science and Technology,KXSPACEXCOUNT-26MARB-15,How many launches will SpaceX have in March?,no,1772892000,600,0.425,0.69,0.265,0.64,0.71,0.635,0.495
+KXSPACEXCOUNT,Science and Technology,KXSPACEXCOUNT-26MAY-12,How many launches will SpaceX have in 2026?,no,1778176800,596,0.74,0.475,-0.265,0.47,0.48,0.16,0.37
+KXSPACEXCOUNT,Science and Technology,KXSPACEXCOUNT-26JUN-14,How many launches will SpaceX have in 2026?,no,1781186400,480,0.195,0.46,0.265,0.42,0.43,0.455,0.5
+KXSPACEXCOUNT,Science and Technology,KXSPACEXCOUNT-26APR-12,How many launches will SpaceX have in 2026?,no,1775775600,519,0.59,0.305,-0.285,0.24,0.29,0.235,0.355
+KXSPACEXCOUNT,Science and Technology,KXSPACEXCOUNT-26AUG-13,How many launches will SpaceX have in Aug 2026?,no,1787252400,283,0.625,0.295,-0.33,0.07,0.1,0.155,0.135
+KXSPACEXCOUNT,Science and Technology,KXSPACEXCOUNT-26FEB-12,How many launches will SpaceX have in Feb 2026?,no,1770069600,641,0.725,0.41,-0.315,0.37,0.44,0.32,0.165
+KXSPACEXCOUNT,Science and Technology,KXSPACEXCOUNT-26JAN-12,How many launches will SpaceX have in 2026?,no,1768186800,492,0.63,0.38,-0.25,0.45,0.52,0.47,0.33499999999999996
+KXSPACEXCOUNT,Science and Technology,KXSPACEXCOUNT-26FEB-13,How many launches will SpaceX have in Feb 2026?,no,1770069600,641,0.57,0.26,-0.31,0.23,0.27,0.14500000000000002,0.095
+KXSPACEXCOUNT,Science and Technology,KXSPACEXCOUNT-26MAY-13,How many launches will SpaceX have in 2026?,no,1778007600,643,0.48,0.22,-0.26,0.23,0.24,0.175,0.055
+KXSPACEXCOUNT,Science and Technology,KXSPACEXCOUNT-26MAY-11,How many launches will SpaceX have in 2026?,yes,1779094800,341,0.765,0.47,-0.295,0.45,0.5,0.255,0.79
+KXSPACEXCOUNT,Science and Technology,KXSPACEXCOUNT-26JUN-15,How many launches will SpaceX have in 2026?,no,1781593200,367,0.075,0.335,0.26,0.21,0.22,0.11499999999999999,0.095
+KXSPACEXCOUNT,Science and Technology,KXSPACEXCOUNT-26MARB-16,How many launches will SpaceX have in March?,no,1773007200,568,0.27,0.535,0.265,0.52,0.55,0.27,0.22499999999999998
+KXSPACEXCOUNT,Science and Technology,KXSPACEXCOUNT-26MARB-14,How many launches will SpaceX have in March?,yes,1773766800,357,0.53,0.88,0.35,0.92,0.95,0.885,0.755
+KXSPACEXCOUNT,Science and Technology,KXSPACEXCOUNT-26FEB-10,How many launches will SpaceX have in Feb 2026?,yes,1770429600,541,0.565,0.835,0.27,0.83,0.84,0.78,0.84
+KXSPACEXCOUNT,Science and Technology,KXSPACEXCOUNT-26APR-13,How many launches will SpaceX have in 2026?,no,1775318400,646,0.72,0.46,-0.26,0.47,0.51,0.535,0.22999999999999998
+KXSPACEXCOUNT,Science and Technology,KXSPACEXCOUNT-26APR-10,How many launches will SpaceX have in 2026?,yes,1776362400,356,0.835,0.585,-0.25,0.64,0.69,0.825,0.855
+KXSPACEXCOUNT,Science and Technology,KXSPACEXCOUNT-26JUL-13,How many launches will SpaceX have in 2026?,yes,1784300400,359,0.875,0.625,-0.25,0.68,0.71,0.725,0.765
+KXSPACEXCOUNT,Science and Technology,KXSPACEXCOUNT-26JUN-13,How many launches will SpaceX have in 2026?,yes,1780675200,622,0.285,0.585,0.3,0.6,0.62,0.615,0.635
+KXSPACEXCOUNT,Science and Technology,KXSPACEXCOUNT-26JAN-13,How many launches will SpaceX have in 2026?,no,1769014800,262,0.07,0.335,0.265,0.31,0.35,0.295,0.12
+KXSPACEXCOUNT,Science and Technology,KXSPACEXCOUNT-26SEP-8,How many launches will SpaceX have in Sep 2026?,no,1789578000,357,0.855,0.58,-0.275,0.54,0.59,0.38,0.405
+KXSPACEXCOUNT,Science and Technology,KXSPACEXCOUNT-26FEB-14,How many launches will SpaceX have in Feb 2026?,no,1770069600,641,0.38,0.125,-0.255,0.1,0.15,0.07,0.025
+KXSPACEXCOUNT,Science and Technology,KXSPACEXCOUNT-26OCT-10,How many launches will SpaceX have in Oct 2026?,yes,1791028800,698,0.72,0.44,-0.28,0.4,0.45,0.44999999999999996,0.19
+KXSPACEXCOUNT,Science and Technology,KXSPACEXCOUNT-26NOV-8,How many launches will SpaceX have in Nov 2026?,no,1793743200,665,0.735,0.475,-0.26,0.46,0.48,0.54,0.545
+KXSPACEXCOUNT,Science and Technology,KXSPACEXCOUNT-26SEP-9,How many launches will SpaceX have in Sep 2026?,no,1788883200,550,0.755,0.495,-0.26,0.46,0.52,0.375,0.345
+KXSPACEXCOUNT,Science and Technology,KXSPACEXCOUNT-26NOV-7,How many launches will SpaceX have in Nov 2026?,yes,1795021200,310,0.785,0.465,-0.32,0.49,0.53,0.645,0.66
+KXSPACEXCOUNT,Science and Technology,KXSPACEXCOUNT-26SEP-7,How many launches will SpaceX have in Sep 2026?,yes,1790125200,205,0.965,0.71,-0.255,0.73,0.75,0.765,0.755
+KXSPACEXCOUNT,Science and Technology,KXSPACEXCOUNT-25DEC-14,How many launches will SpaceX have in December 2025?,no,1765386000,518,0.695,0.945,0.25,0.9,0.94,0.97,0.9199999999999999
+KXSUEZWEEKLY,Politics,KXSUEZWEEKLY-26NOV15-T330,"Will there be more than 330 transit calls through the Suez Canal from Nov 9, 2026 to Nov 1",no,1794628800,82,0.265,0.525,0.26,0.53,0.54,0.535,0.33999999999999997
+KXSUEZWEEKLY,Politics,KXSUEZWEEKLY-26NOV29-T310,"Will there be more than 310 transit calls through the Suez Canal from Nov 23, 2026 to Nov ",no,1795410000,201,0.645,0.385,-0.26,0.38,0.4,0.53,0.615
+KXSUEZWEEKLY,Politics,KXSUEZWEEKLY-26NOV15-T300,"Will there be more than 300 transit calls through the Suez Canal from Nov 9, 2026 to Nov 1",yes,1794423600,139,0.375,0.645,0.27,0.64,0.74,0.7150000000000001,0.895
+KXSUEZWEEKLY,Politics,KXSUEZWEEKLY-26NOV29-T300,"Will there be more than 300 transit calls through the Suez Canal from Nov 23, 2026 to Nov ",no,1795431600,195,0.825,0.565,-0.26,0.56,0.58,0.825,0.875
+KXSUEZWEEKLY,Politics,KXSUEZWEEKLY-26NOV29-T320,"Will there be more than 320 transit calls through the Suez Canal from Nov 23, 2026 to Nov ",no,1795525200,169,0.21,0.495,0.285,0.61,0.62,0.415,0.25
+KXSUEZWEEKLY,Politics,KXSUEZWEEKLY-26NOV22-T310,"Will there be more than 310 transit calls through the Suez Canal from Nov 16, 2026 to Nov ",yes,1794736800,220,0.37,0.7,0.33,0.7,0.72,0.685,0.325
+KXSUEZWEEKLY,Politics,KXSUEZWEEKLY-26NOV22-T330,"Will there be more than 330 transit calls through the Suez Canal from Nov 16, 2026 to Nov ",no,1794690000,233,0.07,0.43,0.36,0.27,0.31,0.305,0.095
+KXSUEZWEEKLY,Politics,KXSUEZWEEKLY-26NOV15-T290,"Will there be more than 290 transit calls through the Suez Canal from Nov 9, 2026 to Nov 1",yes,1794423600,139,0.58,0.85,0.27,0.83,0.91,0.935,0.975
+KXSUEZWEEKLY,Politics,KXSUEZWEEKLY-26NOV22-T300,"Will there be more than 300 transit calls through the Suez Canal from Nov 16, 2026 to Nov ",yes,1794693600,232,0.6,0.865,0.265,0.85,0.87,0.795,0.775
+KXSUEZWEEKLY,Politics,KXSUEZWEEKLY-26OCT18-T300,"Will there be more than 300 transit calls through the Suez Canal from Oct 12, 2026 to Oct ",yes,1791993600,141,0.285,0.625,0.34,0.65,0.66,0.665,0.605
+KXSUEZWEEKLY,Politics,KXSUEZWEEKLY-26NOV15-T320,"Will there be more than 320 transit calls through the Suez Canal from Nov 9, 2026 to Nov 1",yes,1794618000,85,0.45,0.71,0.26,0.77,0.78,0.69,0.775
+KXSUEZWEEKLY,Politics,KXSUEZWEEKLY-26NOV22-T320,"Will there be more than 320 transit calls through the Suez Canal from Nov 16, 2026 to Nov ",no,1794700800,230,0.185,0.485,0.3,0.46,0.55,0.535,0.275
+KXSUEZWEEKLY,Politics,KXSUEZWEEKLY-26OCT18-T280,"Will there be more than 280 transit calls through the Suez Canal from Oct 12, 2026 to Oct ",yes,1791975600,146,0.585,0.84,0.255,0.82,0.91,0.88,0.855
+KXSUEZWEEKLY,Politics,KXSUEZWEEKLY-26OCT18-T290,"Will there be more than 290 transit calls through the Suez Canal from Oct 12, 2026 to Oct ",yes,1792000800,139,0.455,0.735,0.28,0.75,0.79,0.815,0.795
+KXSUEZWEEKLY,Politics,KXSUEZWEEKLY-26OCT25-T300,"Will there be more than 300 transit calls through the Suez Canal from Oct 19, 2026 to Oct ",no,1792476000,175,0.625,0.365,-0.26,0.35,0.38,0.375,0.345
+KXCPIYOY,Economics,KXCPIYOY-25JUL-T2.7,Will the rate of CPI inflation be above 2.7% for the year ending in July 2025?,no,1752609600,664,0.39,0.665,0.275,0.66,0.68,0.655,0.625
+KXCPIYOY,Economics,KXCPIYOY-25OCT-T3.0,Will the rate of CPI inflation be above 3.0% for the year ending in October 2025?,yes,1761321600,477,0.54,0.26,-0.28,0.25,0.27,0.6799999999999999,0.645
+KXCPIYOY,Economics,KXCPIYOY-25JUL-T2.6,Will the rate of CPI inflation be above 2.6% for the year ending in July 2025?,yes,1752670800,647,0.64,0.9,0.26,0.89,0.94,0.905,0.865
+KXCPIYOY,Economics,KXCPIYOY-25AUG-T2.9,Will the rate of CPI inflation be above 2.9% for the year ending in August 2025?,no,1755082800,697,0.475,0.175,-0.3,0.16,0.18,0.16999999999999998,0.16
+KXCPIYOY,Economics,KXCPIYOY-25OCT-T3.1,Will the rate of CPI inflation be above 3.1% for the year ending in October 2025?,yes,1761368400,464,0.17,0.48,0.31,0.47,0.49,0.46499999999999997,0.355
+KXCPIYOY,Economics,KXCPIYOY-26MAR-T3.3,Will the rate of CPI inflation be above 3.3% for the year ending in March 2026?,no,1773961200,518,0.395,0.665,0.27,0.66,0.67,0.475,0.475
+KXCPIYOY,Economics,KXCPIYOY-26JUN-T3.8,Will the rate of CPI inflation be above 3.8% for the year ending in June 2026?,no,1781600400,675,0.67,0.325,-0.345,0.42,0.44,0.365,0.39
+KXCPIYOY,Economics,KXCPIYOY-26JUN-T3.9,Will the rate of CPI inflation be above 3.9% for the year ending in June 2026?,no,1781568000,684,0.375,0.1,-0.275,0.09,0.19,0.135,0.175
+KXCPIYOY,Economics,KXCPIYOY-26MAR-T3.0,Will the rate of CPI inflation be above 3.0% for the year ending in March 2026?,yes,1773342000,690,0.375,0.73,0.355,0.71,0.74,0.795,0.78
+KXCPIYOY,Economics,KXCPIYOY-26APR-T3.6,Will the rate of CPI inflation be above 3.6% for the year ending in April 2026?,yes,1776193200,665,0.775,0.525,-0.25,0.54,0.55,0.53,0.365
+KXEOWEEK,Politics,KXEOWEEK-26JAN17,"Will the President sign  Executive Orders between Jan 11, 2026 and Jan 17, 2026?",yes,1768514400,44,0.65,0.965,0.315,0.96,0.97,0.995,
+KXEOWEEK,Politics,KXEOWEEK-26JAN10,"Will the President sign  Executive Orders between Jan 4, 2026 and Jan 10, 2026?",yes,1767794400,87,0.61,0.86,0.25,0.77,0.8,0.94,0.875
+KXEOWEEK,Politics,KXEOWEEK-26JAN31,"Will the President sign  Executive Orders between Jan 25, 2026 and Jan 31, 2026?",yes,1769670000,70,0.735,0.425,-0.31,0.42,0.43,0.975,
+KXEOWEEK,Politics,KXEOWEEK-26FEB07,"Will the President sign more than 0 Executive Orders between Feb 1, 2026 and Feb 7, 2026?",yes,1770314400,59,0.765,0.485,-0.28,0.54,0.6,0.8300000000000001,
+KXEOWEEK,Politics,KXEOWEEK-25OCT19,"Will the President sign above 0 Executive Orders between Oct 12, 2025 and Oct 19, 2025?",yes,1760446800,124,0.75,0.435,-0.315,0.41,0.46,0.41000000000000003,0.8999999999999999
+KXEOWEEK,Politics,KXEOWEEK-25NOV08,"Will the President sign  Executive Orders between Nov 2, 2025 and Nov 8, 2025?",yes,1762362000,48,0.49,0.79,0.3,0.78,0.81,0.975,
+KXEOWEEK,Politics,KXEOWEEK-25NOV15,"Will the President sign  Executive Orders between Nov 9, 2025 and Nov 15, 2025?",yes,1762977600,81,0.655,0.95,0.295,0.93,0.96,0.975,0.99
+KXEOWEEK,Politics,KXEOWEEK-26APR25-0,"Will the President sign more than 0 Executive Orders between Apr 19, 2026 and Apr 25, 2026",no,1776895200,310,0.765,0.485,-0.28,0.62,0.63,0.625,0.035
+KXEOWEEK,Politics,KXEOWEEK-26JAN03,"Will the President sign more than 0 Executive Orders between Dec 28, 2025 and Jan 3, 2026?",no,1767391200,31,0.205,0.885,0.68,0.29,0.37,0.2,
+KXEOWEEK,Politics,KXEOWEEK-26MAY09-0,"Will the President sign more than 0 Executive Orders between May 3, 2026 and May 9, 2026?",no,1778205600,386,0.895,0.63,-0.265,0.24,0.28,0.025,0.005
+KXEOWEEK,Politics,KXEOWEEK-25DEC06,"Will the President sign  Executive Orders between Nov 30, 2025 and Dec 6, 2025?",yes,1764615600,130,0.55,0.9,0.35,0.96,0.97,0.76,0.30000000000000004
+KXEOWEEK,Politics,KXEOWEEK-26MAY16-0,"Will the President sign more than 0 Executive Orders between May 10, 2026 and May 16, 2026",no,1778529600,306,0.675,0.925,0.25,0.86,0.89,0.22,0.10500000000000001
+KXEOWEEK,Politics,KXEOWEEK-26APR11-0,"Will the President sign more than 0 Executive Orders between Apr 5, 2026 and Apr 11, 2026?",no,1775682000,247,0.81,0.51,-0.3,0.5,0.52,0.125,0.05
+KXEOWEEK,Politics,KXEOWEEK-26APR04-1,"Will the President sign more than 1 Executive Orders between Mar 29, 2026 and Apr 4, 2026?",yes,1775145600,199,0.395,0.95,0.555,0.92,0.96,0.265,0.995
+KXEOWEEK,Politics,KXEOWEEK-26APR18-0,"Will the President sign more than 0 Executive Orders between Apr 12, 2026 and Apr 18, 2026",yes,1776294000,192,0.755,0.43,-0.325,0.38,0.44,0.615,0.995
+KXEOWEEK,Politics,KXEOWEEK-26MAY16-1,"Will the President sign more than 1 Executive Orders between May 10, 2026 and May 16, 2026",no,1778464800,324,0.145,0.65,0.505,0.58,0.63,0.08499999999999999,0.055
+KXEOWEEK,Politics,KXEOWEEK-26OCT24-1,"Will the President sign more than 1 Executive Orders between Oct 18, 2026 and Oct 24, 2026",yes,1792350000,235,0.015,0.325,0.31,0.41,0.42,0.85,0.665
+KXEOWEEK,Politics,KXEOWEEK-26AUG29-2,"Will the President sign more than 2 Executive Orders between Aug 23, 2026 and Aug 29, 2026",yes,1787936400,167,0.23,0.94,0.71,0.93,0.97,0.955,0.94
+KXEOWEEK,Politics,KXEOWEEK-26JUL18-0,"Will the President sign more than 0 Executive Orders between Jul 12, 2026 and Jul 18, 2026",no,1783983600,232,0.9,0.455,-0.445,0.44,0.47,0.20500000000000002,0.245
+KXEOWEEK,Politics,KXEOWEEK-25DEC13,"Will the President sign  Executive Orders between Dec 7, 2025 and Dec 13, 2025?",yes,1765281600,113,0.61,0.895,0.285,0.89,0.91,0.795,0.99
+KXEOWEEK,Politics,KXEOWEEK-26OCT24-2,"Will the President sign more than 2 Executive Orders between Oct 18, 2026 and Oct 24, 2026",no,1792353600,474,0.015,0.325,0.31,0.32,0.33,0.265,0.22999999999999998
+KXEOWEEK,Politics,KXEOWEEK-26MAY02-0,"Will the President sign more than 0 Executive Orders between Apr 26, 2026 and May 2, 2026?",yes,1777521600,136,0.645,0.93,0.285,0.93,0.95,0.995,0.995
+KXEOWEEK,Politics,KXEOWEEK-26MAY30-2,"Will the President sign more than 2 Executive Orders between May 24, 2026 and May 30, 2026",no,1779627600,460,0.05,0.515,0.465,0.51,0.52,0.265,0.07500000000000001
+KXEOWEEK,Politics,KXEOWEEK-26JUL18-1,"Will the President sign more than 1 Executive Orders between Jul 12, 2026 and Jul 18, 2026",no,1783990800,230,0.575,0.305,-0.27,0.3,0.31,0.14500000000000002,0.165
+KXEOWEEK,Politics,KXEOWEEK-26FEB28-0,"Will the President sign exactly 0 Executive Orders between Feb 22, 2026 and Feb 28, 2026?",yes,1772042400,251,0.075,0.395,0.32,0.38,0.4,0.855,0.875
+KXEOWEEK,Politics,KXEOWEEK-26MAY09-1,"Will the President sign more than 1 Executive Orders between May 3, 2026 and May 9, 2026?",no,1778209200,385,0.8,0.06,-0.74,0.04,0.09,0.035,0.005
+KXEOWEEK,Politics,KXEOWEEK-26JUN13-0,"Will the President sign more than 0 Executive Orders between Jun 7, 2026 and Jun 13, 2026?",no,1781154000,346,0.695,0.435,-0.26,0.43,0.44,0.76,0.07
+KXEOWEEK,Politics,KXEOWEEK-26OCT31-0,"Will the President sign more than 0 Executive Orders between Oct 25, 2026 and Oct 31, 2026",no,1793113200,431,0.705,0.435,-0.27,0.43,0.44,0.5700000000000001,0.185
+KXEOWEEK,Politics,KXEOWEEK-26NOV07-1,"Will the President sign more than 1 Executive Orders between Nov 1, 2026 and Nov 7, 2026?",no,1793862000,392,0.56,0.27,-0.29,0.2,0.3,0.030000000000000002,0.01
+KXEOWEEK,Politics,KXEOWEEK-26NOV14-0,"Will the President sign more than 0 Executive Orders between Nov 8, 2026 and Nov 14, 2026?",no,1794142800,433,0.565,0.875,0.31,0.88,0.89,0.8300000000000001,0.395
+KXEOWEEK,Politics,KXEOWEEK-26NOV07-0,"Will the President sign more than 0 Executive Orders between Nov 1, 2026 and Nov 7, 2026?",no,1793851200,395,0.785,0.525,-0.26,0.51,0.54,0.15500000000000003,0.015
+KXEOWEEK,Politics,KXEOWEEK-26OCT17-0,"Will the President sign more than 0 Executive Orders between Oct 11, 2026 and Oct 17, 2026",yes,1791907200,190,0.725,0.345,-0.38,0.31,0.38,0.395,0.075
+KXEOWEEK,Politics,KXEOWEEK-26JUL18-2,"Will the President sign more than 2 Executive Orders between Jul 12, 2026 and Jul 18, 2026",no,1783868400,264,0.5,0.235,-0.265,0.23,0.24,0.225,0.055
+KXEOWEEK,Politics,KXEOWEEK-26AUG15-1,"Will the President sign more than 1 Executive Orders between Aug 9, 2026 and Aug 15, 2026?",no,1786658400,376,0.515,0.115,-0.4,0.11,0.12,0.05,0.015
+KXEOWEEK,Politics,KXEOWEEK-26MAR07-1,"Will the President sign at least 1 Executive Orders between Mar 1, 2026 and Mar 7, 2026?",yes,1772737200,226,0.885,0.55,-0.335,0.56,0.59,0.905,0.995
+KXEOWEEK,Politics,KXEOWEEK-26SEP12-2,"Will the President sign more than 2 Executive Orders between Sep 6, 2026 and Sep 12, 2026?",no,1788897600,307,0.215,0.515,0.3,0.44,0.49,0.235,0.09
+KXEOWEEK,Politics,KXEOWEEK-26NOV14-1,"Will the President sign more than 1 Executive Orders between Nov 8, 2026 and Nov 14, 2026?",no,1794175200,424,0.255,0.58,0.325,0.56,0.6,0.395,0.245
+KXEOWEEK,Politics,KXEOWEEK-26JUL04-0,"Will the President sign more than 0 Executive Orders between Jun 28, 2026 and Jul 4, 2026?",no,1782828000,432,0.965,0.475,-0.49,0.43,0.47,0.53,0.14
+KXPAYROLLS,Economics,KXPAYROLLS-25SEP-T75000,Will above 75000 jobs be added in September 2025?,yes,1757088000,668,0.5,0.24,-0.26,0.21,0.27,0.24,0.24
+KXPAYROLLS,Economics,KXPAYROLLS-25SEP-T50000,Will above 50000 jobs be added in September 2025?,yes,1757088000,668,0.66,0.405,-0.255,0.39,0.42,0.405,0.41000000000000003
+KXCBDECISIONCANADA,Economics,KXCBDECISIONCANADA-26OCT-H0,Will Bank of Canada maintain the current rate at their October 2026 meeting?,no,1792429200,212,0.825,0.45,-0.375,0.3,0.31,0.305,0.165
+KXCBDECISIONCANADA,Economics,KXCBDECISIONCANADA-26OCT-H25,Will Bank of Canada hike rates by 25bps at their October 2026 meeting?,yes,1792429200,212,0.175,0.54,0.365,0.7,0.71,0.675,0.825
+KXGOOGVREQ,Science and Technology,KXGOOGVREQ-30NOV26-T9P9,Google Vercel share of AI Gateway requests across the top labs above 9.9%,yes,1795921200,50,0.53,0.805,0.275,0.81,0.85,0.585,
+KXOPENVSPEND,Science and Technology,KXOPENVSPEND-16OCT26-T15P8,OpenAI Vercel share of AI Gateway spend across the top labs above 15.8%,no,1791964800,68,0.85,0.58,-0.27,0.56,0.66,0.6000000000000001,
+KXOPENVSPEND,Science and Technology,KXOPENVSPEND-16OCT26-T14P2,OpenAI Vercel share of AI Gateway spend across the top labs above 14.2%,no,1792087200,34,0.855,0.585,-0.27,0.58,0.59,0.045000000000000005,
+KXOPENVSPEND,Science and Technology,KXOPENVSPEND-16OCT26-T15P5,OpenAI Vercel share of AI Gateway spend across the top labs above 15.5%,no,1792036800,48,0.865,0.51,-0.355,0.56,0.66,0.03,
+KXOPENVSPEND,Science and Technology,KXOPENVSPEND-16OCT26-T16P5,OpenAI Vercel share of AI Gateway spend across the top labs above 16.5%,no,1792000800,58,0.765,0.515,-0.25,0.49,0.54,0.28500000000000003,
+KXOPENVSPEND,Science and Technology,KXOPENVSPEND-24OCT26-T12P4,OpenAI Vercel share of AI Gateway spend across the top labs above 12.4%,yes,1792724400,49,0.66,0.925,0.265,0.88,0.97,0.8400000000000001,
+KXOPENVSPEND,Science and Technology,KXOPENVSPEND-16OCT26-T17P9,OpenAI Vercel share of AI Gateway spend across the top labs above 17.9%,no,1792011600,55,0.595,0.315,-0.28,0.33,0.39,0.125,
+KXOPENVSPEND,Science and Technology,KXOPENVSPEND-16OCT26-T19P6,OpenAI Vercel share of AI Gateway spend across the top labs above 19.6%,no,1792065600,40,0.405,0.1,-0.305,0.07,0.13,0.02,
+KXLAGOVISITCOUNT,Politics,KXLAGOVISITCOUNT-26NOV-5,How many times will Donald Trump visit Mar-a-Lago in Nov 2026?,yes,1794250800,365,0.34,0.645,0.305,0.67,0.68,0.765,0.8999999999999999
+KXLAGOVISITCOUNT,Politics,KXLAGOVISITCOUNT-26NOV-4,How many times will Donald Trump visit Mar-a-Lago in Nov 2026?,no,1793793600,492,0.255,0.535,0.28,0.51,0.56,0.5,0.51
+KXLAGOVISITCOUNT,Politics,KXLAGOVISITCOUNT-26NOV-3,How many times will Donald Trump visit Mar-a-Lago in Nov 2026?,no,1793714400,220,0.135,0.42,0.285,0.39,0.47,0.25,0.24
+KXHORMUZMAX,Politics,KXHORMUZMAX-26JUL19-JUL14,Will July 14 be the day with the most transit calls through the Strait of Hormuz (7/13 - 7,no,1784217600,117,0.2,0.77,0.57,0.76,0.78,0.76,0.895
+KXHORMUZMAX,Politics,KXHORMUZMAX-26NOV08-NOV06,Will November 6 be the day with the most transit calls through the Strait of Hormuz (11/2 ,yes,1793998800,89,0.17,0.45,0.28,0.44,0.49,0.455,0.6950000000000001
+KXHORMUZMAX,Politics,KXHORMUZMAX-26JUL19-JUL13,Will July 13 be the day with the most transit calls through the Strait of Hormuz (7/13 - 7,no,1784152800,135,0.355,0.09,-0.265,0.04,0.12,0.025,0.035
+KXHORMUZMAX,Politics,KXHORMUZMAX-26JUL26-JUL20,Will July 20 be the day with the most transit calls through the Strait of Hormuz (7/20 - 7,no,1785596400,70,0.58,0.235,-0.345,0.23,0.28,0.12000000000000001,
+KXFOURSTATESEN,Elections,KXFOURSTATESEN-26NOV03-TTTT,Will Democrats win all four?,yes,1793779200,332,0.45,0.82,0.37,0.84,0.88,0.946,0.9664999999999999
+KXTRUMPENDORSEMENTS,Politics,KXTRUMPENDORSEMENTS-26JUL18-A10,Will Trump endorse at least 10 people on Truth Social this week?,no,1783976400,137,0.165,0.595,0.43,0.7,0.77,0.765,0.5
+KXTRUMPENDORSEMENTS,Politics,KXTRUMPENDORSEMENTS-26SEP25-A5,Will Trump endorse at least 5 people on Truth Social this week?,no,1790269200,45,0.8,0.505,-0.295,0.48,0.53,0.41000000000000003,
+KXTRUMPENDORSEMENTS,Politics,KXTRUMPENDORSEMENTS-26MAY09-A3,Will Trump endorse at least 3 people on Truth Social this week?,no,1778040000,106,0.935,0.435,-0.5,0.43,0.44,0.46499999999999997,0.385
+KXTRUMPENDORSEMENTS,Politics,KXTRUMPENDORSEMENTS-26JUL18-A15,Will Trump endorse at least 15 people on Truth Social this week?,no,1783976400,137,0.085,0.455,0.37,0.67,0.68,0.475,0.305
+KXTRUMPENDORSEMENTS,Politics,KXTRUMPENDORSEMENTS-26OCT23-A10,Will Trump endorse at least 10 people on Truth Social this week?,yes,1792429200,58,0.6,0.935,0.335,0.91,0.96,0.965,
+KXTRUMPENDORSEMENTS,Politics,KXTRUMPENDORSEMENTS-26JUL18-A20,Will Trump endorse at least 20 people on Truth Social this week?,no,1783976400,137,0.065,0.35,0.285,0.49,0.51,0.065,0.055
+KXTRUMPENDORSEMENTS,Politics,KXTRUMPENDORSEMENTS-26AUG28-A3,Will Trump endorse at least 3 people on Truth Social this week?,yes,1787580000,120,0.355,0.745,0.39,0.73,0.76,0.735,0.995
+KXTRUMPENDORSEMENTS,Politics,KXTRUMPENDORSEMENTS-26JUN20-A20,Will Trump endorse at least 20 people on Truth Social this week?,yes,1781535600,143,0.145,0.47,0.325,0.46,0.47,0.26,0.975
+KXTRUMPENDORSEMENTS,Politics,KXTRUMPENDORSEMENTS-26AUG01-A5,Will Trump endorse at least 5 people on Truth Social this week?,no,1785438000,67,0.815,0.54,-0.275,0.34,0.37,0.345,
+KXTRUMPENDORSEMENTS,Politics,KXTRUMPENDORSEMENTS-26AUG14-A25,Will Trump endorse at least 25 people on Truth Social this week?,yes,1786579200,62,0.095,0.95,0.855,0.94,0.99,0.995,
+KXTRUMPENDORSEMENTS,Politics,KXTRUMPENDORSEMENTS-26NOV13-A1,Will Trump endorse at least 1 people on Truth Social this week?,no,1794297600,102,0.48,0.22,-0.26,0.2,0.24,0.21500000000000002,0.035
+KXTRUMPENDORSEMENTS,Politics,KXTRUMPENDORSEMENTS-26MAY09-A10,Will Trump endorse at least 10 people on Truth Social this week?,no,1778036400,107,0.725,0.245,-0.48,0.26,0.32,0.345,0.065
+KXTRUMPENDORSEMENTS,Politics,KXTRUMPENDORSEMENTS-26AUG01-A3,Will Trump endorse at least 3 people on Truth Social this week?,no,1785438000,67,0.885,0.625,-0.26,0.45,0.47,0.455,
+KXTRUMPENDORSEMENTS,Politics,KXTRUMPENDORSEMENTS-26JUL25-A10,Will Trump endorse at least 10 people on Truth Social this week?,no,1784685600,108,0.685,0.41,-0.275,0.38,0.39,0.305,0.315
+KXTRUMPENDORSEMENTS,Politics,KXTRUMPENDORSEMENTS-26JUL04-A10,Will Trump endorse at least 10 people on Truth Social this week?,no,1782766800,137,0.525,0.275,-0.25,0.25,0.26,0.435,0.59
+KXTRUMPENDORSEMENTS,Politics,KXTRUMPENDORSEMENTS-26JUL18-A25,Will Trump endorse at least 25 people on Truth Social this week?,no,1783980000,136,0.045,0.32,0.275,0.31,0.32,0.065,0.035
+KXTRUMPENDORSEMENTS,Politics,KXTRUMPENDORSEMENTS-26MAY16-A5,Will Trump endorse at least 5 people on Truth Social this week?,no,1778821200,57,0.665,0.38,-0.285,0.34,0.41,0.425,
+KXISRAELKNESSET,Elections,KXISRAELKNESSET-26-LIK,Who will win the next Israeli legislative election?,yes,1793134800,53,0.255,0.805,0.55,0.81,0.82,0.9864999999999999,
+KXISRAELKNESSET,Elections,KXISRAELKNESSET-26-YAS,Will Yashar win the next Israeli legislative election?,no,1793134800,53,0.745,0.185,-0.56,0.16,0.17,0.015,
+KXHEGSETHANNOUNCEOUT,Politics,KXHEGSETHANNOUNCEOUT-26AUG-26DEC01,"Will Pete Hegseth announce their departure as Secretary of Defense before Dec 1, 2026?",no,1793815200,635,0.34,0.595,0.255,0.36,0.41,0.365,0.24
+KXHEGSETHANNOUNCEOUT,Politics,KXHEGSETHANNOUNCEOUT-26AUG-26DEC04,"Will Pete Hegseth announce their departure as Secretary of Defense before Dec 4, 2026?",no,1794348000,559,0.425,0.175,-0.25,0.05,0.06,0.09,0.08
+KXHEGSETHANNOUNCEOUT,Politics,KXHEGSETHANNOUNCEOUT-26AUG-26NOV27,"Will Pete Hegseth announce their departure as Secretary of Defense before Nov 27, 2026?",no,1794355200,389,0.295,0.045,-0.25,0.01,0.03,0.060000000000000005,0.065
+KXKEVCOUNT,Politics,KXKEVCOUNT-26NOV01-T25,Will CISA add at least 25 vulnerabilities to the KEV catalog in Nov 2026?,yes,1794380400,480,0.43,0.685,0.255,0.67,0.7,0.84,0.855
+KXKEVCOUNT,Politics,KXKEVCOUNT-26NOV01-T30,Will CISA add at least 30 vulnerabilities to the KEV catalog in Nov 2026?,yes,1795546800,156,0.335,0.82,0.485,0.81,0.84,0.985,0.995
+KXKEVCOUNT,Politics,KXKEVCOUNT-26NOV01-T35,Will CISA add at least 35 vulnerabilities to the KEV catalog in Nov 2026?,yes,1795640400,130,0.2,0.96,0.76,0.95,0.99,0.985,0.985
+KXKEVCOUNT,Politics,KXKEVCOUNT-26NOV01-T40,Will CISA add at least 40 vulnerabilities to the KEV catalog in Nov 2026?,yes,1795640400,130,0.035,0.765,0.73,0.74,0.79,0.75,0.985
+KXKEVCOUNT,Politics,KXKEVCOUNT-26NOV01-T20,Will CISA add at least 20 vulnerabilities to the KEV catalog in Nov 2026?,yes,1794380400,480,0.675,0.93,0.255,0.95,0.97,0.965,0.965
+KXKASHOUT,Politics,KXKASHOUT-26APR-MAY01,"Will Kash Patel leaves as FBI Director before May 1, 2026?",no,1776495600,309,0.045,0.36,0.315,0.32,0.36,0.33999999999999997,0.155
+KXLAGODAYS,Politics,KXLAGODAYS-26APR-2,Will Trump make 2 trips to Mar-a-Lago as President in Apr 2026?,no,1775134800,697,0.16,0.68,0.52,0.68,0.71,0.42500000000000004,0.32499999999999996
+KXLAGODAYS,Politics,KXLAGODAYS-26APR-3,Will Trump make 3 trips to Mar-a-Lago as President in Apr 2026?,no,1775134800,697,0.58,0.225,-0.355,0.22,0.23,0.185,0.09
+KXLAGODAYS,Politics,KXLAGODAYS-26APR-1,Will Trump make 1 trips to Mar-a-Lago as President in Apr 2026?,yes,1775221200,673,0.05,0.44,0.39,0.66,0.71,0.62,0.515
+KXLAGODAYS,Politics,KXLAGODAYS-26MAR-4,Will Trump make 4 trips to Mar-a-Lago as President in Mar 2026?,yes,1772762400,636,0.465,0.735,0.27,0.53,0.55,0.62,0.495
+KXLAGODAYS,Politics,KXLAGODAYS-26MAR-3,Will Trump make 3 trips to Mar-a-Lago as President in Mar 2026?,no,1772830800,617,0.05,0.315,0.265,0.27,0.34,0.525,0.5449999999999999
+KXLAGODAYS,Politics,KXLAGODAYS-26MAR-5,Will Trump make 5 trips to Mar-a-Lago as President in Mar 2026?,no,1772762400,636,0.515,0.195,-0.32,0.19,0.2,0.045,0.015
+KXLAGODAYS,Politics,KXLAGODAYS-26JAN-4,Will Trump make 4 trips to Mar-a-Lago as President in Jan 2026?,yes,1767992400,547,0.1,0.37,0.27,0.34,0.36,0.25,0.485
+KXLAGODAYS,Politics,KXLAGODAYS-26JAN-3,Will Trump make 3 trips to Mar-a-Lago as President in Jan 2026?,no,1768906800,293,0.55,0.3,-0.25,0.28,0.32,0.44,0.39
+KXLAGODAYS,Politics,KXLAGODAYS-26FEB-4,Will Trump make 4 trips to Mar-a-Lago as President in Feb 2026?,yes,1770040800,649,0.25,0.53,0.28,0.54,0.64,0.645,0.635
+KXTENCENTSHARE,Science and Technology,KXTENCENTSHARE-26SEP21-6.1,Tencent market share this week?,yes,1789786800,49,0.065,0.425,0.36,0.24,0.27,0.835,
+KXTENCENTSHARE,Science and Technology,KXTENCENTSHARE-26SEP21-5.6,Tencent market share this week?,yes,1789750800,59,0.155,0.43,0.275,0.45,0.46,0.885,
+KXTENCENTSHARE,Science and Technology,KXTENCENTSHARE-26SEP28-3.5,Tencent market share this week?,no,1790254800,87,0.815,0.475,-0.34,0.51,0.52,0.08499999999999999,0.005
+KXTENCENTSHARE,Science and Technology,KXTENCENTSHARE-26SEP28-4.9,Tencent market share this week?,no,1790208000,100,0.485,0.12,-0.365,0.05,0.06,0.065,0.005
+KXTENCENTSHARE,Science and Technology,KXTENCENTSHARE-26SEP28-5.7,Tencent market share this week?,no,1790211600,99,0.34,0.065,-0.275,0.1,0.12,0.025,0.005
+KXTENCENTSHARE,Science and Technology,KXTENCENTSHARE-26SEP14-6.8,Tencent market share this week?,yes,1789099200,72,0.095,0.9,0.805,0.91,0.92,0.915,
+KXTENCENTSHARE,Science and Technology,KXTENCENTSHARE-26SEP21-4.5,Tencent market share this week?,yes,1789545600,116,0.59,0.18,-0.41,0.18,0.19,0.405,0.995
+KXTENCENTSHARE,Science and Technology,KXTENCENTSHARE-26SEP28-5.9,Tencent market share this week?,no,1790200800,102,0.345,0.08,-0.265,0.05,0.07,0.025,0.005
+KXTENCENTSHARE,Science and Technology,KXTENCENTSHARE-26AUG17-3.0,Tencent market share this week?,no,1787342400,56,0.505,0.225,-0.28,0.18,0.27,0.015,
+KXTENCENTSHARE,Science and Technology,KXTENCENTSHARE-26AUG24-2.5,Tencent market share this week?,no,1787853600,82,0.345,0.07,-0.275,0.01,0.11,0.06,0.08
+KXTENCENTSHARE,Science and Technology,KXTENCENTSHARE-26SEP07-3.0,Tencent market share this week?,yes,1788472800,78,0.615,0.865,0.25,0.87,0.94,0.995,0.995
+KXTENCENTSHARE,Science and Technology,KXTENCENTSHARE-26SEP07-3.2,Tencent market share this week?,yes,1788472800,78,0.49,0.765,0.275,0.8,0.87,0.935,0.985
+KXCBDECISIONAUSTRALIA,Economics,KXCBDECISIONAUSTRALIA-26FEB03-HOLD,Will the Reserve Bank of Australia Maintain current rate at the Feb 2025 RBA meeting?,no,1769054400,311,0.835,0.385,-0.45,0.38,0.43,0.4,0.41000000000000003
+KXCBDECISIONAUSTRALIA,Economics,KXCBDECISIONAUSTRALIA-26NOV02-H25,Will the Reserve Bank of Australia hike 1-25bps at the November Monetary Policy Board meet,yes,1792594800,300,0.23,0.48,0.25,0.47,0.49,0.615,0.665
+KXCBDECISIONAUSTRALIA,Economics,KXCBDECISIONAUSTRALIA-26FEB03-H25,Will the Reserve Bank of Australia Hike 1-25 basis points at the Feb 2025 RBA meeting?,yes,1769054400,311,0.135,0.595,0.46,0.55,0.59,0.5800000000000001,0.555
+KXCBDECISIONAUSTRALIA,Economics,KXCBDECISIONAUSTRALIA-26NOV02-HOLD,Will the Reserve Bank of Australia maintain the current rate at the November Monetary Poli,no,1792609200,296,0.735,0.38,-0.355,0.42,0.47,0.335,0.33999999999999997
+KXCBDECISIONAUSTRALIA,Economics,KXCBDECISIONAUSTRALIA-26SEP28-H25,Will the Reserve Bank of Australia Hike 1-25bps at the September Monetary Policy Board mee,yes,1788372000,634,0.385,0.64,0.255,0.62,0.65,0.595,0.535
+KXCBDECISIONAUSTRALIA,Economics,KXCBDECISIONAUSTRALIA-26MAR16-HOLD,Will the Reserve Bank of Australia Maintain current rate at the March Reserve Bank of Aust,no,1772535600,328,0.79,0.46,-0.33,0.43,0.49,0.655,0.71
+KXCBDECISIONAUSTRALIA,Economics,KXCBDECISIONAUSTRALIA-26SEP28-HOLD,Will the Reserve Bank of Australia Maintain current rate at the September Monetary Policy ,no,1788357600,638,0.59,0.34,-0.25,0.32,0.36,0.345,0.425
+KXCBDECISIONAUSTRALIA,Economics,KXCBDECISIONAUSTRALIA-26AUG11-H25,Will the Reserve Bank of Australia Hike 1-25bps at the August Reserve Bank of Australia Mo,no,1784840400,439,0.11,0.365,0.255,0.37,0.38,0.355,0.255
+KXCBDECISIONAUSTRALIA,Economics,KXCBDECISIONAUSTRALIA-26AUG11-HOLD,Will the Reserve Bank of Australia Maintain current rate at the August Reserve Bank of Aus,yes,1784851200,436,0.835,0.55,-0.285,0.5,0.58,0.545,0.735
+KXCBDECISIONAUSTRALIA,Economics,KXCBDECISIONAUSTRALIA-26MAY05-H25,Will the Reserve Bank of Australia Hike 1-25bps at the May Reserve Bank of Australia Monet,yes,1776106800,524,0.15,0.505,0.355,0.5,0.51,0.56,0.56
+KXBRPRESIDENT3,Elections,KXBRPRESIDENT3-BRPRES26-3-RSAN,Will Renan Santos finish 3rd in the first round of the 2026 Brazilian presidential electio,no,1791147600,25,0.555,0.065,-0.49,0.01,0.02,,
+KXBRPRESIDENT3,Elections,KXBRPRESIDENT3-BRPRES26-3-ACUR,Will Augusto Cury finish 3rd in the first round of the 2026 Brazilian presidential electio,yes,1791147600,25,0.235,0.875,0.64,0.95,0.97,0.965,
+KXVOTECOUNTY,Elections,KXVOTECOUNTY-SENATEMI26OAKLANDAELS-58,Will Abdul El-Sayed receive at least 58% of the popular vote in the 2026 U.S. Senate elect,no,1793829600,453,0.37,0.065,-0.305,0.06,0.07,0.025,0.025
+KXVOTECOUNTY,Elections,KXVOTECOUNTY-GOVPARTYAZ26MARICOPAKHOB-54,Will Katie Hobbs receive at least 54% of the popular vote in the 2026 gubernatorial electi,yes,1793818800,459,0.435,0.785,0.35,0.78,0.79,0.975,0.975
+KXVOTECOUNTY,Elections,KXVOTECOUNTY-SENATEMI26GENESEEAELS-54,Will Abdul El-Sayed receive at least 54% of the popular vote in the 2026 U.S. Senate elect,yes,1793826000,454,0.39,0.965,0.575,0.96,0.97,0.975,0.975
+KXVOTECOUNTY,Elections,KXVOTECOUNTY-SENATENC26MECKLENBURGRCOO-74,Will Roy Cooper receive at least 74% of the popular vote in the 2026 U.S. Senate election ,yes,1793822400,479,0.445,0.945,0.5,0.92,0.97,0.975,0.975
+KXVOTECOUNTY,Elections,KXVOTECOUNTY-SENATEGA26FULTONJOSS-80,Will Jon Ossoff receive at least 80% of the popular vote in the first round of the 2026 U.,no,1793822400,387,0.345,0.065,-0.28,0.05,0.08,0.025,0.025
+KXVOTECOUNTY,Elections,KXVOTECOUNTY-SENATEGA26GWINNETTJOSS-68,Will Jon Ossoff receive at least 68% of the popular vote in the first round of the 2026 U.,yes,1793822400,387,0.14,0.94,0.8,0.9,0.99,0.975,0.975
+KXVOTECOUNTY,Elections,KXVOTECOUNTY-SENATEMI26WAYNEAELS-68,Will Abdul El-Sayed receive at least 68% of the popular vote in the 2026 U.S. Senate elect,yes,1793822400,455,0.68,0.965,0.285,0.95,0.97,0.975,0.975
+KXEPSTEINLIST,Politics,KXEPSTEINLIST-26-BOBA,Who will be named in Epstein documents released in 2025?,yes,1762992000,24,0.32,0.655,0.335,0.61,0.7,0.96,
+KXEPSTEINLIST,Politics,KXEPSTEINLIST-26-JKIM,Who will be named in Epstein documents released in 2025?,yes,1763006400,44,0.07,0.505,0.435,0.46,0.53,0.75,
+KXEPSTEINLIST,Politics,KXEPSTEINLIST-26-JBID,Who will be named in Epstein documents released in 2025?,yes,1762992000,24,0.325,0.73,0.405,0.66,0.73,0.96,
+KXEPSTEINLIST,Politics,KXEPSTEINLIST-26-BCLI,Who will be named in Epstein documents released in 2025?,yes,1755892800,35,0.285,0.965,0.68,0.96,0.97,0.995,
+KXEPSTEINLIST,Politics,KXEPSTEINLIST-26-DID,Who will be named in Epstein documents released in 2025?,yes,1755892800,93,0.02,0.93,0.91,0.92,0.98,0.98,0.995
+KXEPSTEINLIST,Politics,KXEPSTEINLIST-26-DLAM,Who will be named in Epstein documents released in 2025?,yes,1762981200,27,0.06,0.64,0.58,0.62,0.72,0.86,
+KXEPSTEINLIST,Politics,KXEPSTEINLIST-26-HCLI,Who will be named in Epstein documents released in 2025?,yes,1755892800,92,0.09,0.965,0.875,0.93,0.96,0.995,0.995
+KXEPSTEINLIST,Politics,KXEPSTEINLIST-26-PAND,Who will be named in Epstein documents released in 2025?,yes,1755892800,35,0.23,0.965,0.735,0.96,0.97,0.995,
+KXEPSTEINLIST,Politics,KXEPSTEINLIST-26-BGAT,Who will be named in Epstein documents released in 2025?,yes,1755892800,35,0.175,0.95,0.775,0.96,0.97,0.995,
+KXEPSTEINLIST,Politics,KXEPSTEINLIST-26-KSPA,Who will be named in Epstein documents released in 2025?,yes,1755896400,91,0.105,0.945,0.84,0.96,0.97,0.985,0.995
+KXEPSTEINLIST,Politics,KXEPSTEINLIST-26-ADER,Who will be named in Epstein documents released in 2025?,yes,1755896400,34,0.26,0.955,0.695,0.96,0.97,0.995,
+KXEPSTEINLIST,Politics,KXEPSTEINLIST-27JAN-HCLI,Who will be named in Epstein documents released in 2026?,yes,1791234000,503,0.315,0.66,0.345,0.63,0.7,0.6699999999999999,0.405
+KXEPSTEINLIST,Politics,KXEPSTEINLIST-27JAN-BGAT,Who will be named in Epstein documents released in 2026?,yes,1791230400,504,0.3,0.565,0.265,0.53,0.6,0.545,0.54
+KXEPSTEINLIST,Politics,KXEPSTEINLIST-27-KHAR,Who will be named in Epstein documents released in 2026?,yes,1768172400,476,0.52,0.235,-0.285,0.22,0.23,0.235,0.185
+KXVOTEMV,Elections,KXVOTEMV-26SEP20BSW-4,Will BSW receive at least 4% of valid second votes in the 2026 Mecklenburg-Vorpommern parl,yes,1789041600,486,0.53,0.85,0.32,0.8,0.9,0.805,0.8899999999999999
+KXVOTEMV,Elections,KXVOTEMV-26SEP20GRUENE-5,Will GRÜNE receive at least 5% of valid second votes in the 2026 Mecklenburg-Vorpommern pa,yes,1789992000,222,0.545,0.96,0.415,0.91,1.0,0.96,
+KXSENMIN,Elections,KXSENMIN-27-JTHU,Who will win the U.S. Senate Minority Leader election for the 120th Congress?,yes,1793757600,163,0.57,0.88,0.31,0.88,0.91,0.84,0.86
+KXCBDECISIONMEXICO,Economics,KXCBDECISIONMEXICO-26MAR26-HOLD,Will the Bank of Mexico Maintain current rate at the March Bank of Mexico Governing Board ,no,1772550000,555,0.25,0.54,0.29,0.51,0.53,0.2,0.255
+KXCBDECISIONMEXICO,Economics,KXCBDECISIONMEXICO-26NOV05-C25,Will the Bank of Mexico Cut 25bps at the November Bank of Mexico Governing Board meeting?,yes,1791482400,673,0.025,0.33,0.305,0.29,0.35,0.33,0.195
+KXCBDECISIONMEXICO,Economics,KXCBDECISIONMEXICO-26MAY07-HOLD,Will the Bank of Mexico Maintain current rate at the May Bank of Mexico Governing Board me,no,1776441600,483,0.755,0.505,-0.25,0.54,0.56,0.535,0.585
+KXCBDECISIONMEXICO,Economics,KXCBDECISIONMEXICO-26MAR26-C25,Will the Bank of Mexico Cut 25bps at the March Bank of Mexico Governing Board meeting?,yes,1772557200,553,0.72,0.44,-0.28,0.37,0.42,0.715,0.6699999999999999
+KXCBDECISIONMEXICO,Economics,KXCBDECISIONMEXICO-26NOV05-HOLD,Will the Bank of Mexico Maintain current rate at the November Bank of Mexico Governing Boa,no,1791478800,674,0.93,0.545,-0.385,0.54,0.55,0.615,0.6950000000000001
+KXCBDECISIONMEXICO,Economics,KXCBDECISIONMEXICO-26MAY07-C25,Will the Bank of Mexico Cut 25bps at the May Bank of Mexico Governing Board meeting?,yes,1776700800,411,0.44,0.12,-0.32,0.09,0.15,0.19,0.13

@@ -1,0 +1,125 @@
+series,category,ticker,title,result,shock_ts,hours_to_close,before,after,move,entry_bid,entry_ask,mid_24h,mid_72h
+KXFEDDECISION,Economics,KXFEDDECISION-26SEP-H0,Will the Federal Reserve Hike rates by 0bps at their September 2026 meeting?,no,1789131600,125,0.455,0.185,-0.27,0.19,0.2,0.20500000000000002,0.195
+KXFEDDECISION,Economics,KXFEDDECISION-26JUL-H0,Will the Federal Reserve Hike rates by 0bps at their July 2026 meeting?,yes,1784055600,359,0.615,0.925,0.31,0.92,0.93,0.955,0.945
+KXFEDDECISION,Economics,KXFEDDECISION-26JUL-H25,Will the Federal Reserve Hike rates by 25bps at their July 2026 meeting?,no,1784055600,359,0.37,0.065,-0.305,0.06,0.07,0.035,0.045
+KXFEDDECISION,Economics,KXFEDDECISION-26SEP-H25,Will the Federal Reserve Hike rates by 25bps at their September 2026 meeting?,yes,1789135200,124,0.535,0.805,0.27,0.8,0.82,0.805,0.825
+KXFEDDECISION,Economics,KXFEDDECISION-25DEC-H0,Will the Federal Reserve Hike rates by 0bps at their December 2025 meeting?,no,1763640000,487,0.455,0.745,0.29,0.73,0.74,0.645,0.325
+KXFEDDECISION,Economics,KXFEDDECISION-25DEC-C25,Will the Federal Reserve Cut rates by 25bps at their December 2025 meeting?,yes,1763640000,487,0.535,0.235,-0.3,0.24,0.25,0.31,0.675
+KXFEDDECISION,Economics,KXFEDDECISION-26OCT-H0,Will the Federal Reserve Hike rates by 0bps at their October 2026 meeting?,yes,1790715600,693,0.3,0.565,0.265,0.55,0.57,0.65,0.815
+KXFEDDECISION,Economics,KXFEDDECISION-26OCT-H25,Will the Federal Reserve Hike rates by 25bps at their October 2026 meeting?,no,1790715600,693,0.695,0.425,-0.27,0.42,0.43,0.335,0.185
+KXHORMUZNORM,Politics,KXHORMUZNORM-26MAR17-B260501,Will the 7-day moving average of transit calls through the Strait of Hormuz as reported by,no,1775602800,663,0.205,0.5,0.295,0.6,0.63,0.235,0.20500000000000002
+KXHORMUZNORM,Politics,KXHORMUZNORM-26MAR17-B260515,Will the 7-day moving average of transit calls through the Strait of Hormuz as reported by,no,1776862800,649,0.535,0.285,-0.25,0.23,0.24,0.245,0.175
+KXHORMUZNORM,Politics,KXHORMUZNORM-26MAR17-B260715,Will the 7-day moving average of transit calls through the Strait of Hormuz as reported by,no,1782396000,624,0.195,0.465,0.27,0.44,0.45,0.325,0.11499999999999999
+KXHORMUZNORM,Politics,KXHORMUZNORM-26MAR17-B260615,Will the 7-day moving average of transit calls through the Strait of Hormuz as reported by,no,1779588000,563,0.115,0.375,0.26,0.37,0.38,0.185,0.10500000000000001
+KXHORMUZNORM,Politics,KXHORMUZNORM-26MAR17-B260415,Will the 7-day moving average of transit calls through the Strait of Hormuz as reported by,no,1775606400,326,0.075,0.385,0.31,0.27,0.28,0.0405,0.0135
+GOVPARTYKS,Elections,GOVPARTYKS-27-D,Will the Democratic party win the governorship in Kansas,yes,1793757600,213,0.305,0.845,0.54,0.81,0.82,0.9964999999999999,0.9944999999999999
+GOVPARTYKS,Elections,GOVPARTYKS-27-R,Will the Republican party win the governorship in Kansas,no,1793757600,213,0.695,0.155,-0.54,0.18,0.19,0.004999999999999999,0.005
+KXZACHARIAOUT,Politics,KXZACHARIAOUT-26OCT-26OCT20,"Will Katie Zacharia be out as White House Press Secretary before Oct 20, 2026?",yes,1792173600,27,0.015,0.805,0.79,0.95,0.96,0.935,
+KXZACHARIAOUT,Politics,KXZACHARIAOUT-26OCT-26NOV01,"Will Katie Zacharia be out as White House Press Secretary before Nov 1, 2026?",yes,1792173600,27,0.125,0.955,0.83,0.99,1.0,0.975,
+KXZACHARIAOUT,Politics,KXZACHARIAOUT-26OCT-26OCT24,"Will Katie Zacharia be out as White House Press Secretary before Oct 24, 2026?",yes,1792173600,27,0.055,0.9,0.845,0.98,0.99,0.965,
+KXAPRPOTUS,Politics,KXAPRPOTUS-26NOV06-37.2,Will the President's approval rating be below 37.3 according to RealClearPolitics?,no,1793772000,58,0.035,0.325,0.29,0.29,0.33,0.035,
+KXAPRPOTUS,Politics,KXAPRPOTUS-26JUL31-40.2,Will the President's approval rating be below 40.2 according to RealClearPolitics?,yes,1785351600,44,0.205,0.645,0.44,0.73,0.74,0.965,
+KXAPRPOTUS,Politics,KXAPRPOTUS-26SEP25-38.7,Will the President's approval rating be below 38.8 according to RealClearPolitics?,no,1790096400,70,0.01,0.285,0.275,0.28,0.29,0.44,
+KXAPRPOTUS,Politics,KXAPRPOTUS-26APR10-40.2,Will the President's approval rating be below 40.2 according to RealClearPolitics?,no,1775318400,143,0.13,0.55,0.42,0.54,0.59,0.65,0.14500000000000002
+KXAPRPOTUS,Politics,KXAPRPOTUS-26APR03-40.8,Will the President's approval rating be below 40.8 according to RealClearPolitics?,no,1774886400,95,0.64,0.39,-0.25,0.39,0.41,0.28,0.435
+KXAPRPOTUS,Politics,KXAPRPOTUS-26MAY22-39.9,Will the President's approval rating be below 39.9 according to RealClearPolitics?,yes,1779109200,98,0.205,0.495,0.29,0.51,0.52,0.78,0.985
+KXAPRPOTUS,Politics,KXAPRPOTUS-26MAY01-39.9,Will the President's approval rating be below 39.9 according to RealClearPolitics?,no,1777366800,78,0.435,0.075,-0.36,0.08,0.1,0.08,0.05
+KXAPRPOTUS,Politics,KXAPRPOTUS-26MAY22-40.3,Will the President's approval rating be between 40.2 and 40.4 according to RealClearPoliti,no,1779134400,91,0.345,0.085,-0.26,0.04,0.05,0.135,0.025
+KXAPRPOTUS,Politics,KXAPRPOTUS-26JUN19-40.6,Will the President's approval rating be between 40.5 and 40.7 according to RealClearPoliti,yes,1781791200,25,0.245,0.57,0.325,0.49,0.52,0.91,
+KXAPRPOTUS,Politics,KXAPRPOTUS-26JAN09-43.75,Will the President's approval rating be between 43.6 and 43.9 according to RealClearPoliti,no,1767646800,91,0.12,0.37,0.25,0.43,0.46,0.35,0.18
+KXAPRPOTUS,Politics,KXAPRPOTUS-26OCT16-38.8,Will the President's approval rating be above 38.7 according to RealClearPolitics?,yes,1791997200,46,0.115,0.375,0.26,0.38,0.4,0.69,
+KXAPRPOTUS,Politics,KXAPRPOTUS-26AUG07-39.2,Will the President's approval rating be below 39.2 according to RealClearPolitics?,no,1785772800,95,0.39,0.645,0.255,0.66,0.68,0.795,0.31
+KXAPRPOTUS,Politics,KXAPRPOTUS-26JUL31-40.6,Will the President's approval rating be between 40.5 and 40.7 according to RealClearPoliti,no,1785355200,43,0.345,0.045,-0.3,0.03,0.04,0.005,
+KXAPRPOTUS,Politics,KXAPRPOTUS-26APR24-41.1,Will the President's approval rating be below 41.1 according to RealClearPolitics?,yes,1776650400,109,0.195,0.46,0.265,0.44,0.47,0.655,0.9215
+KXAPRPOTUS,Politics,KXAPRPOTUS-26JUN19-40.7,Will the President's approval rating be above 40.7 according to RealClearPolitics?,no,1781528400,98,0.155,0.415,0.26,0.42,0.43,0.53,0.31
+KXPANAMAWEEKLY,Politics,KXPANAMAWEEKLY-26NOV01-T190,"Will there be more than 190 transit calls through the Panama Canal from Oct 26, 2026 to No",yes,1793487600,63,0.495,0.235,-0.26,0.27,0.35,0.30500000000000005,
+KXPANAMAWEEKLY,Politics,KXPANAMAWEEKLY-26SEP27-T175,"Will there be more than 175 transit calls through the Panama Canal from Sep 21, 2026 to Se",yes,1790406000,78,0.925,0.65,-0.275,0.86,0.88,0.855,0.855
+KXPANAMAWEEKLY,Politics,KXPANAMAWEEKLY-26NOV01-T185,"Will there be more than 185 transit calls through the Panama Canal from Oct 26, 2026 to No",yes,1793487600,63,0.675,0.365,-0.31,0.4,0.44,0.45999999999999996,
+KXVANHOLLENVOTES,Elections,KXVANHOLLENVOTES-27JAN03-AL12,Will Van Hollen get at least 12 votes on the first Senate leader ballot?,yes,1794945600,332,0.85,0.565,-0.285,0.61,0.65,0.665,0.675
+KXVANHOLLENVOTES,Elections,KXVANHOLLENVOTES-27JAN03-AL16,Will Van Hollen get at least 16 votes on the first Senate leader ballot?,no,1796025600,32,0.555,0.91,0.355,0.89,0.93,0.53,
+KXVANHOLLENVOTES,Elections,KXVANHOLLENVOTES-27JAN03-AL20,Will Van Hollen get at least 20 votes on the first Senate leader ballot?,no,1794729600,392,0.43,0.18,-0.25,0.14,0.2,0.5700000000000001,0.315
+HOUSEVA1,Elections,HOUSEVA1-26-R,Will Republican win the House race for VA-1?,no,1793761200,38,0.365,0.115,-0.25,0.0,0.01,0.01,
+KXGEMINI,Science and Technology,KXGEMINI-GEM4-26OCT16,"Will Google release Gemini 4 before Oct 16, 2026?",yes,1791093600,226,0.545,0.81,0.265,0.76,0.82,0.725,0.64
+KXGEMINI,Science and Technology,KXGEMINI-GEMI35P-26AUG16,"Will Google release Gemini 3.5 Pro before Aug 16, 2026?",no,1785952800,250,0.855,0.56,-0.295,0.57,0.61,0.445,0.08499999999999999
+KXGEMINI,Science and Technology,KXGEMINI-GEMI35P-26AUG31,"Will Google release Gemini 3.5 Pro before Aug 31, 2026?",no,1785952800,610,0.965,0.715,-0.25,0.74,0.78,0.785,0.58
+KXGEMINI,Science and Technology,KXGEMINI-GEMI35P-26JUL24,"Will Google release Gemini 3.5 Pro before Jul 24, 2026?",no,1783623600,345,0.73,0.46,-0.27,0.43,0.49,0.485,0.21500000000000002
+KXGEMINI,Science and Technology,KXGEMINI-GEMI35P-26JUL31,"Will Google release Gemini 3.5 Pro before Jul 31, 2026?",no,1784052000,394,0.715,0.245,-0.47,0.18,0.25,0.21500000000000002,0.26
+KXGEMINI,Science and Technology,KXGEMINI-GEMI35P-26AUG21,"Will Google release Gemini 3.5 Pro before Aug 21, 2026?",no,1786118400,324,0.655,0.245,-0.41,0.23,0.26,0.225,0.2
+KXGEMINI,Science and Technology,KXGEMINI-NEXTFLASH-26SEP16,"Will Google release next Gemini Flash model before Sep 16, 2026?",yes,1788030000,94,0.325,0.605,0.28,0.55,0.61,0.5700000000000001,0.88
+KXCLAUDE,Science and Technology,KXCLAUDE-MYTH-26JUN15,"Will Anthropic release Mythos before Jun 15, 2026?",no,1780963200,148,0.205,0.475,0.27,0.68,0.75,0.005,0.005
+KXCLAUDE,Science and Technology,KXCLAUDE-MYTH-26JUL01,"Will Anthropic release Mythos before Jul 1, 2026?",no,1780808400,575,0.425,0.675,0.25,0.57,0.61,0.735,0.025
+KXCLAUDE,Science and Technology,KXCLAUDE-CLAU-26JUL01,"Will Anthropic release A model called Claude 5 or greater before Jul 1, 2026?",yes,1780880400,41,0.365,0.625,0.26,0.62,0.65,0.875,
+KXCLAUDE,Science and Technology,KXCLAUDE-OPUS-26JUL24,"Will Anthropic release next Claude Opus model before Jul 24, 2026?",no,1784660400,57,0.65,0.4,-0.25,0.37,0.41,0.46499999999999997,
+KXCLAUDE,Science and Technology,KXCLAUDE-CLAU-26MAY01,"Will Anthropic release A model called Claude 5 or greater before May 1, 2026?",no,1775743200,518,0.25,0.555,0.305,0.56,0.61,0.15000000000000002,0.08499999999999999
+KXCLAUDE,Science and Technology,KXCLAUDE-NXTMYTH-26NOV01,"Will Anthropic release next Mythos-Class model before Nov 1, 2026?",yes,1786140000,597,0.845,0.595,-0.25,0.56,0.61,0.6799999999999999,0.635
+KXCLAUDE,Science and Technology,KXCLAUDE-FABLE52-26NOV16,"Will Anthropic release Fable 5.2 before Nov 16, 2026?",yes,1794240000,24,0.645,0.915,0.27,0.85,0.88,,
+KXCLAUDE,Science and Technology,KXCLAUDE-OPUS-26JUL22,"Will Anthropic release next Claude Opus model before Jul 22, 2026?",no,1784394000,83,0.25,0.565,0.315,0.56,0.57,0.41500000000000004,0.05
+KXANTHVSPEND,Science and Technology,KXANTHVSPEND-10NOV26-T30P9,Anthropic Vercel share of AI Gateway spend across the top labs above 30.9%,yes,1794160800,59,0.595,0.89,0.295,0.84,0.94,0.925,
+KXANTHVSPEND,Science and Technology,KXANTHVSPEND-26NOV26-T35P5,Anthropic Vercel share of AI Gateway spend across the top labs above 35.5%,yes,1795640400,32,0.515,0.835,0.32,0.86,0.87,,
+KXANTHVSPEND,Science and Technology,KXANTHVSPEND-10OCT26-T44P4,Anthropic Vercel share of AI Gateway spend across the top labs above 44.4%,no,1791507600,51,0.425,0.145,-0.28,0.09,0.15,0.045000000000000005,
+KXSWEDENPM,Elections,KXSWEDENPM-26SEP13-UKRI,Will Ulf Kristersson become Prime Minister of Sweden following the 2026 Swedish general el,yes,1794056400,556,0.265,0.515,0.25,0.48,0.5,0.505,0.495
+KXSWEDENPM,Elections,KXSWEDENPM-26SEP13-MAND,Will Magdalena Andersson become Prime Minister of Sweden following the 2026 Swedish genera,no,1794049200,558,0.685,0.415,-0.27,0.37,0.42,0.45,0.33499999999999996
+KXAAAGASMAXM,Economics,KXAAAGASMAXM-26OCT30-4.50,"Will average gas prices go above $4.50 by Oct 31, 2026?",no,1790967600,681,0.705,0.335,-0.37,0.31,0.35,0.265,0.32
+KXAAAGASMAXM,Economics,KXAAAGASMAXM-26NOV30-4.25,"Will average gas prices go above $4.25 by Nov 30, 2026?",no,1793721600,637,0.49,0.195,-0.295,0.16,0.26,0.265,0.14500000000000002
+KXAAAGASMAXM,Economics,KXAAAGASMAXM-26OCT30-4.45,"Will average gas prices go above $4.45 by Oct 31, 2026?",no,1790967600,681,0.71,0.405,-0.305,0.39,0.42,0.355,0.345
+KXAAAGASMAXM,Economics,KXAAAGASMAXM-26SEP30-4.50,"Will average gas prices go above $4.50 by Sep 30, 2026?",no,1789509600,351,0.415,0.69,0.275,0.65,0.73,0.685,0.94
+KXAAAGASMAXM,Economics,KXAAAGASMAXM-26SEP30-4.55,"Will average gas prices go above $4.55 by Sep 30, 2026?",no,1789376400,388,0.17,0.51,0.34,0.48,0.55,0.33999999999999997,0.56
+KXAAAGASMAXM,Economics,KXAAAGASMAXM-26SEP30-4.60,"Will average gas prices go above $4.60 by Sep 30, 2026?",no,1789376400,388,0.135,0.51,0.375,0.47,0.55,0.07500000000000001,0.365
+KXAAAGASMAXM,Economics,KXAAAGASMAXM-26OCT30-4.55,"Will average gas prices go above $4.55 by Oct 31, 2026?",no,1790978400,678,0.38,0.13,-0.25,0.11,0.17,0.13,0.195
+KXAAAGASMAXM,Economics,KXAAAGASMAXM-26SEP30-4.40,"Will average gas prices go above $4.40 by Sep 30, 2026?",yes,1789034400,173,0.28,0.555,0.275,0.54,0.57,0.5700000000000001,0.545
+KXAAAGASMAXM,Economics,KXAAAGASMAXM-26SEP30-4.30,"Will average gas prices go above $4.30 by Sep 30, 2026?",yes,1788984000,73,0.385,0.655,0.27,0.68,0.71,0.9299999999999999,
+KXAAAGASMAXM,Economics,KXAAAGASMAXM-26SEP30-4.35,"Will average gas prices go above $4.35 by Sep 30, 2026?",yes,1789034400,149,0.395,0.645,0.25,0.62,0.67,0.795,0.795
+KXAAAGASMAXM,Economics,KXAAAGASMAXM-26SEP30-4.45,"Will average gas prices go above $4.45 by Sep 30, 2026?",yes,1789376400,99,0.395,0.665,0.27,0.63,0.69,0.6699999999999999,0.745
+KXCPICOREYOY,Economics,KXCPICOREYOY-26MAR-T2.7,Will the rate of core CPI inflation be above 2.7% for the year ending in March 2026?,no,1774011600,503,0.265,0.58,0.315,0.51,0.58,0.44999999999999996,0.32499999999999996
+KXCPICOREYOY,Economics,KXCPICOREYOY-26MAY-T2.8,Will the rate of core CPI inflation be above 2.8% for the year ending in May 2026?,yes,1778601600,692,0.35,0.65,0.3,0.59,0.62,0.51,0.585
+KXAISPIKE,Science and Technology,KXAISPIKE-27B-1520,"Will any AI model have a score of at least 1520 before Jan 1, 2027",yes,1788397200,689,0.35,0.745,0.395,0.79,0.8,0.8049999999999999,0.645
+KXAISPIKE,Science and Technology,KXAISPIKE-27B-1540,"Will any AI model have a score of at least 1540 before Jan 1, 2027",yes,1790802000,690,0.22,0.64,0.42,0.56,0.61,0.44,0.445
+KXCAFAIRPLAN,Economics,KXCAFAIRPLAN-26NOV16-T700000,"Will total FAIR Plan policies in force on September 30, 2026 be above 700,000?",no,1793142000,26,0.835,0.325,-0.51,0.22,0.29,0.025,
+KXFIVESTATESEN,Elections,KXFIVESTATESEN-26NOV03-TTTTT,Will Democrats win all 5?,yes,1793455200,422,0.39,0.655,0.265,0.61,0.68,0.495,0.51
+KXBLUESTRSEN,Elections,KXBLUESTRSEN-27JAN03-FL,Will Florida be the state with the highest 2024 Harris-minus-Trump presidential margin amo,yes,1793790000,323,0.51,0.91,0.4,0.88,0.94,0.9450000000000001,0.9650000000000001
+KXDJTATTACKWARSH,Politics,KXDJTATTACKWARSH-26SEP-26OCT01,"Will Trump publicly criticize Kevin Warsh before Oct 1, 2026?",no,1789660800,324,0.52,0.065,-0.455,0.07,0.08,0.035,0.025
+KXLTGOVTX,Elections,KXLTGOVTX-26-GOP,Will the Republican party win the Lieutenant Governor race in Texas?,no,1793379600,111,0.745,0.405,-0.34,0.43,0.45,0.72,0.675
+KXLTGOVTX,Elections,KXLTGOVTX-26-DEM,Will the Democratic party win the Lieutenant Governor race in Texas?,yes,1793379600,111,0.265,0.595,0.33,0.55,0.56,0.29000000000000004,0.33499999999999996
+KXTECHRANKLISTAICODE,Science and Technology,KXTECHRANKLISTAICODE-26JUL20-KIMI,Top Coding AI this week?,yes,1784228400,91,0.005,0.97,0.965,0.96,0.97,0.965,0.99
+KXTECHRANKLISTAICODE,Science and Technology,KXTECHRANKLISTAICODE-26SEP30-CHAT,Top Coding AI this month (Arena.ai)?,no,1788642000,593,0.175,0.775,0.6,0.73,0.8,0.845,0.8049999999999999
+KXTECHRANKLISTAICODE,Science and Technology,KXTECHRANKLISTAICODE-26JUL20-CLAU,Top Coding AI this week?,no,1784217600,94,0.195,0.905,0.71,0.92,0.93,0.025,0.005
+KXTECHRANKLISTAICODE,Science and Technology,KXTECHRANKLISTAICODE-26JUL20-CHAT,Top Coding AI this week?,no,1784217600,94,0.775,0.065,-0.71,0.07,0.08,0.005,0.005
+KXTECHRANKLISTAICODE,Science and Technology,KXTECHRANKLISTAICODE-26SEP30-CLAU,Top Coding AI this month (Arena.ai)?,yes,1788411600,657,0.53,0.805,0.275,0.74,0.82,0.7949999999999999,0.185
+KXTECHRANKLISTAICODE,Science and Technology,KXTECHRANKLISTAICODE-26JUL06-CLAU,Top Coding AI this week?,yes,1782835200,142,0.18,0.965,0.785,0.96,0.97,0.965,0.975
+KXTECHRANKLISTAICODE,Science and Technology,KXTECHRANKLISTAICODE-26AUG03-CLAU,Top Coding AI this week?,yes,1785250800,143,0.145,0.94,0.795,0.94,0.96,0.965,0.94
+KXNJGOLFVISITCOUNT,Politics,KXNJGOLFVISITCOUNT-26AUG-3,How many times will Donald Trump visit Trump National Golf Club Bedminster in Aug 2026?,yes,1785693600,692,0.205,0.465,0.26,0.45,0.49,0.585,0.6
+KXNJGOLFVISITCOUNT,Politics,KXNJGOLFVISITCOUNT-26OCT-0,How many times will Donald Trump visit Trump National Golf Club Bedminster in Oct 2026?,yes,1791676800,519,0.795,0.53,-0.265,0.68,0.78,0.765,0.865
+KXNJGOLFVISITCOUNT,Politics,KXNJGOLFVISITCOUNT-26SEP-1,How many times will Donald Trump visit Trump National Golf Club Bedminster in Sep 2026?,yes,1788390000,687,0.22,0.605,0.385,0.59,0.66,0.7150000000000001,0.425
+KXNJGOLFVISITCOUNT,Politics,KXNJGOLFVISITCOUNT-25JUL-2,How many times will Donald Trump visit Trump National Golf Club Bedminster in Jul 2025?,yes,1752548400,419,0.005,0.475,0.47,0.43,0.51,0.675,0.885
+KXNJGOLFVISITCOUNT,Politics,KXNJGOLFVISITCOUNT-25JUL-3,How many times will Donald Trump visit Trump National Golf Club Bedminster in Jul 2025?,no,1752217200,511,0.37,0.7,0.33,0.65,0.75,0.8600000000000001,0.835
+KXSCHUMERBACKERS,Politics,KXSCHUMERBACKERS-27JAN03-AELS,Will it be confirmed that Abdul El-Sayed publicly backs Chuck Schumer for Senate Democrati,no,1794585600,478,0.29,0.035,-0.255,0.02,0.05,0.030000000000000002,0.02
+KXSCHUMERBACKERS,Politics,KXSCHUMERBACKERS-27JAN03-EWAR,Will it be confirmed that Elizabeth Warren publicly backs Chuck Schumer for Senate Democra,no,1794668400,455,0.6,0.155,-0.445,0.11,0.19,0.115,0.12
+KXSCHUMERBACKERS,Politics,KXSCHUMERBACKERS-27JAN03-MPEL,Will it be confirmed that Mary Peltola publicly backs Chuck Schumer for Senate Democratic ,no,1794686400,450,0.25,0.72,0.47,0.8,0.87,0.835,0.6799999999999999
+KXSCHUMERBACKERS,Politics,KXSCHUMERBACKERS-27JAN03-JHIC,Will it be confirmed that John Hickenlooper publicly backs Chuck Schumer for Senate Democr,no,1796176800,36,0.575,0.25,-0.325,0.21,0.23,0.04,
+KXSCHUMERBACKERS,Politics,KXSCHUMERBACKERS-27JAN03-RCOO,Will it be confirmed that Roy Cooper publicly backs Chuck Schumer for Senate Democratic le,no,1796216400,25,0.6,0.06,-0.54,0.01,0.1,,
+KXSCHUMERBACKERS,Politics,KXSCHUMERBACKERS-27JAN03-APAD,Will it be confirmed that Alex Padilla publicly backs Chuck Schumer for Senate Democratic ,no,1796216400,25,0.645,0.065,-0.58,0.05,0.08,,
+KXSCHUMERBACKERS,Politics,KXSCHUMERBACKERS-27JAN03-PMUR,Will it be confirmed that Patty Murray publicly backs Chuck Schumer for Senate Democratic ,no,1796216400,25,0.58,0.07,-0.51,0.03,0.11,,
+KXSCHUMERBACKERS,Politics,KXSCHUMERBACKERS-27JAN03-CCOO,Will it be confirmed that Chris Coons publicly backs Chuck Schumer for Senate Democratic l,no,1796155200,42,0.465,0.13,-0.335,0.08,0.17,0.11499999999999999,
+KXSCHUMERBACKERS,Politics,KXSCHUMERBACKERS-27JAN03-RGAL,Will it be confirmed that Ruben Gallego publicly backs Chuck Schumer for Senate Democratic,yes,1794517200,452,0.45,0.87,0.42,0.86,0.87,0.89,0.8999999999999999
+KXSCHUMERBACKERS,Politics,KXSCHUMERBACKERS-27JAN03-MWAR,Will it be confirmed that Mark Warner publicly backs Chuck Schumer for Senate Democratic l,yes,1794517200,452,0.3,0.695,0.395,0.69,0.7,0.6599999999999999,0.73
+KXSCHUMERBACKERS,Politics,KXSCHUMERBACKERS-27JAN03-CMUR,Will it be confirmed that Chris Murphy publicly backs Chuck Schumer for Senate Democratic ,no,1794668400,455,0.8,0.305,-0.495,0.27,0.35,0.31,0.315
+KXSCHUMERBACKERS,Politics,KXSCHUMERBACKERS-27JAN03-MHEI,Will it be confirmed that Martin Heinrich publicly backs Chuck Schumer for Senate Democrat,no,1796216400,25,0.42,0.075,-0.345,0.03,0.11,,
+KXSCHUMERBACKERS,Politics,KXSCHUMERBACKERS-27JAN03-JTUR,Will it be confirmed that Josh Turek publicly backs Chuck Schumer for Senate Democratic le,no,1796144400,45,0.43,0.05,-0.38,0.01,0.05,0.005,
+KXSCHUMERBACKERS,Politics,KXSCHUMERBACKERS-27JAN03-MHAS,Will it be confirmed that Maggie Hassan publicly backs Chuck Schumer for Senate Democratic,no,1795744800,156,0.72,0.46,-0.26,0.42,0.5,0.475,0.45
+KXSCHUMERBACKERS,Politics,KXSCHUMERBACKERS-27JAN03-JOSS,Will it be confirmed that Jon Ossoff publicly backs Chuck Schumer for Senate Democratic le,no,1796169600,38,0.425,0.035,-0.39,0.0,0.07,0.030000000000000002,
+KXSCHUMERBACKERS,Politics,KXSCHUMERBACKERS-27JAN03-RBLU,Will it be confirmed that Richard Blumenthal publicly backs Chuck Schumer for Senate Democ,yes,1794517200,452,0.15,0.795,0.645,0.77,0.85,0.815,0.81
+KXBABASHARE,Science and Technology,KXBABASHARE-26SEP21-7.25,Qwen market share this week?,no,1789696800,74,0.49,0.24,-0.25,0.26,0.3,0.06,
+KXBABASHARE,Science and Technology,KXBABASHARE-26SEP28-6.7,Qwen market share this week?,no,1790380800,52,0.32,0.05,-0.27,0.05,0.07,0.015,
+KXBABASHARE,Science and Technology,KXBABASHARE-26SEP28-6.5,Qwen market share this week?,no,1790445600,34,0.455,0.2,-0.255,0.13,0.17,0.025,
+KXBABASHARE,Science and Technology,KXBABASHARE-26SEP28-6.6,Qwen market share this week?,no,1790092800,132,0.175,0.455,0.28,0.42,0.46,0.36,0.325
+KXBABASHARE,Science and Technology,KXBABASHARE-26SEP28-6.9,Qwen market share this week?,no,1790182800,107,0.325,0.065,-0.26,0.08,0.09,0.12,0.005
+KXBABASHARE,Science and Technology,KXBABASHARE-26SEP28-5.8,Qwen market share this week?,yes,1790092800,132,0.635,0.92,0.285,0.91,0.93,0.935,0.985
+KXBABASHARE,Science and Technology,KXBABASHARE-26SEP21-6.75,Qwen market share this week?,no,1789570800,109,0.44,0.785,0.345,0.74,0.77,0.575,0.615
+KXBABASHARE,Science and Technology,KXBABASHARE-26SEP21-7.45,Qwen market share this week?,no,1789772400,53,0.31,0.045,-0.265,0.04,0.06,0.01,
+KXBABASHARE,Science and Technology,KXBABASHARE-26SEP07-4.9,Qwen market share this week?,yes,1788336000,116,0.895,0.42,-0.475,0.5,0.6,0.54,0.53
+KXBABASHARE,Science and Technology,KXBABASHARE-26SEP21-6.25,Qwen market share this week?,yes,1789552800,114,0.545,0.895,0.35,0.87,0.94,0.855,0.94
+KXBABASHARE,Science and Technology,KXBABASHARE-26SEP21-5.95,Qwen market share this week?,yes,1789560000,112,0.66,0.93,0.27,0.88,0.98,0.9199999999999999,0.985
+KXUSPPI,Economics,KXUSPPI-26MAY13-T0.6,Will US PPI MoM for April 2026 be above 0.6%?,yes,1778461200,59,0.275,0.6,0.325,0.57,0.65,0.12000000000000001,
+KXUSPPI,Economics,KXUSPPI-26MAY13-T0.2,Will US PPI MoM for April 2026 be above 0.2%?,yes,1778389200,79,0.575,0.85,0.275,0.81,0.89,0.8400000000000001,
+KXTRUMPMEETING,Politics,KXTRUMPMEETING-27JAN01-NMCM,"Will Donald Trump meet in person María Corina Machado before Jan 1, 2027?",yes,1767441600,297,0.325,0.86,0.535,0.8,0.89,0.75,0.5700000000000001
+KXTRUMPMEETING,Politics,KXTRUMPMEETING-27JAN01-LMES,"Will Donald Trump meet in person Lionel Messi before Jan 1, 2027?",yes,1784214000,80,0.19,0.465,0.275,0.44,0.49,0.475,0.515

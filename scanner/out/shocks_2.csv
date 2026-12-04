@@ -1,0 +1,194 @@
+series,category,ticker,title,result,shock_ts,hours_to_close,before,after,move,entry_bid,entry_ask,mid_24h,mid_72h
+KXHOUSERACE,Elections,KXHOUSERACE-NC03-26-R,Will Republican win the House race for NC-03?,no,1793754000,193,0.575,0.15,-0.425,0.39,0.42,0.26,0.255
+KXHOUSERACE,Elections,KXHOUSERACE-NC03-26-D,Will Democratic win the House race for NC-03?,yes,1793754000,193,0.425,0.86,0.435,0.57,0.61,0.735,0.745
+KXHOUSERACE,Elections,KXHOUSERACE-VA05-26-D,Will Democratic win the House race for VA-05?,no,1793757600,39,0.365,0.097,-0.268,0.07,0.11,0.015,
+KXHOUSERACE,Elections,KXHOUSERACE-NV02-26-R,Will Republican win the House race for NV-02?,no,1793754000,26,0.665,0.36,-0.305,0.14,0.19,0.0025,
+KXHOUSERACE,Elections,KXHOUSERACE-VA05-26-R,Will Republican win the House race for VA-05?,yes,1793757600,39,0.635,0.899,0.264,0.89,0.929,0.9815,
+KXHOUSERACE,Elections,KXHOUSERACE-CO04-26-R,Will Republican win the House race for CO-04?,no,1793757600,234,0.655,0.31,-0.345,0.21,0.27,0.07400000000000001,0.027
+KXHOUSERACE,Elections,KXHOUSERACE-NC05-26-R,Will Republican win the House race for NC-05?,no,1793764800,448,0.83,0.37,-0.46,0.77,0.84,0.076,0.0295
+KXHOUSERACE,Elections,KXHOUSERACE-TN09-26-D,Will Democratic win the House race for TN-09?,no,1793764800,40,0.165,0.54,0.375,0.19,0.21,0.006,
+KXHOUSERACE,Elections,KXHOUSERACE-NJ02-26-D,Will Democratic win the House race for NJ-02?,yes,1793757600,45,0.315,0.855,0.54,0.86,0.88,0.994,
+KXHOUSERACE,Elections,KXHOUSERACE-CO04-26-D,Will Democratic win the House race for CO-04?,yes,1793757600,234,0.345,0.675,0.33,0.73,0.78,0.9245000000000001,0.9735
+KXHOUSERACE,Elections,KXHOUSERACE-NY01-26-D,Will Democratic win the House race for NY-01?,no,1793761200,38,0.205,0.51,0.305,0.18,0.21,0.0245,
+KXHOUSERACE,Elections,KXHOUSERACE-NC13-26-D,Will Democratic win the House race for NC-13?,yes,1793750400,41,0.365,0.685,0.32,0.79,0.82,0.999,
+KXHOUSERACE,Elections,KXHOUSERACE-MN01-26-R,Will Republican win the House race for MN-01?,no,1793836800,697,0.355,0.082,-0.272,0.064,0.087,0.038000000000000006,0.026
+KXHOUSERACE,Elections,KXHOUSERACE-MN01-26-D,Will Democratic win the House race for MN-01?,yes,1793836800,697,0.645,0.927,0.282,0.914,0.938,0.9624999999999999,0.9695
+KXHOUSERACE,Elections,KXHOUSERACE-NC09-26-R,Will Republican win the House race for NC-09?,no,1792663200,346,0.815,0.535,-0.28,0.63,0.68,0.755,0.715
+KXHOUSERACE,Elections,KXHOUSERACE-NJ02-26-R,Will Republican win the House race for NJ-02?,no,1793757600,45,0.695,0.145,-0.55,0.12,0.13,0.0075,
+KXHOUSERACE,Elections,KXHOUSERACE-NC13-26-R,Will Republican win the House race for NC-13?,no,1793750400,41,0.645,0.315,-0.33,0.19,0.21,0.003,
+KXHOUSERACE,Elections,KXHOUSERACE-NV02-26-D,Will Democratic win the House race for NV-02?,yes,1793754000,26,0.335,0.655,0.32,0.8,0.86,0.998,
+KXHOUSERACE,Elections,KXHOUSERACE-NC05-26-D,Will Democratic win the House race for NC-05?,yes,1793764800,448,0.175,0.6,0.425,0.16,0.23,0.922,0.972
+KXHOUSERACE,Elections,KXHOUSERACE-NC09-26-D,Will Democratic win the House race for NC-09?,yes,1792663200,346,0.19,0.445,0.255,0.31,0.37,0.245,0.28500000000000003
+KXHOUSERACE,Elections,KXHOUSERACE-NY21-26-D,Will Democratic win the House race for NY-21?,no,1793757600,63,0.315,0.695,0.38,0.79,0.84,0.0115,
+KXHOUSERACE,Elections,KXHOUSERACE-TN09-26-R,Will Republican win the House race for TN-09?,yes,1793764800,40,0.845,0.48,-0.365,0.78,0.81,0.986,
+KXHOUSERACE,Elections,KXHOUSERACE-WA05-26-D,Will Democratic win the House race for WA-05?,no,1793757600,144,0.165,0.415,0.25,0.47,0.49,0.16,0.0315
+KXHOUSERACE,Elections,KXHOUSERACE-SC01-26-D,Will Democratic win the House race for SC-01?,yes,1793754000,71,0.485,0.76,0.275,0.83,0.86,0.9884999999999999,
+KXHOUSERACE,Elections,KXHOUSERACE-OH10-26-R,Will Republican win the House race for OH-10?,no,1793754000,43,0.695,0.2,-0.495,0.33,0.38,0.009000000000000001,
+KXHOUSERACE,Elections,KXHOUSERACE-WA05-26-R,Will Republican win the House race for WA-05?,yes,1793761200,143,0.835,0.535,-0.3,0.46,0.5,0.88,0.9744999999999999
+KXHOUSERACE,Elections,KXHOUSERACE-FL27-26-D,Will Democratic win the House race for FL-27?,no,1793757600,165,0.4,0.091,-0.309,0.038,0.089,0.049,0.0285
+KXHOUSERACE,Elections,KXHOUSERACE-NY02-26-D,Will Democratic win the House race for NY-02?,no,1793761200,38,0.105,0.52,0.415,0.17,0.2,0.04,
+KXHOUSERACE,Elections,KXHOUSERACE-CA23-26-D,Will Democratic win the House race for CA-23?,no,1793775600,307,0.04,0.35,0.31,0.2,0.21,0.125,0.036000000000000004
+KXHOUSERACE,Elections,KXHOUSERACE-NC14-26-D,Will Democratic win the House race for NC-14?,yes,1793757600,39,0.205,0.74,0.535,0.79,0.83,0.996,
+KXRHOUSESEATS,Elections,KXRHOUSESEATS-27-193,"Will the Republican Party have fewer than 193 House seats on Feb 1, 2027?",yes,1793754000,542,0.465,0.76,0.295,0.89,0.9,0.9944999999999999,0.9904999999999999
+KXBLUETSUNAMICOMBO,Elections,KXBLUETSUNAMICOMBO-27FEB,Will Democrats hold 235 or more seats in the House after the 2026 midterms AND hold 51 or ,yes,1793757600,541,0.675,0.952,0.277,0.969,0.979,0.9924999999999999,0.9864999999999999
+KXLLM1,Science and Technology,KXLLM1-26FEB28-GOOG,Best AI in Feb 2026?,no,1770404400,524,0.91,0.225,-0.685,0.22,0.25,0.20500000000000002,0.235
+KXLLM1,Science and Technology,KXLLM1-26FEB28-A,Best AI in Feb 2026?,yes,1770408000,523,0.055,0.77,0.715,0.72,0.77,0.715,0.745
+KXLLM1,Science and Technology,KXLLM1-25AUG31-OAI,Best AI in Aug 2025?,no,1754589600,572,0.715,0.145,-0.57,0.14,0.15,0.165,0.185
+KXLLM1,Science and Technology,KXLLM1-25AUG31-GOOG,Best AI in Aug 2025?,yes,1754589600,572,0.26,0.855,0.595,0.79,0.81,0.785,0.735
+KXDSENATESEATSH,Elections,KXDSENATESEATSH-27-B53,Will the Democratic party hold fewer than 53 Senate seats in the 120th Congress?,no,1793754000,542,0.425,0.145,-0.28,0.026,0.047,0.0025,0.0025
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26OCT12-18.4,OpenAI market share this week?,yes,1791309600,140,0.135,0.63,0.495,0.42,0.46,0.44999999999999996,0.505
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26OCT12-18.7,OpenAI market share this week?,no,1791316800,138,0.095,0.42,0.325,0.45,0.46,0.13,0.25
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26OCT12-18.1,OpenAI market share this week?,yes,1791309600,140,0.19,0.655,0.465,0.43,0.47,0.585,0.855
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26OCT19-18.8,OpenAI market share this week?,no,1792026000,109,0.895,0.49,-0.405,0.48,0.52,0.065,0.005
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26OCT19-18.4,OpenAI market share this week?,yes,1792026000,109,0.96,0.62,-0.34,0.56,0.59,0.13,0.055
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26OCT05-18.5,OpenAI market share this week?,no,1790733600,132,0.12,0.37,0.25,0.28,0.32,0.31,0.10500000000000001
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26OCT05-18.1,OpenAI market share this week?,yes,1790722800,135,0.235,0.52,0.285,0.53,0.55,0.59,0.6
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26OCT19-19.2,OpenAI market share this week?,no,1791993600,118,0.91,0.66,-0.25,0.64,0.68,0.04,0.015
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26OCT12-16.5,OpenAI market share this week?,yes,1791313200,139,0.585,0.925,0.34,0.86,0.87,0.89,0.985
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26OCT12-17.8,OpenAI market share this week?,yes,1791309600,140,0.245,0.745,0.5,0.59,0.62,0.7,0.91
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26OCT05-17.6,OpenAI market share this week?,yes,1790715600,137,0.235,0.52,0.285,0.57,0.61,0.705,0.95
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26SEP28-19.3,OpenAI market share this week?,no,1790330400,66,0.47,0.09,-0.38,0.06,0.11,0.055,
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26OCT12-17.5,OpenAI market share this week?,yes,1791309600,140,0.305,0.845,0.54,0.84,0.85,0.87,0.915
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26OCT05-18.9,OpenAI market share this week?,no,1790866800,95,0.185,0.435,0.25,0.42,0.45,0.24,0.01
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26OCT19-20.5,OpenAI market share this week?,no,1791939600,133,0.58,0.29,-0.29,0.29,0.33,0.035,0.005
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26OCT26-18.7,OpenAI market share this week?,no,1792540800,124,0.275,0.585,0.31,0.49,0.53,0.5,0.185
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26OCT26-18.4,OpenAI market share this week?,yes,1792508400,133,0.46,0.185,-0.275,0.16,0.19,0.74,0.645
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26OCT19-17.1,OpenAI market share this week?,yes,1792108800,86,0.985,0.69,-0.295,0.69,0.73,0.995,0.995
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26OCT26-17.7,OpenAI market share this week?,yes,1792540800,124,0.555,0.815,0.26,0.8,0.83,0.94,0.94
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26NOV16-18.2,OpenAI market share this week?,yes,1794474000,92,0.6,0.855,0.255,0.83,0.84,0.89,0.995
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26OCT26-19.0,OpenAI market share this week?,no,1792591200,110,0.105,0.51,0.405,0.55,0.6,0.44,0.005
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26NOV16-19.4,OpenAI market share this week?,no,1794337200,130,0.505,0.24,-0.265,0.23,0.25,0.26,0.055
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26SEP21-18,OpenAI market share this week?,no,1789794000,47,0.7,0.44,-0.26,0.39,0.42,0.11,
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26AUG17-19,OpenAI market share this week?,no,1787263200,78,0.13,0.41,0.28,0.34,0.38,0.395,
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26OCT26-18.1,OpenAI market share this week?,yes,1792540800,124,0.425,0.755,0.33,0.65,0.66,0.8049999999999999,0.875
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26SEP28-17.3,OpenAI market share this week?,yes,1790172000,110,0.56,0.855,0.295,0.84,0.88,0.925,0.975
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26NOV16-18.6,OpenAI market share this week?,yes,1794711600,26,0.665,0.95,0.285,0.98,0.99,0.995,
+KXOPENSHARE,Science and Technology,KXOPENSHARE-26NOV16-19.1,OpenAI market share this week?,no,1794351600,126,0.635,0.365,-0.27,0.34,0.41,0.345,0.16
+KXBABELMANDEBWEEKLY,Politics,KXBABELMANDEBWEEKLY-26NOV08-T210,"Will there be more than 210 transit calls through the Bab el-Mandeb Strait from Nov 2, 202",no,1793908800,114,0.115,0.395,0.28,0.26,0.27,0.39,0.135
+KXBABELMANDEBWEEKLY,Politics,KXBABELMANDEBWEEKLY-26NOV15-T180,"Will there be more than 180 transit calls through the Bab el-Mandeb Strait from Nov 9, 202",no,1794772800,42,0.665,0.415,-0.25,0.48,0.56,0.61,
+KXBABELMANDEBWEEKLY,Politics,KXBABELMANDEBWEEKLY-26OCT18-T180,"Will there be more than 180 transit calls through the Bab el-Mandeb Strait from Oct 12, 20",yes,1792116000,107,0.79,0.535,-0.255,0.52,0.55,0.665,0.745
+KXBABELMANDEBWEEKLY,Politics,KXBABELMANDEBWEEKLY-26NOV08-T190,"Will there be more than 190 transit calls through the Bab el-Mandeb Strait from Nov 2, 202",no,1793905200,115,0.65,0.905,0.255,0.9,0.91,0.855,0.6
+KXBABELMANDEBWEEKLY,Politics,KXBABELMANDEBWEEKLY-26NOV29-T195,"Will there be more than 195 transit calls through the Bab el-Mandeb Strait from Nov 23, 20",no,1796000400,37,0.44,0.165,-0.275,0.16,0.19,0.20500000000000002,
+KXBABELMANDEBWEEKLY,Politics,KXBABELMANDEBWEEKLY-26NOV29-T190,"Will there be more than 190 transit calls through the Bab el-Mandeb Strait from Nov 23, 20",no,1796000400,37,0.565,0.225,-0.34,0.29,0.3,0.41000000000000003,
+KXBABELMANDEBWEEKLY,Politics,KXBABELMANDEBWEEKLY-26NOV15-T195,"Will there be more than 195 transit calls through the Bab el-Mandeb Strait from Nov 9, 202",no,1794157200,213,0.815,0.53,-0.285,0.52,0.54,0.43999999999999995,0.46499999999999997
+KXBABELMANDEBWEEKLY,Politics,KXBABELMANDEBWEEKLY-26NOV08-T185,"Will there be more than 185 transit calls through the Bab el-Mandeb Strait from Nov 2, 202",no,1793908800,114,0.685,0.935,0.25,0.92,0.93,0.945,0.755
+KXBABELMANDEBWEEKLY,Politics,KXBABELMANDEBWEEKLY-26NOV29-T200,"Will there be more than 200 transit calls through the Bab el-Mandeb Strait from Nov 23, 20",no,1795849200,79,0.125,0.455,0.33,0.26,0.36,0.165,0.065
+KXBABELMANDEBWEEKLY,Politics,KXBABELMANDEBWEEKLY-26NOV08-T200,"Will there be more than 200 transit calls through the Bab el-Mandeb Strait from Nov 2, 202",no,1794099600,61,0.655,0.39,-0.265,0.35,0.39,0.245,
+KXBABELMANDEBWEEKLY,Politics,KXBABELMANDEBWEEKLY-26OCT18-T190,"Will there be more than 190 transit calls through the Bab el-Mandeb Strait from Oct 12, 20",no,1792108800,109,0.595,0.265,-0.33,0.26,0.27,0.295,0.505
+KXBABELMANDEBWEEKLY,Politics,KXBABELMANDEBWEEKLY-26NOV08-T195,"Will there be more than 195 transit calls through the Bab el-Mandeb Strait from Nov 2, 202",no,1793948400,103,0.52,0.8,0.28,0.79,0.8,0.805,0.435
+KXHUANGTESTIFY,Politics,KXHUANGTESTIFY-27JUL-27JAN,Will Jensen Huang testify in front of Congress before Jan 2027?,yes,1794232800,535,0.055,0.405,0.35,0.38,0.4,0.485,0.315
+KXHUANGTESTIFY,Politics,KXHUANGTESTIFY-27JUL-26DEC,Will Jensen Huang testify in front of Congress before Dec 2026?,no,1794528000,438,0.13,0.79,0.66,0.75,0.81,0.135,0.10500000000000001
+HOUSEAKAL,Elections,HOUSEAKAL-26-R,Will Republican win the House race for AK-AL?,yes,1793772000,357,0.785,0.48,-0.305,0.8,0.84,0.9,0.9544999999999999
+HOUSEAKAL,Elections,HOUSEAKAL-26-BHIL,Will Bill Hill win the House race for AK-AL?,no,1793772000,357,0.225,0.535,0.31,0.18,0.2,0.08,0.035
+KXGENERALMOV,Elections,KXGENERALMOV-SENATEMI-26-AELS-P7,Will the margin of victory for Abdul El-Sayed in the 2026 U.S. Senate election in Michigan,yes,1793782800,466,0.135,0.77,0.635,0.87,0.88,0.905,0.9550000000000001
+KXGENERALMOV,Elections,KXGENERALMOV-SENATEMI-26-AELS-P5,Will the margin of victory for Abdul El-Sayed in the 2026 U.S. Senate election in Michigan,no,1793772000,469,0.15,0.455,0.305,0.26,0.32,0.025,0.01
+KXGENERALMOV,Elections,KXGENERALMOV-GOVPARTYFL-26-BDON-P1,Will the margin of victory for Byron Donalds in the 2026 gubernatorial election in Florida,yes,1793768400,321,0.18,0.91,0.73,0.93,0.94,0.96,0.955
+KXGENERALMOV,Elections,KXGENERALMOV-SENATEME-26-TJAC-P5,Will the margin of victory for Troy Jackson in the 2026 U.S. Senate election in Maine be b,yes,1793829600,456,0.135,0.445,0.31,0.39,0.43,0.8,0.74
+KXGENERALMOV,Elections,KXGENERALMOV-SENATEFLS-26-AMOO-P3,Will the margin of victory for Ashley Moody in the 2026 U.S. Senate special election in Fl,yes,1793797200,313,0.14,0.935,0.795,0.93,0.94,0.9550000000000001,0.98
+KXGENERALMOV,Elections,KXGENERALMOV-SENATEIA-26-JTUR-P3,Will the margin of victory for Josh Turek in the 2026 U.S. Senate election in Iowa be betw,no,1793800800,488,0.15,0.405,0.255,0.2,0.27,0.16,0.22000000000000003
+KXGENERALMOV,Elections,KXGENERALMOV-SENATENC-26-RCOO-P19,Will the margin of victory for Roy Cooper in the 2026 U.S. Senate election in North Caroli,yes,1793826000,478,0.07,0.825,0.755,0.83,0.86,0.9550000000000001,0.9550000000000001
+HOUSEMT1,Elections,HOUSEMT1-26-R,Will Republican win the House race for MT-1?,no,1793757600,39,0.425,0.165,-0.26,0.16,0.2,0.004,
+HOUSEMT1,Elections,HOUSEMT1-26-D,Will Democratic win the House race for MT-1?,yes,1793757600,39,0.575,0.845,0.27,0.8,0.84,0.993,
+KXTRUMPUFC,Politics,KXTRUMPUFC-UFC327,Will Donald Trump attend UFC 327?,yes,1774962000,277,0.285,0.645,0.36,0.85,0.89,0.675,0.6799999999999999
+KXMEASLES,Science and Technology,KXMEASLES-2531-2000,Will there be more than 2000 measles cases in 2025?,yes,1765335600,473,0.22,0.545,0.325,0.47,0.54,0.915,0.925
+KXMEASLES,Science and Technology,KXMEASLES-2531-2050,Will there be more than 2050 measles cases in 2025?,yes,1766062800,328,0.755,0.505,-0.25,0.49,0.53,0.5,0.345
+KXMEASLES,Science and Technology,KXMEASLES-2531-1900,Will there be more than 1900 measles cases in 2025?,yes,1763053200,651,0.455,0.77,0.315,0.75,0.78,0.775,0.75
+KXMEASLES,Science and Technology,KXMEASLES-2531-1975,Will there be more than 1975 measles cases in 2025?,yes,1765332000,474,0.375,0.655,0.28,0.66,0.67,0.9450000000000001,0.985
+KXMEASLES,Science and Technology,KXMEASLES-2531-1950,Will there be more than 1950 measles cases in 2025?,yes,1765332000,474,0.575,0.845,0.27,0.8,0.82,0.975,0.98
+KXVOTEGENERAL,Elections,KXVOTEGENERAL-SENATEFLS-26AMOO-54,Will Ashley Moody receive at least 54% of the popular vote in the 2026 Florida Senate elec,no,1793772000,323,0.37,0.11,-0.26,0.01,0.07,0.01,0.01
+KXVOTEGENERAL,Elections,KXVOTEGENERAL-SENATEFLS-26AMOO-52,Will Ashley Moody receive at least 52% of the popular vote in the 2026 Florida Senate elec,no,1793808000,313,0.59,0.075,-0.515,0.03,0.06,0.02,0.02
+KXVOTEGENERAL,Elections,KXVOTEGENERAL-SENATEME-26TJAC-48,Will Troy Jackson receive at least 48% of the popular vote in the first round of the 2026 ,yes,1793890800,439,0.705,0.97,0.265,0.95,0.99,0.97,0.975
+KXVOTEGENERAL,Elections,KXVOTEGENERAL-SENATEMT26KALM-45,Will Kurt Alme receive at least 45% of the popular vote in the 2026 Montana Senate electio,yes,1793833200,626,0.455,0.945,0.49,0.94,0.95,0.94,0.975
+KXVOTEGENERAL,Elections,KXVOTEGENERAL-KXHOUSERACE-MN05-26JNAG-18,Will John Nagel receive at least 18% of the popular vote in the 2026 MN-05 House election?,no,1793818800,366,0.79,0.155,-0.635,0.04,0.05,0.025,0.025
+KXVOTEGENERAL,Elections,KXVOTEGENERAL-KXHOUSERACE-NJ04-26CSMI-62,Will Chris Smith receive at least 62% of the popular vote in the 2026 NJ-04 House election,no,1793818800,674,0.415,0.115,-0.3,0.01,0.05,0.015,0.015
+KXVOTEGENERAL,Elections,KXVOTEGENERAL-SENATEMI-26AELS-52,Will Abdul El-Sayed receive at least 52% of the popular vote in the 2026 Michigan Senate e,yes,1793718000,483,0.27,0.52,0.25,0.51,0.56,0.96,0.965
+KXVOTEGENERAL,Elections,KXVOTEGENERAL-GOVPARTYHI-26GCOR-32,Will Gary Cordery receive at least 32% of the popular vote in the 2026 Hawaii gubernatoria,no,1793818800,333,0.53,0.09,-0.44,0.07,0.08,,
+KXVOTEGENERAL,Elections,KXVOTEGENERAL-SENATEMN-26MTAF-46,Will Michele Tafoya receive at least 46% of the popular vote in the 2026 Minnesota Senate ,no,1793790000,373,0.37,0.12,-0.25,0.02,0.11,0.025,0.025
+KXVOTEGENERAL,Elections,KXVOTEGENERAL-GOVPARTYWI-26DCRO-54,Will David Crowley receive at least 54% of the popular vote in the 2026 Wisconsin gubernat,no,1794049200,564,0.325,0.07,-0.255,0.02,0.11,0.4,0.375
+KXVOTEGENERAL,Elections,KXVOTEGENERAL-GOVPARTYHI-26GCOR-34,Will Gary Cordery receive at least 34% of the popular vote in the 2026 Hawaii gubernatoria,no,1793829600,330,0.36,0.035,-0.325,0.02,0.05,,
+KXVOTEGENERAL,Elections,KXVOTEGENERAL-GOVPARTYWI-26DCRO-52,Will David Crowley receive at least 52% of the popular vote in the 2026 Wisconsin gubernat,yes,1793815200,629,0.635,0.905,0.27,0.93,0.95,0.97,0.97
+KXACTBLUETOP,Politics,KXACTBLUETOP-26NOV06-AELS,Will Abdul El-Sayed be the top ActBlue fundraiser on Nov 6 at 10:00 AM ET?,yes,1793775600,56,0.085,0.345,0.26,0.6,0.65,0.955,
+KXACTBLUETOP,Politics,KXACTBLUETOP-26NOV06-JTAL,Will James Talarico be the top ActBlue fundraiser on Nov 6 at 10:00 AM ET?,no,1793779200,55,0.885,0.28,-0.605,0.23,0.24,0.04,
+KXACTBLUETOP,Politics,KXACTBLUETOP-26OCT30-JTAL,Will James Talarico be the top ActBlue fundraiser on Oct 30 at 10:00 AM ET?,yes,1792854000,143,0.015,0.8,0.785,0.79,0.81,0.775,0.795
+KXACTBLUETOP,Politics,KXACTBLUETOP-26JUL31-JOSS,Will Jon Ossoff be the top ActBlue fundraiser on July 31 at 10:00 AM ET?,no,1784210400,360,0.035,0.285,0.25,0.28,0.29,0.295,0.305
+KXACTBLUETOP,Politics,KXACTBLUETOP-26JUL31-TJAC,Will Troy Jackson be the top ActBlue fundraiser on July 31 at 10:00 AM ET?,yes,1785070800,121,0.105,0.81,0.705,0.76,0.82,0.445,0.77
+KXACTBLUETOP,Politics,KXACTBLUETOP-26SEP25-JTAL,Will James Talarico be the top ActBlue fundraiser on Sep 25 at 10:00 AM ET?,yes,1789848000,138,0.025,0.755,0.73,0.73,0.8,0.795,0.835
+KXACTBLUETOP,Politics,KXACTBLUETOP-26AUG14-JTAL,Will James Talarico be the top ActBlue fundraiser on Aug 14 at 10:00 AM ET?,yes,1786230000,135,0.345,0.625,0.28,0.62,0.63,0.745,0.665
+KXACTBLUETOP,Politics,KXACTBLUETOP-26JUL24-JOSS,Will Jon Ossoff be the top ActBlue fundraiser on July 24 at 10:00 AM ET?,yes,1784383200,144,0.4,0.655,0.255,0.56,0.62,0.755,0.77
+KXACTBLUETOP,Politics,KXACTBLUETOP-26SEP18-SBRO,Will Sherrod Brown be the top ActBlue fundraiser on Sep 18 at 10:00 AM ET?,no,1789250400,136,0.015,0.275,0.26,0.26,0.27,0.07500000000000001,0.045
+KXACTBLUETOP,Politics,KXACTBLUETOP-26AUG07-JTAL,Will James Talarico be the top ActBlue fundraiser on Aug 7 at 10:00 AM ET?,no,1785693600,116,0.275,0.53,0.255,0.55,0.59,0.765,0.755
+KXACTBLUETOP,Politics,KXACTBLUETOP-26AUG14-AELS,Will Abdul El-Sayed be the top ActBlue fundraiser on Aug 14 at 10:00 AM ET?,no,1786215600,139,0.435,0.105,-0.33,0.06,0.13,0.185,0.275
+KXACTBLUETOP,Politics,KXACTBLUETOP-26DEC04-GHIN,Will Gina Hinojosa be the top ActBlue fundraiser on Dec 4 at 10:00 AM ET?,yes,1795910400,135,0.255,0.525,0.27,0.51,0.54,0.525,0.355
+KXACTBLUETOP,Politics,KXACTBLUETOP-26DEC04-PMOO,Will Pat Moore be the top ActBlue fundraiser on Dec 4 at 10:00 AM ET?,no,1796076000,89,0.33,0.585,0.255,0.58,0.61,0.635,0.015
+KXACTBLUETOP,Politics,KXACTBLUETOP-26AUG28-JOSS,Will Jon Ossoff be the top ActBlue fundraiser on Aug 28 at 10:00 AM ET?,no,1787684400,67,0.475,0.18,-0.295,0.14,0.22,0.4,
+KXTRUMPMEETM,Politics,KXTRUMPMEETM-26DEC01-VZEL,Will Donald Trump meet (including phone calls) Volodymyr Zelenskyy in Nov 2026?,no,1794729600,381,0.585,0.315,-0.27,0.3,0.32,0.3,0.42000000000000004
+KXTRUMPMEETM,Politics,KXTRUMPMEETM-26DEC01-MBS,Will Donald Trump meet (including phone calls) Mohammed bin Salman in Nov 2026?,no,1795370400,203,0.89,0.62,-0.27,0.59,0.65,0.525,0.11
+KXTRUMPMEETM,Politics,KXTRUMPMEETM-26DEC01-EMUS,Will Donald Trump meet (including phone calls) Elon Musk in Nov 2026?,yes,1794362400,209,0.58,0.845,0.265,0.81,0.88,0.95,0.98
+KXTRUMPMEETM,Politics,KXTRUMPMEETM-26OCT01-BNET,Will Donald Trump meet (including phone calls) Benjamin Netanyahu in Sep 2026?,yes,1790542800,72,0.51,0.25,-0.26,0.24,0.27,0.22999999999999998,0.96
+KXTRUMPMEETM,Politics,KXTRUMPMEETM-26NOV01-VPUT,Will Donald Trump meet (including phone calls) Vladimir Putin in Oct 2026?,yes,1791327600,68,0.53,0.915,0.385,0.9,0.97,0.91,
+KXTRUMPMEETM,Politics,KXTRUMPMEETM-26OCT01-KWAR,Will Donald Trump meet (including phone calls) Kevin Warsh in Sep 2026?,yes,1789599600,40,0.205,0.735,0.53,0.73,0.77,0.555,
+KXTRUMPMEETM,Politics,KXTRUMPMEETM-26OCT01-GABB,Will Donald Trump meet (including phone calls) Greg Abbott in Sep 2026?,yes,1788361200,673,0.65,0.94,0.29,0.82,0.88,0.895,0.905
+KXTRUMPMEETM,Politics,KXTRUMPMEETM-26DEC01-LULA,Will Donald Trump meet (including phone calls) Luiz Inácio Lula da Silva in Nov 2026?,no,1794333600,491,0.525,0.205,-0.32,0.21,0.22,0.19,0.165
+KXTRUMPMEETM,Politics,KXTRUMPMEETM-26DEC01-HJEF,Will Donald Trump meet (including phone calls) Hakeem Jeffries in Nov 2026?,no,1793829600,631,0.31,0.64,0.33,0.6,0.68,0.585,0.55
+KXTRUMPMEETM,Politics,KXTRUMPMEETM-26DEC01-NMOD,Will Donald Trump meet (including phone calls) Narendra Modi in Nov 2026?,yes,1794614400,88,0.7,0.95,0.25,0.93,0.97,0.985,0.995
+KXTRUMPMEETM,Politics,KXTRUMPMEETM-26OCT01-EMUS,Will Donald Trump meet (including phone calls) Elon Musk in Sep 2026?,yes,1789488000,95,0.315,0.645,0.33,0.6,0.66,0.56,0.525
+KXTRUMPMEETM,Politics,KXTRUMPMEETM-26NOV01-KWAR,Will Donald Trump meet (including phone calls) Kevin Warsh in Oct 2026?,no,1792868400,177,0.67,0.405,-0.265,0.36,0.45,0.38,0.29000000000000004
+KXTRUMPMEETM,Politics,KXTRUMPMEETM-26OCT01-MPEZ,Will Donald Trump meet (including phone calls) Masoud Pezeshkian in Sep 2026?,no,1790092800,204,0.67,0.355,-0.315,0.33,0.36,0.1,0.03
+KXTRUMPMEETM,Politics,KXTRUMPMEETM-26NOV01-GINF,Will Donald Trump meet (including phone calls) Gianni Infantino in Oct 2026?,no,1793232000,76,0.06,0.845,0.785,0.27,0.37,0.16999999999999998,0.015
+KXTRUMPMEETM,Politics,KXTRUMPMEETM-26OCT01-AGUT,Will Donald Trump meet (including phone calls) António Guterres in Sep 2026?,yes,1788318000,503,0.15,0.425,0.275,0.42,0.43,0.73,0.845
+KXTRUMPMEETM,Politics,KXTRUMPMEETM-26NOV01-NMOD,Will Donald Trump meet (including phone calls) Narendra Modi in Oct 2026?,no,1791928800,438,0.52,0.785,0.265,0.75,0.82,0.8200000000000001,0.8
+KXTRUMPMEETM,Politics,KXTRUMPMEETM-26DEC01-MCAR,Will Donald Trump meet (including phone calls) Mark Carney in Nov 2026?,yes,1793671200,190,0.275,0.935,0.66,0.93,0.94,0.925,0.925
+KXTRUMPMEETM,Politics,KXTRUMPMEETM-26NOV01-EMUS,Will Donald Trump meet (including phone calls) Elon Musk in Oct 2026?,yes,1790978400,142,0.575,0.845,0.27,0.83,0.86,0.865,0.9199999999999999
+KXTRUMPMEETM,Politics,KXTRUMPMEETM-26DEC01-CSCH,Will Donald Trump meet (including phone calls) Chuck Schumer in Nov 2026?,no,1793829600,631,0.305,0.69,0.385,0.66,0.72,0.74,0.635
+KXTRUMPMEETM,Politics,KXTRUMPMEETM-26OCT01-MCAR,Will Donald Trump meet (including phone calls) Mark Carney in Sep 2026?,yes,1788343200,274,0.875,0.625,-0.25,0.6,0.65,0.6,0.6699999999999999
+KXTRUMPMEETM,Politics,KXTRUMPMEETM-26NOV01-CSHE,Will Donald Trump meet (including phone calls) Claudia Sheinbaum in Oct 2026?,no,1792436400,297,0.725,0.345,-0.38,0.3,0.39,0.425,0.425
+KXTRUMPMEETM,Politics,KXTRUMPMEETM-26NOV01-RERD,Will Donald Trump meet (including phone calls) Recep Tayyip Erdoğan in Oct 2026?,yes,1792512000,195,0.53,0.275,-0.255,0.23,0.32,0.27,0.33499999999999996
+KXTRUMPMEETM,Politics,KXTRUMPMEETM-26OCT01-RERD,Will Donald Trump meet (including phone calls) Recep Tayyip Erdoğan in Sep 2026?,yes,1788318000,503,0.2,0.47,0.27,0.44,0.53,0.605,0.675
+KXTRUMPMEETM,Politics,KXTRUMPMEETM-26OCT01-TCRU,Will Donald Trump meet (including phone calls) Ted Cruz in Sep 2026?,no,1788354000,687,0.415,0.67,0.255,0.63,0.72,0.6699999999999999,0.6799999999999999
+KXTRUMPMEETM,Politics,KXTRUMPMEETM-26OCT01-MBS,Will Donald Trump meet (including phone calls) Mohammed bin Salman in Sep 2026?,yes,1789102800,30,0.665,0.96,0.295,0.92,1.0,,
+KXDEEPVREQ,Science and Technology,KXDEEPVREQ-16OCT26-T11P3,DeepSeek Vercel share of AI Gateway requests across the top labs above 11.3%,yes,1792094400,32,0.655,0.355,-0.3,0.38,0.45,0.985,
+KXDEEPVREQ,Science and Technology,KXDEEPVREQ-16OCT26-T14P5,DeepSeek Vercel share of AI Gateway requests across the top labs above 14.5%,no,1792119600,25,0.32,0.035,-0.285,0.04,0.05,0.025,
+KXDEEPVREQ,Science and Technology,KXDEEPVREQ-16OCT26-T13P4,DeepSeek Vercel share of AI Gateway requests across the top labs above 13.4%,no,1792101600,30,0.525,0.25,-0.275,0.12,0.17,0.025,
+KXAKMOV,Elections,KXAKMOV-AKSENATE26NOV03-MPEL-P1,Will the margin of victory for Mary Peltola in the 2026 Alaska Senate election be between ,no,1793822400,458,0.31,0.645,0.335,0.6,0.67,0.365,0.435
+KXAKMOV,Elections,KXAKMOV-AKSENATE26NOV03-MPEL-P4,Will the margin of victory for Mary Peltola in the 2026 Alaska Senate election be between ,yes,1793919600,431,0.235,0.575,0.34,0.59,0.6,0.485,0.6699999999999999
+KXGDP,Economics,KXGDP-26JAN30-T3.5,Will **real GDP** increase by more than 3.5% in Q4 2025?,no,1769216400,660,0.365,0.645,0.28,0.56,0.6,0.61,0.625
+KXGDP,Economics,KXGDP-26JAN30-T4,Will **real GDP** increase by more than 4% in Q4 2025?,no,1769245200,652,0.18,0.58,0.4,0.55,0.61,0.5800000000000001,0.505
+KXGDP,Economics,KXGDP-26OCT30-T4.0,Will **real GDP** increase by more than 4.0% in Q3 2026?,no,1790787600,694,0.495,0.2,-0.295,0.18,0.21,0.20500000000000002,0.21500000000000002
+KXGDP,Economics,KXGDP-26JUL30-T2.5,Will **real GDP** increase by more than 2.5% in Q2 2026?,no,1783011600,667,0.405,0.155,-0.25,0.15,0.19,0.26,0.215
+KXXIAOMISHARE,Science and Technology,KXXIAOMISHARE-26SEP28-1.9,Xiaomi market share this week?,yes,1790226000,95,0.45,0.73,0.28,0.79,0.83,0.845,0.955
+KXXIAOMISHARE,Science and Technology,KXXIAOMISHARE-26SEP28-1.8,Xiaomi market share this week?,yes,1790200800,102,0.57,0.825,0.255,0.72,0.76,0.85,0.985
+KXXIAOMISHARE,Science and Technology,KXXIAOMISHARE-26SEP28-2.1,Xiaomi market share this week?,yes,1790226000,95,0.315,0.595,0.28,0.59,0.6,0.75,0.905
+KXXIAOMISHARE,Science and Technology,KXXIAOMISHARE-26SEP07-2.4,Xiaomi market share this week?,no,1788372000,106,0.365,0.06,-0.305,0.06,0.14,0.045000000000000005,0.025
+KXXIAOMISHARE,Science and Technology,KXXIAOMISHARE-26AUG17-3.0,Xiaomi market share this week?,yes,1787263200,78,0.73,0.305,-0.425,0.26,0.35,0.455,0.9650000000000001
+KXSCHUMERVOTES,Elections,KXSCHUMERVOTES-27JAN03-AL36,Will Schumer get at least 36 votes on the first Senate leader ballot?,yes,1794758400,384,0.445,0.845,0.4,0.81,0.89,0.665,0.765
+KXVAHOUSEDEM,Elections,KXVAHOUSEDEM-26NOV03-9,Will Democrats win exactly 9 seats in 2026 Virginia House of Representatives elections?,no,1793775600,34,0.38,0.051,-0.329,0.014,0.081,0.013500000000000002,
+KXVAHOUSEDEM,Elections,KXVAHOUSEDEM-26NOV03-8,Will Democrats win exactly 8 seats in 2026 Virginia House of Representatives elections?,yes,1793779200,33,0.335,0.89,0.555,0.85,0.93,0.9695,
+KXDHOUSEWON,Elections,KXDHOUSEWON-26NOV03-AL250,Will the number of U.S. House seats won by Democratic Party candidates be at least 250 in ,yes,1793757600,69,0.355,0.715,0.36,0.91,0.92,0.995,
+KXDHOUSEWON,Elections,KXDHOUSEWON-26NOV03-AL246,Will the number of U.S. House seats won by Democratic Party candidates be at least 246 in ,yes,1793757600,60,0.42,0.815,0.395,0.94,0.96,0.99,
+KXDHOUSEWON,Elections,KXDHOUSEWON-26NOV03-AL238,Will the number of U.S. House seats won by Democratic Party candidates be at least 238 in ,yes,1793757600,60,0.62,0.925,0.305,0.94,0.95,0.99,
+KXDHOUSEWON,Elections,KXDHOUSEWON-26NOV03-AL258,Will the number of U.S. House seats won by Democratic Party candidates be at least 258 in ,yes,1793757600,451,0.125,0.465,0.34,0.74,0.78,0.9299999999999999,0.975
+KXDHOUSEWON,Elections,KXDHOUSEWON-26NOV03-AL242,Will the number of U.S. House seats won by Democratic Party candidates be at least 242 in ,yes,1793761200,59,0.52,0.96,0.44,0.96,0.98,0.99,
+KXDHOUSEWON,Elections,KXDHOUSEWON-26NOV03-AL254,Will the number of U.S. House seats won by Democratic Party candidates be at least 254 in ,yes,1793757600,160,0.205,0.535,0.33,0.83,0.86,0.98,0.99
+KXLAMOV,Elections,KXLAMOV-KXMAYORLA26NRAM-NRAM-P52,Will the margin of victory for Nithya Raman in the 2026 Los Angeles mayoral election be ab,yes,1793829600,555,0.33,0.895,0.565,0.88,0.9,0.98,0.985
+KXLAMOV,Elections,KXLAMOV-KXMAYORLA26NRAM-NRAM-P55,Will the margin of victory for Nithya Raman in the 2026 Los Angeles mayoral election be ab,no,1794261600,435,0.39,0.075,-0.315,0.05,0.12,0.12000000000000001,0.145
+KXLAMOV,Elections,KXLAMOV-KXMAYORLA26NRAM-NRAM-P51,Will the margin of victory for Nithya Raman in the 2026 Los Angeles mayoral election be ab,yes,1793793600,565,0.37,0.925,0.555,0.86,0.95,0.985,0.99
+KXLAMOV,Elections,KXLAMOV-KXMAYORLA26NRAM-NRAM-P53,Will the margin of victory for Nithya Raman in the 2026 Los Angeles mayoral election be ab,yes,1793829600,555,0.285,0.82,0.535,0.75,0.85,0.9550000000000001,0.98
+KXLAMOV,Elections,KXLAMOV-KXMAYORLA26KBAS-KBAS-P51,Will the margin of victory for Karen Bass in the 2026 Los Angeles mayoral election be abov,no,1793768400,56,0.525,0.06,-0.465,0.01,0.05,0.015,
+KXLAMOV,Elections,KXLAMOV-KXMAYORLA26KBAS-KBAS-P52,Will the margin of victory for Karen Bass in the 2026 Los Angeles mayoral election be abov,no,1793768400,56,0.42,0.04,-0.38,0.01,0.07,0.005,
+KXLAMOV,Elections,KXLAMOV-KXMAYORLA26KBAS-KBAS-P53,Will the margin of victory for Karen Bass in the 2026 Los Angeles mayoral election be abov,no,1793772000,55,0.32,0.045,-0.275,0.01,0.08,0.005,
+KXPRESSSECANNOUNCE,Politics,KXPRESSSECANNOUNCE-26AUG-SEP08,"Will Donald Trump issue any announcement (e.g., Truth Social post) on naming the next Whit",no,1787144400,471,0.515,0.835,0.32,0.47,0.54,0.405,0.425
+KXPRESSSECANNOUNCE,Politics,KXPRESSSECANNOUNCE-26AUG-NOV01,"Will Donald Trump issue any announcement (e.g., Truth Social post) on naming the next Whit",yes,1789938000,455,0.59,0.315,-0.275,0.28,0.34,0.435,0.42
+KXPRESSSECANNOUNCE,Politics,KXPRESSSECANNOUNCE-26AUG-DEC01,"Will Donald Trump issue any announcement (e.g., Truth Social post) on naming the next Whit",yes,1791262800,87,0.765,0.515,-0.25,0.49,0.55,0.525,0.985
+KXPRESSSECANNOUNCE,Politics,KXPRESSSECANNOUNCE-26OCT-NOV13,"Will Donald Trump issue any announcement (e.g., Truth Social post) on naming the next Whit",no,1794078000,130,0.12,0.405,0.285,0.24,0.25,0.2,0.135
+KXPRESSSECANNOUNCE,Politics,KXPRESSSECANNOUNCE-26AUG-AUG25,"Will Donald Trump issue any announcement (e.g., Truth Social post) on naming the next Whit",no,1786723200,252,0.495,0.245,-0.25,0.24,0.25,0.245,0.255
+KXBRPRES1MOV,Elections,KXBRPRES1MOV-BRPRES26-LSIL-P2,Will the margin of victory for Lula da Silva in the first round of the 2026 Brazilian pres,no,1791147600,26,0.585,0.14,-0.445,0.02,0.03,,
+KXBRPRES1MOV,Elections,KXBRPRES1MOV-BRPRES26-FBOL-P2,Will the margin of victory for Flávio Bolsonaro in the first round of the 2026 Brazilian p,yes,1791147600,26,0.205,0.725,0.52,0.92,0.94,0.995,
+KXDHOUSESEATSDIR,Elections,KXDHOUSESEATSDIR-27-A250,Will the Democratic party hold more than 250 House seats in the 120th Congress?,yes,1793757600,541,0.275,0.745,0.47,0.84,0.85,0.975,0.985
+KXDHOUSESEATSDIR,Elections,KXDHOUSESEATSDIR-27-A244,Will the Democratic party hold more than 244 House seats in the 120th Congress?,yes,1793757600,541,0.48,0.845,0.365,0.96,0.97,0.985,0.99
+KXDHOUSESEATSDIR,Elections,KXDHOUSESEATSDIR-27-A241,Will the Democratic party hold more than 241 House seats in the 120th Congress?,yes,1793757600,541,0.55,0.885,0.335,0.95,0.97,0.99,0.99
+KXDHOUSESEATSDIR,Elections,KXDHOUSESEATSDIR-27-A253,Will the Democratic party hold more than 253 House seats in the 120th Congress?,yes,1793761200,540,0.175,0.795,0.62,0.84,0.88,0.965,0.985
+KXDHOUSESEATSDIR,Elections,KXDHOUSESEATSDIR-27-A238,Will the Democratic party hold more than 238 House seats in the 120th Congress?,yes,1793761200,540,0.685,0.965,0.28,0.96,0.99,0.99,0.995
+KXDHOUSESEATSDIR,Elections,KXDHOUSESEATSDIR-27-A247,Will the Democratic party hold more than 247 House seats in the 120th Congress?,yes,1793761200,540,0.36,0.93,0.57,0.93,0.96,0.985,0.995
+KXDHOUSESEATSDIR,Elections,KXDHOUSESEATSDIR-27-A265,Will the Democratic party hold more than 265 House seats in the 120th Congress?,no,1793858400,513,0.355,0.05,-0.305,0.02,0.08,0.035,0.01
+KXRSENATEWON,Elections,KXRSENATEWON-26NOV03-AL15,Will the number of U.S. Senate seats won by Republican Party candidates be at least 15 in ,no,1793764800,336,0.705,0.095,-0.61,0.09,0.11,0.030000000000000002,0.015
+KXRSENATEWON,Elections,KXRSENATEWON-26NOV03-AL16,Will the number of U.S. Senate seats won by Republican Party candidates be at least 16 in ,no,1793757600,33,0.555,0.085,-0.47,0.04,0.08,0.015,

@@ -40,3 +40,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-04T06:02:01+00:00,KXRAIN,KXRAIN-26DEC04,KXRAIN-26DEC04-CLL,"Will it rain in College Station on Dec 4, 2026?",NO,0.96,10,0.03,9.63,499.0,0.01,24.0,open,,,
 2026-12-04T06:02:01+00:00,KXTRUTHSOCIALD,KXTRUTHSOCIALD-26DEC04,KXTRUTHSOCIALD-26DEC04-T40,"Will Donald Trump make at least 40 Truth Social posts on Dec 4, 2026?",NO,0.97,10,0.03,9.73,101.0,0.04,22.9,open,,,
 2026-12-04T06:02:01+00:00,KXTRUTHSOCIALD,KXTRUTHSOCIALD-26DEC04,KXTRUTHSOCIALD-26DEC04-B22,"Will Donald Trump make between 20 and 24 Truth Social posts on Dec 4, 2026?",NO,0.96,10,0.03,9.63,524.0,0.03,22.9,open,,,
+2026-12-04T06:17:00+00:00,KXRAIN,KXRAIN-26DEC04,KXRAIN-26DEC04-NOLA,"Will it rain in New Orleans on Dec 4, 2026?",YES,0.74,13,0.18,9.8,76.57,0.04,23.7,open,,,

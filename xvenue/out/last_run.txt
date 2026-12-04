@@ -1,3 +1,3 @@
-2026-12-04T14:18+00:00 polymarket=19351 kalshi=17812 pairs=21 locked_edge>0=11
+2026-12-04T17:05+00:00 polymarket=20119 kalshi=18445 pairs=21 locked_edge>0=8
 sample kalshi: Pittsburgh wins Pittsburgh || Jacksonville wins Jacksonville || Green Bay wins Green Bay || Buffalo wins Buffalo || Kansas City wins Kansas City
-sample polymarket: Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?  || Will there be no change in Fed interest rates after the December 2026 meeting? N || Will the Fed increase interest rates by 25 bps after the December 2026 meeting?  || Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? || Counter-Strike: FUT Esports vs Spirit (BO3) - PGL Major Singapore Stage 3 Match 
+sample polymarket: Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?  || Will there be no change in Fed interest rates after the December 2026 meeting? N || Will the Fed increase interest rates by 25 bps after the December 2026 meeting?  || Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? || Counter-Strike: FURIA vs THE ONE - Map 1 Winner Map 1 Winner

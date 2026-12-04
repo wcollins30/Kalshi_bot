@@ -12,6 +12,7 @@ on:
       - "scanner/arb_scan.py"
       - "scanner/live_series.txt"
       - "scanner/rain_model_paper.py"
+      - "scanner/movers.py"
       - ".github/workflows/markets_live.yml"
 
 permissions:
@@ -40,8 +41,8 @@ jobs:
             git pull -q --rebase origin main || true
             python scanner/favorite_paper.py || echo "paper failed"
             python scanner/rain_model_paper.py || echo "rain model failed"
-            if [ $((i % 4)) -eq 0 ]; then python scanner/arb_scan.py 300 || echo "arb failed"; fi
-            git add scanner/live scanner/arb
+            if [ $((i % 4)) -eq 0 ]; then python scanner/arb_scan.py 300 || echo "arb failed"; python scanner/movers.py 400 || echo "movers failed"; fi
+            git add scanner/live scanner/arb scanner/movers
             if git commit -qm "Live paper + arb $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"; then
               for k in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && break; sleep $((RANDOM % 15 + 5)); done
             fi

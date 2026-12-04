@@ -73,3 +73,6 @@ Favorite rule,Trump approval,2026-12-04T19:47,,KXTRUMPAPPROVE-26DEC05-E38.0,"Wil
 Rain storm filter,Rain,2026-12-04T19:47,,KXRAIN-26DEC04-WPB,Rain in WPB on 2026-12-04,NO,No rain,0.94,10,9.44,9.2,open,,,
 Rain storm filter,Rain,2026-12-04T19:47,,KXRAIN-26DEC04-PVD,Rain in PVD on 2026-12-04,NO,No rain,0.89,11,9.87,9.2,open,,,
 Rain storm filter,Rain,2026-12-04T19:47,,KXRAIN-26DEC04-BOS,Rain in BOS on 2026-12-04,NO,No rain,0.97,10,9.73,9.2,open,,,
+Favorite rule,Trump approval,2026-12-04T21:17,,KXTRUMPAPPROVE-26DEC05-U38.0,"Will Trump's RCP approval average be below 38.0 on Dec 5, 2026?",NO,NO,0.98,10,9.82,20.7,open,,,
+Favorite rule,Trump approval,2026-12-04T21:17,,KXTRUMPAPPROVE-26DEC05-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 5, 2026?",NO,NO,0.98,10,9.82,20.7,open,,,
+Favorite rule,Trump approval,2026-12-04T21:17,,KXTRUMPAPPROVE-26DEC05-A38.6,"Will Trump's RCP approval average be above 38.6 on Dec 5, 2026?",NO,NO,0.98,10,9.82,20.7,open,,,

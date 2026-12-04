@@ -1,4 +1,4 @@
-# Polymarket idea scan — 2026-12-04 08:35 UTC
+# Polymarket idea scan — 2026-12-04 08:38 UTC
 
 1745 events, 6837 open markets (politics, elections, world). Candidates only: each needs research before it's a bet.
 
@@ -73,7 +73,7 @@
 |---|---|---|---|---|---|
 | Will Russia capture Rai-Oleksandrivka by December 31? | 99c | +56c | +54c | $29,409 | 27.8 |
 | Will a Senate committee vote to subpoena Howard Lutnick before 2028? | 99c | +53c | +56c | $26,794 | 392.8 |
-| Will Elon Musk post 340-359 tweets from November 27 to December 4, 2026? | 70c | +32c | +64c | $57,975 | 0.4 |
+| Will Elon Musk post 340-359 tweets from November 27 to December 4, 2026? | 70c | +32c | +64c | $57,975 | 0.3 |
 | Will Naftali Bennett be the next Israeli Minister of Finance? | 6c | -14c | -66c | $4,349 | 86.8 |
 | Will Hideyuki Yokoyama win the 2027 Osaka mayoral election? | 92c | +42c | +0c | $2,026 | 128.8 |
 | Next Israeli government formed by December 6, 2026? | 1c | -17c | -40c | $55,069 | 2.8 |
@@ -92,19 +92,19 @@
 | Next Israeli government formed by December 31, 2026? | 91c | +8c | +24c | $41,898 | 208.8 |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | 41c | +10c | +16c | $13,935 | 117.8 |
 | Netanyahu out by December 13, 2026? | 62c | +18c | +0c | $19,798 | 9.8 |
-| Will Elon Musk post 360-379 tweets from November 27 to December 4, 2026? | 27c | +7c | +23c | $60,247 | 0.4 |
+| Will Elon Musk post 360-379 tweets from November 27 to December 4, 2026? | 27c | +7c | +23c | $60,247 | 0.3 |
 | Will the Reserve Bank of New Zealand increase the official cash rate by 25 bps at the Febr | 32c | -8c | -20c | $3,340 | 68.6 |
 | Next White House Press Secretary announced by December 31, 2026? | 22c | -2c | -31c | $12,004 | 27.8 |
-| Will Elon Musk post 40-64 tweets from December 3 to December 5, 2026? | 5c | -17c | +0c | $33,528 | 1.4 |
-| Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31 | 48c | -13c | -7c | $18,138 | 391.9 |
+| Will Elon Musk post 40-64 tweets from December 3 to December 5, 2026? | 5c | -17c | +0c | $33,528 | 1.3 |
+| Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31 | 48c | -13c | -7c | $18,138 | 391.8 |
 | Will Kelly Morrison be the Democratic nominee for the Minnesota Senate special election? | 50c | +13c | +6c | $1,218 | 249.8 |
 | Next Israeli government formed by December 15, 2026? | 66c | +11c | +8c | $60,840 | 11.8 |
 | Will the Liberals win 4 of the 6 Canadian federal by-elections on December 7? | 58c | +15c | +0c | $2,123 | 3.8 |
 | Will exactly 1 Israeli legislative election occur before a government is formed? | 91c | +12c | +6c | $2,064 | 392.8 |
 | Pedro Sánchez out as PM of Spain by January 22, 2027? | 46c | -14c | +0c | $2,478 | 49.8 |
-| Will Elon Musk post 90-114 tweets from December 3 to December 5, 2026? | 42c | +14c | +0c | $7,711 | 1.4 |
+| Will Elon Musk post 90-114 tweets from December 3 to December 5, 2026? | 42c | +14c | +0c | $7,711 | 1.3 |
 | Will 6+ ships transit the Strait of Hormuz on any day week of November 30? | 42c | +14c | +0c | $1,226 | 2.8 |
-| Will Donald Trump post 40-59 Truth Social posts from December 1 to December 8, 2026? | 39c | +14c | +0c | $4,068 | 4.4 |
+| Will Donald Trump post 40-59 Truth Social posts from December 1 to December 8, 2026? | 39c | +14c | +0c | $4,068 | 4.3 |
 | Will Édouard Philippe be on the ballot for the 2027 French presidential election? | 36c | -3c | -20c | $1,085 | 135.6 |
 | Russia x Ukraine energy ceasefire agreement by June 30, 2027? | 50c | -2c | -23c | $1,379 | 208.8 |
 | Will the next governing coalition of Sweden include M + KD + L + C? | 99c | -0c | +24c | $2,164 | 239.8 |

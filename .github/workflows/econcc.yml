@@ -1,0 +1,57 @@
+name: Data-release markets backtest (Carbon Arc + economics)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "backtest/econ_cc_backtest.py"
+      - "scanner/carbonarc_snapshot.py"
+      - ".github/workflows/econcc.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: econcc
+  cancel-in-progress: true
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - run: python backtest/econ_cc_backtest.py ${{ matrix.shard }} 6
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "econcc-${{ matrix.shard }}", path: "scanner/out/econcc_${{ matrix.shard }}.csv" }
+
+  report:
+    needs: collect
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: scanner/out, merge-multiple: true }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests pandas numpy
+      - run: python backtest/econ_cc_backtest.py report
+      - run: python scanner/carbonarc_snapshot.py || echo "carbonarc failed"
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "kalshi-paper-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add scanner/out/econcc_*.csv scanner/out/econcc_report.md scanner/carbonarc 2>/dev/null
+          git commit -qm "Data-release backtest $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]" || exit 0
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q && break; sleep $((RANDOM % 15 + 5)); done

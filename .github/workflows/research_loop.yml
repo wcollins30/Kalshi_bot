@@ -12,6 +12,7 @@ on:
       - "polymarket/scan_markets.py"
       - "xvenue/gap_finder.py"
       - "fed/snapshot.py"
+      - "scanner/carbonarc_snapshot.py"
       - ".github/workflows/research_loop.yml"
 
 permissions:
@@ -40,10 +41,11 @@ jobs:
             python polymarket/scan_markets.py || echo "poly scan failed"
             python xvenue/gap_finder.py || echo "gap finder failed"
             python fed/snapshot.py || echo "fed failed"
+            python scanner/carbonarc_snapshot.py || echo "carbonarc failed"
             if [ ! -f prices/recent.parquet ] || [ $(( $(date +%s) - $(git log -1 --format=%ct -- prices/recent.parquet 2>/dev/null || echo 0) )) -gt 72000 ]; then
               python prices/build_prices.py $(date -u -d '30 days ago' +%Y-%m-%d) recent.parquet || echo "prices failed"
             fi
-            git add polymarket/ideas xvenue/out fed/out prices/recent.parquet 2>/dev/null
+            git add polymarket/ideas xvenue/out fed/out scanner/carbonarc prices/recent.parquet 2>/dev/null
             if git commit -qm "Research loop $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"; then
               for k in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && break; sleep $((RANDOM % 15 + 5)); done
             fi

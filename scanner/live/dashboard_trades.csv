@@ -103,3 +103,4 @@ Favorite rule,Rain,2026-12-05T06:02,,KXRAIN-26DEC05-HOU,"Will it rain in Houston
 Favorite rule,Rain,2026-12-05T06:02,,KXRAIN-26DEC05-CLL,"Will it rain in College Station on Dec 5, 2026?",YES,Rain,0.71,14,10.15,24.0,open,,,
 Rain storm filter,Rain,2026-12-05T06:02,,KXRAIN-26DEC05-TPA,Rain in TPA on 2026-12-05,NO,No rain,0.73,13,9.67,23.0,open,,,
 Rain storm filter,Rain,2026-12-05T06:02,,KXRAIN-26DEC05-MIN,Rain in MIN on 2026-12-05,NO,No rain,0.73,13,9.67,24.0,open,,,
+Favorite rule,Rain,2026-12-05T06:17,,KXRAIN-26DEC05-DAL,"Will it rain in Dallas on Dec 5, 2026?",YES,Rain,0.88,11,9.77,23.7,open,,,

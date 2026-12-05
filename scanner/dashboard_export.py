@@ -37,6 +37,40 @@ def main():
     with open(os.path.join(H, "live", "dashboard_trades.csv"), "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=FIELDS); w.writeheader(); w.writerows(out)
     print(f"dashboard export: {len(out)} bets")
+    size_export()
+
+
+SIZE_FIELDS = ["opened", "source", "ticker", "category", "bet_on", "signal_price", "best_depth_usd", "status", "won",
+               "base_cost", "base_pnl"] + [f"{k}_{s}_{f}" for s in (25, 50, 100) for k in ("one", "split") for f in ("cost", "pnl", "avg")] \
+              + ["entry_hours", "t12", "t6", "t2"]
+
+
+def size_export():
+    """Tidy copy of the bet-size / timing side test (scanner/live/size_log.csv) -> scanner/live/dashboard_size.csv."""
+    src = os.path.join(H, "live", "size_log.csv")
+    if not os.path.exists(src): return
+    import math
+    out = []
+    for r in csv.DictReader(open(src)):
+        settled = r.get("status") == "settled"
+        won = (r.get("result") == "yes") == (r["side"] == "YES") if settled else None
+        p = float(r["signal_price"]); c = max(int(10 // p), 1)
+        fee = math.ceil(0.07 * c * p * (1 - p) * 100 - 1e-9) / 100
+        row = dict(opened=r["opened"][:16], source=r["source"], ticker=r["ticker"],
+                   category=NAMES.get(r["series"], r["series"]), bet_on=("Rain" if r["side"] == "YES" else "No rain") if r["series"] == "KXRAIN" else r["side"],
+                   signal_price=p, best_depth_usd=r["best_depth_usd"], status=r["status"], won="" if won is None else int(won),
+                   base_cost=round(c * p + fee, 2), base_pnl="" if won is None else round((c if won else 0) - (c * p + fee), 2),
+                   entry_hours=r.get("entry_hours", ""), t12=r.get("t12", ""), t6=r.get("t6", ""), t2=r.get("t2", ""))
+        for s in (25, 50, 100):
+            for k in ("one", "split"):
+                cc, cost = int(r[f"{k}_{s}_c"] or 0), float(r[f"{k}_{s}_cost"] or 0)
+                row[f"{k}_{s}_cost"] = cost
+                row[f"{k}_{s}_avg"] = round(cost / cc, 4) if cc else ""
+                row[f"{k}_{s}_pnl"] = "" if won is None else round((cc if won else 0) - cost, 2)
+        out.append(row)
+    with open(os.path.join(H, "live", "dashboard_size.csv"), "w", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=SIZE_FIELDS); w.writeheader(); w.writerows(out)
+    print(f"dashboard size export: {len(out)} rows")
 
 
 if __name__ == "__main__":

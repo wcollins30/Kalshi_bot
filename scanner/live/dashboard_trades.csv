@@ -106,3 +106,6 @@ Rain storm filter,Rain,2026-12-05T06:02,,KXRAIN-26DEC05-MIN,Rain in MIN on 2026-
 Favorite rule,Rain,2026-12-05T06:17,,KXRAIN-26DEC05-DAL,"Will it rain in Dallas on Dec 5, 2026?",YES,Rain,0.88,11,9.77,23.7,open,,,
 Favorite rule,Rain,2026-12-05T07:02,,KXRAIN-26DEC05-DEN,"Will it rain in Denver on Dec 5, 2026?",YES,Rain,0.93,10,9.35,24.0,open,,,
 Favorite rule,Rain,2026-12-05T07:02,,KXRAIN-26DEC05-ABQ,"Will it rain in Albuquerque on Dec 5, 2026?",YES,Rain,0.87,11,9.66,24.0,open,,,
+Favorite rule,Rain,2026-12-05T08:02,,KXRAIN-26DEC05-STL,"Will it rain in St. Louis on Dec 5, 2026?",YES,Rain,0.7,14,10.01,22.0,open,,,
+Favorite rule,Rain,2026-12-05T08:02,,KXRAIN-26DEC05-SEA,"Will it rain in Seattle on Dec 5, 2026?",NO,No rain,0.97,10,9.73,24.0,open,,,
+Rain storm filter,Rain,2026-12-05T08:02,,KXRAIN-26DEC05-SEA,Rain in SEA on 2026-12-05,NO,No rain,0.97,10,9.73,24.0,open,,,

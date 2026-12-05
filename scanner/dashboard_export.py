@@ -4,7 +4,8 @@ import csv, os
 H = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(H, "..")
 SOURCES = [("Favorite rule", os.path.join(H, "live", "paper_trades.csv")),
            ("Gas trader", os.path.join(ROOT, "gas", "live", "paper_trades.csv")),
-           ("Rain storm filter", os.path.join(H, "live", "rain_model_trades.csv"))]
+           ("Rain storm filter", os.path.join(H, "live", "rain_model_trades.csv")),
+           ("Polymarket favorite", os.path.join(ROOT, "polymarket", "live", "paper_trades.csv"))]
 NAMES = {"KXRAIN": "Rain", "KXTRUMPAPPROVE": "Trump approval", "KXTRUTHSOCIALD": "Truth Social", "KXDIESELD": "Diesel",
          "KXTSAD": "TSA daily", "KXTSAW": "TSA weekly", "KXAAAGASD": "Gas daily (national)", "KXAAAGASW": "Gas weekly",
          "KXRT": "Rotten Tomatoes", "KXHOUSERACE": "House races"}
@@ -15,6 +16,7 @@ FIELDS = ["system", "category", "opened", "settled", "ticker", "title", "side", 
 def category(system, r):
     s = r.get("series") or ""
     if system == "Rain storm filter": return "Rain"
+    if system == "Polymarket favorite": return "Polymarket: " + (r.get("category") or "other")
     if system == "Gas trader" and s.startswith("KXAAAGASCD"): return "Gas state change"
     return NAMES.get(s, s or "Other")
 
@@ -26,9 +28,13 @@ def main():
         for r in csv.DictReader(open(path)):
             cat = category(system, r)
             title = r.get("title") or r.get("subtitle") or (f"Rain in {r.get('city')} on {r.get('day')}" if system == "Rain storm filter" else "")
-            bet_on = ("Rain" if r["side"] == "YES" else "No rain") if cat == "Rain" else r["side"]
+            bet_on = ("Rain" if r["side"] == "YES" else "No rain") if cat == "Rain" else (r.get("outcome") or r["side"])
+            if system == "Polymarket favorite":
+                title = r.get("question") or title; r = dict(r, contracts=r.get("shares", ""), ticker=r.get("market_id", ""))
+                won_pm = "" if r.get("status") != "settled" else ("1" if r.get("result") == r.get("outcome") else "0")
             settled = r.get("status") == "settled"
             won = "" if not settled else ("1" if (r.get("result") == "yes") == (r["side"] == "YES") else "0")
+            if system == "Polymarket favorite": won = won_pm
             out.append(dict(system=system, category=cat, opened=r.get("opened", "")[:16], settled=(r.get("settled") or "")[:16],
                             ticker=r.get("ticker", ""), title=title[:120], side=r["side"], bet_on=bet_on, price=r.get("price", ""),
                             contracts=r.get("contracts", ""), cost=r.get("cost", ""), hours_left=r.get("hours_left", ""),

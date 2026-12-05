@@ -80,3 +80,4 @@ Gas trader,Gas daily (national),2026-12-04T22:01,,KXAAAGASD-26DEC05-3.4750,Above
 Favorite rule,TSA daily,2026-12-04T22:02,,KXTSAD-26DEC04-T2400000,"At least 2,400,000 passengers TSA passenger screenings on December 04, 2026?",NO,NO,0.71,14,10.15,13.9,open,,,
 Favorite rule,TSA daily,2026-12-04T22:02,,KXTSAD-26DEC04-T2300000,"At least 2,300,000 passengers TSA passenger screenings on December 04, 2026?",YES,YES,0.95,10,9.54,13.9,open,,,
 Gas trader,Gas daily (national),2026-12-04T22:16,,KXAAAGASD-26DEC05-3.4800,Above 3.4800,NO,NO,0.84,11,9.35,,open,,,
+Favorite rule,Trump approval,2026-12-05T00:17,,KXTRUMPAPPROVE-26DEC05-E38.6,"Will Trump's RCP approval average be exactly 38.6 on Dec 5, 2026?",NO,NO,0.98,10,9.82,17.7,open,,,

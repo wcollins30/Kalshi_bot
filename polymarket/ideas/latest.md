@@ -1,4 +1,4 @@
-# Polymarket idea scan — 2026-12-05 10:05 UTC
+# Polymarket idea scan — 2026-12-05 10:07 UTC
 
 1704 events, 6735 open markets (politics, elections, world). Candidates only: each needs research before it's a bet.
 
@@ -33,7 +33,7 @@
 | Will Elon Musk post 380-399 tweets from December 4 to December 11, 2026? | NO | 94c | 0c | 6 | $25,184 | $4,461 | +0c |
 | Will Elon Musk post 400-419 tweets from December 4 to December 11, 2026? | NO | 96c | 0c | 6 | $24,847 | $1,575 | +0c |
 | Will Trump's approval rating be at least 37.0 on December 11, 2026? | YES | 97c | 1c | 7 | $6,618 | $235 | +0c |
-| Israel x Iran ceasefire continues through December 11? | YES | 94c | 1c | 7 | $35,669 | $41,587 | +0c |
+| Israel x Iran ceasefire continues through December 11? | YES | 94c | 1c | 7 | $35,563 | $41,601 | +0c |
 | Will the Republican Party candidate win the 2026 LA-06 House runoff by 20%-24%? | NO | 86c | 4c | 8 | $7,883 | $0 | +4c |
 | Will the Republican Party candidate win the 2026 LA-06 House runoff by 8%-12%? | NO | 81c | 2c | 8 | $6,998 | $0 | +3c |
 | Will the Democratic Party candidate win the 2026 LA-06 House runoff by 0%-4%? | NO | 99c | 4c | 8 | $8,362 | $0 | +0c |
@@ -63,8 +63,8 @@
 | Will Luiz Inácio Lula da Silva attend the G20 Summit? | YES | 97c | 3c | 11 | $12,954 | $3 | +0c |
 | Will Trump and Xi hug at the G20? | NO | 87c | 3c | 11 | $4,546 | $3,258 | +0c |
 | New Serbian government sworn in by December 15, 2026? | NO | 96c | 3c | 11 | $6,616 | $200 | +0c |
-| Iran full airspace closure by December 15, 2026? | NO | 95c | 1c | 11 | $35,676 | $13,866 | -6c |
-| Israel x Iran ceasefire continues through December 15? | YES | 87c | 1c | 11 | $49,669 | $24,307 | +1c |
+| Iran full airspace closure by December 15, 2026? | NO | 95c | 1c | 11 | $36,069 | $14,726 | -6c |
+| Israel x Iran ceasefire continues through December 15? | YES | 87c | 1c | 11 | $49,100 | $30,308 | +1c |
 | Bank of Japan increases interest rates by 25 bps after the December 2026 meeting? | YES | 98c | 2c | 13 | $12,479 | $313 | +18c |
 
 ## 2. Big recent moves (check the news behind them)
@@ -76,7 +76,7 @@
 | Will Sergey Lavrov represent Russia at the G20 Summit? | 97c | +34c | +0c | $4,635 | 10.8 |
 | Magdalena Andersson announced resignation or removal by December 31, 2026? | 20c | -6c | -50c | $2,307 | 26.8 |
 | Will a Senate committee vote to subpoena Howard Lutnick before 2028? | 100c | +0c | +56c | $1,001 | 391.8 |
-| Will Russia capture Rai-Oleksandrivka by December 31? | 99c | -0c | +52c | $11,620 | 26.8 |
+| Will Russia capture Rai-Oleksandrivka by December 31? | 99c | -0c | +52c | $11,630 | 26.8 |
 | Will any state enact a data center moratorium by December 31? | 39c | +19c | +15c | $3,872 | 26.8 |
 | Will voter turnout be 70% or higher in the 2026 Spanish general election? | 99c | -0c | +49c | $1,147 | -5.2 |
 | Will Elon Musk post 90-114 tweets from December 3 to December 5, 2026? | 69c | +24c | +0c | $54,955 | 0.3 |
@@ -104,11 +104,11 @@ Sum of Yes asks below $1 = buying every Yes costs less than the guaranteed $1 pa
 | Event | Outcomes | Sum of Yes asks | Sum of Yes bids | Liquidity |
 |---|---|---|---|---|
 | Abbotsford-Mission By-Election Winner | 3 | 0.060 | 0.042 | $43,351 |
-| Guinea-Bissau Presidential Election | 12 | 0.538 | 0.041 | $90,718 |
+| Guinea-Bissau Presidential Election | 12 | 0.538 | 0.041 | $90,196 |
 | Next Chairman of the Council of Ministers of Bosnia and Herzegovina? | 18 | 0.615 | 0.149 | $139,398 |
 | 2027 Mississippi Governor Democratic Nominee | 4 | 0.624 | 0.350 | $18,322 |
 | Guinea-Bissau National People's Assembly Election Winner | 6 | 0.714 | 0.050 | $18,082 |
-| Republican VP Nominee 2028 | 35 | 0.806 | 0.398 | $2,720,862 |
+| Republican VP Nominee 2028 | 35 | 0.805 | 0.398 | $2,719,748 |
 | Niger, Nigeria Governor Election Winner | 3 | 0.810 | 0.795 | $16,157 |
 | Tlaxcala Governor Election Winner | 15 | 0.905 | 0.740 | $185,973 |
 | South Carolina Republican Presidential Primary Winner 2028 | 21 | 0.918 | 0.505 | $176,486 |

@@ -34,8 +34,13 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install requests pandas
+      - run: pip install requests pandas cryptography
       - name: Every 15 minutes (arbitrage scan every hour)
+        env:
+          KALSHI_MODE: demo
+          KALSHI_DEMO_ORDERS: "1"
+          KALSHI_KEY_ID: ${{ secrets.KALSHI_DEMO_KEY_ID }}
+          KALSHI_PRIVATE_KEY: ${{ secrets.KALSHI_DEMO_PRIVATE_KEY }}
         run: |
           git config user.name "kalshi-paper-bot"
           git config user.email "actions@users.noreply.github.com"
@@ -47,7 +52,7 @@ jobs:
             python polymarket/favorite_paper.py || echo "polymarket paper failed"
             python scanner/dashboard_export.py || echo "dashboard export failed"
             if [ $((i % 4)) -eq 0 ]; then python scanner/arb_scan.py 300 || echo "arb failed"; python scanner/movers.py 400 || echo "movers failed"; fi
-            git add scanner/live scanner/arb scanner/movers polymarket/live
+            git add scanner/live scanner/arb scanner/movers polymarket/live live/orders.csv 2>/dev/null; git add scanner/live scanner/arb scanner/movers polymarket/live
             if git commit -qm "Live paper + arb $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"; then
               for k in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && break; sleep $((RANDOM % 15 + 5)); done
             fi

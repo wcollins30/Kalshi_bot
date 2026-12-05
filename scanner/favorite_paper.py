@@ -10,6 +10,7 @@ import weather_backtest as wb
 from record_books import levels
 import rain_forecast
 import size_log
+sys.path.insert(0, os.path.join(H, "..", "live"))
 
 LEDGER = os.path.join(H, "live", "paper_trades.csv")
 FIELDS = ["opened", "series", "event", "ticker", "title", "side", "price", "contracts", "fee", "cost", "qty_at_price", "spread",
@@ -57,6 +58,13 @@ def main():
                                 spread=round(yask - ybid, 4), hours_left=round(hrs, 1), status="open", result="", pnl="", settled="",
                                 **(rain_forecast.forecast(m["ticker"]) if s == "KXRAIN" else {})))
                 size_log.log_entry("favorite", m, side, price, yb, nb, now)
+                if os.environ.get("KALSHI_DEMO_ORDERS") == "1":  # demo-exchange shadow order (practice money); never real money
+                    try:
+                        import executor
+                        r = executor.place(m["ticker"], side, price, budget_usd=STAKE)
+                        print("demo order", m["ticker"], side, price, r.get("status"), r.get("reason", ""))
+                    except Exception as ex:
+                        print("demo order failed", m["ticker"], ex)
                 have.add(m["ticker"]); break
     led += new
     os.makedirs(os.path.dirname(LEDGER), exist_ok=True)

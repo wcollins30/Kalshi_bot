@@ -9,7 +9,7 @@ class Fake:
     def order(self, ticker, side, count, price_cents, coid):
         self.calls.append((ticker, side, count, price_cents, coid))
         n = count if self.fill == "all" else count // 2 if self.fill == "half" else 0
-        return {"order_id": "o1", "fill_count": n, "remaining_count": count - n, "taker_fill_cost": n * price_cents}
+        return {"order_id": "o1", "filled": n, "avg_price": price_cents / 100, "fee_per_contract": 0.01}
 
 def fresh(tmp):
     ex.LOG = os.path.join(tmp, "orders.csv"); ex.LIMITS = os.path.join(tmp, "limits.json"); ex.KILL_FILE = os.path.join(tmp, "KILL")

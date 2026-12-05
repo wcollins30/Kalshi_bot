@@ -100,9 +100,18 @@ class Client:
         return sum(abs(float(p.get("market_exposure", 0))) / 100 for p in pos.get("market_positions", []))
 
     def order(self, ticker, side, count, price_cents, coid):
-        body = {"ticker": ticker, "action": "buy", "side": side, "count": count, "type": "limit",
-                f"{side}_price": price_cents, "time_in_force": "immediate_or_cancel", "client_order_id": coid}
-        return (self.post("/portfolio/orders", body) or {}).get("order", {})
+        """V2 order endpoint. Buying YES = bid at the YES price; buying NO = ask (sell YES) at 1 - NO price.
+        Returns {order_id, filled, avg_price (in the side's own terms), fee_per_contract}."""
+        yes_px = price_cents / 100 if side == "yes" else 1 - price_cents / 100
+        body = {"ticker": ticker, "side": "bid" if side == "yes" else "ask", "count": f"{count}.00",
+                "price": f"{yes_px:.4f}", "time_in_force": "immediate_or_cancel",
+                "self_trade_prevention_type": "taker_at_cross", "client_order_id": coid}
+        o = self.post("/portfolio/events/orders", body) or {}
+        filled = float(o.get("fill_count") or 0)
+        avg_yes = float(o.get("average_fill_price") or 0)
+        avg = (avg_yes if side == "yes" else 1 - avg_yes) if filled else 0.0
+        return {"order_id": o.get("order_id", ""), "filled": filled, "avg_price": avg,
+                "fee_per_contract": float(o.get("average_fee_paid") or 0)}
 
 
 def today_stats(rows, day):
@@ -140,11 +149,10 @@ def place(ticker, side, price, budget_usd=10.0, now=None, client=None, realized_
         exposure = open_usd if open_usd is not None else client.open_exposure_usd()
         if exposure + count * p > lim["max_open_usd"]: raise Blocked(f"max open ${lim['max_open_usd']} (now ${exposure:.2f})")
         o = client.order(ticker, side, count, int(round(p * 100)), row["client_order_id"])
-        filled = int(o.get("fill_count", 0) or (count - int(o.get("remaining_count", count))))
-        cost_c = float(o.get("taker_fill_cost", 0) or 0) + float(o.get("maker_fill_cost", 0) or 0)
-        avg = (cost_c / 100 / filled) if filled else 0
-        row.update(status="filled" if filled == count else "partial" if filled else "no_fill", reason="", filled=filled,
-                   avg_price=round(avg, 4), cost=round(cost_c / 100, 2), slip_cents=round((avg - p) * 100, 2) if filled else "",
+        filled, avg = o["filled"], o["avg_price"]
+        cost = filled * (avg + o.get("fee_per_contract", 0))
+        row.update(status="filled" if filled >= count else "partial" if filled else "no_fill", reason="", filled=filled,
+                   avg_price=round(avg, 4), cost=round(cost, 2), slip_cents=round((avg - p) * 100, 2) if filled else "",
                    order_id=o.get("order_id", ""))
     except Blocked as b:
         row.update(status="blocked", reason=str(b))

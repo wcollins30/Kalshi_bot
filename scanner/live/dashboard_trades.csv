@@ -112,3 +112,5 @@ Rain storm filter,Rain,2026-12-05T08:02,,KXRAIN-26DEC05-SEA,Rain in SEA on 2026-
 Favorite rule,Rain,2026-12-05T08:32,,KXRAIN-26DEC05-ORL,"Will it rain in Orlando on Dec 5, 2026?",NO,No rain,0.7,14,10.01,20.5,open,,,
 Rain storm filter,Rain,2026-12-05T08:32,,KXRAIN-26DEC05-ORL,Rain in ORL on 2026-12-05,NO,No rain,0.7,14,10.01,20.5,open,,,
 Favorite rule,Rain,2026-12-05T08:47,,KXRAIN-26DEC05-PIT,"Will it rain in Pittsburgh on Dec 5, 2026?",YES,Rain,0.85,11,9.45,20.2,open,,,
+Favorite rule,Rain,2026-12-05T10:47,,KXRAIN-26DEC05-CLE,"Will it rain in Cleveland on Dec 5, 2026?",NO,No rain,0.74,13,9.8,18.2,open,,,
+Rain storm filter,Rain,2026-12-05T10:47,,KXRAIN-26DEC05-CLE,Rain in CLE on 2026-12-05,NO,No rain,0.74,13,9.8,18.2,open,,,

@@ -100,3 +100,5 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-05T14:02:00+00:00,KXRAIN,KXRAIN-26DEC05,KXRAIN-26DEC05-DTW,"Will it rain in Detroit on Dec 5, 2026?",NO,0.73,13,0.18,9.67,26.0,0.02,15.0,open,,,,13,0.4,17
 2026-12-05T14:47:01+00:00,KXRAIN,KXRAIN-26DEC05,KXRAIN-26DEC05-AUS,"Will it rain in Austin on Dec 5, 2026?",NO,0.71,14,0.21,10.15,57.0,0.01,15.2,open,,,,19,1.8,65
 2026-12-05T15:02:01+00:00,KXRAIN,KXRAIN-26DEC05,KXRAIN-26DEC05-OKC,"Will it rain in Oklahoma City on Dec 5, 2026?",YES,0.98,10,0.02,9.82,20.0,0.01,15.0,open,,,,75,16.2,98
+2026-12-05T16:47:00+00:00,KXRAIN,KXRAIN-26DEC05,KXRAIN-26DEC05-NOLA,"Will it rain in New Orleans on Dec 5, 2026?",NO,0.75,13,0.18,9.93,15.56,0.01,13.2,open,,,,13,0.0,46
+2026-12-05T16:47:00+00:00,KXTSAD,KXTSAD-26DEC05,KXTSAD-26DEC05-T1800000,"At least 1,800,000 passengers TSA passenger screenings on December 05, 2026?",YES,0.96,10,0.03,9.63,20.0,0.05,19.2,open,,,,,,

@@ -119,3 +119,5 @@ Favorite rule,Rain,2026-12-05T13:17,,KXRAIN-26DEC05-CHI,"Will it rain in Chicago
 Favorite rule,Rain,2026-12-05T14:02,,KXRAIN-26DEC05-DTW,"Will it rain in Detroit on Dec 5, 2026?",NO,No rain,0.73,13,9.67,15.0,open,,,
 Favorite rule,Rain,2026-12-05T14:47,,KXRAIN-26DEC05-AUS,"Will it rain in Austin on Dec 5, 2026?",NO,No rain,0.71,14,10.15,15.2,open,,,
 Favorite rule,Rain,2026-12-05T15:02,,KXRAIN-26DEC05-OKC,"Will it rain in Oklahoma City on Dec 5, 2026?",YES,Rain,0.98,10,9.82,15.0,open,,,
+Favorite rule,Rain,2026-12-05T16:47,,KXRAIN-26DEC05-NOLA,"Will it rain in New Orleans on Dec 5, 2026?",NO,No rain,0.75,13,9.93,13.2,open,,,
+Favorite rule,TSA daily,2026-12-05T16:47,,KXTSAD-26DEC05-T1800000,"At least 1,800,000 passengers TSA passenger screenings on December 05, 2026?",YES,YES,0.96,10,9.63,19.2,open,,,

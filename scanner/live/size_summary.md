@@ -1,6 +1,6 @@
 # Bet size test: what if the paper bets were bigger? (PAPER, data only)
 
-Updated 2026-12-05T15:17+00:00. Each paper bet is re-priced at $25/$50/$100 from the live order book.
+Updated 2026-12-05T15:32+00:00. Each paper bet is re-priced at $25/$50/$100 from the live order book.
 - **One-shot**: buy it all at once, walking up the book. **Split**: take at most half the best-price depth per 15-min check, only within 1c of the signal price, for up to ~2 hours.
 - Bets logged: 2 (2 open, 0 settled).
 
@@ -8,7 +8,7 @@ Updated 2026-12-05T15:17+00:00. Each paper bet is re-priced at $25/$50/$100 from
 
 | Market | Bets | Median $ at best price | $25 one-shot slip / filled | $25 split filled | $50 one-shot slip / filled | $50 split filled | $100 one-shot slip / filled | $100 split filled |
 |---|---|---|---|---|---|---|---|---|
-| KXRAIN | 2 | $40 | +0.9c / 98% | 98% | +1.2c / 99% | 99% | +1.7c / 100% | 76% |
+| KXRAIN | 2 | $40 | +0.9c / 98% | 98% | +1.2c / 99% | 99% | +1.7c / 100% | 80% |
 
 ## Entry timing (same bets, $10, entered closer to the close)
 

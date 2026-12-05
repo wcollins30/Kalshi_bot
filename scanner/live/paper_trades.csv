@@ -88,3 +88,5 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-05T06:02:00+00:00,KXRAIN,KXRAIN-26DEC05,KXRAIN-26DEC05-HOU,"Will it rain in Houston on Dec 5, 2026?",YES,0.71,14,0.21,10.15,58.96,0.03,24.0,open,,,,26,10.5,72
 2026-12-05T06:02:00+00:00,KXRAIN,KXRAIN-26DEC05,KXRAIN-26DEC05-CLL,"Will it rain in College Station on Dec 5, 2026?",YES,0.71,14,0.21,10.15,379.56,0.02,24.0,open,,,,38,1.4,79
 2026-12-05T06:17:00+00:00,KXRAIN,KXRAIN-26DEC05,KXRAIN-26DEC05-DAL,"Will it rain in Dallas on Dec 5, 2026?",YES,0.88,11,0.09,9.77,27.0,0.02,23.7,open,,,,68,4.0,97
+2026-12-05T07:02:01+00:00,KXRAIN,KXRAIN-26DEC05,KXRAIN-26DEC05-DEN,"Will it rain in Denver on Dec 5, 2026?",YES,0.93,10,0.05,9.35,33.0,0.01,24.0,open,,,,53,1.6,90
+2026-12-05T07:02:01+00:00,KXRAIN,KXRAIN-26DEC05,KXRAIN-26DEC05-ABQ,"Will it rain in Albuquerque on Dec 5, 2026?",YES,0.87,11,0.09,9.66,18.0,0.03,24.0,open,,,,61,1.1,71

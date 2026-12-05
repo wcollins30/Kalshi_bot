@@ -12,6 +12,7 @@ on:
       - "scanner/arb_scan.py"
       - "scanner/live_series.txt"
       - "scanner/rain_model_paper.py"
+      - "scanner/size_log.py"
       - "scanner/movers.py"
       - "scanner/dashboard_export.py"
       - ".github/workflows/markets_live.yml"

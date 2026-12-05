@@ -17,6 +17,7 @@ sys.path.insert(0, os.path.join(H, "..", "backtest")); sys.path.insert(0, os.pat
 import weather_backtest as wb
 from record_books import levels
 from rain_forecast import STATIONS, parse_ticker
+import size_log
 from rain_features import daily_features, predict
 
 MODEL = os.path.join(H, "out", "rain_model.json")
@@ -85,6 +86,7 @@ def main():
                         price=price, contracts=c, fee=fee, cost=round(c * price + fee, 2), qty_at_price=qty,
                         spread=round(yask - ybid, 4), hours_left=round(hrs, 1), no_rain_chance=pw, wet_models=e,
                         status="open", result="", pnl="", settled=""))
+        size_log.log_entry("storm", m, side, price, yb, nb, now)
         have.add(m["ticker"])
     led += new
     os.makedirs(os.path.dirname(LEDGER), exist_ok=True)

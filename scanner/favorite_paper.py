@@ -9,6 +9,7 @@ sys.path.insert(0, os.path.join(H, "..", "backtest")); sys.path.insert(0, os.pat
 import weather_backtest as wb
 from record_books import levels
 import rain_forecast
+import size_log
 
 LEDGER = os.path.join(H, "live", "paper_trades.csv")
 FIELDS = ["opened", "series", "event", "ticker", "title", "side", "price", "contracts", "fee", "cost", "qty_at_price", "spread",
@@ -55,6 +56,7 @@ def main():
                                 price=price, contracts=c, fee=fee, cost=round(c * price + fee, 2), qty_at_price=qty,
                                 spread=round(yask - ybid, 4), hours_left=round(hrs, 1), status="open", result="", pnl="", settled="",
                                 **(rain_forecast.forecast(m["ticker"]) if s == "KXRAIN" else {})))
+                size_log.log_entry("favorite", m, side, price, yb, nb, now)
                 have.add(m["ticker"]); break
     led += new
     os.makedirs(os.path.dirname(LEDGER), exist_ok=True)
@@ -77,6 +79,8 @@ def main():
     L.append(f"- Open: {sum(t['status'] == 'open' for t in led)}")
     open(os.path.join(H, "live", "paper_summary.md"), "w").write("\n".join(L) + "\n")
     print(f"favorite paper: settled {n_set}, opened {len(new)}")
+    try: size_log.update()
+    except Exception as ex: print("size log update failed", ex)
 
 if __name__ == "__main__":
     main()

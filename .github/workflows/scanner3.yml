@@ -1,0 +1,54 @@
+name: Scanner round 3 (wide sweep, 12 months)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scanner/pick_wide.py"
+      - "scanner/report3.py"
+      - ".github/workflows/scanner3.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scanner3
+  cancel-in-progress: false
+
+jobs:
+  fav:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - run: python scanner/pick_wide.py
+      - run: python scanner/favorite_scan.py --top-file top_wide.txt --days 365 --per-series 250 --tag _wide --shard ${{ matrix.shard }} --nshards 16
+      - uses: actions/upload-artifact@v4
+        with: { name: "fav_wide-${{ matrix.shard }}", path: "scanner/out/fav_wide_${{ matrix.shard }}.csv" }
+
+  save:
+    needs: fav
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/download-artifact@v4
+        with: { path: scanner/out, merge-multiple: true }
+      - run: python scanner/pick_wide.py && python scanner/report3.py
+      - name: Commit
+        run: |
+          git config user.name "kalshi-paper-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add scanner/out/report3.md scanner/out/wide_candidates.txt scanner/out/top_wide.txt scanner/out/fav_wide_*.csv
+          git commit -qm "Scanner round 3 (wide sweep) $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]" || exit 0
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q && break; sleep $((RANDOM % 15 + 5)); done

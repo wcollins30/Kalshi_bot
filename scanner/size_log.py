@@ -25,7 +25,8 @@ DEPTH_SHARE, MAX_DRIFT, MAX_CHECKS, FEE = 0.5, 0.01, 8, 0.07
 FIELDS = ["opened", "source", "ticker", "series", "side", "signal_price", "best_qty", "best_depth_usd"]
 for _s in SIZES:
     FIELDS += [f"one_{_s}_c", f"one_{_s}_cost", f"one_{_s}_avg", f"split_{_s}_c", f"split_{_s}_cost", f"split_{_s}_left", f"split_{_s}_checks"]
-FIELDS += ["split_done", "status", "result", "settled"]
+TIMES = (12, 6, 2)  # hours before close: what would the same bet have cost if entered then?
+FIELDS += ["close_time", "entry_hours"] + [f"t{h}" for h in TIMES] + ["split_done", "status", "result", "settled"]
 
 
 def asks_for(side, yb, nb):
@@ -51,6 +52,11 @@ def walk(asks, dollars, max_price=None, max_qty=None):
     return c_tot, round(cost, 2)
 
 
+def _hours(close, now):
+    try: return (dt.datetime.fromisoformat(str(close).replace("Z", "+00:00")) - now).total_seconds() / 3600
+    except Exception: return float("nan")
+
+
 def load():
     return list(csv.DictReader(open(LOG))) if os.path.exists(LOG) else []
 
@@ -72,7 +78,8 @@ def log_entry(source, market, side, price, yb, nb, now=None):
         best_p, best_q = asks[0]
         r = dict(opened=now.isoformat(timespec="seconds"), source=source, ticker=market["ticker"],
                  series=market.get("event_ticker", market["ticker"]).split("-")[0], side=side, signal_price=price,
-                 best_qty=best_q, best_depth_usd=round(best_p * best_q, 2), split_done="0", status="open", result="", settled="")
+                 best_qty=best_q, best_depth_usd=round(best_p * best_q, 2), close_time=market.get("close_time", ""),
+                 entry_hours=round(_hours(market.get("close_time"), now), 2), split_done="0", status="open", result="", settled="")
         for s in SIZES:
             c, cost = walk(asks, s)
             r[f"one_{s}_c"], r[f"one_{s}_cost"] = c, cost
@@ -86,21 +93,33 @@ def log_entry(source, market, side, price, yb, nb, now=None):
 
 
 def update(now=None):
-    """Every 15 min: buy more for unfinished splits, settle finished markets, rewrite the summary."""
+    """Every 15 min: record entry-timing prices, buy more for unfinished splits, settle, rewrite the summary."""
     now = now or dt.datetime.now(dt.timezone.utc)
     rows = load(); n_fill = n_set = 0
     for r in rows:
+        for k in ("close_time", "entry_hours", *[f"t{h}" for h in TIMES]): r.setdefault(k, "")
         if r["status"] != "open": continue
         m = ((wb.kalshi(f"/markets/{r['ticker']}") or {}).get("market") or {}); time.sleep(0.03)
         if m.get("result") in ("yes", "no"):
             r.update(status="settled", result=m["result"], settled=now.isoformat(timespec="seconds"), split_done="1"); n_set += 1
             continue
-        if r["split_done"] == "1": continue
-        if m.get("status") not in (None, "active", "open"):
-            r["split_done"] = "1"; continue
+        if not r["close_time"] and m.get("close_time"):
+            r["close_time"] = m["close_time"]
+            r["entry_hours"] = round(_hours(m["close_time"], dt.datetime.fromisoformat(r["opened"])), 2)
+        hrs = _hours(r["close_time"], now); eh = float(r["entry_hours"] or "nan")
+        need_t = [h for h in TIMES if r[f"t{h}"] == "" and hrs <= h]
+        for h in need_t:
+            if not eh > h + 0.25: r[f"t{h}"] = "late"  # bet was entered after this point anyway
+        need_t = [h for h in need_t if r[f"t{h}"] == ""]
+        need_split = r["split_done"] != "1" and m.get("status") in (None, "active", "open")
+        if r["split_done"] != "1" and not need_split: r["split_done"] = "1"
+        if not need_t and not need_split: continue
         ob = wb.kalshi(f"/markets/{r['ticker']}/orderbook", {"depth": 5}); time.sleep(0.03)
         book = (ob or {}).get("orderbook") or (ob or {}).get("orderbook_fp") or {}
         asks = asks_for(r["side"], levels(book, "yes"), levels(book, "no"))
+        for h in need_t:
+            r[f"t{h}"] = asks[0][0] if asks else "nobook"
+        if not need_split: continue
         still = False
         for s in SIZES:
             left, checks = float(r[f"split_{s}_left"]), int(r[f"split_{s}_checks"])
@@ -164,10 +183,60 @@ def summary(rows, now):
                     pnl += _pnl(c, k, won); cost += k
                 return f"${pnl:+,.2f} ({(pnl / cost * 100) if cost else 0:+.1f}%)"
             L.append(f"| {g} | {len(xs)} | {cell('base', 0)} | " + " | ".join(f"{cell('one', s)} | {cell('split', s)}" for s in SIZES) + " |")
+    L += timing_section(done) + variants_section()
     L += ["", "Slip = average price paid above the signal price, in cents (the edge is only ~3-4c, so 1-2c of slip is a lot).",
           "Filled = share of the target dollars that could actually be bought within 5 price levels (one-shot) or within the split rules."]
     os.makedirs(os.path.dirname(SUMMARY), exist_ok=True)
     open(SUMMARY, "w").write("\n".join(L) + "\n")
+
+
+def _ten(p, won):
+    c = max(int(BASE // p), 1); k = c * p + wb.taker_fee(c, p, FEE)
+    return _pnl(c, k, won), k
+
+
+def timing_section(done):
+    """Same bet, $10, if entered 12h / 6h / 2h before close (skipped if price then is outside 70-98c)."""
+    L = ["", "## Entry timing (same bets, $10, entered closer to the close)", "",
+         "| Entered | Bets placed | Won | P&L | Return |", "|---|---|---|---|---|"]
+    def line(label, prices):
+        n = w = 0; pnl = cost = 0.0
+        for r, p in prices:
+            if p is None or not 0.70 <= p <= 0.98: continue
+            won = (r["result"] == "yes") == (r["side"] == "YES"); x, k = _ten(p, won)
+            n += 1; w += won; pnl += x; cost += k
+        L.append(f"| {label} | {n} | {w} | ${pnl:+,.2f} | {(pnl / cost * 100) if cost else 0:+.1f}% |")
+    def num(v):
+        try: return float(v)
+        except (TypeError, ValueError): return None
+    timed = [r for r in done if all(r.get(f"t{h}", "") != "" for h in TIMES)]
+    line("As now (first chance, up to 24h)", [(r, float(r["signal_price"])) for r in timed])
+    for h in TIMES:
+        line(f"{h}h before close", [(r, num(r[f"t{h}"]) if r[f"t{h}"] != "late" else float(r["signal_price"])) for r in timed])
+    L.append(f"\nOnly bets logged after Dec 5 with all three checkpoints ({len(timed)} so far). 'late' entries keep their real price.")
+    return L
+
+
+def variants_section():
+    """Rule variants computed from the main favorite-rule ledger (Truth Social excluded). No extra bets."""
+    path = os.path.join(H, "live", "paper_trades.csv")
+    if not os.path.exists(path): return []
+    led = [t for t in csv.DictReader(open(path)) if t["status"] == "settled" and t["series"] != "KXTRUTHSOCIALD"]
+    first = {}
+    for t in sorted(led, key=lambda t: t["opened"]): first.setdefault(t["event"], t["ticker"])
+    clustered = {"KXTRUMPAPPROVE", "KXTRUTHSOCIALD"}
+    rules = [("Current rule (ex Truth Social)", lambda t: True),
+             ("Price 80-95c only", lambda t: 0.80 <= float(t["price"]) <= 0.95),
+             ("Rain: 'no rain' only", lambda t: not (t["series"] == "KXRAIN" and t["side"] == "YES")),
+             ("One bet per event on clustered markets", lambda t: t["series"] not in clustered or first[t["event"]] == t["ticker"]),
+             ("All three filters", lambda t: 0.80 <= float(t["price"]) <= 0.95 and not (t["series"] == "KXRAIN" and t["side"] == "YES")
+                                             and (t["series"] not in clustered or first[t["event"]] == t["ticker"]))]
+    L = ["", "## Rule variants (favorite rule, settled bets, $10 each)", "", "| Rule | Bets | Won | P&L | Return |", "|---|---|---|---|---|"]
+    for name, keep in rules:
+        xs = [t for t in led if keep(t)]
+        pnl = sum(float(t["pnl"]) for t in xs); cost = sum(float(t["cost"]) for t in xs)
+        L.append(f"| {name} | {len(xs)} | {sum(float(t['pnl']) > 0 for t in xs)} | ${pnl:+,.2f} | {(pnl / cost * 100) if cost else 0:+.1f}% |")
+    return L
 
 
 if __name__ == "__main__":

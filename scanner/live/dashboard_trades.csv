@@ -33,8 +33,8 @@ Favorite rule,Rain,2026-12-04T05:02,,KXRAIN-26DEC04-NYC,"Will it rain in New Yor
 Favorite rule,Rain,2026-12-04T05:02,,KXRAIN-26DEC04-MIA,"Will it rain in Miami on Dec 4, 2026?",NO,No rain,0.86,11,9.56,24.0,open,,,
 Favorite rule,Rain,2026-12-04T05:02,,KXRAIN-26DEC04-DC,"Will it rain in Washington DC on Dec 4, 2026?",YES,Rain,0.93,10,9.35,24.0,open,,,
 Favorite rule,Rain,2026-12-04T05:02,,KXRAIN-26DEC04-ATL,"Will it rain in Atlanta on Dec 4, 2026?",YES,Rain,0.92,10,9.26,24.0,open,,,
-Favorite rule,Truth Social,2026-12-04T05:02,,KXTRUTHSOCIALD-26DEC04-B17,"Will Donald Trump make between 15 and 19 Truth Social posts on Dec 4, 2026?",NO,NO,0.92,10,9.26,23.9,open,,,
-Favorite rule,Truth Social,2026-12-04T05:02,,KXTRUTHSOCIALD-26DEC04-B12,"Will Donald Trump make between 10 and 14 Truth Social posts on Dec 4, 2026?",NO,NO,0.87,11,9.66,23.9,open,,,
+Favorite rule,Truth Social,2026-12-04T05:02,2026-12-05T05:02,KXTRUTHSOCIALD-26DEC04-B17,"Will Donald Trump make between 15 and 19 Truth Social posts on Dec 4, 2026?",NO,NO,0.92,10,9.26,23.9,settled,yes,0,-9.26
+Favorite rule,Truth Social,2026-12-04T05:02,2026-12-05T05:02,KXTRUTHSOCIALD-26DEC04-B12,"Will Donald Trump make between 10 and 14 Truth Social posts on Dec 4, 2026?",NO,NO,0.87,11,9.66,23.9,settled,no,1,1.34
 Favorite rule,Rain,2026-12-04T05:17,,KXRAIN-26DEC04-EWR,"Will it rain in Newark on Dec 4, 2026?",YES,Rain,0.94,10,9.44,23.7,open,,,
 Favorite rule,Rain,2026-12-04T05:17,,KXRAIN-26DEC04-BOS,"Will it rain in Boston on Dec 4, 2026?",NO,No rain,0.98,10,9.82,23.7,open,,,
 Favorite rule,Rain,2026-12-04T05:47,,KXRAIN-26DEC04-PVD,"Will it rain in Providence on Dec 4, 2026?",NO,No rain,0.88,11,9.77,23.2,open,,,
@@ -42,8 +42,8 @@ Favorite rule,Rain,2026-12-04T05:47,,KXRAIN-26DEC04-CLE,"Will it rain in Clevela
 Favorite rule,Rain,2026-12-04T06:02,,KXRAIN-26DEC04-STL,"Will it rain in St. Louis on Dec 4, 2026?",YES,Rain,0.97,10,9.73,24.0,open,,,
 Favorite rule,Rain,2026-12-04T06:02,,KXRAIN-26DEC04-SGF,"Will it rain in Springfield on Dec 4, 2026?",NO,No rain,0.92,10,9.26,24.0,open,,,
 Favorite rule,Rain,2026-12-04T06:02,,KXRAIN-26DEC04-CLL,"Will it rain in College Station on Dec 4, 2026?",NO,No rain,0.96,10,9.63,24.0,open,,,
-Favorite rule,Truth Social,2026-12-04T06:02,,KXTRUTHSOCIALD-26DEC04-T40,"Will Donald Trump make at least 40 Truth Social posts on Dec 4, 2026?",NO,NO,0.97,10,9.73,22.9,open,,,
-Favorite rule,Truth Social,2026-12-04T06:02,,KXTRUTHSOCIALD-26DEC04-B22,"Will Donald Trump make between 20 and 24 Truth Social posts on Dec 4, 2026?",NO,NO,0.96,10,9.63,22.9,open,,,
+Favorite rule,Truth Social,2026-12-04T06:02,2026-12-05T05:02,KXTRUTHSOCIALD-26DEC04-T40,"Will Donald Trump make at least 40 Truth Social posts on Dec 4, 2026?",NO,NO,0.97,10,9.73,22.9,settled,no,1,0.27
+Favorite rule,Truth Social,2026-12-04T06:02,2026-12-05T05:02,KXTRUTHSOCIALD-26DEC04-B22,"Will Donald Trump make between 20 and 24 Truth Social posts on Dec 4, 2026?",NO,NO,0.96,10,9.63,22.9,settled,no,1,0.37
 Favorite rule,Rain,2026-12-04T06:17,,KXRAIN-26DEC04-NOLA,"Will it rain in New Orleans on Dec 4, 2026?",YES,Rain,0.74,13,9.8,23.7,open,,,
 Favorite rule,Rain,2026-12-04T06:32,,KXRAIN-26DEC04-HOU,"Will it rain in Houston on Dec 4, 2026?",YES,Rain,0.7,14,10.01,23.5,open,,,
 Favorite rule,TSA daily,2026-12-04T06:47,2026-12-04T14:17,KXTSAD-26DEC03-T2300000,"At least 2,300,000 passengers TSA passenger screenings on December 03, 2026?",YES,YES,0.97,10,9.73,5.2,settled,yes,1,0.27
@@ -53,9 +53,9 @@ Favorite rule,Rain,2026-12-04T08:02,,KXRAIN-26DEC04-LV,"Will it rain in Las Vega
 Favorite rule,Rain,2026-12-04T08:02,,KXRAIN-26DEC04-DEN,"Will it rain in Denver on Dec 4, 2026?",NO,No rain,0.98,10,9.82,23.0,open,,,
 Favorite rule,Rain,2026-12-04T08:32,,KXRAIN-26DEC04-TPA,"Will it rain in Tampa on Dec 4, 2026?",NO,No rain,0.71,14,10.15,20.5,open,,,
 Favorite rule,Trump approval,2026-12-04T11:32,2026-12-04T18:02,KXTRUMPAPPROVE-26DEC04-A38.6,"Will Trump's RCP approval average be above 38.6 on Dec 4, 2026?",NO,NO,0.94,10,9.44,6.4,settled,no,1,0.56
-Favorite rule,Truth Social,2026-12-04T11:32,,KXTRUTHSOCIALD-26DEC04-T5,"Will Donald Trump make below 5 Truth Social posts on Dec 4, 2026?",NO,NO,0.8,12,9.74,17.4,open,,,
-Favorite rule,Truth Social,2026-12-04T11:32,,KXTRUTHSOCIALD-26DEC04-B27,"Will Donald Trump make between 25 and 29 Truth Social posts on Dec 4, 2026?",NO,NO,0.97,10,9.73,17.4,open,,,
-Favorite rule,Truth Social,2026-12-04T11:47,,KXTRUTHSOCIALD-26DEC04-B34,"Will Donald Trump make between 30 and 39 Truth Social posts on Dec 4, 2026?",NO,NO,0.95,10,9.54,17.2,open,,,
+Favorite rule,Truth Social,2026-12-04T11:32,2026-12-05T05:02,KXTRUTHSOCIALD-26DEC04-T5,"Will Donald Trump make below 5 Truth Social posts on Dec 4, 2026?",NO,NO,0.8,12,9.74,17.4,settled,no,1,2.26
+Favorite rule,Truth Social,2026-12-04T11:32,2026-12-05T05:02,KXTRUTHSOCIALD-26DEC04-B27,"Will Donald Trump make between 25 and 29 Truth Social posts on Dec 4, 2026?",NO,NO,0.97,10,9.73,17.4,settled,no,1,0.27
+Favorite rule,Truth Social,2026-12-04T11:47,2026-12-05T05:02,KXTRUTHSOCIALD-26DEC04-B34,"Will Donald Trump make between 30 and 39 Truth Social posts on Dec 4, 2026?",NO,NO,0.95,10,9.54,17.2,settled,no,1,0.46
 Favorite rule,Diesel,2026-12-04T13:17,,KXDIESELD-26DEC05-T5.505,"Will Diesel Price on December 5, 2026 be above $5.505?",YES,YES,0.98,10,9.82,15.7,open,,,
 Favorite rule,Trump approval,2026-12-04T13:17,2026-12-04T18:02,KXTRUMPAPPROVE-26DEC04-U38.0,"Will Trump's RCP approval average be below 38.0 on Dec 4, 2026?",NO,NO,0.98,10,9.82,4.7,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-04T13:17,2026-12-04T18:02,KXTRUMPAPPROVE-26DEC04-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 4, 2026?",NO,NO,0.93,10,9.35,4.7,settled,no,1,0.65
@@ -82,3 +82,13 @@ Favorite rule,TSA daily,2026-12-04T22:02,,KXTSAD-26DEC04-T2300000,"At least 2,30
 Gas trader,Gas daily (national),2026-12-04T22:16,,KXAAAGASD-26DEC05-3.4800,Above 3.4800,NO,NO,0.84,11,9.35,,open,,,
 Favorite rule,Trump approval,2026-12-05T00:17,,KXTRUMPAPPROVE-26DEC05-E38.6,"Will Trump's RCP approval average be exactly 38.6 on Dec 5, 2026?",NO,NO,0.98,10,9.82,17.7,open,,,
 Favorite rule,Trump approval,2026-12-05T03:32,,KXTRUMPAPPROVE-26DEC05-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 5, 2026?",NO,NO,0.98,10,9.82,14.4,open,,,
+Favorite rule,Rain,2026-12-05T05:02,,KXRAIN-26DEC05-WPB,"Will it rain in West Palm Beach on Dec 5, 2026?",NO,No rain,0.82,12,9.97,24.0,open,,,
+Favorite rule,Rain,2026-12-05T05:02,,KXRAIN-26DEC05-SDF,"Will it rain in Louisville on Dec 5, 2026?",NO,No rain,0.97,10,9.73,24.0,open,,,
+Favorite rule,Rain,2026-12-05T05:02,,KXRAIN-26DEC05-PHIL,"Will it rain in Philadelphia on Dec 5, 2026?",YES,Rain,0.97,10,9.73,24.0,open,,,
+Favorite rule,Rain,2026-12-05T05:02,,KXRAIN-26DEC05-MIA,"Will it rain in Miami on Dec 5, 2026?",NO,No rain,0.95,10,9.54,24.0,open,,,
+Favorite rule,Rain,2026-12-05T05:02,,KXRAIN-26DEC05-LEX,"Will it rain in Lexington on Dec 5, 2026?",NO,No rain,0.89,11,9.87,24.0,open,,,
+Favorite rule,Rain,2026-12-05T05:02,,KXRAIN-26DEC05-DC,"Will it rain in Washington DC on Dec 5, 2026?",YES,Rain,0.98,10,9.82,24.0,open,,,
+Rain storm filter,Rain,2026-12-05T05:02,,KXRAIN-26DEC05-WPB,Rain in WPB on 2026-12-05,NO,No rain,0.82,12,9.97,24.0,open,,,
+Rain storm filter,Rain,2026-12-05T05:02,,KXRAIN-26DEC05-SDF,Rain in SDF on 2026-12-05,NO,No rain,0.97,10,9.73,24.0,open,,,
+Rain storm filter,Rain,2026-12-05T05:02,,KXRAIN-26DEC05-MIA,Rain in MIA on 2026-12-05,NO,No rain,0.95,10,9.54,24.0,open,,,
+Rain storm filter,Rain,2026-12-05T05:02,,KXRAIN-26DEC05-LEX,Rain in LEX on 2026-12-05,NO,No rain,0.88,11,9.77,24.0,open,,,

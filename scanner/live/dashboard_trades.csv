@@ -121,7 +121,7 @@ Favorite rule,Rain,2026-12-05T14:47,,KXRAIN-26DEC05-AUS,"Will it rain in Austin 
 Favorite rule,Rain,2026-12-05T15:02,,KXRAIN-26DEC05-OKC,"Will it rain in Oklahoma City on Dec 5, 2026?",YES,Rain,0.98,10,9.82,15.0,open,,,
 Favorite rule,Rain,2026-12-05T16:47,,KXRAIN-26DEC05-NOLA,"Will it rain in New Orleans on Dec 5, 2026?",NO,No rain,0.75,13,9.93,13.2,open,,,
 Favorite rule,TSA daily,2026-12-05T16:47,,KXTSAD-26DEC05-T1800000,"At least 1,800,000 passengers TSA passenger screenings on December 05, 2026?",YES,YES,0.96,10,9.63,19.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871226,Capitals vs. Flames: O/U 4.5,0,Over,0.81,12,9.83,1.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,2026-12-05T21:32,6871226,Capitals vs. Flames: O/U 4.5,0,Over,0.81,12,9.83,1.2,settled,Over,1,2.17
 Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871229,Capitals vs. Flames: O/U 7.5,1,Under,0.73,13,9.67,1.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871231,Jets vs. Golden Knights: O/U 4.5,0,Over,0.82,12,9.95,4.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871234,Jets vs. Golden Knights: O/U 7.5,1,Under,0.72,13,9.54,4.7,open,,,
@@ -184,3 +184,6 @@ Polymarket favorite,Polymarket: sports v3,2026-12-05T21:02,,7218466,USC Trojans 
 Polymarket favorite,Polymarket: sports v3,2026-12-05T21:02,,7218472,Nebraska Cornhuskers vs. Iowa Hawkeyes (W),1,Iowa Hawkeyes,0.7,14,10.01,2.0,open,,,
 Gas trader,Gas state change,2026-12-05T21:16,,KXAAAGASCDOH-26DEC06-SD,:: Down at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.95,10,9.54,,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T21:17,,7247080,Louisiana-Lafayette Ragin' Cajuns vs. Tulane Green Wave,1,Tulane Green Wave,0.75,13,9.91,21.7,open,,,
+Gas trader,Gas state change,2026-12-05T21:31,,KXAAAGASCDMD-26DEC06-SI,:: Up at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.98,10,9.82,,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T21:32,,7247083,Pacific Tigers vs. Stanford Cardinal,1,Stanford Cardinal,0.84,11,9.33,23.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T21:32,,7247084,American Eagles vs. UCF Knights,1,UCF Knights,0.93,10,9.34,20.5,open,,,

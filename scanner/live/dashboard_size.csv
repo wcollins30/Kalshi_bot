@@ -1,5 +1,5 @@
 opened,source,ticker,category,bet_on,signal_price,best_depth_usd,status,won,base_cost,base_pnl,one_25_cost,one_25_pnl,one_25_avg,split_25_cost,split_25_pnl,split_25_avg,one_50_cost,one_50_pnl,one_50_avg,split_50_cost,split_50_pnl,split_50_avg,one_100_cost,one_100_pnl,one_100_avg,split_100_cost,split_100_pnl,split_100_avg,entry_hours,t12,t6,t2
 2026-12-05T14:47,favorite,KXRAIN-26DEC05-AUS,Rain,No rain,0.71,40.47,open,,10.15,,24.64,,0.7247,24.64,,0.7247,49.38,,0.7262,50.0,,0.7246,99.87,,0.7343,67.45,,0.7176,15.22,,,
 2026-12-05T15:02,favorite,KXRAIN-26DEC05-OKC,Rain,Rain,0.98,19.6,open,,9.82,,24.59,,0.9836,24.6,,0.984,49.36,,0.9872,49.37,,0.9874,99.88,,0.9889,99.89,,0.989,14.97,,,
-2026-12-05T16:47,favorite,KXRAIN-26DEC05-NOLA,Rain,No rain,0.75,11.67,open,,9.93,,24.92,,0.7788,10.7,,0.7643,49.47,,0.7852,10.7,,0.7643,99.37,,0.7887,10.7,,0.7643,13.22,,,
-2026-12-05T16:47,favorite,KXTSAD-26DEC05-T1800000,TSA daily,YES,0.96,19.2,open,,9.63,,24.13,,0.9652,19.26,,0.963,49.4,,0.9686,19.26,,0.963,99.94,,0.9703,19.26,,0.963,19.2,,,
+2026-12-05T16:47,favorite,KXRAIN-26DEC05-NOLA,Rain,No rain,0.75,11.67,open,,9.93,,24.92,,0.7788,16.66,,0.7573,49.47,,0.7852,16.66,,0.7573,99.37,,0.7887,16.66,,0.7573,13.22,,,
+2026-12-05T16:47,favorite,KXTSAD-26DEC05-T1800000,TSA daily,YES,0.96,19.2,open,,9.63,,24.13,,0.9652,24.13,,0.9652,49.4,,0.9686,49.4,,0.9686,99.94,,0.9703,92.17,,0.9702,19.2,,,

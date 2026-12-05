@@ -92,3 +92,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-05T07:02:01+00:00,KXRAIN,KXRAIN-26DEC05,KXRAIN-26DEC05-ABQ,"Will it rain in Albuquerque on Dec 5, 2026?",YES,0.87,11,0.09,9.66,18.0,0.03,24.0,open,,,,61,1.1,71
 2026-12-05T08:02:00+00:00,KXRAIN,KXRAIN-26DEC05,KXRAIN-26DEC05-STL,"Will it rain in St. Louis on Dec 5, 2026?",YES,0.7,14,0.21,10.01,532.0,0.01,22.0,open,,,,31,0.0,100
 2026-12-05T08:02:00+00:00,KXRAIN,KXRAIN-26DEC05,KXRAIN-26DEC05-SEA,"Will it rain in Seattle on Dec 5, 2026?",NO,0.97,10,0.03,9.73,363.0,0.02,24.0,open,,,,3,0.0,3
+2026-12-05T08:32:00+00:00,KXRAIN,KXRAIN-26DEC05,KXRAIN-26DEC05-ORL,"Will it rain in Orlando on Dec 5, 2026?",NO,0.7,14,0.21,10.01,25.0,0.02,20.5,open,,,,22,0.0,21

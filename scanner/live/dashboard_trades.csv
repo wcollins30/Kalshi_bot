@@ -109,3 +109,5 @@ Favorite rule,Rain,2026-12-05T07:02,,KXRAIN-26DEC05-ABQ,"Will it rain in Albuque
 Favorite rule,Rain,2026-12-05T08:02,,KXRAIN-26DEC05-STL,"Will it rain in St. Louis on Dec 5, 2026?",YES,Rain,0.7,14,10.01,22.0,open,,,
 Favorite rule,Rain,2026-12-05T08:02,,KXRAIN-26DEC05-SEA,"Will it rain in Seattle on Dec 5, 2026?",NO,No rain,0.97,10,9.73,24.0,open,,,
 Rain storm filter,Rain,2026-12-05T08:02,,KXRAIN-26DEC05-SEA,Rain in SEA on 2026-12-05,NO,No rain,0.97,10,9.73,24.0,open,,,
+Favorite rule,Rain,2026-12-05T08:32,,KXRAIN-26DEC05-ORL,"Will it rain in Orlando on Dec 5, 2026?",NO,No rain,0.7,14,10.01,20.5,open,,,
+Rain storm filter,Rain,2026-12-05T08:32,,KXRAIN-26DEC05-ORL,Rain in ORL on 2026-12-05,NO,No rain,0.7,14,10.01,20.5,open,,,

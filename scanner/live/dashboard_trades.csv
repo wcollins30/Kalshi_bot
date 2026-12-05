@@ -56,18 +56,18 @@ Favorite rule,Trump approval,2026-12-04T11:32,2026-12-04T18:02,KXTRUMPAPPROVE-26
 Favorite rule,Truth Social,2026-12-04T11:32,2026-12-05T05:02,KXTRUTHSOCIALD-26DEC04-T5,"Will Donald Trump make below 5 Truth Social posts on Dec 4, 2026?",NO,NO,0.8,12,9.74,17.4,settled,no,1,2.26
 Favorite rule,Truth Social,2026-12-04T11:32,2026-12-05T05:02,KXTRUTHSOCIALD-26DEC04-B27,"Will Donald Trump make between 25 and 29 Truth Social posts on Dec 4, 2026?",NO,NO,0.97,10,9.73,17.4,settled,no,1,0.27
 Favorite rule,Truth Social,2026-12-04T11:47,2026-12-05T05:02,KXTRUTHSOCIALD-26DEC04-B34,"Will Donald Trump make between 30 and 39 Truth Social posts on Dec 4, 2026?",NO,NO,0.95,10,9.54,17.2,settled,no,1,0.46
-Favorite rule,Diesel,2026-12-04T13:17,,KXDIESELD-26DEC05-T5.505,"Will Diesel Price on December 5, 2026 be above $5.505?",YES,YES,0.98,10,9.82,15.7,open,,,
+Favorite rule,Diesel,2026-12-04T13:17,2026-12-05T19:15,KXDIESELD-26DEC05-T5.505,"Will Diesel Price on December 5, 2026 be above $5.505?",YES,YES,0.98,10,9.82,15.7,settled,yes,1,0.18
 Favorite rule,Trump approval,2026-12-04T13:17,2026-12-04T18:02,KXTRUMPAPPROVE-26DEC04-U38.0,"Will Trump's RCP approval average be below 38.0 on Dec 4, 2026?",NO,NO,0.98,10,9.82,4.7,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-04T13:17,2026-12-04T18:02,KXTRUMPAPPROVE-26DEC04-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 4, 2026?",NO,NO,0.93,10,9.35,4.7,settled,no,1,0.65
-Favorite rule,Diesel,2026-12-04T13:32,,KXDIESELD-26DEC05-T5.520,"Will Diesel Price on December 5, 2026 be above $5.520?",NO,NO,0.93,10,9.35,15.4,open,,,
+Favorite rule,Diesel,2026-12-04T13:32,2026-12-05T19:15,KXDIESELD-26DEC05-T5.520,"Will Diesel Price on December 5, 2026 be above $5.520?",NO,NO,0.93,10,9.35,15.4,settled,no,1,0.65
 Favorite rule,Trump approval,2026-12-04T14:02,2026-12-04T18:02,KXTRUMPAPPROVE-26DEC04-E38.6,"Will Trump's RCP approval average be exactly 38.6 on Dec 4, 2026?",NO,NO,0.98,10,9.82,3.9,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-04T14:02,2026-12-04T18:02,KXTRUMPAPPROVE-26DEC04-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 4, 2026?",NO,NO,0.98,10,9.82,3.9,settled,no,1,0.18
-Favorite rule,Diesel,2026-12-04T14:17,,KXDIESELD-26DEC05-T5.510,"Will Diesel Price on December 5, 2026 be above $5.510?",YES,YES,0.81,12,9.85,14.7,open,,,
-Favorite rule,Diesel,2026-12-04T14:47,,KXDIESELD-26DEC05-T5.515,"Will Diesel Price on December 5, 2026 be above $5.515?",NO,NO,0.83,12,10.08,14.2,open,,,
+Favorite rule,Diesel,2026-12-04T14:17,2026-12-05T19:15,KXDIESELD-26DEC05-T5.510,"Will Diesel Price on December 5, 2026 be above $5.510?",YES,YES,0.81,12,9.85,14.7,settled,yes,1,2.15
+Favorite rule,Diesel,2026-12-04T14:47,2026-12-05T19:15,KXDIESELD-26DEC05-T5.515,"Will Diesel Price on December 5, 2026 be above $5.515?",NO,NO,0.83,12,10.08,14.2,settled,no,1,1.92
 Favorite rule,Rain,2026-12-04T15:17,2026-12-05T15:02,KXRAIN-26DEC04-SFO,"Will it rain in San Francisco on Dec 4, 2026?",NO,No rain,0.83,12,10.08,16.7,settled,no,1,1.92
 Favorite rule,Trump approval,2026-12-04T15:17,2026-12-04T18:02,KXTRUMPAPPROVE-26DEC04-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 4, 2026?",NO,NO,0.87,11,9.66,2.7,settled,no,1,1.34
 Favorite rule,Trump approval,2026-12-04T15:32,2026-12-04T18:02,KXTRUMPAPPROVE-26DEC04-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 4, 2026?",YES,YES,0.83,12,10.08,2.4,settled,yes,1,1.92
-Gas trader,Gas state change,2026-12-04T19:31,,KXAAAGASCDNV-26DEC05-MC,:: Above $4.5292 and below $4.5392/gal,NO,NO,0.95,10,9.54,,open,,,
+Gas trader,Gas state change,2026-12-04T19:31,2026-12-05T19:01,KXAAAGASCDNV-26DEC05-MC,:: Above $4.5292 and below $4.5392/gal,NO,NO,0.95,10,9.54,,settled,no,1,0.46
 Favorite rule,Trump approval,2026-12-04T19:47,2026-12-05T18:02,KXTRUMPAPPROVE-26DEC05-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 5, 2026?",NO,NO,0.98,10,9.82,22.2,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-04T19:47,2026-12-05T18:02,KXTRUMPAPPROVE-26DEC05-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 5, 2026?",NO,NO,0.98,10,9.82,22.2,settled,no,1,0.18
 Rain storm filter,Rain,2026-12-04T19:47,2026-12-05T13:02,KXRAIN-26DEC04-WPB,Rain in WPB on 2026-12-04,NO,No rain,0.94,10,9.44,9.2,settled,no,1,0.56
@@ -76,10 +76,10 @@ Rain storm filter,Rain,2026-12-04T19:47,2026-12-05T13:02,KXRAIN-26DEC04-BOS,Rain
 Favorite rule,Trump approval,2026-12-04T21:17,2026-12-05T18:02,KXTRUMPAPPROVE-26DEC05-U38.0,"Will Trump's RCP approval average be below 38.0 on Dec 5, 2026?",NO,NO,0.98,10,9.82,20.7,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-04T21:17,2026-12-05T18:02,KXTRUMPAPPROVE-26DEC05-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 5, 2026?",NO,NO,0.98,10,9.82,20.7,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-04T21:17,2026-12-05T18:02,KXTRUMPAPPROVE-26DEC05-A38.6,"Will Trump's RCP approval average be above 38.6 on Dec 5, 2026?",NO,NO,0.98,10,9.82,20.7,settled,no,1,0.18
-Gas trader,Gas daily (national),2026-12-04T22:01,,KXAAAGASD-26DEC05-3.4750,Above 3.4750,YES,YES,0.96,10,9.63,,open,,,
+Gas trader,Gas daily (national),2026-12-04T22:01,2026-12-05T18:46,KXAAAGASD-26DEC05-3.4750,Above 3.4750,YES,YES,0.96,10,9.63,,settled,yes,1,0.37
 Favorite rule,TSA daily,2026-12-04T22:02,,KXTSAD-26DEC04-T2400000,"At least 2,400,000 passengers TSA passenger screenings on December 04, 2026?",NO,NO,0.71,14,10.15,13.9,open,,,
 Favorite rule,TSA daily,2026-12-04T22:02,,KXTSAD-26DEC04-T2300000,"At least 2,300,000 passengers TSA passenger screenings on December 04, 2026?",YES,YES,0.95,10,9.54,13.9,open,,,
-Gas trader,Gas daily (national),2026-12-04T22:16,,KXAAAGASD-26DEC05-3.4800,Above 3.4800,NO,NO,0.84,11,9.35,,open,,,
+Gas trader,Gas daily (national),2026-12-04T22:16,2026-12-05T18:46,KXAAAGASD-26DEC05-3.4800,Above 3.4800,NO,NO,0.84,11,9.35,,settled,no,1,1.65
 Favorite rule,Trump approval,2026-12-05T00:17,2026-12-05T18:02,KXTRUMPAPPROVE-26DEC05-E38.6,"Will Trump's RCP approval average be exactly 38.6 on Dec 5, 2026?",NO,NO,0.98,10,9.82,17.7,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-05T03:32,2026-12-05T18:02,KXTRUMPAPPROVE-26DEC05-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 5, 2026?",NO,NO,0.98,10,9.82,14.4,settled,no,1,0.18
 Favorite rule,Rain,2026-12-05T05:02,,KXRAIN-26DEC05-WPB,"Will it rain in West Palm Beach on Dec 5, 2026?",NO,No rain,0.82,12,9.97,24.0,open,,,
@@ -121,3 +121,40 @@ Favorite rule,Rain,2026-12-05T14:47,,KXRAIN-26DEC05-AUS,"Will it rain in Austin 
 Favorite rule,Rain,2026-12-05T15:02,,KXRAIN-26DEC05-OKC,"Will it rain in Oklahoma City on Dec 5, 2026?",YES,Rain,0.98,10,9.82,15.0,open,,,
 Favorite rule,Rain,2026-12-05T16:47,,KXRAIN-26DEC05-NOLA,"Will it rain in New Orleans on Dec 5, 2026?",NO,No rain,0.75,13,9.93,13.2,open,,,
 Favorite rule,TSA daily,2026-12-05T16:47,,KXTSAD-26DEC05-T1800000,"At least 1,800,000 passengers TSA passenger screenings on December 05, 2026?",YES,YES,0.96,10,9.63,19.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871226,Capitals vs. Flames: O/U 4.5,0,Over,0.81,12,9.83,1.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871229,Capitals vs. Flames: O/U 7.5,1,Under,0.73,13,9.67,1.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871231,Jets vs. Golden Knights: O/U 4.5,0,Over,0.82,12,9.95,4.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871234,Jets vs. Golden Knights: O/U 7.5,1,Under,0.72,13,9.54,4.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871236,Lightning vs. Senators: O/U 4.5,0,Over,0.73,13,9.67,4.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871239,Lightning vs. Senators: O/U 7.5,1,Under,0.82,12,9.95,4.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871241,Avalanche vs. Rangers: O/U 4.5,0,Over,0.79,12,9.61,4.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871244,Avalanche vs. Rangers: O/U 7.5,1,Under,0.75,13,9.91,4.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871245,Maple Leafs vs. Hurricanes,1,Hurricanes,0.7,14,10.01,4.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871246,Maple Leafs vs. Hurricanes: O/U 4.5,0,Over,0.83,12,10.06,4.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871249,Maple Leafs vs. Hurricanes: O/U 7.5,1,Under,0.7,14,10.01,4.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871251,Flyers vs. Wild: O/U 4.5,0,Over,0.77,12,9.38,5.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871254,Flyers vs. Wild: O/U 7.5,1,Under,0.77,12,9.38,5.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871255,Stars vs. Canucks,0,Stars,0.77,12,9.38,7.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871256,Stars vs. Canucks: O/U 4.5,0,Over,0.8,12,9.72,7.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871259,Stars vs. Canucks: O/U 7.5,1,Under,0.75,13,9.91,7.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871261,Utah vs. Kings: O/U 4.5,0,Over,0.81,12,9.83,7.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871264,Utah vs. Kings: O/U 7.5,1,Under,0.73,13,9.67,7.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,7217861,San Diego Toreros vs. Wyoming Cowboys,1,Wyoming Cowboys,0.8,12,9.72,1.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,7217864,Florida Gulf Coast Eagles vs. Pepperdine Waves,1,Pepperdine Waves,0.81,12,9.83,5.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,7217877,California-San Diego Tritons vs. UC Irvine Anteaters,1,UC Irvine Anteaters,0.74,13,9.79,7.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,7217883,California Baptist Lancers vs. UC Riverside Highlanders,1,UC Riverside Highlanders,0.76,13,10.04,6.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,7217885,Sacramento State Hornets vs. Utah Valley Wolverines,1,Utah Valley Wolverines,0.76,13,10.04,1.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,7217886,Long Beach State Beach vs. Cal State Fullerton Titans,1,Cal State Fullerton Titans,0.79,12,9.61,4.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,7217887,Cal Poly Mustangs vs. UC Santa Barbara Gauchos,1,UC Santa Barbara Gauchos,0.87,11,9.64,6.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,7217889,Montana State Bobcats vs. Northern Arizona Lumberjacks,0,Montana State Bobcats,0.73,13,9.67,5.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,7217891,Idaho Vandals vs. Portland State Vikings,1,Portland State Vikings,0.73,13,9.67,2.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,7217894,Samford Bulldogs vs. Tennessee Tech Golden Eagles,1,Tennessee Tech Golden Eagles,0.78,12,9.49,2.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,7217899,North Dakota Fighting Hawks vs. UTEP Miners,1,UTEP Miners,0.88,11,9.75,1.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,7217915,Massachusetts-Lowell River Hawks vs. Boston College Eagles,1,Boston College Eagles,0.94,10,9.43,4.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,7217919,SMU Mustangs vs. DePaul Blue Demons,1,DePaul Blue Demons,0.75,13,9.91,3.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,7217936,Florida A&M Rattlers vs. Tennessee State Tigers,1,Tennessee State Tigers,0.95,10,9.53,3.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,7217939,Santa Clara Broncos vs. Grand Canyon Antelopes,1,Grand Canyon Antelopes,0.76,13,10.04,5.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,7217969,South Dakota Coyotes vs. San Francisco Dons,1,San Francisco Dons,0.78,12,9.49,4.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,7217983,East Texas A&M Lions vs. Stephen F. Austin Lumberjacks,1,Stephen F. Austin Lumberjacks,0.87,11,9.64,3.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,7218000,Northwestern Wildcats vs. BYU Cougars,1,BYU Cougars,0.91,10,9.14,1.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,7218026,Middle Tennessee Blue Raiders vs. Belmont Bruins,1,Belmont Bruins,0.7,14,10.01,5.7,open,,,

@@ -1,86 +1,86 @@
-# Big movers in the last 24h (2026-12-05T12:18+00:00)
+# Big movers in the last 24h (2026-12-05T13:03+00:00)
 
-299 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
+324 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
 
 | Venue | Category | Event | Market | Day ago | Now | Move | Bid/Ask | 24h vol | Closes |
 |---|---|---|---|---|---|---|---|---|---|
-| Polymarket | politics | Will the highest temperature in Wuhan be 28°C on December 5? | 28°C | 7c | 100c | +93 | 100c/100c | $3,747 | 2026-12-05 |
-| Polymarket | politics | Persijap Jepara vs. Arema FC: O/U 5.5 | O/U 5.5 | 8c | 100c | +91 | 100c/100c | $5,026 | 2026-12-05 |
+| Polymarket | politics | Will the highest temperature in Wuhan be 28°C on December 5? | 28°C | 6c | 100c | +94 | 100c/100c | $3,747 | 2026-12-05 |
 | Kalshi | Politics | How many Executive Orders will Trump sign this week? (11/29 - 12/5) | At least 1 | 11c | 99c | +88 | 99c/100c | $11,412 | 2026-12-19 |
-| Polymarket | politics | Will the price of Solana be above $60 on December 5? | 60 | 94c | 8c | -87 | 3c/12c | $8,706 | 2026-12-05 |
-| Polymarket | politics | Western Sydney Wanderers FC vs. Perth Glory FC: O/U 1.5 | O/U 1.5 | 86c | 0c | -86 | -/0c | $33,429 | 2026-12-05 |
-| Kalshi | Politics | How many presidential actions will Trump take this week? (11/29-12/5) | At least 5 | 14c | 99c | +85 | 0c/100c | $82,146 | 2026-12-05 |
-| Polymarket | politics | Will the price of Ethereum be above $1,500 on December 5? | 1,500 | 85c | 1c | -84 | 1c/2c | $53,032 | 2026-12-05 |
-| Polymarket | politics | Persijap Jepara vs. Arema FC: O/U 4.5 | O/U 4.5 | 18c | 100c | +82 | 100c/100c | $5,557 | 2026-12-05 |
-| Polymarket | politics | Western Sydney Wanderers FC vs. Perth Glory FC: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 78c | 0c | -78 | -/0c | $9,564 | 2026-12-05 |
-| Polymarket | politics | Will the highest temperature in Tokyo be 16°C on December 5? | 16°C | 22c | 100c | +78 | 100c/100c | $10,413 | 2026-12-05 |
-| Polymarket | politics | Will the price of Bitcoin be above $50,000 on December 5? | 50,000 | 77c | 1c | -76 | 1c/1c | $196,373 | 2026-12-05 |
-| Polymarket | politics | Will the price of Bitcoin be less than $50,000 on December 5? | <50,000 | 23c | 99c | +76 | 98c/99c | $26,316 | 2026-12-05 |
-| Polymarket | politics | Will the highest temperature in Beijing be 5°C on December 5? | 5°C | 22c | 98c | +76 | 96c/99c | $4,684 | 2026-12-05 |
-| Polymarket | politics | Will Meta Platforms, Inc. (META) hit (LOW) $620 Week of November 30 2026? | ↓ $620 | 76c | 0c | -75 | -/0c | $5,362 | 2026-12-04 |
-| Polymarket | politics | Will the price of Solana be above $60 on December 6? | 60 | 91c | 17c | -74 | 16c/18c | $4,118 | 2026-12-06 |
-| Polymarket | politics | Will the highest temperature in Shenzhen be 27°C on December 5? | 27°C | 27c | 100c | +73 | 100c/100c | $6,134 | 2026-12-05 |
-| Polymarket | politics | Persijap Jepara vs. Arema FC: 1st Half O/U 2.5 | 1st Half O/U 2.5 | 28c | 100c | +72 | 100c/100c | $7,021 | 2026-12-05 |
-| Polymarket | politics | Will the price of Ethereum be above $1,500 on December 6? | 1,500 | 80c | 8c | -72 | 6c/11c | $28,130 | 2026-12-06 |
-| Polymarket | politics | Will the price of Bitcoin be above $50,000 on December 6? | 50,000 | 75c | 3c | -72 | 3c/4c | $43,193 | 2026-12-06 |
-| Polymarket | politics | Will the highest temperature in Shanghai be 26°C on December 5? | 26°C | 28c | 100c | +72 | 100c/100c | $5,134 | 2026-12-05 |
-| Polymarket | politics | Will FK Radnicki 1923 Kragujevac vs. FK Partizan Belgrade end in a draw? | Draw (FK Radnicki 1923 Kragujevac vs. FK Partizan Belgrade) | 23c | 94c | +72 | 93c/96c | $10,380 | 2026-12-06 |
-| Polymarket | politics | Konyaspor vs. Gaziantep FK: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 72c | 0c | -72 | -/0c | $4,146 | 2026-12-05 |
-| Kalshi | Science and Technology | OpenRouter token usage in Nov 30–Dec 6, 2026 | Above 247T tokens | 91c | 20c | -71 | 28c/36c | $2,058 | 2026-12-07 |
-| Polymarket | politics | Chisinau 2: Kilian Feldbausch vs Luka Lopatic |  | 71c | 0c | -71 | -/0c | $235,726 | 2026-12-12 |
-| Polymarket | politics | Counter-Strike: GenOne vs Leo Team (BO3) - CCT Europe Series #15 Playoffs | Match Winner | 30c | 100c | +70 | 100c/100c | $42,674 | 2026-12-05 |
-| Polymarket | politics | Esenler Erokspor vs. Karsiyaka |  | 68c | 0c | -68 | -/0c | $7,211 | 2026-12-12 |
-| Polymarket | politics | Counter-Strike: GenOne vs Leo Team - Map 2 Winner | Map 2 Winner | 33c | 100c | +67 | 100c/100c | $48,510 | 2026-12-05 |
-| Polymarket | politics | Will the price of Bitcoin be above $48,000 on December 7? | 48,000 | 83c | 16c | -67 | 16c/16c | $24,158 | 2026-12-07 |
-| Polymarket | politics | Western Sydney Wanderers FC vs. Perth Glory FC: O/U 2.5 | O/U 2.5 | 66c | 0c | -66 | -/0c | $20,601 | 2026-12-05 |
-| Polymarket | politics | Persijap Jepara vs. Arema FC: O/U 3.5 | O/U 3.5 | 34c | 100c | +66 | 100c/100c | $9,931 | 2026-12-05 |
-| Polymarket | politics | Will the price of Ethereum be above $1,400 on December 5? | 1,400 | 96c | 30c | -66 | 29c/32c | $144,150 | 2026-12-05 |
-| Polymarket | politics | Will the price of Ethereum be above $1,500 on December 7? | 1,500 | 78c | 14c | -64 | 14c/15c | $3,239 | 2026-12-07 |
-| Polymarket | politics | Will the price of Bitcoin be above $50,000 on December 7? | 50,000 | 71c | 9c | -62 | 8c/9c | $20,720 | 2026-12-07 |
-| Polymarket | politics | Western Sydney Wanderers FC vs. Perth Glory FC: Both Teams to Score | Both Teams to Score | 62c | 0c | -62 | -/0c | $3,098 | 2026-12-05 |
-| Polymarket | politics | Will the price of Bitcoin be less than $50,000 on December 7? | <50,000 | 30c | 91c | +61 | 91c/91c | $4,382 | 2026-12-07 |
-| Polymarket | politics | Konyaspor vs. Gaziantep FK: O/U 1.5 | O/U 1.5 | 76c | 16c | -61 | 14c/17c | $18,752 | 2026-12-05 |
-| Polymarket | politics | Will the highest temperature in Guangzhou be 29°C on December 5? | 29°C | 40c | 100c | +60 | 100c/100c | $3,305 | 2026-12-05 |
-| Polymarket | politics | Will the price of Bitcoin be above $50,000 on December 8? | 50,000 | 70c | 10c | -60 | 9c/10c | $8,536 | 2026-12-08 |
-| Polymarket | politics | Adelaide 36ers vs. Tasmania JackJumpers |  | 60c | 0c | -60 | -/0c | $91,469 | 2026-12-12 |
-| Polymarket | politics | Will the price of Ethereum be above $1,400 on December 6? | 1,400 | 94c | 35c | -59 | 34c/35c | $31,576 | 2026-12-06 |
-| Kalshi | Politics | Who will leave their role in the Trump administration in 2026? | Mike Waltz | 4c | 62c | +58 | 60c/61c | $63,596 | 2027-01-01 |
-| Polymarket | politics | Valorant: YFP Gaming vs Team Envy - Map 2 Winner | Map 2 Winner | 40c | 98c | +58 | 96c/100c | $5,139 | 2026-12-05 |
-| Polymarket | politics | Will there be at least 9000 measles cases in the U.S. in 2026? | ↑9k | 15c | 72c | +57 | 71c/74c | $3,818 | 2027-01-01 |
-| Polymarket | politics | Counter-Strike: GenOne vs Leo Team - Map 1 Winner | Map 1 Winner | 44c | 100c | +55 | 100c/100c | $11,148 | 2026-12-05 |
-| Polymarket | politics | Will the price of Ethereum be between $1,300 and $1,400 on December 5? | 1,300-1,400 | 3c | 59c | +55 | 54c/64c | $8,833 | 2026-12-05 |
-| Polymarket | politics | Will the highest temperature in Seoul (Incheon) be 10°C on December 5? | 10°C | 41c | 96c | +55 | 94c/99c | $3,692 | 2026-12-05 |
-| Polymarket | politics | Valorant: YFP Gaming vs Team Envy (BO3) - VCT Americas Kickoff: North America Qualifier Playoffs | Match Winner | 40c | 95c | +55 | 92c/98c | $75,077 | 2026-12-05 |
-| Polymarket | politics | Will BNG win exactly 2 seats in the 2026 Spanish general election? | 2 | 36c | 91c | +55 | 82c/100c | $4,149 | 2026-11-30 |
-| Polymarket | politics | Will the price of Bitcoin be above $52,000 on December 5? | 52,000 | 55c | 0c | -55 | 0c/0c | $98,180 | 2026-12-05 |
-| Polymarket | politics | Will the price of Ethereum be above $1,400 on December 7? | 1,400 | 93c | 38c | -55 | 36c/40c | $9,835 | 2026-12-07 |
-| Polymarket | politics | Will the price of Bitcoin be above $52,000 on December 6? | 52,000 | 56c | 2c | -54 | 1c/2c | $45,737 | 2026-12-06 |
-| Polymarket | politics | Will the price of Bitcoin be above $50,000 on December 9? | 50,000 | 66c | 12c | -54 | 11c/13c | $9,582 | 2026-12-09 |
-| Polymarket | politics | Will the price of Bitcoin be less than $52,000 on December 6? | <52,000 | 45c | 98c | +54 | 98c/98c | $8,433 | 2026-12-06 |
-| Polymarket | politics | Will NK Slaven Belupo vs. HNK Hajduk Split end in a draw? | Draw (NK Slaven Belupo vs. HNK Hajduk Split) | 22c | 76c | +54 | 75c/76c | $45,691 | 2026-12-05 |
-| Polymarket | politics | Will Bitcoin dip to $40,000 in December? | ↓ 40,000 | 22c | 75c | +53 | 74c/77c | $77,532 | 2027-01-01 |
-| Kalshi | Science and Technology | OpenAI market share this week | Above 18.0% | 29c | 82c | +53 | 75c/82c | $1,155 | 2026-12-07 |
-| Polymarket | politics | Will the price of Bitcoin be above $48,000 on December 10? | 48,000 | 74c | 22c | -52 | 20c/24c | $4,819 | 2026-12-10 |
-| Polymarket | politics | Will Bitcoin dip to $40,000 by December 31, 2026? | ↓ 40,000 | 21c | 74c | +52 | 74c/74c | $495,260 | 2027-01-01 |
+| Polymarket | politics | Will the price of Ethereum be above $1,400 on December 5? | 1,400 | 96c | 11c | -85 | 10c/11c | $150,603 | 2026-12-05 |
+| Polymarket | politics | Will the price of Solana be above $60 on December 5? | 60 | 93c | 9c | -84 | 1c/18c | $8,717 | 2026-12-05 |
+| Polymarket | politics | Will the price of Ethereum be above $1,500 on December 5? | 1,500 | 83c | 0c | -83 | 0c/1c | $56,417 | 2026-12-05 |
+| Kalshi | Politics | How many presidential actions will Trump take this week? (11/29-12/5) | At least 5 | 19c | 99c | +80 | 0c/100c | $81,408 | 2026-12-05 |
+| Polymarket | politics | Will the price of Ethereum be above $1,400 on December 6? | 1,400 | 94c | 15c | -80 | 13c/16c | $33,805 | 2026-12-06 |
+| Polymarket | politics | Will the highest temperature in Tokyo be 16°C on December 5? | 16°C | 22c | 100c | +78 | 99c/100c | $10,547 | 2026-12-05 |
+| Polymarket | politics | Will the highest temperature in Beijing be 5°C on December 5? | 5°C | 22c | 99c | +77 | 99c/100c | $5,096 | 2026-12-05 |
+| Polymarket | politics | Will the price of Solana be above $60 on December 6? | 60 | 89c | 12c | -77 | 10c/14c | $4,134 | 2026-12-06 |
+| Polymarket | politics | Will the price of Bitcoin be less than $50,000 on December 5? | <50,000 | 24c | 100c | +75 | 99c/100c | $26,637 | 2026-12-05 |
+| Polymarket | politics | Will the price of Bitcoin be above $50,000 on December 5? | 50,000 | 75c | 0c | -75 | 0c/0c | $204,535 | 2026-12-05 |
+| Polymarket | politics | Will the highest temperature in Shenzhen be 27°C on December 5? | 27°C | 26c | 100c | +74 | 100c/100c | $6,308 | 2026-12-05 |
+| Polymarket | politics | Will the highest temperature in Shanghai be 26°C on December 5? | 26°C | 26c | 100c | +74 | 100c/100c | $5,139 | 2026-12-05 |
+| Polymarket | politics | Will NK Slaven Belupo vs. HNK Hajduk Split end in a draw? | Draw (NK Slaven Belupo vs. HNK Hajduk Split) | 22c | 96c | +74 | 93c/98c | $124,784 | 2026-12-05 |
+| Polymarket | politics | Spread: Konyaspor (-1.5) | Konyaspor (-1.5) | 26c | 100c | +74 | 100c/100c | $6,617 | 2026-12-05 |
+| Polymarket | politics | Will the price of Ethereum be above $1,500 on December 6? | 1,500 | 79c | 6c | -72 | 5c/8c | $28,464 | 2026-12-06 |
+| Polymarket | politics | Konyaspor vs. Gaziantep FK: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 72c | 0c | -72 | -/0c | $4,156 | 2026-12-05 |
+| Polymarket | politics | Will the price of Bitcoin be above $50,000 on December 6? | 50,000 | 74c | 3c | -71 | 3c/3c | $43,904 | 2026-12-06 |
+| Kalshi | Politics | Who will leave their role in the Trump administration in 2026? | Mike Waltz | 4c | 74c | +70 | 67c/74c | $66,890 | 2027-01-01 |
+| Polymarket | politics | Counter-Strike: GenOne vs Leo Team (BO3) - CCT Europe Series #15 Playoffs | Match Winner | 30c | 100c | +70 | 100c/100c | $43,234 | 2026-12-05 |
+| Polymarket | politics | Will the price of Ethereum be above $1,400 on December 7? | 1,400 | 92c | 22c | -70 | 20c/24c | $9,826 | 2026-12-07 |
+| Polymarket | politics | Will Meta Platforms, Inc. (META) hit (LOW) $620 Week of November 30 2026? | ↓ $620 | 70c | 0c | -70 | -/0c | $5,362 | 2026-12-04 |
+| Polymarket | politics | Will FK Radnicki 1923 Kragujevac vs. FK Partizan Belgrade end in a draw? | Draw (FK Radnicki 1923 Kragujevac vs. FK Partizan Belgrade) | 23c | 91c | +68 | 87c/95c | $16,554 | 2026-12-06 |
+| Polymarket | politics | Will the price of Ethereum be above $1,500 on December 7? | 1,500 | 76c | 9c | -68 | 7c/11c | $3,239 | 2026-12-07 |
+| Polymarket | politics | Will the price of Bitcoin be above $48,000 on December 7? | 48,000 | 81c | 14c | -67 | 14c/14c | $25,013 | 2026-12-07 |
+| Polymarket | politics | Counter-Strike: GenOne vs Leo Team - Map 2 Winner | Map 2 Winner | 33c | 100c | +67 | 100c/100c | $49,630 | 2026-12-05 |
+| Kalshi | Science and Technology | OpenRouter token usage in Nov 30–Dec 6, 2026 | Above 247T tokens | 91c | 25c | -66 | 17c/27c | $2,058 | 2026-12-07 |
+| Polymarket | politics | Will Gabala FK win on 2026-12-05? | Gabala FK | 34c | 100c | +65 | 100c/100c | $3,375 | 2026-12-05 |
+| Polymarket | politics | Esenler Erokspor vs. Karsiyaka |  | 64c | 1c | -64 | 0c/1c | $9,439 | 2026-12-12 |
+| Polymarket | politics | Will the price of Ethereum be above $1,400 on December 8? | 1,400 | 89c | 27c | -62 | 23c/31c | $6,120 | 2026-12-08 |
+| Polymarket | politics | Will the price of Bitcoin be above $50,000 on December 7? | 50,000 | 71c | 9c | -62 | 9c/9c | $20,788 | 2026-12-07 |
+| Kalshi | Science and Technology | DeepSeek market share this week | Above 32.1% | 66c | 5c | -61 | 7c/20c | $586 | 2026-12-07 |
+| Polymarket | politics | Will Bitcoin dip to $40,000 in December? | ↓ 40,000 | 24c | 85c | +61 | 84c/87c | $86,105 | 2027-01-01 |
+| Polymarket | politics | Will Bitcoin dip to $40,000 by December 31, 2026? | ↓ 40,000 | 22c | 83c | +61 | 83c/84c | $512,007 | 2027-01-01 |
+| Polymarket | politics | Will Ethereum dip to $1,200 November 30-December 6? | ↓ 1,200 | 3c | 64c | +61 | 58c/70c | $29,338 | 2026-12-07 |
+| Polymarket | politics | Counter-Strike: GenOne vs Leo Team - Map 1 Winner | Map 1 Winner | 40c | 100c | +60 | 100c/100c | $11,148 | 2026-12-05 |
+| Polymarket | politics | Angers (Doubles): Brooks/Hewitt vs Pridankina/Salden |  | 40c | 100c | +60 | 100c/100c | $3,452 | 2026-12-12 |
+| Polymarket | politics | Will the price of Bitcoin be less than $50,000 on December 7? | <50,000 | 32c | 91c | +60 | 91c/92c | $4,509 | 2026-12-07 |
+| Polymarket | politics | FK Rodina Moskva vs. PFK CSKA Moskva: O/U 3.5 | O/U 3.5 | 40c | 100c | +60 | 100c/100c | $4,641 | 2026-12-05 |
+| Polymarket | politics | Will the highest temperature in Guangzhou be 29°C on December 5? | 29°C | 41c | 100c | +59 | 100c/100c | $3,305 | 2026-12-05 |
+| Polymarket | politics | Will Ethereum dip to $1,250 by December 31, 2026? | ↓ 1,250 | 34c | 92c | +58 | 92c/93c | $121,239 | 2027-01-01 |
+| Polymarket | politics | Will HNK Hajduk Split win on 2026-12-05? | HNK Hajduk Split | 59c | 1c | -58 | -/2c | $34,826 | 2026-12-05 |
+| Polymarket | politics | Will Ethereum dip to $1,200 in December? | ↓ 1,200 | 29c | 86c | +57 | 86c/87c | $18,045 | 2027-01-01 |
+| Polymarket | politics | Will there be at least 9000 measles cases in the U.S. in 2026? | ↑9k | 15c | 72c | +57 | 71c/74c | $3,778 | 2027-01-01 |
+| Polymarket | politics | Valorant: YFP Gaming vs Team Envy (BO3) - VCT Americas Kickoff: North America Qualifier Playoffs | Match Winner | 40c | 96c | +56 | 92c/100c | $76,154 | 2026-12-05 |
+| Polymarket | politics | Will the price of Bitcoin be above $50,000 on December 8? | 50,000 | 68c | 12c | -56 | 11c/12c | $9,590 | 2026-12-08 |
+| Polymarket | politics | Will the highest temperature in Paris be 6°C on December 5? | 6°C | 40c | 96c | +56 | 94c/98c | $7,955 | 2026-12-05 |
+| Polymarket | politics | Konyaspor vs. Gaziantep FK: Both Teams to Score | Both Teams to Score | 56c | 0c | -55 | -/0c | $5,417 | 2026-12-05 |
+| Polymarket | politics | Will the highest temperature in Lucknow be 24°C on December 5? | 24°C | 44c | 100c | +55 | 99c/100c | $4,764 | 2026-12-05 |
+| Polymarket | politics | Will the price of Bitcoin be above $46,000 on December 10? | 46,000 | 83c | 28c | -55 | 27c/29c | $4,044 | 2026-12-10 |
+| Polymarket | politics | Valorant: YFP Gaming vs Team Envy - Map 2 Winner | Map 2 Winner | 40c | 94c | +54 | 89c/100c | $5,139 | 2026-12-05 |
+| Polymarket | politics | Will BNG win exactly 2 seats in the 2026 Spanish general election? | 2 | 38c | 91c | +54 | 82c/100c | $4,147 | 2026-11-30 |
+| Polymarket | politics | Will the price of Bitcoin be above $50,000 on December 9? | 50,000 | 65c | 12c | -53 | 8c/16c | $9,429 | 2026-12-09 |
+| Polymarket | politics | Will the price of Ethereum be above $1,300 on December 6? | 1,300 | 98c | 45c | -53 | 40c/49c | $20,697 | 2026-12-06 |
+| Polymarket | politics | Will the price of Bitcoin be above $48,000 on December 10? | 48,000 | 74c | 21c | -52 | 16c/26c | $4,859 | 2026-12-10 |
 | Kalshi | Politics | How many presidential actions will Trump take this week? (11/29-12/5) | At least 4 | 47c | 99c | +52 | 0c/100c | $32,936 | 2026-12-05 |
-| Polymarket | politics | Will the highest temperature in Munich be -1°C on December 5? | -1°C | 44c | 96c | +52 | 94c/98c | $3,827 | 2026-12-05 |
-| Polymarket | politics | Will the highest temperature in Lucknow be 24°C on December 5? | 24°C | 48c | 100c | +52 | 100c/100c | $4,694 | 2026-12-05 |
-| Polymarket | politics | Will the price of Bitcoin be above $52,000 on December 7? | 52,000 | 56c | 4c | -51 | 4c/5c | $13,663 | 2026-12-07 |
-| Polymarket | politics | Will the highest temperature in Qingdao be 15°C on December 5? | 15°C | 48c | 100c | +51 | 100c/100c | $3,592 | 2026-12-05 |
-| Polymarket | politics | Will the highest temperature in Tokyo be 17°C on December 5? | 17°C | 52c | 0c | -51 | 0c/0c | $6,361 | 2026-12-05 |
-| Polymarket | politics | Will the price of Bitcoin be above $46,000 on December 10? | 46,000 | 83c | 32c | -51 | 30c/34c | $4,022 | 2026-12-10 |
-| Polymarket | politics | Will the highest temperature in Paris be 6°C on December 5? | 6°C | 43c | 94c | +50 | 92c/95c | $7,902 | 2026-12-05 |
-| Polymarket | politics | Will China's annual inflation in 2026 be between 0.6% and 1.0%? | 0.6 – 1.0% | 84c | 34c | -50 | 33c/35c | $3,859 | 2027-01-10 |
-| Polymarket | politics | Will Arema FC win on 2026-12-05? | Arema FC | 50c | 100c | +50 | 100c/100c | $21,164 | 2026-12-05 |
-| Polymarket | politics | FK Akron Tolyatti vs. FK Orenburg: O/U 2.5 | O/U 2.5 | 50c | 0c | -50 | -/0c | $4,405 | 2026-12-05 |
-| Polymarket | politics | Bitcoin Up or Down on December 5? |  | 50c | 0c | -50 | 0c/1c | $101,340 | 2026-12-05 |
-| Polymarket | politics | Will Bitcoin reach $55,000 in December? | ↑ 55,000 | 78c | 28c | -50 | 28c/29c | $20,422 | 2027-01-01 |
-| Polymarket | politics | Israel military action against Syria by December 31, 2026? | December 31 | 20c | 69c | +50 | 65c/73c | $6,763 | 2027-01-01 |
-| Polymarket | politics | Will the price of Ethereum be above $1,400 on December 8? | 1,400 | 89c | 40c | -49 | 37c/43c | $6,171 | 2026-12-08 |
-| Polymarket | politics | Ethereum Up or Down on December 5? |  | 50c | 1c | -49 | 0c/2c | $8,223 | 2026-12-05 |
-| Polymarket | politics | Will the highest temperature in Shenzhen be 28°C on December 5? | 28°C | 50c | 0c | -49 | -/0c | $3,229 | 2026-12-05 |
-| Kalshi | Science and Technology | Measles cases in 2026? | Above 9000 | 19c | 68c | +49 | 66c/68c | $11,158 | 2027-01-01 |
-| Polymarket | politics | Trnava: Lui Maxted vs Robin Catry |  | 50c | 99c | +48 | 98c/99c | $45,428 | 2026-12-12 |
-| Polymarket | politics | Konyaspor vs. Gaziantep FK: O/U 2.5 | O/U 2.5 | 52c | 3c | -48 | 0c/6c | $25,467 | 2026-12-05 |
-| Polymarket | politics | Will the highest temperature in Karachi be 30°C on December 5? | 30°C | 48c | 0c | -48 | -/0c | $14,560 | 2026-12-05 |
-| Polymarket | politics | Western Sydney Wanderers FC leading at halftime? | Western Sydney Wanderers FC | 48c | 0c | -48 | -/0c | $9,231 | 2026-12-05 |
+| Polymarket | politics | Will VfL Bochum win on 2026-12-05? | VfL Bochum | 28c | 80c | +52 | 80c/81c | $21,536 | 2026-12-05 |
+| Polymarket | politics | Will the price of Ethereum be above $1,300 on December 5? | 1,300 | 99c | 47c | -52 | 38c/56c | $30,601 | 2026-12-05 |
+| Polymarket | politics | Konyaspor vs. Gaziantep FK: O/U 2.5 | O/U 2.5 | 52c | 0c | -51 | -/0c | $32,802 | 2026-12-05 |
+| Polymarket | politics | Will the highest temperature in Qingdao be 15°C on December 5? | 15°C | 48c | 100c | +51 | 100c/100c | $3,731 | 2026-12-05 |
+| Polymarket | politics | Will the highest temperature in Seoul (Incheon) be 10°C on December 5? | 10°C | 46c | 97c | +51 | 96c/98c | $3,547 | 2026-12-05 |
+| Polymarket | politics | Will Bitcoin dip to $37,500 in December? | ↓ 37,500 | 17c | 68c | +51 | 66c/70c | $81,659 | 2027-01-01 |
+| Polymarket | politics | Will the price of Bitcoin be above $52,000 on December 5? | 52,000 | 51c | 0c | -51 | -/0c | $99,022 | 2026-12-05 |
+| Polymarket | politics | Will the price of Bitcoin be above $44,000 on December 10? | 44,000 | 89c | 38c | -50 | 37c/40c | $12,968 | 2026-12-10 |
+| Polymarket | politics | Chelsea FC leading at halftime? | Chelsea FC | 26c | 76c | +50 | 74c/78c | $3,236 | 2026-12-05 |
+| Polymarket | politics | FK Akron Tolyatti vs. FK Orenburg: O/U 2.5 | O/U 2.5 | 50c | 0c | -50 | -/0c | $4,434 | 2026-12-05 |
+| Polymarket | politics | Bitcoin Up or Down on December 5? |  | 50c | 0c | -50 | -/0c | $105,017 | 2026-12-05 |
+| Polymarket | politics | Will the price of Bitcoin be above $52,000 on December 6? | 52,000 | 52c | 2c | -50 | 1c/2c | $53,759 | 2026-12-06 |
+| Polymarket | politics | Trnava: Lui Maxted vs Robin Catry |  | 50c | 100c | +50 | 100c/100c | $66,556 | 2026-12-12 |
+| Polymarket | politics | Ethereum Up or Down on December 5? |  | 50c | 1c | -50 | 0c/1c | $8,272 | 2026-12-05 |
+| Polymarket | politics | Will the highest temperature in Tokyo be 17°C on December 5? | 17°C | 50c | 0c | -50 | 0c/0c | $6,328 | 2026-12-05 |
+| Polymarket | politics | Will Konyaspor win on 2026-12-05? | Konyaspor | 50c | 100c | +49 | 100c/100c | $9,084 | 2026-12-05 |
+| Kalshi | Science and Technology | Measles cases in 2026? | Above 9000 | 19c | 68c | +49 | 67c/68c | $11,158 | 2027-01-01 |
+| Polymarket | politics | Will Ethereum dip to $1,100 in December? | ↓ 1,100 | 19c | 68c | +49 | 66c/70c | $25,143 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in Taipei be 32°C on December 5? | 32°C | 51c | 100c | +49 | 100c/100c | $3,577 | 2026-12-05 |
+| Polymarket | politics | Will the price of Ethereum be above $1,300 on December 9? | 1,300 | 95c | 46c | -48 | 42c/50c | $5,368 | 2026-12-09 |
+| Polymarket | politics | Will the price of Ethereum be above $1,300 on December 7? | 1,300 | 97c | 49c | -48 | 46c/51c | $32,920 | 2026-12-07 |
+| Polymarket | politics | Will the price of Bitcoin be less than $52,000 on December 6? | <52,000 | 50c | 98c | +48 | 97c/98c | $13,539 | 2026-12-06 |
+| Polymarket | politics | Will the price of Ethereum be above $1,300 on December 8? | 1,300 | 94c | 46c | -48 | 42c/50c | $8,798 | 2026-12-08 |

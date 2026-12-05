@@ -1,7 +1,10 @@
 # Kalshi DEMO connection check
 
-Run 2026-12-05T17:50:07+00:00. Read-only: no orders placed.
+Run 2026-12-05T17:50:43+00:00. Read-only: no orders placed.
 
-- Failed: Ed25519PrivateKey.sign() takes 1 positional arguments but 3 were given
+- Exchange status: trading active = True, exchange active = True
+- Signed in OK. Demo balance: $100.00
+- Open demo positions: 0
+- Open exposure seen by the executor: $0.00
 
-RESULT: FAILED
+RESULT: OK

@@ -65,7 +65,7 @@ def write_log(row):
 
 
 class Client:
-    """Minimal signed Kalshi client (RSA-PSS over timestamp + method + path)."""
+    """Minimal signed Kalshi client: signs timestamp + method + path with the account key (Ed25519 or RSA-PSS)."""
     def __init__(self, m, key_id=None, pem=None, session=None):
         import requests
         from cryptography.hazmat.primitives import serialization
@@ -77,8 +77,12 @@ class Client:
         from cryptography.hazmat.primitives import hashes
         from cryptography.hazmat.primitives.asymmetric import padding
         ts = str(int(time.time() * 1000))
-        sig = self.key.sign((ts + method + "/trade-api/v2" + path).encode(),
-                            padding.PSS(mgf=padding.MGF1(hashes.SHA256()), salt_length=padding.PSS.DIGEST_LENGTH), hashes.SHA256())
+        from cryptography.hazmat.primitives.asymmetric import ed25519
+        msg = (ts + method + "/trade-api/v2" + path).encode()
+        if isinstance(self.key, ed25519.Ed25519PrivateKey):  # newer Kalshi keys are Ed25519
+            sig = self.key.sign(msg)
+        else:  # RSA keys: RSA-PSS with SHA-256
+            sig = self.key.sign(msg, padding.PSS(mgf=padding.MGF1(hashes.SHA256()), salt_length=padding.PSS.DIGEST_LENGTH), hashes.SHA256())
         return {"KALSHI-ACCESS-KEY": self.key_id, "KALSHI-ACCESS-SIGNATURE": base64.b64encode(sig).decode(),
                 "KALSHI-ACCESS-TIMESTAMP": ts, "Content-Type": "application/json"}
 

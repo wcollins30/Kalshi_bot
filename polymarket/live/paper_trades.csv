@@ -1,6 +1,6 @@
 opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,cost,qty_at_price,spread,hours_left,volume24h,status,result,pnl,settled
 2026-12-05T19:16:03+00:00,6871226,Capitals vs. Flames,Capitals vs. Flames: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.81,12,0.114,9.83,513.63,0.02,1.2,65,settled,Over,2.17,2026-12-05T21:32:14+00:00
-2026-12-05T19:16:03+00:00,6871229,Capitals vs. Flames,Capitals vs. Flames: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.73,13,0.1755,9.67,1425.01,0.01,1.2,51,open,,,
+2026-12-05T19:16:03+00:00,6871229,Capitals vs. Flames,Capitals vs. Flames: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.73,13,0.1755,9.67,1425.01,0.01,1.2,51,settled,Over,-9.67,2026-12-05T22:02:14+00:00
 2026-12-05T19:16:03+00:00,6871231,Jets vs. Golden Knights,Jets vs. Golden Knights: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.82,12,0.108,9.95,722.57,0.02,4.7,0,open,,,
 2026-12-05T19:16:03+00:00,6871234,Jets vs. Golden Knights,Jets vs. Golden Knights: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.72,13,0.182,9.54,207.0,0.01,4.7,49,open,,,
 2026-12-05T19:16:03+00:00,6871236,Lightning vs. Senators,Lightning vs. Senators: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.73,13,0.1755,9.67,206.1,0.01,4.7,9,open,,,
@@ -55,3 +55,4 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-05T21:17:14+00:00,7247080,Louisiana-Lafayette Ragin' Cajuns vs. Tulane Green Wave,Louisiana-Lafayette Ragin' Cajuns vs. Tulane Green Wave,sports v3,sports_fees_v3,1,Tulane Green Wave,0.75,13,0.1625,9.91,20.0,0.05,21.7,347,open,,,
 2026-12-05T21:32:14+00:00,7247083,Pacific Tigers vs. Stanford Cardinal,Pacific Tigers vs. Stanford Cardinal,sports v3,sports_fees_v3,1,Stanford Cardinal,0.84,11,0.088,9.33,98.0,0.04,23.5,0,open,,,
 2026-12-05T21:32:14+00:00,7247084,American Eagles vs. UCF Knights,American Eagles vs. UCF Knights,sports v3,sports_fees_v3,1,UCF Knights,0.93,10,0.035,9.34,20.0,0.04,20.5,0,open,,,
+2026-12-05T22:02:14+00:00,6908297,Predators vs. Blues,Predators vs. Blues: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.76,13,0.156,10.04,21.69,0.03,24.0,0,open,,,

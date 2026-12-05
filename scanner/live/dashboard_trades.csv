@@ -122,7 +122,7 @@ Favorite rule,Rain,2026-12-05T15:02,,KXRAIN-26DEC05-OKC,"Will it rain in Oklahom
 Favorite rule,Rain,2026-12-05T16:47,,KXRAIN-26DEC05-NOLA,"Will it rain in New Orleans on Dec 5, 2026?",NO,No rain,0.75,13,9.93,13.2,open,,,
 Favorite rule,TSA daily,2026-12-05T16:47,,KXTSAD-26DEC05-T1800000,"At least 1,800,000 passengers TSA passenger screenings on December 05, 2026?",YES,YES,0.96,10,9.63,19.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,2026-12-05T21:32,6871226,Capitals vs. Flames: O/U 4.5,0,Over,0.81,12,9.83,1.2,settled,Over,1,2.17
-Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871229,Capitals vs. Flames: O/U 7.5,1,Under,0.73,13,9.67,1.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,2026-12-05T22:02,6871229,Capitals vs. Flames: O/U 7.5,1,Under,0.73,13,9.67,1.2,settled,Over,0,-9.67
 Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871231,Jets vs. Golden Knights: O/U 4.5,0,Over,0.82,12,9.95,4.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871234,Jets vs. Golden Knights: O/U 7.5,1,Under,0.72,13,9.54,4.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871236,Lightning vs. Senators: O/U 4.5,0,Over,0.73,13,9.67,4.7,open,,,
@@ -187,3 +187,5 @@ Polymarket favorite,Polymarket: sports v3,2026-12-05T21:17,,7247080,Louisiana-La
 Gas trader,Gas state change,2026-12-05T21:31,,KXAAAGASCDMD-26DEC06-SI,:: Up at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.98,10,9.82,,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T21:32,,7247083,Pacific Tigers vs. Stanford Cardinal,1,Stanford Cardinal,0.84,11,9.33,23.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T21:32,,7247084,American Eagles vs. UCF Knights,1,UCF Knights,0.93,10,9.34,20.5,open,,,
+Gas trader,Gas daily (national),2026-12-05T22:01,,KXAAAGASD-26DEC06-3.4800,Above 3.4800,NO,NO,0.97,10,9.73,,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T22:02,,6908297,Predators vs. Blues: O/U 7.5,1,Under,0.76,13,10.04,24.0,open,,,

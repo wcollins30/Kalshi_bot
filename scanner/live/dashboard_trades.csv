@@ -92,3 +92,5 @@ Rain storm filter,Rain,2026-12-05T05:02,,KXRAIN-26DEC05-WPB,Rain in WPB on 2026-
 Rain storm filter,Rain,2026-12-05T05:02,,KXRAIN-26DEC05-SDF,Rain in SDF on 2026-12-05,NO,No rain,0.97,10,9.73,24.0,open,,,
 Rain storm filter,Rain,2026-12-05T05:02,,KXRAIN-26DEC05-MIA,Rain in MIA on 2026-12-05,NO,No rain,0.95,10,9.54,24.0,open,,,
 Rain storm filter,Rain,2026-12-05T05:02,,KXRAIN-26DEC05-LEX,Rain in LEX on 2026-12-05,NO,No rain,0.88,11,9.77,24.0,open,,,
+Favorite rule,Rain,2026-12-05T05:17,,KXRAIN-26DEC05-IND,"Will it rain in Indianapolis on Dec 5, 2026?",NO,No rain,0.89,11,9.87,23.7,open,,,
+Favorite rule,Rain,2026-12-05T05:17,,KXRAIN-26DEC05-CMH,"Will it rain in Columbus on Dec 5, 2026?",YES,Rain,0.75,13,9.93,23.7,open,,,

@@ -1,16 +1,28 @@
 prism_id,entity,kind,date,value
-069134cd-4854-4ba3-9986-1a7a5a331f04,Amusement Parks & Tourist Attractions,share,2026-12-01,4.77
-069134cd-4854-4ba3-9986-1a7a5a331f04,Amusement Parks & Tourist Attractions,yoy,2026-12-01,104.42
-069134cd-4854-4ba3-9986-1a7a5a331f04,Casino,share,2026-12-01,2.49
-069134cd-4854-4ba3-9986-1a7a5a331f04,Casino,yoy,2026-12-01,41.09
-069134cd-4854-4ba3-9986-1a7a5a331f04,Film & Tv Streaming,share,2026-12-01,33.16
-069134cd-4854-4ba3-9986-1a7a5a331f04,Film & Tv Streaming,yoy,2026-12-01,85.63
-069134cd-4854-4ba3-9986-1a7a5a331f04,Fitness Centers,share,2026-12-01,3.53
-069134cd-4854-4ba3-9986-1a7a5a331f04,Fitness Centers,yoy,2026-12-01,70.36
-069134cd-4854-4ba3-9986-1a7a5a331f04,Online Sportsbook,share,2026-12-01,10.06
-069134cd-4854-4ba3-9986-1a7a5a331f04,Online Sportsbook,yoy,2026-12-01,44.4
-069134cd-4854-4ba3-9986-1a7a5a331f04,Video Games,share,2026-12-01,45.99
+069134cd-4854-4ba3-9986-1a7a5a331f04,Amusement Parks & Tourist Attractions,share,2026-12-01,4.79
+069134cd-4854-4ba3-9986-1a7a5a331f04,Amusement Parks & Tourist Attractions,share,2026-12-02,4.81
+069134cd-4854-4ba3-9986-1a7a5a331f04,Amusement Parks & Tourist Attractions,yoy,2026-12-01,105.39
+069134cd-4854-4ba3-9986-1a7a5a331f04,Amusement Parks & Tourist Attractions,yoy,2026-12-02,92.54
+069134cd-4854-4ba3-9986-1a7a5a331f04,Casino,share,2026-12-01,2.4
+069134cd-4854-4ba3-9986-1a7a5a331f04,Casino,share,2026-12-02,2.75
+069134cd-4854-4ba3-9986-1a7a5a331f04,Casino,yoy,2026-12-01,39.81
+069134cd-4854-4ba3-9986-1a7a5a331f04,Casino,yoy,2026-12-02,46.66
+069134cd-4854-4ba3-9986-1a7a5a331f04,Film & Tv Streaming,share,2026-12-01,33.2
+069134cd-4854-4ba3-9986-1a7a5a331f04,Film & Tv Streaming,share,2026-12-02,32.17
+069134cd-4854-4ba3-9986-1a7a5a331f04,Film & Tv Streaming,yoy,2026-12-01,86.13
+069134cd-4854-4ba3-9986-1a7a5a331f04,Film & Tv Streaming,yoy,2026-12-02,85.15
+069134cd-4854-4ba3-9986-1a7a5a331f04,Fitness Centers,share,2026-12-01,3.54
+069134cd-4854-4ba3-9986-1a7a5a331f04,Fitness Centers,share,2026-12-02,3.57
+069134cd-4854-4ba3-9986-1a7a5a331f04,Fitness Centers,yoy,2026-12-01,71.03
+069134cd-4854-4ba3-9986-1a7a5a331f04,Fitness Centers,yoy,2026-12-02,74.85
+069134cd-4854-4ba3-9986-1a7a5a331f04,Online Sportsbook,share,2026-12-01,10.3
+069134cd-4854-4ba3-9986-1a7a5a331f04,Online Sportsbook,share,2026-12-02,10.48
+069134cd-4854-4ba3-9986-1a7a5a331f04,Online Sportsbook,yoy,2026-12-01,45.71
+069134cd-4854-4ba3-9986-1a7a5a331f04,Online Sportsbook,yoy,2026-12-02,54.82
+069134cd-4854-4ba3-9986-1a7a5a331f04,Video Games,share,2026-12-01,45.77
+069134cd-4854-4ba3-9986-1a7a5a331f04,Video Games,share,2026-12-02,46.22
 069134cd-4854-4ba3-9986-1a7a5a331f04,Video Games,yoy,2026-12-01,86.96
+069134cd-4854-4ba3-9986-1a7a5a331f04,Video Games,yoy,2026-12-02,87.39
 09f90945-e871-41b0-8ab8-d05233e5a439,Bella All Natural,share,2026-12-01,20.64
 09f90945-e871-41b0-8ab8-d05233e5a439,Bella All Natural,share,2026-12-02,22.06
 09f90945-e871-41b0-8ab8-d05233e5a439,Bella All Natural,yoy,2026-12-01,85.09
@@ -113,16 +125,26 @@ prism_id,entity,kind,date,value
 58f8ea2b-bcdb-4d24-ab35-6fb4ea04ab54,Dollar Tree,yoy,2026-12-01,106.62
 58f8ea2b-bcdb-4d24-ab35-6fb4ea04ab54,Five Below,share,2026-12-01,9.81
 58f8ea2b-bcdb-4d24-ab35-6fb4ea04ab54,Five Below,yoy,2026-12-01,110.85
-5a772bf9-f662-426c-9836-9672cd703560,Broadline Retail,share,2026-12-01,90.22
-5a772bf9-f662-426c-9836-9672cd703560,Broadline Retail,yoy,2026-12-01,93.69
-5a772bf9-f662-426c-9836-9672cd703560,Consumer Electronics Retail,share,2026-12-01,3.73
+5a772bf9-f662-426c-9836-9672cd703560,Broadline Retail,share,2026-12-01,90.27
+5a772bf9-f662-426c-9836-9672cd703560,Broadline Retail,share,2026-12-02,90.56
+5a772bf9-f662-426c-9836-9672cd703560,Broadline Retail,yoy,2026-12-01,94.17
+5a772bf9-f662-426c-9836-9672cd703560,Broadline Retail,yoy,2026-12-02,100.44
+5a772bf9-f662-426c-9836-9672cd703560,Consumer Electronics Retail,share,2026-12-01,3.72
+5a772bf9-f662-426c-9836-9672cd703560,Consumer Electronics Retail,share,2026-12-02,3.64
 5a772bf9-f662-426c-9836-9672cd703560,Consumer Electronics Retail,yoy,2026-12-01,52.54
-5a772bf9-f662-426c-9836-9672cd703560,Footwear Retail,share,2026-12-01,2.72
-5a772bf9-f662-426c-9836-9672cd703560,Footwear Retail,yoy,2026-12-01,98.14
-5a772bf9-f662-426c-9836-9672cd703560,Sporting Goods Retail,share,2026-12-01,1.81
-5a772bf9-f662-426c-9836-9672cd703560,Sporting Goods Retail,yoy,2026-12-01,68.65
-5a772bf9-f662-426c-9836-9672cd703560,Teen Clothing Retail,share,2026-12-01,1.51
-5a772bf9-f662-426c-9836-9672cd703560,Teen Clothing Retail,yoy,2026-12-01,79.5
+5a772bf9-f662-426c-9836-9672cd703560,Consumer Electronics Retail,yoy,2026-12-02,61.33
+5a772bf9-f662-426c-9836-9672cd703560,Footwear Retail,share,2026-12-01,2.71
+5a772bf9-f662-426c-9836-9672cd703560,Footwear Retail,share,2026-12-02,2.79
+5a772bf9-f662-426c-9836-9672cd703560,Footwear Retail,yoy,2026-12-01,98.24
+5a772bf9-f662-426c-9836-9672cd703560,Footwear Retail,yoy,2026-12-02,110.29
+5a772bf9-f662-426c-9836-9672cd703560,Sporting Goods Retail,share,2026-12-01,1.8
+5a772bf9-f662-426c-9836-9672cd703560,Sporting Goods Retail,share,2026-12-02,1.77
+5a772bf9-f662-426c-9836-9672cd703560,Sporting Goods Retail,yoy,2026-12-01,68.41
+5a772bf9-f662-426c-9836-9672cd703560,Sporting Goods Retail,yoy,2026-12-02,68.15
+5a772bf9-f662-426c-9836-9672cd703560,Teen Clothing Retail,share,2026-12-01,1.5
+5a772bf9-f662-426c-9836-9672cd703560,Teen Clothing Retail,share,2026-12-02,1.23
+5a772bf9-f662-426c-9836-9672cd703560,Teen Clothing Retail,yoy,2026-12-01,79.25
+5a772bf9-f662-426c-9836-9672cd703560,Teen Clothing Retail,yoy,2026-12-02,85.0
 5d3a81c4-18a9-4a70-a7ba-fe7d48f12523,ActBlue,share,2026-12-01,34.42
 5d3a81c4-18a9-4a70-a7ba-fe7d48f12523,ActBlue,yoy,2026-12-01,22.75
 5d3a81c4-18a9-4a70-a7ba-fe7d48f12523,WinRed,share,2026-12-01,65.58

@@ -144,3 +144,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-06T20:32:01+00:00,KXTSAW,KXTSAW-26DEC06,KXTSAW-26DEC06-A2.30,Will more than 2300000 people be **screened by the TSA** on average this week? | 2.3 million,YES,0.71,14,0.21,10.15,201.0,0.03,8.4,open,,,,,,
 2026-12-06T21:02:01+00:00,KXTSAD,KXTSAD-26DEC06,KXTSAD-26DEC06-T2400000,"At least 2,400,000 passengers TSA passenger screenings on December 06, 2026?",YES,0.97,10,0.03,9.73,20.0,0.05,14.9,open,,,,,,
 2026-12-06T21:17:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC07,KXTRUMPAPPROVE-26DEC07-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 7, 2026?",NO,0.93,10,0.05,9.35,49.7,0.05,20.7,open,,,,,,
+2026-12-06T22:02:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC07,KXTRUMPAPPROVE-26DEC07-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 7, 2026?",NO,0.84,11,0.11,9.35,177.5,0.05,19.9,open,,,,,,

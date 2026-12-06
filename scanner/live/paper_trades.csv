@@ -132,3 +132,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-06T11:02:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC06,KXTRUMPAPPROVE-26DEC06-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 6, 2026?",YES,0.85,11,0.1,9.45,173.9,0.05,6.9,open,,,,,,
 2026-12-06T11:17:01+00:00,KXRAIN,KXRAIN-26DEC06,KXRAIN-26DEC06-SATX,"Will it rain in San Antonio on Dec 6, 2026?",NO,0.8,12,0.14,9.74,105.86,0.01,18.7,open,,,,47,1.1,43
 2026-12-06T13:02:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC06,KXTRUMPAPPROVE-26DEC06-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 6, 2026?",NO,0.95,10,0.04,9.54,18.91,0.03,4.9,open,,,,,,
+2026-12-06T13:32:00+00:00,KXDIESELD,KXDIESELD-26DEC07,KXDIESELD-26DEC07-T5.470,"Will Diesel Price on December 7, 2026 be above $5.470?",NO,0.97,10,0.03,9.73,1000.0,0.01,15.4,open,,,,,,

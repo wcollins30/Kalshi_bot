@@ -187,7 +187,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-05T21:17,,7247080,Louisiana-La
 Gas trader,Gas state change,2026-12-05T21:31,,KXAAAGASCDMD-26DEC06-SI,:: Up at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.98,10,9.82,,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T21:32,,7247083,Pacific Tigers vs. Stanford Cardinal,1,Stanford Cardinal,0.84,11,9.33,23.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T21:32,,7247084,American Eagles vs. UCF Knights,1,UCF Knights,0.93,10,9.34,20.5,open,,,
-Gas trader,Gas daily (national),2026-12-05T22:01,,KXAAAGASD-26DEC06-3.4800,Above 3.4800,NO,NO,0.97,10,9.73,,open,,,
+Gas trader,Gas daily (national),2026-12-05T22:01,2026-12-06T14:46,KXAAAGASD-26DEC06-3.4800,Above 3.4800,NO,NO,0.97,10,9.73,,settled,no,1,0.27
 Polymarket favorite,Polymarket: sports v3,2026-12-05T22:02,,6908297,Predators vs. Blues: O/U 7.5,1,Under,0.76,13,10.04,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T23:02,,7247090,Butler Bulldogs vs. North Carolina Tar Heels,1,North Carolina Tar Heels,0.73,13,9.67,21.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T23:02,,7247102,Maryland Terrapins vs. Ohio State Buckeyes,1,Ohio State Buckeyes,0.75,13,9.91,18.0,open,,,
@@ -198,7 +198,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-05T23:02,,7247146,North Alabam
 Polymarket favorite,Polymarket: sports v3,2026-12-05T23:02,,7247163,Little Rock Trojans vs. Arkansas State Red Wolves,1,Arkansas State Red Wolves,0.82,12,9.95,21.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T23:02,,7247164,North Dakota State Bison vs. Washington State Cougars,1,Washington State Cougars,0.85,11,9.43,22.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T23:02,,7247423,Maryland Eastern Shore Hawks vs. East Carolina Pirates (W),1,East Carolina Pirates,0.82,12,9.95,20.0,open,,,
-Favorite rule,Diesel,2026-12-05T23:17,,KXDIESELD-26DEC06-T5.495,"Will Diesel Price for December 6, 2026 be above $5.495?",NO,NO,0.85,11,9.45,5.7,open,,,
+Favorite rule,Diesel,2026-12-05T23:17,2026-12-06T14:47,KXDIESELD-26DEC06-T5.495,"Will Diesel Price for December 6, 2026 be above $5.495?",NO,NO,0.85,11,9.45,5.7,settled,no,1,1.55
 Polymarket favorite,Polymarket: sports v3,2026-12-05T23:17,,7247081,Le Moyne Dolphins vs. Clemson Tigers,1,Clemson Tigers,0.979,10,9.8,18.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T23:17,,7247087,Massachusetts Minutemen vs. Wake Forest Demon Deacons,1,Wake Forest Demon Deacons,0.8,12,9.72,18.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T23:17,,7247091,Navy Midshipmen vs. Air Force Falcons,1,Air Force Falcons,0.75,13,9.91,19.7,open,,,

@@ -134,3 +134,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-06T13:02:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC06,KXTRUMPAPPROVE-26DEC06-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 6, 2026?",NO,0.95,10,0.04,9.54,18.91,0.03,4.9,open,,,,,,
 2026-12-06T13:32:00+00:00,KXDIESELD,KXDIESELD-26DEC07,KXDIESELD-26DEC07-T5.470,"Will Diesel Price on December 7, 2026 be above $5.470?",NO,0.97,10,0.03,9.73,1000.0,0.01,15.4,open,,,,,,
 2026-12-06T15:02:00+00:00,KXRT,KXRT-VIO,KXRT-VIO-45,Violent Night 2 Rotten Tomatoes score? | Above 45,NO,0.97,10,0.03,9.73,986.2,0.04,24.0,open,,,,,,
+2026-12-06T15:17:01+00:00,KXRT,KXRT-VIO,KXRT-VIO-42,Violent Night 2 Rotten Tomatoes score? | Above 42,YES,0.88,11,0.09,9.77,2910.29,0.03,23.7,open,,,,,,

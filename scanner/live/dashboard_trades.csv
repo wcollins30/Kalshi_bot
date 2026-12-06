@@ -242,3 +242,4 @@ Favorite rule,Trump approval,2026-12-06T13:02,,KXTRUMPAPPROVE-26DEC06-E38.4,"Wil
 Favorite rule,Diesel,2026-12-06T13:32,,KXDIESELD-26DEC07-T5.470,"Will Diesel Price on December 7, 2026 be above $5.470?",NO,NO,0.97,10,9.73,15.4,open,,,
 Rain storm filter,Rain,2026-12-06T14:17,,KXRAIN-26DEC06-SEA,Rain in SEA on 2026-12-06,NO,No rain,0.85,11,9.45,17.7,open,,,
 Favorite rule,Rotten Tomatoes,2026-12-06T15:02,,KXRT-VIO-45,Violent Night 2 Rotten Tomatoes score? | Above 45,NO,NO,0.97,10,9.73,24.0,open,,,
+Favorite rule,Rotten Tomatoes,2026-12-06T15:17,,KXRT-VIO-42,Violent Night 2 Rotten Tomatoes score? | Above 42,YES,YES,0.88,11,9.77,23.7,open,,,

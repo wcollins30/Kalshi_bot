@@ -129,3 +129,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-06T06:47:01+00:00,KXTSAD,KXTSAD-26DEC05,KXTSAD-26DEC05-T2000000,"At least 2,000,000 passengers TSA passenger screenings on December 05, 2026?",NO,0.9,11,0.07,9.97,21.0,0.04,5.2,open,,,,,,
 2026-12-06T08:02:00+00:00,KXRAIN,KXRAIN-26DEC06,KXRAIN-26DEC06-SEA,"Will it rain in Seattle on Dec 6, 2026?",NO,0.9,11,0.07,9.97,112.0,0.01,24.0,open,,,,15,0.0,16
 2026-12-06T09:17:01+00:00,KXRAIN,KXRAIN-26DEC06,KXRAIN-26DEC06-DEN,"Will it rain in Denver on Dec 6, 2026?",YES,0.94,10,0.04,9.44,503.0,0.02,21.7,open,,,,73,6.5,91
+2026-12-06T11:02:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC06,KXTRUMPAPPROVE-26DEC06-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 6, 2026?",YES,0.85,11,0.1,9.45,173.9,0.05,6.9,open,,,,,,

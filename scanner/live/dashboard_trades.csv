@@ -235,3 +235,4 @@ Favorite rule,Rain,2026-12-06T06:47,,KXRAIN-26DEC06-MIN,"Will it rain in Minneap
 Favorite rule,TSA daily,2026-12-06T06:47,,KXTSAD-26DEC05-T2000000,"At least 2,000,000 passengers TSA passenger screenings on December 05, 2026?",NO,NO,0.9,11,9.97,5.2,open,,,
 Favorite rule,Rain,2026-12-06T08:02,,KXRAIN-26DEC06-SEA,"Will it rain in Seattle on Dec 6, 2026?",NO,No rain,0.9,11,9.97,24.0,open,,,
 Favorite rule,Rain,2026-12-06T09:17,,KXRAIN-26DEC06-DEN,"Will it rain in Denver on Dec 6, 2026?",YES,Rain,0.94,10,9.44,21.7,open,,,
+Favorite rule,Trump approval,2026-12-06T11:02,,KXTRUMPAPPROVE-26DEC06-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 6, 2026?",YES,YES,0.85,11,9.45,6.9,open,,,

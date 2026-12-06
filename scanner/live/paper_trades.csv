@@ -124,3 +124,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-06T06:02:01+00:00,KXRAIN,KXRAIN-26DEC06,KXRAIN-26DEC06-CLL,"Will it rain in College Station on Dec 6, 2026?",YES,0.88,11,0.09,9.77,26.88,0.01,24.0,open,,,,53,15.5,53
 2026-12-06T06:02:01+00:00,KXRAIN,KXRAIN-26DEC06,KXRAIN-26DEC06-AUS,"Will it rain in Austin on Dec 6, 2026?",YES,0.84,11,0.11,9.35,45.54,0.02,24.0,open,,,,62,1.8,31
 2026-12-06T06:02:01+00:00,KXRAIN,KXRAIN-26DEC06,KXRAIN-26DEC06-ATL,"Will it rain in Atlanta on Dec 6, 2026?",YES,0.97,10,0.03,9.73,603.0,0.01,23.0,open,,,,91,5.0,97
+2026-12-06T06:32:27+00:00,KXRAIN,KXRAIN-26DEC06,KXRAIN-26DEC06-DAL,"Will it rain in Dallas on Dec 6, 2026?",YES,0.82,12,0.13,9.97,58.0,0.04,23.5,open,,,,61,40.7,65

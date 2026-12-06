@@ -116,3 +116,5 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-06T05:02:00+00:00,KXRAIN,KXRAIN-26DEC06,KXRAIN-26DEC06-MIA,"Will it rain in Miami on Dec 6, 2026?",NO,0.98,10,0.02,9.82,525.0,0.01,24.0,open,,,,4,0.0,5
 2026-12-06T05:02:00+00:00,KXRAIN,KXRAIN-26DEC06,KXRAIN-26DEC06-BOS,"Will it rain in Boston on Dec 6, 2026?",NO,0.85,11,0.1,9.45,28.72,0.02,24.0,open,,,,6,0.0,97
 2026-12-06T05:02:00+00:00,KXTSAW,KXTSAW-26DEC06,KXTSAW-26DEC06-A2.25,Will more than 2250000 people be **screened by the TSA** on average this week? | 2.25 million,YES,0.98,10,0.02,9.82,200.0,0.05,23.9,open,,,,,,
+2026-12-06T05:17:01+00:00,KXRAIN,KXRAIN-26DEC06,KXRAIN-26DEC06-PHIL,"Will it rain in Philadelphia on Dec 6, 2026?",YES,0.98,10,0.02,9.82,112.51,0.01,23.7,open,,,,84,3.2,100
+2026-12-06T05:17:01+00:00,KXRAIN,KXRAIN-26DEC06,KXRAIN-26DEC06-EWR,"Will it rain in Newark on Dec 6, 2026?",YES,0.92,10,0.06,9.26,25.0,0.02,23.7,open,,,,48,2.5,100

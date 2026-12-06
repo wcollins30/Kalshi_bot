@@ -222,3 +222,5 @@ Rain storm filter,Rain,2026-12-06T05:02,,KXRAIN-26DEC06-PVD,Rain in PVD on 2026-
 Rain storm filter,Rain,2026-12-06T05:02,,KXRAIN-26DEC06-ORL,Rain in ORL on 2026-12-06,NO,No rain,0.98,10,9.82,24.0,open,,,
 Rain storm filter,Rain,2026-12-06T05:02,,KXRAIN-26DEC06-MIA,Rain in MIA on 2026-12-06,NO,No rain,0.98,10,9.82,24.0,open,,,
 Rain storm filter,Rain,2026-12-06T05:02,,KXRAIN-26DEC06-BOS,Rain in BOS on 2026-12-06,NO,No rain,0.86,11,9.56,24.0,open,,,
+Favorite rule,Rain,2026-12-06T05:17,,KXRAIN-26DEC06-PHIL,"Will it rain in Philadelphia on Dec 6, 2026?",YES,Rain,0.98,10,9.82,23.7,open,,,
+Favorite rule,Rain,2026-12-06T05:17,,KXRAIN-26DEC06-EWR,"Will it rain in Newark on Dec 6, 2026?",YES,Rain,0.92,10,9.26,23.7,open,,,

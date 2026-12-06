@@ -127,3 +127,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-06T06:32:27+00:00,KXRAIN,KXRAIN-26DEC06,KXRAIN-26DEC06-DAL,"Will it rain in Dallas on Dec 6, 2026?",YES,0.82,12,0.13,9.97,58.0,0.04,23.5,open,,,,61,40.7,65
 2026-12-06T06:47:01+00:00,KXRAIN,KXRAIN-26DEC06,KXRAIN-26DEC06-MIN,"Will it rain in Minneapolis on Dec 6, 2026?",YES,0.7,14,0.21,10.01,27.0,0.01,23.2,open,,,,7,0.0,22
 2026-12-06T06:47:01+00:00,KXTSAD,KXTSAD-26DEC05,KXTSAD-26DEC05-T2000000,"At least 2,000,000 passengers TSA passenger screenings on December 05, 2026?",NO,0.9,11,0.07,9.97,21.0,0.04,5.2,open,,,,,,
+2026-12-06T08:02:00+00:00,KXRAIN,KXRAIN-26DEC06,KXRAIN-26DEC06-SEA,"Will it rain in Seattle on Dec 6, 2026?",NO,0.9,11,0.07,9.97,112.0,0.01,24.0,open,,,,15,0.0,16

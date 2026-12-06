@@ -1,6 +1,6 @@
 # Bet size test: what if the paper bets were bigger? (PAPER, data only)
 
-Updated 2026-12-06T13:47+00:00. Each paper bet is re-priced at $25/$50/$100 from the live order book.
+Updated 2026-12-06T14:02+00:00. Each paper bet is re-priced at $25/$50/$100 from the live order book.
 - **One-shot**: buy it all at once, walking up the book. **Split**: take at most half the best-price depth per 15-min check, only within 1c of the signal price, for up to ~2 hours.
 - Bets logged: 40 (37 open, 3 settled).
 
@@ -37,10 +37,10 @@ Only bets logged after Dec 5 with all three checkpoints (3 so far). 'late' entri
 
 | Rule | Bets | Won | P&L | Return |
 |---|---|---|---|---|
-| Current rule (ex Truth Social) | 85 | 81 | $+74.02 | +9.0% |
-| Price 80-95c only | 34 | 34 | $+37.76 | +11.6% |
+| Current rule (ex Truth Social) | 87 | 83 | $+76.01 | +9.0% |
+| Price 80-95c only | 36 | 36 | $+39.75 | +11.5% |
 | Rain: 'no rain' only | 60 | 59 | $+78.04 | +13.4% |
-| One bet per event on clustered markets | 71 | 67 | $+66.28 | +9.6% |
+| One bet per event on clustered markets | 73 | 69 | $+68.27 | +9.6% |
 | All three filters | 19 | 19 | $+21.56 | +11.8% |
 
 Slip = average price paid above the signal price, in cents (the edge is only ~3-4c, so 1-2c of slip is a lot).

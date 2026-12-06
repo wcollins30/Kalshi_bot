@@ -164,14 +164,14 @@ Polymarket favorite,Polymarket: sports v3,2026-12-05T19:32,2026-12-06T01:32,7218
 Polymarket favorite,Polymarket: sports v3,2026-12-05T19:32,2026-12-06T02:02,7218071,UNLV Runnin' Rebels vs. San Diego State Aztecs,1,San Diego State Aztecs,0.79,12,9.61,2.0,settled,San Diego State Aztecs,1,2.39
 Polymarket favorite,Polymarket: sports v3,2026-12-05T19:32,2026-12-06T02:17,7218081,Houston Christian Huskies vs. McNeese State Cowboys,1,McNeese State Cowboys,0.81,12,9.83,2.5,settled,McNeese State Cowboys,1,2.17
 Polymarket favorite,Polymarket: sports v3,2026-12-05T19:32,2026-12-06T04:32,7218085,Northwestern State Demons vs. Lamar Cardinals,1,Lamar Cardinals,0.9,11,9.96,4.5,settled,Northwestern State Demons,0,-9.96
-Gas trader,Gas state change,2026-12-05T19:46,,KXAAAGASCDOR-26DEC06-MC,:: Up or down less than 0.5¢/gal,NO,NO,0.95,10,9.54,,open,,,
+Gas trader,Gas state change,2026-12-05T19:46,2026-12-06T20:16,KXAAAGASCDOR-26DEC06-MC,:: Up or down less than 0.5¢/gal,NO,NO,0.95,10,9.54,,settled,no,1,0.46
 Favorite rule,Trump approval,2026-12-05T19:47,2026-12-06T18:02,KXTRUMPAPPROVE-26DEC06-U38.0,"Will Trump's RCP approval average be below 38.0 on Dec 6, 2026?",NO,NO,0.98,10,9.82,22.2,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-05T19:47,2026-12-06T18:02,KXTRUMPAPPROVE-26DEC06-E38.6,"Will Trump's RCP approval average be exactly 38.6 on Dec 6, 2026?",NO,NO,0.98,10,9.82,22.2,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-05T19:47,2026-12-06T18:02,KXTRUMPAPPROVE-26DEC06-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 6, 2026?",NO,NO,0.98,10,9.82,22.2,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-05T19:47,2026-12-06T18:02,KXTRUMPAPPROVE-26DEC06-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 6, 2026?",NO,NO,0.98,10,9.82,22.2,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-05T19:47,2026-12-06T18:02,KXTRUMPAPPROVE-26DEC06-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 6, 2026?",NO,NO,0.98,10,9.82,22.2,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-05T19:47,2026-12-06T18:02,KXTRUMPAPPROVE-26DEC06-A38.6,"Will Trump's RCP approval average be above 38.6 on Dec 6, 2026?",NO,NO,0.98,10,9.82,22.2,settled,no,1,0.18
-Gas trader,Gas state change,2026-12-05T20:01,,KXAAAGASCDNV-26DEC06-SI,:: Up at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.97,10,9.73,,open,,,
+Gas trader,Gas state change,2026-12-05T20:01,2026-12-06T20:16,KXAAAGASCDNV-26DEC06-SI,:: Up at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.97,10,9.73,,settled,no,1,0.27
 Polymarket favorite,Polymarket: sports v3,2026-12-05T20:02,,6908275,Sharks vs. Penguins: O/U 4.5,0,Over,0.84,11,9.33,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T20:02,2026-12-06T03:02,7218095,Texas State Bobcats vs. Houston Cougars,1,Houston Cougars,0.968,10,9.7,2.5,settled,Houston Cougars,1,0.3
 Polymarket favorite,Polymarket: sports v3,2026-12-05T20:17,2026-12-06T04:17,7217986,Bethune-Cookman Wildcats vs. Marshall Thundering Herd,1,Marshall Thundering Herd,0.72,13,9.54,3.7,settled,Marshall Thundering Herd,1,3.46
@@ -182,9 +182,9 @@ Polymarket favorite,Polymarket: sports v3,2026-12-05T21:02,2026-12-06T05:09,7218
 Polymarket favorite,Polymarket: sports v3,2026-12-05T21:02,2026-12-06T02:17,7218464,Green Bay Phoenix vs. Youngstown State Penguins (W),0,Green Bay Phoenix,0.83,12,10.06,1.5,settled,Green Bay Phoenix,1,1.94
 Polymarket favorite,Polymarket: sports v3,2026-12-05T21:02,2026-12-06T02:47,7218466,USC Trojans vs. Washington Huskies (W),0,USC Trojans,0.73,13,9.67,2.0,settled,USC Trojans,1,3.33
 Polymarket favorite,Polymarket: sports v3,2026-12-05T21:02,2026-12-06T03:17,7218472,Nebraska Cornhuskers vs. Iowa Hawkeyes (W),1,Iowa Hawkeyes,0.7,14,10.01,2.0,settled,Iowa Hawkeyes,1,3.99
-Gas trader,Gas state change,2026-12-05T21:16,,KXAAAGASCDOH-26DEC06-SD,:: Down at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.95,10,9.54,,open,,,
+Gas trader,Gas state change,2026-12-05T21:16,2026-12-06T20:16,KXAAAGASCDOH-26DEC06-SD,:: Down at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.95,10,9.54,,settled,no,1,0.46
 Polymarket favorite,Polymarket: sports v3,2026-12-05T21:17,,7247080,Louisiana-Lafayette Ragin' Cajuns vs. Tulane Green Wave,1,Tulane Green Wave,0.75,13,9.91,21.7,open,,,
-Gas trader,Gas state change,2026-12-05T21:31,,KXAAAGASCDMD-26DEC06-SI,:: Up at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-05T21:31,2026-12-06T20:16,KXAAAGASCDMD-26DEC06-SI,:: Up at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-05T21:32,,7247083,Pacific Tigers vs. Stanford Cardinal,1,Stanford Cardinal,0.84,11,9.33,23.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T21:32,,7247084,American Eagles vs. UCF Knights,1,UCF Knights,0.93,10,9.34,20.5,open,,,
 Gas trader,Gas daily (national),2026-12-05T22:01,2026-12-06T14:46,KXAAAGASD-26DEC06-3.4800,Above 3.4800,NO,NO,0.97,10,9.73,,settled,no,1,0.27
@@ -251,3 +251,7 @@ Favorite rule,Trump approval,2026-12-06T18:02,,KXTRUMPAPPROVE-26DEC07-A38.6,"Wil
 Gas trader,Gas state change,2026-12-06T19:01,,KXAAAGASCDOR-26DEC07-LI,:: Up 1.5¢/gal or more,NO,NO,0.91,10,9.16,,open,,,
 Gas trader,Gas state change,2026-12-06T19:16,,KXAAAGASCDMA-26DEC07-SI,:: Up at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.98,10,9.82,,open,,,
 Favorite rule,Trump approval,2026-12-06T19:32,,KXTRUMPAPPROVE-26DEC07-E38.6,"Will Trump's RCP approval average be exactly 38.6 on Dec 7, 2026?",NO,NO,0.97,10,9.73,22.4,open,,,
+Gas trader,Gas state change,2026-12-06T20:01,,KXAAAGASCDMD-26DEC07-SI,:: Up at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.97,10,9.73,,open,,,
+Gas trader,Gas state change,2026-12-06T20:01,,KXAAAGASCDMD-26DEC07-LD,:: Down 1.5¢/gal or more,NO,NO,0.95,10,9.54,,open,,,
+Gas trader,Gas state change,2026-12-06T20:01,,KXAAAGASCDMO-26DEC07-SI,:: Up at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.97,10,9.73,,open,,,
+Gas trader,Gas state change,2026-12-06T20:01,,KXAAAGASCDVA-26DEC07-SI,:: Up at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.97,10,9.73,,open,,,

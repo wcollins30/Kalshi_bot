@@ -10,8 +10,8 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-05T19:16:03+00:00,6871245,Maple Leafs vs. Hurricanes,Maple Leafs vs. Hurricanes,sports v3,sports_fees_v3,1,Hurricanes,0.7,14,0.21,10.01,64724.6,0.01,4.7,26706,settled,Hurricanes,3.99,2026-12-06T03:17:11+00:00
 2026-12-05T19:16:03+00:00,6871246,Maple Leafs vs. Hurricanes,Maple Leafs vs. Hurricanes: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.83,12,0.102,10.06,1034.62,0.02,4.7,31,settled,Over,1.94,2026-12-06T02:47:11+00:00
 2026-12-05T19:16:03+00:00,6871249,Maple Leafs vs. Hurricanes,Maple Leafs vs. Hurricanes: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.7,14,0.21,10.01,320.0,0.01,4.7,86,settled,Under,3.99,2026-12-06T03:17:11+00:00
-2026-12-05T19:16:03+00:00,6871251,Flyers vs. Wild,Flyers vs. Wild: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.77,12,0.138,9.38,12.42,0.01,5.7,36,open,,,
-2026-12-05T19:16:03+00:00,6871254,Flyers vs. Wild,Flyers vs. Wild: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.77,12,0.138,9.38,1645.07,0.03,5.7,0,open,,,
+2026-12-05T19:16:03+00:00,6871251,Flyers vs. Wild,Flyers vs. Wild: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.77,12,0.138,9.38,12.42,0.01,5.7,36,settled,Under,-9.38,2026-12-06T04:02:11+00:00
+2026-12-05T19:16:03+00:00,6871254,Flyers vs. Wild,Flyers vs. Wild: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.77,12,0.138,9.38,1645.07,0.03,5.7,0,settled,Under,2.62,2026-12-06T04:02:11+00:00
 2026-12-05T19:16:03+00:00,6871255,Stars vs. Canucks,Stars vs. Canucks,sports v3,sports_fees_v3,0,Stars,0.77,12,0.138,9.38,18710.0,0.01,7.7,10912,open,,,
 2026-12-05T19:16:03+00:00,6871256,Stars vs. Canucks,Stars vs. Canucks: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.8,12,0.12,9.72,25.0,0.02,7.7,0,open,,,
 2026-12-05T19:16:03+00:00,6871259,Stars vs. Canucks,Stars vs. Canucks: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.75,13,0.1625,9.91,1464.83,0.02,7.7,0,open,,,

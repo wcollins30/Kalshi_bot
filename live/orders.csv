@@ -16,3 +16,8 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-06T05:17:04+00:00,demo,KXRAIN-26DEC06-PHIL,yes,0.98,10,pb-aee9bcc50a5f44f647c4282d,filled,,10.0,0.98,9.81,0.0,01a249c8-c480-7aa7-aebe-49e285e2754c
 2026-12-06T05:17:05+00:00,demo,KXRAIN-26DEC06-EWR,yes,0.92,10,pb-e8ba1505454f35631826c9c4,filled,,10.0,0.918,9.23,-0.2,01a249c8-c868-7aa5-89ed-2b3f74f73070
 2026-12-06T05:32:04+00:00,demo,KXRAIN-26DEC06-NYC,yes,0.79,12,pb-0c490de3fd31c6ab537dd71e,filled,,12.0,0.79,9.62,0.0,01a249d6-8020-7898-bfc7-2a211f930815
+2026-12-06T06:02:05+00:00,demo,KXRAIN-26DEC06-OKC,no,0.8,12,pb-7e095e8616a545c0b46662bf,filled,,12.0,0.8,9.73,0.0,01a249f1-fb48-7599-91d7-6e119dc4cd89
+2026-12-06T06:02:06+00:00,demo,KXRAIN-26DEC06-HOU,yes,0.95,10,pb-10b223f42aec92c65b589d39,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-06T06:02:07+00:00,demo,KXRAIN-26DEC06-CLL,yes,0.88,11,pb-c920bad6de7a7161596f163f,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-06T06:02:08+00:00,demo,KXRAIN-26DEC06-AUS,yes,0.84,11,pb-f88db1a981bf5ed9bb6813c2,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-06T06:02:09+00:00,demo,KXRAIN-26DEC06-ATL,yes,0.97,10,pb-bb3bab7ebd50ff0fb87b6135,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,

@@ -1,86 +1,86 @@
-# Big movers in the last 24h (2026-12-06T16:18+00:00)
+# Big movers in the last 24h (2026-12-06T17:18+00:00)
 
-515 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
+443 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
 
 | Venue | Category | Event | Market | Day ago | Now | Move | Bid/Ask | 24h vol | Closes |
 |---|---|---|---|---|---|---|---|---|---|
-| Polymarket | politics | FC Nordsjælland vs. Lyngby BK: O/U 0.5 | O/U 0.5 | 97c | 0c | -97 | -/0c | $17,455 | 2026-12-06 |
-| Polymarket | politics | Will the highest temperature in Guangzhou be 29°C on December 6? | 29°C | 4c | 100c | +96 | 100c/100c | $4,457 | 2026-12-06 |
-| Polymarket | politics | Spread: 1. FC Magdeburg (-2.5) | 1. FC Magdeburg (-2.5) | 4c | 100c | +96 | 100c/100c | $5,653 | 2026-12-06 |
-| Polymarket | politics | NK Maribor vs. NK Radomlje: O/U 0.5 | O/U 0.5 | 95c | 0c | -95 | -/0c | $4,978 | 2026-12-06 |
-| Polymarket | politics | Beşiktaş JK vs. Samsunspor: O/U 6.5 | O/U 6.5 | 6c | 100c | +94 | 100c/100c | $4,313 | 2026-12-06 |
-| Polymarket | politics | Will the highest temperature in Warsaw be 0°C on December 6? | 0°C | 5c | 99c | +94 | 98c/100c | $3,446 | 2026-12-06 |
-| Polymarket | politics | Gençlerbirliği SK vs. Eyüpspor: O/U 0.5 | O/U 0.5 | 94c | 0c | -93 | -/0c | $9,787 | 2026-12-06 |
-| Polymarket | politics | NK Varaždin vs. HNK Gorica: O/U 0.5 | O/U 0.5 | 92c | 0c | -92 | -/0c | $3,528 | 2026-12-06 |
-| Polymarket | politics | Will "Dr. Seuss' The Grinch" be the #2 global Netflix movie this week? | Dr. Seuss' The Grinch | 1c | 93c | +92 | 91c/94c | $4,448 | 2026-12-09 |
-| Polymarket | politics | Spread: 1. FC Magdeburg (-1.5) | 1. FC Magdeburg (-1.5) | 10c | 100c | +89 | 100c/100c | $3,582 | 2026-12-06 |
-| Polymarket | politics | Will the highest temperature in Chengdu be 18°C on December 7? | 18°C | 8c | 97c | +89 | 96c/98c | $5,001 | 2026-12-07 |
-| Polymarket | politics | Will the price of Ethereum be above $1,400 on December 6? | 1,400 | 11c | 100c | +89 | 100c/100c | $35,112 | 2026-12-06 |
-| Polymarket | politics | NK Maribor vs. NK Radomlje: O/U 1.5 | O/U 1.5 | 88c | 0c | -88 | -/0c | $5,262 | 2026-12-06 |
-| Polymarket | politics | FC Nordsjælland vs. Lyngby BK: O/U 1.5 | O/U 1.5 | 86c | 0c | -86 | -/0c | $14,342 | 2026-12-06 |
-| Polymarket | politics | Beşiktaş JK vs. Samsunspor: O/U 5.5 | O/U 5.5 | 15c | 100c | +85 | 100c/100c | $11,011 | 2026-12-06 |
+| Polymarket | politics | Exact Score: Athletic Club 1 - 1 Real Madrid CF? | Athletic Club 1 - 1 Real Madrid CF | 8c | 100c | +91 | 100c/100c | $9,978 | 2026-12-06 |
+| Polymarket | politics | NK Varaždin vs. HNK Gorica: O/U 0.5 | O/U 0.5 | 92c | 0c | -91 | -/0c | $3,548 | 2026-12-06 |
+| Polymarket | politics | Will "Dr. Seuss' The Grinch" be the #2 global Netflix movie this week? | Dr. Seuss' The Grinch | 1c | 91c | +90 | 91c/91c | $4,728 | 2026-12-09 |
+| Kalshi | Politics | When will Trump golf this weekend? (12/4-12/6) | Dec 6 | 95c | 6c | -89 | 9c/18c | $2,704 | 2026-12-08 |
+| Polymarket | politics | Will the highest temperature in Chengdu be 18°C on December 7? | 18°C | 7c | 96c | +89 | 93c/99c | $5,165 | 2026-12-07 |
 | Polymarket | politics | AFC Fylde vs. Luton Town FC: O/U 5.5 | O/U 5.5 | 16c | 100c | +84 | 100c/100c | $18,664 | 2026-12-06 |
-| Polymarket | politics | Will FC Nordsjælland vs. Lyngby BK end in a draw? | Draw (FC Nordsjælland vs. Lyngby BK) | 18c | 100c | +82 | 100c/100c | $11,727 | 2026-12-06 |
-| Polymarket | politics | Will the highest temperature in Shanghai be 29°C on December 6? | 29°C | 18c | 100c | +82 | 100c/100c | $6,832 | 2026-12-06 |
 | Polymarket | politics | SV Ried vs. WSG Tirol: O/U 4.5 | O/U 4.5 | 18c | 100c | +82 | 100c/100c | $6,176 | 2026-12-06 |
-| Kalshi | Science and Technology | Google market share this week | Above 18.3% | 82c | 1c | -81 | 0c/1c | $3,407 | 2026-12-07 |
-| Polymarket | politics | Will Go Ahead Eagles win on 2026-12-06? | Go Ahead Eagles | 20c | 100c | +80 | 100c/100c | $24,804 | 2026-12-06 |
-| Polymarket | politics | FC Viktoria Plzeň vs. FK Teplice: O/U 4.5 | O/U 4.5 | 20c | 100c | +80 | 100c/100c | $4,361 | 2026-12-06 |
-| Polymarket | politics | Will Gençlerbirliği SK vs. Eyüpspor end in a draw? | Draw (Gençlerbirliği SK vs. Eyüpspor) | 20c | 100c | +79 | 100c/100c | $6,841 | 2026-12-06 |
-| Polymarket | politics | FC Nordsjælland vs. Lyngby BK: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 79c | 0c | -79 | -/0c | $5,177 | 2026-12-06 |
-| Polymarket | politics | SV Darmstadt 98 vs. Eintracht Braunschweig: O/U 1.5 | O/U 1.5 | 78c | 0c | -78 | -/0c | $8,073 | 2026-12-06 |
-| Polymarket | politics | Athletic Club vs. Real Madrid CF: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 78c | 0c | -78 | -/0c | $33,780 | 2026-12-06 |
+| Polymarket | politics | Will MrBeast Gaming's next video get 24 million or more views on day 1? | 24M+ | 18c | 100c | +82 | 100c/100c | $3,869 | 2026-11-23 |
+| Polymarket | politics | Will Go Ahead Eagles win on 2026-12-06? | Go Ahead Eagles | 18c | 100c | +82 | 100c/100c | $24,804 | 2026-12-06 |
+| Polymarket | politics | Will Athletic Club vs. Real Madrid CF end in a draw? | Draw (Athletic Club vs. Real Madrid CF) | 20c | 100c | +80 | 100c/100c | $155,303 | 2026-12-06 |
+| Polymarket | politics | Athletic Club vs. Real Madrid CF: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 78c | 0c | -78 | -/0c | $34,274 | 2026-12-06 |
+| Polymarket | politics | SV 07 Elversberg vs. VfB Stuttgart: 1st Half O/U 2.5 | 1st Half O/U 2.5 | 22c | 100c | +77 | 100c/100c | $7,029 | 2026-12-06 |
 | Polymarket | politics | Will PFC Lokomotiv Plovdiv vs. PFC Levski Sofia end in a draw? | Draw (PFC Lokomotiv Plovdiv vs. PFC Levski Sofia) | 23c | 100c | +77 | 100c/100c | $4,497 | 2026-12-06 |
-| Polymarket | politics | Will 1. FC Magdeburg win on 2026-12-06? | 1. FC Magdeburg | 24c | 100c | +76 | 100c/100c | $44,016 | 2026-12-06 |
-| Polymarket | politics | FC UTA Arad vs. FC Voluntari: O/U 1.5 | O/U 1.5 | 76c | 0c | -76 | -/0c | $5,057 | 2026-12-06 |
+| Polymarket | politics | Will Brøndby IF vs. Odense BK end in a draw? | Draw (Brøndby IF vs. Odense BK) | 24c | 100c | +76 | 100c/100c | $6,991 | 2026-12-06 |
+| Polymarket | politics | Will Crewe Alexandra FC vs. Plymouth Argyle FC end in a draw? | Draw (Crewe Alexandra FC vs. Plymouth Argyle FC) | 24c | 100c | +76 | 100c/100c | $3,159 | 2026-12-06 |
 | Polymarket | politics | NK Varaždin vs. HNK Gorica: O/U 1.5 | O/U 1.5 | 76c | 0c | -75 | -/0c | $3,496 | 2026-12-06 |
-| Polymarket | politics | Will the highest temperature in Chengdu be 21°C on December 6? | 21°C | 24c | 100c | +75 | 100c/100c | $3,431 | 2026-12-06 |
-| Kalshi | Politics | When will Trump golf this weekend? (12/4-12/6) | Dec 5 | 19c | 94c | +75 | 63c/92c | $13,208 | 2026-12-07 |
-| Polymarket | politics | Brøndby IF vs. Odense BK: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 74c | 0c | -74 | -/0c | $7,585 | 2026-12-06 |
-| Polymarket | politics | Gençlerbirliği SK vs. Eyüpspor: O/U 1.5 | O/U 1.5 | 74c | 0c | -74 | -/0c | $5,325 | 2026-12-06 |
-| Polymarket | politics | Will NK Varaždin vs. HNK Gorica end in a draw? | Draw (NK Varaždin vs. HNK Gorica) | 26c | 100c | +74 | 100c/100c | $5,211 | 2026-12-06 |
-| Polymarket | politics | Basquet Girona vs. Barcelona |  | 26c | 100c | +74 | 99c/100c | $17,461 | 2026-12-13 |
-| Polymarket | politics | Will the highest temperature in Madrid be 12°C on December 6? | 12°C | 26c | 100c | +74 | 100c/100c | $3,513 | 2026-12-06 |
-| Polymarket | politics | Exact Score: FC Schalke 04 0 - 1 BV Borussia 09 Dortmund? | FC Schalke 04 0 - 1 BV Borussia 09 Dortmund | 8c | 81c | +72 | 79c/83c | $9,054 | 2026-12-06 |
-| Polymarket | politics | Will FK Dinamo Moskva win on 2026-12-06? | FK Dinamo Moskva | 28c | 100c | +72 | 100c/100c | $5,288 | 2026-12-06 |
-| Polymarket | politics | Beşiktaş JK vs. Samsunspor: O/U 4.5 | O/U 4.5 | 28c | 100c | +72 | 100c/100c | $4,591 | 2026-12-06 |
-| Polymarket | politics | Will US Avellino 1912 vs. FC Südtirol end in a draw? | Draw (US Avellino 1912 vs. FC Südtirol) | 28c | 100c | +72 | 100c/100c | $3,424 | 2026-12-06 |
+| Polymarket | politics | Brøndby IF vs. Odense BK: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 75c | 0c | -75 | -/0c | $7,585 | 2026-12-06 |
+| Polymarket | politics | Will the highest temperature in Chengdu be 21°C on December 6? | 21°C | 25c | 100c | +75 | 100c/100c | $3,431 | 2026-12-06 |
+| Polymarket | politics | Basquet Girona vs. Barcelona |  | 25c | 100c | +74 | 99c/100c | $17,461 | 2026-12-13 |
+| Polymarket | politics | Will FK Dinamo Moskva win on 2026-12-06? | FK Dinamo Moskva | 28c | 100c | +72 | 100c/100c | $7,050 | 2026-12-06 |
+| Polymarket | politics | Will NK Varaždin vs. HNK Gorica end in a draw? | Draw (NK Varaždin vs. HNK Gorica) | 28c | 100c | +72 | 100c/100c | $5,212 | 2026-12-06 |
+| Polymarket | politics | Will US Avellino 1912 vs. FC Südtirol end in a draw? | Draw (US Avellino 1912 vs. FC Südtirol) | 28c | 100c | +72 | 100c/100c | $3,422 | 2026-12-06 |
 | Polymarket | politics | Will FK Kokand 1912 win on 2026-12-06? | FK Kokand 1912 | 28c | 100c | +72 | 100c/100c | $3,254 | 2026-12-06 |
-| Polymarket | politics | Will the highest temperature in Dallas be between 74-75°F on December 6? | 74-75°F | 27c | 99c | +72 | 99c/100c | $4,339 | 2026-12-06 |
-| Kalshi | Politics | When will Trump golf this weekend? (12/4-12/6) | Dec 6 | 95c | 23c | -72 | 20c/36c | $1,665 | 2026-12-08 |
-| Polymarket | politics | Will ADO Den Haag vs. SBV Excelsior end in a draw? | Draw (ADO Den Haag vs. SBV Excelsior) | 26c | 98c | +72 | 98c/99c | $221,825 | 2026-12-06 |
-| Polymarket | politics | Go Ahead Eagles vs. FC Twente: O/U 4.5 | O/U 4.5 | 28c | 100c | +72 | 100c/100c | $6,915 | 2026-12-06 |
-| Polymarket | politics | Counter-Strike: 5dads vs Zylic Gaming (BO3) - ESL Challenger League Oceania Cup #4 Playoffs | Match Winner | 71c | 0c | -71 | -/0c | $89,596 | 2026-12-06 |
-| Polymarket | politics | Will AE Kifisia FC win on 2026-12-06? | AE Kifisia FC | 29c | 100c | +71 | 100c/100c | $16,647 | 2026-12-06 |
-| Polymarket | politics | FC UTA Arad vs. FC Voluntari: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 71c | 0c | -71 | -/0c | $8,458 | 2026-12-06 |
-| Polymarket | politics | FC Vizela vs. SC Farense: O/U 1.5 | O/U 1.5 | 71c | 0c | -71 | -/0c | $4,501 | 2026-12-06 |
-| Polymarket | politics | Will Muglaspor vs. Antalyaspor end in a draw? | Draw (Muglaspor vs. Antalyaspor) | 30c | 100c | +70 | 100c/100c | $7,391 | 2026-12-06 |
-| Polymarket | politics | Exact Score: ADO Den Haag 0 - 0 SBV Excelsior? | ADO Den Haag 0 - 0 SBV Excelsior | 28c | 98c | +70 | 96c/100c | $87,065 | 2026-12-06 |
-| Polymarket | politics | Will Ehime FC vs. FC Ryukyu end in a draw? | Draw (Ehime FC vs. FC Ryukyu) | 26c | 96c | +70 | 93c/99c | $42,133 | 2026-12-06 |
-| Polymarket | politics | Will FC Nordsjælland win on 2026-12-06? | FC Nordsjælland | 70c | 0c | -70 | -/0c | $44,055 | 2026-12-06 |
-| Polymarket | politics | FC Nordsjælland vs. Lyngby BK: O/U 2.5 | O/U 2.5 | 69c | 0c | -69 | -/0c | $15,901 | 2026-12-06 |
-| Polymarket | politics | Will Max Verstappen win the 2026 F1 Abu Dhabi Grand Prix? | Max Verstappen | 31c | 100c | +68 | 99c/100c | $126,852 | 2026-12-13 |
-| Polymarket | politics | Will the highest temperature in Houston be between 76-77°F on December 6? | 76-77°F | 26c | 94c | +68 | 93c/95c | $4,853 | 2026-12-06 |
+| Polymarket | politics | Will ADO Den Haag vs. SBV Excelsior end in a draw? | Draw (ADO Den Haag vs. SBV Excelsior) | 26c | 99c | +72 | 98c/99c | $230,119 | 2026-12-06 |
+| Polymarket | politics | CD Castellón vs. UD Almería: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 72c | 0c | -72 | -/0c | $4,820 | 2026-12-06 |
+| Polymarket | politics | Will the highest temperature in Dallas be between 74-75°F on December 6? | 74-75°F | 28c | 99c | +72 | 99c/100c | $4,346 | 2026-12-06 |
+| Polymarket | politics | FC Vizela vs. SC Farense: O/U 1.5 | O/U 1.5 | 72c | 0c | -72 | -/0c | $4,517 | 2026-12-06 |
+| Polymarket | politics | Counter-Strike: 5dads vs Zylic Gaming (BO3) - ESL Challenger League Oceania Cup #4 Playoffs | Match Winner | 71c | 0c | -71 | -/0c | $89,841 | 2026-12-06 |
+| Polymarket | politics | Will AE Kifisia FC win on 2026-12-06? | AE Kifisia FC | 29c | 100c | +71 | 100c/100c | $16,653 | 2026-12-06 |
+| Polymarket | politics | Spread: CD Universidad Católica (-2.5) | CD Universidad Católica (-2.5) | 30c | 100c | +70 | 100c/100c | $4,282 | 2026-12-06 |
+| Polymarket | politics | Exact Score: ADO Den Haag 0 - 0 SBV Excelsior? | ADO Den Haag 0 - 0 SBV Excelsior | 28c | 98c | +70 | 96c/100c | $101,807 | 2026-12-06 |
+| Polymarket | politics | Will the highest temperature in Houston be between 76-77°F on December 6? | 76-77°F | 26c | 96c | +70 | 92c/99c | $5,299 | 2026-12-06 |
+| Polymarket | politics | Will Ehime FC vs. FC Ryukyu end in a draw? | Draw (Ehime FC vs. FC Ryukyu) | 28c | 97c | +69 | 93c/100c | $42,133 | 2026-12-06 |
 | Polymarket | politics | Will PFC Levski Sofia win on 2026-12-06? | PFC Levski Sofia | 68c | 0c | -68 | -/0c | $12,851 | 2026-12-06 |
-| Kalshi | Science and Technology | Moonshot AI share of spend on Dec 6, 2026 (Vercel) | Above 8.3% | 21c | 89c | +68 | 73c/98c | $813 | 2026-12-07 |
-| Polymarket | politics | Will the highest temperature in Hong Kong be 27°C on December 6? | 27°C | 32c | 100c | +68 | 100c/100c | $4,440 | 2026-12-06 |
-| Polymarket | politics | Will Gençlerbirliği SK win on 2026-12-06? | Gençlerbirliği SK | 68c | 0c | -67 | -/0c | $18,223 | 2026-12-06 |
-| Polymarket | politics | Will FC Imabari vs. Ōita Trinita end in a draw? | Draw (FC Imabari vs. Ōita Trinita) | 28c | 95c | +66 | 91c/99c | $69,109 | 2026-12-06 |
-| Polymarket | politics | Will Renofa Yamaguchi vs. Roasso Kumamoto end in a draw? | Draw (Renofa Yamaguchi vs. Roasso Kumamoto) | 29c | 96c | +66 | 91c/100c | $5,516 | 2026-12-06 |
-| Polymarket | politics | SV Ried vs. WSG Tirol: O/U 3.5 | O/U 3.5 | 34c | 100c | +66 | 100c/100c | $3,891 | 2026-12-06 |
-| Polymarket | politics | FC Schalke 04 vs. BV Borussia 09 Dortmund: O/U 1.5 | O/U 1.5 | 82c | 18c | -65 | 17c/18c | $19,916 | 2026-12-06 |
-| Polymarket | politics | Spread: Beşiktaş JK (-2.5) | Beşiktaş JK (-2.5) | 36c | 100c | +64 | 100c/100c | $3,802 | 2026-12-06 |
+| Polymarket | politics | Spread: CD Universidad Católica (-1.5) | CD Universidad Católica (-1.5) | 32c | 100c | +68 | 100c/100c | $3,887 | 2026-12-06 |
+| Polymarket | politics | Will Max Verstappen win the 2026 F1 Abu Dhabi Grand Prix? | Max Verstappen | 32c | 100c | +68 | 99c/100c | $126,821 | 2026-12-13 |
+| Kalshi | Science and Technology | Moonshot AI share of spend on Dec 6, 2026 (Vercel) | Above 8.3% | 21c | 88c | +67 | 41c/98c | $814 | 2026-12-07 |
+| Polymarket | politics | Athletic Club vs. Real Madrid CF: Real Madrid CF O/U 1.5 | Real Madrid CF O/U 1.5 | 67c | 0c | -67 | -/0c | $11,533 | 2026-12-06 |
+| Polymarket | politics | Will the highest temperature in Hong Kong be 27°C on December 6? | 27°C | 33c | 100c | +67 | 100c/100c | $4,431 | 2026-12-06 |
+| Polymarket | politics | Spread: SV 07 Elversberg (-1.5) | SV 07 Elversberg (-1.5) | 12c | 78c | +66 | 78c/79c | $4,383 | 2026-12-06 |
+| Polymarket | politics | Athletic Club vs. Real Madrid CF: O/U 2.5 | O/U 2.5 | 66c | 0c | -66 | -/0c | $147,497 | 2026-12-06 |
+| Polymarket | politics | Will the highest temperature in Madrid be 12°C on December 6? | 12°C | 34c | 100c | +66 | 100c/100c | $3,524 | 2026-12-06 |
+| Polymarket | politics | Will FC Imabari vs. Ōita Trinita end in a draw? | Draw (FC Imabari vs. Ōita Trinita) | 28c | 95c | +66 | 90c/99c | $69,119 | 2026-12-06 |
+| Polymarket | politics | Will SV 07 Elversberg win on 2026-12-06? | SV 07 Elversberg | 26c | 92c | +66 | 92c/93c | $19,169 | 2026-12-06 |
+| Polymarket | politics | Will Renofa Yamaguchi vs. Roasso Kumamoto end in a draw? | Draw (Renofa Yamaguchi vs. Roasso Kumamoto) | 30c | 96c | +66 | 91c/100c | $5,516 | 2026-12-06 |
+| Polymarket | politics | SV Ried vs. WSG Tirol: O/U 3.5 | O/U 3.5 | 34c | 100c | +65 | 100c/100c | $3,891 | 2026-12-06 |
+| Polymarket | politics | Rio Ave FC vs. Casa Pia AC: 1st Half O/U 2.5 | 1st Half O/U 2.5 | 34c | 100c | +65 | 100c/100c | $3,595 | 2026-12-06 |
+| Polymarket | politics | Will Real Madrid CF win on 2026-12-06? | Real Madrid CF | 64c | 0c | -63 | -/0c | $3,704,396 | 2026-12-06 |
 | Polymarket | politics | Heracles Almelo vs. FC Emmen: O/U 4.5 | O/U 4.5 | 36c | 100c | +63 | 100c/100c | $20,734 | 2026-12-06 |
-| Polymarket | politics | Will PAE PS Kalamata win on 2026-12-06? | PAE PS Kalamata | 37c | 100c | +63 | 100c/100c | $14,223 | 2026-12-06 |
-| Polymarket | politics | FC Viktoria Plzeň vs. FK Teplice: O/U 3.5 | O/U 3.5 | 38c | 100c | +62 | 100c/100c | $7,400 | 2026-12-06 |
+| Polymarket | politics | Brøndby IF vs. Odense BK: O/U 3.5 | O/U 3.5 | 37c | 100c | +63 | 100c/100c | $16,728 | 2026-12-06 |
+| Polymarket | politics | Will the highest temperature in Milan be 10°C on December 6? | 10°C | 37c | 100c | +63 | 100c/100c | $3,529 | 2026-12-06 |
 | Polymarket | politics | Spread: Heracles Almelo (-2.5) | Heracles Almelo (-2.5) | 38c | 100c | +62 | 100c/100c | $3,942 | 2026-12-06 |
-| Polymarket | politics | Will the highest temperature in Amsterdam be 8°C on December 6? | 8°C | 37c | 99c | +62 | 99c/100c | $3,352 | 2026-12-06 |
-| Kalshi | Science and Technology | OpenAI share of requests on Dec 8, 2026 (Vercel) | Above 18.1% | 90c | 28c | -62 | 22c/40c | $864 | 2026-12-09 |
-| Polymarket | politics | Will Odense BK win on 2026-12-06? | Odense BK | 22c | 84c | +62 | 83c/84c | $46,982 | 2026-12-06 |
-| Polymarket | politics | Will SV Darmstadt 98 win on 2026-12-06? | SV Darmstadt 98 | 38c | 100c | +62 | 100c/100c | $21,941 | 2026-12-06 |
-| Polymarket | politics | AFC Ajax vs. FC Utrecht: Both Teams to Score | Both Teams to Score | 62c | 0c | -62 | -/0c | $5,424 | 2026-12-06 |
-| Polymarket | politics | England Lions Tour of South Africa Unofficial ODIs: South Africa A vs England Lions |  | 61c | 0c | -61 | -/0c | $67,593 | 2026-12-13 |
-| Polymarket | politics | Counter-Strike: 5dads vs Zylic Gaming - Map 1 Winner | Map 1 Winner | 61c | 0c | -61 | -/0c | $13,083 | 2026-12-06 |
-| Polymarket | politics | Counter-Strike: Avengers vs Morningstar - Map 1 Winner | Map 1 Winner | 39c | 100c | +61 | 100c/100c | $8,829 | 2026-12-06 |
-| Polymarket | politics | Will FC Twente win on 2026-12-06? | FC Twente | 60c | 0c | -60 | -/0c | $26,062 | 2026-12-06 |
-| Polymarket | politics | Will the highest temperature in Munich be -3°C on December 6? | -3°C | 15c | 76c | +60 | 71c/80c | $6,561 | 2026-12-06 |
+| Kalshi | Science and Technology | Moonshot AI share of spend on Dec 6, 2026 (Vercel) | Above 5.9% | 37c | 99c | +62 | 98c/100c | $981 | 2026-12-07 |
+| Kalshi | Science and Technology | OpenAI share of requests on Dec 8, 2026 (Vercel) | Above 18.1% | 90c | 28c | -62 | 24c/63c | $864 | 2026-12-09 |
+| Polymarket | politics | England Lions Tour of South Africa Unofficial ODIs: South Africa A vs England Lions |  | 60c | 0c | -60 | -/0c | $67,593 | 2026-12-13 |
+| Polymarket | politics | Will FC Twente win on 2026-12-06? | FC Twente | 60c | 0c | -60 | -/0c | $26,064 | 2026-12-06 |
+| Polymarket | politics | Will Isack Hadjar finish on the podium at the 2026 F1 Abu Dhabi Grand Prix? | Isack Hadjar | 61c | 1c | -60 | 0c/1c | $3,195 | 2026-12-13 |
+| Polymarket | politics | Asteras Tripolis vs. AE Kifisia FC: O/U 2.5 | O/U 2.5 | 40c | 100c | +60 | 100c/100c | $4,417 | 2026-12-06 |
+| Polymarket | politics | Will Wydad Athletic Club win on 2026-12-06? | Wydad Athletic Club | 38c | 97c | +59 | 97c/98c | $9,498 | 2026-12-06 |
+| Kalshi | Science and Technology | Google share of requests on Dec 8, 2026 (Vercel) | Above 8.0% | 74c | 15c | -59 | 43c/60c | $1,206 | 2026-12-09 |
+| Polymarket | politics | Will the highest temperature in Wuhan be 9°C on December 7? | 9°C | 38c | 97c | +59 | 95c/98c | $5,537 | 2026-12-07 |
+| Polymarket | politics | Counter-Strike: Avengers vs Morningstar (BO3) - ESL Challenger League Asia Cup #4 Playoffs | Match Winner | 42c | 100c | +58 | 100c/100c | $13,492 | 2026-12-06 |
+| Polymarket | politics | Counter-Strike: Avengers vs Morningstar - Map 1 Winner | Map 1 Winner | 42c | 100c | +58 | 100c/100c | $8,724 | 2026-12-06 |
+| Polymarket | politics | Counter-Strike: Avengers vs Morningstar - Map 2 Winner | Map 2 Winner | 42c | 100c | +58 | 100c/100c | $6,415 | 2026-12-06 |
+| Polymarket | politics | Athletic Club vs. Real Madrid CF: O/U 10.5 Total Corners | Total Corners: O/U 10.5 | 42c | 100c | +58 | 100c/100c | $3,660 | 2026-12-06 |
+| Polymarket | politics | Counter-Strike: Johnny Speeds vs Leo Team (BO3) - CCT Europe Group Stage | Match Winner | 57c | 0c | -57 | -/0c | $81,954 | 2026-12-06 |
+| Polymarket | politics | Will Gornik Zabrze win on 2026-12-06? | Gornik Zabrze | 42c | 100c | +57 | 100c/100c | $3,786 | 2026-12-06 |
+| Polymarket | politics | Will NK Varaždin win on 2026-12-06? | NK Varaždin | 57c | 0c | -57 | -/0c | $7,636 | 2026-12-06 |
+| Polymarket | politics | ADO Den Haag vs. SBV Excelsior: Draw at halftime? | Draw | 42c | 98c | +56 | 96c/100c | $26,970 | 2026-12-06 |
+| Polymarket | politics | Will SV Ried win on 2026-12-06? | SV Ried | 44c | 100c | +56 | 100c/100c | $4,947 | 2026-12-06 |
+| Polymarket | politics | Will the highest temperature in Amsterdam be 8°C on December 6? | 8°C | 42c | 99c | +56 | 99c/99c | $3,222 | 2026-12-06 |
+| Polymarket | politics | Will Sarpsborg 08 FF win on 2026-12-06? | Sarpsborg 08 FF | 44c | 100c | +55 | 100c/100c | $17,096 | 2026-12-06 |
+| Polymarket | politics | CD Castellón vs. UD Almería: Both Teams to Score | Both Teams to Score | 56c | 0c | -55 | -/0c | $6,008 | 2026-12-06 |
+| Polymarket | politics | Will Wolfsberger AC win on 2026-12-06? | Wolfsberger AC | 44c | 100c | +55 | 100c/100c | $5,603 | 2026-12-06 |
+| Kalshi | Science and Technology | OpenAI share of requests on Dec 8, 2026 (Vercel) | Above 19.4% | 70c | 15c | -55 | 15c/66c | $765 | 2026-12-09 |
+| Polymarket | politics | Will the highest temperature in Tokyo be 15°C on December 7? | 15°C | 37c | 92c | +55 | 90c/94c | $4,764 | 2026-12-07 |
+| Polymarket | politics | Will the highest temperature in London be 9°C on December 6? | 9°C | 42c | 98c | +55 | 96c/99c | $4,078 | 2026-12-06 |
+| Polymarket | politics | Will the highest temperature in Hong Kong be 28°C on December 6? | 28°C | 55c | 0c | -55 | -/0c | $5,917 | 2026-12-06 |
+| Polymarket | politics | Counter-Strike: Johnny Speeds vs Leo Team - Map 2 Winner | Map 2 Winner | 54c | 0c | -54 | -/0c | $107,611 | 2026-12-06 |
+| Polymarket | politics | Will AC Trento win on 2026-12-06? | AC Trento | 54c | 0c | -54 | -/0c | $3,791 | 2026-12-06 |

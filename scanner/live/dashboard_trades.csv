@@ -172,7 +172,7 @@ Favorite rule,Trump approval,2026-12-05T19:47,2026-12-06T18:02,KXTRUMPAPPROVE-26
 Favorite rule,Trump approval,2026-12-05T19:47,2026-12-06T18:02,KXTRUMPAPPROVE-26DEC06-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 6, 2026?",NO,NO,0.98,10,9.82,22.2,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-05T19:47,2026-12-06T18:02,KXTRUMPAPPROVE-26DEC06-A38.6,"Will Trump's RCP approval average be above 38.6 on Dec 6, 2026?",NO,NO,0.98,10,9.82,22.2,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-05T20:01,2026-12-06T20:16,KXAAAGASCDNV-26DEC06-SI,:: Up at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.97,10,9.73,,settled,no,1,0.27
-Polymarket favorite,Polymarket: sports v3,2026-12-05T20:02,,6908275,Sharks vs. Penguins: O/U 4.5,0,Over,0.84,11,9.33,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T20:02,2026-12-06T23:02,6908275,Sharks vs. Penguins: O/U 4.5,0,Over,0.84,11,9.33,24.0,settled,Over,1,1.67
 Polymarket favorite,Polymarket: sports v3,2026-12-05T20:02,2026-12-06T03:02,7218095,Texas State Bobcats vs. Houston Cougars,1,Houston Cougars,0.968,10,9.7,2.5,settled,Houston Cougars,1,0.3
 Polymarket favorite,Polymarket: sports v3,2026-12-05T20:17,2026-12-06T04:17,7217986,Bethune-Cookman Wildcats vs. Marshall Thundering Herd,1,Marshall Thundering Herd,0.72,13,9.54,3.7,settled,Marshall Thundering Herd,1,3.46
 Polymarket favorite,Polymarket: sports v3,2026-12-05T20:32,2026-12-06T04:47,7218116,Valparaiso Beacons vs. UNCW Seahawks,1,UNCW Seahawks,0.7,14,10.01,3.5,settled,UNCW Seahawks,1,3.99
@@ -205,7 +205,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-05T23:17,,7247091,Navy Midship
 Polymarket favorite,Polymarket: sports v3,2026-12-05T23:17,,7247133,Rider Broncs vs. Niagara Purple Eagles,1,Niagara Purple Eagles,0.7,14,10.01,19.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T23:17,,7247398,North Florida Ospreys vs. Florida Gators (W),1,Florida Gators,0.87,11,9.64,20.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T23:32,,7247093,Murray State Racers vs. Georgia Tech Yellow Jackets,0,Murray State Racers,0.82,12,9.95,21.5,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-05T23:32,,7247417,Wichita State Shockers vs. Middle Tennessee Blue Raiders (W),1,Middle Tennessee Blue Raiders,0.91,10,9.14,19.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T23:32,2026-12-06T23:02,7247417,Wichita State Shockers vs. Middle Tennessee Blue Raiders (W),1,Middle Tennessee Blue Raiders,0.91,10,9.14,19.5,settled,Middle Tennessee Blue Raiders,1,0.85
 Polymarket favorite,Polymarket: sports v3,2026-12-05T23:47,2026-12-06T22:02,7247399,Kansas City Roos vs. Kansas Jayhawks (W),1,Kansas Jayhawks,0.97,10,9.71,20.2,settled,Kansas Jayhawks,1,0.29
 Polymarket favorite,Polymarket: sports v3,2026-12-06T00:32,,3957746,Will Palmeiras win the 2026 Copa do Brasil?,YES,Yes,0.72,13,9.54,23.4,open,,,
 Gas trader,Gas weekly,2026-12-06T05:01,,KXAAAGASW-26DEC07-3.4700,Above 3.4700,YES,YES,0.93,10,9.35,,open,,,
@@ -263,3 +263,25 @@ Gas trader,Gas daily (national),2026-12-06T22:01,,KXAAAGASD-26DEC07-3.4750,Above
 Favorite rule,Trump approval,2026-12-06T22:02,,KXTRUMPAPPROVE-26DEC07-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 7, 2026?",NO,NO,0.84,11,9.35,19.9,open,,,
 Favorite rule,Trump approval,2026-12-06T22:32,,KXTRUMPAPPROVE-26DEC07-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 7, 2026?",NO,NO,0.94,10,9.44,19.4,open,,,
 Favorite rule,Trump approval,2026-12-06T22:32,,KXTRUMPAPPROVE-26DEC07-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 7, 2026?",NO,NO,0.83,12,10.08,19.4,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-06T23:02,,5339865,Will Abha Saudi Club win on 2026-10-19?,NO,No,0.7,14,10.01,14.6,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-06T23:02,,5339866,Will Abha Saudi Club vs. Al Kholood Saudi Club end in a draw?,NO,No,0.73,13,9.67,14.6,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-06T23:02,,5339925,Abha Saudi Club leading at halftime?,NO,No,0.76,13,10.04,14.6,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-06T23:02,,5339931,Exact Score: Abha Saudi Club 0 - 0 Al Kholood Saudi Club?,NO,No,0.93,10,9.34,14.6,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-06T23:02,,5339932,Exact Score: Abha Saudi Club 0 - 1 Al Kholood Saudi Club?,NO,No,0.91,10,9.14,14.6,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-06T23:02,,5339933,Exact Score: Abha Saudi Club 1 - 0 Al Kholood Saudi Club?,NO,No,0.93,10,9.34,14.6,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-06T23:02,,5339934,Exact Score: Abha Saudi Club 0 - 2 Al Kholood Saudi Club?,NO,No,0.931,10,9.34,14.6,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-06T23:02,,5339935,Exact Score: Abha Saudi Club 1 - 1 Al Kholood Saudi Club?,NO,No,0.87,11,9.64,14.6,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-06T23:02,,5339936,Exact Score: Abha Saudi Club 2 - 0 Al Kholood Saudi Club?,NO,No,0.96,10,9.62,14.6,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-06T23:02,,5339937,Exact Score: Abha Saudi Club 0 - 3 Al Kholood Saudi Club?,NO,No,0.969,10,9.71,14.6,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-06T23:02,,5339939,Exact Score: Abha Saudi Club 2 - 1 Al Kholood Saudi Club?,NO,No,0.94,10,9.43,14.6,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-06T23:02,,5339942,Exact Score: Abha Saudi Club 1 - 3 Al Kholood Saudi Club?,NO,No,0.962,10,9.64,14.6,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-06T23:02,,5339943,Exact Score: Abha Saudi Club 2 - 2 Al Kholood Saudi Club?,NO,No,0.951,10,9.53,14.6,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-06T23:02,,5339944,Exact Score: Abha Saudi Club 3 - 1 Al Kholood Saudi Club?,NO,No,0.979,10,9.8,14.6,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-06T23:02,,5339948,Exact Score: Abha Saudi Club 2 - 3 Al Kholood Saudi Club?,NO,No,0.973,10,9.74,14.6,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-06T23:02,,5346915,Spread: Al Kholood Saudi Club (-2.5),1,Abha Saudi Club,0.96,10,9.62,14.6,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-06T23:02,,5346922,Abha Saudi Club vs. Al Kholood Saudi Club: O/U 0.5,0,Over,0.95,10,9.53,14.6,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-06T23:02,,5346923,Abha Saudi Club vs. Al Kholood Saudi Club: O/U 1.5,0,Over,0.76,13,10.04,14.6,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-06T23:02,,5346925,Abha Saudi Club vs. Al Kholood Saudi Club: O/U 3.5,1,Under,0.72,13,9.54,14.6,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-06T23:02,,5346926,Abha Saudi Club vs. Al Kholood Saudi Club: O/U 4.5,1,Under,0.87,11,9.64,14.6,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-06T23:02,,5346927,Abha Saudi Club vs. Al Kholood Saudi Club: O/U 5.5,1,Under,0.957,10,9.59,14.6,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-06T23:02,,5346933,Abha Saudi Club vs. Al Kholood Saudi Club: 1st Half O/U 0.5,0,Over,0.71,14,10.14,14.6,open,,,

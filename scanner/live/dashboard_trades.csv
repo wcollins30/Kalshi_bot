@@ -107,8 +107,8 @@ Favorite rule,Rain,2026-12-05T06:17,2026-12-06T13:02,KXRAIN-26DEC05-DAL,"Will it
 Favorite rule,Rain,2026-12-05T07:02,2026-12-06T14:02,KXRAIN-26DEC05-DEN,"Will it rain in Denver on Dec 5, 2026?",YES,Rain,0.93,10,9.35,24.0,settled,yes,1,0.65
 Favorite rule,Rain,2026-12-05T07:02,2026-12-06T14:02,KXRAIN-26DEC05-ABQ,"Will it rain in Albuquerque on Dec 5, 2026?",YES,Rain,0.87,11,9.66,24.0,settled,yes,1,1.34
 Favorite rule,Rain,2026-12-05T08:02,2026-12-06T13:02,KXRAIN-26DEC05-STL,"Will it rain in St. Louis on Dec 5, 2026?",YES,Rain,0.7,14,10.01,22.0,settled,yes,1,3.99
-Favorite rule,Rain,2026-12-05T08:02,,KXRAIN-26DEC05-SEA,"Will it rain in Seattle on Dec 5, 2026?",NO,No rain,0.97,10,9.73,24.0,open,,,
-Rain storm filter,Rain,2026-12-05T08:02,,KXRAIN-26DEC05-SEA,Rain in SEA on 2026-12-05,NO,No rain,0.97,10,9.73,24.0,open,,,
+Favorite rule,Rain,2026-12-05T08:02,2026-12-06T15:02,KXRAIN-26DEC05-SEA,"Will it rain in Seattle on Dec 5, 2026?",NO,No rain,0.97,10,9.73,24.0,settled,no,1,0.27
+Rain storm filter,Rain,2026-12-05T08:02,2026-12-06T15:02,KXRAIN-26DEC05-SEA,Rain in SEA on 2026-12-05,NO,No rain,0.97,10,9.73,24.0,settled,no,1,0.27
 Favorite rule,Rain,2026-12-05T08:32,2026-12-06T13:02,KXRAIN-26DEC05-ORL,"Will it rain in Orlando on Dec 5, 2026?",NO,No rain,0.7,14,10.01,20.5,settled,no,1,3.99
 Rain storm filter,Rain,2026-12-05T08:32,2026-12-06T13:02,KXRAIN-26DEC05-ORL,Rain in ORL on 2026-12-05,NO,No rain,0.7,14,10.01,20.5,settled,no,1,3.99
 Favorite rule,Rain,2026-12-05T08:47,2026-12-06T13:02,KXRAIN-26DEC05-PIT,"Will it rain in Pittsburgh on Dec 5, 2026?",YES,Rain,0.85,11,9.45,20.2,settled,yes,1,1.55
@@ -241,3 +241,4 @@ Polymarket favorite,Polymarket: sports v3,2026-12-06T11:32,,3957749,Will Grêmio
 Favorite rule,Trump approval,2026-12-06T13:02,,KXTRUMPAPPROVE-26DEC06-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 6, 2026?",NO,NO,0.95,10,9.54,4.9,open,,,
 Favorite rule,Diesel,2026-12-06T13:32,,KXDIESELD-26DEC07-T5.470,"Will Diesel Price on December 7, 2026 be above $5.470?",NO,NO,0.97,10,9.73,15.4,open,,,
 Rain storm filter,Rain,2026-12-06T14:17,,KXRAIN-26DEC06-SEA,Rain in SEA on 2026-12-06,NO,No rain,0.85,11,9.45,17.7,open,,,
+Favorite rule,Rotten Tomatoes,2026-12-06T15:02,,KXRT-VIO-45,Violent Night 2 Rotten Tomatoes score? | Above 45,NO,NO,0.97,10,9.73,24.0,open,,,

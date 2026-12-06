@@ -1,7 +1,7 @@
 # Rain, 'no rain' with storm filter: PAPER results
 
-Updated 2026-12-06T14:47+00:00. $10 per bet, live prices; skips days with a 50%+ rain chance or 2+ wet models.
+Updated 2026-12-06T15:02+00:00. $10 per bet, live prices; skips days with a 50%+ rain chance or 2+ wet models.
 
-- Settled: 11 bets, won 11, P&L $19.80 (+18.5%)
-  - 'no rain' bets: 11, won 11, P&L $19.80
-- Open: 7
+- Settled: 12 bets, won 12, P&L $20.07 (+17.2%)
+  - 'no rain' bets: 12, won 12, P&L $20.07
+- Open: 6

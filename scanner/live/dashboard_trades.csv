@@ -165,12 +165,12 @@ Polymarket favorite,Polymarket: sports v3,2026-12-05T19:32,2026-12-06T02:02,7218
 Polymarket favorite,Polymarket: sports v3,2026-12-05T19:32,2026-12-06T02:17,7218081,Houston Christian Huskies vs. McNeese State Cowboys,1,McNeese State Cowboys,0.81,12,9.83,2.5,settled,McNeese State Cowboys,1,2.17
 Polymarket favorite,Polymarket: sports v3,2026-12-05T19:32,2026-12-06T04:32,7218085,Northwestern State Demons vs. Lamar Cardinals,1,Lamar Cardinals,0.9,11,9.96,4.5,settled,Northwestern State Demons,0,-9.96
 Gas trader,Gas state change,2026-12-05T19:46,,KXAAAGASCDOR-26DEC06-MC,:: Up or down less than 0.5¢/gal,NO,NO,0.95,10,9.54,,open,,,
-Favorite rule,Trump approval,2026-12-05T19:47,,KXTRUMPAPPROVE-26DEC06-U38.0,"Will Trump's RCP approval average be below 38.0 on Dec 6, 2026?",NO,NO,0.98,10,9.82,22.2,open,,,
-Favorite rule,Trump approval,2026-12-05T19:47,,KXTRUMPAPPROVE-26DEC06-E38.6,"Will Trump's RCP approval average be exactly 38.6 on Dec 6, 2026?",NO,NO,0.98,10,9.82,22.2,open,,,
-Favorite rule,Trump approval,2026-12-05T19:47,,KXTRUMPAPPROVE-26DEC06-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 6, 2026?",NO,NO,0.98,10,9.82,22.2,open,,,
-Favorite rule,Trump approval,2026-12-05T19:47,,KXTRUMPAPPROVE-26DEC06-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 6, 2026?",NO,NO,0.98,10,9.82,22.2,open,,,
-Favorite rule,Trump approval,2026-12-05T19:47,,KXTRUMPAPPROVE-26DEC06-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 6, 2026?",NO,NO,0.98,10,9.82,22.2,open,,,
-Favorite rule,Trump approval,2026-12-05T19:47,,KXTRUMPAPPROVE-26DEC06-A38.6,"Will Trump's RCP approval average be above 38.6 on Dec 6, 2026?",NO,NO,0.98,10,9.82,22.2,open,,,
+Favorite rule,Trump approval,2026-12-05T19:47,2026-12-06T18:02,KXTRUMPAPPROVE-26DEC06-U38.0,"Will Trump's RCP approval average be below 38.0 on Dec 6, 2026?",NO,NO,0.98,10,9.82,22.2,settled,no,1,0.18
+Favorite rule,Trump approval,2026-12-05T19:47,2026-12-06T18:02,KXTRUMPAPPROVE-26DEC06-E38.6,"Will Trump's RCP approval average be exactly 38.6 on Dec 6, 2026?",NO,NO,0.98,10,9.82,22.2,settled,no,1,0.18
+Favorite rule,Trump approval,2026-12-05T19:47,2026-12-06T18:02,KXTRUMPAPPROVE-26DEC06-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 6, 2026?",NO,NO,0.98,10,9.82,22.2,settled,no,1,0.18
+Favorite rule,Trump approval,2026-12-05T19:47,2026-12-06T18:02,KXTRUMPAPPROVE-26DEC06-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 6, 2026?",NO,NO,0.98,10,9.82,22.2,settled,no,1,0.18
+Favorite rule,Trump approval,2026-12-05T19:47,2026-12-06T18:02,KXTRUMPAPPROVE-26DEC06-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 6, 2026?",NO,NO,0.98,10,9.82,22.2,settled,no,1,0.18
+Favorite rule,Trump approval,2026-12-05T19:47,2026-12-06T18:02,KXTRUMPAPPROVE-26DEC06-A38.6,"Will Trump's RCP approval average be above 38.6 on Dec 6, 2026?",NO,NO,0.98,10,9.82,22.2,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-05T20:01,,KXAAAGASCDNV-26DEC06-SI,:: Up at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.97,10,9.73,,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T20:02,,6908275,Sharks vs. Penguins: O/U 4.5,0,Over,0.84,11,9.33,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T20:02,2026-12-06T03:02,7218095,Texas State Bobcats vs. Houston Cougars,1,Houston Cougars,0.968,10,9.7,2.5,settled,Houston Cougars,1,0.3
@@ -235,10 +235,10 @@ Favorite rule,Rain,2026-12-06T06:47,,KXRAIN-26DEC06-MIN,"Will it rain in Minneap
 Favorite rule,TSA daily,2026-12-06T06:47,,KXTSAD-26DEC05-T2000000,"At least 2,000,000 passengers TSA passenger screenings on December 05, 2026?",NO,NO,0.9,11,9.97,5.2,open,,,
 Favorite rule,Rain,2026-12-06T08:02,,KXRAIN-26DEC06-SEA,"Will it rain in Seattle on Dec 6, 2026?",NO,No rain,0.9,11,9.97,24.0,open,,,
 Favorite rule,Rain,2026-12-06T09:17,,KXRAIN-26DEC06-DEN,"Will it rain in Denver on Dec 6, 2026?",YES,Rain,0.94,10,9.44,21.7,open,,,
-Favorite rule,Trump approval,2026-12-06T11:02,,KXTRUMPAPPROVE-26DEC06-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 6, 2026?",YES,YES,0.85,11,9.45,6.9,open,,,
+Favorite rule,Trump approval,2026-12-06T11:02,2026-12-06T18:02,KXTRUMPAPPROVE-26DEC06-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 6, 2026?",YES,YES,0.85,11,9.45,6.9,settled,yes,1,1.55
 Favorite rule,Rain,2026-12-06T11:17,,KXRAIN-26DEC06-SATX,"Will it rain in San Antonio on Dec 6, 2026?",NO,No rain,0.8,12,9.74,18.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-06T11:32,,3957749,Will Grêmio win the 2026 Copa do Brasil?,NO,No,0.73,13,9.67,12.4,open,,,
-Favorite rule,Trump approval,2026-12-06T13:02,,KXTRUMPAPPROVE-26DEC06-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 6, 2026?",NO,NO,0.95,10,9.54,4.9,open,,,
+Favorite rule,Trump approval,2026-12-06T13:02,2026-12-06T18:02,KXTRUMPAPPROVE-26DEC06-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 6, 2026?",NO,NO,0.95,10,9.54,4.9,settled,no,1,0.46
 Favorite rule,Diesel,2026-12-06T13:32,,KXDIESELD-26DEC07-T5.470,"Will Diesel Price on December 7, 2026 be above $5.470?",NO,NO,0.97,10,9.73,15.4,open,,,
 Rain storm filter,Rain,2026-12-06T14:17,,KXRAIN-26DEC06-SEA,Rain in SEA on 2026-12-06,NO,No rain,0.85,11,9.45,17.7,open,,,
 Favorite rule,Rotten Tomatoes,2026-12-06T15:02,,KXRT-VIO-45,Violent Night 2 Rotten Tomatoes score? | Above 45,NO,NO,0.97,10,9.73,24.0,open,,,
@@ -246,3 +246,5 @@ Favorite rule,Rotten Tomatoes,2026-12-06T15:17,,KXRT-VIO-42,Violent Night 2 Rott
 Favorite rule,Diesel,2026-12-06T15:47,,KXDIESELD-26DEC07-T5.460,"Will Diesel Price on December 7, 2026 be above $5.460?",YES,YES,0.95,10,9.54,13.2,open,,,
 Favorite rule,Diesel,2026-12-06T15:47,,KXDIESELD-26DEC07-T5.465,"Will Diesel Price on December 7, 2026 be above $5.465?",NO,NO,0.83,12,10.08,13.2,open,,,
 Favorite rule,TSA daily,2026-12-06T16:02,,KXTSAD-26DEC06-T2600000,"At least 2,600,000 passengers TSA passenger screenings on December 06, 2026?",NO,NO,0.97,10,9.73,19.9,open,,,
+Favorite rule,Trump approval,2026-12-06T18:02,,KXTRUMPAPPROVE-26DEC07-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 7, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
+Favorite rule,Trump approval,2026-12-06T18:02,,KXTRUMPAPPROVE-26DEC07-A38.6,"Will Trump's RCP approval average be above 38.6 on Dec 7, 2026?",NO,NO,0.97,10,9.73,23.9,open,,,

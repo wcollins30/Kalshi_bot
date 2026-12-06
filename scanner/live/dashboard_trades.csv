@@ -249,3 +249,5 @@ Favorite rule,TSA daily,2026-12-06T16:02,,KXTSAD-26DEC06-T2600000,"At least 2,60
 Favorite rule,Trump approval,2026-12-06T18:02,,KXTRUMPAPPROVE-26DEC07-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 7, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
 Favorite rule,Trump approval,2026-12-06T18:02,,KXTRUMPAPPROVE-26DEC07-A38.6,"Will Trump's RCP approval average be above 38.6 on Dec 7, 2026?",NO,NO,0.97,10,9.73,23.9,open,,,
 Gas trader,Gas state change,2026-12-06T19:01,,KXAAAGASCDOR-26DEC07-LI,:: Up 1.5¢/gal or more,NO,NO,0.91,10,9.16,,open,,,
+Gas trader,Gas state change,2026-12-06T19:16,,KXAAAGASCDMA-26DEC07-SI,:: Up at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.98,10,9.82,,open,,,
+Favorite rule,Trump approval,2026-12-06T19:32,,KXTRUMPAPPROVE-26DEC07-E38.6,"Will Trump's RCP approval average be exactly 38.6 on Dec 7, 2026?",NO,NO,0.97,10,9.73,22.4,open,,,

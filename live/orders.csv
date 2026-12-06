@@ -6,3 +6,10 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-05T19:47:05+00:00,demo,KXTRUMPAPPROVE-26DEC06-E38.0,no,0.98,10,pb-c0f42fe639ba6ee17bebe543,error,"410 {""error"":{""code"":""deprecated_v1_order_endpoint"",""message"":""Please switch to the V2 endpoints"",""details"":""https://docs.kalshi.com/api-reference/orders/create-order-v2""}}",0,,0,,
 2026-12-05T19:47:06+00:00,demo,KXTRUMPAPPROVE-26DEC06-A38.6,no,0.98,10,pb-0939e9d94a41579d630bc0a8,error,"410 {""error"":{""code"":""deprecated_v1_order_endpoint"",""message"":""Please switch to the V2 endpoints"",""details"":""https://docs.kalshi.com/api-reference/orders/create-order-v2""}}",0,,0,,
 2026-12-05T23:17:03+00:00,demo,KXDIESELD-26DEC06-T5.495,no,0.85,11,pb-0114dc50add5f36449eb1ff5,error,"409 {""error"":{""code"":""market_inactive"",""message"":""market inactive""}}",0,,0,,
+2026-12-06T05:02:03+00:00,demo,KXRAIN-26DEC06-WPB,no,0.96,10,pb-4f7316e363c5623d320659a0,filled,,10.0,0.96,9.63,0.0,01a249bb-04f8-72db-9cbe-0fc0848053d2
+2026-12-06T05:02:04+00:00,demo,KXRAIN-26DEC06-TTN,yes,0.98,10,pb-4931829019c2659407848af8,filled,,10.0,0.98,9.81,0.0,01a249bb-08e0-716e-b50e-adae984eb8d8
+2026-12-06T05:02:05+00:00,demo,KXRAIN-26DEC06-PVD,no,0.78,12,pb-7a7a8b5532109ed5e64f0b11,filled,,12.0,0.78,9.5,0.0,01a249bb-0cc8-70c7-9e8a-1e0d0d0c1278
+2026-12-06T05:02:06+00:00,demo,KXRAIN-26DEC06-ORL,no,0.98,10,pb-fa3adf232b877aa3906cf0b4,filled,,10.0,0.98,9.81,0.0,01a249bb-10b0-74a9-959b-1e71cc3257e5
+2026-12-06T05:02:06+00:00,demo,KXRAIN-26DEC06-MIA,no,0.98,10,pb-be52f1a6749e539663bca8a5,filled,,10.0,0.98,9.81,0.0,01a249bb-1498-7023-a919-61109ae75a26
+2026-12-06T05:02:08+00:00,demo,KXRAIN-26DEC06-BOS,no,0.85,11,pb-10805df077bbf1ce7b6f73a0,filled,,11.0,0.85,9.45,0.0,01a249bb-1880-7151-b0c2-26d861048634
+2026-12-06T05:02:11+00:00,demo,KXTSAW-26DEC06-A2.25,yes,0.98,10,pb-95f3acf7eb55ef5292e78d9a,no_fill,,0.0,0.0,0.0,,01a249bb-2438-7202-8b69-9ebcfe6eeb54

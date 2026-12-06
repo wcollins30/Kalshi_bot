@@ -1,12 +1,12 @@
 opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,cost,qty_at_price,spread,hours_left,volume24h,status,result,pnl,settled
 2026-12-05T19:16:03+00:00,6871226,Capitals vs. Flames,Capitals vs. Flames: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.81,12,0.114,9.83,513.63,0.02,1.2,65,settled,Over,2.17,2026-12-05T21:32:14+00:00
 2026-12-05T19:16:03+00:00,6871229,Capitals vs. Flames,Capitals vs. Flames: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.73,13,0.1755,9.67,1425.01,0.01,1.2,51,settled,Over,-9.67,2026-12-05T22:02:14+00:00
-2026-12-05T19:16:03+00:00,6871231,Jets vs. Golden Knights,Jets vs. Golden Knights: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.82,12,0.108,9.95,722.57,0.02,4.7,0,open,,,
-2026-12-05T19:16:03+00:00,6871234,Jets vs. Golden Knights,Jets vs. Golden Knights: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.72,13,0.182,9.54,207.0,0.01,4.7,49,open,,,
+2026-12-05T19:16:03+00:00,6871231,Jets vs. Golden Knights,Jets vs. Golden Knights: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.82,12,0.108,9.95,722.57,0.02,4.7,0,settled,Over,2.05,2026-12-06T03:02:13+00:00
+2026-12-05T19:16:03+00:00,6871234,Jets vs. Golden Knights,Jets vs. Golden Knights: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.72,13,0.182,9.54,207.0,0.01,4.7,49,settled,Under,3.46,2026-12-06T03:02:13+00:00
 2026-12-05T19:16:03+00:00,6871236,Lightning vs. Senators,Lightning vs. Senators: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.73,13,0.1755,9.67,206.1,0.01,4.7,9,open,,,
-2026-12-05T19:16:03+00:00,6871239,Lightning vs. Senators,Lightning vs. Senators: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.82,12,0.108,9.95,1028.04,0.02,4.7,92,open,,,
+2026-12-05T19:16:03+00:00,6871239,Lightning vs. Senators,Lightning vs. Senators: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.82,12,0.108,9.95,1028.04,0.02,4.7,92,settled,Under,2.05,2026-12-06T03:02:13+00:00
 2026-12-05T19:16:03+00:00,6871241,Avalanche vs. Rangers,Avalanche vs. Rangers: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.79,12,0.126,9.61,906.87,0.02,4.7,24,settled,Over,2.39,2026-12-06T02:02:11+00:00
-2026-12-05T19:16:03+00:00,6871244,Avalanche vs. Rangers,Avalanche vs. Rangers: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.75,13,0.1625,9.91,250.0,0.01,4.7,0,open,,,
+2026-12-05T19:16:03+00:00,6871244,Avalanche vs. Rangers,Avalanche vs. Rangers: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.75,13,0.1625,9.91,250.0,0.01,4.7,0,settled,Under,3.09,2026-12-06T03:02:13+00:00
 2026-12-05T19:16:03+00:00,6871245,Maple Leafs vs. Hurricanes,Maple Leafs vs. Hurricanes,sports v3,sports_fees_v3,1,Hurricanes,0.7,14,0.21,10.01,64724.6,0.01,4.7,26706,open,,,
 2026-12-05T19:16:03+00:00,6871246,Maple Leafs vs. Hurricanes,Maple Leafs vs. Hurricanes: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.83,12,0.102,10.06,1034.62,0.02,4.7,31,settled,Over,1.94,2026-12-06T02:47:11+00:00
 2026-12-05T19:16:03+00:00,6871249,Maple Leafs vs. Hurricanes,Maple Leafs vs. Hurricanes: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.7,14,0.21,10.01,320.0,0.01,4.7,86,open,,,
@@ -30,7 +30,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-05T19:16:03+00:00,7217899,North Dakota Fighting Hawks vs. UTEP Miners,North Dakota Fighting Hawks vs. UTEP Miners,sports v3,sports_fees_v3,1,UTEP Miners,0.88,11,0.066,9.75,4922.48,0.01,1.7,372,settled,North Dakota Fighting Hawks,-9.75,2026-12-06T01:32:11+00:00
 2026-12-05T19:16:03+00:00,7217915,Massachusetts-Lowell River Hawks vs. Boston College Eagles,Massachusetts-Lowell River Hawks vs. Boston College Eagles,sports v3,sports_fees_v3,1,Boston College Eagles,0.94,10,0.03,9.43,2577.11,0.02,4.7,744,open,,,
 2026-12-05T19:16:03+00:00,7217919,SMU Mustangs vs. DePaul Blue Demons,SMU Mustangs vs. DePaul Blue Demons,sports v3,sports_fees_v3,1,DePaul Blue Demons,0.75,13,0.1625,9.91,2466.44,0.01,3.2,16,settled,SMU Mustangs,-9.91,2026-12-06T02:47:11+00:00
-2026-12-05T19:16:03+00:00,7217936,Florida A&M Rattlers vs. Tennessee State Tigers,Florida A&M Rattlers vs. Tennessee State Tigers,sports v3,sports_fees_v3,1,Tennessee State Tigers,0.95,10,0.025,9.53,1665.59,0.01,3.7,134,open,,,
+2026-12-05T19:16:03+00:00,7217936,Florida A&M Rattlers vs. Tennessee State Tigers,Florida A&M Rattlers vs. Tennessee State Tigers,sports v3,sports_fees_v3,1,Tennessee State Tigers,0.95,10,0.025,9.53,1665.59,0.01,3.7,134,settled,Tennessee State Tigers,0.48,2026-12-06T03:02:13+00:00
 2026-12-05T19:16:03+00:00,7217939,Santa Clara Broncos vs. Grand Canyon Antelopes,Santa Clara Broncos vs. Grand Canyon Antelopes,sports v3,sports_fees_v3,1,Grand Canyon Antelopes,0.76,13,0.156,10.04,2328.79,0.01,5.7,0,open,,,
 2026-12-05T19:16:03+00:00,7217969,South Dakota Coyotes vs. San Francisco Dons,South Dakota Coyotes vs. San Francisco Dons,sports v3,sports_fees_v3,1,San Francisco Dons,0.78,12,0.132,9.49,3263.8,0.01,4.7,200,open,,,
 2026-12-05T19:16:03+00:00,7217983,East Texas A&M Lions vs. Stephen F. Austin Lumberjacks,East Texas A&M Lions vs. Stephen F. Austin Lumberjacks,sports v3,sports_fees_v3,1,Stephen F. Austin Lumberjacks,0.87,11,0.0715,9.64,2118.55,0.01,3.2,0,open,,,
@@ -43,7 +43,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-05T19:32:16+00:00,7218081,Houston Christian Huskies vs. McNeese State Cowboys,Houston Christian Huskies vs. McNeese State Cowboys,sports v3,sports_fees_v3,1,McNeese State Cowboys,0.81,12,0.114,9.83,1156.49,0.02,2.5,1239,settled,McNeese State Cowboys,2.17,2026-12-06T02:17:11+00:00
 2026-12-05T19:32:16+00:00,7218085,Northwestern State Demons vs. Lamar Cardinals,Northwestern State Demons vs. Lamar Cardinals,sports v3,sports_fees_v3,1,Lamar Cardinals,0.9,11,0.055,9.96,2702.86,0.01,4.5,6,open,,,
 2026-12-05T20:02:19+00:00,6908275,Sharks vs. Penguins,Sharks vs. Penguins: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.84,11,0.088,9.33,106.0,0.02,24.0,0,open,,,
-2026-12-05T20:02:19+00:00,7218095,Texas State Bobcats vs. Houston Cougars,Texas State Bobcats vs. Houston Cougars,sports v3,sports_fees_v3,1,Houston Cougars,0.968,10,0.016,9.7,165.62,0.001,2.5,1447,open,,,
+2026-12-05T20:02:19+00:00,7218095,Texas State Bobcats vs. Houston Cougars,Texas State Bobcats vs. Houston Cougars,sports v3,sports_fees_v3,1,Houston Cougars,0.968,10,0.016,9.7,165.62,0.001,2.5,1447,settled,Houston Cougars,0.3,2026-12-06T03:02:13+00:00
 2026-12-05T20:17:14+00:00,7217986,Bethune-Cookman Wildcats vs. Marshall Thundering Herd,Bethune-Cookman Wildcats vs. Marshall Thundering Herd,sports v3,sports_fees_v3,1,Marshall Thundering Herd,0.72,13,0.182,9.54,105.0,0.01,3.7,0,open,,,
 2026-12-05T20:32:14+00:00,7218116,Valparaiso Beacons vs. UNCW Seahawks,Valparaiso Beacons vs. UNCW Seahawks,sports v3,sports_fees_v3,1,UNCW Seahawks,0.7,14,0.21,10.01,1834.29,0.01,3.5,0,open,,,
 2026-12-05T20:32:14+00:00,7218130,Southern Miss Golden Eagles vs. Oregon State Beavers,Southern Miss Golden Eagles vs. Oregon State Beavers,sports v3,sports_fees_v3,1,Oregon State Beavers,0.94,10,0.03,9.43,1341.35,0.01,5.0,35,open,,,

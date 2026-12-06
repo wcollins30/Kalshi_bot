@@ -140,7 +140,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871259,Stars vs. Ca
 Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,2026-12-06T05:09,6871261,Utah vs. Kings: O/U 4.5,0,Over,0.81,12,9.83,7.7,settled,Over,1,2.17
 Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,6871264,Utah vs. Kings: O/U 7.5,1,Under,0.73,13,9.67,7.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,2026-12-06T01:32,7217861,San Diego Toreros vs. Wyoming Cowboys,1,Wyoming Cowboys,0.8,12,9.72,1.7,settled,Wyoming Cowboys,1,2.28
-Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,7217864,Florida Gulf Coast Eagles vs. Pepperdine Waves,1,Pepperdine Waves,0.81,12,9.83,5.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,2026-12-06T05:32,7217864,Florida Gulf Coast Eagles vs. Pepperdine Waves,1,Pepperdine Waves,0.81,12,9.83,5.7,settled,Pepperdine Waves,1,2.17
 Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,7217877,California-San Diego Tritons vs. UC Irvine Anteaters,1,UC Irvine Anteaters,0.74,13,9.79,7.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,,7217883,California Baptist Lancers vs. UC Riverside Highlanders,1,UC Riverside Highlanders,0.76,13,10.04,6.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T19:16,2026-12-06T01:32,7217885,Sacramento State Hornets vs. Utah Valley Wolverines,1,Utah Valley Wolverines,0.76,13,10.04,1.7,settled,Utah Valley Wolverines,1,2.96
@@ -224,3 +224,4 @@ Rain storm filter,Rain,2026-12-06T05:02,,KXRAIN-26DEC06-MIA,Rain in MIA on 2026-
 Rain storm filter,Rain,2026-12-06T05:02,,KXRAIN-26DEC06-BOS,Rain in BOS on 2026-12-06,NO,No rain,0.86,11,9.56,24.0,open,,,
 Favorite rule,Rain,2026-12-06T05:17,,KXRAIN-26DEC06-PHIL,"Will it rain in Philadelphia on Dec 6, 2026?",YES,Rain,0.98,10,9.82,23.7,open,,,
 Favorite rule,Rain,2026-12-06T05:17,,KXRAIN-26DEC06-EWR,"Will it rain in Newark on Dec 6, 2026?",YES,Rain,0.92,10,9.26,23.7,open,,,
+Favorite rule,Rain,2026-12-06T05:32,,KXRAIN-26DEC06-NYC,"Will it rain in New York City on Dec 6, 2026?",YES,Rain,0.79,12,9.62,23.5,open,,,

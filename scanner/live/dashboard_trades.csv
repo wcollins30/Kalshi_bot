@@ -234,3 +234,4 @@ Favorite rule,Rain,2026-12-06T06:32,,KXRAIN-26DEC06-DAL,"Will it rain in Dallas 
 Favorite rule,Rain,2026-12-06T06:47,,KXRAIN-26DEC06-MIN,"Will it rain in Minneapolis on Dec 6, 2026?",YES,Rain,0.7,14,10.01,23.2,open,,,
 Favorite rule,TSA daily,2026-12-06T06:47,,KXTSAD-26DEC05-T2000000,"At least 2,000,000 passengers TSA passenger screenings on December 05, 2026?",NO,NO,0.9,11,9.97,5.2,open,,,
 Favorite rule,Rain,2026-12-06T08:02,,KXRAIN-26DEC06-SEA,"Will it rain in Seattle on Dec 6, 2026?",NO,No rain,0.9,11,9.97,24.0,open,,,
+Favorite rule,Rain,2026-12-06T09:17,,KXRAIN-26DEC06-DEN,"Will it rain in Denver on Dec 6, 2026?",YES,Rain,0.94,10,9.44,21.7,open,,,

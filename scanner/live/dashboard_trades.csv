@@ -255,3 +255,4 @@ Gas trader,Gas state change,2026-12-06T20:01,,KXAAAGASCDMD-26DEC07-SI,:: Up at l
 Gas trader,Gas state change,2026-12-06T20:01,,KXAAAGASCDMD-26DEC07-LD,:: Down 1.5¢/gal or more,NO,NO,0.95,10,9.54,,open,,,
 Gas trader,Gas state change,2026-12-06T20:01,,KXAAAGASCDMO-26DEC07-SI,:: Up at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.97,10,9.73,,open,,,
 Gas trader,Gas state change,2026-12-06T20:01,,KXAAAGASCDVA-26DEC07-SI,:: Up at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.97,10,9.73,,open,,,
+Favorite rule,TSA weekly,2026-12-06T20:32,,KXTSAW-26DEC06-A2.30,Will more than 2300000 people be **screened by the TSA** on average this week? | 2.3 million,YES,YES,0.71,14,10.15,8.4,open,,,

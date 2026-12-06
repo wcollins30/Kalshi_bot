@@ -231,3 +231,5 @@ Favorite rule,Rain,2026-12-06T06:02,,KXRAIN-26DEC06-CLL,"Will it rain in College
 Favorite rule,Rain,2026-12-06T06:02,,KXRAIN-26DEC06-AUS,"Will it rain in Austin on Dec 6, 2026?",YES,Rain,0.84,11,9.35,24.0,open,,,
 Favorite rule,Rain,2026-12-06T06:02,,KXRAIN-26DEC06-ATL,"Will it rain in Atlanta on Dec 6, 2026?",YES,Rain,0.97,10,9.73,23.0,open,,,
 Favorite rule,Rain,2026-12-06T06:32,,KXRAIN-26DEC06-DAL,"Will it rain in Dallas on Dec 6, 2026?",YES,Rain,0.82,12,9.97,23.5,open,,,
+Favorite rule,Rain,2026-12-06T06:47,,KXRAIN-26DEC06-MIN,"Will it rain in Minneapolis on Dec 6, 2026?",YES,Rain,0.7,14,10.01,23.2,open,,,
+Favorite rule,TSA daily,2026-12-06T06:47,,KXTSAD-26DEC05-T2000000,"At least 2,000,000 passengers TSA passenger screenings on December 05, 2026?",NO,NO,0.9,11,9.97,5.2,open,,,

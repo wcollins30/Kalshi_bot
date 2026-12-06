@@ -190,8 +190,8 @@ Polymarket favorite,Polymarket: sports v3,2026-12-05T21:32,,7247084,American Eag
 Gas trader,Gas daily (national),2026-12-05T22:01,2026-12-06T14:46,KXAAAGASD-26DEC06-3.4800,Above 3.4800,NO,NO,0.97,10,9.73,,settled,no,1,0.27
 Polymarket favorite,Polymarket: sports v3,2026-12-05T22:02,,6908297,Predators vs. Blues: O/U 7.5,1,Under,0.76,13,10.04,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T23:02,,7247090,Butler Bulldogs vs. North Carolina Tar Heels,1,North Carolina Tar Heels,0.73,13,9.67,21.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-05T23:02,,7247102,Maryland Terrapins vs. Ohio State Buckeyes,1,Ohio State Buckeyes,0.75,13,9.91,18.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-05T23:02,,7247103,UT Martin Skyhawks vs. South Carolina Gamecocks,1,South Carolina Gamecocks,0.91,10,9.14,18.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T23:02,2026-12-06T21:17,7247102,Maryland Terrapins vs. Ohio State Buckeyes,1,Ohio State Buckeyes,0.75,13,9.91,18.0,settled,Maryland Terrapins,0,-9.91
+Polymarket favorite,Polymarket: sports v3,2026-12-05T23:02,2026-12-06T21:17,7247103,UT Martin Skyhawks vs. South Carolina Gamecocks,1,South Carolina Gamecocks,0.91,10,9.14,18.0,settled,South Carolina Gamecocks,1,0.85
 Polymarket favorite,Polymarket: sports v3,2026-12-05T23:02,,7247106,Southern Indiana Screaming Eagles vs. Indiana State Sycamores,1,Indiana State Sycamores,0.84,11,9.33,19.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T23:02,,7247112,Fairfield Stags vs. Merrimack College Warriors,1,Merrimack College Warriors,0.7,14,10.01,19.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-05T23:02,,7247146,North Alabama Lions vs. Charlotte 49ers,1,Charlotte 49ers,0.95,10,9.53,20.0,open,,,
@@ -257,3 +257,4 @@ Gas trader,Gas state change,2026-12-06T20:01,,KXAAAGASCDMO-26DEC07-SI,:: Up at l
 Gas trader,Gas state change,2026-12-06T20:01,,KXAAAGASCDVA-26DEC07-SI,:: Up at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.97,10,9.73,,open,,,
 Favorite rule,TSA weekly,2026-12-06T20:32,,KXTSAW-26DEC06-A2.30,Will more than 2300000 people be **screened by the TSA** on average this week? | 2.3 million,YES,YES,0.71,14,10.15,8.4,open,,,
 Favorite rule,TSA daily,2026-12-06T21:02,,KXTSAD-26DEC06-T2400000,"At least 2,400,000 passengers TSA passenger screenings on December 06, 2026?",YES,YES,0.97,10,9.73,14.9,open,,,
+Favorite rule,Trump approval,2026-12-06T21:17,,KXTRUMPAPPROVE-26DEC07-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 7, 2026?",NO,NO,0.93,10,9.35,20.7,open,,,

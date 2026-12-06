@@ -1,6 +1,6 @@
 # Gas favorite strategy: live PAPER results
 
-Updated 2026-12-06 13:16 ET. Fake money, real live prices. $10 per trade.
+Updated 2026-12-06 13:31 ET. Fake money, real live prices. $10 per trade.
 
 - Settled: 8 trades, won 8 (100.0%), P&L $6.33 (+8.3% of money risked)
 - Backtest expectation: roughly +2% to +5% of money risked, win rate ~94-97%

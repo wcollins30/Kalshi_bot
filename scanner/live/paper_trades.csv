@@ -163,3 +163,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-07T06:02:00+00:00,KXRAIN,KXRAIN-26DEC07,KXRAIN-26DEC07-NOLA,"Will it rain in New Orleans on Dec 7, 2026?",NO,0.94,10,0.04,9.44,527.94,0.01,24.0,open,,,,5,0.0,0
 2026-12-07T06:17:00+00:00,KXRAIN,KXRAIN-26DEC07,KXRAIN-26DEC07-ATL,"Will it rain in Atlanta on Dec 7, 2026?",NO,0.94,10,0.04,9.44,250.3,0.02,22.7,open,,,,48,0.0,29
 2026-12-07T08:02:00+00:00,KXRAIN,KXRAIN-26DEC07,KXRAIN-26DEC07-SAN,"Will it rain in San Diego on Dec 7, 2026?",NO,0.98,10,0.02,9.82,350.0,0.02,24.0,open,,,,2,0.0,6
+2026-12-07T08:17:01+00:00,KXRAIN,KXRAIN-26DEC07,KXRAIN-26DEC07-SEA,"Will it rain in Seattle on Dec 7, 2026?",YES,0.87,11,0.09,9.66,84.02,0.02,23.7,open,,,,79,0.0,97

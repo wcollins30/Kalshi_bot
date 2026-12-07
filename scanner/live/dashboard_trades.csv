@@ -316,3 +316,5 @@ Polymarket favorite,Polymarket: sports v3,2026-12-07T06:17,,5346932,Abha Saudi C
 Polymarket favorite,Polymarket: sports v3,2026-12-07T07:47,,5346914,Spread: Abha Saudi Club (-2.5),1,Al Kholood Saudi Club,0.974,10,9.75,5.9,open,,,
 Favorite rule,Rain,2026-12-07T08:02,,KXRAIN-26DEC07-SAN,"Will it rain in San Diego on Dec 7, 2026?",NO,No rain,0.98,10,9.82,24.0,open,,,
 Rain storm filter,Rain,2026-12-07T08:02,,KXRAIN-26DEC07-SAN,Rain in SAN on 2026-12-07,NO,No rain,0.98,10,9.82,24.0,open,,,
+Favorite rule,Rain,2026-12-07T08:17,,KXRAIN-26DEC07-SEA,"Will it rain in Seattle on Dec 7, 2026?",YES,Rain,0.87,11,9.66,23.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-07T08:17,,5346917,Spread: Al Kholood Saudi Club (-3.5),1,Abha Saudi Club,0.98,10,9.81,5.4,open,,,

@@ -111,8 +111,8 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-07T12:47:28+00:00,6618881,Rosemont—La Petite-Patrie By-Election Winner,Will Pierre Céré win the 2026 Rosemont—La Petite-Patrie by-election?,politics elections,politics_elections_fees,NO,No,0.83,12,0.102,10.06,177.1,0.04,11.2,1944,open,,,
 2026-12-07T12:47:28+00:00,6618898,Saint-Hyacinthe—Bagot—Acton By-Election Winner,Will Chantal Soucy win the 2026 Saint-Hyacinthe—Bagot—Acton by-election?,politics elections,politics_elections_fees,NO,No,0.75,13,0.1625,9.91,386.58,0.01,11.2,2934,open,,,
 2026-12-07T12:47:28+00:00,6618899,Saint-Hyacinthe—Bagot—Acton By-Election Winner,Will Caroline Émond win the 2026 Saint-Hyacinthe—Bagot—Acton by-election?,politics elections,politics_elections_fees,YES,Yes,0.76,13,0.156,10.04,304.2,0.01,11.2,6216,open,,,
-2026-12-07T12:47:28+00:00,6935156,Avalanche vs. Islanders,Avalanche vs. Islanders: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.8,12,0.12,9.72,130.0,0.02,5.2,94,open,,,
-2026-12-07T12:47:28+00:00,6935161,Avalanche vs. Islanders,Avalanche vs. Islanders: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.73,13,0.1755,9.67,7942.78,0.01,5.2,60,open,,,
+2026-12-07T12:47:28+00:00,6935156,Avalanche vs. Islanders,Avalanche vs. Islanders: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.8,12,0.12,9.72,130.0,0.02,5.2,94,settled,Under,-9.72,2026-12-07T21:17:28+00:00
+2026-12-07T12:47:28+00:00,6935161,Avalanche vs. Islanders,Avalanche vs. Islanders: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.73,13,0.1755,9.67,7942.78,0.01,5.2,60,settled,Under,3.33,2026-12-07T21:17:28+00:00
 2026-12-07T12:47:28+00:00,6935163,Blue Jackets vs. Lightning,Blue Jackets vs. Lightning: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.78,12,0.132,9.49,684.0,0.02,11.2,7,open,,,
 2026-12-07T12:47:28+00:00,6935166,Blue Jackets vs. Lightning,Blue Jackets vs. Lightning: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.77,12,0.138,9.38,58.0,0.01,11.2,105,open,,,
 2026-12-07T12:47:28+00:00,6935168,Devils vs. Rangers,Devils vs. Rangers: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.8,12,0.12,9.72,676.0,0.02,11.2,24,open,,,

@@ -75,3 +75,4 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-07T18:32:07+00:00,demo,KXTSAD-26DEC07-T2500000,no,0.96,10,pb-76b6b8912fb7bb5aab098881,no_fill,,0.0,0.0,0.0,,01a251c7-0840-7751-b1ed-b242bb5a1996
 2026-12-07T18:47:07+00:00,demo,KXTRUMPAPPROVE-26DEC08-E38.2,no,0.75,13,pb-3086ee27beb5ed0290d296e4,no_fill,,0.0,0.0,0.0,,01a251d4-bff8-70c6-8df1-4bfefe5e3b43
 2026-12-07T19:17:01+00:00,demo,KXDIESELD-26DEC08-T5.440,yes,0.72,13,pb-56439a6a954c829d6999b800,error,"404 {""error"":{""code"":""not_found"",""message"":""not found""}}",0,,0,,
+2026-12-07T20:47:06+00:00,demo,KXTRUMPAPPROVE-26DEC08-E38.5,no,0.94,10,pb-dd79f2d2276fb9ac20e120de,no_fill,,0.0,0.0,0.0,,01a25242-9cf8-7688-90a4-4deae093a28e

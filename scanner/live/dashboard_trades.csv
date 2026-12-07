@@ -241,8 +241,8 @@ Polymarket favorite,Polymarket: sports v3,2026-12-06T11:32,2026-12-06T23:32,3957
 Favorite rule,Trump approval,2026-12-06T13:02,2026-12-06T18:02,KXTRUMPAPPROVE-26DEC06-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 6, 2026?",NO,NO,0.95,10,9.54,4.9,settled,no,1,0.46
 Favorite rule,Diesel,2026-12-06T13:32,2026-12-07T14:32,KXDIESELD-26DEC07-T5.470,"Will Diesel Price on December 7, 2026 be above $5.470?",NO,NO,0.97,10,9.73,15.4,settled,no,1,0.27
 Rain storm filter,Rain,2026-12-06T14:17,2026-12-07T15:02,KXRAIN-26DEC06-SEA,Rain in SEA on 2026-12-06,NO,No rain,0.85,11,9.45,17.7,settled,yes,0,-9.45
-Favorite rule,Rotten Tomatoes,2026-12-06T15:02,,KXRT-VIO-45,Violent Night 2 Rotten Tomatoes score? | Above 45,NO,NO,0.97,10,9.73,24.0,open,,,
-Favorite rule,Rotten Tomatoes,2026-12-06T15:17,,KXRT-VIO-42,Violent Night 2 Rotten Tomatoes score? | Above 42,YES,YES,0.88,11,9.77,23.7,open,,,
+Favorite rule,Rotten Tomatoes,2026-12-06T15:02,2026-12-07T15:17,KXRT-VIO-45,Violent Night 2 Rotten Tomatoes score? | Above 45,NO,NO,0.97,10,9.73,24.0,settled,no,1,0.27
+Favorite rule,Rotten Tomatoes,2026-12-06T15:17,2026-12-07T15:17,KXRT-VIO-42,Violent Night 2 Rotten Tomatoes score? | Above 42,YES,YES,0.88,11,9.77,23.7,settled,yes,1,1.23
 Favorite rule,Diesel,2026-12-06T15:47,2026-12-07T14:32,KXDIESELD-26DEC07-T5.460,"Will Diesel Price on December 7, 2026 be above $5.460?",YES,YES,0.95,10,9.54,13.2,settled,yes,1,0.46
 Favorite rule,Diesel,2026-12-06T15:47,2026-12-07T14:32,KXDIESELD-26DEC07-T5.465,"Will Diesel Price on December 7, 2026 be above $5.465?",NO,NO,0.83,12,10.08,13.2,settled,no,1,1.92
 Favorite rule,TSA daily,2026-12-06T16:02,2026-12-07T14:32,KXTSAD-26DEC06-T2600000,"At least 2,600,000 passengers TSA passenger screenings on December 06, 2026?",NO,NO,0.97,10,9.73,19.9,settled,no,1,0.27

@@ -158,3 +158,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-07T05:02:00+00:00,KXRAIN,KXRAIN-26DEC07,KXRAIN-26DEC07-DC,"Will it rain in Washington DC on Dec 7, 2026?",YES,0.98,10,0.02,9.82,48.0,0.01,24.0,open,,,,94,6.1,8
 2026-12-07T05:02:00+00:00,KXRAIN,KXRAIN-26DEC07,KXRAIN-26DEC07-CMH,"Will it rain in Columbus on Dec 7, 2026?",YES,0.98,10,0.02,9.82,138.53,0.01,24.0,open,,,,87,2.5,94
 2026-12-07T05:02:00+00:00,KXRAIN,KXRAIN-26DEC07,KXRAIN-26DEC07-CLE,"Will it rain in Cleveland on Dec 7, 2026?",YES,0.98,10,0.02,9.82,283.89,0.03,24.0,open,,,,84,1.1,83
+2026-12-07T05:32:25+00:00,KXRAIN,KXRAIN-26DEC07,KXRAIN-26DEC07-MIA,"Will it rain in Miami on Dec 7, 2026?",NO,0.76,13,0.17,10.05,22.0,0.02,23.5,open,,,,9,0.0,9

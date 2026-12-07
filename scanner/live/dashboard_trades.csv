@@ -196,7 +196,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-05T23:02,2026-12-06T22:17,7247
 Polymarket favorite,Polymarket: sports v3,2026-12-05T23:02,2026-12-06T22:02,7247112,Fairfield Stags vs. Merrimack College Warriors,1,Merrimack College Warriors,0.7,14,10.01,19.0,settled,Merrimack College Warriors,1,3.99
 Polymarket favorite,Polymarket: sports v3,2026-12-05T23:02,2026-12-06T23:32,7247146,North Alabama Lions vs. Charlotte 49ers,1,Charlotte 49ers,0.95,10,9.53,20.0,settled,Charlotte 49ers,1,0.48
 Polymarket favorite,Polymarket: sports v3,2026-12-05T23:02,2026-12-07T00:32,7247163,Little Rock Trojans vs. Arkansas State Red Wolves,1,Arkansas State Red Wolves,0.82,12,9.95,21.0,settled,Arkansas State Red Wolves,1,2.05
-Polymarket favorite,Polymarket: sports v3,2026-12-05T23:02,,7247164,North Dakota State Bison vs. Washington State Cougars,1,Washington State Cougars,0.85,11,9.43,22.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T23:02,2026-12-07T01:32,7247164,North Dakota State Bison vs. Washington State Cougars,1,Washington State Cougars,0.85,11,9.43,22.0,settled,North Dakota State Bison,0,-9.43
 Polymarket favorite,Polymarket: sports v3,2026-12-05T23:02,2026-12-06T23:17,7247423,Maryland Eastern Shore Hawks vs. East Carolina Pirates (W),1,East Carolina Pirates,0.82,12,9.95,20.0,settled,Maryland Eastern Shore Hawks,0,-9.95
 Favorite rule,Diesel,2026-12-05T23:17,2026-12-06T14:47,KXDIESELD-26DEC06-T5.495,"Will Diesel Price for December 6, 2026 be above $5.495?",NO,NO,0.85,11,9.45,5.7,settled,no,1,1.55
 Polymarket favorite,Polymarket: sports v3,2026-12-05T23:17,2026-12-06T22:02,7247081,Le Moyne Dolphins vs. Clemson Tigers,1,Clemson Tigers,0.979,10,9.8,18.7,settled,Clemson Tigers,1,0.2
@@ -204,7 +204,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-05T23:17,2026-12-06T22:17,7247
 Polymarket favorite,Polymarket: sports v3,2026-12-05T23:17,2026-12-06T23:17,7247091,Navy Midshipmen vs. Air Force Falcons,1,Air Force Falcons,0.75,13,9.91,19.7,settled,Air Force Falcons,1,3.09
 Polymarket favorite,Polymarket: sports v3,2026-12-05T23:17,2026-12-06T23:32,7247133,Rider Broncs vs. Niagara Purple Eagles,1,Niagara Purple Eagles,0.7,14,10.01,19.7,settled,Niagara Purple Eagles,1,3.99
 Polymarket favorite,Polymarket: sports v3,2026-12-05T23:17,2026-12-06T23:47,7247398,North Florida Ospreys vs. Florida Gators (W),1,Florida Gators,0.87,11,9.64,20.5,settled,Florida Gators,1,1.36
-Polymarket favorite,Polymarket: sports v3,2026-12-05T23:32,,7247093,Murray State Racers vs. Georgia Tech Yellow Jackets,0,Murray State Racers,0.82,12,9.95,21.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T23:32,2026-12-07T01:32,7247093,Murray State Racers vs. Georgia Tech Yellow Jackets,0,Murray State Racers,0.82,12,9.95,21.5,settled,Murray State Racers,1,2.05
 Polymarket favorite,Polymarket: sports v3,2026-12-05T23:32,2026-12-06T23:02,7247417,Wichita State Shockers vs. Middle Tennessee Blue Raiders (W),1,Middle Tennessee Blue Raiders,0.91,10,9.14,19.5,settled,Middle Tennessee Blue Raiders,1,0.85
 Polymarket favorite,Polymarket: sports v3,2026-12-05T23:47,2026-12-06T22:02,7247399,Kansas City Roos vs. Kansas Jayhawks (W),1,Kansas Jayhawks,0.97,10,9.71,20.2,settled,Kansas Jayhawks,1,0.29
 Polymarket favorite,Polymarket: sports v3,2026-12-06T00:32,2026-12-06T23:32,3957746,Will Palmeiras win the 2026 Copa do Brasil?,YES,Yes,0.72,13,9.54,23.4,settled,Yes,1,3.46

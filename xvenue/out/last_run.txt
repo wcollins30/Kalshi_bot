@@ -1,3 +1,3 @@
-2026-12-07T04:38+00:00 polymarket=14970 kalshi=8757 pairs=35 locked_edge>0=8
+2026-12-07T04:40+00:00 polymarket=14889 kalshi=8771 pairs=38 locked_edge>0=9
 sample kalshi: Pittsburgh wins Pittsburgh || Jacksonville wins Jacksonville || Green Bay wins Green Bay || Buffalo wins Buffalo || Kansas City wins Kansas City
 sample polymarket: Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?  || Will there be no change in Fed interest rates after the December 2026 meeting? N || Will the Fed increase interest rates by 25 bps after the December 2026 meeting?  || Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? || Will Satoshi move any Bitcoin in 2026? December 31, 2026

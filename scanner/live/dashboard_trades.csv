@@ -185,7 +185,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-05T21:02,2026-12-06T03:17,7218
 Gas trader,Gas state change,2026-12-05T21:16,2026-12-06T20:16,KXAAAGASCDOH-26DEC06-SD,:: Down at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.95,10,9.54,,settled,no,1,0.46
 Polymarket favorite,Polymarket: sports v3,2026-12-05T21:17,2026-12-06T23:32,7247080,Louisiana-Lafayette Ragin' Cajuns vs. Tulane Green Wave,1,Tulane Green Wave,0.75,13,9.91,21.7,settled,Louisiana-Lafayette Ragin' Cajuns,0,-9.91
 Gas trader,Gas state change,2026-12-05T21:31,2026-12-06T20:16,KXAAAGASCDMD-26DEC06-SI,:: Up at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
-Polymarket favorite,Polymarket: sports v3,2026-12-05T21:32,,7247083,Pacific Tigers vs. Stanford Cardinal,1,Stanford Cardinal,0.84,11,9.33,23.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-05T21:32,2026-12-07T01:02,7247083,Pacific Tigers vs. Stanford Cardinal,1,Stanford Cardinal,0.84,11,9.33,23.5,settled,Stanford Cardinal,1,1.67
 Polymarket favorite,Polymarket: sports v3,2026-12-05T21:32,2026-12-06T22:02,7247084,American Eagles vs. UCF Knights,1,UCF Knights,0.93,10,9.34,20.5,settled,UCF Knights,1,0.66
 Gas trader,Gas daily (national),2026-12-05T22:01,2026-12-06T14:46,KXAAAGASD-26DEC06-3.4800,Above 3.4800,NO,NO,0.97,10,9.73,,settled,no,1,0.27
 Polymarket favorite,Polymarket: sports v3,2026-12-05T22:02,,6908297,Predators vs. Blues: O/U 7.5,1,Under,0.76,13,10.04,24.0,open,,,

@@ -246,23 +246,23 @@ Favorite rule,Rotten Tomatoes,2026-12-06T15:17,2026-12-07T15:17,KXRT-VIO-42,Viol
 Favorite rule,Diesel,2026-12-06T15:47,2026-12-07T14:32,KXDIESELD-26DEC07-T5.460,"Will Diesel Price on December 7, 2026 be above $5.460?",YES,YES,0.95,10,9.54,13.2,settled,yes,1,0.46
 Favorite rule,Diesel,2026-12-06T15:47,2026-12-07T14:32,KXDIESELD-26DEC07-T5.465,"Will Diesel Price on December 7, 2026 be above $5.465?",NO,NO,0.83,12,10.08,13.2,settled,no,1,1.92
 Favorite rule,TSA daily,2026-12-06T16:02,2026-12-07T14:32,KXTSAD-26DEC06-T2600000,"At least 2,600,000 passengers TSA passenger screenings on December 06, 2026?",NO,NO,0.97,10,9.73,19.9,settled,no,1,0.27
-Favorite rule,Trump approval,2026-12-06T18:02,,KXTRUMPAPPROVE-26DEC07-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 7, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
-Favorite rule,Trump approval,2026-12-06T18:02,,KXTRUMPAPPROVE-26DEC07-A38.6,"Will Trump's RCP approval average be above 38.6 on Dec 7, 2026?",NO,NO,0.97,10,9.73,23.9,open,,,
+Favorite rule,Trump approval,2026-12-06T18:02,2026-12-07T18:02,KXTRUMPAPPROVE-26DEC07-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 7, 2026?",NO,NO,0.98,10,9.82,23.9,settled,no,1,0.18
+Favorite rule,Trump approval,2026-12-06T18:02,2026-12-07T18:02,KXTRUMPAPPROVE-26DEC07-A38.6,"Will Trump's RCP approval average be above 38.6 on Dec 7, 2026?",NO,NO,0.97,10,9.73,23.9,settled,no,1,0.27
 Gas trader,Gas state change,2026-12-06T19:01,2026-12-07T16:46,KXAAAGASCDOR-26DEC07-LI,:: Up 1.5¢/gal or more,NO,NO,0.91,10,9.16,,settled,no,1,0.84
 Gas trader,Gas state change,2026-12-06T19:16,2026-12-07T16:46,KXAAAGASCDMA-26DEC07-SI,:: Up at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
-Favorite rule,Trump approval,2026-12-06T19:32,,KXTRUMPAPPROVE-26DEC07-E38.6,"Will Trump's RCP approval average be exactly 38.6 on Dec 7, 2026?",NO,NO,0.97,10,9.73,22.4,open,,,
+Favorite rule,Trump approval,2026-12-06T19:32,2026-12-07T18:02,KXTRUMPAPPROVE-26DEC07-E38.6,"Will Trump's RCP approval average be exactly 38.6 on Dec 7, 2026?",NO,NO,0.97,10,9.73,22.4,settled,no,1,0.27
 Gas trader,Gas state change,2026-12-06T20:01,2026-12-07T16:46,KXAAAGASCDMD-26DEC07-SI,:: Up at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.97,10,9.73,,settled,no,1,0.27
 Gas trader,Gas state change,2026-12-06T20:01,2026-12-07T16:46,KXAAAGASCDMD-26DEC07-LD,:: Down 1.5¢/gal or more,NO,NO,0.95,10,9.54,,settled,no,1,0.46
 Gas trader,Gas state change,2026-12-06T20:01,2026-12-07T16:46,KXAAAGASCDMO-26DEC07-SI,:: Up at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.97,10,9.73,,settled,no,1,0.27
 Gas trader,Gas state change,2026-12-06T20:01,2026-12-07T16:46,KXAAAGASCDVA-26DEC07-SI,:: Up at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.97,10,9.73,,settled,no,1,0.27
 Favorite rule,TSA weekly,2026-12-06T20:32,2026-12-07T14:02,KXTSAW-26DEC06-A2.30,Will more than 2300000 people be **screened by the TSA** on average this week? | 2.3 million,YES,YES,0.71,14,10.15,8.4,settled,no,0,-10.15
 Favorite rule,TSA daily,2026-12-06T21:02,2026-12-07T14:32,KXTSAD-26DEC06-T2400000,"At least 2,400,000 passengers TSA passenger screenings on December 06, 2026?",YES,YES,0.97,10,9.73,14.9,settled,no,0,-9.73
-Favorite rule,Trump approval,2026-12-06T21:17,,KXTRUMPAPPROVE-26DEC07-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 7, 2026?",NO,NO,0.93,10,9.35,20.7,open,,,
+Favorite rule,Trump approval,2026-12-06T21:17,2026-12-07T18:02,KXTRUMPAPPROVE-26DEC07-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 7, 2026?",NO,NO,0.93,10,9.35,20.7,settled,no,1,0.65
 Gas trader,Gas daily (national),2026-12-06T22:01,2026-12-07T14:31,KXAAAGASD-26DEC07-3.4800,Above 3.4800,NO,NO,0.81,12,9.85,,settled,no,1,2.15
 Gas trader,Gas daily (national),2026-12-06T22:01,2026-12-07T14:31,KXAAAGASD-26DEC07-3.4750,Above 3.4750,YES,YES,0.98,10,9.82,,settled,yes,1,0.18
-Favorite rule,Trump approval,2026-12-06T22:02,,KXTRUMPAPPROVE-26DEC07-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 7, 2026?",NO,NO,0.84,11,9.35,19.9,open,,,
-Favorite rule,Trump approval,2026-12-06T22:32,,KXTRUMPAPPROVE-26DEC07-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 7, 2026?",NO,NO,0.94,10,9.44,19.4,open,,,
-Favorite rule,Trump approval,2026-12-06T22:32,,KXTRUMPAPPROVE-26DEC07-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 7, 2026?",NO,NO,0.83,12,10.08,19.4,open,,,
+Favorite rule,Trump approval,2026-12-06T22:02,2026-12-07T18:02,KXTRUMPAPPROVE-26DEC07-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 7, 2026?",NO,NO,0.84,11,9.35,19.9,settled,no,1,1.65
+Favorite rule,Trump approval,2026-12-06T22:32,2026-12-07T18:02,KXTRUMPAPPROVE-26DEC07-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 7, 2026?",NO,NO,0.94,10,9.44,19.4,settled,no,1,0.56
+Favorite rule,Trump approval,2026-12-06T22:32,2026-12-07T18:02,KXTRUMPAPPROVE-26DEC07-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 7, 2026?",NO,NO,0.83,12,10.08,19.4,settled,no,1,1.92
 Polymarket favorite,Polymarket: sports v3,2026-12-06T23:02,2026-12-07T17:47,5339865,Will Abha Saudi Club win on 2026-10-19?,NO,No,0.7,14,10.01,14.6,settled,No,1,3.99
 Polymarket favorite,Polymarket: sports v3,2026-12-06T23:02,2026-12-07T17:47,5339866,Will Abha Saudi Club vs. Al Kholood Saudi Club end in a draw?,NO,No,0.73,13,9.67,14.6,settled,Yes,0,-9.67
 Polymarket favorite,Polymarket: sports v3,2026-12-06T23:02,2026-12-07T17:47,5339925,Abha Saudi Club leading at halftime?,NO,No,0.76,13,10.04,14.6,settled,No,1,2.96
@@ -334,7 +334,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-07T12:47,,6935171,Devils vs. R
 Polymarket favorite,Polymarket: sports v3,2026-12-07T12:47,,6935172,Capitals vs. Canucks,0,Capitals,0.73,13,9.67,13.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-07T12:47,,6935173,Capitals vs. Canucks: O/U 4.5,0,Over,0.83,12,10.06,13.2,open,,,
 Polymarket favorite,Polymarket: politics elections,2026-12-07T13:17,,6618885,Will Jean-Sébastien Vallée win the 2026 Rosemont—La Petite-Patrie by-election?,YES,Yes,0.83,12,10.06,10.7,open,,,
-Favorite rule,Trump approval,2026-12-07T14:32,,KXTRUMPAPPROVE-26DEC07-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 7, 2026?",NO,NO,0.71,14,10.15,3.4,open,,,
+Favorite rule,Trump approval,2026-12-07T14:32,2026-12-07T18:02,KXTRUMPAPPROVE-26DEC07-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 7, 2026?",NO,NO,0.71,14,10.15,3.4,settled,yes,0,-10.15
 Favorite rule,TSA daily,2026-12-07T14:47,,KXTSAD-26DEC07-T2300000,"At least 2,300,000 passengers TSA passenger screenings on December 07, 2026?",YES,YES,0.76,13,10.05,21.2,open,,,
 Favorite rule,Diesel,2026-12-07T15:32,,KXDIESELD-26DEC08-T5.435,"Will Diesel Price on December 8, 2026 be above $5.435?",YES,YES,0.93,10,9.35,13.4,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,,7279836,William & Mary Tribe vs. Ole Miss Rebels,1,Ole Miss Rebels,0.967,10,9.69,9.5,open,,,
@@ -357,3 +357,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-07T17:02,,7280116,George Mason
 Polymarket favorite,Polymarket: sports v3,2026-12-07T17:02,,7280136,Memphis Tigers vs. Louisiana Tech Bulldogs (W),1,Louisiana Tech Bulldogs,0.76,13,10.04,7.5,open,,,
 Favorite rule,Diesel,2026-12-07T17:32,,KXDIESELD-26DEC08-T5.450,"Will Diesel Price on December 8, 2026 be above $5.450?",NO,NO,0.96,10,9.63,11.4,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-07T17:32,,7280126,Coppin State Eagles vs. UMBC Retrievers (W),1,UMBC Retrievers,0.977,10,9.78,5.5,open,,,
+Favorite rule,Trump approval,2026-12-07T18:02,,KXTRUMPAPPROVE-26DEC08-U38.0,"Will Trump's RCP approval average be below 38.0 on Dec 8, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
+Favorite rule,Trump approval,2026-12-07T18:02,,KXTRUMPAPPROVE-26DEC08-E38.6,"Will Trump's RCP approval average be exactly 38.6 on Dec 8, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
+Favorite rule,Trump approval,2026-12-07T18:02,,KXTRUMPAPPROVE-26DEC08-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 8, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
+Favorite rule,Trump approval,2026-12-07T18:02,,KXTRUMPAPPROVE-26DEC08-A38.6,"Will Trump's RCP approval average be above 38.6 on Dec 8, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,

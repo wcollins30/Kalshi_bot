@@ -167,3 +167,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-07T14:32:00+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC07,KXTRUMPAPPROVE-26DEC07-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 7, 2026?",NO,0.71,14,0.21,10.15,51.4,0.03,3.4,open,,,,,,
 2026-12-07T14:47:00+00:00,KXTSAD,KXTSAD-26DEC07,KXTSAD-26DEC07-T2300000,"At least 2,300,000 passengers TSA passenger screenings on December 07, 2026?",YES,0.76,13,0.17,10.05,20.0,0.03,21.2,open,,,,,,
 2026-12-07T15:32:01+00:00,KXDIESELD,KXDIESELD-26DEC08,KXDIESELD-26DEC08-T5.435,"Will Diesel Price on December 8, 2026 be above $5.435?",YES,0.93,10,0.05,9.35,1000.65,0.01,13.4,open,,,,,,
+2026-12-07T15:47:01+00:00,KXTSAD,KXTSAD-26DEC07,KXTSAD-26DEC07-T2400000,"At least 2,400,000 passengers TSA passenger screenings on December 07, 2026?",NO,0.84,11,0.11,9.35,200.0,0.02,20.2,open,,,,,,

@@ -216,7 +216,7 @@ Favorite rule,Rain,2026-12-06T05:02,2026-12-07T13:02,KXRAIN-26DEC06-PVD,"Will it
 Favorite rule,Rain,2026-12-06T05:02,2026-12-07T13:02,KXRAIN-26DEC06-ORL,"Will it rain in Orlando on Dec 6, 2026?",NO,No rain,0.98,10,9.82,24.0,settled,no,1,0.18
 Favorite rule,Rain,2026-12-06T05:02,2026-12-07T13:02,KXRAIN-26DEC06-MIA,"Will it rain in Miami on Dec 6, 2026?",NO,No rain,0.98,10,9.82,24.0,settled,no,1,0.18
 Favorite rule,Rain,2026-12-06T05:02,2026-12-07T13:02,KXRAIN-26DEC06-BOS,"Will it rain in Boston on Dec 6, 2026?",NO,No rain,0.85,11,9.45,24.0,settled,no,1,1.55
-Favorite rule,TSA weekly,2026-12-06T05:02,,KXTSAW-26DEC06-A2.25,Will more than 2250000 people be **screened by the TSA** on average this week? | 2.25 million,YES,YES,0.98,10,9.82,23.9,open,,,
+Favorite rule,TSA weekly,2026-12-06T05:02,2026-12-07T14:02,KXTSAW-26DEC06-A2.25,Will more than 2250000 people be **screened by the TSA** on average this week? | 2.25 million,YES,YES,0.98,10,9.82,23.9,settled,yes,1,0.18
 Rain storm filter,Rain,2026-12-06T05:02,2026-12-07T13:02,KXRAIN-26DEC06-WPB,Rain in WPB on 2026-12-06,NO,No rain,0.96,10,9.63,24.0,settled,no,1,0.37
 Rain storm filter,Rain,2026-12-06T05:02,2026-12-07T13:02,KXRAIN-26DEC06-PVD,Rain in PVD on 2026-12-06,NO,No rain,0.78,12,9.51,24.0,settled,no,1,2.49
 Rain storm filter,Rain,2026-12-06T05:02,2026-12-07T13:02,KXRAIN-26DEC06-ORL,Rain in ORL on 2026-12-06,NO,No rain,0.98,10,9.82,24.0,settled,no,1,0.18
@@ -255,7 +255,7 @@ Gas trader,Gas state change,2026-12-06T20:01,,KXAAAGASCDMD-26DEC07-SI,:: Up at l
 Gas trader,Gas state change,2026-12-06T20:01,,KXAAAGASCDMD-26DEC07-LD,:: Down 1.5¢/gal or more,NO,NO,0.95,10,9.54,,open,,,
 Gas trader,Gas state change,2026-12-06T20:01,,KXAAAGASCDMO-26DEC07-SI,:: Up at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.97,10,9.73,,open,,,
 Gas trader,Gas state change,2026-12-06T20:01,,KXAAAGASCDVA-26DEC07-SI,:: Up at least 0.5¢ but less than 1.5¢/gal,NO,NO,0.97,10,9.73,,open,,,
-Favorite rule,TSA weekly,2026-12-06T20:32,,KXTSAW-26DEC06-A2.30,Will more than 2300000 people be **screened by the TSA** on average this week? | 2.3 million,YES,YES,0.71,14,10.15,8.4,open,,,
+Favorite rule,TSA weekly,2026-12-06T20:32,2026-12-07T14:02,KXTSAW-26DEC06-A2.30,Will more than 2300000 people be **screened by the TSA** on average this week? | 2.3 million,YES,YES,0.71,14,10.15,8.4,settled,no,0,-10.15
 Favorite rule,TSA daily,2026-12-06T21:02,,KXTSAD-26DEC06-T2400000,"At least 2,400,000 passengers TSA passenger screenings on December 06, 2026?",YES,YES,0.97,10,9.73,14.9,open,,,
 Favorite rule,Trump approval,2026-12-06T21:17,,KXTRUMPAPPROVE-26DEC07-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 7, 2026?",NO,NO,0.93,10,9.35,20.7,open,,,
 Gas trader,Gas daily (national),2026-12-06T22:01,,KXAAAGASD-26DEC07-3.4800,Above 3.4800,NO,NO,0.81,12,9.85,,open,,,

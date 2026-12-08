@@ -320,9 +320,9 @@ Favorite rule,Rain,2026-12-07T08:17,,KXRAIN-26DEC07-SEA,"Will it rain in Seattle
 Polymarket favorite,Polymarket: sports v3,2026-12-07T08:17,2026-12-07T17:47,5346917,Spread: Al Kholood Saudi Club (-3.5),1,Abha Saudi Club,0.98,10,9.81,5.4,settled,Abha Saudi Club,1,0.19
 Polymarket favorite,Polymarket: sports v3,2026-12-07T09:17,2026-12-07T17:47,5339938,Exact Score: Abha Saudi Club 1 - 2 Al Kholood Saudi Club?,NO,No,0.91,10,9.14,4.4,settled,No,1,0.85
 Polymarket favorite,Polymarket: sports v3,2026-12-07T12:32,2026-12-07T17:47,5346941,Abha Saudi Club vs. Al Kholood Saudi Club: Abha Saudi Club O/U 1.5,1,Under,0.7,14,10.01,1.1,settled,Under,1,3.99
-Polymarket favorite,Polymarket: politics elections,2026-12-07T12:47,,6618794,Will Kevin Davis win the 2026 Brantford—Brant South by-election?,NO,No,0.952,10,9.54,11.2,open,,,
+Polymarket favorite,Polymarket: politics elections,2026-12-07T12:47,2026-12-08T06:07,6618794,Will Kevin Davis win the 2026 Brantford—Brant South by-election?,NO,No,0.952,10,9.54,11.2,settled,No,1,0.46
 Polymarket favorite,Polymarket: politics elections,2026-12-07T12:47,,6618795,Will Joy O'Donnell win the 2026 Brantford—Brant South by-election?,YES,Yes,0.94,10,9.43,11.2,open,,,
-Polymarket favorite,Polymarket: politics elections,2026-12-07T12:47,,6618881,Will Pierre Céré win the 2026 Rosemont—La Petite-Patrie by-election?,NO,No,0.83,12,10.06,11.2,open,,,
+Polymarket favorite,Polymarket: politics elections,2026-12-07T12:47,2026-12-08T06:07,6618881,Will Pierre Céré win the 2026 Rosemont—La Petite-Patrie by-election?,NO,No,0.83,12,10.06,11.2,settled,Yes,0,-10.06
 Polymarket favorite,Polymarket: politics elections,2026-12-07T12:47,2026-12-08T05:47,6618898,Will Chantal Soucy win the 2026 Saint-Hyacinthe—Bagot—Acton by-election?,NO,No,0.75,13,9.91,11.2,settled,Yes,0,-9.91
 Polymarket favorite,Polymarket: politics elections,2026-12-07T12:47,2026-12-08T05:47,6618899,Will Caroline Émond win the 2026 Saint-Hyacinthe—Bagot—Acton by-election?,YES,Yes,0.76,13,10.04,11.2,settled,No,0,-10.04
 Polymarket favorite,Polymarket: sports v3,2026-12-07T12:47,2026-12-07T21:17,6935156,Avalanche vs. Islanders: O/U 4.5,0,Over,0.8,12,9.72,5.2,settled,Under,0,-9.72
@@ -333,7 +333,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-07T12:47,2026-12-08T01:47,6935
 Polymarket favorite,Polymarket: sports v3,2026-12-07T12:47,2026-12-08T02:02,6935171,Devils vs. Rangers: O/U 7.5,1,Under,0.75,13,9.91,11.2,settled,Over,0,-9.91
 Polymarket favorite,Polymarket: sports v3,2026-12-07T12:47,2026-12-08T05:07,6935172,Capitals vs. Canucks,0,Capitals,0.73,13,9.67,13.2,settled,Capitals,1,3.33
 Polymarket favorite,Polymarket: sports v3,2026-12-07T12:47,2026-12-08T05:07,6935173,Capitals vs. Canucks: O/U 4.5,0,Over,0.83,12,10.06,13.2,settled,Over,1,1.94
-Polymarket favorite,Polymarket: politics elections,2026-12-07T13:17,,6618885,Will Jean-Sébastien Vallée win the 2026 Rosemont—La Petite-Patrie by-election?,YES,Yes,0.83,12,10.06,10.7,open,,,
+Polymarket favorite,Polymarket: politics elections,2026-12-07T13:17,2026-12-08T06:07,6618885,Will Jean-Sébastien Vallée win the 2026 Rosemont—La Petite-Patrie by-election?,YES,Yes,0.83,12,10.06,10.7,settled,No,0,-10.06
 Favorite rule,Trump approval,2026-12-07T14:32,2026-12-07T18:02,KXTRUMPAPPROVE-26DEC07-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 7, 2026?",NO,NO,0.71,14,10.15,3.4,settled,yes,0,-10.15
 Favorite rule,TSA daily,2026-12-07T14:47,,KXTSAD-26DEC07-T2300000,"At least 2,300,000 passengers TSA passenger screenings on December 07, 2026?",YES,YES,0.76,13,10.05,21.2,open,,,
 Favorite rule,Diesel,2026-12-07T15:32,,KXDIESELD-26DEC08-T5.435,"Will Diesel Price on December 8, 2026 be above $5.435?",YES,YES,0.93,10,9.35,13.4,open,,,
@@ -457,3 +457,11 @@ Rain storm filter,Rain,2026-12-08T05:02,,KXRAIN-26DEC08-WPB,Rain in WPB on 2026-
 Rain storm filter,Rain,2026-12-08T05:02,,KXRAIN-26DEC08-MIA,Rain in MIA on 2026-12-08,NO,No rain,0.96,10,9.63,24.0,open,,,
 Favorite rule,Rain,2026-12-08T05:17,,KXRAIN-26DEC08-ORL,"Will it rain in Orlando on Dec 8, 2026?",NO,No rain,0.79,12,9.62,23.7,open,,,
 Polymarket favorite,Polymarket: economics,2026-12-08T05:32,,6991538,Will China's monthly inflation increase by ≥0.4% in November?,NO,No,0.98,10,9.8,20.0,open,,,
+Favorite rule,Rain,2026-12-08T06:02,,KXRAIN-26DEC08-SATX,"Will it rain in San Antonio on Dec 8, 2026?",NO,No rain,0.82,12,9.97,24.0,open,,,
+Favorite rule,Rain,2026-12-08T06:02,,KXRAIN-26DEC08-NOLA,"Will it rain in New Orleans on Dec 8, 2026?",NO,No rain,0.97,10,9.73,24.0,open,,,
+Favorite rule,Rain,2026-12-08T06:02,,KXRAIN-26DEC08-HOU,"Will it rain in Houston on Dec 8, 2026?",NO,No rain,0.79,12,9.62,24.0,open,,,
+Favorite rule,Rain,2026-12-08T06:02,,KXRAIN-26DEC08-AUS,"Will it rain in Austin on Dec 8, 2026?",NO,No rain,0.76,13,10.05,24.0,open,,,
+Rain storm filter,Rain,2026-12-08T06:02,,KXRAIN-26DEC08-SATX,Rain in SATX on 2026-12-08,NO,No rain,0.82,12,9.97,24.0,open,,,
+Rain storm filter,Rain,2026-12-08T06:02,,KXRAIN-26DEC08-NOLA,Rain in NOLA on 2026-12-08,NO,No rain,0.98,10,9.82,24.0,open,,,
+Rain storm filter,Rain,2026-12-08T06:02,,KXRAIN-26DEC08-HOU,Rain in HOU on 2026-12-08,NO,No rain,0.8,12,9.74,24.0,open,,,
+Rain storm filter,Rain,2026-12-08T06:02,,KXRAIN-26DEC08-AUS,Rain in AUS on 2026-12-08,NO,No rain,0.76,13,10.05,24.0,open,,,

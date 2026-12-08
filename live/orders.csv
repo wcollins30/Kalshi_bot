@@ -87,3 +87,5 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-08T06:02:05+00:00,demo,KXRAIN-26DEC08-AUS,no,0.76,13,pb-fcc4f612a036046134c865d0,filled,,13.0,0.76,10.05,0.0,01a2543e-b348-7d99-9910-c161048628a1
 2026-12-08T07:32:03+00:00,demo,KXRAIN-26DEC08-CLL,no,0.7,14,pb-9abf5cd79ab55a38e1b136ae,filled,,14.0,0.7,10.01,0.0,01a25491-1138-70f0-8cb1-373f29dbf437
 2026-12-08T08:02:02+00:00,demo,KXRAIN-26DEC08-TPA,no,0.82,12,pb-4cbcba8fa155a5ae780ec5c7,no_fill,,0.0,0.0,0.0,,01a254ac-8490-7480-8512-afa8ba36d28f
+2026-12-08T13:17:03+00:00,demo,KXDIESELD-26DEC09-T5.415,no,0.96,10,pb-b6d3a8a09bf45eaf3c27d219,no_fill,,0.0,0.0,0.0,,01a255cc-ec98-7c17-90ba-a9314e6f10fa
+2026-12-08T13:17:03+00:00,demo,KXDIESELD-26DEC09-T5.395,yes,0.98,10,pb-e31a3da50c5b7dae6e4c70b0,no_fill,,0.0,0.0,0.0,,01a255cc-f080-7690-bf60-9fce93f83c98

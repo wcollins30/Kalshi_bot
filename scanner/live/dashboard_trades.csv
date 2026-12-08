@@ -336,7 +336,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-07T12:47,2026-12-08T05:07,6935
 Polymarket favorite,Polymarket: politics elections,2026-12-07T13:17,2026-12-08T06:07,6618885,Will Jean-Sébastien Vallée win the 2026 Rosemont—La Petite-Patrie by-election?,YES,Yes,0.83,12,10.06,10.7,settled,No,0,-10.06
 Favorite rule,Trump approval,2026-12-07T14:32,2026-12-07T18:02,KXTRUMPAPPROVE-26DEC07-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 7, 2026?",NO,NO,0.71,14,10.15,3.4,settled,yes,0,-10.15
 Favorite rule,TSA daily,2026-12-07T14:47,,KXTSAD-26DEC07-T2300000,"At least 2,300,000 passengers TSA passenger screenings on December 07, 2026?",YES,YES,0.76,13,10.05,21.2,open,,,
-Favorite rule,Diesel,2026-12-07T15:32,,KXDIESELD-26DEC08-T5.435,"Will Diesel Price on December 8, 2026 be above $5.435?",YES,YES,0.93,10,9.35,13.4,open,,,
+Favorite rule,Diesel,2026-12-07T15:32,2026-12-08T12:02,KXDIESELD-26DEC08-T5.435,"Will Diesel Price on December 8, 2026 be above $5.435?",YES,YES,0.93,10,9.35,13.4,settled,yes,1,0.65
 Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,2026-12-08T05:32,7279836,William & Mary Tribe vs. Ole Miss Rebels,1,Ole Miss Rebels,0.967,10,9.69,9.5,settled,Ole Miss Rebels,1,0.31
 Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,2026-12-08T04:17,7279838,Fairleigh Dickinson Knights vs. Fordham Rams,1,Fordham Rams,0.93,10,9.34,8.5,settled,Fordham Rams,1,0.66
 Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,2026-12-08T04:17,7279840,Alabama A&M Bulldogs vs. Mississippi State Bulldogs,1,Mississippi State Bulldogs,0.98,10,9.81,8.5,settled,Mississippi State Bulldogs,1,0.19
@@ -352,10 +352,10 @@ Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,2026-12-08T04:32,7280
 Favorite rule,TSA daily,2026-12-07T15:47,,KXTSAD-26DEC07-T2400000,"At least 2,400,000 passengers TSA passenger screenings on December 07, 2026?",NO,NO,0.84,11,9.35,20.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-07T16:02,2026-12-08T05:07,6935176,Capitals vs. Canucks: O/U 7.5,1,Under,0.7,14,10.01,10.0,settled,Under,1,3.99
 Polymarket favorite,Polymarket: sports v3,2026-12-07T16:47,2026-12-08T07:32,7280090,California Golden Bears vs. Loyola Marymount Lions (W),0,California Golden Bears,0.81,12,9.83,10.7,settled,California Golden Bears,1,2.17
-Favorite rule,Diesel,2026-12-07T17:02,,KXDIESELD-26DEC08-T5.445,"Will Diesel Price on December 8, 2026 be above $5.445?",NO,NO,0.89,11,9.87,11.9,open,,,
+Favorite rule,Diesel,2026-12-07T17:02,2026-12-08T12:02,KXDIESELD-26DEC08-T5.445,"Will Diesel Price on December 8, 2026 be above $5.445?",NO,NO,0.89,11,9.87,11.9,settled,no,1,1.13
 Polymarket favorite,Polymarket: sports v3,2026-12-07T17:02,2026-12-08T03:02,7280116,George Mason Patriots vs. Navy Midshipmen (W),0,George Mason Patriots,0.76,13,10.04,6.0,settled,George Mason Patriots,1,2.96
 Polymarket favorite,Polymarket: sports v3,2026-12-07T17:02,2026-12-08T04:47,7280136,Memphis Tigers vs. Louisiana Tech Bulldogs (W),1,Louisiana Tech Bulldogs,0.76,13,10.04,7.5,settled,Louisiana Tech Bulldogs,1,2.96
-Favorite rule,Diesel,2026-12-07T17:32,,KXDIESELD-26DEC08-T5.450,"Will Diesel Price on December 8, 2026 be above $5.450?",NO,NO,0.96,10,9.63,11.4,open,,,
+Favorite rule,Diesel,2026-12-07T17:32,2026-12-08T12:02,KXDIESELD-26DEC08-T5.450,"Will Diesel Price on December 8, 2026 be above $5.450?",NO,NO,0.96,10,9.63,11.4,settled,no,1,0.37
 Polymarket favorite,Polymarket: sports v3,2026-12-07T17:32,2026-12-08T03:02,7280126,Coppin State Eagles vs. UMBC Retrievers (W),1,UMBC Retrievers,0.977,10,9.78,5.5,settled,UMBC Retrievers,1,0.22
 Favorite rule,Trump approval,2026-12-07T18:02,,KXTRUMPAPPROVE-26DEC08-U38.0,"Will Trump's RCP approval average be below 38.0 on Dec 8, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
 Favorite rule,Trump approval,2026-12-07T18:02,,KXTRUMPAPPROVE-26DEC08-E38.6,"Will Trump's RCP approval average be exactly 38.6 on Dec 8, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
@@ -364,10 +364,10 @@ Favorite rule,Trump approval,2026-12-07T18:02,,KXTRUMPAPPROVE-26DEC08-A38.6,"Wil
 Favorite rule,Trump approval,2026-12-07T18:17,,KXTRUMPAPPROVE-26DEC08-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 8, 2026?",NO,NO,0.94,10,9.44,23.7,open,,,
 Favorite rule,TSA daily,2026-12-07T18:32,,KXTSAD-26DEC07-T2500000,"At least 2,500,000 passengers TSA passenger screenings on December 07, 2026?",NO,NO,0.96,10,9.63,17.4,open,,,
 Favorite rule,Trump approval,2026-12-07T18:47,,KXTRUMPAPPROVE-26DEC08-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 8, 2026?",NO,NO,0.75,13,9.93,23.2,open,,,
-Favorite rule,Diesel,2026-12-07T19:17,,KXDIESELD-26DEC08-T5.440,"Will Diesel Price on December 8, 2026 be above $5.440?",YES,YES,0.72,13,9.55,9.7,open,,,
+Favorite rule,Diesel,2026-12-07T19:17,2026-12-08T12:02,KXDIESELD-26DEC08-T5.440,"Will Diesel Price on December 8, 2026 be above $5.440?",YES,YES,0.72,13,9.55,9.7,settled,yes,1,3.45
 Favorite rule,Trump approval,2026-12-07T20:47,,KXTRUMPAPPROVE-26DEC08-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 8, 2026?",NO,NO,0.94,10,9.44,21.2,open,,,
 Favorite rule,Trump approval,2026-12-07T21:02,,KXTRUMPAPPROVE-26DEC08-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 8, 2026?",NO,NO,0.84,11,9.35,20.9,open,,,
-Gas trader,Gas daily (national),2026-12-07T22:01,,KXAAAGASD-26DEC08-3.4600,Above 3.4600,NO,NO,0.87,11,9.66,,open,,,
+Gas trader,Gas daily (national),2026-12-07T22:01,2026-12-08T12:01,KXAAAGASD-26DEC08-3.4600,Above 3.4600,NO,NO,0.87,11,9.66,,settled,no,1,1.34
 Polymarket favorite,Polymarket: sports v3,2026-12-07T22:02,2026-12-08T04:32,7318278,Spread: Cowboys (-1.5),1,Seahawks,0.74,13,9.79,3.2,settled,Seahawks,1,3.21
 Polymarket favorite,Polymarket: sports v3,2026-12-07T22:02,2026-12-08T04:32,7318279,Spread: Cowboys (-2.5),1,Seahawks,0.76,13,10.04,3.2,settled,Seahawks,1,2.96
 Polymarket favorite,Polymarket: sports v3,2026-12-07T22:02,2026-12-08T04:32,7318280,Spread: Cowboys (-3.5),1,Seahawks,0.83,12,10.06,3.2,settled,Seahawks,1,1.94
@@ -438,7 +438,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-08T01:02,,7302584,Nebraska Cor
 Polymarket favorite,Polymarket: sports v3,2026-12-08T01:17,,7302591,Texas-Rio Grande Valley Vaqueros vs. Texas State Bobcats,1,Texas State Bobcats,0.95,10,9.53,23.7,open,,,
 Polymarket favorite,Polymarket: economics,2026-12-08T01:32,,6991534,Will China's monthly inflation increase by ≤0.0% in November?,YES,Yes,0.96,10,9.6,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-08T01:32,,7302519,Hampton Pirates vs. Wake Forest Demon Deacons,1,Wake Forest Demon Deacons,0.977,10,9.78,22.5,open,,,
-Gas trader,Gas daily (national),2026-12-08T01:46,,KXAAAGASD-26DEC08-3.4650,Above 3.4650,NO,NO,0.97,10,9.73,,open,,,
+Gas trader,Gas daily (national),2026-12-08T01:46,2026-12-08T12:01,KXAAAGASD-26DEC08-3.4650,Above 3.4650,NO,NO,0.97,10,9.73,,settled,no,1,0.27
 Polymarket favorite,Polymarket: economics,2026-12-08T01:47,,6991595,Will China’s CPI increase by between 0.7% and 0.8% over the 12 month period ending in November 2026?,NO,No,0.916,10,9.17,23.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-08T02:02,,7302518,IU Indy Jaguars vs. Kansas State Wildcats,1,Kansas State Wildcats,0.95,10,9.53,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-08T02:02,,7302520,Colgate Raiders vs. Syracuse Orange,1,Syracuse Orange,0.9,11,9.96,22.0,open,,,

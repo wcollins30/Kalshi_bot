@@ -471,3 +471,4 @@ Favorite rule,Rain,2026-12-08T08:02,,KXRAIN-26DEC08-TPA,"Will it rain in Tampa o
 Rain storm filter,Rain,2026-12-08T08:17,,KXRAIN-26DEC08-TPA,Rain in TPA on 2026-12-08,NO,No rain,0.98,10,9.82,20.7,open,,,
 Favorite rule,Diesel,2026-12-08T13:17,,KXDIESELD-26DEC09-T5.415,"Will Diesel Price on December 9, 2026 be above $5.415?",NO,NO,0.96,10,9.63,15.7,open,,,
 Favorite rule,Diesel,2026-12-08T13:17,,KXDIESELD-26DEC09-T5.395,"Will Diesel Price on December 9, 2026 be above $5.395?",YES,YES,0.98,10,9.82,15.7,open,,,
+Favorite rule,Diesel,2026-12-08T13:32,,KXDIESELD-26DEC09-T5.400,"Will Diesel Price on December 9, 2026 be above $5.400?",YES,YES,0.82,12,9.97,15.4,open,,,

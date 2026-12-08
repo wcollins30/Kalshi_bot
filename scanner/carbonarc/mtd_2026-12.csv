@@ -704,11 +704,11 @@ prism_id,entity,kind,date,value
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Facebook,share,2026-12-03,32.01
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Facebook,share,2026-12-04,32.05
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Facebook,share,2026-12-05,32.1
-6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Facebook,yoy,2026-12-01,101.66
-6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Facebook,yoy,2026-12-02,101.31
-6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Facebook,yoy,2026-12-03,101.05
-6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Facebook,yoy,2026-12-04,100.95
-6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Facebook,yoy,2026-12-05,100.86
+6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Facebook,yoy,2026-12-01,226.33
+6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Facebook,yoy,2026-12-02,225.02
+6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Facebook,yoy,2026-12-03,224.5
+6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Facebook,yoy,2026-12-04,224.29
+6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Facebook,yoy,2026-12-05,224.18
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Instagram,share,2026-12-01,26.05
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Instagram,share,2026-12-02,26.15
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Instagram,share,2026-12-03,26.14
@@ -1832,11 +1832,11 @@ fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,share,2026-12-02,28.32
 fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,share,2026-12-03,28.18
 fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,share,2026-12-04,28.42
 fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,share,2026-12-05,29.06
-fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,yoy,2026-12-01,56.73
-fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,yoy,2026-12-02,46.8
-fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,yoy,2026-12-03,46.76
-fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,yoy,2026-12-04,46.17
-fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,yoy,2026-12-05,46.55
+fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,yoy,2026-12-01,133.81
+fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,yoy,2026-12-02,115.55
+fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,yoy,2026-12-03,113.15
+fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,yoy,2026-12-04,113.32
+fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,yoy,2026-12-05,114.52
 fba7a204-cb75-490a-b49b-d8595b986eff,Grok: AI Assistant,share,2026-12-01,4.66
 fba7a204-cb75-490a-b49b-d8595b986eff,Grok: AI Assistant,share,2026-12-02,4.76
 fba7a204-cb75-490a-b49b-d8595b986eff,Grok: AI Assistant,share,2026-12-03,4.44

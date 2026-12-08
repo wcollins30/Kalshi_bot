@@ -32057,3 +32057,440 @@ time,venue,id,question,bid,ask,close
 2026-12-08T06:13+00:00,futures,ZQK27.CBT,"Fed funds average May 2027, implied 4.565%",4.565,4.565,2027-05-01T06:13:04.334932+00:00
 2026-12-08T06:13+00:00,futures,ZQM27.CBT,"Fed funds average Jun 2027, implied 4.635%",4.635,4.635,2027-06-01T06:13:04.334932+00:00
 2026-12-08T06:13+00:00,futures,ZQN27.CBT,"Fed funds average Jul 2027, implied 4.665%",4.665,4.665,2027-07-01T06:13:04.334932+00:00
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-28JAN-H26,Will the Federal Reserve Hike rates by >25bps at their January 2028 meeting? Hike >25bps,0.03,0.12,2028-01-26T18:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-28JAN-H25,Will the Federal Reserve Hike rates by 25bps at their January 2028 meeting? Hike 25bps,0.17,0.32,2028-01-26T18:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-28JAN-H0,Will the Federal Reserve Hike rates by 0bps at their January 2028 meeting? Fed maintains rate,0.63,0.7,2028-01-26T18:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-28JAN-C26,Will the Federal Reserve Cut rates by >25bps at their January 2028 meeting? Cut >25bps,0.0,0.03,2028-01-26T18:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-28JAN-C25,Will the Federal Reserve Cut rates by 25bps at their January 2028 meeting? Cut 25bps,0.06,0.13,2028-01-26T18:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27DEC-H26,Will the Federal Reserve Hike rates by >25bps at their December 2027 meeting? Hike >25bps,0.0,0.02,2027-12-08T18:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27DEC-H25,Will the Federal Reserve Hike rates by 25bps at their December 2027 meeting? Hike 25bps,0.0,0.04,2027-12-08T18:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27DEC-H0,Will the Federal Reserve Hike rates by 0bps at their December 2027 meeting? Fed maintains rate,0.9,0.93,2027-12-08T18:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27DEC-C26,Will the Federal Reserve Cut rates by >25bps at their December 2027 meeting? Cut >25bps,0.01,0.06,2027-12-08T18:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27DEC-C25,Will the Federal Reserve Cut rates by 25bps at their December 2027 meeting? Cut 25bps,0.06,0.08,2027-12-08T18:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27OCT-H26,Will the Federal Reserve Hike rates by >25bps at their October 2027 meeting? Hike >25bps,0.0,0.02,2027-10-27T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27OCT-H25,Will the Federal Reserve Hike rates by 25bps at their October 2027 meeting? Hike 25bps,0.01,0.02,2027-10-27T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27OCT-H0,Will the Federal Reserve Hike rates by 0bps at their October 2027 meeting? Fed maintains rate,0.9,0.93,2027-10-27T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27OCT-C26,Will the Federal Reserve Cut rates by >25bps at their October 2027 meeting? Cut >25bps,0.0,0.04,2027-10-27T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27OCT-C25,Will the Federal Reserve Cut rates by 25bps at their October 2027 meeting? Cut 25bps,0.05,0.09,2027-10-27T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27SEP-H26,Will the Federal Reserve Hike rates by >25bps at their September 2027 meeting? Hike >25bps,0.0,0.01,2027-09-15T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27SEP-H25,Will the Federal Reserve Hike rates by 25bps at their September 2027 meeting? Hike 25bps,0.02,0.05,2027-09-15T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27SEP-H0,Will the Federal Reserve Hike rates by 0bps at their September 2027 meeting? Fed maintains rate,0.84,0.87,2027-09-15T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27SEP-C26,Will the Federal Reserve Cut rates by >25bps at their September 2027 meeting? Cut >25bps,0.05,0.08,2027-09-15T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27SEP-C25,Will the Federal Reserve Cut rates by 25bps at their September 2027 meeting? Cut 25bps,0.06,0.08,2027-09-15T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27JUL-H26,Will the Federal Reserve Hike rates by >25bps at their July 2027 meeting? Hike >25bps,0.0,0.01,2027-07-28T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27JUL-H25,Will the Federal Reserve Hike rates by 25bps at their July 2027 meeting? Hike 25bps,0.02,0.03,2027-07-28T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27JUL-H0,Will the Federal Reserve Hike rates by 0bps at their July 2027 meeting? Fed maintains rate,0.86,0.88,2027-07-28T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27JUL-C26,Will the Federal Reserve Cut rates by >25bps at their July 2027 meeting? Cut >25bps,0.02,0.08,2027-07-28T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27JUL-C25,Will the Federal Reserve Cut rates by 25bps at their July 2027 meeting? Cut 25bps,0.06,0.09,2027-07-28T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27JUN-H26,Will the Federal Reserve Hike rates by >25bps at their June 2027 meeting? Hike >25bps,0.0,0.02,2027-06-09T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27JUN-H25,Will the Federal Reserve Hike rates by 25bps at their June 2027 meeting? Hike 25bps,0.23,0.27,2027-06-09T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27JUN-H0,Will the Federal Reserve Hike rates by 0bps at their June 2027 meeting? Fed maintains rate,0.6,0.63,2027-06-09T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27JUN-C26,Will the Federal Reserve Cut rates by >25bps at their June 2027 meeting? Cut >25bps,0.03,0.06,2027-06-09T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27JUN-C25,Will the Federal Reserve Cut rates by 25bps at their June 2027 meeting? Cut 25bps,0.12,0.15,2027-06-09T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27APR-H26,Will the Federal Reserve Hike rates by >25bps at their April 2027 meeting? Hike >25bps,0.02,0.03,2027-04-28T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27APR-H25,Will the Federal Reserve Hike rates by 25bps at their April 2027 meeting? Hike 25bps,0.19,0.2,2027-04-28T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27APR-H0,Will the Federal Reserve Hike rates by 0bps at their April 2027 meeting? Fed maintains rate,0.62,0.64,2027-04-28T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27APR-C26,Will the Federal Reserve Cut rates by >25bps at their April 2027 meeting? Cut >25bps,0.02,0.04,2027-04-28T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27APR-C25,Will the Federal Reserve Cut rates by 25bps at their April 2027 meeting? Cut 25bps,0.11,0.13,2027-04-28T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27MAR-H26,Will the Federal Reserve Hike rates by >25bps at their March 2027 meeting? Hike >25bps,0.01,0.03,2027-03-17T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27MAR-H25,Will the Federal Reserve Hike rates by 25bps at their March 2027 meeting? Hike 25bps,0.57,0.58,2027-03-17T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27MAR-H0,Will the Federal Reserve Hike rates by 0bps at their March 2027 meeting? Fed maintains rate,0.34,0.36,2027-03-17T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27MAR-C26,Will the Federal Reserve Cut rates by >25bps at their March 2027 meeting? Cut >25bps,0.01,0.03,2027-03-17T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27MAR-C25,Will the Federal Reserve Cut rates by 25bps at their March 2027 meeting? Cut 25bps,0.05,0.07,2027-03-17T17:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27JAN-H26,Will the Federal Reserve Hike rates by >25bps at their January 2027 meeting? Hike >25bps,0.02,0.03,2027-01-27T18:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27JAN-H25,Will the Federal Reserve Hike rates by 25bps at their January 2027 meeting? Hike 25bps,0.55,0.56,2027-01-27T18:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27JAN-H0,Will the Federal Reserve Hike rates by 0bps at their January 2027 meeting? Fed maintains rate,0.41,0.43,2027-01-27T18:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27JAN-C26,Will the Federal Reserve Cut rates by >25bps at their January 2027 meeting? Cut >25bps,0.0,0.01,2027-01-27T18:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-27JAN-C25,Will the Federal Reserve Cut rates by 25bps at their January 2027 meeting? Cut 25bps,0.01,0.02,2027-01-27T18:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-26DEC-H26,Will the Federal Reserve Hike rates by >25bps at their December 2026 meeting? Hike >25bps,0.0,0.01,2026-12-09T18:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-26DEC-H25,Will the Federal Reserve Hike rates by 25bps at their December 2026 meeting? Hike 25bps,0.97,0.98,2026-12-09T18:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-26DEC-H0,Will the Federal Reserve Hike rates by 0bps at their December 2026 meeting? Fed maintains rate,0.01,0.03,2026-12-09T18:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-26DEC-C26,Will the Federal Reserve Cut rates by >25bps at their December 2026 meeting? Cut >25bps,0.0,0.01,2026-12-09T18:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFEDDECISION-26DEC-C25,Will the Federal Reserve Cut rates by 25bps at their December 2026 meeting? Cut 25bps,0.0,0.01,2026-12-09T18:59:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27APR-T6.00,"Will the upper bound of the federal funds rate be above 6.00% following the Fed's Apr 28, 2027 meeting? Above 6.00%",0.01,0.05,2027-04-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27APR-T5.75,"Will the upper bound of the federal funds rate be above 5.75% following the Fed's Apr 28, 2027 meeting? Above 5.75%",0.01,0.07,2027-04-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27APR-T5.50,"Will the upper bound of the federal funds rate be above 5.50% following the Fed's Apr 28, 2027 meeting? Above 5.50%",0.01,0.08,2027-04-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27APR-T5.25,"Will the upper bound of the federal funds rate be above 5.25% following the Fed's Apr 28, 2027 meeting? Above 5.25%",0.03,0.11,2027-04-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27APR-T5.00,"Will the upper bound of the federal funds rate be above 5.00% following the Fed's Apr 28, 2027 meeting? Above 5.00%",0.05,0.15,2027-04-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27APR-T4.75,"Will the upper bound of the federal funds rate be above 4.75% following the Fed's Apr 28, 2027 meeting? Above 4.75%",0.09,0.16,2027-04-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27APR-T4.50,"Will the upper bound of the federal funds rate be above 4.50% following the Fed's Apr 28, 2027 meeting? Above 4.50%",0.26,0.68,2027-04-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27MAR-T6.00,"Will the upper bound of the federal funds rate be above 6.00% following the Fed's Mar 17, 2027 meeting? Above 6.00%",0.0,0.02,2027-03-17T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27MAR-T5.75,"Will the upper bound of the federal funds rate be above 5.75% following the Fed's Mar 17, 2027 meeting? Above 5.75%",0.0,0.02,2027-03-17T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27MAR-T5.50,"Will the upper bound of the federal funds rate be above 5.50% following the Fed's Mar 17, 2027 meeting? Above 5.50%",0.01,0.06,2027-03-17T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27MAR-T5.25,"Will the upper bound of the federal funds rate be above 5.25% following the Fed's Mar 17, 2027 meeting? Above 5.25%",0.01,0.04,2027-03-17T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27MAR-T5.00,"Will the upper bound of the federal funds rate be above 5.00% following the Fed's Mar 17, 2027 meeting? Above 5.00%",0.01,0.03,2027-03-17T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27MAR-T4.75,"Will the upper bound of the federal funds rate be above 4.75% following the Fed's Mar 17, 2027 meeting? Above 4.75%",0.02,0.06,2027-03-17T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27MAR-T4.50,"Will the upper bound of the federal funds rate be above 4.50% following the Fed's Mar 17, 2027 meeting? Above 4.50%",0.17,0.56,2027-03-17T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JAN-T6.00,"Will the upper bound of the federal funds rate be above 6.00% following the Fed's Jan 27, 2027 meeting? Above 6.00%",0.0,0.02,2027-01-27T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JAN-T5.75,"Will the upper bound of the federal funds rate be above 5.75% following the Fed's Jan 27, 2027 meeting? Above 5.75%",0.0,0.02,2027-01-27T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JAN-T5.50,"Will the upper bound of the federal funds rate be above 5.50% following the Fed's Jan 27, 2027 meeting? Above 5.50%",0.0,0.02,2027-01-27T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JAN-T5.25,"Will the upper bound of the federal funds rate be above 5.25% following the Fed's Jan 27, 2027 meeting? Above 5.25%",0.0,0.02,2027-01-27T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JAN-T5.00,"Will the upper bound of the federal funds rate be above 5.00% following the Fed's Jan 27, 2027 meeting? Above 5.00%",0.01,0.03,2027-01-27T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JAN-T4.75,"Will the upper bound of the federal funds rate be above 4.75% following the Fed's Jan 27, 2027 meeting? Above 4.75%",0.01,0.04,2027-01-27T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JAN-T4.50,"Will the upper bound of the federal funds rate be above 4.50% following the Fed's Jan 27, 2027 meeting? Above 4.50%",0.02,0.15,2027-01-27T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-28JAN-T6.00,"Will the upper bound of the federal funds rate be above 6.00% following the Fed's Jan 26, 2028 meeting? Above 6.00%",0.0,0.57,2028-01-26T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-28JAN-T5.75,"Will the upper bound of the federal funds rate be above 5.75% following the Fed's Jan 26, 2028 meeting? Above 5.75%",0.0,0.64,2028-01-26T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-28JAN-T5.50,"Will the upper bound of the federal funds rate be above 5.50% following the Fed's Jan 26, 2028 meeting? Above 5.50%",0.0,0.7,2028-01-26T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-28JAN-T5.25,"Will the upper bound of the federal funds rate be above 5.25% following the Fed's Jan 26, 2028 meeting? Above 5.25%",0.0,0.79,2028-01-26T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-28JAN-T5.00,"Will the upper bound of the federal funds rate be above 5.00% following the Fed's Jan 26, 2028 meeting? Above 5.00%",0.0,0.86,2028-01-26T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-28JAN-T4.75,"Will the upper bound of the federal funds rate be above 4.75% following the Fed's Jan 26, 2028 meeting? Above 4.75%",0.0,0.93,2028-01-26T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-28JAN-T4.50,"Will the upper bound of the federal funds rate be above 4.50% following the Fed's Jan 26, 2028 meeting? Above 4.50%",0.06,0.96,2028-01-26T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-28JAN-T4.25,"Will the upper bound of the federal funds rate be above 4.25% following the Fed's Jan 26, 2028 meeting? Above 4.25%",0.18,1.0,2028-01-26T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-28JAN-T4.00,"Will the upper bound of the federal funds rate be above 4.00% following the Fed's Jan 26, 2028 meeting? Above 4.00%",0.26,1.0,2028-01-26T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-28JAN-T3.75,"Will the upper bound of the federal funds rate be above 3.75% following the Fed's Jan 26, 2028 meeting? Above 3.75%",0.32,1.0,2028-01-26T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-28JAN-T3.50,"Will the upper bound of the federal funds rate be above 3.50% following the Fed's Jan 26, 2028 meeting? Above 3.50%",0.36,1.0,2028-01-26T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-28JAN-T3.25,"Will the upper bound of the federal funds rate be above 3.25% following the Fed's Jan 26, 2028 meeting? Above 3.25%",0.6,1.0,2028-01-26T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-28JAN-T3.00,"Will the upper bound of the federal funds rate be above 3.00% following the Fed's Jan 26, 2028 meeting? Above 3.00%",0.6,1.0,2028-01-26T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-28JAN-T2.75,"Will the upper bound of the federal funds rate be above 2.75% following the Fed's Jan 26, 2028 meeting? Above 2.75%",0.6,1.0,2028-01-26T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-28JAN-T2.50,"Will the upper bound of the federal funds rate be above 2.50% following the Fed's Jan 26, 2028 meeting? Above 2.50%",0.6,1.0,2028-01-26T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-28JAN-T2.25,"Will the upper bound of the federal funds rate be above 2.25% following the Fed's Jan 26, 2028 meeting? Above 2.25%",0.6,1.0,2028-01-26T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-28JAN-T2.00,"Will the upper bound of the federal funds rate be above 2.00% following the Fed's Jan 26, 2028 meeting? Above 2.00%",0.6,1.0,2028-01-26T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-28JAN-T1.75,"Will the upper bound of the federal funds rate be above 1.75% following the Fed's Jan 26, 2028 meeting? Above 1.75%",0.6,1.0,2028-01-26T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-28JAN-T1.50,"Will the upper bound of the federal funds rate be above 1.50% following the Fed's Jan 26, 2028 meeting? Above 1.50%",0.6,1.0,2028-01-26T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-28JAN-T1.25,"Will the upper bound of the federal funds rate be above 1.25% following the Fed's Jan 26, 2028 meeting? Above 1.25%",0.6,1.0,2028-01-26T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-28JAN-T1.00,"Will the upper bound of the federal funds rate be above 1.00% following the Fed's Jan 26, 2028 meeting? Above 1.00%",0.61,1.0,2028-01-26T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-28JAN-T0.75,"Will the upper bound of the federal funds rate be above 0.75% following the Fed's Jan 26, 2028 meeting? Above 0.75%",0.61,1.0,2028-01-26T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-28JAN-T0.50,"Will the upper bound of the federal funds rate be above 0.50% following the Fed's Jan 26, 2028 meeting? Above 0.50%",0.63,1.0,2028-01-26T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-28JAN-T0.25,"Will the upper bound of the federal funds rate be above 0.25% following the Fed's Jan 26, 2028 meeting? Above 0.25%",0.64,1.0,2028-01-26T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-28JAN-T0.00,"Will the upper bound of the federal funds rate be above 0.00% following the Fed's Jan 26, 2028 meeting? Above 0.00%",0.64,1.0,2028-01-26T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27DEC-T6.00,"Will the upper bound of the federal funds rate be above 6.00% following the Fed's Dec 8, 2027 meeting? Above 6.00%",0.0,0.19,2027-12-08T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27DEC-T5.75,"Will the upper bound of the federal funds rate be above 5.75% following the Fed's Dec 8, 2027 meeting? Above 5.75%",0.0,0.16,2027-12-08T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27DEC-T5.50,"Will the upper bound of the federal funds rate be above 5.50% following the Fed's Dec 8, 2027 meeting? Above 5.50%",0.0,0.11,2027-12-08T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27DEC-T5.25,"Will the upper bound of the federal funds rate be above 5.25% following the Fed's Dec 8, 2027 meeting? Above 5.25%",0.0,0.79,2027-12-08T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27DEC-T5.00,"Will the upper bound of the federal funds rate be above 5.00% following the Fed's Dec 8, 2027 meeting? Above 5.00%",0.0,0.75,2027-12-08T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27DEC-T4.75,"Will the upper bound of the federal funds rate be above 4.75% following the Fed's Dec 8, 2027 meeting? Above 4.75%",0.0,0.77,2027-12-08T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27DEC-T4.50,"Will the upper bound of the federal funds rate be above 4.50% following the Fed's Dec 8, 2027 meeting? Above 4.50%",0.06,0.82,2027-12-08T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27DEC-T4.25,"Will the upper bound of the federal funds rate be above 4.25% following the Fed's Dec 8, 2027 meeting? Above 4.25%",0.3,0.83,2027-12-08T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27DEC-T4.00,"Will the upper bound of the federal funds rate be above 4.00% following the Fed's Dec 8, 2027 meeting? Above 4.00%",0.67,0.94,2027-12-08T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27DEC-T3.75,"Will the upper bound of the federal funds rate be above 3.75% following the Fed's Dec 8, 2027 meeting? Above 3.75%",0.32,1.0,2027-12-08T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27DEC-T3.50,"Will the upper bound of the federal funds rate be above 3.50% following the Fed's Dec 8, 2027 meeting? Above 3.50%",0.77,1.0,2027-12-08T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27DEC-T3.25,"Will the upper bound of the federal funds rate be above 3.25% following the Fed's Dec 8, 2027 meeting? Above 3.25%",0.78,1.0,2027-12-08T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27DEC-T3.00,"Will the upper bound of the federal funds rate be above 3.00% following the Fed's Dec 8, 2027 meeting? Above 3.00%",0.6,1.0,2027-12-08T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27DEC-T2.75,"Will the upper bound of the federal funds rate be above 2.75% following the Fed's Dec 8, 2027 meeting? Above 2.75%",0.6,1.0,2027-12-08T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27DEC-T2.50,"Will the upper bound of the federal funds rate be above 2.50% following the Fed's Dec 8, 2027 meeting? Above 2.50%",0.6,1.0,2027-12-08T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27DEC-T2.25,"Will the upper bound of the federal funds rate be above 2.25% following the Fed's Dec 8, 2027 meeting? Above 2.25%",0.6,1.0,2027-12-08T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27DEC-T2.00,"Will the upper bound of the federal funds rate be above 2.00% following the Fed's Dec 8, 2027 meeting? Above 2.00%",0.6,1.0,2027-12-08T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27DEC-T1.75,"Will the upper bound of the federal funds rate be above 1.75% following the Fed's Dec 8, 2027 meeting? Above 1.75%",0.6,1.0,2027-12-08T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27DEC-T1.50,"Will the upper bound of the federal funds rate be above 1.50% following the Fed's Dec 8, 2027 meeting? Above 1.50%",0.6,1.0,2027-12-08T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27DEC-T1.25,"Will the upper bound of the federal funds rate be above 1.25% following the Fed's Dec 8, 2027 meeting? Above 1.25%",0.6,1.0,2027-12-08T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27DEC-T1.00,"Will the upper bound of the federal funds rate be above 1.00% following the Fed's Dec 8, 2027 meeting? Above 1.00%",0.61,1.0,2027-12-08T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27DEC-T0.75,"Will the upper bound of the federal funds rate be above 0.75% following the Fed's Dec 8, 2027 meeting? Above 0.75%",0.61,1.0,2027-12-08T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27DEC-T0.50,"Will the upper bound of the federal funds rate be above 0.50% following the Fed's Dec 8, 2027 meeting? Above 0.50%",0.63,1.0,2027-12-08T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27DEC-T0.25,"Will the upper bound of the federal funds rate be above 0.25% following the Fed's Dec 8, 2027 meeting? Above 0.25%",0.64,1.0,2027-12-08T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27DEC-T0.00,"Will the upper bound of the federal funds rate be above 0.00% following the Fed's Dec 8, 2027 meeting? Above 0.00%",0.64,1.0,2027-12-08T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27OCT-T6.00,"Will the upper bound of the federal funds rate be above 6.00% following the Fed's Oct 27, 2027 meeting? Above 6.00%",0.0,0.56,2027-10-27T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27OCT-T5.75,"Will the upper bound of the federal funds rate be above 5.75% following the Fed's Oct 27, 2027 meeting? Above 5.75%",0.0,0.63,2027-10-27T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27OCT-T5.50,"Will the upper bound of the federal funds rate be above 5.50% following the Fed's Oct 27, 2027 meeting? Above 5.50%",0.0,0.69,2027-10-27T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27OCT-T5.25,"Will the upper bound of the federal funds rate be above 5.25% following the Fed's Oct 27, 2027 meeting? Above 5.25%",0.01,0.75,2027-10-27T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27OCT-T5.00,"Will the upper bound of the federal funds rate be above 5.00% following the Fed's Oct 27, 2027 meeting? Above 5.00%",0.12,0.74,2027-10-27T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27OCT-T4.75,"Will the upper bound of the federal funds rate be above 4.75% following the Fed's Oct 27, 2027 meeting? Above 4.75%",0.05,0.68,2027-10-27T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27OCT-T4.50,"Will the upper bound of the federal funds rate be above 4.50% following the Fed's Oct 27, 2027 meeting? Above 4.50%",0.05,0.95,2027-10-27T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27OCT-T4.25,"Will the upper bound of the federal funds rate be above 4.25% following the Fed's Oct 27, 2027 meeting? Above 4.25%",0.42,0.93,2027-10-27T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27OCT-T4.00,"Will the upper bound of the federal funds rate be above 4.00% following the Fed's Oct 27, 2027 meeting? Above 4.00%",0.68,0.97,2027-10-27T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27OCT-T3.75,"Will the upper bound of the federal funds rate be above 3.75% following the Fed's Oct 27, 2027 meeting? Above 3.75%",0.72,0.95,2027-10-27T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27OCT-T3.50,"Will the upper bound of the federal funds rate be above 3.50% following the Fed's Oct 27, 2027 meeting? Above 3.50%",0.39,1.0,2027-10-27T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27OCT-T3.25,"Will the upper bound of the federal funds rate be above 3.25% following the Fed's Oct 27, 2027 meeting? Above 3.25%",0.6,1.0,2027-10-27T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27OCT-T3.00,"Will the upper bound of the federal funds rate be above 3.00% following the Fed's Oct 27, 2027 meeting? Above 3.00%",0.6,1.0,2027-10-27T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27OCT-T2.75,"Will the upper bound of the federal funds rate be above 2.75% following the Fed's Oct 27, 2027 meeting? Above 2.75%",0.6,1.0,2027-10-27T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27OCT-T2.50,"Will the upper bound of the federal funds rate be above 2.50% following the Fed's Oct 27, 2027 meeting? Above 2.50%",0.6,1.0,2027-10-27T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27OCT-T2.25,"Will the upper bound of the federal funds rate be above 2.25% following the Fed's Oct 27, 2027 meeting? Above 2.25%",0.6,1.0,2027-10-27T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27OCT-T2.00,"Will the upper bound of the federal funds rate be above 2.00% following the Fed's Oct 27, 2027 meeting? Above 2.00%",0.6,1.0,2027-10-27T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27OCT-T1.75,"Will the upper bound of the federal funds rate be above 1.75% following the Fed's Oct 27, 2027 meeting? Above 1.75%",0.6,1.0,2027-10-27T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27OCT-T1.50,"Will the upper bound of the federal funds rate be above 1.50% following the Fed's Oct 27, 2027 meeting? Above 1.50%",0.6,1.0,2027-10-27T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27OCT-T1.25,"Will the upper bound of the federal funds rate be above 1.25% following the Fed's Oct 27, 2027 meeting? Above 1.25%",0.6,1.0,2027-10-27T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27OCT-T1.00,"Will the upper bound of the federal funds rate be above 1.00% following the Fed's Oct 27, 2027 meeting? Above 1.00%",0.62,1.0,2027-10-27T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27OCT-T0.75,"Will the upper bound of the federal funds rate be above 0.75% following the Fed's Oct 27, 2027 meeting? Above 0.75%",0.62,1.0,2027-10-27T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27OCT-T0.50,"Will the upper bound of the federal funds rate be above 0.50% following the Fed's Oct 27, 2027 meeting? Above 0.50%",0.64,1.0,2027-10-27T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27OCT-T0.25,"Will the upper bound of the federal funds rate be above 0.25% following the Fed's Oct 27, 2027 meeting? Above 0.25%",0.65,1.0,2027-10-27T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27OCT-T0.00,"Will the upper bound of the federal funds rate be above 0.00% following the Fed's Oct 27, 2027 meeting? Above 0.00%",0.9,1.0,2027-10-27T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27SEP-T6.00,"Will the upper bound of the federal funds rate be above 6.00% following the Fed's Sep 15, 2027 meeting? Above 6.00%",0.0,0.56,2027-09-15T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27SEP-T5.75,"Will the upper bound of the federal funds rate be above 5.75% following the Fed's Sep 15, 2027 meeting? Above 5.75%",0.0,0.63,2027-09-15T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27SEP-T5.50,"Will the upper bound of the federal funds rate be above 5.50% following the Fed's Sep 15, 2027 meeting? Above 5.50%",0.0,0.69,2027-09-15T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27SEP-T5.25,"Will the upper bound of the federal funds rate be above 5.25% following the Fed's Sep 15, 2027 meeting? Above 5.25%",0.01,0.75,2027-09-15T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27SEP-T5.00,"Will the upper bound of the federal funds rate be above 5.00% following the Fed's Sep 15, 2027 meeting? Above 5.00%",0.12,0.75,2027-09-15T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27SEP-T4.75,"Will the upper bound of the federal funds rate be above 4.75% following the Fed's Sep 15, 2027 meeting? Above 4.75%",0.07,0.68,2027-09-15T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27SEP-T4.50,"Will the upper bound of the federal funds rate be above 4.50% following the Fed's Sep 15, 2027 meeting? Above 4.50%",0.26,0.89,2027-09-15T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27SEP-T4.25,"Will the upper bound of the federal funds rate be above 4.25% following the Fed's Sep 15, 2027 meeting? Above 4.25%",0.38,0.93,2027-09-15T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27SEP-T4.00,"Will the upper bound of the federal funds rate be above 4.00% following the Fed's Sep 15, 2027 meeting? Above 4.00%",0.33,0.96,2027-09-15T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27SEP-T3.75,"Will the upper bound of the federal funds rate be above 3.75% following the Fed's Sep 15, 2027 meeting? Above 3.75%",0.33,1.0,2027-09-15T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27SEP-T3.50,"Will the upper bound of the federal funds rate be above 3.50% following the Fed's Sep 15, 2027 meeting? Above 3.50%",0.39,1.0,2027-09-15T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27SEP-T3.25,"Will the upper bound of the federal funds rate be above 3.25% following the Fed's Sep 15, 2027 meeting? Above 3.25%",0.43,1.0,2027-09-15T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27SEP-T3.00,"Will the upper bound of the federal funds rate be above 3.00% following the Fed's Sep 15, 2027 meeting? Above 3.00%",0.6,1.0,2027-09-15T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27SEP-T2.75,"Will the upper bound of the federal funds rate be above 2.75% following the Fed's Sep 15, 2027 meeting? Above 2.75%",0.6,1.0,2027-09-15T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27SEP-T2.50,"Will the upper bound of the federal funds rate be above 2.50% following the Fed's Sep 15, 2027 meeting? Above 2.50%",0.6,1.0,2027-09-15T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27SEP-T2.25,"Will the upper bound of the federal funds rate be above 2.25% following the Fed's Sep 15, 2027 meeting? Above 2.25%",0.6,1.0,2027-09-15T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27SEP-T2.00,"Will the upper bound of the federal funds rate be above 2.00% following the Fed's Sep 15, 2027 meeting? Above 2.00%",0.6,1.0,2027-09-15T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27SEP-T1.75,"Will the upper bound of the federal funds rate be above 1.75% following the Fed's Sep 15, 2027 meeting? Above 1.75%",0.6,1.0,2027-09-15T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27SEP-T1.50,"Will the upper bound of the federal funds rate be above 1.50% following the Fed's Sep 15, 2027 meeting? Above 1.50%",0.6,1.0,2027-09-15T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27SEP-T1.25,"Will the upper bound of the federal funds rate be above 1.25% following the Fed's Sep 15, 2027 meeting? Above 1.25%",0.6,1.0,2027-09-15T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27SEP-T1.00,"Will the upper bound of the federal funds rate be above 1.00% following the Fed's Sep 15, 2027 meeting? Above 1.00%",0.62,1.0,2027-09-15T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27SEP-T0.75,"Will the upper bound of the federal funds rate be above 0.75% following the Fed's Sep 15, 2027 meeting? Above 0.75%",0.62,1.0,2027-09-15T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27SEP-T0.50,"Will the upper bound of the federal funds rate be above 0.50% following the Fed's Sep 15, 2027 meeting? Above 0.50%",0.64,1.0,2027-09-15T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27SEP-T0.25,"Will the upper bound of the federal funds rate be above 0.25% following the Fed's Sep 15, 2027 meeting? Above 0.25%",0.65,1.0,2027-09-15T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27SEP-T0.00,"Will the upper bound of the federal funds rate be above 0.00% following the Fed's Sep 15, 2027 meeting? Above 0.00%",0.65,1.0,2027-09-15T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUL-T6.00,"Will the upper bound of the federal funds rate be above 6.00% following the Fed's Jul 28, 2027 meeting? Above 6.00%",0.01,0.51,2027-07-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUL-T5.75,"Will the upper bound of the federal funds rate be above 5.75% following the Fed's Jul 28, 2027 meeting? Above 5.75%",0.01,0.59,2027-07-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUL-T5.50,"Will the upper bound of the federal funds rate be above 5.50% following the Fed's Jul 28, 2027 meeting? Above 5.50%",0.01,0.65,2027-07-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUL-T5.25,"Will the upper bound of the federal funds rate be above 5.25% following the Fed's Jul 28, 2027 meeting? Above 5.25%",0.02,0.72,2027-07-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUL-T5.00,"Will the upper bound of the federal funds rate be above 5.00% following the Fed's Jul 28, 2027 meeting? Above 5.00%",0.02,0.78,2027-07-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUL-T4.75,"Will the upper bound of the federal funds rate be above 4.75% following the Fed's Jul 28, 2027 meeting? Above 4.75%",0.02,0.84,2027-07-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUL-T4.50,"Will the upper bound of the federal funds rate be above 4.50% following the Fed's Jul 28, 2027 meeting? Above 4.50%",0.03,0.93,2027-07-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUL-T4.25,"Will the upper bound of the federal funds rate be above 4.25% following the Fed's Jul 28, 2027 meeting? Above 4.25%",0.22,0.98,2027-07-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUL-T4.00,"Will the upper bound of the federal funds rate be above 4.00% following the Fed's Jul 28, 2027 meeting? Above 4.00%",0.25,0.99,2027-07-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUL-T3.75,"Will the upper bound of the federal funds rate be above 3.75% following the Fed's Jul 28, 2027 meeting? Above 3.75%",0.32,0.99,2027-07-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUL-T3.50,"Will the upper bound of the federal funds rate be above 3.50% following the Fed's Jul 28, 2027 meeting? Above 3.50%",0.42,0.99,2027-07-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUL-T3.25,"Will the upper bound of the federal funds rate be above 3.25% following the Fed's Jul 28, 2027 meeting? Above 3.25%",0.46,0.99,2027-07-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUL-T3.00,"Will the upper bound of the federal funds rate be above 3.00% following the Fed's Jul 28, 2027 meeting? Above 3.00%",0.49,0.99,2027-07-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUL-T2.75,"Will the upper bound of the federal funds rate be above 2.75% following the Fed's Jul 28, 2027 meeting? Above 2.75%",0.49,0.99,2027-07-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUL-T2.50,"Will the upper bound of the federal funds rate be above 2.50% following the Fed's Jul 28, 2027 meeting? Above 2.50%",0.51,0.99,2027-07-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUL-T2.25,"Will the upper bound of the federal funds rate be above 2.25% following the Fed's Jul 28, 2027 meeting? Above 2.25%",0.53,0.99,2027-07-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUL-T2.00,"Will the upper bound of the federal funds rate be above 2.00% following the Fed's Jul 28, 2027 meeting? Above 2.00%",0.56,0.99,2027-07-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUL-T1.75,"Will the upper bound of the federal funds rate be above 1.75% following the Fed's Jul 28, 2027 meeting? Above 1.75%",0.57,0.99,2027-07-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUL-T1.50,"Will the upper bound of the federal funds rate be above 1.50% following the Fed's Jul 28, 2027 meeting? Above 1.50%",0.59,0.99,2027-07-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUL-T1.25,"Will the upper bound of the federal funds rate be above 1.25% following the Fed's Jul 28, 2027 meeting? Above 1.25%",0.6,0.99,2027-07-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUL-T1.00,"Will the upper bound of the federal funds rate be above 1.00% following the Fed's Jul 28, 2027 meeting? Above 1.00%",0.62,0.99,2027-07-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUL-T0.75,"Will the upper bound of the federal funds rate be above 0.75% following the Fed's Jul 28, 2027 meeting? Above 0.75%",0.62,0.99,2027-07-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUL-T0.50,"Will the upper bound of the federal funds rate be above 0.50% following the Fed's Jul 28, 2027 meeting? Above 0.50%",0.64,0.99,2027-07-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUL-T0.25,"Will the upper bound of the federal funds rate be above 0.25% following the Fed's Jul 28, 2027 meeting? Above 0.25%",0.65,0.99,2027-07-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUL-T0.00,"Will the upper bound of the federal funds rate be above 0.00% following the Fed's Jul 28, 2027 meeting? Above 0.00%",0.65,0.99,2027-07-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUN-T6.00,"Will the upper bound of the federal funds rate be above 6.00% following the Fed's Jun 9, 2027 meeting? Above 6.00%",0.02,0.15,2027-06-09T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUN-T5.75,"Will the upper bound of the federal funds rate be above 5.75% following the Fed's Jun 9, 2027 meeting? Above 5.75%",0.01,0.15,2027-06-09T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUN-T5.50,"Will the upper bound of the federal funds rate be above 5.50% following the Fed's Jun 9, 2027 meeting? Above 5.50%",0.01,0.15,2027-06-09T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUN-T5.25,"Will the upper bound of the federal funds rate be above 5.25% following the Fed's Jun 9, 2027 meeting? Above 5.25%",0.01,0.12,2027-06-09T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUN-T5.00,"Will the upper bound of the federal funds rate be above 5.00% following the Fed's Jun 9, 2027 meeting? Above 5.00%",0.02,0.13,2027-06-09T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUN-T4.75,"Will the upper bound of the federal funds rate be above 4.75% following the Fed's Jun 9, 2027 meeting? Above 4.75%",0.15,0.67,2027-06-09T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUN-T4.50,"Will the upper bound of the federal funds rate be above 4.50% following the Fed's Jun 9, 2027 meeting? Above 4.50%",0.26,0.74,2027-06-09T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUN-T4.25,"Will the upper bound of the federal funds rate be above 4.25% following the Fed's Jun 9, 2027 meeting? Above 4.25%",0.61,0.88,2027-06-09T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUN-T4.00,"Will the upper bound of the federal funds rate be above 4.00% following the Fed's Jun 9, 2027 meeting? Above 4.00%",0.65,0.95,2027-06-09T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUN-T3.75,"Will the upper bound of the federal funds rate be above 3.75% following the Fed's Jun 9, 2027 meeting? Above 3.75%",0.58,0.99,2027-06-09T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUN-T3.50,"Will the upper bound of the federal funds rate be above 3.50% following the Fed's Jun 9, 2027 meeting? Above 3.50%",0.57,0.99,2027-06-09T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUN-T3.25,"Will the upper bound of the federal funds rate be above 3.25% following the Fed's Jun 9, 2027 meeting? Above 3.25%",0.57,0.99,2027-06-09T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUN-T3.00,"Will the upper bound of the federal funds rate be above 3.00% following the Fed's Jun 9, 2027 meeting? Above 3.00%",0.53,0.99,2027-06-09T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUN-T2.75,"Will the upper bound of the federal funds rate be above 2.75% following the Fed's Jun 9, 2027 meeting? Above 2.75%",0.87,0.99,2027-06-09T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUN-T2.50,"Will the upper bound of the federal funds rate be above 2.50% following the Fed's Jun 9, 2027 meeting? Above 2.50%",0.88,0.99,2027-06-09T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUN-T2.25,"Will the upper bound of the federal funds rate be above 2.25% following the Fed's Jun 9, 2027 meeting? Above 2.25%",0.89,0.99,2027-06-09T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUN-T2.00,"Will the upper bound of the federal funds rate be above 2.00% following the Fed's Jun 9, 2027 meeting? Above 2.00%",0.89,0.99,2027-06-09T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUN-T1.75,"Will the upper bound of the federal funds rate be above 1.75% following the Fed's Jun 9, 2027 meeting? Above 1.75%",0.89,0.99,2027-06-09T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUN-T1.50,"Will the upper bound of the federal funds rate be above 1.50% following the Fed's Jun 9, 2027 meeting? Above 1.50%",0.75,0.99,2027-06-09T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUN-T1.25,"Will the upper bound of the federal funds rate be above 1.25% following the Fed's Jun 9, 2027 meeting? Above 1.25%",0.85,0.99,2027-06-09T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUN-T1.00,"Will the upper bound of the federal funds rate be above 1.00% following the Fed's Jun 9, 2027 meeting? Above 1.00%",0.79,0.99,2027-06-09T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUN-T0.75,"Will the upper bound of the federal funds rate be above 0.75% following the Fed's Jun 9, 2027 meeting? Above 0.75%",0.77,0.99,2027-06-09T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUN-T0.50,"Will the upper bound of the federal funds rate be above 0.50% following the Fed's Jun 9, 2027 meeting? Above 0.50%",0.82,0.99,2027-06-09T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUN-T0.25,"Will the upper bound of the federal funds rate be above 0.25% following the Fed's Jun 9, 2027 meeting? Above 0.25%",0.95,0.99,2027-06-09T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JUN-T0.00,"Will the upper bound of the federal funds rate be above 0.00% following the Fed's Jun 9, 2027 meeting? Above 0.00%",0.88,1.0,2027-06-09T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27APR-T4.25,"Will the upper bound of the federal funds rate be above 4.25% following the Fed's Apr 28, 2027 meeting? Above 4.25%",0.73,0.76,2027-04-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27APR-T4.00,"Will the upper bound of the federal funds rate be above 4.00% following the Fed's Apr 28, 2027 meeting? Above 4.00%",0.97,0.98,2027-04-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27APR-T3.75,"Will the upper bound of the federal funds rate be above 3.75% following the Fed's Apr 28, 2027 meeting? Above 3.75%",0.95,0.98,2027-04-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27APR-T3.50,"Will the upper bound of the federal funds rate be above 3.50% following the Fed's Apr 28, 2027 meeting? Above 3.50%",0.97,0.98,2027-04-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27APR-T3.25,"Will the upper bound of the federal funds rate be above 3.25% following the Fed's Apr 28, 2027 meeting? Above 3.25%",0.97,0.98,2027-04-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27APR-T3.00,"Will the upper bound of the federal funds rate be above 3.00% following the Fed's Apr 28, 2027 meeting? Above 3.00%",0.96,0.98,2027-04-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27APR-T2.75,"Will the upper bound of the federal funds rate be above 2.75% following the Fed's Apr 28, 2027 meeting? Above 2.75%",0.96,0.98,2027-04-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27APR-T2.50,"Will the upper bound of the federal funds rate be above 2.50% following the Fed's Apr 28, 2027 meeting? Above 2.50%",0.96,0.98,2027-04-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27APR-T2.25,"Will the upper bound of the federal funds rate be above 2.25% following the Fed's Apr 28, 2027 meeting? Above 2.25%",0.97,0.98,2027-04-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27APR-T2.00,"Will the upper bound of the federal funds rate be above 2.00% following the Fed's Apr 28, 2027 meeting? Above 2.00%",0.97,0.98,2027-04-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27APR-T1.75,"Will the upper bound of the federal funds rate be above 1.75% following the Fed's Apr 28, 2027 meeting? Above 1.75%",0.98,0.99,2027-04-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27APR-T1.50,"Will the upper bound of the federal funds rate be above 1.50% following the Fed's Apr 28, 2027 meeting? Above 1.50%",0.98,0.99,2027-04-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27APR-T1.25,"Will the upper bound of the federal funds rate be above 1.25% following the Fed's Apr 28, 2027 meeting? Above 1.25%",0.98,0.99,2027-04-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27APR-T1.00,"Will the upper bound of the federal funds rate be above 1.00% following the Fed's Apr 28, 2027 meeting? Above 1.00%",0.97,0.98,2027-04-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27APR-T0.75,"Will the upper bound of the federal funds rate be above 0.75% following the Fed's Apr 28, 2027 meeting? Above 0.75%",0.98,0.99,2027-04-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27APR-T0.50,"Will the upper bound of the federal funds rate be above 0.50% following the Fed's Apr 28, 2027 meeting? Above 0.50%",0.98,1.0,2027-04-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27APR-T0.25,"Will the upper bound of the federal funds rate be above 0.25% following the Fed's Apr 28, 2027 meeting? Above 0.25%",0.98,1.0,2027-04-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27APR-T0.00,"Will the upper bound of the federal funds rate be above 0.00% following the Fed's Apr 28, 2027 meeting? Above 0.00%",0.97,1.0,2027-04-28T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27MAR-T4.25,"Will the upper bound of the federal funds rate be above 4.25% following the Fed's Mar 17, 2027 meeting? Above 4.25%",0.8,0.9,2027-03-17T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27MAR-T4.00,"Will the upper bound of the federal funds rate be above 4.00% following the Fed's Mar 17, 2027 meeting? Above 4.00%",0.96,0.98,2027-03-17T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27MAR-T3.75,"Will the upper bound of the federal funds rate be above 3.75% following the Fed's Mar 17, 2027 meeting? Above 3.75%",0.95,0.98,2027-03-17T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27MAR-T3.50,"Will the upper bound of the federal funds rate be above 3.50% following the Fed's Mar 17, 2027 meeting? Above 3.50%",0.95,0.99,2027-03-17T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27MAR-T3.25,"Will the upper bound of the federal funds rate be above 3.25% following the Fed's Mar 17, 2027 meeting? Above 3.25%",0.95,0.99,2027-03-17T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27MAR-T3.00,"Will the upper bound of the federal funds rate be above 3.00% following the Fed's Mar 17, 2027 meeting? Above 3.00%",0.95,0.99,2027-03-17T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27MAR-T2.75,"Will the upper bound of the federal funds rate be above 2.75% following the Fed's Mar 17, 2027 meeting? Above 2.75%",0.96,0.99,2027-03-17T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27MAR-T2.50,"Will the upper bound of the federal funds rate be above 2.50% following the Fed's Mar 17, 2027 meeting? Above 2.50%",0.95,0.99,2027-03-17T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27MAR-T2.25,"Will the upper bound of the federal funds rate be above 2.25% following the Fed's Mar 17, 2027 meeting? Above 2.25%",0.94,1.0,2027-03-17T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27MAR-T2.00,"Will the upper bound of the federal funds rate be above 2.00% following the Fed's Mar 17, 2027 meeting? Above 2.00%",0.94,1.0,2027-03-17T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27MAR-T1.75,"Will the upper bound of the federal funds rate be above 1.75% following the Fed's Mar 17, 2027 meeting? Above 1.75%",0.95,1.0,2027-03-17T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27MAR-T1.50,"Will the upper bound of the federal funds rate be above 1.50% following the Fed's Mar 17, 2027 meeting? Above 1.50%",0.98,0.99,2027-03-17T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27MAR-T1.25,"Will the upper bound of the federal funds rate be above 1.25% following the Fed's Mar 17, 2027 meeting? Above 1.25%",0.93,1.0,2027-03-17T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27MAR-T1.00,"Will the upper bound of the federal funds rate be above 1.00% following the Fed's Mar 17, 2027 meeting? Above 1.00%",0.9,1.0,2027-03-17T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27MAR-T0.75,"Will the upper bound of the federal funds rate be above 0.75% following the Fed's Mar 17, 2027 meeting? Above 0.75%",0.97,1.0,2027-03-17T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27MAR-T0.50,"Will the upper bound of the federal funds rate be above 0.50% following the Fed's Mar 17, 2027 meeting? Above 0.50%",0.98,0.99,2027-03-17T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27MAR-T0.25,"Will the upper bound of the federal funds rate be above 0.25% following the Fed's Mar 17, 2027 meeting? Above 0.25%",0.94,1.0,2027-03-17T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27MAR-T0.00,"Will the upper bound of the federal funds rate be above 0.00% following the Fed's Mar 17, 2027 meeting? Above 0.00%",0.95,0.99,2027-03-17T17:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JAN-T4.25,"Will the upper bound of the federal funds rate be above 4.25% following the Fed's Jan 27, 2027 meeting? Above 4.25%",0.61,0.66,2027-01-27T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JAN-T4.00,"Will the upper bound of the federal funds rate be above 4.00% following the Fed's Jan 27, 2027 meeting? Above 4.00%",0.94,1.0,2027-01-27T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JAN-T3.75,"Will the upper bound of the federal funds rate be above 3.75% following the Fed's Jan 27, 2027 meeting? Above 3.75%",0.96,1.0,2027-01-27T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JAN-T3.50,"Will the upper bound of the federal funds rate be above 3.50% following the Fed's Jan 27, 2027 meeting? Above 3.50%",0.96,1.0,2027-01-27T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JAN-T3.25,"Will the upper bound of the federal funds rate be above 3.25% following the Fed's Jan 27, 2027 meeting? Above 3.25%",0.97,0.99,2027-01-27T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JAN-T3.00,"Will the upper bound of the federal funds rate be above 3.00% following the Fed's Jan 27, 2027 meeting? Above 3.00%",0.97,1.0,2027-01-27T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JAN-T2.75,"Will the upper bound of the federal funds rate be above 2.75% following the Fed's Jan 27, 2027 meeting? Above 2.75%",0.97,0.99,2027-01-27T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JAN-T2.50,"Will the upper bound of the federal funds rate be above 2.50% following the Fed's Jan 27, 2027 meeting? Above 2.50%",0.97,1.0,2027-01-27T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JAN-T2.25,"Will the upper bound of the federal funds rate be above 2.25% following the Fed's Jan 27, 2027 meeting? Above 2.25%",0.97,1.0,2027-01-27T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JAN-T2.00,"Will the upper bound of the federal funds rate be above 2.00% following the Fed's Jan 27, 2027 meeting? Above 2.00%",0.97,1.0,2027-01-27T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JAN-T1.75,"Will the upper bound of the federal funds rate be above 1.75% following the Fed's Jan 27, 2027 meeting? Above 1.75%",0.98,1.0,2027-01-27T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JAN-T1.50,"Will the upper bound of the federal funds rate be above 1.50% following the Fed's Jan 27, 2027 meeting? Above 1.50%",0.97,1.0,2027-01-27T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JAN-T1.25,"Will the upper bound of the federal funds rate be above 1.25% following the Fed's Jan 27, 2027 meeting? Above 1.25%",0.98,1.0,2027-01-27T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JAN-T1.00,"Will the upper bound of the federal funds rate be above 1.00% following the Fed's Jan 27, 2027 meeting? Above 1.00%",0.98,1.0,2027-01-27T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JAN-T0.75,"Will the upper bound of the federal funds rate be above 0.75% following the Fed's Jan 27, 2027 meeting? Above 0.75%",0.98,1.0,2027-01-27T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JAN-T0.50,"Will the upper bound of the federal funds rate be above 0.50% following the Fed's Jan 27, 2027 meeting? Above 0.50%",0.98,1.0,2027-01-27T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JAN-T0.25,"Will the upper bound of the federal funds rate be above 0.25% following the Fed's Jan 27, 2027 meeting? Above 0.25%",0.99,1.0,2027-01-27T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-27JAN-T0.00,"Will the upper bound of the federal funds rate be above 0.00% following the Fed's Jan 27, 2027 meeting? Above 0.00%",0.99,1.0,2027-01-27T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-26DEC-T5.25,"Will the upper bound of the federal funds rate be above 5.25% following the Fed's Dec 9, 2026 meeting? Above 5.25%",0.0,0.01,2026-12-09T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-26DEC-T5.00,"Will the upper bound of the federal funds rate be above 5.00% following the Fed's Dec 9, 2026 meeting? Above 5.00%",0.0,0.01,2026-12-09T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-26DEC-T4.75,"Will the upper bound of the federal funds rate be above 4.75% following the Fed's Dec 9, 2026 meeting? Above 4.75%",0.0,0.01,2026-12-09T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-26DEC-T4.50,"Will the upper bound of the federal funds rate be above 4.50% following the Fed's Dec 9, 2026 meeting? Above 4.50%",0.0,0.01,2026-12-09T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-26DEC-T4.25,"Will the upper bound of the federal funds rate be above 4.25% following the Fed's Dec 9, 2026 meeting? Above 4.25%",0.01,0.02,2026-12-09T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-26DEC-T4.00,"Will the upper bound of the federal funds rate be above 4.00% following the Fed's Dec 9, 2026 meeting? Above 4.00%",0.98,0.99,2026-12-09T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-26DEC-T3.75,"Will the upper bound of the federal funds rate be above 3.75% following the Fed's Dec 9, 2026 meeting? Above 3.75%",0.99,1.0,2026-12-09T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-26DEC-T3.50,"Will the upper bound of the federal funds rate be above 3.50% following the Fed's Dec 9, 2026 meeting? Above 3.50%",0.99,1.0,2026-12-09T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-26DEC-T3.25,"Will the upper bound of the federal funds rate be above 3.25% following the Fed's Dec 9, 2026 meeting? Above 3.25%",0.99,1.0,2026-12-09T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-26DEC-T3.00,"Will the upper bound of the federal funds rate be above 3.00% following the Fed's Dec 9, 2026 meeting? Above 3.00%",0.99,1.0,2026-12-09T18:55:00Z
+2026-12-08T09:00+00:00,kalshi,KXFED-26DEC-T2.75,"Will the upper bound of the federal funds rate be above 2.75% following the Fed's Dec 9, 2026 meeting? Above 2.75%",0.99,1.0,2026-12-09T18:55:00Z
+2026-12-08T09:00+00:00,polymarket,will-no-fed-rate-cuts-happen-in-2026,Will no Fed rate cuts happen in 2026?,0.989,0.991,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-1-fed-rate-cut-happen-in-2026,Will 1 Fed rate cut happen in 2026?,0.003,0.004,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-2-fed-rate-cuts-happen-in-2026,Will 2 Fed rate cuts happen in 2026?,0.001,0.002,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-3-fed-rate-cuts-happen-in-2026,Will 3 Fed rate cuts happen in 2026?,0.001,0.002,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-4-fed-rate-cuts-happen-in-2026,Will 4 Fed rate cuts happen in 2026?,,0.001,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-5-fed-rate-cuts-happen-in-2026,Will 5 Fed rate cuts happen in 2026?,,0.001,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-6-fed-rate-cuts-happen-in-2026,Will 6 Fed rate cuts happen in 2026?,,0.001,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-7-fed-rate-cuts-happen-in-2026,Will 7 Fed rate cuts happen in 2026?,,0.001,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-8-fed-rate-cuts-happen-in-2026,Will 8 Fed rate cuts happen in 2026?,,0.001,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-9-fed-rate-cuts-happen-in-2026,Will 9 Fed rate cuts happen in 2026?,,0.001,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-10-fed-rate-cuts-happen-in-2026,Will 10 Fed rate cuts happen in 2026?,,0.001,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-11-fed-rate-cuts-happen-in-2026,Will 11 Fed rate cuts happen in 2026?,,0.001,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-12-or-more-fed-rate-cuts-happen-in-2026,Will 12 or more Fed rate cuts happen in 2026?,,0.001,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,fed-emergency-rate-cut-before-2027,Fed emergency rate cut before 2027?,0.008,0.013,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-feds-upper-bound-reach-5pt0-or-higher-before-2027-783,Will the Fed’s upper bound reach 5.0% or higher before 2027?,0.007,0.013,2026-12-31T00:00:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-feds-upper-bound-reach-5pt5-or-higher-before-2027-767,Will the Fed’s upper bound reach 5.5% or higher before 2027?,0.003,0.007,2026-12-31T00:00:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-feds-upper-bound-reach-5pt25-or-higher-before-2027-679,Will the Fed’s upper bound reach 5.25% or higher before 2027?,0.006,0.009,2026-12-31T00:00:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-feds-upper-bound-reach-4pt5-or-higher-before-2027-835-459,Will the Fed’s upper bound reach 4.5% or higher before 2027?,0.013,0.021,2026-12-31T00:00:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-feds-upper-bound-reach-4pt75-or-higher-before-2027-445-397,Will the Fed’s upper bound reach 4.75% or higher before 2027?,0.006,0.028,2026-12-31T00:00:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-feds-upper-bound-reach-4pt25-or-higher-before-2027,Will the Fed’s upper bound reach 4.25% or higher before 2027?,0.963,0.994,2026-12-31T00:00:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-feds-lower-bound-reach-2pt0-or-lower-before-2027-998-393-918-642-545-695-628,Will the Fed’s lower bound reach 2.0% or lower before 2027?,0.007,0.008,2026-12-31T00:00:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-feds-lower-bound-reach-1pt0-or-lower-before-2027-913-827-367-957-973-514,Will the Fed’s lower bound reach 1.0% or lower before 2027?,0.002,0.009,2026-12-31T00:00:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-feds-lower-bound-reach-1pt25-or-lower-before-2027-683-273-676-864-498-519,Will the Fed’s lower bound reach 1.25% or lower before 2027?,0.006,0.009,2026-12-31T00:00:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-feds-lower-bound-reach-1pt5-or-lower-before-2027-323-587-832-877-443,Will the Fed’s lower bound reach 1.5% or lower before 2027?,0.005,0.006,2026-12-31T00:00:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-feds-lower-bound-reach-1pt75-or-lower-before-2027-123-334-678-153-953-848-473,Will the Fed’s lower bound reach 1.75% or lower before 2027?,0.002,0.004,2026-12-31T00:00:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-feds-lower-bound-reach-0pt75-or-lower-before-2027-363-525-928-736-291-548-229,Will the Fed’s lower bound reach 0.75% or lower before 2027?,0.004,0.005,2026-12-31T00:00:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-feds-lower-bound-reach-0pt5-or-lower-before-2027-459-115-473-497-424-381-849,Will the Fed’s lower bound reach 0.5% or lower before 2027?,0.003,0.009,2026-12-31T00:00:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-feds-lower-bound-reach-0pt25-or-lower-before-2027-173-921-916-764-754-593-935,Will the Fed’s lower bound reach 0.25% or lower before 2027?,0.004,0.005,2026-12-31T00:00:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-feds-lower-bound-reach-0-or-lower-before-2027-196-363-557-457-329-251-881,Will the Fed’s lower bound reach 0% or lower before 2027?,0.006,0.009,2026-12-31T00:00:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-feds-lower-bound-reach-2pt25-or-lower-before-2027-766-981-398-889-982,Will the Fed’s lower bound reach 2.25% or lower before 2027?,0.008,0.012,2026-12-31T00:00:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-feds-lower-bound-reach-2pt5-or-lower-before-2027-289-849-151-768,Will the Fed’s lower bound reach 2.5% or lower before 2027?,0.005,0.013,2026-12-31T00:00:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-feds-lower-bound-reach-2pt75-or-lower-before-2027-448-727-854,Will the Fed’s lower bound reach 2.75% or lower before 2027?,0.007,0.012,2026-12-31T00:00:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-feds-lower-bound-reach-3pt0-or-lower-before-2027-676-111,Will the Fed’s lower bound reach 3.0% or lower before 2027?,0.007,0.01,2026-12-31T00:00:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-feds-lower-bound-reach-3pt25-or-lower-before-2027-269,Will the Fed’s lower bound reach 3.25% or lower before 2027?,0.006,0.012,2026-12-31T00:00:00Z
+2026-12-08T09:00+00:00,polymarket,fed-rate-cut-by-january-2027-meeting,Fed rate cut by January 2027 meeting?,0.024,0.037,2027-02-08T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,fed-rate-cut-by-march-2027-meeting,Fed rate cut by March 2027 meeting?,0.08,0.13,2027-04-08T03:59:00Z
+2026-12-08T09:00+00:00,polymarket,fed-rate-cut-by-july-2027-meeting,Fed rate cut by July 2027 meeting?,0.2,0.74,2027-08-08T03:59:00Z
+2026-12-08T09:00+00:00,polymarket,fed-rate-cut-by-april-2027-meeting,Fed rate cut by April 2027 meeting?,0.17,0.37,2027-05-08T03:59:00Z
+2026-12-08T09:00+00:00,polymarket,fed-rate-cut-by-june-2027-meeting,Fed rate cut by June 2027 meeting?,0.13,0.49,2027-07-08T03:59:00Z
+2026-12-08T09:00+00:00,polymarket,fed-rate-cut-by-december-2026-meeting,Fed rate cut by December 2026 meeting?,0.005,0.007,2027-01-29T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,jerome-powell-out-from-fed-board-by-december-31,Jerome Powell out from Fed Board by December 31?,0.01,0.025,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,jerome-powell-federally-charged-by-december-31-2026-20260628211336464,"Jerome Powell federally charged by December 31, 2026?",0.019,0.024,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,jerome-powell-in-jail-before-2027,Jerome Powell in jail before 2027?,0.008,0.012,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-2pt25-at-the-end-of-2026-971,Will the upper bound of the target federal funds rate be 2.25% at the end of 2026?,,0.001,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-2pt5-at-the-end-of-2026-876,Will the upper bound of the target federal funds rate be 2.5% at the end of 2026?,,0.001,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-2pt75-at-the-end-of-2026-218,Will the upper bound of the target federal funds rate be 2.75% at the end of 2026?,,0.001,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-3pt0-at-the-end-of-2026-593,Will the upper bound of the target federal funds rate be 3.0% at the end of 2026?,,0.001,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-3pt25-at-the-end-of-2026-282,Will the upper bound of the target federal funds rate be 3.25% at the end of 2026?,,0.001,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-3pt5-at-the-end-of-2026-352,Will the upper bound of the target federal funds rate be 3.5% at the end of 2026?,,0.001,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-3pt75-at-the-end-of-2026-166,Will the upper bound of the target federal funds rate be 3.75% at the end of 2026?,0.002,0.004,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-4pt0-at-the-end-of-2026-386,Will the upper bound of the target federal funds rate be 4.0% at the end of 2026?,0.007,0.021,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-4pt25-at-the-end-of-2026-984,Will the upper bound of the target federal funds rate be 4.25% at the end of 2026?,0.963,0.97,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-4pt5-at-the-end-of-2026-139,Will the upper bound of the target federal funds rate be ≥ 4.5% at the end of 2026?,0.004,0.018,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-1pt0-at-the-end-of-2026-434,Will the upper bound of the target federal funds rate be ≤1.0% at the end of 2026?,0.001,0.002,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-1pt25-at-the-end-of-2026-681,Will the upper bound of the target federal funds rate be 1.25% at the end of 2026?,0.001,0.002,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-1pt5-at-the-end-of-2026-a8ms-587,Will the upper bound of the target federal funds rate be 1.5% at the end of 2026?,,0.001,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-1pt75-at-the-end-of-2026-739,Will the upper bound of the target federal funds rate be 1.75% at the end of 2026?,,0.001,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-2pt0-at-the-end-of-2026-736,Will the upper bound of the target federal funds rate be 2.0% at the end of 2026?,,0.001,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-trump-try-to-fire-powell-as-fed-board-member-by-december-31-2026-239,"Will Trump try to fire Powell as Fed Board Member by December 31, 2026?",0.02,0.026,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-1-fed-rate-hike-happen-in-2026-20260623190852890,Will 1 Fed rate hike happen in 2026?,0.009,0.015,2026-12-31T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-2-fed-rate-hikes-happen-in-2026-20260623190852891,Will 2 Fed rate hikes happen in 2026?,0.975,0.982,2026-12-31T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-3-fed-rate-hikes-happen-in-2026-20260623190852892,Will 3 Fed rate hikes happen in 2026?,0.008,0.009,2026-12-31T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-4-fed-rate-hikes-happen-in-2026-20260623190852893,Will 4 Fed rate hikes happen in 2026?,,0.001,2026-12-31T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-5-or-more-fed-rate-hikes-happen-in-2026-20260623190852894,Will 5 or more Fed rate hikes happen in 2026?,,0.001,2026-12-31T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-warsh-be-out-as-fed-chair-by-december-31-2026-20260723173503767,"Will Warsh be out as Fed Chair by December 31, 2026?",0.016,0.029,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-warsh-be-out-as-fed-chair-by-june-30-2027-20260723173503768,"Will Warsh be out as Fed Chair by June 30, 2027?",0.09,0.13,2027-07-01T03:59:00Z
+2026-12-08T09:00+00:00,polymarket,trump-tries-to-fire-warsh-in-2026-20260724155002773,Trump tries to fire Warsh in 2026?,0.009,0.021,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633,Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?,,0.001,2026-12-09T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-decrease-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808634,Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?,0.001,0.002,2026-12-09T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635,Will there be no change in Fed interest rates after the December 2026 meeting?,0.01,0.011,2026-12-09T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636,Will the Fed increase interest rates by 25 bps after the December 2026 meeting?,0.979,0.98,2026-12-09T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637,Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?,0.007,0.008,2026-12-09T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503,Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?,0.008,0.009,2027-01-28T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504,Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?,0.013,0.014,2027-01-28T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505,Will there be no change in Fed interest rates after the January 2027 meeting?,0.42,0.44,2027-01-28T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506,Will the Fed increase interest rates by 25 bps after the January 2027 meeting?,0.53,0.54,2027-01-28T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507,Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?,0.012,0.013,2027-01-28T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-no-one-dissent-the-december-fed-decision-20260730000304474,Will no one dissent the December Fed decision?,0.66,0.71,2026-12-10T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-one-person-dissent-the-december-fed-decision-20260730000304475,Will one person dissent the December Fed decision?,0.153,0.208,2026-12-10T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-two-people-dissent-the-december-fed-decision-20260730000304476,Will two people dissent the December Fed decision?,0.046,0.106,2026-12-09T15:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-three-people-dissent-the-december-fed-decision-20260730000304477,Will three people dissent the December Fed decision?,0.003,0.027,2026-12-09T15:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-four-or-more-people-dissent-the-december-fed-decision-20260730000304478,Will four or more people dissent the December Fed decision?,0.004,0.011,2026-12-09T15:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-no-one-dissent-the-january-fed-decision-20260730001232360,Will no one dissent the January Fed decision?,0.47,0.48,2027-01-28T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-one-person-dissent-the-january-fed-decision-20260730001232361,Will one person dissent the January Fed decision?,0.26,0.27,2027-01-28T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-two-people-dissent-the-january-fed-decision-20260730001232362,Will two people dissent the January Fed decision?,0.051,0.074,2027-01-28T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-three-people-dissent-the-january-fed-decision-20260730001232363,Will three people dissent the January Fed decision?,0.053,0.105,2027-01-28T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-four-or-more-people-dissent-the-january-fed-decision-20260730001232364,Will four or more people dissent the January Fed decision?,0.012,0.071,2027-01-28T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,lisa-cook-out-as-fed-governor-by-december-31-20260807204638266,Lisa Cook out as Fed Governor by December 31?,0.012,0.025,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,lisa-cook-out-as-fed-governor-by-june-30-2027,"Lisa Cook out as Fed Governor by June 30, 2027?",0.22,0.24,2027-07-01T03:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-hikepausehike-in-the-next-three-decisions-sepoctdec,Will the Fed Hike–Pause–Hike in the next three decisions (Sep–Oct–Dec)?,0.98,0.988,2026-12-09T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-hikepausepause-in-the-next-three-decisions-sepoctdec,Will the Fed Hike–Pause–Pause in the next three decisions (Sep–Oct–Dec)?,0.005,0.016,2026-12-09T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-decide-differently-in-the-next-three-decisions-sepoctdec,Will the Fed decide differently in the next three decisions (Sep–Oct–Dec)?,0.002,0.003,2026-12-09T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,another-fed-rate-hike-in-2026,Another Fed rate hike in 2026?,0.984,0.986,2026-12-10T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,trump-publicly-insults-warsh-by-december-31,"Will Donald Trump publicly insult Kevin Warsh by December 31, 2026?",0.07,0.101,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-2pt5-at-the-end-of-2027,Will the upper bound of the target federal funds rate be ≤2.5% at the end of 2027?,0.043,0.206,2028-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-2pt75-at-the-end-of-2027,Will the upper bound of the target federal funds rate be 2.75% at the end of 2027?,0.01,0.059,2028-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-3pt0-at-the-end-of-2027,Will the upper bound of the target federal funds rate be 3.0% at the end of 2027?,0.01,0.074,2028-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-3pt25-at-the-end-of-2027,Will the upper bound of the target federal funds rate be 3.25% at the end of 2027?,0.01,0.085,2028-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-3pt5-at-the-end-of-2027,Will the upper bound of the target federal funds rate be 3.5% at the end of 2027?,0.053,0.15,2028-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-3pt75-at-the-end-of-2027,Will the upper bound of the target federal funds rate be 3.75% at the end of 2027?,0.032,0.19,2028-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-4pt0-at-the-end-of-2027,Will the upper bound of the target federal funds rate be 4.0% at the end of 2027?,0.06,0.19,2028-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-4pt25-at-the-end-of-2027,Will the upper bound of the target federal funds rate be 4.25% at the end of 2027?,0.18,0.4,2028-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-4pt5-at-the-end-of-2027,Will the upper bound of the target federal funds rate be 4.5% at the end of 2027?,0.16,0.32,2028-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-4pt75-at-the-end-of-2027,Will the upper bound of the target federal funds rate be 4.75% at the end of 2027?,0.08,0.19,2028-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-5pt0-at-the-end-of-2027,Will the upper bound of the target federal funds rate be 5.0% at the end of 2027?,0.07,0.11,2028-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-5pt25-at-the-end-of-2027,Will the upper bound of the target federal funds rate be 5.25% at the end of 2027?,0.021,0.072,2028-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-5pt5-at-the-end-of-2027,Will the upper bound of the target federal funds rate be 5.5% at the end of 2027?,0.012,0.017,2028-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-5pt75-at-the-end-of-2027,Will the upper bound of the target federal funds rate be 5.75% at the end of 2027?,0.042,0.191,2028-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-upper-bound-of-the-target-federal-funds-rate-be-6pt0-at-the-end-of-2027,Will the upper bound of the target federal funds rate be ≥6.0% at the end of 2027?,0.016,0.069,2028-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-pausepausehike-in-the-next-three-decisions-octdecjan,Will the Fed Pause-Pause-Hike in the next three decisions (Oct-Dec-Jan)?,0.004,0.007,2027-01-27T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-pausepausepause-in-the-next-three-decisions-octdecjan,Will the Fed Pause-Pause-Pause in the next three decisions (Oct-Dec-Jan)?,0.004,0.018,2027-01-27T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-pausehikehike-in-the-next-three-decisions-octdecjan,Will the Fed Pause-Hike-Hike in the next three decisions (Oct-Dec-Jan)?,0.533,0.538,2027-01-27T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-pausehikepause-in-the-next-three-decisions-octdecjan,Will the Fed Pause-Hike-Pause in the next three decisions (Oct-Dec-Jan)?,0.42,0.43,2027-01-27T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-decide-differently-in-the-next-three-decisions-octdecjan-2026,Will the Fed decide differently in the next three decisions (Oct-Dec-Jan)?,0.005,0.01,2027-01-27T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-decrease-interest-rates-by-50-bps-after-the-march-2027-meeting,Will the Fed decrease interest rates by 50+ bps after the March 2027 meeting?,0.019,0.025,2027-03-18T03:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-decrease-interest-rates-by-25-bps-after-the-march-2027-meeting,Will the Fed decrease interest rates by 25 bps after the March 2027 meeting?,0.057,0.059,2027-03-18T03:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-there-be-no-change-in-fed-interest-rates-after-the-march-2027-meeting,Will there be no change in Fed interest rates after the March 2027 meeting?,0.36,0.37,2027-03-18T03:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-increase-interest-rates-by-25-bps-after-the-march-2027-meeting,Will the Fed increase interest rates by 25 bps after the March 2027 meeting?,0.54,0.55,2027-03-18T03:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-increase-interest-rates-by-50-bps-after-the-march-2027-meeting,Will the Fed increase interest rates by 50+ bps after the March 2027 meeting?,0.012,0.014,2027-03-18T03:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-decrease-interest-rates-by-50-bps-after-the-april-2027-meeting,Will the Fed decrease interest rates by 50+ bps after the April 2027 meeting?,0.027,0.037,2027-04-28T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-decrease-interest-rates-by-25-bps-after-the-april-2027-meeting,Will the Fed decrease interest rates by 25 bps after the April 2027 meeting?,0.11,0.12,2027-04-28T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-there-be-no-change-in-fed-interest-rates-after-the-april-2027-meeting,Will there be no change in Fed interest rates after the April 2027 meeting?,0.65,0.66,2027-04-28T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-increase-interest-rates-by-25-bps-after-the-april-2027-meeting,Will the Fed increase interest rates by 25 bps after the April 2027 meeting?,0.19,0.2,2027-04-28T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-increase-interest-rates-by-50-bps-after-the-april-2027-meeting,Will the Fed increase interest rates by 50+ bps after the April 2027 meeting?,0.013,0.014,2027-04-28T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,michael-barr-officially-out-as-fed-governor-by-december-31,Michael Barr officially out as Fed Governor by December 31?,0.02,0.06,2027-01-01T04:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-hikehikehike-in-the-next-three-decisions-decjanmar-2027,Will the Fed hike-hike-hike in the next three decisions (Dec-Jan-Mar)?,0.23,0.25,2027-03-17T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-hikehikepause-in-the-next-three-decisions-decjanmar-2027,Will the Fed hike-hike-pause in the next three decisions (Dec-Jan-Mar)?,0.25,0.26,2027-03-17T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-hikepausehike-in-the-next-three-decisions-decjanmar-2027,Will the Fed hike-pause-hike in the next three decisions (Dec-Jan-Mar)?,0.35,0.38,2027-03-17T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-hikepausepause-in-the-next-three-decisions-decjanmar-2027,Will the Fed hike-pause-pause in the next three decisions (Dec-Jan-Mar)?,0.08,0.1,2027-03-17T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-hikepausecut-in-the-next-three-decisions-decjanmar-2027,Will the Fed hike-pause-cut in the next three decisions (Dec-Jan-Mar)?,0.009,0.015,2027-03-17T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-pausepausecut-in-the-next-three-decisions-decjanmar-2027,Will the Fed pause-pause-cut in the next three decisions (Dec-Jan-Mar)?,0.002,0.004,2027-03-17T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,will-the-fed-decide-differently-in-the-next-three-decisions-decjanmar-2027,Will the Fed decide differently in the next three decisions (Dec-Jan-Mar)?,0.017,0.081,2027-03-17T23:59:00Z
+2026-12-08T09:00+00:00,polymarket,hike-25-bps-or-no-change-favored-for-january-fed-on-december-10,Hike 25 bps or No change favored for January Fed on December 10?,0.57,0.6,2026-12-10T17:00:00Z
+2026-12-08T09:00+00:00,polymarket,will-warsh-say-inflation-during-december-press-conference,"Will Warsh say ""Inflation"" 20+ times during December Press Conference?",0.04,0.39,2026-12-09T19:35:00Z
+2026-12-08T09:00+00:00,polymarket,will-warsh-say-job-during-december-press-conference,"Will Warsh say ""Job"" 5+ times during December Press Conference?",0.74,0.91,2026-12-09T19:35:00Z
+2026-12-08T09:00+00:00,polymarket,will-warsh-say-ai-during-december-press-conference,"Will Warsh say ""AI"" or ""Artificial Intelligence"" during December Press Conference?",0.78,0.96,2026-12-09T19:35:00Z
+2026-12-08T09:00+00:00,polymarket,will-warsh-say-geopolitical-during-december-press-conference,"Will Warsh say ""Geopolitical"" during December Press Conference?",0.69,0.7,2026-12-09T19:35:00Z
+2026-12-08T09:00+00:00,polymarket,will-warsh-say-president-during-december-press-conference,"Will Warsh say ""President"" during December Press Conference?",0.56,0.63,2026-12-09T19:35:00Z
+2026-12-08T09:00+00:00,polymarket,will-warsh-say-family-fight-during-december-press-conference,"Will Warsh say ""Family Fight"" or ""Family Feud"" during December Press Conference?",0.52,0.57,2026-12-09T19:35:00Z
+2026-12-08T09:00+00:00,polymarket,will-warsh-say-volatility-during-december-press-conference,"Will Warsh say ""Volatility"" during December Press Conference?",0.31,0.38,2026-12-09T19:35:00Z
+2026-12-08T09:00+00:00,polymarket,will-warsh-say-gas-during-december-press-conference,"Will Warsh say ""Gas"" or ""Gasoline"" or ""Natural Gas"" during December Press Conference?",0.29,0.34,2026-12-09T19:35:00Z
+2026-12-08T09:00+00:00,polymarket,will-warsh-say-dollar-during-december-press-conference,"Will Warsh say ""Dollar"" during December Press Conference?",0.34,0.37,2026-12-09T19:35:00Z
+2026-12-08T09:00+00:00,polymarket,will-warsh-say-japan-during-december-press-conference,"Will Warsh say ""Japan"" or ""Japanese"" or ""Yen"" during December Press Conference?",0.17,0.22,2026-12-09T19:35:00Z
+2026-12-08T09:00+00:00,futures,ZQZ26.CBT,"Fed funds average Dec 2026, implied 4.070%",4.07,4.07,2026-12-01T09:00:27.088225+00:00
+2026-12-08T09:00+00:00,futures,ZQF27.CBT,"Fed funds average Jan 2027, implied 4.165%",4.165,4.165,2027-01-01T09:00:27.088225+00:00
+2026-12-08T09:00+00:00,futures,ZQG27.CBT,"Fed funds average Feb 2027, implied 4.315%",4.315,4.315,2027-02-01T09:00:27.088225+00:00
+2026-12-08T09:00+00:00,futures,ZQH27.CBT,"Fed funds average Mar 2027, implied 4.400%",4.4,4.4,2027-03-01T09:00:27.088225+00:00
+2026-12-08T09:00+00:00,futures,ZQJ27.CBT,"Fed funds average Apr 2027, implied 4.495%",4.495,4.495,2027-04-01T09:00:27.088225+00:00
+2026-12-08T09:00+00:00,futures,ZQK27.CBT,"Fed funds average May 2027, implied 4.575%",4.575,4.575,2027-05-01T09:00:27.088225+00:00
+2026-12-08T09:00+00:00,futures,ZQM27.CBT,"Fed funds average Jun 2027, implied 4.640%",4.64,4.64,2027-06-01T09:00:27.088225+00:00
+2026-12-08T09:00+00:00,futures,ZQN27.CBT,"Fed funds average Jul 2027, implied 4.670%",4.67,4.67,2027-07-01T09:00:27.088225+00:00

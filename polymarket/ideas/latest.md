@@ -1,6 +1,6 @@
-# Polymarket idea scan — 2026-12-08 08:58 UTC
+# Polymarket idea scan — 2026-12-08 09:01 UTC
 
-1706 events, 6657 open markets (politics, elections, world). Candidates only: each needs research before it's a bet.
+1706 events, 6658 open markets (politics, elections, world). Candidates only: each needs research before it's a bet.
 
 ## 1. Favorites in quieter markets (80-97c side, spread <= 4c, settles in 2-75 days)
 
@@ -100,7 +100,7 @@
 | Will Donald Trump post 60-79 Truth Social posts from December 4 to December 11, 2026? | 1c | -0c | -26c | $1,961 | 3.3 |
 | Government shutdown by December 31? | 35c | +10c | +4c | $12,817 | 23.8 |
 | US x Iran effective ceasefire continues through December 22, 2026? | 54c | +12c | +0c | $3,326 | 14.8 |
-| Will Alexandria Ocasio-Cortez announce a Presidential run before 2028? | 41c | -0c | -21c | $1,324 | 22.6 |
+| Will Alexandria Ocasio-Cortez announce a Presidential run before 2028? | 41c | +0c | -21c | $1,324 | 22.6 |
 | Will Esquerra Republicana de Catalunya (ERC) win the Barcelona city council election? | 14c | -10c | +0c | $1,032 | 166.8 |
 
 ## 3. Multi-candidate markets whose prices don't add to $1
@@ -116,7 +116,7 @@ Sum of Yes asks below $1 = buying every Yes costs less than the guaranteed $1 pa
 | Guinea-Bissau Presidential Election | 12 | 0.642 | 0.040 | $68,384 |
 | Guinea-Bissau National People's Assembly Election Winner | 6 | 0.684 | 0.043 | $22,821 |
 | Niger, Nigeria Governor Election Winner | 3 | 0.810 | 0.795 | $15,639 |
-| Republican VP Nominee 2028 | 35 | 0.817 | 0.388 | $2,584,555 |
+| Republican VP Nominee 2028 | 35 | 0.817 | 0.388 | $2,585,719 |
 | Tlaxcala Governor Election Winner | 15 | 0.876 | 0.739 | $174,535 |
 | Next Senator in Klobuchar's Minnesota seat? | 6 | 0.915 | 0.703 | $29,876 |
 | State of Mexico Congress Election Winner | 6 | 0.937 | 0.833 | $45,216 |
@@ -152,9 +152,9 @@ Sum of Yes asks below $1 = buying every Yes costs less than the guaranteed $1 pa
 | Will the Democratic Party win the popular vote in the 2026 U.S. House of Representatives m | 4c | -34 | $28,782 |
 | Will Elon Musk post 340-359 tweets from December 4 to December 11, 2026? | 6c | 3 | $28,500 |
 | Will Shaul Meridor be the next Israeli Minister of Finance? | 5c | 83 | $27,705 |
-| Will Susana Mendoza win the 2027 Chicago mayoral election? | 10c | 120 | $23,697 |
+| Will Brandon Johnson win the 2027 Chicago mayoral election? | 3c | 120 | $24,266 |
 | Will Viktor Orbán be the next Secretary-General of the United Nations? | 4c | 23 | $23,295 |
-| Will Brandon Johnson win the 2027 Chicago mayoral election? | 3c | 120 | $22,633 |
+| Will Susana Mendoza win the 2027 Chicago mayoral election? | 10c | 120 | $23,268 |
 | Will no next Israeli Minister of Justice be appointed by February 28, 2027? | 6c | 83 | $20,972 |
 | Will no next Israeli Minister of Finance be appointed by February 28, 2027? | 4c | 83 | $18,549 |
 | Will Thomas Aeschi win the Swiss Federal Council by-election? | 9c | 2 | $15,823 |
@@ -162,6 +162,6 @@ Sum of Yes asks below $1 = buying every Yes costs less than the guaranteed $1 pa
 | Will Bolaji Odusina win the 2027 Ogun State gubernatorial election? | 3c | 61 | $12,078 |
 | Will Chima Boms win the 2027 Rivers State gubernatorial election? | 4c | 61 | $10,939 |
 | Will Salvadoran Democracy (DS) win the second most seats in the 2027 Salvadoran legislativ | 3c | 83 | $10,430 |
-| 245-249 votes for Hakeem Jeffries to be Speaker on first ballot? | 4c | 27 | $9,997 |
+| 245-249 votes for Hakeem Jeffries to be Speaker on first ballot? | 4c | 27 | $9,995 |
 | Democratic 2028 presidential odds >70% on December 11? | 8c | 3 | $9,768 |
 | Will there be between 120m and 125m votes cast in the 2026 U.S. House of Representatives m | 4c | -34 | $9,713 |

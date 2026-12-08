@@ -1,6 +1,6 @@
 # Favorite rule, all live categories: PAPER results
 
-Updated 2026-12-08T15:32+00:00. $10 per trade, live prices.
+Updated 2026-12-08T15:47+00:00. $10 per trade, live prices.
 
 - Settled: 173 trades, won 157, P&L $26.90 (+1.6%)
   - KXDIESELD: 14 trades, won 14, P&L $18.05

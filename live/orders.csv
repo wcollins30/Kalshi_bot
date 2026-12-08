@@ -80,3 +80,4 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-08T02:17:08+00:00,demo,KXTRUMPACTD-26DEC07-YES,no,0.89,11,pb-16a53dece62512c0a44993aa,no_fill,,0.0,0.0,0.0,,01a25370-c0a0-7972-a713-03d62c62579e
 2026-12-08T05:02:02+00:00,demo,KXRAIN-26DEC08-WPB,no,0.88,11,pb-69dae4594bf6a8883677c78b,filled,,11.0,0.88,9.76,0.0,01a25407-bcf8-726d-aeac-f89bf94d0f2e
 2026-12-08T05:02:03+00:00,demo,KXRAIN-26DEC08-MIA,no,0.96,10,pb-701024dcd7c8acc52d0a28fb,filled,,10.0,0.96,9.63,0.0,01a25407-c0e0-7808-b526-b1dac808e1a8
+2026-12-08T05:17:03+00:00,demo,KXRAIN-26DEC08-ORL,no,0.79,12,pb-a409c2b07a03dbabff047792,filled,,12.0,0.79,9.62,0.0,01a25415-7898-7634-b090-e7a4eb8f9740

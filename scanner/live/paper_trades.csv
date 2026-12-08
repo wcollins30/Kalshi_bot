@@ -183,3 +183,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-08T02:17:00+00:00,KXTRUMPACTD,KXTRUMPACTD-26DEC07,KXTRUMPACTD-26DEC07-YES,"Will Trump issue a presidential action on Dec 7, 2026?",NO,0.89,11,0.08,9.87,83.0,0.03,12.7,open,,,,,,
 2026-12-08T05:02:01+00:00,KXRAIN,KXRAIN-26DEC08,KXRAIN-26DEC08-WPB,"Will it rain in West Palm Beach on Dec 8, 2026?",NO,0.88,11,0.09,9.77,50.4,0.01,24.0,open,,,,8,0.0,8
 2026-12-08T05:02:01+00:00,KXRAIN,KXRAIN-26DEC08,KXRAIN-26DEC08-MIA,"Will it rain in Miami on Dec 8, 2026?",NO,0.96,10,0.03,9.63,56.81,0.01,24.0,open,,,,4,0.7,5
+2026-12-08T05:17:00+00:00,KXRAIN,KXRAIN-26DEC08,KXRAIN-26DEC08-ORL,"Will it rain in Orlando on Dec 8, 2026?",NO,0.79,12,0.14,9.62,27.0,0.01,23.7,open,,,,8,4.7,18

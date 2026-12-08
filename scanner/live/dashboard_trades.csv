@@ -342,7 +342,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,2026-12-08T04:17,7279
 Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,2026-12-08T04:17,7279840,Alabama A&M Bulldogs vs. Mississippi State Bulldogs,1,Mississippi State Bulldogs,0.98,10,9.81,8.5,settled,Mississippi State Bulldogs,1,0.19
 Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,2026-12-08T04:32,7279841,Florida Gulf Coast Eagles vs. Loyola Marymount Lions,1,Loyola Marymount Lions,0.74,13,9.79,9.0,settled,Loyola Marymount Lions,1,3.21
 Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,2026-12-08T04:02,7279845,East Texas A&M Lions vs. Lamar Cardinals,1,Lamar Cardinals,0.85,11,9.43,8.5,settled,Lamar Cardinals,1,1.57
-Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,,7279850,Incarnate Word Cardinals vs. McNeese State Cowboys,1,McNeese State Cowboys,0.949,10,9.52,9.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,2026-12-08T04:47,7279850,Incarnate Word Cardinals vs. McNeese State Cowboys,1,McNeese State Cowboys,0.949,10,9.52,9.0,settled,McNeese State Cowboys,1,0.48
 Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,2026-12-08T02:47,7280096,Providence Friars vs. Rhode Island Rams (W),1,Rhode Island Rams,0.92,10,9.24,7.5,settled,Rhode Island Rams,1,0.76
 Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,2026-12-08T01:17,7280111,Prairie View A&M Panthers vs. Lamar Cardinals (W),1,Lamar Cardinals,0.94,10,9.43,1.5,settled,Lamar Cardinals,1,0.57
 Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,2026-12-08T02:47,7280119,Holy Cross Crusaders vs. Massachusetts Minutemen (W),1,Massachusetts Minutemen,0.84,11,9.33,7.5,settled,Massachusetts Minutemen,1,1.67
@@ -354,7 +354,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-07T16:02,,6935176,Capitals vs.
 Polymarket favorite,Polymarket: sports v3,2026-12-07T16:47,,7280090,California Golden Bears vs. Loyola Marymount Lions (W),0,California Golden Bears,0.81,12,9.83,10.7,open,,,
 Favorite rule,Diesel,2026-12-07T17:02,,KXDIESELD-26DEC08-T5.445,"Will Diesel Price on December 8, 2026 be above $5.445?",NO,NO,0.89,11,9.87,11.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-07T17:02,2026-12-08T03:02,7280116,George Mason Patriots vs. Navy Midshipmen (W),0,George Mason Patriots,0.76,13,10.04,6.0,settled,George Mason Patriots,1,2.96
-Polymarket favorite,Polymarket: sports v3,2026-12-07T17:02,,7280136,Memphis Tigers vs. Louisiana Tech Bulldogs (W),1,Louisiana Tech Bulldogs,0.76,13,10.04,7.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-07T17:02,2026-12-08T04:47,7280136,Memphis Tigers vs. Louisiana Tech Bulldogs (W),1,Louisiana Tech Bulldogs,0.76,13,10.04,7.5,settled,Louisiana Tech Bulldogs,1,2.96
 Favorite rule,Diesel,2026-12-07T17:32,,KXDIESELD-26DEC08-T5.450,"Will Diesel Price on December 8, 2026 be above $5.450?",NO,NO,0.96,10,9.63,11.4,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-07T17:32,2026-12-08T03:02,7280126,Coppin State Eagles vs. UMBC Retrievers (W),1,UMBC Retrievers,0.977,10,9.78,5.5,settled,UMBC Retrievers,1,0.22
 Favorite rule,Trump approval,2026-12-07T18:02,,KXTRUMPAPPROVE-26DEC08-U38.0,"Will Trump's RCP approval average be below 38.0 on Dec 8, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,

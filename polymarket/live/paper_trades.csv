@@ -115,7 +115,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-07T12:47:28+00:00,6935161,Avalanche vs. Islanders,Avalanche vs. Islanders: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.73,13,0.1755,9.67,7942.78,0.01,5.2,60,settled,Under,3.33,2026-12-07T21:17:28+00:00
 2026-12-07T12:47:28+00:00,6935163,Blue Jackets vs. Lightning,Blue Jackets vs. Lightning: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.78,12,0.132,9.49,684.0,0.02,11.2,7,open,,,
 2026-12-07T12:47:28+00:00,6935166,Blue Jackets vs. Lightning,Blue Jackets vs. Lightning: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.77,12,0.138,9.38,58.0,0.01,11.2,105,open,,,
-2026-12-07T12:47:28+00:00,6935168,Devils vs. Rangers,Devils vs. Rangers: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.8,12,0.12,9.72,676.0,0.02,11.2,24,open,,,
+2026-12-07T12:47:28+00:00,6935168,Devils vs. Rangers,Devils vs. Rangers: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.8,12,0.12,9.72,676.0,0.02,11.2,24,settled,Over,2.28,2026-12-08T01:47:38+00:00
 2026-12-07T12:47:28+00:00,6935171,Devils vs. Rangers,Devils vs. Rangers: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.75,13,0.1625,9.91,644.0,0.02,11.2,24,open,,,
 2026-12-07T12:47:28+00:00,6935172,Capitals vs. Canucks,Capitals vs. Canucks,sports v3,sports_fees_v3,0,Capitals,0.73,13,0.1755,9.67,335.74,0.01,13.2,1508,open,,,
 2026-12-07T12:47:28+00:00,6935173,Capitals vs. Canucks,Capitals vs. Canucks: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.83,12,0.102,10.06,22.0,0.01,13.2,37,open,,,
@@ -207,3 +207,4 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-08T01:17:39+00:00,7302591,Texas-Rio Grande Valley Vaqueros vs. Texas State Bobcats,Texas-Rio Grande Valley Vaqueros vs. Texas State Bobcats,sports v3,sports_fees_v3,1,Texas State Bobcats,0.95,10,0.025,9.53,20.0,0.05,23.7,0,open,,,
 2026-12-08T01:32:42+00:00,6991534,November Inflation China - Monthly,Will China's monthly inflation increase by ≤0.0% in November?,economics,economics_fees,YES,Yes,0.96,10,0.004,9.6,60.01,0.006,24.0,14,open,,,
 2026-12-08T01:32:42+00:00,7302519,Hampton Pirates vs. Wake Forest Demon Deacons,Hampton Pirates vs. Wake Forest Demon Deacons,sports v3,sports_fees_v3,1,Wake Forest Demon Deacons,0.977,10,0.0115,9.78,811.9,0.006,22.5,0,open,,,
+2026-12-08T01:47:38+00:00,6991595,November Inflation China - Annual,Will China’s CPI increase by between 0.7% and 0.8% over the 12 month period ending in November 2026?,economics,economics_fees,NO,No,0.916,10,0.0084,9.17,20.1,0.048,23.7,60,open,,,

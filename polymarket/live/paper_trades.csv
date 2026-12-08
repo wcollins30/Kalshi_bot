@@ -113,8 +113,8 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-07T12:47:28+00:00,6618899,Saint-Hyacinthe—Bagot—Acton By-Election Winner,Will Caroline Émond win the 2026 Saint-Hyacinthe—Bagot—Acton by-election?,politics elections,politics_elections_fees,YES,Yes,0.76,13,0.156,10.04,304.2,0.01,11.2,6216,open,,,
 2026-12-07T12:47:28+00:00,6935156,Avalanche vs. Islanders,Avalanche vs. Islanders: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.8,12,0.12,9.72,130.0,0.02,5.2,94,settled,Under,-9.72,2026-12-07T21:17:28+00:00
 2026-12-07T12:47:28+00:00,6935161,Avalanche vs. Islanders,Avalanche vs. Islanders: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.73,13,0.1755,9.67,7942.78,0.01,5.2,60,settled,Under,3.33,2026-12-07T21:17:28+00:00
-2026-12-07T12:47:28+00:00,6935163,Blue Jackets vs. Lightning,Blue Jackets vs. Lightning: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.78,12,0.132,9.49,684.0,0.02,11.2,7,open,,,
-2026-12-07T12:47:28+00:00,6935166,Blue Jackets vs. Lightning,Blue Jackets vs. Lightning: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.77,12,0.138,9.38,58.0,0.01,11.2,105,open,,,
+2026-12-07T12:47:28+00:00,6935163,Blue Jackets vs. Lightning,Blue Jackets vs. Lightning: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.78,12,0.132,9.49,684.0,0.02,11.2,7,settled,Over,2.51,2026-12-08T03:17:39+00:00
+2026-12-07T12:47:28+00:00,6935166,Blue Jackets vs. Lightning,Blue Jackets vs. Lightning: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.77,12,0.138,9.38,58.0,0.01,11.2,105,settled,Under,2.62,2026-12-08T03:17:39+00:00
 2026-12-07T12:47:28+00:00,6935168,Devils vs. Rangers,Devils vs. Rangers: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.8,12,0.12,9.72,676.0,0.02,11.2,24,settled,Over,2.28,2026-12-08T01:47:38+00:00
 2026-12-07T12:47:28+00:00,6935171,Devils vs. Rangers,Devils vs. Rangers: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.75,13,0.1625,9.91,644.0,0.02,11.2,24,settled,Over,-9.91,2026-12-08T02:02:39+00:00
 2026-12-07T12:47:28+00:00,6935172,Capitals vs. Canucks,Capitals vs. Canucks,sports v3,sports_fees_v3,0,Capitals,0.73,13,0.1755,9.67,335.74,0.01,13.2,1508,open,,,
@@ -156,13 +156,13 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-07T23:02:40+00:00,7318314,Cowboys vs. Seahawks,Spread: Seahawks (-19.5),sports v3,sports_fees_v3,1,Cowboys,0.85,11,0.0825,9.43,20.0,0.04,2.2,0,open,,,
 2026-12-07T23:02:40+00:00,7318315,Cowboys vs. Seahawks,Spread: Seahawks (-20.5),sports v3,sports_fees_v3,1,Cowboys,0.87,11,0.0715,9.64,6500.0,0.02,2.2,7,open,,,
 2026-12-07T23:02:40+00:00,7318316,Cowboys vs. Seahawks,Spread: Seahawks (-21.5),sports v3,sports_fees_v3,1,Cowboys,0.9,11,0.055,9.96,1755.22,0.05,2.2,0,open,,,
-2026-12-07T23:02:40+00:00,7318318,Cowboys vs. Seahawks,1H Spread: Cowboys (-2.5),sports v3,sports_fees_v3,1,Seahawks,0.71,14,0.203,10.14,29.0,0.02,2.2,756,open,,,
-2026-12-07T23:02:40+00:00,7318319,Cowboys vs. Seahawks,1H Spread: Cowboys (-3.5),sports v3,sports_fees_v3,1,Seahawks,0.78,12,0.132,9.49,1820.0,0.03,2.2,0,open,,,
-2026-12-07T23:02:40+00:00,7318320,Cowboys vs. Seahawks,1H Spread: Cowboys (-4.5),sports v3,sports_fees_v3,1,Seahawks,0.82,12,0.108,9.95,710.0,0.03,2.2,0,open,,,
-2026-12-07T23:02:40+00:00,7318322,Cowboys vs. Seahawks,1H Spread: Cowboys (-6.5),sports v3,sports_fees_v3,1,Seahawks,0.84,11,0.088,9.33,853.0,0.03,2.2,0,open,,,
-2026-12-07T23:02:40+00:00,7318323,Cowboys vs. Seahawks,1H Spread: Cowboys (-7.5),sports v3,sports_fees_v3,1,Seahawks,0.89,11,0.0605,9.85,18.94,0.02,2.2,0,open,,,
-2026-12-07T23:02:40+00:00,7318325,Cowboys vs. Seahawks,1H Spread: Cowboys (-9.5),sports v3,sports_fees_v3,1,Seahawks,0.9,11,0.055,9.96,407.0,0.02,2.2,0,open,,,
-2026-12-07T23:02:40+00:00,7318326,Cowboys vs. Seahawks,1H Spread: Cowboys (-10.5),sports v3,sports_fees_v3,1,Seahawks,0.94,10,0.03,9.43,19158.0,0.03,2.2,0,open,,,
+2026-12-07T23:02:40+00:00,7318318,Cowboys vs. Seahawks,1H Spread: Cowboys (-2.5),sports v3,sports_fees_v3,1,Seahawks,0.71,14,0.203,10.14,29.0,0.02,2.2,756,settled,Seahawks,3.86,2026-12-08T03:17:39+00:00
+2026-12-07T23:02:40+00:00,7318319,Cowboys vs. Seahawks,1H Spread: Cowboys (-3.5),sports v3,sports_fees_v3,1,Seahawks,0.78,12,0.132,9.49,1820.0,0.03,2.2,0,settled,Seahawks,2.51,2026-12-08T03:17:39+00:00
+2026-12-07T23:02:40+00:00,7318320,Cowboys vs. Seahawks,1H Spread: Cowboys (-4.5),sports v3,sports_fees_v3,1,Seahawks,0.82,12,0.108,9.95,710.0,0.03,2.2,0,settled,Seahawks,2.05,2026-12-08T03:17:39+00:00
+2026-12-07T23:02:40+00:00,7318322,Cowboys vs. Seahawks,1H Spread: Cowboys (-6.5),sports v3,sports_fees_v3,1,Seahawks,0.84,11,0.088,9.33,853.0,0.03,2.2,0,settled,Seahawks,1.67,2026-12-08T03:17:39+00:00
+2026-12-07T23:02:40+00:00,7318323,Cowboys vs. Seahawks,1H Spread: Cowboys (-7.5),sports v3,sports_fees_v3,1,Seahawks,0.89,11,0.0605,9.85,18.94,0.02,2.2,0,settled,Seahawks,1.15,2026-12-08T03:17:39+00:00
+2026-12-07T23:02:40+00:00,7318325,Cowboys vs. Seahawks,1H Spread: Cowboys (-9.5),sports v3,sports_fees_v3,1,Seahawks,0.9,11,0.055,9.96,407.0,0.02,2.2,0,settled,Seahawks,1.04,2026-12-08T03:17:39+00:00
+2026-12-07T23:02:40+00:00,7318326,Cowboys vs. Seahawks,1H Spread: Cowboys (-10.5),sports v3,sports_fees_v3,1,Seahawks,0.94,10,0.03,9.43,19158.0,0.03,2.2,0,settled,Seahawks,0.57,2026-12-08T03:17:39+00:00
 2026-12-07T23:32:41+00:00,7302525,Houston Cougars vs. Alabama Crimson Tide,Houston Cougars vs. Alabama Crimson Tide,sports v3,sports_fees_v3,0,Houston Cougars,0.84,11,0.088,9.33,750.0,0.02,24.0,0,open,,,
 2026-12-07T23:32:41+00:00,7302797,Western Illinois Leathernecks vs. Kansas State Wildcats (W),Western Illinois Leathernecks vs. Kansas State Wildcats (W),sports v3,sports_fees_v3,1,Kansas State Wildcats,0.978,10,0.011,9.79,295.0,0.028,24.0,0,open,,,
 2026-12-07T23:32:41+00:00,7302846,Furman Paladins vs. UNC Asheville Bulldogs (W),Furman Paladins vs. UNC Asheville Bulldogs (W),sports v3,sports_fees_v3,0,Furman Paladins,0.92,10,0.04,9.24,175.15,0.04,24.0,0,open,,,

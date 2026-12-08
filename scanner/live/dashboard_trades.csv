@@ -314,9 +314,9 @@ Favorite rule,Rain,2026-12-07T06:17,2026-12-08T13:02,KXRAIN-26DEC07-ATL,"Will it
 Rain storm filter,Rain,2026-12-07T06:17,2026-12-08T13:02,KXRAIN-26DEC07-NOLA,Rain in NOLA on 2026-12-07,NO,No rain,0.98,10,9.82,23.7,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-07T06:17,2026-12-07T17:47,5346932,Abha Saudi Club vs. Al Kholood Saudi Club: Both Teams to Score in First Half,NO,No,0.84,11,9.33,7.4,settled,No,1,1.67
 Polymarket favorite,Polymarket: sports v3,2026-12-07T07:47,2026-12-07T17:47,5346914,Spread: Abha Saudi Club (-2.5),1,Al Kholood Saudi Club,0.974,10,9.75,5.9,settled,Al Kholood Saudi Club,1,0.25
-Favorite rule,Rain,2026-12-07T08:02,,KXRAIN-26DEC07-SAN,"Will it rain in San Diego on Dec 7, 2026?",NO,No rain,0.98,10,9.82,24.0,open,,,
-Rain storm filter,Rain,2026-12-07T08:02,,KXRAIN-26DEC07-SAN,Rain in SAN on 2026-12-07,NO,No rain,0.98,10,9.82,24.0,open,,,
-Favorite rule,Rain,2026-12-07T08:17,,KXRAIN-26DEC07-SEA,"Will it rain in Seattle on Dec 7, 2026?",YES,Rain,0.87,11,9.66,23.7,open,,,
+Favorite rule,Rain,2026-12-07T08:02,2026-12-08T15:02,KXRAIN-26DEC07-SAN,"Will it rain in San Diego on Dec 7, 2026?",NO,No rain,0.98,10,9.82,24.0,settled,no,1,0.18
+Rain storm filter,Rain,2026-12-07T08:02,2026-12-08T15:02,KXRAIN-26DEC07-SAN,Rain in SAN on 2026-12-07,NO,No rain,0.98,10,9.82,24.0,settled,no,1,0.18
+Favorite rule,Rain,2026-12-07T08:17,2026-12-08T15:02,KXRAIN-26DEC07-SEA,"Will it rain in Seattle on Dec 7, 2026?",YES,Rain,0.87,11,9.66,23.7,settled,no,0,-9.66
 Polymarket favorite,Polymarket: sports v3,2026-12-07T08:17,2026-12-07T17:47,5346917,Spread: Al Kholood Saudi Club (-3.5),1,Abha Saudi Club,0.98,10,9.81,5.4,settled,Abha Saudi Club,1,0.19
 Polymarket favorite,Polymarket: sports v3,2026-12-07T09:17,2026-12-07T17:47,5339938,Exact Score: Abha Saudi Club 1 - 2 Al Kholood Saudi Club?,NO,No,0.91,10,9.14,4.4,settled,No,1,0.85
 Polymarket favorite,Polymarket: sports v3,2026-12-07T12:32,2026-12-07T17:47,5346941,Abha Saudi Club vs. Al Kholood Saudi Club: Abha Saudi Club O/U 1.5,1,Under,0.7,14,10.01,1.1,settled,Under,1,3.99
@@ -443,7 +443,7 @@ Polymarket favorite,Polymarket: economics,2026-12-08T01:47,,6991595,Will Chinaâ€
 Polymarket favorite,Polymarket: sports v3,2026-12-08T02:02,,7302518,IU Indy Jaguars vs. Kansas State Wildcats,1,Kansas State Wildcats,0.95,10,9.53,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-08T02:02,,7302520,Colgate Raiders vs. Syracuse Orange,1,Syracuse Orange,0.9,11,9.96,22.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-08T02:02,,7302524,Duke Blue Devils vs. Georgia Bulldogs,0,Duke Blue Devils,0.88,11,9.75,24.0,open,,,
-Favorite rule,KXTRUMPACTD,2026-12-08T02:17,,KXTRUMPACTD-26DEC07-YES,"Will Trump issue a presidential action on Dec 7, 2026?",NO,NO,0.89,11,9.87,12.7,open,,,
+Favorite rule,KXTRUMPACTD,2026-12-08T02:17,2026-12-08T15:02,KXTRUMPACTD-26DEC07-YES,"Will Trump issue a presidential action on Dec 7, 2026?",NO,NO,0.89,11,9.87,12.7,settled,no,1,1.13
 Polymarket favorite,Polymarket: economics,2026-12-08T02:17,2026-12-08T05:47,5361550,No change in Reserve Bank of Australia's interest rates at the December 2026 meeting?,YES,Yes,0.969,10,9.69,21.7,settled,Yes,1,0.31
 Polymarket favorite,Polymarket: economics,2026-12-08T02:17,2026-12-08T05:47,5361551,Reserve Bank of Australia increases interest rates by 25 bps at the December 2026 meeting?,NO,No,0.974,10,9.74,21.7,settled,No,1,0.26
 Polymarket favorite,Polymarket: sports v3,2026-12-08T02:17,,7302526,Northwestern State Demons vs. Grand Canyon Antelopes,1,Grand Canyon Antelopes,0.98,10,9.81,23.7,open,,,

@@ -1,6 +1,6 @@
-# Polymarket idea scan — 2026-12-08 11:48 UTC
+# Polymarket idea scan — 2026-12-08 11:51 UTC
 
-1690 events, 6623 open markets (politics, elections, world). Candidates only: each needs research before it's a bet.
+1690 events, 6622 open markets (politics, elections, world). Candidates only: each needs research before it's a bet.
 
 ## 1. Favorites in quieter markets (80-97c side, spread <= 4c, settles in 2-75 days)
 
@@ -15,18 +15,18 @@
 | Will Elon Musk post 460-479 tweets from December 4 to December 11, 2026? | NO | 93c | 0c | 3 | $30,594 | $6,101 | +6c |
 | Will Elon Musk post 480-499 tweets from December 4 to December 11, 2026? | NO | 94c | 0c | 3 | $30,457 | $7,604 | +4c |
 | Will Elon Musk post 500-519 tweets from December 4 to December 11, 2026? | NO | 97c | 0c | 3 | $24,559 | $7,135 | +2c |
-| Democratic 2028 presidential odds >70% on December 11? | NO | 99c | 3c | 3 | $9,980 | $1,578 | +0c |
+| Democratic 2028 presidential odds >70% on December 11? | NO | 99c | 3c | 3 | $9,947 | $1,578 | +0c |
 | Will Trump's approval rating be at least 39.0 on December 11, 2026? | NO | 96c | 1c | 4 | $2,098 | $1,581 | +0c |
 | Will Elon Musk post <40 tweets from December 10 to December 12, 2026? | NO | 98c | 3c | 4 | $2,580 | $326 | +0c |
 | Will Elon Musk post 40-64 tweets from December 10 to December 12, 2026? | NO | 89c | 3c | 4 | $3,831 | $316 | +0c |
 | Will Elon Musk post 115-139 tweets from December 10 to December 12, 2026? | NO | 81c | 1c | 4 | $3,457 | $1,266 | +0c |
-| Will the Republican Party candidate win the 2026 LA-06 House runoff by 20%-24%? | NO | 86c | 2c | 5 | $6,517 | $0 | +2c |
-| Will the Republican Party candidate win the 2026 LA-06 House runoff by 12%-16%? | NO | 81c | 1c | 5 | $6,279 | $20 | -2c |
-| Will the Republican Party candidate win the 2026 LA-06 House runoff by 8%-12%? | NO | 88c | 1c | 5 | $6,670 | $0 | -5c |
-| Will the Republican Party candidate win the 2026 LA-06 House runoff by 4%-8%? | NO | 96c | 2c | 5 | $7,832 | $0 | -10c |
-| Will the Democratic Party candidate win the 2026 LA-06 House runoff by 0%-4%? | NO | 99c | 4c | 5 | $7,381 | $0 | -2c |
-| Will the Republican Party candidate win the 2026 LA-05 House runoff by 20%-24%? | NO | 83c | 1c | 5 | $6,353 | $0 | +2c |
-| Will the Republican Party candidate win the 2026 LA-05 House runoff by 0%-4%? | NO | 99c | 4c | 5 | $6,448 | $0 | -2c |
+| Will the Republican Party candidate win the 2026 LA-06 House runoff by 20%-24%? | NO | 86c | 2c | 5 | $6,452 | $0 | +2c |
+| Will the Republican Party candidate win the 2026 LA-06 House runoff by 12%-16%? | NO | 81c | 1c | 5 | $6,280 | $20 | -2c |
+| Will the Republican Party candidate win the 2026 LA-06 House runoff by 8%-12%? | NO | 88c | 1c | 5 | $6,655 | $0 | -5c |
+| Will the Republican Party candidate win the 2026 LA-06 House runoff by 4%-8%? | NO | 96c | 2c | 5 | $7,831 | $0 | -10c |
+| Will the Democratic Party candidate win the 2026 LA-06 House runoff by 0%-4%? | NO | 99c | 4c | 5 | $7,383 | $0 | -2c |
+| Will the Republican Party candidate win the 2026 LA-05 House runoff by 20%-24%? | NO | 83c | 1c | 5 | $6,650 | $0 | +2c |
+| Will the Republican Party candidate win the 2026 LA-05 House runoff by 0%-4%? | NO | 99c | 4c | 5 | $6,509 | $0 | -2c |
 | Netanyahu out by December 13, 2026? | YES | 82c | 4c | 6 | $30,672 | $26,615 | +32c |
 | Will Donald Trump post 20-39 Truth Social posts from December 8 to December 15, 2026? | NO | 97c | 4c | 7 | $2,318 | $111 | +0c |
 | Will Donald Trump post 40-59 Truth Social posts from December 8 to December 15, 2026? | NO | 92c | 3c | 7 | $3,029 | $0 | +0c |
@@ -119,27 +119,27 @@ Sum of Yes asks below $1 = buying every Yes costs less than the guaranteed $1 pa
 | Abbotsford-Mission By-Election Winner | 3 | 0.078 | 0.045 | $34,105 |
 | B.C. Conservative Party Leadership Election Winner | 8 | 0.436 | 0.255 | $63,370 |
 | Next Chairman of the Council of Ministers of Bosnia and Herzegovina? | 18 | 0.605 | 0.091 | $133,082 |
-| 2027 Mississippi Governor Democratic Nominee | 4 | 0.614 | 0.335 | $13,575 |
 | Guinea-Bissau Presidential Election | 12 | 0.642 | 0.040 | $67,739 |
+| 2027 Mississippi Governor Democratic Nominee | 4 | 0.654 | 0.335 | $13,894 |
 | Guinea-Bissau National People's Assembly Election Winner | 6 | 0.682 | 0.043 | $22,832 |
-| Republican VP Nominee 2028 | 35 | 0.817 | 0.390 | $2,562,588 |
+| Republican VP Nominee 2028 | 35 | 0.817 | 0.391 | $2,566,110 |
 | Tlaxcala Governor Election Winner | 15 | 0.868 | 0.739 | $173,454 |
-| Next Senator in Klobuchar's Minnesota seat? | 6 | 0.911 | 0.713 | $29,731 |
+| Next Senator in Klobuchar's Minnesota seat? | 6 | 0.911 | 0.713 | $29,677 |
 | State of Mexico Congress Election Winner | 6 | 0.939 | 0.833 | $44,589 |
 | Yucatán Congress Election Winner | 6 | 0.951 | 0.768 | $37,884 |
-| Republican nomination odds leader on March 31? | 6 | 0.964 | 0.873 | $167,368 |
+| Republican nomination odds leader on March 31? | 6 | 0.964 | 0.873 | $167,150 |
 | Next Prime Minister of Greece? | 11 | 0.970 | 0.928 | $214,574 |
 | Melilla Assembly Election Winner | 4 | 0.971 | 0.816 | $28,477 |
 | French Presidential Election First Round: 1st Place in Normandie | 5 | 0.973 | 0.884 | $41,781 |
 | Niger, Nigeria Governor Election Winner | 3 | 0.980 | 0.805 | $3,570 |
-| South Carolina Republican Presidential Primary Winner 2028 | 21 | 0.985 | 0.519 | $168,916 |
-| LA-05 House Runoff Margin of Victory | 10 | 0.986 | 0.579 | $61,230 |
+| South Carolina Republican Presidential Primary Winner 2028 | 21 | 0.985 | 0.519 | $167,377 |
+| LA-05 House Runoff Margin of Victory | 10 | 0.985 | 0.579 | $61,496 |
 | Will AOC announce a run for Senate or President before 2028? | 3 | 0.988 | 0.928 | $80,863 |
-| Marco Rubio 2028 election exact outcome? | 4 | 0.988 | 0.925 | $155,286 |
-| Tucker Carlson 2028 election exact outcome? | 4 | 0.989 | 0.939 | $130,691 |
+| Marco Rubio 2028 election exact outcome? | 4 | 0.988 | 0.925 | $154,957 |
+| Tucker Carlson 2028 election exact outcome? | 4 | 0.989 | 0.939 | $130,542 |
 | Delta, Nigeria Governor Election Winner | 6 | 0.990 | 0.811 | $38,040 |
-| Ron DeSantis 2028 election exact outcome? | 4 | 0.990 | 0.950 | $149,213 |
-| Republican nomination odds runner-up on December 31? | 7 | 0.994 | 0.942 | $196,795 |
+| Ron DeSantis 2028 election exact outcome? | 4 | 0.990 | 0.950 | $152,023 |
+| Republican nomination odds runner-up on December 31? | 7 | 0.994 | 0.942 | $193,745 |
 
 ## 4. Longshots in crowded fields (3-12c Yes; the No side is the favorite)
 
@@ -148,12 +148,12 @@ Sum of Yes asks below $1 = buying every Yes costs less than the guaranteed $1 pa
 | Will Benjamin Netanyahu be the next Prime Minister of Israel? | 5c | -41 | $318,326 |
 | Will Delcy Rodríguez be the leader of Venezuela end of 2026? | 8c | 24 | $140,170 |
 | Will the Fed decrease interest rates by 25 bps after the March 2027 meeting? | 7c | 100 | $110,224 |
-| JD Vance 2028 presidential odds leader on December 31? | 6c | 23 | $53,950 |
-| Marco Rubio Republican nomination odds leader on March 31? | 6c | 113 | $51,676 |
+| JD Vance 2028 presidential odds leader on December 31? | 6c | 23 | $54,662 |
+| Ron DeSantis Republican nomination odds runner-up on December 31? | 10c | 23 | $53,500 |
+| Marco Rubio Republican nomination odds leader on March 31? | 6c | 113 | $51,877 |
 | Will no listed leader be out before 2027? | 8c | 24 | $50,590 |
 | Will Israel strike 5 countries in 2026? | 3c | 24 | $48,351 |
-| Ron DeSantis Republican nomination odds runner-up on December 31? | 10c | 23 | $47,101 |
-| Alexandria Ocasio-Cortez Democratic nomination odds leader on December 31? | 11c | 23 | $45,384 |
+| Alexandria Ocasio-Cortez Democratic nomination odds leader on December 31? | 12c | 23 | $44,606 |
 | Will no next Israeli Minister of National Security be appointed by February 28, 2027? | 5c | 83 | $34,684 |
 | Will no next Israeli Minister of Foreign Affairs be appointed by February 28, 2027? | 6c | 83 | $32,059 |
 | Will Elon Musk post 460-479 tweets from December 4 to December 11, 2026? | 7c | 3 | $30,594 |
@@ -163,9 +163,9 @@ Sum of Yes asks below $1 = buying every Yes costs less than the guaranteed $1 pa
 | Will Elon Musk post 340-359 tweets from December 4 to December 11, 2026? | 6c | 3 | $26,259 |
 | Will no next Israeli Minister of Defense be appointed by February 28, 2027? | 5c | 83 | $26,250 |
 | Will the Democratic Party win the popular vote in the 2026 U.S. House of Representatives m | 4c | -34 | $25,878 |
-| Will Susana Mendoza win the 2027 Chicago mayoral election? | 10c | 120 | $25,255 |
 | Will Elon Musk post 500-519 tweets from December 4 to December 11, 2026? | 3c | 3 | $24,559 |
-| Will Brandon Johnson win the 2027 Chicago mayoral election? | 3c | 120 | $23,578 |
+| Will Susana Mendoza win the 2027 Chicago mayoral election? | 10c | 120 | $23,501 |
+| Will Brandon Johnson win the 2027 Chicago mayoral election? | 3c | 120 | $23,381 |
 | Will Viktor Orbán be the next Secretary-General of the United Nations? | 4c | 22 | $23,331 |
 | Will no next Israeli Minister of Justice be appointed by February 28, 2027? | 6c | 83 | $20,718 |
 | Will no next Israeli Minister of Finance be appointed by February 28, 2027? | 4c | 83 | $18,624 |

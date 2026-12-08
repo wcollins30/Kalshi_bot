@@ -340,7 +340,7 @@ Favorite rule,Diesel,2026-12-07T15:32,,KXDIESELD-26DEC08-T5.435,"Will Diesel Pri
 Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,,7279836,William & Mary Tribe vs. Ole Miss Rebels,1,Ole Miss Rebels,0.967,10,9.69,9.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,2026-12-08T04:17,7279838,Fairleigh Dickinson Knights vs. Fordham Rams,1,Fordham Rams,0.93,10,9.34,8.5,settled,Fordham Rams,1,0.66
 Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,2026-12-08T04:17,7279840,Alabama A&M Bulldogs vs. Mississippi State Bulldogs,1,Mississippi State Bulldogs,0.98,10,9.81,8.5,settled,Mississippi State Bulldogs,1,0.19
-Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,,7279841,Florida Gulf Coast Eagles vs. Loyola Marymount Lions,1,Loyola Marymount Lions,0.74,13,9.79,9.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,2026-12-08T04:32,7279841,Florida Gulf Coast Eagles vs. Loyola Marymount Lions,1,Loyola Marymount Lions,0.74,13,9.79,9.0,settled,Loyola Marymount Lions,1,3.21
 Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,2026-12-08T04:02,7279845,East Texas A&M Lions vs. Lamar Cardinals,1,Lamar Cardinals,0.85,11,9.43,8.5,settled,Lamar Cardinals,1,1.57
 Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,,7279850,Incarnate Word Cardinals vs. McNeese State Cowboys,1,McNeese State Cowboys,0.949,10,9.52,9.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,2026-12-08T02:47,7280096,Providence Friars vs. Rhode Island Rams (W),1,Rhode Island Rams,0.92,10,9.24,7.5,settled,Rhode Island Rams,1,0.76
@@ -348,7 +348,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,2026-12-08T01:17,7280
 Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,2026-12-08T02:47,7280119,Holy Cross Crusaders vs. Massachusetts Minutemen (W),1,Massachusetts Minutemen,0.84,11,9.33,7.5,settled,Massachusetts Minutemen,1,1.67
 Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,2026-12-08T04:17,7280135,Southern Illinois Salukis vs. SIUE Cougars (W),0,Southern Illinois Salukis,0.71,14,10.14,8.5,settled,SIUE Cougars,0,-10.14
 Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,,7280138,Southeast Missouri State Redhawks vs. Grand Canyon Antelopes (W),1,Grand Canyon Antelopes,0.97,10,9.71,10.5,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,,7280558,Cowboys vs. Seahawks,1,Seahawks,0.71,14,10.14,9.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-07T15:32,2026-12-08T04:32,7280558,Cowboys vs. Seahawks,1,Seahawks,0.71,14,10.14,9.7,settled,Seahawks,1,3.86
 Favorite rule,TSA daily,2026-12-07T15:47,,KXTSAD-26DEC07-T2400000,"At least 2,400,000 passengers TSA passenger screenings on December 07, 2026?",NO,NO,0.84,11,9.35,20.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-07T16:02,,6935176,Capitals vs. Canucks: O/U 7.5,1,Under,0.7,14,10.01,10.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-07T16:47,,7280090,California Golden Bears vs. Loyola Marymount Lions (W),0,California Golden Bears,0.81,12,9.83,10.7,open,,,
@@ -368,25 +368,25 @@ Favorite rule,Diesel,2026-12-07T19:17,,KXDIESELD-26DEC08-T5.440,"Will Diesel Pri
 Favorite rule,Trump approval,2026-12-07T20:47,,KXTRUMPAPPROVE-26DEC08-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 8, 2026?",NO,NO,0.94,10,9.44,21.2,open,,,
 Favorite rule,Trump approval,2026-12-07T21:02,,KXTRUMPAPPROVE-26DEC08-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 8, 2026?",NO,NO,0.84,11,9.35,20.9,open,,,
 Gas trader,Gas daily (national),2026-12-07T22:01,,KXAAAGASD-26DEC08-3.4600,Above 3.4600,NO,NO,0.87,11,9.66,,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-07T22:02,,7318278,Spread: Cowboys (-1.5),1,Seahawks,0.74,13,9.79,3.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-07T22:02,,7318279,Spread: Cowboys (-2.5),1,Seahawks,0.76,13,10.04,3.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-07T22:02,,7318280,Spread: Cowboys (-3.5),1,Seahawks,0.83,12,10.06,3.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-07T22:02,,7318281,Spread: Cowboys (-4.5),1,Seahawks,0.85,11,9.43,3.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-07T22:02,,7318282,Spread: Cowboys (-5.5),1,Seahawks,0.85,11,9.43,3.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-07T22:02,,7318283,Spread: Cowboys (-6.5),1,Seahawks,0.88,11,9.75,3.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-07T22:02,,7318284,Spread: Cowboys (-7.5),1,Seahawks,0.91,10,9.14,3.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-07T22:32,,7318285,Spread: Cowboys (-8.5),1,Seahawks,0.93,10,9.34,2.7,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-07T23:02,,7318286,Spread: Cowboys (-9.5),1,Seahawks,0.92,10,9.24,2.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-07T23:02,,7318287,Spread: Cowboys (-10.5),1,Seahawks,0.937,10,9.4,2.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-07T23:02,,7318288,Spread: Cowboys (-13.5),1,Seahawks,0.949,10,9.52,2.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-07T23:02,,7318289,Spread: Cowboys (-14.5),1,Seahawks,0.952,10,9.54,2.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-07T23:02,,7318310,Spread: Seahawks (-13.5),1,Cowboys,0.72,13,9.54,2.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-07T23:02,,7318311,Spread: Seahawks (-14.5),1,Cowboys,0.76,13,10.04,2.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-07T23:02,,7318312,Spread: Seahawks (-16.5),1,Cowboys,0.79,12,9.61,2.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-07T23:02,,7318313,Spread: Seahawks (-17.5),1,Cowboys,0.81,12,9.83,2.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-07T23:02,,7318314,Spread: Seahawks (-19.5),1,Cowboys,0.85,11,9.43,2.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-07T23:02,,7318315,Spread: Seahawks (-20.5),1,Cowboys,0.87,11,9.64,2.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-07T23:02,,7318316,Spread: Seahawks (-21.5),1,Cowboys,0.9,11,9.96,2.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-07T22:02,2026-12-08T04:32,7318278,Spread: Cowboys (-1.5),1,Seahawks,0.74,13,9.79,3.2,settled,Seahawks,1,3.21
+Polymarket favorite,Polymarket: sports v3,2026-12-07T22:02,2026-12-08T04:32,7318279,Spread: Cowboys (-2.5),1,Seahawks,0.76,13,10.04,3.2,settled,Seahawks,1,2.96
+Polymarket favorite,Polymarket: sports v3,2026-12-07T22:02,2026-12-08T04:32,7318280,Spread: Cowboys (-3.5),1,Seahawks,0.83,12,10.06,3.2,settled,Seahawks,1,1.94
+Polymarket favorite,Polymarket: sports v3,2026-12-07T22:02,2026-12-08T04:32,7318281,Spread: Cowboys (-4.5),1,Seahawks,0.85,11,9.43,3.2,settled,Seahawks,1,1.57
+Polymarket favorite,Polymarket: sports v3,2026-12-07T22:02,2026-12-08T04:32,7318282,Spread: Cowboys (-5.5),1,Seahawks,0.85,11,9.43,3.2,settled,Seahawks,1,1.57
+Polymarket favorite,Polymarket: sports v3,2026-12-07T22:02,2026-12-08T04:32,7318283,Spread: Cowboys (-6.5),1,Seahawks,0.88,11,9.75,3.2,settled,Seahawks,1,1.25
+Polymarket favorite,Polymarket: sports v3,2026-12-07T22:02,2026-12-08T04:32,7318284,Spread: Cowboys (-7.5),1,Seahawks,0.91,10,9.14,3.2,settled,Seahawks,1,0.85
+Polymarket favorite,Polymarket: sports v3,2026-12-07T22:32,2026-12-08T04:32,7318285,Spread: Cowboys (-8.5),1,Seahawks,0.93,10,9.34,2.7,settled,Seahawks,1,0.66
+Polymarket favorite,Polymarket: sports v3,2026-12-07T23:02,2026-12-08T04:32,7318286,Spread: Cowboys (-9.5),1,Seahawks,0.92,10,9.24,2.2,settled,Seahawks,1,0.76
+Polymarket favorite,Polymarket: sports v3,2026-12-07T23:02,2026-12-08T04:32,7318287,Spread: Cowboys (-10.5),1,Seahawks,0.937,10,9.4,2.2,settled,Seahawks,1,0.6
+Polymarket favorite,Polymarket: sports v3,2026-12-07T23:02,2026-12-08T04:32,7318288,Spread: Cowboys (-13.5),1,Seahawks,0.949,10,9.52,2.2,settled,Seahawks,1,0.48
+Polymarket favorite,Polymarket: sports v3,2026-12-07T23:02,2026-12-08T04:32,7318289,Spread: Cowboys (-14.5),1,Seahawks,0.952,10,9.54,2.2,settled,Seahawks,1,0.46
+Polymarket favorite,Polymarket: sports v3,2026-12-07T23:02,2026-12-08T04:32,7318310,Spread: Seahawks (-13.5),1,Cowboys,0.72,13,9.54,2.2,settled,Seahawks,0,-9.54
+Polymarket favorite,Polymarket: sports v3,2026-12-07T23:02,2026-12-08T04:32,7318311,Spread: Seahawks (-14.5),1,Cowboys,0.76,13,10.04,2.2,settled,Seahawks,0,-10.04
+Polymarket favorite,Polymarket: sports v3,2026-12-07T23:02,2026-12-08T04:32,7318312,Spread: Seahawks (-16.5),1,Cowboys,0.79,12,9.61,2.2,settled,Seahawks,0,-9.61
+Polymarket favorite,Polymarket: sports v3,2026-12-07T23:02,2026-12-08T04:32,7318313,Spread: Seahawks (-17.5),1,Cowboys,0.81,12,9.83,2.2,settled,Seahawks,0,-9.83
+Polymarket favorite,Polymarket: sports v3,2026-12-07T23:02,2026-12-08T04:32,7318314,Spread: Seahawks (-19.5),1,Cowboys,0.85,11,9.43,2.2,settled,Seahawks,0,-9.43
+Polymarket favorite,Polymarket: sports v3,2026-12-07T23:02,2026-12-08T04:32,7318315,Spread: Seahawks (-20.5),1,Cowboys,0.87,11,9.64,2.2,settled,Seahawks,0,-9.64
+Polymarket favorite,Polymarket: sports v3,2026-12-07T23:02,2026-12-08T04:32,7318316,Spread: Seahawks (-21.5),1,Cowboys,0.9,11,9.96,2.2,settled,Seahawks,0,-9.96
 Polymarket favorite,Polymarket: sports v3,2026-12-07T23:02,2026-12-08T03:17,7318318,1H Spread: Cowboys (-2.5),1,Seahawks,0.71,14,10.14,2.2,settled,Seahawks,1,3.86
 Polymarket favorite,Polymarket: sports v3,2026-12-07T23:02,2026-12-08T03:17,7318319,1H Spread: Cowboys (-3.5),1,Seahawks,0.78,12,9.49,2.2,settled,Seahawks,1,2.51
 Polymarket favorite,Polymarket: sports v3,2026-12-07T23:02,2026-12-08T03:17,7318320,1H Spread: Cowboys (-4.5),1,Seahawks,0.82,12,9.95,2.2,settled,Seahawks,1,2.05
@@ -412,9 +412,9 @@ Polymarket favorite,Polymarket: sports v3,2026-12-08T00:02,,6966526,Rangers vs. 
 Polymarket favorite,Polymarket: sports v3,2026-12-08T00:02,,6966529,Rangers vs. Hurricanes: O/U 7.5,1,Under,0.75,13,9.91,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-08T00:02,,6966531,Flyers vs. Jets: O/U 4.5,0,Over,0.78,12,9.49,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-08T00:02,,6966534,Flyers vs. Jets: O/U 7.5,1,Under,0.77,12,9.38,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-08T00:02,,7280959,Exact Margin: Seahawks by 1-6,NO,No,0.81,12,9.83,1.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-08T00:02,,7280964,Cowboys vs. Seahawks: Both Teams to Score Points - 2Q,YES,Yes,0.73,13,9.67,1.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-08T00:02,,7280966,Cowboys vs. Seahawks: Both Teams to Score Points - 4Q,YES,Yes,0.7,14,10.01,1.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-08T00:02,2026-12-08T04:32,7280959,Exact Margin: Seahawks by 1-6,NO,No,0.81,12,9.83,1.2,settled,No,1,2.17
+Polymarket favorite,Polymarket: sports v3,2026-12-08T00:02,2026-12-08T04:32,7280964,Cowboys vs. Seahawks: Both Teams to Score Points - 2Q,YES,Yes,0.73,13,9.67,1.2,settled,No,0,-9.67
+Polymarket favorite,Polymarket: sports v3,2026-12-08T00:02,2026-12-08T04:32,7280966,Cowboys vs. Seahawks: Both Teams to Score Points - 4Q,YES,Yes,0.7,14,10.01,1.2,settled,No,0,-10.01
 Polymarket favorite,Polymarket: sports v3,2026-12-08T00:02,,7302521,Fairfield Stags vs. Providence Friars,1,Providence Friars,0.969,10,9.71,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-08T00:02,,7302530,Boston Terriers vs. Saint Joseph's Hawks,1,Saint Joseph's Hawks,0.84,11,9.33,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-08T00:02,,7302590,Illinois Fighting Illini vs. Minnesota Golden Gophers,0,Illinois Fighting Illini,0.86,11,9.54,24.0,open,,,

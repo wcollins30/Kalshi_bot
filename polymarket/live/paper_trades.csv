@@ -123,7 +123,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-07T15:32:41+00:00,7279836,William & Mary Tribe vs. Ole Miss Rebels,William & Mary Tribe vs. Ole Miss Rebels,sports v3,sports_fees_v3,1,Ole Miss Rebels,0.967,10,0.0165,9.69,456.27,0.003,9.5,496,open,,,
 2026-12-07T15:32:41+00:00,7279838,Fairleigh Dickinson Knights vs. Fordham Rams,Fairleigh Dickinson Knights vs. Fordham Rams,sports v3,sports_fees_v3,1,Fordham Rams,0.93,10,0.035,9.34,1131.12,0.01,8.5,876,settled,Fordham Rams,0.66,2026-12-08T04:17:36+00:00
 2026-12-07T15:32:41+00:00,7279840,Alabama A&M Bulldogs vs. Mississippi State Bulldogs,Alabama A&M Bulldogs vs. Mississippi State Bulldogs,sports v3,sports_fees_v3,1,Mississippi State Bulldogs,0.98,10,0.01,9.81,183.96,0.009,8.5,622,settled,Mississippi State Bulldogs,0.19,2026-12-08T04:17:36+00:00
-2026-12-07T15:32:41+00:00,7279841,Florida Gulf Coast Eagles vs. Loyola Marymount Lions,Florida Gulf Coast Eagles vs. Loyola Marymount Lions,sports v3,sports_fees_v3,1,Loyola Marymount Lions,0.74,13,0.169,9.79,1758.0,0.01,9.0,220,open,,,
+2026-12-07T15:32:41+00:00,7279841,Florida Gulf Coast Eagles vs. Loyola Marymount Lions,Florida Gulf Coast Eagles vs. Loyola Marymount Lions,sports v3,sports_fees_v3,1,Loyola Marymount Lions,0.74,13,0.169,9.79,1758.0,0.01,9.0,220,settled,Loyola Marymount Lions,3.21,2026-12-08T04:32:52+00:00
 2026-12-07T15:32:41+00:00,7279845,East Texas A&M Lions vs. Lamar Cardinals,East Texas A&M Lions vs. Lamar Cardinals,sports v3,sports_fees_v3,1,Lamar Cardinals,0.85,11,0.0825,9.43,438.03,0.01,8.5,3901,settled,Lamar Cardinals,1.57,2026-12-08T04:02:38+00:00
 2026-12-07T15:32:41+00:00,7279850,Incarnate Word Cardinals vs. McNeese State Cowboys,Incarnate Word Cardinals vs. McNeese State Cowboys,sports v3,sports_fees_v3,1,McNeese State Cowboys,0.949,10,0.0255,9.52,786.6,0.007,9.0,119,open,,,
 2026-12-07T15:32:41+00:00,7280096,Providence Friars vs. Rhode Island Rams (W),Providence Friars vs. Rhode Island Rams (W),sports v3,sports_fees_v3,1,Rhode Island Rams,0.92,10,0.04,9.24,76.0,0.04,7.5,0,settled,Rhode Island Rams,0.76,2026-12-08T02:47:38+00:00
@@ -131,31 +131,31 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-07T15:32:41+00:00,7280119,Holy Cross Crusaders vs. Massachusetts Minutemen (W),Holy Cross Crusaders vs. Massachusetts Minutemen (W),sports v3,sports_fees_v3,1,Massachusetts Minutemen,0.84,11,0.088,9.33,15.62,0.02,7.5,0,settled,Massachusetts Minutemen,1.67,2026-12-08T02:47:38+00:00
 2026-12-07T15:32:41+00:00,7280135,Southern Illinois Salukis vs. SIUE Cougars (W),Southern Illinois Salukis vs. SIUE Cougars (W),sports v3,sports_fees_v3,0,Southern Illinois Salukis,0.71,14,0.203,10.14,166.13,0.04,8.5,0,settled,SIUE Cougars,-10.14,2026-12-08T04:17:36+00:00
 2026-12-07T15:32:41+00:00,7280138,Southeast Missouri State Redhawks vs. Grand Canyon Antelopes (W),Southeast Missouri State Redhawks vs. Grand Canyon Antelopes (W),sports v3,sports_fees_v3,1,Grand Canyon Antelopes,0.97,10,0.015,9.71,10.01,0.03,10.5,10,open,,,
-2026-12-07T15:32:41+00:00,7280558,Cowboys vs. Seahawks,Cowboys vs. Seahawks,sports v3,sports_fees_v3,1,Seahawks,0.71,14,0.203,10.14,875775.48,0.01,9.7,207323,open,,,
+2026-12-07T15:32:41+00:00,7280558,Cowboys vs. Seahawks,Cowboys vs. Seahawks,sports v3,sports_fees_v3,1,Seahawks,0.71,14,0.203,10.14,875775.48,0.01,9.7,207323,settled,Seahawks,3.86,2026-12-08T04:32:52+00:00
 2026-12-07T16:02:44+00:00,6935176,Capitals vs. Canucks,Capitals vs. Canucks: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.7,14,0.21,10.01,1941.57,0.02,10.0,0,open,,,
 2026-12-07T16:47:39+00:00,7280090,California Golden Bears vs. Loyola Marymount Lions (W),California Golden Bears vs. Loyola Marymount Lions (W),sports v3,sports_fees_v3,0,California Golden Bears,0.81,12,0.114,9.83,353.47,0.04,10.7,0,open,,,
 2026-12-07T17:02:55+00:00,7280116,George Mason Patriots vs. Navy Midshipmen (W),George Mason Patriots vs. Navy Midshipmen (W),sports v3,sports_fees_v3,0,George Mason Patriots,0.76,13,0.156,10.04,20.0,0.04,6.0,0,settled,George Mason Patriots,2.96,2026-12-08T03:02:39+00:00
 2026-12-07T17:02:55+00:00,7280136,Memphis Tigers vs. Louisiana Tech Bulldogs (W),Memphis Tigers vs. Louisiana Tech Bulldogs (W),sports v3,sports_fees_v3,1,Louisiana Tech Bulldogs,0.76,13,0.156,10.04,15.41,0.04,7.5,0,open,,,
 2026-12-07T17:32:29+00:00,7280126,Coppin State Eagles vs. UMBC Retrievers (W),Coppin State Eagles vs. UMBC Retrievers (W),sports v3,sports_fees_v3,1,UMBC Retrievers,0.977,10,0.0115,9.78,633.97,0.024,5.5,0,settled,UMBC Retrievers,0.22,2026-12-08T03:02:39+00:00
-2026-12-07T22:02:30+00:00,7318278,Cowboys vs. Seahawks,Spread: Cowboys (-1.5),sports v3,sports_fees_v3,1,Seahawks,0.74,13,0.169,9.79,1337.0,0.01,3.2,513,open,,,
-2026-12-07T22:02:30+00:00,7318279,Cowboys vs. Seahawks,Spread: Cowboys (-2.5),sports v3,sports_fees_v3,1,Seahawks,0.76,13,0.156,10.04,547.0,0.02,3.2,163,open,,,
-2026-12-07T22:02:30+00:00,7318280,Cowboys vs. Seahawks,Spread: Cowboys (-3.5),sports v3,sports_fees_v3,1,Seahawks,0.83,12,0.102,10.06,1747.0,0.03,3.2,191,open,,,
-2026-12-07T22:02:30+00:00,7318281,Cowboys vs. Seahawks,Spread: Cowboys (-4.5),sports v3,sports_fees_v3,1,Seahawks,0.85,11,0.0825,9.43,1560.0,0.02,3.2,77,open,,,
-2026-12-07T22:02:30+00:00,7318282,Cowboys vs. Seahawks,Spread: Cowboys (-5.5),sports v3,sports_fees_v3,1,Seahawks,0.85,11,0.0825,9.43,16.6,0.02,3.2,508,open,,,
-2026-12-07T22:02:30+00:00,7318283,Cowboys vs. Seahawks,Spread: Cowboys (-6.5),sports v3,sports_fees_v3,1,Seahawks,0.88,11,0.066,9.75,7687.0,0.03,3.2,3221,open,,,
-2026-12-07T22:02:30+00:00,7318284,Cowboys vs. Seahawks,Spread: Cowboys (-7.5),sports v3,sports_fees_v3,1,Seahawks,0.91,10,0.045,9.14,1033.0,0.03,3.2,0,open,,,
-2026-12-07T22:32:29+00:00,7318285,Cowboys vs. Seahawks,Spread: Cowboys (-8.5),sports v3,sports_fees_v3,1,Seahawks,0.93,10,0.035,9.34,4211.0,0.03,2.7,0,open,,,
-2026-12-07T23:02:40+00:00,7318286,Cowboys vs. Seahawks,Spread: Cowboys (-9.5),sports v3,sports_fees_v3,1,Seahawks,0.92,10,0.04,9.24,601.92,0.02,2.2,6,open,,,
-2026-12-07T23:02:40+00:00,7318287,Cowboys vs. Seahawks,Spread: Cowboys (-10.5),sports v3,sports_fees_v3,1,Seahawks,0.937,10,0.0315,9.4,585.0,0.006,2.2,10,open,,,
-2026-12-07T23:02:40+00:00,7318288,Cowboys vs. Seahawks,Spread: Cowboys (-13.5),sports v3,sports_fees_v3,1,Seahawks,0.949,10,0.0255,9.52,475.12,0.006,2.2,51,open,,,
-2026-12-07T23:02:40+00:00,7318289,Cowboys vs. Seahawks,Spread: Cowboys (-14.5),sports v3,sports_fees_v3,1,Seahawks,0.952,10,0.024,9.54,10.08,0.006,2.2,4944,open,,,
-2026-12-07T23:02:40+00:00,7318310,Cowboys vs. Seahawks,Spread: Seahawks (-13.5),sports v3,sports_fees_v3,1,Cowboys,0.72,13,0.182,9.54,1223.55,0.01,2.2,1898,open,,,
-2026-12-07T23:02:40+00:00,7318311,Cowboys vs. Seahawks,Spread: Seahawks (-14.5),sports v3,sports_fees_v3,1,Cowboys,0.76,13,0.156,10.04,1127.24,0.01,2.2,1350,open,,,
-2026-12-07T23:02:40+00:00,7318312,Cowboys vs. Seahawks,Spread: Seahawks (-16.5),sports v3,sports_fees_v3,1,Cowboys,0.79,12,0.126,9.61,65.0,0.01,2.2,1686,open,,,
-2026-12-07T23:02:40+00:00,7318313,Cowboys vs. Seahawks,Spread: Seahawks (-17.5),sports v3,sports_fees_v3,1,Cowboys,0.81,12,0.114,9.83,1043.0,0.02,2.2,50,open,,,
-2026-12-07T23:02:40+00:00,7318314,Cowboys vs. Seahawks,Spread: Seahawks (-19.5),sports v3,sports_fees_v3,1,Cowboys,0.85,11,0.0825,9.43,20.0,0.04,2.2,0,open,,,
-2026-12-07T23:02:40+00:00,7318315,Cowboys vs. Seahawks,Spread: Seahawks (-20.5),sports v3,sports_fees_v3,1,Cowboys,0.87,11,0.0715,9.64,6500.0,0.02,2.2,7,open,,,
-2026-12-07T23:02:40+00:00,7318316,Cowboys vs. Seahawks,Spread: Seahawks (-21.5),sports v3,sports_fees_v3,1,Cowboys,0.9,11,0.055,9.96,1755.22,0.05,2.2,0,open,,,
+2026-12-07T22:02:30+00:00,7318278,Cowboys vs. Seahawks,Spread: Cowboys (-1.5),sports v3,sports_fees_v3,1,Seahawks,0.74,13,0.169,9.79,1337.0,0.01,3.2,513,settled,Seahawks,3.21,2026-12-08T04:32:52+00:00
+2026-12-07T22:02:30+00:00,7318279,Cowboys vs. Seahawks,Spread: Cowboys (-2.5),sports v3,sports_fees_v3,1,Seahawks,0.76,13,0.156,10.04,547.0,0.02,3.2,163,settled,Seahawks,2.96,2026-12-08T04:32:52+00:00
+2026-12-07T22:02:30+00:00,7318280,Cowboys vs. Seahawks,Spread: Cowboys (-3.5),sports v3,sports_fees_v3,1,Seahawks,0.83,12,0.102,10.06,1747.0,0.03,3.2,191,settled,Seahawks,1.94,2026-12-08T04:32:52+00:00
+2026-12-07T22:02:30+00:00,7318281,Cowboys vs. Seahawks,Spread: Cowboys (-4.5),sports v3,sports_fees_v3,1,Seahawks,0.85,11,0.0825,9.43,1560.0,0.02,3.2,77,settled,Seahawks,1.57,2026-12-08T04:32:52+00:00
+2026-12-07T22:02:30+00:00,7318282,Cowboys vs. Seahawks,Spread: Cowboys (-5.5),sports v3,sports_fees_v3,1,Seahawks,0.85,11,0.0825,9.43,16.6,0.02,3.2,508,settled,Seahawks,1.57,2026-12-08T04:32:52+00:00
+2026-12-07T22:02:30+00:00,7318283,Cowboys vs. Seahawks,Spread: Cowboys (-6.5),sports v3,sports_fees_v3,1,Seahawks,0.88,11,0.066,9.75,7687.0,0.03,3.2,3221,settled,Seahawks,1.25,2026-12-08T04:32:52+00:00
+2026-12-07T22:02:30+00:00,7318284,Cowboys vs. Seahawks,Spread: Cowboys (-7.5),sports v3,sports_fees_v3,1,Seahawks,0.91,10,0.045,9.14,1033.0,0.03,3.2,0,settled,Seahawks,0.85,2026-12-08T04:32:52+00:00
+2026-12-07T22:32:29+00:00,7318285,Cowboys vs. Seahawks,Spread: Cowboys (-8.5),sports v3,sports_fees_v3,1,Seahawks,0.93,10,0.035,9.34,4211.0,0.03,2.7,0,settled,Seahawks,0.66,2026-12-08T04:32:52+00:00
+2026-12-07T23:02:40+00:00,7318286,Cowboys vs. Seahawks,Spread: Cowboys (-9.5),sports v3,sports_fees_v3,1,Seahawks,0.92,10,0.04,9.24,601.92,0.02,2.2,6,settled,Seahawks,0.76,2026-12-08T04:32:52+00:00
+2026-12-07T23:02:40+00:00,7318287,Cowboys vs. Seahawks,Spread: Cowboys (-10.5),sports v3,sports_fees_v3,1,Seahawks,0.937,10,0.0315,9.4,585.0,0.006,2.2,10,settled,Seahawks,0.6,2026-12-08T04:32:52+00:00
+2026-12-07T23:02:40+00:00,7318288,Cowboys vs. Seahawks,Spread: Cowboys (-13.5),sports v3,sports_fees_v3,1,Seahawks,0.949,10,0.0255,9.52,475.12,0.006,2.2,51,settled,Seahawks,0.48,2026-12-08T04:32:52+00:00
+2026-12-07T23:02:40+00:00,7318289,Cowboys vs. Seahawks,Spread: Cowboys (-14.5),sports v3,sports_fees_v3,1,Seahawks,0.952,10,0.024,9.54,10.08,0.006,2.2,4944,settled,Seahawks,0.46,2026-12-08T04:32:52+00:00
+2026-12-07T23:02:40+00:00,7318310,Cowboys vs. Seahawks,Spread: Seahawks (-13.5),sports v3,sports_fees_v3,1,Cowboys,0.72,13,0.182,9.54,1223.55,0.01,2.2,1898,settled,Seahawks,-9.54,2026-12-08T04:32:52+00:00
+2026-12-07T23:02:40+00:00,7318311,Cowboys vs. Seahawks,Spread: Seahawks (-14.5),sports v3,sports_fees_v3,1,Cowboys,0.76,13,0.156,10.04,1127.24,0.01,2.2,1350,settled,Seahawks,-10.04,2026-12-08T04:32:52+00:00
+2026-12-07T23:02:40+00:00,7318312,Cowboys vs. Seahawks,Spread: Seahawks (-16.5),sports v3,sports_fees_v3,1,Cowboys,0.79,12,0.126,9.61,65.0,0.01,2.2,1686,settled,Seahawks,-9.61,2026-12-08T04:32:52+00:00
+2026-12-07T23:02:40+00:00,7318313,Cowboys vs. Seahawks,Spread: Seahawks (-17.5),sports v3,sports_fees_v3,1,Cowboys,0.81,12,0.114,9.83,1043.0,0.02,2.2,50,settled,Seahawks,-9.83,2026-12-08T04:32:52+00:00
+2026-12-07T23:02:40+00:00,7318314,Cowboys vs. Seahawks,Spread: Seahawks (-19.5),sports v3,sports_fees_v3,1,Cowboys,0.85,11,0.0825,9.43,20.0,0.04,2.2,0,settled,Seahawks,-9.43,2026-12-08T04:32:52+00:00
+2026-12-07T23:02:40+00:00,7318315,Cowboys vs. Seahawks,Spread: Seahawks (-20.5),sports v3,sports_fees_v3,1,Cowboys,0.87,11,0.0715,9.64,6500.0,0.02,2.2,7,settled,Seahawks,-9.64,2026-12-08T04:32:52+00:00
+2026-12-07T23:02:40+00:00,7318316,Cowboys vs. Seahawks,Spread: Seahawks (-21.5),sports v3,sports_fees_v3,1,Cowboys,0.9,11,0.055,9.96,1755.22,0.05,2.2,0,settled,Seahawks,-9.96,2026-12-08T04:32:52+00:00
 2026-12-07T23:02:40+00:00,7318318,Cowboys vs. Seahawks,1H Spread: Cowboys (-2.5),sports v3,sports_fees_v3,1,Seahawks,0.71,14,0.203,10.14,29.0,0.02,2.2,756,settled,Seahawks,3.86,2026-12-08T03:17:39+00:00
 2026-12-07T23:02:40+00:00,7318319,Cowboys vs. Seahawks,1H Spread: Cowboys (-3.5),sports v3,sports_fees_v3,1,Seahawks,0.78,12,0.132,9.49,1820.0,0.03,2.2,0,settled,Seahawks,2.51,2026-12-08T03:17:39+00:00
 2026-12-07T23:02:40+00:00,7318320,Cowboys vs. Seahawks,1H Spread: Cowboys (-4.5),sports v3,sports_fees_v3,1,Seahawks,0.82,12,0.108,9.95,710.0,0.03,2.2,0,settled,Seahawks,2.05,2026-12-08T03:17:39+00:00
@@ -181,9 +181,9 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-08T00:02:40+00:00,6966529,Rangers vs. Hurricanes,Rangers vs. Hurricanes: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.75,13,0.1625,9.91,1928.46,0.02,24.0,0,open,,,
 2026-12-08T00:02:40+00:00,6966531,Flyers vs. Jets,Flyers vs. Jets: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.78,12,0.132,9.49,361.0,0.02,24.0,21,open,,,
 2026-12-08T00:02:40+00:00,6966534,Flyers vs. Jets,Flyers vs. Jets: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.77,12,0.138,9.38,1710.99,0.02,24.0,0,open,,,
-2026-12-08T00:02:40+00:00,7280959,Cowboys vs. Seahawks,Exact Margin: Seahawks by 1-6,sports v3,sports_fees_v3,NO,No,0.81,12,0.114,9.83,100.0,0.04,1.2,0,open,,,
-2026-12-08T00:02:40+00:00,7280964,Cowboys vs. Seahawks,Cowboys vs. Seahawks: Both Teams to Score Points - 2Q,sports v3,sports_fees_v3,YES,Yes,0.73,13,0.1755,9.67,100.0,0.03,1.2,89,open,,,
-2026-12-08T00:02:40+00:00,7280966,Cowboys vs. Seahawks,Cowboys vs. Seahawks: Both Teams to Score Points - 4Q,sports v3,sports_fees_v3,YES,Yes,0.7,14,0.21,10.01,100.0,0.05,1.2,14,open,,,
+2026-12-08T00:02:40+00:00,7280959,Cowboys vs. Seahawks,Exact Margin: Seahawks by 1-6,sports v3,sports_fees_v3,NO,No,0.81,12,0.114,9.83,100.0,0.04,1.2,0,settled,No,2.17,2026-12-08T04:32:52+00:00
+2026-12-08T00:02:40+00:00,7280964,Cowboys vs. Seahawks,Cowboys vs. Seahawks: Both Teams to Score Points - 2Q,sports v3,sports_fees_v3,YES,Yes,0.73,13,0.1755,9.67,100.0,0.03,1.2,89,settled,No,-9.67,2026-12-08T04:32:52+00:00
+2026-12-08T00:02:40+00:00,7280966,Cowboys vs. Seahawks,Cowboys vs. Seahawks: Both Teams to Score Points - 4Q,sports v3,sports_fees_v3,YES,Yes,0.7,14,0.21,10.01,100.0,0.05,1.2,14,settled,No,-10.01,2026-12-08T04:32:52+00:00
 2026-12-08T00:02:40+00:00,7302521,Fairfield Stags vs. Providence Friars,Fairfield Stags vs. Providence Friars,sports v3,sports_fees_v3,1,Providence Friars,0.969,10,0.0155,9.71,20.0,0.007,24.0,0,open,,,
 2026-12-08T00:02:40+00:00,7302530,Boston Terriers vs. Saint Joseph's Hawks,Boston Terriers vs. Saint Joseph's Hawks,sports v3,sports_fees_v3,1,Saint Joseph's Hawks,0.84,11,0.088,9.33,35.62,0.04,24.0,0,open,,,
 2026-12-08T00:02:40+00:00,7302590,Illinois Fighting Illini vs. Minnesota Golden Gophers,Illinois Fighting Illini vs. Minnesota Golden Gophers,sports v3,sports_fees_v3,0,Illinois Fighting Illini,0.86,11,0.077,9.54,350.0,0.02,24.0,24,open,,,

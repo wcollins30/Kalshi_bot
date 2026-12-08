@@ -75,56 +75,82 @@ prism_id,entity,kind,date,value
 09f90945-e871-41b0-8ab8-d05233e5a439,Snap Supplements,yoy,2026-12-05,68.3
 0b0c3253-c8a8-4478-98ea-759c7c057212,Playa Bowls,share,2026-12-01,5.55
 0b0c3253-c8a8-4478-98ea-759c7c057212,Playa Bowls,share,2026-12-02,6.4
+0b0c3253-c8a8-4478-98ea-759c7c057212,Playa Bowls,share,2026-12-03,6.16
 0b0c3253-c8a8-4478-98ea-759c7c057212,Playa Bowls,yoy,2026-12-01,97.36
 0b0c3253-c8a8-4478-98ea-759c7c057212,Playa Bowls,yoy,2026-12-02,126.39
+0b0c3253-c8a8-4478-98ea-759c7c057212,Playa Bowls,yoy,2026-12-03,107.92
 0b0c3253-c8a8-4478-98ea-759c7c057212,Smoothie King,share,2026-12-01,21.66
 0b0c3253-c8a8-4478-98ea-759c7c057212,Smoothie King,share,2026-12-02,19.63
+0b0c3253-c8a8-4478-98ea-759c7c057212,Smoothie King,share,2026-12-03,19.03
 0b0c3253-c8a8-4478-98ea-759c7c057212,Smoothie King,yoy,2026-12-01,154.12
 0b0c3253-c8a8-4478-98ea-759c7c057212,Smoothie King,yoy,2026-12-02,142.91
+0b0c3253-c8a8-4478-98ea-759c7c057212,Smoothie King,yoy,2026-12-03,135.05
 0b0c3253-c8a8-4478-98ea-759c7c057212,Tropical Smoothie Cafe,share,2026-12-01,72.8
 0b0c3253-c8a8-4478-98ea-759c7c057212,Tropical Smoothie Cafe,share,2026-12-02,73.97
+0b0c3253-c8a8-4478-98ea-759c7c057212,Tropical Smoothie Cafe,share,2026-12-03,74.81
 0b0c3253-c8a8-4478-98ea-759c7c057212,Tropical Smoothie Cafe,yoy,2026-12-01,104.99
 0b0c3253-c8a8-4478-98ea-759c7c057212,Tropical Smoothie Cafe,yoy,2026-12-02,115.29
+0b0c3253-c8a8-4478-98ea-759c7c057212,Tropical Smoothie Cafe,yoy,2026-12-03,114.56
 0eada62f-877e-4aae-ae75-2b565868f15b,Arc'Teryx,share,2026-12-01,4.6
 0eada62f-877e-4aae-ae75-2b565868f15b,Arc'Teryx,share,2026-12-02,5.11
+0eada62f-877e-4aae-ae75-2b565868f15b,Arc'Teryx,share,2026-12-03,5.32
 0eada62f-877e-4aae-ae75-2b565868f15b,Arc'Teryx,yoy,2026-12-01,99.98
 0eada62f-877e-4aae-ae75-2b565868f15b,Arc'Teryx,yoy,2026-12-02,126.23
+0eada62f-877e-4aae-ae75-2b565868f15b,Arc'Teryx,yoy,2026-12-03,135.25
 0eada62f-877e-4aae-ae75-2b565868f15b,Columbia Sportswear,share,2026-12-01,52.01
 0eada62f-877e-4aae-ae75-2b565868f15b,Columbia Sportswear,share,2026-12-02,52.4
+0eada62f-877e-4aae-ae75-2b565868f15b,Columbia Sportswear,share,2026-12-03,52.34
 0eada62f-877e-4aae-ae75-2b565868f15b,Columbia Sportswear,yoy,2026-12-01,68.92
 0eada62f-877e-4aae-ae75-2b565868f15b,Columbia Sportswear,yoy,2026-12-02,82.15
+0eada62f-877e-4aae-ae75-2b565868f15b,Columbia Sportswear,yoy,2026-12-03,86.55
 0eada62f-877e-4aae-ae75-2b565868f15b,L.L.Bean,share,2026-12-01,36.03
 0eada62f-877e-4aae-ae75-2b565868f15b,L.L.Bean,share,2026-12-02,35.2
+0eada62f-877e-4aae-ae75-2b565868f15b,L.L.Bean,share,2026-12-03,35.17
 0eada62f-877e-4aae-ae75-2b565868f15b,L.L.Bean,yoy,2026-12-01,106.8
 0eada62f-877e-4aae-ae75-2b565868f15b,L.L.Bean,yoy,2026-12-02,137.56
+0eada62f-877e-4aae-ae75-2b565868f15b,L.L.Bean,yoy,2026-12-03,137.24
 0eada62f-877e-4aae-ae75-2b565868f15b,Patagonia,share,2026-12-01,7.36
 0eada62f-877e-4aae-ae75-2b565868f15b,Patagonia,share,2026-12-02,7.29
+0eada62f-877e-4aae-ae75-2b565868f15b,Patagonia,share,2026-12-03,7.17
 0eada62f-877e-4aae-ae75-2b565868f15b,Patagonia,yoy,2026-12-01,106.56
 0eada62f-877e-4aae-ae75-2b565868f15b,Patagonia,yoy,2026-12-02,114.93
+0eada62f-877e-4aae-ae75-2b565868f15b,Patagonia,yoy,2026-12-03,116.41
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Ace Hardware,share,2026-12-01,24.4
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Ace Hardware,share,2026-12-02,23.83
+13e1ba12-6825-4ea4-afcd-c00433c2deb6,Ace Hardware,share,2026-12-03,24.41
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Ace Hardware,yoy,2026-12-01,92.44
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Ace Hardware,yoy,2026-12-02,94.92
+13e1ba12-6825-4ea4-afcd-c00433c2deb6,Ace Hardware,yoy,2026-12-03,95.17
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Lowe's Companies,share,2026-12-01,22.93
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Lowe's Companies,share,2026-12-02,22.25
+13e1ba12-6825-4ea4-afcd-c00433c2deb6,Lowe's Companies,share,2026-12-03,22.82
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Lowe's Companies,yoy,2026-12-01,94.99
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Lowe's Companies,yoy,2026-12-02,97.69
+13e1ba12-6825-4ea4-afcd-c00433c2deb6,Lowe's Companies,yoy,2026-12-03,98.11
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,The Home Depot,share,2026-12-01,52.67
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,The Home Depot,share,2026-12-02,53.92
+13e1ba12-6825-4ea4-afcd-c00433c2deb6,The Home Depot,share,2026-12-03,52.77
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,The Home Depot,yoy,2026-12-01,101.3
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,The Home Depot,yoy,2026-12-02,106.47
+13e1ba12-6825-4ea4-afcd-c00433c2deb6,The Home Depot,yoy,2026-12-03,96.85
 173f2366-e516-4608-81af-8e6039456f5a,IKEA,share,2026-12-01,66.86
 173f2366-e516-4608-81af-8e6039456f5a,IKEA,share,2026-12-02,67.66
+173f2366-e516-4608-81af-8e6039456f5a,IKEA,share,2026-12-03,68.11
 173f2366-e516-4608-81af-8e6039456f5a,IKEA,yoy,2026-12-01,91.27
 173f2366-e516-4608-81af-8e6039456f5a,IKEA,yoy,2026-12-02,97.97
+173f2366-e516-4608-81af-8e6039456f5a,IKEA,yoy,2026-12-03,102.0
 173f2366-e516-4608-81af-8e6039456f5a,La-Z-Boy,share,2026-12-01,22.73
 173f2366-e516-4608-81af-8e6039456f5a,La-Z-Boy,share,2026-12-02,22.03
+173f2366-e516-4608-81af-8e6039456f5a,La-Z-Boy,share,2026-12-03,21.56
 173f2366-e516-4608-81af-8e6039456f5a,La-Z-Boy,yoy,2026-12-01,86.9
 173f2366-e516-4608-81af-8e6039456f5a,La-Z-Boy,yoy,2026-12-02,96.2
+173f2366-e516-4608-81af-8e6039456f5a,La-Z-Boy,yoy,2026-12-03,96.37
 173f2366-e516-4608-81af-8e6039456f5a,Rooms To Go,share,2026-12-01,10.41
 173f2366-e516-4608-81af-8e6039456f5a,Rooms To Go,share,2026-12-02,10.32
+173f2366-e516-4608-81af-8e6039456f5a,Rooms To Go,share,2026-12-03,10.34
 173f2366-e516-4608-81af-8e6039456f5a,Rooms To Go,yoy,2026-12-01,65.22
 173f2366-e516-4608-81af-8e6039456f5a,Rooms To Go,yoy,2026-12-02,71.09
+173f2366-e516-4608-81af-8e6039456f5a,Rooms To Go,yoy,2026-12-03,73.16
 17df2c8b-b0da-4b62-97e5-b58b6583263e,Sephora,share,2026-12-01,32.12
 17df2c8b-b0da-4b62-97e5-b58b6583263e,Sephora,share,2026-12-02,34.12
 17df2c8b-b0da-4b62-97e5-b58b6583263e,Sephora,share,2026-12-03,34.75
@@ -183,68 +209,100 @@ prism_id,entity,kind,date,value
 336e69cc-9c8a-4275-b348-6865c26d6449,Urban Outfitters,yoy,2026-12-04,87.59
 375dd145-573e-4f0b-a2ef-1195cf721439,Burlington Stores Inc,share,2026-12-01,24.01
 375dd145-573e-4f0b-a2ef-1195cf721439,Burlington Stores Inc,share,2026-12-02,23.84
+375dd145-573e-4f0b-a2ef-1195cf721439,Burlington Stores Inc,share,2026-12-03,23.87
 375dd145-573e-4f0b-a2ef-1195cf721439,Burlington Stores Inc,yoy,2026-12-01,106.93
 375dd145-573e-4f0b-a2ef-1195cf721439,Burlington Stores Inc,yoy,2026-12-02,110.58
+375dd145-573e-4f0b-a2ef-1195cf721439,Burlington Stores Inc,yoy,2026-12-03,111.18
 375dd145-573e-4f0b-a2ef-1195cf721439,Designer Brands Inc.,share,2026-12-01,3.02
 375dd145-573e-4f0b-a2ef-1195cf721439,Designer Brands Inc.,share,2026-12-02,2.96
+375dd145-573e-4f0b-a2ef-1195cf721439,Designer Brands Inc.,share,2026-12-03,2.91
 375dd145-573e-4f0b-a2ef-1195cf721439,Designer Brands Inc.,yoy,2026-12-01,99.37
 375dd145-573e-4f0b-a2ef-1195cf721439,Designer Brands Inc.,yoy,2026-12-02,109.17
+375dd145-573e-4f0b-a2ef-1195cf721439,Designer Brands Inc.,yoy,2026-12-03,111.13
 375dd145-573e-4f0b-a2ef-1195cf721439,Marshalls,share,2026-12-01,31.62
 375dd145-573e-4f0b-a2ef-1195cf721439,Marshalls,share,2026-12-02,30.46
+375dd145-573e-4f0b-a2ef-1195cf721439,Marshalls,share,2026-12-03,30.55
 375dd145-573e-4f0b-a2ef-1195cf721439,Marshalls,yoy,2026-12-01,107.81
 375dd145-573e-4f0b-a2ef-1195cf721439,Marshalls,yoy,2026-12-02,114.9
+375dd145-573e-4f0b-a2ef-1195cf721439,Marshalls,yoy,2026-12-03,118.19
 375dd145-573e-4f0b-a2ef-1195cf721439,Ross Stores Inc,share,2026-12-01,41.35
 375dd145-573e-4f0b-a2ef-1195cf721439,Ross Stores Inc,share,2026-12-02,42.73
+375dd145-573e-4f0b-a2ef-1195cf721439,Ross Stores Inc,share,2026-12-03,42.66
 375dd145-573e-4f0b-a2ef-1195cf721439,Ross Stores Inc,yoy,2026-12-01,90.9
 375dd145-573e-4f0b-a2ef-1195cf721439,Ross Stores Inc,yoy,2026-12-02,97.02
+375dd145-573e-4f0b-a2ef-1195cf721439,Ross Stores Inc,yoy,2026-12-03,99.58
 3aeb9937-6397-47ec-971e-2cfe77140eea,Chick-fil-A,share,2026-12-01,41.92
 3aeb9937-6397-47ec-971e-2cfe77140eea,Chick-fil-A,share,2026-12-02,43.1
+3aeb9937-6397-47ec-971e-2cfe77140eea,Chick-fil-A,share,2026-12-03,42.45
 3aeb9937-6397-47ec-971e-2cfe77140eea,Chick-fil-A,yoy,2026-12-01,121.34
 3aeb9937-6397-47ec-971e-2cfe77140eea,Chick-fil-A,yoy,2026-12-02,130.19
+3aeb9937-6397-47ec-971e-2cfe77140eea,Chick-fil-A,yoy,2026-12-03,120.12
 3aeb9937-6397-47ec-971e-2cfe77140eea,KFC,share,2026-12-01,28.27
 3aeb9937-6397-47ec-971e-2cfe77140eea,KFC,share,2026-12-02,27.46
+3aeb9937-6397-47ec-971e-2cfe77140eea,KFC,share,2026-12-03,27.33
 3aeb9937-6397-47ec-971e-2cfe77140eea,KFC,yoy,2026-12-01,116.77
 3aeb9937-6397-47ec-971e-2cfe77140eea,KFC,yoy,2026-12-02,105.83
+3aeb9937-6397-47ec-971e-2cfe77140eea,KFC,yoy,2026-12-03,102.08
 3aeb9937-6397-47ec-971e-2cfe77140eea,Popeyes Louisiana Kitchen,share,2026-12-01,24.97
 3aeb9937-6397-47ec-971e-2cfe77140eea,Popeyes Louisiana Kitchen,share,2026-12-02,24.49
+3aeb9937-6397-47ec-971e-2cfe77140eea,Popeyes Louisiana Kitchen,share,2026-12-03,24.86
 3aeb9937-6397-47ec-971e-2cfe77140eea,Popeyes Louisiana Kitchen,yoy,2026-12-01,117.47
 3aeb9937-6397-47ec-971e-2cfe77140eea,Popeyes Louisiana Kitchen,yoy,2026-12-02,109.27
+3aeb9937-6397-47ec-971e-2cfe77140eea,Popeyes Louisiana Kitchen,yoy,2026-12-03,106.91
 3aeb9937-6397-47ec-971e-2cfe77140eea,Raising Cane's,share,2026-12-01,4.85
 3aeb9937-6397-47ec-971e-2cfe77140eea,Raising Cane's,share,2026-12-02,4.95
+3aeb9937-6397-47ec-971e-2cfe77140eea,Raising Cane's,share,2026-12-03,5.36
 3aeb9937-6397-47ec-971e-2cfe77140eea,Raising Cane's,yoy,2026-12-01,103.56
 3aeb9937-6397-47ec-971e-2cfe77140eea,Raising Cane's,yoy,2026-12-02,104.41
+3aeb9937-6397-47ec-971e-2cfe77140eea,Raising Cane's,yoy,2026-12-03,109.73
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Boot Barn,share,2026-12-01,59.27
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Boot Barn,share,2026-12-02,60.23
+3ea52010-82aa-4a4c-83f7-2201c69df64e,Boot Barn,share,2026-12-03,61.46
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Boot Barn,yoy,2026-12-01,103.12
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Boot Barn,yoy,2026-12-02,108.24
+3ea52010-82aa-4a4c-83f7-2201c69df64e,Boot Barn,yoy,2026-12-03,113.82
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Cavender's,share,2026-12-01,32.4
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Cavender's,share,2026-12-02,31.74
+3ea52010-82aa-4a4c-83f7-2201c69df64e,Cavender's,share,2026-12-03,30.71
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Cavender's,yoy,2026-12-01,127.03
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Cavender's,yoy,2026-12-02,126.16
+3ea52010-82aa-4a4c-83f7-2201c69df64e,Cavender's,yoy,2026-12-03,127.37
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Tecovas,share,2026-12-01,8.33
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Tecovas,share,2026-12-02,8.04
+3ea52010-82aa-4a4c-83f7-2201c69df64e,Tecovas,share,2026-12-03,7.83
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Tecovas,yoy,2026-12-01,100.62
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Tecovas,yoy,2026-12-02,105.77
+3ea52010-82aa-4a4c-83f7-2201c69df64e,Tecovas,yoy,2026-12-03,109.11
 3f8a3312-0927-47f0-957b-f6497195d887,Culver's,share,2026-12-01,40.08
 3f8a3312-0927-47f0-957b-f6497195d887,Culver's,share,2026-12-02,38.93
+3f8a3312-0927-47f0-957b-f6497195d887,Culver's,share,2026-12-03,39.31
 3f8a3312-0927-47f0-957b-f6497195d887,Culver's,yoy,2026-12-01,115.77
 3f8a3312-0927-47f0-957b-f6497195d887,Culver's,yoy,2026-12-02,121.23
+3f8a3312-0927-47f0-957b-f6497195d887,Culver's,yoy,2026-12-03,126.15
 3f8a3312-0927-47f0-957b-f6497195d887,Five Guys,share,2026-12-01,29.41
 3f8a3312-0927-47f0-957b-f6497195d887,Five Guys,share,2026-12-02,29.74
+3f8a3312-0927-47f0-957b-f6497195d887,Five Guys,share,2026-12-03,29.65
 3f8a3312-0927-47f0-957b-f6497195d887,Five Guys,yoy,2026-12-01,81.49
 3f8a3312-0927-47f0-957b-f6497195d887,Five Guys,yoy,2026-12-02,93.7
+3f8a3312-0927-47f0-957b-f6497195d887,Five Guys,yoy,2026-12-03,95.59
 3f8a3312-0927-47f0-957b-f6497195d887,Freddy's Frozen Custard & Steakburgers,share,2026-12-01,5.82
 3f8a3312-0927-47f0-957b-f6497195d887,Freddy's Frozen Custard & Steakburgers,share,2026-12-02,5.46
+3f8a3312-0927-47f0-957b-f6497195d887,Freddy's Frozen Custard & Steakburgers,share,2026-12-03,5.48
 3f8a3312-0927-47f0-957b-f6497195d887,Freddy's Frozen Custard & Steakburgers,yoy,2026-12-01,115.94
 3f8a3312-0927-47f0-957b-f6497195d887,Freddy's Frozen Custard & Steakburgers,yoy,2026-12-02,114.97
+3f8a3312-0927-47f0-957b-f6497195d887,Freddy's Frozen Custard & Steakburgers,yoy,2026-12-03,118.53
 3f8a3312-0927-47f0-957b-f6497195d887,In-N-Out Burger,share,2026-12-01,19.27
 3f8a3312-0927-47f0-957b-f6497195d887,In-N-Out Burger,share,2026-12-02,20.06
+3f8a3312-0927-47f0-957b-f6497195d887,In-N-Out Burger,share,2026-12-03,19.84
 3f8a3312-0927-47f0-957b-f6497195d887,In-N-Out Burger,yoy,2026-12-01,98.8
 3f8a3312-0927-47f0-957b-f6497195d887,In-N-Out Burger,yoy,2026-12-02,110.5
+3f8a3312-0927-47f0-957b-f6497195d887,In-N-Out Burger,yoy,2026-12-03,117.26
 3f8a3312-0927-47f0-957b-f6497195d887,The Habit Burger Grill,share,2026-12-01,5.44
 3f8a3312-0927-47f0-957b-f6497195d887,The Habit Burger Grill,share,2026-12-02,5.8
+3f8a3312-0927-47f0-957b-f6497195d887,The Habit Burger Grill,share,2026-12-03,5.72
 3f8a3312-0927-47f0-957b-f6497195d887,The Habit Burger Grill,yoy,2026-12-01,93.68
 3f8a3312-0927-47f0-957b-f6497195d887,The Habit Burger Grill,yoy,2026-12-02,107.98
+3f8a3312-0927-47f0-957b-f6497195d887,The Habit Burger Grill,yoy,2026-12-03,108.2
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Brumate,share,2026-12-01,40.19
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Brumate,share,2026-12-02,33.4
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Brumate,share,2026-12-03,30.23
@@ -481,20 +539,28 @@ prism_id,entity,kind,date,value
 5d3a81c4-18a9-4a70-a7ba-fe7d48f12523,WinRed,yoy,2026-12-04,20.4
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Crate & Barrel,share,2026-12-01,28.08
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Crate & Barrel,share,2026-12-02,28.37
+5e26df21-253c-46f1-8e32-17ee36acf9e6,Crate & Barrel,share,2026-12-03,28.23
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Crate & Barrel,yoy,2026-12-01,80.45
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Crate & Barrel,yoy,2026-12-02,92.95
+5e26df21-253c-46f1-8e32-17ee36acf9e6,Crate & Barrel,yoy,2026-12-03,94.79
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Ethan Allen,share,2026-12-01,7.33
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Ethan Allen,share,2026-12-02,6.9
+5e26df21-253c-46f1-8e32-17ee36acf9e6,Ethan Allen,share,2026-12-03,6.76
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Ethan Allen,yoy,2026-12-01,87.59
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Ethan Allen,yoy,2026-12-02,96.55
+5e26df21-253c-46f1-8e32-17ee36acf9e6,Ethan Allen,yoy,2026-12-03,98.06
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Pottery Barn,share,2026-12-01,48.0
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Pottery Barn,share,2026-12-02,49.26
+5e26df21-253c-46f1-8e32-17ee36acf9e6,Pottery Barn,share,2026-12-03,49.98
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Pottery Barn,yoy,2026-12-01,82.37
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Pottery Barn,yoy,2026-12-02,96.11
+5e26df21-253c-46f1-8e32-17ee36acf9e6,Pottery Barn,yoy,2026-12-03,99.38
 5e26df21-253c-46f1-8e32-17ee36acf9e6,West Elm,share,2026-12-01,16.59
 5e26df21-253c-46f1-8e32-17ee36acf9e6,West Elm,share,2026-12-02,15.47
+5e26df21-253c-46f1-8e32-17ee36acf9e6,West Elm,share,2026-12-03,15.03
 5e26df21-253c-46f1-8e32-17ee36acf9e6,West Elm,yoy,2026-12-01,98.63
 5e26df21-253c-46f1-8e32-17ee36acf9e6,West Elm,yoy,2026-12-02,106.3
+5e26df21-253c-46f1-8e32-17ee36acf9e6,West Elm,yoy,2026-12-03,107.15
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Anua,share,2026-12-01,7.14
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Anua,share,2026-12-02,6.82
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Anua,share,2026-12-03,6.64
@@ -625,16 +691,22 @@ prism_id,entity,kind,date,value
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-08,80.82
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar General,share,2026-12-01,37.89
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar General,share,2026-12-02,37.38
+60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar General,share,2026-12-03,37.1
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar General,yoy,2026-12-01,109.03
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar General,yoy,2026-12-02,109.94
+60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar General,yoy,2026-12-03,109.78
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar Tree,share,2026-12-01,54.43
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar Tree,share,2026-12-02,54.36
+60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar Tree,share,2026-12-03,54.48
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar Tree,yoy,2026-12-01,101.76
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar Tree,yoy,2026-12-02,104.19
+60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar Tree,yoy,2026-12-03,106.18
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Five Below,share,2026-12-01,7.68
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Five Below,share,2026-12-02,8.26
+60914a8c-08a2-4a09-889b-8cab8d2cc603,Five Below,share,2026-12-03,8.42
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Five Below,yoy,2026-12-01,93.56
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Five Below,yoy,2026-12-02,105.57
+60914a8c-08a2-4a09-889b-8cab8d2cc603,Five Below,yoy,2026-12-03,107.06
 64fef69e-d0aa-4703-80ac-0c4afc2c4433,Chick-fil-A,share,2026-12-01,23.4
 64fef69e-d0aa-4703-80ac-0c4afc2c4433,Chick-fil-A,share,2026-12-02,23.51
 64fef69e-d0aa-4703-80ac-0c4afc2c4433,Chick-fil-A,share,2026-12-03,23.84
@@ -677,20 +749,28 @@ prism_id,entity,kind,date,value
 64fef69e-d0aa-4703-80ac-0c4afc2c4433,The Wendy's Company,yoy,2026-12-04,95.54
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Great Clips,share,2026-12-01,61.13
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Great Clips,share,2026-12-02,60.93
+67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Great Clips,share,2026-12-03,61.0
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Great Clips,yoy,2026-12-01,88.93
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Great Clips,yoy,2026-12-02,93.76
+67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Great Clips,yoy,2026-12-03,95.93
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Hair Cuttery,share,2026-12-01,5.89
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Hair Cuttery,share,2026-12-02,5.95
+67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Hair Cuttery,share,2026-12-03,5.97
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Hair Cuttery,yoy,2026-12-01,88.17
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Hair Cuttery,yoy,2026-12-02,94.54
+67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Hair Cuttery,yoy,2026-12-03,95.7
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Sports Clips,share,2026-12-01,7.16
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Sports Clips,share,2026-12-02,7.22
+67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Sports Clips,share,2026-12-03,7.24
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Sports Clips,yoy,2026-12-01,85.91
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Sports Clips,yoy,2026-12-02,90.23
+67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Sports Clips,yoy,2026-12-03,91.18
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Supercuts,share,2026-12-01,25.83
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Supercuts,share,2026-12-02,25.9
+67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Supercuts,share,2026-12-03,25.79
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Supercuts,yoy,2026-12-01,90.21
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Supercuts,yoy,2026-12-02,96.59
+67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Supercuts,yoy,2026-12-03,97.61
 6927dcf7-7540-438d-983a-485d02ec73c4,ALDI Grocers,share,2026-12-01,19.85
 6927dcf7-7540-438d-983a-485d02ec73c4,ALDI Grocers,share,2026-12-02,20.28
 6927dcf7-7540-438d-983a-485d02ec73c4,ALDI Grocers,share,2026-12-03,19.8
@@ -783,20 +863,28 @@ prism_id,entity,kind,date,value
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,WhatsApp Messenger,yoy,2026-12-05,104.81
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,America's Best Contacts & Eyeglasses,share,2026-12-01,22.11
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,America's Best Contacts & Eyeglasses,share,2026-12-02,21.93
+6bfe0cec-56a1-4143-83c7-ac8d4e094939,America's Best Contacts & Eyeglasses,share,2026-12-03,21.7
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,America's Best Contacts & Eyeglasses,yoy,2026-12-01,93.45
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,America's Best Contacts & Eyeglasses,yoy,2026-12-02,96.89
+6bfe0cec-56a1-4143-83c7-ac8d4e094939,America's Best Contacts & Eyeglasses,yoy,2026-12-03,97.66
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,LensCrafters,share,2026-12-01,24.71
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,LensCrafters,share,2026-12-02,25.43
+6bfe0cec-56a1-4143-83c7-ac8d4e094939,LensCrafters,share,2026-12-03,25.08
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,LensCrafters,yoy,2026-12-01,89.54
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,LensCrafters,yoy,2026-12-02,99.02
+6bfe0cec-56a1-4143-83c7-ac8d4e094939,LensCrafters,yoy,2026-12-03,98.69
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Visionworks,share,2026-12-01,20.41
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Visionworks,share,2026-12-02,19.92
+6bfe0cec-56a1-4143-83c7-ac8d4e094939,Visionworks,share,2026-12-03,19.63
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Visionworks,yoy,2026-12-01,94.63
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Visionworks,yoy,2026-12-02,101.04
+6bfe0cec-56a1-4143-83c7-ac8d4e094939,Visionworks,yoy,2026-12-03,100.73
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Warby Parker,share,2026-12-01,32.77
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Warby Parker,share,2026-12-02,32.72
+6bfe0cec-56a1-4143-83c7-ac8d4e094939,Warby Parker,share,2026-12-03,33.59
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Warby Parker,yoy,2026-12-01,100.64
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Warby Parker,yoy,2026-12-02,109.21
+6bfe0cec-56a1-4143-83c7-ac8d4e094939,Warby Parker,yoy,2026-12-03,112.65
 6f61bebd-43a4-43db-be7a-bc95c0e6280f,ActBlue,share,2026-12-01,0.0
 6f61bebd-43a4-43db-be7a-bc95c0e6280f,ActBlue,share,2026-12-02,0.0
 6f61bebd-43a4-43db-be7a-bc95c0e6280f,ActBlue,share,2026-12-03,23.7
@@ -811,20 +899,28 @@ prism_id,entity,kind,date,value
 6f61bebd-43a4-43db-be7a-bc95c0e6280f,WinRed,yoy,2026-12-03,112.7
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,BJ's Wholesale Club,share,2026-12-01,1.22
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,BJ's Wholesale Club,share,2026-12-02,1.2
+718a9642-34a5-49bd-9f60-3d5a4bceaa7a,BJ's Wholesale Club,share,2026-12-03,1.21
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,BJ's Wholesale Club,yoy,2026-12-01,80.95
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,BJ's Wholesale Club,yoy,2026-12-02,92.83
+718a9642-34a5-49bd-9f60-3d5a4bceaa7a,BJ's Wholesale Club,yoy,2026-12-03,93.26
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Costco Wholesale,share,2026-12-01,11.55
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Costco Wholesale,share,2026-12-02,11.38
+718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Costco Wholesale,share,2026-12-03,11.51
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Costco Wholesale,yoy,2026-12-01,92.77
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Costco Wholesale,yoy,2026-12-02,99.47
+718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Costco Wholesale,yoy,2026-12-03,103.3
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Target,share,2026-12-01,16.51
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Target,share,2026-12-02,16.17
+718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Target,share,2026-12-03,15.9
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Target,yoy,2026-12-01,97.93
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Target,yoy,2026-12-02,107.63
+718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Target,yoy,2026-12-03,107.99
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Walmart,share,2026-12-01,70.71
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Walmart,share,2026-12-02,71.24
+718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Walmart,share,2026-12-03,71.38
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Walmart,yoy,2026-12-01,105.16
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Walmart,yoy,2026-12-02,112.9
+718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Walmart,yoy,2026-12-03,112.82
 776b60a3-298e-4823-9399-2045945a8515,BP (British Petroleum),share,2026-12-01,0.0
 776b60a3-298e-4823-9399-2045945a8515,BP (British Petroleum),share,2026-12-02,0.29
 776b60a3-298e-4823-9399-2045945a8515,BP (British Petroleum),share,2026-12-03,0.43
@@ -1015,24 +1111,34 @@ prism_id,entity,kind,date,value
 8cd5a592-fb87-453b-8430-6ca25a2f86e9,Uber - Request a ride,yoy,2026-12-05,101.43
 9496b2c6-6741-4dfa-b847-83c260646ee5,Baskin Robbins,share,2026-12-01,51.69
 9496b2c6-6741-4dfa-b847-83c260646ee5,Baskin Robbins,share,2026-12-02,51.61
+9496b2c6-6741-4dfa-b847-83c260646ee5,Baskin Robbins,share,2026-12-03,51.7
 9496b2c6-6741-4dfa-b847-83c260646ee5,Baskin Robbins,yoy,2026-12-01,91.33
 9496b2c6-6741-4dfa-b847-83c260646ee5,Baskin Robbins,yoy,2026-12-02,101.94
+9496b2c6-6741-4dfa-b847-83c260646ee5,Baskin Robbins,yoy,2026-12-03,103.19
 9496b2c6-6741-4dfa-b847-83c260646ee5,Ben & Jerry's,share,2026-12-01,8.38
 9496b2c6-6741-4dfa-b847-83c260646ee5,Ben & Jerry's,share,2026-12-02,8.88
+9496b2c6-6741-4dfa-b847-83c260646ee5,Ben & Jerry's,share,2026-12-03,9.08
 9496b2c6-6741-4dfa-b847-83c260646ee5,Ben & Jerry's,yoy,2026-12-01,90.53
 9496b2c6-6741-4dfa-b847-83c260646ee5,Ben & Jerry's,yoy,2026-12-02,113.13
+9496b2c6-6741-4dfa-b847-83c260646ee5,Ben & Jerry's,yoy,2026-12-03,112.47
 9496b2c6-6741-4dfa-b847-83c260646ee5,Cold Stone Creamery,share,2026-12-01,28.71
 9496b2c6-6741-4dfa-b847-83c260646ee5,Cold Stone Creamery,share,2026-12-02,28.17
+9496b2c6-6741-4dfa-b847-83c260646ee5,Cold Stone Creamery,share,2026-12-03,28.04
 9496b2c6-6741-4dfa-b847-83c260646ee5,Cold Stone Creamery,yoy,2026-12-01,97.42
 9496b2c6-6741-4dfa-b847-83c260646ee5,Cold Stone Creamery,yoy,2026-12-02,108.74
+9496b2c6-6741-4dfa-b847-83c260646ee5,Cold Stone Creamery,yoy,2026-12-03,112.57
 9496b2c6-6741-4dfa-b847-83c260646ee5,Marble Slab Creamery,share,2026-12-01,6.59
 9496b2c6-6741-4dfa-b847-83c260646ee5,Marble Slab Creamery,share,2026-12-02,6.21
+9496b2c6-6741-4dfa-b847-83c260646ee5,Marble Slab Creamery,share,2026-12-03,6.12
 9496b2c6-6741-4dfa-b847-83c260646ee5,Marble Slab Creamery,yoy,2026-12-01,111.7
 9496b2c6-6741-4dfa-b847-83c260646ee5,Marble Slab Creamery,yoy,2026-12-02,116.05
+9496b2c6-6741-4dfa-b847-83c260646ee5,Marble Slab Creamery,yoy,2026-12-03,118.09
 9496b2c6-6741-4dfa-b847-83c260646ee5,Van Leeuwen Ice Cream,share,2026-12-01,4.63
 9496b2c6-6741-4dfa-b847-83c260646ee5,Van Leeuwen Ice Cream,share,2026-12-02,5.14
+9496b2c6-6741-4dfa-b847-83c260646ee5,Van Leeuwen Ice Cream,share,2026-12-03,5.06
 9496b2c6-6741-4dfa-b847-83c260646ee5,Van Leeuwen Ice Cream,yoy,2026-12-01,103.01
 9496b2c6-6741-4dfa-b847-83c260646ee5,Van Leeuwen Ice Cream,yoy,2026-12-02,127.35
+9496b2c6-6741-4dfa-b847-83c260646ee5,Van Leeuwen Ice Cream,yoy,2026-12-03,118.52
 9705ecb2-d711-4f67-b67e-de444ed2490f,Fenty Beauty,share,2026-12-01,18.41
 9705ecb2-d711-4f67-b67e-de444ed2490f,Fenty Beauty,share,2026-12-02,20.73
 9705ecb2-d711-4f67-b67e-de444ed2490f,Fenty Beauty,share,2026-12-03,21.28
@@ -1085,24 +1191,34 @@ prism_id,entity,kind,date,value
 9705ecb2-d711-4f67-b67e-de444ed2490f,r.e.m. beauty,yoy,2026-12-05,106.85
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Dillard's,share,2026-12-01,27.04
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Dillard's,share,2026-12-02,27.68
+99c7b45a-36cf-40c2-8b0e-da34e05c8051,Dillard's,share,2026-12-03,27.62
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Dillard's,yoy,2026-12-01,96.35
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Dillard's,yoy,2026-12-02,98.59
+99c7b45a-36cf-40c2-8b0e-da34e05c8051,Dillard's,yoy,2026-12-03,98.23
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Macy's,share,2026-12-01,57.79
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Macy's,share,2026-12-02,57.01
+99c7b45a-36cf-40c2-8b0e-da34e05c8051,Macy's,share,2026-12-03,56.98
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Macy's,yoy,2026-12-01,85.84
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Macy's,yoy,2026-12-02,96.84
+99c7b45a-36cf-40c2-8b0e-da34e05c8051,Macy's,yoy,2026-12-03,99.67
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Nordstrom,share,2026-12-01,15.17
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Nordstrom,share,2026-12-02,15.31
+99c7b45a-36cf-40c2-8b0e-da34e05c8051,Nordstrom,share,2026-12-03,15.4
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Nordstrom,yoy,2026-12-01,104.61
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Nordstrom,yoy,2026-12-02,119.92
+99c7b45a-36cf-40c2-8b0e-da34e05c8051,Nordstrom,yoy,2026-12-03,123.01
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,CVS,share,2026-12-01,55.52
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,CVS,share,2026-12-02,55.79
+9f3992b7-74c1-445f-a3b2-1028fc4b25b7,CVS,share,2026-12-03,56.0
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,CVS,yoy,2026-12-01,103.04
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,CVS,yoy,2026-12-02,106.52
+9f3992b7-74c1-445f-a3b2-1028fc4b25b7,CVS,yoy,2026-12-03,102.85
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,Walgreens,share,2026-12-01,44.48
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,Walgreens,share,2026-12-02,44.21
+9f3992b7-74c1-445f-a3b2-1028fc4b25b7,Walgreens,share,2026-12-03,44.0
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,Walgreens,yoy,2026-12-01,100.23
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,Walgreens,yoy,2026-12-02,104.55
+9f3992b7-74c1-445f-a3b2-1028fc4b25b7,Walgreens,yoy,2026-12-03,96.39
 a0ed5200-ef94-4de1-b06b-4ad51f4f87e5,American Airlines,share,2026-12-01,27.76
 a0ed5200-ef94-4de1-b06b-4ad51f4f87e5,American Airlines,share,2026-12-02,27.53
 a0ed5200-ef94-4de1-b06b-4ad51f4f87e5,American Airlines,share,2026-12-03,28.12
@@ -1137,24 +1253,34 @@ a0ed5200-ef94-4de1-b06b-4ad51f4f87e5,United Airlines,yoy,2026-12-03,98.67
 a0ed5200-ef94-4de1-b06b-4ad51f4f87e5,United Airlines,yoy,2026-12-04,95.02
 a579edaa-b484-4844-b076-19db50c20e72,Cava,share,2026-12-01,1.78
 a579edaa-b484-4844-b076-19db50c20e72,Cava,share,2026-12-02,1.91
+a579edaa-b484-4844-b076-19db50c20e72,Cava,share,2026-12-03,1.93
 a579edaa-b484-4844-b076-19db50c20e72,Cava,yoy,2026-12-01,98.16
 a579edaa-b484-4844-b076-19db50c20e72,Cava,yoy,2026-12-02,112.25
+a579edaa-b484-4844-b076-19db50c20e72,Cava,yoy,2026-12-03,113.29
 a579edaa-b484-4844-b076-19db50c20e72,Chipotle Mexican Grill,share,2026-12-01,20.56
 a579edaa-b484-4844-b076-19db50c20e72,Chipotle Mexican Grill,share,2026-12-02,20.65
+a579edaa-b484-4844-b076-19db50c20e72,Chipotle Mexican Grill,share,2026-12-03,20.2
 a579edaa-b484-4844-b076-19db50c20e72,Chipotle Mexican Grill,yoy,2026-12-01,110.32
 a579edaa-b484-4844-b076-19db50c20e72,Chipotle Mexican Grill,yoy,2026-12-02,118.33
+a579edaa-b484-4844-b076-19db50c20e72,Chipotle Mexican Grill,yoy,2026-12-03,118.34
 a579edaa-b484-4844-b076-19db50c20e72,Shake Shack,share,2026-12-01,1.52
 a579edaa-b484-4844-b076-19db50c20e72,Shake Shack,share,2026-12-02,1.59
+a579edaa-b484-4844-b076-19db50c20e72,Shake Shack,share,2026-12-03,1.59
 a579edaa-b484-4844-b076-19db50c20e72,Shake Shack,yoy,2026-12-01,99.35
 a579edaa-b484-4844-b076-19db50c20e72,Shake Shack,yoy,2026-12-02,118.19
+a579edaa-b484-4844-b076-19db50c20e72,Shake Shack,yoy,2026-12-03,119.37
 a579edaa-b484-4844-b076-19db50c20e72,Sweetgreen,share,2026-12-01,1.45
 a579edaa-b484-4844-b076-19db50c20e72,Sweetgreen,share,2026-12-02,1.43
+a579edaa-b484-4844-b076-19db50c20e72,Sweetgreen,share,2026-12-03,1.58
 a579edaa-b484-4844-b076-19db50c20e72,Sweetgreen,yoy,2026-12-01,118.64
 a579edaa-b484-4844-b076-19db50c20e72,Sweetgreen,yoy,2026-12-02,105.51
+a579edaa-b484-4844-b076-19db50c20e72,Sweetgreen,yoy,2026-12-03,120.28
 a579edaa-b484-4844-b076-19db50c20e72,Taco Bell,share,2026-12-01,74.7
 a579edaa-b484-4844-b076-19db50c20e72,Taco Bell,share,2026-12-02,74.42
+a579edaa-b484-4844-b076-19db50c20e72,Taco Bell,share,2026-12-03,74.7
 a579edaa-b484-4844-b076-19db50c20e72,Taco Bell,yoy,2026-12-01,114.02
 a579edaa-b484-4844-b076-19db50c20e72,Taco Bell,yoy,2026-12-02,116.23
+a579edaa-b484-4844-b076-19db50c20e72,Taco Bell,yoy,2026-12-03,117.11
 a5bd41cd-aeae-4385-b751-f76cb15704c0,ActBlue,share,2026-12-01,56.38
 a5bd41cd-aeae-4385-b751-f76cb15704c0,ActBlue,share,2026-12-02,59.42
 a5bd41cd-aeae-4385-b751-f76cb15704c0,ActBlue,share,2026-12-03,59.14
@@ -1221,20 +1347,28 @@ ab96de95-6289-4d6f-89d4-bc5e05bb3a9a,WinRed,yoy,2026-12-03,65.36
 ab96de95-6289-4d6f-89d4-bc5e05bb3a9a,WinRed,yoy,2026-12-04,59.5
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Burger King,share,2026-12-01,25.84
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Burger King,share,2026-12-02,26.73
+adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Burger King,share,2026-12-03,27.22
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Burger King,yoy,2026-12-01,110.74
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Burger King,yoy,2026-12-02,136.29
+adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Burger King,yoy,2026-12-03,121.46
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Domino's Pizza,share,2026-12-01,5.04
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Domino's Pizza,share,2026-12-02,4.51
+adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Domino's Pizza,share,2026-12-03,4.49
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Domino's Pizza,yoy,2026-12-01,103.66
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Domino's Pizza,yoy,2026-12-02,115.48
+adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Domino's Pizza,yoy,2026-12-03,112.05
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,McDonald's,share,2026-12-01,63.72
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,McDonald's,share,2026-12-02,64.27
+adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,McDonald's,share,2026-12-03,63.75
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,McDonald's,yoy,2026-12-01,129.64
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,McDonald's,yoy,2026-12-02,146.49
+adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,McDonald's,yoy,2026-12-03,128.44
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Pizza Hut,share,2026-12-01,5.39
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Pizza Hut,share,2026-12-02,4.49
+adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Pizza Hut,share,2026-12-03,4.53
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Pizza Hut,yoy,2026-12-01,99.95
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Pizza Hut,yoy,2026-12-02,101.45
+adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Pizza Hut,yoy,2026-12-03,103.48
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,DoorDash - Food Delivery,share,2026-12-01,38.17
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,DoorDash - Food Delivery,share,2026-12-02,36.63
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,DoorDash - Food Delivery,share,2026-12-03,35.65
@@ -1317,16 +1451,22 @@ b753816e-6aaf-425e-acbc-3eea9df2b3fe,The Home Depot,yoy,2026-12-03,83.84
 b753816e-6aaf-425e-acbc-3eea9df2b3fe,The Home Depot,yoy,2026-12-04,84.09
 c3430ab7-e864-4798-8646-61abb4c9d3b4,AT&T,share,2026-12-01,20.07
 c3430ab7-e864-4798-8646-61abb4c9d3b4,AT&T,share,2026-12-02,20.6
+c3430ab7-e864-4798-8646-61abb4c9d3b4,AT&T,share,2026-12-03,20.65
 c3430ab7-e864-4798-8646-61abb4c9d3b4,AT&T,yoy,2026-12-01,89.91
 c3430ab7-e864-4798-8646-61abb4c9d3b4,AT&T,yoy,2026-12-02,96.82
+c3430ab7-e864-4798-8646-61abb4c9d3b4,AT&T,yoy,2026-12-03,98.03
 c3430ab7-e864-4798-8646-61abb4c9d3b4,T-Mobile,share,2026-12-01,37.64
 c3430ab7-e864-4798-8646-61abb4c9d3b4,T-Mobile,share,2026-12-02,36.78
+c3430ab7-e864-4798-8646-61abb4c9d3b4,T-Mobile,share,2026-12-03,36.78
 c3430ab7-e864-4798-8646-61abb4c9d3b4,T-Mobile,yoy,2026-12-01,85.69
 c3430ab7-e864-4798-8646-61abb4c9d3b4,T-Mobile,yoy,2026-12-02,88.33
+c3430ab7-e864-4798-8646-61abb4c9d3b4,T-Mobile,yoy,2026-12-03,88.32
 c3430ab7-e864-4798-8646-61abb4c9d3b4,Verizon,share,2026-12-01,42.29
 c3430ab7-e864-4798-8646-61abb4c9d3b4,Verizon,share,2026-12-02,42.61
+c3430ab7-e864-4798-8646-61abb4c9d3b4,Verizon,share,2026-12-03,42.57
 c3430ab7-e864-4798-8646-61abb4c9d3b4,Verizon,yoy,2026-12-01,76.02
 c3430ab7-e864-4798-8646-61abb4c9d3b4,Verizon,yoy,2026-12-02,83.65
+c3430ab7-e864-4798-8646-61abb4c9d3b4,Verizon,yoy,2026-12-03,85.8
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Furniture Row,share,2026-12-01,5.86
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Furniture Row,share,2026-12-02,4.98
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Furniture Row,share,2026-12-03,5.2
@@ -1677,12 +1817,16 @@ eba8d413-345e-4cfb-be3a-bc987cb483e9,Olive Garden,yoy,2026-12-03,97.84
 eba8d413-345e-4cfb-be3a-bc987cb483e9,Olive Garden,yoy,2026-12-04,102.55
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Dutch Bros. Coffee,share,2026-12-01,8.78
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Dutch Bros. Coffee,share,2026-12-02,8.87
+ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Dutch Bros. Coffee,share,2026-12-03,8.64
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Dutch Bros. Coffee,yoy,2026-12-01,123.55
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Dutch Bros. Coffee,yoy,2026-12-02,126.87
+ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Dutch Bros. Coffee,yoy,2026-12-03,115.48
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Starbucks,share,2026-12-01,91.22
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Starbucks,share,2026-12-02,91.13
+ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Starbucks,share,2026-12-03,91.36
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Starbucks,yoy,2026-12-01,99.42
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Starbucks,yoy,2026-12-02,108.05
+ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Starbucks,yoy,2026-12-03,110.3
 ef951e7e-c180-40b1-a9b7-f9ad830f2182,BP (British Petroleum),share,2026-12-01,25.75
 ef951e7e-c180-40b1-a9b7-f9ad830f2182,BP (British Petroleum),share,2026-12-02,26.99
 ef951e7e-c180-40b1-a9b7-f9ad830f2182,BP (British Petroleum),share,2026-12-03,27.01
@@ -1717,16 +1861,22 @@ ef951e7e-c180-40b1-a9b7-f9ad830f2182,Royal Dutch Shell,yoy,2026-12-03,91.63
 ef951e7e-c180-40b1-a9b7-f9ad830f2182,Royal Dutch Shell,yoy,2026-12-04,92.02
 f035f035-aba6-438a-be3e-5589d3c1abc1,AMC Entertainment,share,2026-12-01,61.33
 f035f035-aba6-438a-be3e-5589d3c1abc1,AMC Entertainment,share,2026-12-02,59.72
+f035f035-aba6-438a-be3e-5589d3c1abc1,AMC Entertainment,share,2026-12-03,58.67
 f035f035-aba6-438a-be3e-5589d3c1abc1,AMC Entertainment,yoy,2026-12-01,125.88
 f035f035-aba6-438a-be3e-5589d3c1abc1,AMC Entertainment,yoy,2026-12-02,110.3
+f035f035-aba6-438a-be3e-5589d3c1abc1,AMC Entertainment,yoy,2026-12-03,111.09
 f035f035-aba6-438a-be3e-5589d3c1abc1,Cinemark Theatres,share,2026-12-01,0.29
 f035f035-aba6-438a-be3e-5589d3c1abc1,Cinemark Theatres,share,2026-12-02,2.2
+f035f035-aba6-438a-be3e-5589d3c1abc1,Cinemark Theatres,share,2026-12-03,2.86
 f035f035-aba6-438a-be3e-5589d3c1abc1,Cinemark Theatres,yoy,2026-12-01,1.2
 f035f035-aba6-438a-be3e-5589d3c1abc1,Cinemark Theatres,yoy,2026-12-02,17.23
+f035f035-aba6-438a-be3e-5589d3c1abc1,Cinemark Theatres,yoy,2026-12-03,34.92
 f035f035-aba6-438a-be3e-5589d3c1abc1,Regal Entertainment Group,share,2026-12-01,38.38
 f035f035-aba6-438a-be3e-5589d3c1abc1,Regal Entertainment Group,share,2026-12-02,38.07
+f035f035-aba6-438a-be3e-5589d3c1abc1,Regal Entertainment Group,share,2026-12-03,38.47
 f035f035-aba6-438a-be3e-5589d3c1abc1,Regal Entertainment Group,yoy,2026-12-01,114.71
 f035f035-aba6-438a-be3e-5589d3c1abc1,Regal Entertainment Group,yoy,2026-12-02,103.49
+f035f035-aba6-438a-be3e-5589d3c1abc1,Regal Entertainment Group,yoy,2026-12-03,108.39
 f5642dfa-64a6-44ba-bfe1-4cf50b0176c2,Burlington Stores Inc,share,2026-12-01,3.66
 f5642dfa-64a6-44ba-bfe1-4cf50b0176c2,Burlington Stores Inc,share,2026-12-02,3.68
 f5642dfa-64a6-44ba-bfe1-4cf50b0176c2,Burlington Stores Inc,share,2026-12-03,3.8
@@ -1961,16 +2111,22 @@ fba7a204-cb75-490a-b49b-d8595b986eff,Grok: AI Assistant,yoy,2026-12-04,27.88
 fba7a204-cb75-490a-b49b-d8595b986eff,Grok: AI Assistant,yoy,2026-12-05,26.5
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Supplies Plus,share,2026-12-01,14.62
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Supplies Plus,share,2026-12-02,14.61
+fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Supplies Plus,share,2026-12-03,14.61
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Supplies Plus,yoy,2026-12-01,93.35
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Supplies Plus,yoy,2026-12-02,97.03
+fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Supplies Plus,yoy,2026-12-03,97.66
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,PetSmart,share,2026-12-01,52.94
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,PetSmart,share,2026-12-02,52.44
+fc5db8f2-19e0-4e26-bf2c-77a935aba77a,PetSmart,share,2026-12-03,52.33
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,PetSmart,yoy,2026-12-01,94.37
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,PetSmart,yoy,2026-12-02,96.99
+fc5db8f2-19e0-4e26-bf2c-77a935aba77a,PetSmart,yoy,2026-12-03,98.68
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Petco,share,2026-12-01,32.44
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Petco,share,2026-12-02,32.95
+fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Petco,share,2026-12-03,33.05
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Petco,yoy,2026-12-01,94.74
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Petco,yoy,2026-12-02,98.2
+fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Petco,yoy,2026-12-03,99.88
 fe65d643-559b-4fa8-abb2-b3a82980d2a5,Best Buy Co,share,2026-12-01,4.96
 fe65d643-559b-4fa8-abb2-b3a82980d2a5,Best Buy Co,share,2026-12-02,4.08
 fe65d643-559b-4fa8-abb2-b3a82980d2a5,Best Buy Co,share,2026-12-03,3.67

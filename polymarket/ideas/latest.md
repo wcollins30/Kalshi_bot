@@ -1,6 +1,6 @@
-# Polymarket idea scan — 2026-12-08 14:38 UTC
+# Polymarket idea scan — 2026-12-08 14:40 UTC
 
-1688 events, 6596 open markets (politics, elections, world). Candidates only: each needs research before it's a bet.
+1688 events, 6598 open markets (politics, elections, world). Candidates only: each needs research before it's a bet.
 
 ## 1. Favorites in quieter markets (80-97c side, spread <= 4c, settles in 2-75 days)
 
@@ -38,9 +38,9 @@
 | Will Elon Musk post 400-419 tweets from December 8 to December 15, 2026? | NO | 94c | 0c | 7 | $5,053 | $392 | +0c |
 | Will Elon Musk post 420-439 tweets from December 8 to December 15, 2026? | NO | 96c | 1c | 7 | $4,963 | $696 | +0c |
 | Will Elon Musk post 440-459 tweets from December 8 to December 15, 2026? | NO | 97c | 1c | 7 | $4,858 | $1,319 | +0c |
-| Next Israeli government formed by December 15, 2026? | YES | 93c | 1c | 8 | $44,275 | $22,550 | +26c |
+| Next Israeli government formed by December 15, 2026? | YES | 93c | 1c | 8 | $38,762 | $22,550 | +26c |
 | Military action against Crimean Bridge by December 15? | NO | 90c | 2c | 8 | $10,597 | $5 | -9c |
-| Russian missile or drone impact in an EU country by December 15, 2026? | NO | 90c | 1c | 8 | $2,595 | $1,792 | -4c |
+| Russian missile or drone impact in an EU country by December 15, 2026? | NO | 90c | 1c | 8 | $2,641 | $1,792 | -4c |
 | Military action against Saudi Oil Pipeline (East-West) by December 15? | NO | 89c | 3c | 8 | $7,409 | $17 | -4c |
 | Netanyahu-Eisenkot rotation deal signed by December 15? | NO | 98c | 4c | 8 | $14,609 | $17 | -1c |
 | Will Trump and Xi hug at the G20? | NO | 87c | 4c | 8 | $4,239 | $310 | +0c |
@@ -49,6 +49,7 @@
 | Will the Trump and Xi handshake last 2–6 seconds at the G20? | NO | 81c | 1c | 8 | $11,738 | $79 | +0c |
 | Iran full airspace closure by December 15, 2026? | NO | 95c | 0c | 8 | $27,923 | $10,165 | -2c |
 | Israel x Iran ceasefire continues through December 15? | YES | 96c | 1c | 8 | $44,456 | $52,129 | +10c |
+| Will Sheikh Hasina return to Bangladesh by December 17? | NO | 97c | 1c | 10 | $18,157 | $26 | -7c |
 | Will Elon Musk post 240-259 tweets from December 11 to December 18, 2026? | NO | 95c | 2c | 10 | $2,251 | $116 | +0c |
 | Will Elon Musk post 260-279 tweets from December 11 to December 18, 2026? | NO | 91c | 1c | 10 | $2,497 | $212 | +0c |
 | Will Elon Musk post 280-299 tweets from December 11 to December 18, 2026? | NO | 89c | 1c | 10 | $2,276 | $640 | +0c |
@@ -61,11 +62,10 @@
 | Will Elon Musk post 420-439 tweets from December 11 to December 18, 2026? | NO | 97c | 1c | 10 | $2,351 | $106 | +0c |
 | Will Elon Musk post 460-479 tweets from December 11 to December 18, 2026? | NO | 98c | 1c | 10 | $2,296 | $1,064 | +0c |
 | Israel x Iran ceasefire continues through December 18? | YES | 94c | 2c | 11 | $42,311 | $21,545 | +8c |
-| Netanyahu out by December 20, 2026? | YES | 92c | 2c | 13 | $35,981 | $3,974 | +8c |
+| Netanyahu out by December 20, 2026? | YES | 92c | 2c | 13 | $36,202 | $3,974 | +8c |
 | Israel x Iran ceasefire continues through December 25? | YES | 90c | 1c | 18 | $55,276 | $9,708 | +10c |
 | Will Radomir Saičić win the most votes in the first round of the 2026 Serbian presidential | YES | 97c | 2c | 19 | $8,262 | $2,767 | +0c |
 | Will Radomir Saičić receive between 80% and 85% of the vote in the first round of the 2026 | NO | 86c | 1c | 19 | $6,777 | $1,014 | +0c |
-| Will Takahiro Migimatsu win the 2026 Miyazaki gubernatorial election? | NO | 97c | 4c | 20 | $6,550 | $836 | +0c |
 
 ## 2. Big recent moves (check the news behind them)
 
@@ -80,7 +80,7 @@
 | Will the Liberals win 3 of the 6 Canadian federal by-elections on December 7? | 99c | +75c | +0c | $1,535 | -0.4 |
 | Will United Torah Judaism be in the next Israeli government? | 84c | +52c | +34c | $5,236 | 204.4 |
 | Will Marco Chiesa win the Swiss Federal Council by-election? | 89c | +21c | +88c | $5,027 | 1.6 |
-| Will Alexandria Ocasio-Cortez announce a Presidential run before 2028? | 6c | -36c | -56c | $15,507 | 22.4 |
+| Will Alexandria Ocasio-Cortez announce a Presidential run before 2028? | 6c | -36c | -56c | $15,512 | 22.4 |
 | Will Alexandria Ocasio-Cortez announce a presidential run by June 30, 2027? | 8c | -36c | -42c | $10,684 | 204.6 |
 | Will Thomas Aeschi win the Swiss Federal Council by-election? | 8c | -10c | -66c | $5,258 | 1.6 |
 | Will Alexandria Ocasio-Cortez announce a presidential run by March 31, 2027? | 5c | -25c | -28c | $8,614 | 113.6 |
@@ -98,7 +98,7 @@
 | Will Elon Musk post 1400+ tweets in December 2026? | 70c | +8c | +30c | $6,991 | 23.6 |
 | Next Israeli government formed by December 15, 2026? | 92c | +10c | +26c | $22,550 | 7.6 |
 | Kim Jong Un visits China by January 31, 2027? | 5c | -2c | -38c | $2,133 | 54.6 |
-| Will Alexandria Ocasio-Cortez win the 2028 Democratic presidential nomination? | 2c | -14c | -15c | $506,126 | 700.6 |
+| Will Alexandria Ocasio-Cortez win the 2028 Democratic presidential nomination? | 2c | -14c | -15c | $515,317 | 700.6 |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December 31? | 1c | -13c | -14c | $44,780 | 23.1 |
 | Will 14+ ships transit the Strait of Hormuz week of December 7? | 84c | +20c | +0c | $1,611 | 5.6 |
 | Jon Ossoff Democratic nomination odds leader on December 31? | 94c | +12c | +15c | $7,757 | 23.1 |
@@ -119,16 +119,16 @@ Sum of Yes asks below $1 = buying every Yes costs less than the guaranteed $1 pa
 | Event | Outcomes | Sum of Yes asks | Sum of Yes bids | Liquidity |
 |---|---|---|---|---|
 | Abbotsford-Mission By-Election Winner | 3 | 0.078 | 0.046 | $30,889 |
-| B.C. Conservative Party Leadership Election Winner | 8 | 0.435 | 0.251 | $58,769 |
+| B.C. Conservative Party Leadership Election Winner | 8 | 0.435 | 0.251 | $59,196 |
 | Next Chairman of the Council of Ministers of Bosnia and Herzegovina? | 18 | 0.607 | 0.091 | $127,833 |
 | Guinea-Bissau Presidential Election | 12 | 0.641 | 0.040 | $58,760 |
 | 2027 Mississippi Governor Democratic Nominee | 4 | 0.654 | 0.323 | $11,569 |
-| Guinea-Bissau National People's Assembly Election Winner | 6 | 0.679 | 0.043 | $21,497 |
-| Republican VP Nominee 2028 | 35 | 0.815 | 0.389 | $2,490,494 |
+| Guinea-Bissau National People's Assembly Election Winner | 6 | 0.724 | 0.043 | $21,621 |
+| Republican VP Nominee 2028 | 35 | 0.815 | 0.389 | $2,409,054 |
 | Tlaxcala Governor Election Winner | 15 | 0.866 | 0.739 | $172,483 |
 | Next Senator in Klobuchar's Minnesota seat? | 6 | 0.924 | 0.703 | $29,368 |
-| State of Mexico Congress Election Winner | 6 | 0.935 | 0.833 | $43,698 |
-| Yucatán Congress Election Winner | 6 | 0.951 | 0.768 | $38,038 |
+| State of Mexico Congress Election Winner | 6 | 0.938 | 0.834 | $44,054 |
+| Yucatán Congress Election Winner | 6 | 0.951 | 0.768 | $38,087 |
 | Next Prime Minister of Greece? | 11 | 0.969 | 0.928 | $197,376 |
 | Niger, Nigeria Governor Election Winner | 3 | 0.970 | 0.805 | $4,191 |
 | Marco Rubio 2028 election exact outcome? | 4 | 0.978 | 0.935 | $141,796 |
@@ -144,29 +144,29 @@ Sum of Yes asks below $1 = buying every Yes costs less than the guaranteed $1 pa
 | Will Delcy Rodríguez be the leader of Venezuela end of 2026? | 8c | 24 | $148,355 |
 | Will the Fed decrease interest rates by 25 bps after the March 2027 meeting? | 6c | 100 | $111,672 |
 | Marco Rubio Republican nomination odds leader on March 31? | 5c | 113 | $44,590 |
-| Will Israel strike 5 countries in 2026? | 3c | 24 | $43,171 |
+| Will Israel strike 5 countries in 2026? | 3c | 24 | $43,959 |
 | Ron DeSantis Republican nomination odds runner-up on December 31? | 10c | 23 | $41,068 |
 | Will no listed leader be out before 2027? | 8c | 24 | $36,646 |
-| Will no next Israeli Minister of National Security be appointed by February 28, 2027? | 4c | 83 | $32,726 |
+| Will no next Israeli Minister of National Security be appointed by February 28, 2027? | 4c | 83 | $32,452 |
 | Will Elon Musk post 440-459 tweets from December 4 to December 11, 2026? | 10c | 3 | $30,958 |
-| Will no next Israeli Minister of Foreign Affairs be appointed by February 28, 2027? | 7c | 83 | $29,405 |
+| Will no next Israeli Minister of Foreign Affairs be appointed by February 28, 2027? | 7c | 83 | $30,902 |
 | Will Elon Musk post 320-339 tweets from December 4 to December 11, 2026? | 3c | 3 | $29,000 |
 | Will Elon Musk post 460-479 tweets from December 4 to December 11, 2026? | 7c | 3 | $27,680 |
 | Will Elon Musk post 480-499 tweets from December 4 to December 11, 2026? | 5c | 3 | $27,401 |
 | Will the Democratic Party win the popular vote in the 2026 U.S. House of Representatives m | 4c | -34 | $26,076 |
 | Will Elon Musk post 340-359 tweets from December 4 to December 11, 2026? | 6c | 3 | $25,406 |
-| Will Shaul Meridor be the next Israeli Minister of Finance? | 3c | 83 | $25,317 |
+| Will Shaul Meridor be the next Israeli Minister of Finance? | 3c | 83 | $23,935 |
 | Will the next US-Iran senior diplomatic meeting take place in Qatar by December 31, 2026? | 5c | 24 | $22,448 |
 | Will Viktor Orbán be the next Secretary-General of the United Nations? | 4c | 22 | $21,842 |
 | JD Vance 2028 presidential odds leader on December 31? | 6c | 23 | $21,259 |
-| Will no next Israeli Minister of Justice be appointed by February 28, 2027? | 6c | 83 | $19,425 |
+| Will no next Israeli Minister of Justice be appointed by February 28, 2027? | 6c | 83 | $19,698 |
 | Will Thomas Aeschi win the Swiss Federal Council by-election? | 8c | 2 | $17,853 |
 | Ron DeSantis Republican nomination odds leader on March 31? | 5c | 113 | $16,936 |
 | Will there be between 120m and 125m votes cast in the 2026 U.S. House of Representatives m | 4c | -34 | $14,106 |
 | Will the Trump and Xi handshake last less than 2 seconds at the G20? | 4c | 8 | $13,343 |
-| Will Susana Mendoza win the 2027 Chicago mayoral election? | 10c | 119 | $13,034 |
-| Will no next Israeli Minister of Interior be appointed by February 28, 2027? | 9c | 83 | $12,800 |
+| Will no next Israeli Minister of Interior be appointed by February 28, 2027? | 9c | 83 | $12,871 |
+| Will Susana Mendoza win the 2027 Chicago mayoral election? | 10c | 119 | $12,402 |
 | Will Rotimi Babajide win the 2027 Ogun State gubernatorial election? | 3c | 61 | $11,528 |
-| Will Brandon Johnson win the 2027 Chicago mayoral election? | 3c | 119 | $11,518 |
 | Will Chang Chun win the next Hualien County Magistrate election? | 5c | -9 | $10,425 |
 | Will Salvadoran Democracy (DS) win the second most seats in the 2027 Salvadoran legislativ | 3c | 83 | $9,660 |
+| Will Biodun Ogundipe win the 2027 Ogun State gubernatorial election? | 3c | 61 | $9,453 |

@@ -1,4 +1,4 @@
-# Polymarket idea scan — 2026-12-08 23:08 UTC
+# Polymarket idea scan — 2026-12-08 23:11 UTC
 
 1696 events, 6562 open markets (politics, elections, world). Candidates only: each needs research before it's a bet.
 

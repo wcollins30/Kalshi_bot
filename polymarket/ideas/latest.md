@@ -1,4 +1,4 @@
-# Polymarket idea scan — 2026-12-09 16:09 UTC
+# Polymarket idea scan — 2026-12-09 16:13 UTC
 
 1634 events, 6364 open markets (politics, elections, world). Candidates only: each needs research before it's a bet.
 
@@ -28,7 +28,7 @@
 | Will the Republican Party candidate win the 2026 LA-05 House runoff by 12%-16%? | NO | 90c | 3c | 4 | $11,248 | $569 | +1c |
 | Will the Republican Party candidate win the 2026 LA-05 House runoff by 0%-4%? | NO | 99c | 4c | 4 | $7,615 | $40 | -1c |
 | Will GPS win fewer than 68 seats in the 2026 Sarawak state election? | NO | 99c | 4c | 4 | $6,349 | $376 | -1c |
-| Netanyahu out by December 13, 2026? | YES | 95c | 1c | 4 | $25,557 | $27,081 | +54c |
+| Netanyahu out by December 13, 2026? | YES | 95c | 1c | 4 | $30,360 | $27,081 | +54c |
 | Will 14+ ships transit the Strait of Hormuz week of December 7? | YES | 94c | 4c | 4 | $2,069 | $1,217 | +0c |
 | Will Donald Trump post 40-59 Truth Social posts from December 8 to December 15, 2026? | NO | 94c | 3c | 6 | $3,051 | $939 | +0c |
 | Will Donald Trump post 100-119 Truth Social posts from December 8 to December 15, 2026? | NO | 83c | 3c | 6 | $2,601 | $849 | +0c |
@@ -49,15 +49,15 @@
 | Will Elon Musk post 400-419 tweets from December 8 to December 15, 2026? | NO | 97c | 0c | 6 | $4,372 | $3,733 | +0c |
 | Next Israeli government formed by December 15, 2026? | YES | 97c | 1c | 6 | $58,421 | $33,576 | +43c |
 | Military action against Crimean Bridge by December 15? | NO | 93c | 4c | 6 | $10,168 | $474 | -10c |
-| Russian missile or drone impact in an EU country by December 15, 2026? | NO | 93c | 1c | 6 | $3,065 | $465 | -7c |
+| Russian missile or drone impact in an EU country by December 15, 2026? | NO | 93c | 1c | 6 | $3,136 | $465 | -7c |
 | Military action against Saudi Oil Pipeline (East-West) by December 15? | NO | 90c | 1c | 6 | $9,104 | $446 | -4c |
 | Will Mohammed bin Salman attend the G20 Summit? | YES | 98c | 3c | 6 | $6,377 | $0 | +0c |
 | Will Trump and Xi hug at the G20? | NO | 85c | 3c | 6 | $4,551 | $1,022 | +0c |
 | Will Sergey Lavrov represent Russia at the G20 Summit? | YES | 98c | 3c | 6 | $12,031 | $1,519 | +0c |
 | Will Trump and Xi not shake hands at the G20? | NO | 98c | 3c | 6 | $11,881 | $100 | +0c |
 | Will the Trump and Xi handshake last less than 2 seconds at the G20? | NO | 98c | 3c | 6 | $8,559 | $77 | +0c |
-| Iran full airspace closure by December 15, 2026? | NO | 95c | 1c | 6 | $28,608 | $15,263 | -1c |
-| Israel x Iran ceasefire continues through December 15? | YES | 96c | 1c | 6 | $103,020 | $31,098 | +6c |
+| Iran full airspace closure by December 15, 2026? | NO | 95c | 1c | 6 | $27,703 | $15,263 | -1c |
+| Israel x Iran ceasefire continues through December 15? | YES | 96c | 1c | 6 | $103,299 | $31,098 | +6c |
 | Will Donald Trump post 40-59 Truth Social posts from December 11 to December 18, 2026? | NO | 93c | 2c | 9 | $3,366 | $946 | +0c |
 | Will Donald Trump post 60-79 Truth Social posts from December 11 to December 18, 2026? | NO | 85c | 4c | 9 | $3,637 | $1,990 | +0c |
 | Will Donald Trump post 80-99 Truth Social posts from December 11 to December 18, 2026? | NO | 83c | 4c | 9 | $3,154 | $818 | +0c |
@@ -84,7 +84,6 @@
 | Will Russia capture all of Vovchansk by March 31, 2027? | 16c | -34c | +0c | $1,433 | 112.5 |
 | Will Alexandria Ocasio-Cortez not announce a run for the Democratic nomination before 2028 | 92c | -2c | +56c | $1,401 | 699.5 |
 | Next Israeli government formed by December 12, 2026? | 94c | +29c | +0c | $50,568 | 3.5 |
-| Will Zhang Guoqing be the next member of China’s Politburo Standing Committee? | 49c | -18c | +20c | $4,848 | 387.5 |
 | Will Alexandria Ocasio-Cortez announce a presidential run by June 30, 2027? | 6c | +3c | -47c | $1,945 | 203.5 |
 | Next Israeli government formed by December 15, 2026? | 97c | +4c | +43c | $33,576 | 6.5 |
 | Will China's annual inflation in 2026 be between 0.6% and 1.0%? | 60c | +17c | +17c | $9,173 | 31.3 |
@@ -98,6 +97,7 @@
 | Will Sugiono be the next Vice President of Indonesia? | 90c | +7c | +26c | $1,473 | 2.5 |
 | DOJ criminally charges Megaspeed by December 31, 2026? | 12c | -19c | -3c | $1,931 | 22.5 |
 | Will Elon Musk post 360-379 tweets from December 4 to December 11, 2026? | 22c | +12c | +16c | $20,635 | 2.0 |
+| Will Mark Rutte visit Ukraine by December 31, 2026? | 3c | -7c | -26c | $1,132 | 22.5 |
 | US x Iran effective ceasefire continues through December 7, 2026? | 97c | +11c | +16c | $27,697 | -1.8 |
 | Will Kamala Harris not announce a run for the Democratic nomination before 2028? | 34c | -11c | -16c | $3,461 | 699.5 |
 | Israel military action on Damascus by January 31, 2027? | 10c | -18c | +0c | $2,248 | 53.5 |
@@ -105,7 +105,7 @@
 | US x Iran effective ceasefire continues through January 15, 2027? | 36c | +13c | +8c | $3,960 | 37.5 |
 | Will Export-control chip security become law this year? | 59c | +10c | +12c | $2,115 | 22.5 |
 | Will Alexandria Ocasio-Cortez announce a presidential run by March 31, 2027? | 3c | -0c | -30c | $2,170 | 112.5 |
-| Will the US federal government take a stake in NVIDIA Corporation? | 9c | -2c | -26c | $2,303 | 22.5 |
+| Will the US federal government take a stake in NVIDIA Corporation? | 9c | -2c | -27c | $2,303 | 22.5 |
 | US x Iran effective ceasefire continues through December 22, 2026? | 64c | +4c | +22c | $1,226 | 13.5 |
 | Will Yoram Cohen be the next Israeli Minister of Interior? | 1c | -0c | -26c | $1,270 | 81.5 |
 | Israeli airspace closed by January 31, 2027? | 22c | -11c | +0c | $4,192 | 53.5 |
@@ -118,31 +118,31 @@ Sum of Yes asks below $1 = buying every Yes costs less than the guaranteed $1 pa
 | Event | Outcomes | Sum of Yes asks | Sum of Yes bids | Liquidity |
 |---|---|---|---|---|
 | Abbotsford-Mission By-Election Winner | 3 | 0.077 | 0.046 | $44,530 |
-| Guinea-Bissau Presidential Election | 12 | 0.369 | 0.044 | $81,691 |
+| Guinea-Bissau Presidential Election | 12 | 0.369 | 0.044 | $81,899 |
 | 2027 Mississippi Governor Democratic Nominee | 4 | 0.421 | 0.217 | $13,981 |
 | B.C. Conservative Party Leadership Election Winner | 8 | 0.452 | 0.239 | $58,592 |
 | Next Chairman of the Council of Ministers of Bosnia and Herzegovina? | 18 | 0.660 | 0.120 | $132,366 |
-| Guinea-Bissau National People's Assembly Election Winner | 6 | 0.666 | 0.043 | $22,558 |
+| Guinea-Bissau National People's Assembly Election Winner | 6 | 0.662 | 0.043 | $22,572 |
 | Next Senator in Klobuchar's Minnesota seat? | 6 | 0.928 | 0.659 | $30,345 |
 | French Presidential Election First Round: 1st Place in Provence-Alpes-Côte d'Azu | 5 | 0.938 | 0.807 | $43,124 |
 | South Carolina Republican Presidential Primary Winner 2028 | 21 | 0.951 | 0.519 | $170,530 |
-| Republican VP Nominee 2028 | 35 | 0.960 | 0.422 | $2,574,364 |
+| Republican VP Nominee 2028 | 35 | 0.960 | 0.421 | $2,576,627 |
 | Niger, Nigeria Governor Election Winner | 3 | 0.960 | 0.805 | $3,679 |
 | LA-05 House Runoff Margin of Victory | 10 | 0.967 | 0.594 | $84,398 |
 | Tlaxcala Governor Election Winner | 15 | 0.976 | 0.741 | $153,502 |
 | Next Prime Minister of Greece? | 11 | 0.986 | 0.932 | $190,604 |
-| Bank of Korea Decision in February? | 5 | 0.986 | 0.921 | $11,419 |
+| Bank of Korea Decision in February? | 5 | 0.986 | 0.922 | $11,682 |
 
 ## 4. Longshots in crowded fields (3-12c Yes; the No side is the favorite)
 
 | Market | Yes | Days left | Liquidity |
 |---|---|---|---|
 | Will Delcy Rodríguez be the leader of Venezuela end of 2026? | 8c | 22 | $149,907 |
-| Will the Fed decrease interest rates by 25 bps after the March 2027 meeting? | 5c | 98 | $111,419 |
-| Will the next US-Iran senior diplomatic meeting take place in Qatar by December 31, 2026? | 5c | 22 | $75,791 |
-| Will no listed leader be out before 2027? | 4c | 22 | $71,593 |
+| Will the Fed decrease interest rates by 25 bps after the March 2027 meeting? | 5c | 98 | $111,211 |
+| Will the next US-Iran senior diplomatic meeting take place in Qatar by December 31, 2026? | 5c | 22 | $74,343 |
+| Will no listed leader be out before 2027? | 4c | 22 | $70,959 |
 | JD Vance 2028 presidential odds leader on December 31? | 6c | 22 | $56,908 |
-| Will Israel strike 5 countries in 2026? | 3c | 22 | $48,998 |
+| Will Israel strike 5 countries in 2026? | 3c | 22 | $49,270 |
 | Will Atiku Abubakar win the 2027 Nigerian Presidential Election? | 3c | 38 | $46,143 |
 | Will Susana Mendoza win the 2027 Chicago mayoral election? | 11c | 118 | $39,698 |
 | Will Elon Musk post 420-439 tweets from December 4 to December 11, 2026? | 12c | 2 | $39,068 |
@@ -152,8 +152,8 @@ Sum of Yes asks below $1 = buying every Yes costs less than the guaranteed $1 pa
 | Will the Democratic Party win the popular vote in the 2026 U.S. House of Representatives m | 4c | -36 | $25,619 |
 | Will no next Israeli Minister of Foreign Affairs be appointed by February 28, 2027? | 4c | 82 | $24,779 |
 | Will Benjamin Netanyahu receive the second mandate to form a government after the 2026 Isr | 4c | 22 | $21,768 |
-| Will Kassym-Jomart Tokayev be the next Secretary-General of the United Nations? | 6c | 21 | $21,669 |
-| Will Viktor Orbán be the next Secretary-General of the United Nations? | 5c | 21 | $20,985 |
+| Will Kassym-Jomart Tokayev be the next Secretary-General of the United Nations? | 6c | 21 | $21,743 |
+| Will Viktor Orbán be the next Secretary-General of the United Nations? | 5c | 21 | $21,155 |
 | 245-249 votes for Hakeem Jeffries to be Speaker on first ballot? | 6c | 26 | $18,361 |
 | Will there be between 120m and 125m votes cast in the 2026 U.S. House of Representatives m | 4c | -36 | $17,295 |
 | Will no Knesset vote of confidence in a new government occur by February 28? | 4c | 82 | $12,843 |

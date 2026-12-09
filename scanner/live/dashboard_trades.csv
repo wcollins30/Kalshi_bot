@@ -477,13 +477,13 @@ Favorite rule,Trump approval,2026-12-08T15:32,2026-12-08T18:02,KXTRUMPAPPROVE-26
 Favorite rule,Diesel,2026-12-08T16:47,2026-12-09T14:17,KXDIESELD-26DEC09-T5.420,"Will Diesel Price on December 9, 2026 be above $5.420?",NO,NO,0.98,10,9.82,12.2,settled,no,1,0.18
 Favorite rule,Diesel,2026-12-08T17:32,2026-12-09T14:17,KXDIESELD-26DEC09-T5.410,"Will Diesel Price on December 9, 2026 be above $5.410?",NO,NO,0.8,12,9.74,11.4,settled,yes,0,-9.74
 Polymarket favorite,Polymarket: economics,2026-12-08T17:47,,3215056,Will two people dissent the December Fed decision?,NO,No,0.953,10,9.53,22.2,open,,,
-Favorite rule,Trump approval,2026-12-08T18:02,,KXTRUMPAPPROVE-26DEC09-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 9, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
-Favorite rule,Trump approval,2026-12-08T18:02,,KXTRUMPAPPROVE-26DEC09-A38.6,"Will Trump's RCP approval average be above 38.6 on Dec 9, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
-Favorite rule,Trump approval,2026-12-08T18:17,,KXTRUMPAPPROVE-26DEC09-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 9, 2026?",NO,NO,0.94,10,9.44,23.7,open,,,
+Favorite rule,Trump approval,2026-12-08T18:02,2026-12-09T18:02,KXTRUMPAPPROVE-26DEC09-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 9, 2026?",NO,NO,0.98,10,9.82,23.9,settled,no,1,0.18
+Favorite rule,Trump approval,2026-12-08T18:02,2026-12-09T18:02,KXTRUMPAPPROVE-26DEC09-A38.6,"Will Trump's RCP approval average be above 38.6 on Dec 9, 2026?",NO,NO,0.98,10,9.82,23.9,settled,no,1,0.18
+Favorite rule,Trump approval,2026-12-08T18:17,2026-12-09T18:02,KXTRUMPAPPROVE-26DEC09-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 9, 2026?",NO,NO,0.94,10,9.44,23.7,settled,no,1,0.56
 Polymarket favorite,Polymarket: sports v3,2026-12-08T19:02,,5014977,Will Rayo Vallecano de Madrid win on 2026-10-10?,NO,No,0.72,13,9.54,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-08T19:02,,5014978,Will Rayo Vallecano de Madrid vs. Athletic Club end in a draw?,NO,No,0.71,14,10.14,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-08T19:02,,5015141,Exact Score: Rayo Vallecano de Madrid 1 - 1 Athletic Club?,NO,No,0.95,10,9.53,24.0,open,,,
-Favorite rule,Trump approval,2026-12-08T19:17,,KXTRUMPAPPROVE-26DEC09-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 9, 2026?",NO,NO,0.87,11,9.66,22.7,open,,,
+Favorite rule,Trump approval,2026-12-08T19:17,2026-12-09T18:02,KXTRUMPAPPROVE-26DEC09-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 9, 2026?",NO,NO,0.87,11,9.66,22.7,settled,no,1,1.34
 Polymarket favorite,Polymarket: sports v3,2026-12-08T19:17,,5016544,Spread: Rayo Vallecano de Madrid (-1.5),1,Athletic Club,0.93,10,9.34,23.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-08T19:17,,5016545,Spread: Athletic Club (-1.5),1,Rayo Vallecano de Madrid,0.84,11,9.33,23.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-08T20:17,,5015150,Exact Score: Rayo Vallecano de Madrid 2 - 1 Athletic Club?,NO,No,0.96,10,9.62,22.7,open,,,
@@ -497,7 +497,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-08T23:47,,5016554,Rayo Valleca
 Polymarket favorite,Polymarket: economics,2026-12-09T00:02,,3215008,Will the Fed increase interest rates by 25 bps after the December 2026 meeting?,YES,Yes,0.98,10,9.8,23.9,open,,,
 Polymarket favorite,Polymarket: economics,2026-12-09T00:02,,4911209,Will the Swiss National Bank increase the SNB policy rate by 25 bps at the December meeting?,NO,No,0.878,11,9.67,24.0,open,,,
 Polymarket favorite,Polymarket: economics,2026-12-09T00:02,,4911210,Will the Swiss National Bank make no change to the SNB policy rate at the December meeting?,YES,Yes,0.865,11,9.53,24.0,open,,,
-Favorite rule,Trump approval,2026-12-09T00:17,,KXTRUMPAPPROVE-26DEC09-E38.6,"Will Trump's RCP approval average be exactly 38.6 on Dec 9, 2026?",NO,NO,0.98,10,9.82,17.7,open,,,
+Favorite rule,Trump approval,2026-12-09T00:17,2026-12-09T18:02,KXTRUMPAPPROVE-26DEC09-E38.6,"Will Trump's RCP approval average be exactly 38.6 on Dec 9, 2026?",NO,NO,0.98,10,9.82,17.7,settled,no,1,0.18
 Favorite rule,Rain,2026-12-09T05:02,,KXRAIN-26DEC09-WPB,"Will it rain in West Palm Beach on Dec 9, 2026?",NO,No rain,0.8,12,9.74,24.0,open,,,
 Favorite rule,Rain,2026-12-09T05:02,,KXRAIN-26DEC09-TPA,"Will it rain in Tampa on Dec 9, 2026?",NO,No rain,0.96,10,9.63,24.0,open,,,
 Favorite rule,Rain,2026-12-09T05:02,,KXRAIN-26DEC09-ORL,"Will it rain in Orlando on Dec 9, 2026?",NO,No rain,0.72,13,9.55,24.0,open,,,
@@ -530,14 +530,14 @@ Rain storm filter,Rain,2026-12-09T06:02,,KXRAIN-26DEC09-HOU,Rain in HOU on 2026-
 Polymarket favorite,Polymarket: culture,2026-12-09T06:32,2026-12-09T10:47,4425446,Will The Super Mario Galaxy Movie rank in Google’s Top 5 Most Searched Movies of 2026?,NO,No,0.87,11,9.58,22.4,settled,No,1,1.42
 Favorite rule,TSA daily,2026-12-09T08:17,2026-12-09T14:32,KXTSAD-26DEC08-T1800000,"At least 1,800,000 passengers TSA passenger screenings on December 08, 2026?",YES,YES,0.91,10,9.16,3.7,settled,yes,1,0.84
 Polymarket favorite,Polymarket: culture,2026-12-09T08:32,,4425434,Will Inde Navarrette rank in Google’s Top 5 Most Searched Actors of 2026?,NO,No,0.96,10,9.6,20.4,open,,,
-Favorite rule,Trump approval,2026-12-09T11:02,,KXTRUMPAPPROVE-26DEC09-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 9, 2026?",NO,NO,0.75,13,9.93,6.9,open,,,
+Favorite rule,Trump approval,2026-12-09T11:02,2026-12-09T18:02,KXTRUMPAPPROVE-26DEC09-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 9, 2026?",NO,NO,0.75,13,9.93,6.9,settled,no,1,3.07
 Favorite rule,Rain,2026-12-09T11:17,,KXRAIN-26DEC09-CLL,"Will it rain in College Station on Dec 9, 2026?",NO,No rain,0.72,13,9.55,18.7,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-09T11:47,,4425435,Will Tom Holland rank in Google’s Top 5 Most Searched Actors of 2026?,NO,No,0.959,10,9.59,17.2,open,,,
 Favorite rule,Diesel,2026-12-09T13:02,,KXDIESELD-26DEC10-T5.380,"Will Diesel Price on December 10, 2026 be above $5.380?",NO,NO,0.86,11,9.56,15.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-09T13:02,,5015133,Exact Score: Rayo Vallecano de Madrid 0 - 0 Athletic Club?,NO,No,0.91,10,9.14,6.0,open,,,
 Favorite rule,Diesel,2026-12-09T13:17,,KXDIESELD-26DEC10-T5.365,"Will Diesel Price on December 10, 2026 be above $5.365?",YES,YES,0.94,10,9.44,15.7,open,,,
 Favorite rule,Diesel,2026-12-09T13:32,,KXDIESELD-26DEC10-T5.370,"Will Diesel Price on December 10, 2026 be above $5.370?",YES,YES,0.77,12,9.39,15.4,open,,,
-Favorite rule,Trump approval,2026-12-09T13:32,,KXTRUMPAPPROVE-26DEC09-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 9, 2026?",YES,YES,0.89,11,9.87,4.4,open,,,
+Favorite rule,Trump approval,2026-12-09T13:32,2026-12-09T18:02,KXTRUMPAPPROVE-26DEC09-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 9, 2026?",YES,YES,0.89,11,9.87,4.4,settled,yes,1,1.13
 Favorite rule,Rain,2026-12-09T14:17,,KXRAIN-26DEC09-AUS,"Will it rain in Austin on Dec 9, 2026?",NO,No rain,0.89,11,9.87,15.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-09T14:17,,5015137,Exact Score: Rayo Vallecano de Madrid 1 - 0 Athletic Club?,NO,No,0.91,10,9.14,4.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-09T14:17,,5015145,Exact Score: Rayo Vallecano de Madrid 0 - 3 Athletic Club?,NO,No,0.978,10,9.79,4.7,open,,,
@@ -545,3 +545,29 @@ Polymarket favorite,Polymarket: sports v3,2026-12-09T14:17,,5015147,Exact Score:
 Polymarket favorite,Polymarket: sports v3,2026-12-09T14:17,,5015158,Exact Score: Rayo Vallecano de Madrid 1 - 3 Athletic Club?,NO,No,0.979,10,9.8,4.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-09T14:17,,5015161,Exact Score: Rayo Vallecano de Madrid 2 - 2 Athletic Club?,NO,No,0.973,10,9.74,4.7,open,,,
 Favorite rule,Diesel,2026-12-09T16:02,,KXDIESELD-26DEC10-T5.375,"Will Diesel Price on December 10, 2026 be above $5.375?",NO,NO,0.87,11,9.66,12.9,open,,,
+Favorite rule,Rain,2026-12-09T18:02,,KXRAIN-26DEC09-SDF,"Will it rain in Louisville on Dec 9, 2026?",NO,No rain,0.96,10,9.63,11.0,open,,,
+Favorite rule,Trump approval,2026-12-09T18:02,,KXTRUMPAPPROVE-26DEC10-E38.7,"Will Trump's RCP approval average be exactly 38.7 on Dec 10, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
+Favorite rule,Trump approval,2026-12-09T18:02,,KXTRUMPAPPROVE-26DEC10-E38.6,"Will Trump's RCP approval average be exactly 38.6 on Dec 10, 2026?",NO,NO,0.97,10,9.73,23.9,open,,,
+Favorite rule,Trump approval,2026-12-09T18:02,,KXTRUMPAPPROVE-26DEC10-A38.7,"Will Trump's RCP approval average be above 38.7 on Dec 10, 2026?",NO,NO,0.97,10,9.73,23.9,open,,,
+Rain storm filter,Rain,2026-12-09T18:02,,KXRAIN-26DEC09-SDF,Rain in SDF on 2026-12-09,NO,No rain,0.96,10,9.63,11.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T18:02,,6109525,Will CD Castellón vs. SD Eibar end in a draw?,NO,No,0.78,12,9.49,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T18:02,,6109526,Will SD Eibar win on 2026-11-06?,NO,No,0.85,11,9.43,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T18:02,,6109533,SD Eibar leading at halftime?,NO,No,0.85,11,9.43,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T18:02,,6109535,Exact Score: CD Castellón 0 - 0 SD Eibar?,NO,No,0.951,10,9.53,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T18:02,,6109536,Exact Score: CD Castellón 0 - 1 SD Eibar?,NO,No,0.958,10,9.6,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T18:02,,6109537,Exact Score: CD Castellón 1 - 0 SD Eibar?,NO,No,0.9,11,9.96,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T18:02,,6109539,Exact Score: CD Castellón 1 - 1 SD Eibar?,NO,No,0.9,11,9.96,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T18:02,,6109540,Exact Score: CD Castellón 2 - 0 SD Eibar?,NO,No,0.9,11,9.96,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T18:02,,6109542,Exact Score: CD Castellón 1 - 2 SD Eibar?,NO,No,0.958,10,9.6,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T18:02,,6109543,Exact Score: CD Castellón 2 - 1 SD Eibar?,NO,No,0.9,11,9.96,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T18:02,,6109544,Exact Score: CD Castellón 3 - 0 SD Eibar?,NO,No,0.931,10,9.34,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T18:02,,6109550,Exact Score: CD Castellón 2 - 2 SD Eibar?,NO,No,0.956,10,9.58,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T18:02,,6109551,Exact Score: CD Castellón 3 - 1 SD Eibar?,NO,No,0.936,10,9.39,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T18:02,,6109556,Exact Score: CD Castellón 3 - 2 SD Eibar?,NO,No,0.971,10,9.72,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T18:02,,6109616,SD Eibar to score first vs. CD Castellón?,NO,No,0.75,13,9.91,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T18:02,,6109617,CD Castellón vs. SD Eibar: Neither team to score first?,NO,No,0.95,10,9.53,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T18:02,,6150139,Spread: SD Eibar (-1.5),1,CD Castellón,0.96,10,9.62,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T18:02,,6150272,CD Castellón vs. SD Eibar: O/U 1.5,0,Over,0.8,12,9.72,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T18:02,,6150292,CD Castellón vs. SD Eibar: O/U 4.5,1,Under,0.84,11,9.33,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T18:02,,6150296,CD Castellón vs. SD Eibar: O/U 5.5,1,Under,0.93,10,9.34,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T18:02,,6150305,CD Castellón vs. SD Eibar: Both Teams to Score in First Half,NO,No,0.84,11,9.33,2.0,open,,,

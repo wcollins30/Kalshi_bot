@@ -442,7 +442,7 @@ Gas trader,Gas daily (national),2026-12-08T01:46,2026-12-08T12:01,KXAAAGASD-26DE
 Polymarket favorite,Polymarket: economics,2026-12-08T01:47,2026-12-09T03:47,6991595,Will China’s CPI increase by between 0.7% and 0.8% over the 12 month period ending in November 2026?,NO,No,0.916,10,9.17,23.7,settled,No,1,0.83
 Polymarket favorite,Polymarket: sports v3,2026-12-08T02:02,2026-12-09T06:17,7302518,IU Indy Jaguars vs. Kansas State Wildcats,1,Kansas State Wildcats,0.95,10,9.53,24.0,settled,Kansas State Wildcats,1,0.48
 Polymarket favorite,Polymarket: sports v3,2026-12-08T02:02,2026-12-09T04:02,7302520,Colgate Raiders vs. Syracuse Orange,1,Syracuse Orange,0.9,11,9.96,22.0,settled,Syracuse Orange,1,1.04
-Polymarket favorite,Polymarket: sports v3,2026-12-08T02:02,,7302524,Duke Blue Devils vs. Georgia Bulldogs,0,Duke Blue Devils,0.88,11,9.75,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-08T02:02,2026-12-09T06:32,7302524,Duke Blue Devils vs. Georgia Bulldogs,0,Duke Blue Devils,0.88,11,9.75,24.0,settled,Duke Blue Devils,1,1.25
 Favorite rule,KXTRUMPACTD,2026-12-08T02:17,2026-12-08T15:02,KXTRUMPACTD-26DEC07-YES,"Will Trump issue a presidential action on Dec 7, 2026?",NO,NO,0.89,11,9.87,12.7,settled,no,1,1.13
 Polymarket favorite,Polymarket: economics,2026-12-08T02:17,2026-12-08T05:47,5361550,No change in Reserve Bank of Australia's interest rates at the December 2026 meeting?,YES,Yes,0.969,10,9.69,21.7,settled,Yes,1,0.31
 Polymarket favorite,Polymarket: economics,2026-12-08T02:17,2026-12-08T05:47,5361551,Reserve Bank of Australia increases interest rates by 25 bps at the December 2026 meeting?,NO,No,0.974,10,9.74,21.7,settled,No,1,0.26
@@ -527,3 +527,4 @@ Favorite rule,Rain,2026-12-09T06:02,,KXRAIN-26DEC09-MIN,"Will it rain in Minneap
 Favorite rule,Rain,2026-12-09T06:02,,KXRAIN-26DEC09-HOU,"Will it rain in Houston on Dec 9, 2026?",NO,No rain,0.96,10,9.63,24.0,open,,,
 Rain storm filter,Rain,2026-12-09T06:02,,KXRAIN-26DEC09-MIN,Rain in MIN on 2026-12-09,NO,No rain,0.85,11,9.45,24.0,open,,,
 Rain storm filter,Rain,2026-12-09T06:02,,KXRAIN-26DEC09-HOU,Rain in HOU on 2026-12-09,NO,No rain,0.96,10,9.63,24.0,open,,,
+Polymarket favorite,Polymarket: culture,2026-12-09T06:32,,4425446,Will The Super Mario Galaxy Movie rank in Google’s Top 5 Most Searched Movies of 2026?,NO,No,0.87,11,9.58,22.4,open,,,

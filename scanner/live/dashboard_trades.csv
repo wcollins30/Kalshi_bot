@@ -450,7 +450,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-08T02:17,2026-12-09T06:17,7302
 Polymarket favorite,Polymarket: sports v3,2026-12-08T02:32,2026-12-09T06:47,7302516,USC Trojans vs. San Diego Toreros,0,USC Trojans,0.85,11,9.43,24.0,settled,USC Trojans,1,1.57
 Polymarket favorite,Polymarket: sports v3,2026-12-08T03:02,2026-12-09T05:32,6966565,Kraken vs. Sharks: O/U 4.5,0,Over,0.83,12,10.06,24.0,settled,Over,1,1.94
 Polymarket favorite,Polymarket: sports v3,2026-12-08T03:02,2026-12-09T05:47,6966568,Kraken vs. Sharks: O/U 7.5,1,Under,0.72,13,9.54,24.0,settled,Over,0,-9.54
-Polymarket favorite,Polymarket: sports v3,2026-12-08T03:02,,7302527,Long Beach State Beach vs. San Jose State Spartans,1,San Jose State Spartans,0.8,12,9.72,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-08T03:02,2026-12-09T07:17,7302527,Long Beach State Beach vs. San Jose State Spartans,1,San Jose State Spartans,0.8,12,9.72,24.0,settled,San Jose State Spartans,1,2.28
 Favorite rule,Rain,2026-12-08T05:02,,KXRAIN-26DEC08-WPB,"Will it rain in West Palm Beach on Dec 8, 2026?",NO,No rain,0.88,11,9.77,24.0,open,,,
 Favorite rule,Rain,2026-12-08T05:02,,KXRAIN-26DEC08-MIA,"Will it rain in Miami on Dec 8, 2026?",NO,No rain,0.96,10,9.63,24.0,open,,,
 Rain storm filter,Rain,2026-12-08T05:02,,KXRAIN-26DEC08-WPB,Rain in WPB on 2026-12-08,NO,No rain,0.88,11,9.77,24.0,open,,,

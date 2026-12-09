@@ -1,7 +1,7 @@
 """Live PAPER trader: the favorite rule on every Kalshi series in scanner/live_series.txt (politics, elections,
 rain, diesel, TSA...). Same rule the scanner tested: buy the side whose ask is 70-98c when the bid-ask gap is <= 5c,
 1 to 24 hours before the market closes, once per market, $10 per trade, only if enough contracts sit at that price.
-Rain bets also log the forecast at entry (fc_pop/fc_mm Open-Meteo, nws_pop NWS); data only.
+Rain bets also log the forecast at entry (fc_pop/fc_mm Open-Meteo, nws_pop NWS 12h periods [flawed window], nws_hr_pop NWS hourly for the calendar day); data only.
 Ledger: scanner/live/paper_trades.csv  Summary: scanner/live/paper_summary.md. No keys, no orders."""
 import csv, datetime as dt, os, sys, time
 H = os.path.dirname(os.path.abspath(__file__))
@@ -14,7 +14,7 @@ sys.path.insert(0, os.path.join(H, "..", "live"))
 
 LEDGER = os.path.join(H, "live", "paper_trades.csv")
 FIELDS = ["opened", "series", "event", "ticker", "title", "side", "price", "contracts", "fee", "cost", "qty_at_price", "spread",
-          "hours_left", "status", "result", "pnl", "settled", "fc_pop", "fc_mm", "nws_pop"]
+          "hours_left", "status", "result", "pnl", "settled", "fc_pop", "fc_mm", "nws_pop", "nws_hr_pop"]
 STAKE, MAX_GAP = 10.0, 0.05
 
 def ledger():

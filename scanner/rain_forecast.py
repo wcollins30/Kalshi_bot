@@ -2,7 +2,11 @@
 
 Each KXRAIN market settles on one NWS climate report (CLIxxx), so we forecast at that station.
   - Open-Meteo (best_match): max hourly chance of rain and total rain (mm) for the local day.
-  - NWS api.weather.gov: highest chance of rain in the forecast periods that start on that day.
+  - NWS api.weather.gov (nws_pop): highest chance of rain in the 12h forecast periods that start on that day.
+    Known flaw (found Dec 9): the night period runs 6pm-6am, so it mostly covers the NEXT day, and the
+    midnight-6am hours of the day itself are missed. Kept as-is so older rows stay comparable.
+  - NWS hourly (nws_hr_pop, added Dec 9): highest hourly chance of rain within the local calendar day
+    (midnight-midnight), matching how the market settles. Use this one going forward.
 Every call is wrapped so a failed lookup returns blanks instead of breaking the paper trader."""
 import datetime as dt, re
 import requests
@@ -25,6 +29,7 @@ STATIONS = {
 }
 UA = {"User-Agent": "kalshi-paper-bot (github.com/wcollins30/Kalshi_bot)"}
 _nws_url = {}
+_nws_hr_url = {}
 
 
 def parse_ticker(ticker):
@@ -53,9 +58,19 @@ def nws(lat, lon, day):
     return max(vals) if vals else None
 
 
+def nws_hourly(lat, lon, day):
+    key = (lat, lon)
+    if key not in _nws_hr_url:
+        _nws_hr_url[key] = requests.get(f"https://api.weather.gov/points/{lat},{lon}", headers=UA, timeout=15).json()["properties"]["forecastHourly"]
+    periods = requests.get(_nws_hr_url[key], headers=UA, timeout=15).json()["properties"]["periods"]
+    # startTime is local time with offset (e.g. 2026-12-09T14:00:00-06:00), so [:10] is the local date
+    vals = [(p.get("probabilityOfPrecipitation") or {}).get("value") or 0 for p in periods if p["startTime"][:10] == day.isoformat()]
+    return max(vals) if vals else None
+
+
 def forecast(ticker):
-    """{'fc_pop': %, 'fc_mm': mm, 'nws_pop': %} for a KXRAIN ticker; blanks for anything that fails."""
-    out = dict(fc_pop="", fc_mm="", nws_pop="")
+    """{'fc_pop': %, 'fc_mm': mm, 'nws_pop': %, 'nws_hr_pop': %} for a KXRAIN ticker; blanks for anything that fails."""
+    out = dict(fc_pop="", fc_mm="", nws_pop="", nws_hr_pop="")
     p = parse_ticker(ticker)
     if not p or p[0] not in STATIONS: return out
     _, lat, lon = STATIONS[p[0]]
@@ -64,6 +79,9 @@ def forecast(ticker):
     except Exception: pass
     try:
         v = nws(lat, lon, p[1]); out["nws_pop"] = v if v is not None else ""
+    except Exception: pass
+    try:
+        v = nws_hourly(lat, lon, p[1]); out["nws_hr_pop"] = v if v is not None else ""
     except Exception: pass
     return out
 

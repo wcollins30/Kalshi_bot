@@ -449,7 +449,7 @@ Polymarket favorite,Polymarket: economics,2026-12-08T02:17,2026-12-08T05:47,5361
 Polymarket favorite,Polymarket: sports v3,2026-12-08T02:17,,7302526,Northwestern State Demons vs. Grand Canyon Antelopes,1,Grand Canyon Antelopes,0.98,10,9.81,23.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-08T02:32,,7302516,USC Trojans vs. San Diego Toreros,0,USC Trojans,0.85,11,9.43,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-08T03:02,2026-12-09T05:32,6966565,Kraken vs. Sharks: O/U 4.5,0,Over,0.83,12,10.06,24.0,settled,Over,1,1.94
-Polymarket favorite,Polymarket: sports v3,2026-12-08T03:02,,6966568,Kraken vs. Sharks: O/U 7.5,1,Under,0.72,13,9.54,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-08T03:02,2026-12-09T05:47,6966568,Kraken vs. Sharks: O/U 7.5,1,Under,0.72,13,9.54,24.0,settled,Over,0,-9.54
 Polymarket favorite,Polymarket: sports v3,2026-12-08T03:02,,7302527,Long Beach State Beach vs. San Jose State Spartans,1,San Jose State Spartans,0.8,12,9.72,24.0,open,,,
 Favorite rule,Rain,2026-12-08T05:02,,KXRAIN-26DEC08-WPB,"Will it rain in West Palm Beach on Dec 8, 2026?",NO,No rain,0.88,11,9.77,24.0,open,,,
 Favorite rule,Rain,2026-12-08T05:02,,KXRAIN-26DEC08-MIA,"Will it rain in Miami on Dec 8, 2026?",NO,No rain,0.96,10,9.63,24.0,open,,,
@@ -519,3 +519,5 @@ Polymarket favorite,Polymarket: culture,2026-12-09T05:14,,4425410,Will Donald Tr
 Polymarket favorite,Polymarket: culture,2026-12-09T05:14,,4425442,Will Spider-Man: Brand New Day rank in Google’s Top 5 Most Searched Movies of 2026?,YES,Yes,0.737,13,9.62,23.7,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-09T05:14,,4425443,Will Avengers: Doomsday rank in Google’s Top 5 Most Searched Movies of 2026?,NO,No,0.94,10,9.41,23.7,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-09T05:17,,4425397,Will Lionel Messi rank in Google’s Top 5 Most Searched People of 2026?,NO,No,0.851,11,9.38,23.7,open,,,
+Polymarket favorite,Polymarket: culture,2026-12-09T05:47,,4425404,Will Nicolás Maduro rank in Google’s Top 5 Most Searched People of 2026?,NO,No,0.85,11,9.37,23.2,open,,,
+Polymarket favorite,Polymarket: culture,2026-12-09T05:47,,4425409,Will Nicolás Maduro rank in Google’s Top 5 Most Searched People in the US of 2026?,NO,No,0.97,10,9.7,23.2,open,,,

@@ -217,3 +217,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-09T11:02:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC09,KXTRUMPAPPROVE-26DEC09-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 9, 2026?",NO,0.75,13,0.18,9.93,51.4,0.04,6.9,open,,,,,,
 2026-12-09T11:17:01+00:00,KXRAIN,KXRAIN-26DEC09,KXRAIN-26DEC09-CLL,"Will it rain in College Station on Dec 9, 2026?",NO,0.72,13,0.19,9.55,26.0,0.02,18.7,open,,,,12,0.0,24
 2026-12-09T13:02:00+00:00,KXDIESELD,KXDIESELD-26DEC10,KXDIESELD-26DEC10-T5.380,"Will Diesel Price on December 10, 2026 be above $5.380?",NO,0.86,11,0.1,9.56,1000.0,0.04,15.9,open,,,,,,
+2026-12-09T13:17:01+00:00,KXDIESELD,KXDIESELD-26DEC10,KXDIESELD-26DEC10-T5.365,"Will Diesel Price on December 10, 2026 be above $5.365?",YES,0.94,10,0.04,9.44,1000.0,0.01,15.7,open,,,,,,

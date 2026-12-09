@@ -171,7 +171,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-08T00:02:40+00:00,4393420,Bank of Canada Decision in December?,Will the Bank of Canada make no change to the target for the overnight rate at the December interest rate announcement?,economics,economics_fees,NO,No,0.966,10,0.0034,9.66,40.0,0.004,24.0,12065,open,,,
 2026-12-08T00:02:40+00:00,4393678,Reserve Bank of New Zealand decision in December?,No change in Reserve Bank of New Zealand's interest rates at the December 2026 meeting?,economics,economics_fees,NO,No,0.961,10,0.0039,9.61,66.0,0.024,24.0,1703,open,,,
 2026-12-08T00:02:40+00:00,4393683,Reserve Bank of New Zealand decision in December?,Reserve Bank of New Zealand increases interest rates by 25 bps at the December 2026 meeting?,economics,economics_fees,YES,Yes,0.94,10,0.006,9.41,666.74,0.01,24.0,631,open,,,
-2026-12-08T00:02:40+00:00,6966506,Bruins vs. Panthers,Bruins vs. Panthers: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.77,12,0.138,9.38,450.0,0.02,24.0,0,open,,,
+2026-12-08T00:02:40+00:00,6966506,Bruins vs. Panthers,Bruins vs. Panthers: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.77,12,0.138,9.38,450.0,0.02,24.0,0,settled,Over,2.62,2026-12-09T01:47:14+00:00
 2026-12-08T00:02:40+00:00,6966509,Bruins vs. Panthers,Bruins vs. Panthers: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.78,12,0.132,9.49,1172.39,0.03,24.0,0,open,,,
 2026-12-08T00:02:40+00:00,6966516,Ducks vs. Senators,Ducks vs. Senators: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.82,12,0.108,9.95,1377.04,0.03,24.0,13,open,,,
 2026-12-08T00:02:40+00:00,6966519,Ducks vs. Senators,Ducks vs. Senators: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.72,13,0.182,9.54,424.0,0.02,24.0,0,open,,,
@@ -179,7 +179,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-08T00:02:40+00:00,6966525,Rangers vs. Hurricanes,Rangers vs. Hurricanes,sports v3,sports_fees_v3,1,Hurricanes,0.75,13,0.1625,9.91,6970.98,0.02,24.0,5776,open,,,
 2026-12-08T00:02:40+00:00,6966526,Rangers vs. Hurricanes,Rangers vs. Hurricanes: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.8,12,0.12,9.72,581.0,0.03,24.0,0,open,,,
 2026-12-08T00:02:40+00:00,6966529,Rangers vs. Hurricanes,Rangers vs. Hurricanes: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.75,13,0.1625,9.91,1928.46,0.02,24.0,0,open,,,
-2026-12-08T00:02:40+00:00,6966531,Flyers vs. Jets,Flyers vs. Jets: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.78,12,0.132,9.49,361.0,0.02,24.0,21,open,,,
+2026-12-08T00:02:40+00:00,6966531,Flyers vs. Jets,Flyers vs. Jets: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.78,12,0.132,9.49,361.0,0.02,24.0,21,settled,Over,2.51,2026-12-09T01:47:14+00:00
 2026-12-08T00:02:40+00:00,6966534,Flyers vs. Jets,Flyers vs. Jets: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.77,12,0.138,9.38,1710.99,0.02,24.0,0,open,,,
 2026-12-08T00:02:40+00:00,7280959,Cowboys vs. Seahawks,Exact Margin: Seahawks by 1-6,sports v3,sports_fees_v3,NO,No,0.81,12,0.114,9.83,100.0,0.04,1.2,0,settled,No,2.17,2026-12-08T04:32:52+00:00
 2026-12-08T00:02:40+00:00,7280964,Cowboys vs. Seahawks,Cowboys vs. Seahawks: Both Teams to Score Points - 2Q,sports v3,sports_fees_v3,YES,Yes,0.73,13,0.1755,9.67,100.0,0.03,1.2,89,settled,No,-9.67,2026-12-08T04:32:52+00:00

@@ -1,3 +1,3 @@
-2026-12-09T19:03+00:00 polymarket=17883 kalshi=15877 pairs=21 locked_edge>0=10
+2026-12-09T21:51+00:00 polymarket=17586 kalshi=15940 pairs=21 locked_edge>0=10
 sample kalshi: New England wins New England || Kansas City wins Kansas City || Minnesota wins Minnesota || Detroit wins Detroit || Las Vegas wins Las Vegas
-sample polymarket: Will the Fed increase interest rates by 25 bps after the December 2026 meeting?  || Will Arsenal FC win on 2026-12-09? Arsenal FC || Will Arsenal FC vs. Real Madrid CF end in a draw? Draw (Arsenal FC vs. Real Madr || Will Real Madrid CF win on 2026-12-09? Real Madrid CF || Dota 2: Team Yandex vs DO KONCA - Game 1 Winner Game 1 Winner
+sample polymarket: Will Arsenal FC win on 2026-12-09? Arsenal FC || Will Arsenal FC vs. Real Madrid CF end in a draw? Draw (Arsenal FC vs. Real Madr || Will Real Madrid CF win on 2026-12-09? Real Madrid CF || Dota 2: Natus Vincere vs Team Spirit - Game 1 Winner Game 1 Winner || Dota 2: Natus Vincere vs Team Spirit - Game 2 Winner Game 2 Winner

@@ -221,3 +221,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-09T13:32:02+00:00,KXDIESELD,KXDIESELD-26DEC10,KXDIESELD-26DEC10-T5.370,"Will Diesel Price on December 10, 2026 be above $5.370?",YES,0.77,12,0.15,9.39,1000.0,0.04,15.4,open,,,,,,
 2026-12-09T13:32:02+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC09,KXTRUMPAPPROVE-26DEC09-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 9, 2026?",YES,0.89,11,0.08,9.87,201.0,0.01,4.4,open,,,,,,
 2026-12-09T14:17:01+00:00,KXRAIN,KXRAIN-26DEC09,KXRAIN-26DEC09-AUS,"Will it rain in Austin on Dec 9, 2026?",NO,0.89,11,0.08,9.87,22.0,0.04,15.7,open,,,,12,0.0,22
+2026-12-09T16:02:00+00:00,KXDIESELD,KXDIESELD-26DEC10,KXDIESELD-26DEC10-T5.375,"Will Diesel Price on December 10, 2026 be above $5.375?",NO,0.87,11,0.09,9.66,98.0,0.05,12.9,open,,,,,,

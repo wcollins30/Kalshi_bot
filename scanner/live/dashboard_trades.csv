@@ -528,7 +528,7 @@ Favorite rule,Rain,2026-12-09T06:02,,KXRAIN-26DEC09-HOU,"Will it rain in Houston
 Rain storm filter,Rain,2026-12-09T06:02,,KXRAIN-26DEC09-MIN,Rain in MIN on 2026-12-09,NO,No rain,0.85,11,9.45,24.0,open,,,
 Rain storm filter,Rain,2026-12-09T06:02,,KXRAIN-26DEC09-HOU,Rain in HOU on 2026-12-09,NO,No rain,0.96,10,9.63,24.0,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-09T06:32,2026-12-09T10:47,4425446,Will The Super Mario Galaxy Movie rank in Google’s Top 5 Most Searched Movies of 2026?,NO,No,0.87,11,9.58,22.4,settled,No,1,1.42
-Favorite rule,TSA daily,2026-12-09T08:17,,KXTSAD-26DEC08-T1800000,"At least 1,800,000 passengers TSA passenger screenings on December 08, 2026?",YES,YES,0.91,10,9.16,3.7,open,,,
+Favorite rule,TSA daily,2026-12-09T08:17,2026-12-09T14:32,KXTSAD-26DEC08-T1800000,"At least 1,800,000 passengers TSA passenger screenings on December 08, 2026?",YES,YES,0.91,10,9.16,3.7,settled,yes,1,0.84
 Polymarket favorite,Polymarket: culture,2026-12-09T08:32,,4425434,Will Inde Navarrette rank in Google’s Top 5 Most Searched Actors of 2026?,NO,No,0.96,10,9.6,20.4,open,,,
 Favorite rule,Trump approval,2026-12-09T11:02,,KXTRUMPAPPROVE-26DEC09-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 9, 2026?",NO,NO,0.75,13,9.93,6.9,open,,,
 Favorite rule,Rain,2026-12-09T11:17,,KXRAIN-26DEC09-CLL,"Will it rain in College Station on Dec 9, 2026?",NO,No rain,0.72,13,9.55,18.7,open,,,

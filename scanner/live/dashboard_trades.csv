@@ -476,7 +476,7 @@ Favorite rule,Diesel,2026-12-08T14:32,2026-12-09T14:17,KXDIESELD-26DEC09-T5.405,
 Favorite rule,Trump approval,2026-12-08T15:32,2026-12-08T18:02,KXTRUMPAPPROVE-26DEC08-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 8, 2026?",NO,NO,0.81,12,9.85,2.4,settled,no,1,2.15
 Favorite rule,Diesel,2026-12-08T16:47,2026-12-09T14:17,KXDIESELD-26DEC09-T5.420,"Will Diesel Price on December 9, 2026 be above $5.420?",NO,NO,0.98,10,9.82,12.2,settled,no,1,0.18
 Favorite rule,Diesel,2026-12-08T17:32,2026-12-09T14:17,KXDIESELD-26DEC09-T5.410,"Will Diesel Price on December 9, 2026 be above $5.410?",NO,NO,0.8,12,9.74,11.4,settled,yes,0,-9.74
-Polymarket favorite,Polymarket: economics,2026-12-08T17:47,,3215056,Will two people dissent the December Fed decision?,NO,No,0.953,10,9.53,22.2,open,,,
+Polymarket favorite,Polymarket: economics,2026-12-08T17:47,2026-12-09T21:17,3215056,Will two people dissent the December Fed decision?,NO,No,0.953,10,9.53,22.2,settled,No,1,0.47
 Favorite rule,Trump approval,2026-12-08T18:02,2026-12-09T18:02,KXTRUMPAPPROVE-26DEC09-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 9, 2026?",NO,NO,0.98,10,9.82,23.9,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-08T18:02,2026-12-09T18:02,KXTRUMPAPPROVE-26DEC09-A38.6,"Will Trump's RCP approval average be above 38.6 on Dec 9, 2026?",NO,NO,0.98,10,9.82,23.9,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-08T18:17,2026-12-09T18:02,KXTRUMPAPPROVE-26DEC09-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 9, 2026?",NO,NO,0.94,10,9.44,23.7,settled,no,1,0.56
@@ -489,12 +489,12 @@ Polymarket favorite,Polymarket: sports v3,2026-12-08T19:17,2026-12-09T21:02,5016
 Polymarket favorite,Polymarket: sports v3,2026-12-08T20:17,2026-12-09T21:02,5015150,Exact Score: Rayo Vallecano de Madrid 2 - 1 Athletic Club?,NO,No,0.96,10,9.62,22.7,settled,No,1,0.38
 Gas trader,Gas daily (national),2026-12-08T22:01,2026-12-09T12:01,KXAAAGASD-26DEC09-3.4550,Above 3.4550,YES,YES,0.98,10,9.82,,settled,yes,1,0.18
 Gas trader,Gas daily (national),2026-12-08T22:31,2026-12-09T12:01,KXAAAGASD-26DEC09-3.4600,Above 3.4600,NO,NO,0.71,14,10.15,,settled,yes,0,-10.15
-Polymarket favorite,Polymarket: economics,2026-12-08T22:32,,3215057,Will three people dissent the December Fed decision?,NO,No,0.947,10,9.48,17.4,open,,,
+Polymarket favorite,Polymarket: economics,2026-12-08T22:32,2026-12-09T21:17,3215057,Will three people dissent the December Fed decision?,NO,No,0.947,10,9.48,17.4,settled,No,1,0.52
 Polymarket favorite,Polymarket: sports v3,2026-12-08T23:02,2026-12-09T21:02,5016557,Rayo Vallecano de Madrid vs. Athletic Club: O/U 3.5,1,Under,0.78,12,9.49,20.0,settled,Over,0,-9.49
 Polymarket favorite,Polymarket: sports v3,2026-12-08T23:02,2026-12-09T21:02,5016558,Rayo Vallecano de Madrid vs. Athletic Club: O/U 4.5,1,Under,0.91,10,9.14,20.0,settled,Over,0,-9.14
 Polymarket favorite,Polymarket: sports v3,2026-12-08T23:17,2026-12-09T21:02,5016547,Spread: Athletic Club (-2.5),1,Rayo Vallecano de Madrid,0.963,10,9.65,19.7,settled,Athletic Club,0,-9.65
 Polymarket favorite,Polymarket: sports v3,2026-12-08T23:47,2026-12-09T21:02,5016554,Rayo Vallecano de Madrid vs. Athletic Club: O/U 0.5,0,Over,0.9,11,9.96,19.2,settled,Over,1,1.04
-Polymarket favorite,Polymarket: economics,2026-12-09T00:02,,3215008,Will the Fed increase interest rates by 25 bps after the December 2026 meeting?,YES,Yes,0.98,10,9.8,23.9,open,,,
+Polymarket favorite,Polymarket: economics,2026-12-09T00:02,2026-12-09T21:17,3215008,Will the Fed increase interest rates by 25 bps after the December 2026 meeting?,YES,Yes,0.98,10,9.8,23.9,settled,Yes,1,0.2
 Polymarket favorite,Polymarket: economics,2026-12-09T00:02,,4911209,Will the Swiss National Bank increase the SNB policy rate by 25 bps at the December meeting?,NO,No,0.878,11,9.67,24.0,open,,,
 Polymarket favorite,Polymarket: economics,2026-12-09T00:02,,4911210,Will the Swiss National Bank make no change to the SNB policy rate at the December meeting?,YES,Yes,0.865,11,9.53,24.0,open,,,
 Favorite rule,Trump approval,2026-12-09T00:17,2026-12-09T18:02,KXTRUMPAPPROVE-26DEC09-E38.6,"Will Trump's RCP approval average be exactly 38.6 on Dec 9, 2026?",NO,NO,0.98,10,9.82,17.7,settled,no,1,0.18
@@ -510,7 +510,7 @@ Rain storm filter,Rain,2026-12-09T05:03,,KXRAIN-26DEC09-TPA,Rain in TPA on 2026-
 Rain storm filter,Rain,2026-12-09T05:03,,KXRAIN-26DEC09-LEX,Rain in LEX on 2026-12-09,NO,No rain,0.73,13,9.67,23.9,open,,,
 Rain storm filter,Rain,2026-12-09T05:03,,KXRAIN-26DEC09-IND,Rain in IND on 2026-12-09,NO,No rain,0.98,10,9.82,23.9,open,,,
 Rain storm filter,Rain,2026-12-09T05:03,,KXRAIN-26DEC09-CMH,Rain in CMH on 2026-12-09,NO,No rain,0.96,10,9.63,23.9,open,,,
-Polymarket favorite,Polymarket: economics,2026-12-09T05:14,,3215055,Will one person dissent the December Fed decision?,NO,No,0.808,12,9.72,23.7,open,,,
+Polymarket favorite,Polymarket: economics,2026-12-09T05:14,2026-12-09T21:17,3215055,Will one person dissent the December Fed decision?,NO,No,0.808,12,9.72,23.7,settled,No,1,2.28
 Polymarket favorite,Polymarket: culture,2026-12-09T05:14,2026-12-09T11:02,4425380,Will Lindsay Clancy rank in Google’s Top 5 Most Searched People of 2026?,YES,Yes,0.86,11,9.48,23.7,settled,No,0,-9.48
 Polymarket favorite,Polymarket: culture,2026-12-09T05:14,2026-12-09T11:02,4425383,Will Erling Haaland rank in Google’s Top 5 Most Searched People of 2026?,YES,Yes,0.75,13,9.78,23.7,settled,Yes,1,3.22
 Polymarket favorite,Polymarket: culture,2026-12-09T05:14,2026-12-09T11:02,4425386,Will Bad Bunny rank in Google’s Top 5 Most Searched People of 2026?,YES,Yes,0.71,14,9.98,23.7,settled,Yes,1,4.02
@@ -541,7 +541,7 @@ Favorite rule,Trump approval,2026-12-09T13:32,2026-12-09T18:02,KXTRUMPAPPROVE-26
 Favorite rule,Rain,2026-12-09T14:17,,KXRAIN-26DEC09-AUS,"Will it rain in Austin on Dec 9, 2026?",NO,No rain,0.89,11,9.87,15.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-09T14:17,2026-12-09T21:02,5015137,Exact Score: Rayo Vallecano de Madrid 1 - 0 Athletic Club?,NO,No,0.91,10,9.14,4.7,settled,No,1,0.85
 Polymarket favorite,Polymarket: sports v3,2026-12-09T14:17,2026-12-09T21:02,5015145,Exact Score: Rayo Vallecano de Madrid 0 - 3 Athletic Club?,NO,No,0.978,10,9.79,4.7,settled,No,1,0.21
-Polymarket favorite,Polymarket: sports v3,2026-12-09T14:17,,5015147,Exact Score: Rayo Vallecano de Madrid 1 - 2 Athletic Club?,NO,No,0.94,10,9.43,4.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T14:17,2026-12-09T21:17,5015147,Exact Score: Rayo Vallecano de Madrid 1 - 2 Athletic Club?,NO,No,0.94,10,9.43,4.7,settled,No,1,0.57
 Polymarket favorite,Polymarket: sports v3,2026-12-09T14:17,2026-12-09T21:02,5015158,Exact Score: Rayo Vallecano de Madrid 1 - 3 Athletic Club?,NO,No,0.979,10,9.8,4.7,settled,No,1,0.2
 Polymarket favorite,Polymarket: sports v3,2026-12-09T14:17,2026-12-09T21:02,5015161,Exact Score: Rayo Vallecano de Madrid 2 - 2 Athletic Club?,NO,No,0.973,10,9.74,4.7,settled,No,1,0.26
 Favorite rule,Diesel,2026-12-09T16:02,,KXDIESELD-26DEC10-T5.375,"Will Diesel Price on December 10, 2026 be above $5.375?",NO,NO,0.87,11,9.66,12.9,open,,,
@@ -598,3 +598,4 @@ Polymarket favorite,Polymarket: sports v3,2026-12-09T20:32,,7336556,Michigan Wol
 Favorite rule,TSA daily,2026-12-09T20:47,,KXTSAD-26DEC09-T2000000,"At least 2,000,000 passengers TSA passenger screenings on December 09, 2026?",YES,YES,0.95,10,9.54,15.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-09T21:02,,7336563,UT Arlington Mavericks vs. Stephen F. Austin Lumberjacks,1,Stephen F. Austin Lumberjacks,0.74,13,9.79,3.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-09T21:02,,7336564,Prairie View A&M Panthers vs. Pepperdine Waves,1,Pepperdine Waves,0.95,10,9.53,5.5,open,,,
+Polymarket favorite,Polymarket: economics,2026-12-09T21:17,,6971965,Will November 2026 Core CPI YoY be 2.8%?,NO,No,0.7,14,9.84,16.2,open,,,

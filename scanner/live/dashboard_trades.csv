@@ -451,24 +451,24 @@ Polymarket favorite,Polymarket: sports v3,2026-12-08T02:32,2026-12-09T06:47,7302
 Polymarket favorite,Polymarket: sports v3,2026-12-08T03:02,2026-12-09T05:32,6966565,Kraken vs. Sharks: O/U 4.5,0,Over,0.83,12,10.06,24.0,settled,Over,1,1.94
 Polymarket favorite,Polymarket: sports v3,2026-12-08T03:02,2026-12-09T05:47,6966568,Kraken vs. Sharks: O/U 7.5,1,Under,0.72,13,9.54,24.0,settled,Over,0,-9.54
 Polymarket favorite,Polymarket: sports v3,2026-12-08T03:02,2026-12-09T07:17,7302527,Long Beach State Beach vs. San Jose State Spartans,1,San Jose State Spartans,0.8,12,9.72,24.0,settled,San Jose State Spartans,1,2.28
-Favorite rule,Rain,2026-12-08T05:02,,KXRAIN-26DEC08-WPB,"Will it rain in West Palm Beach on Dec 8, 2026?",NO,No rain,0.88,11,9.77,24.0,open,,,
-Favorite rule,Rain,2026-12-08T05:02,,KXRAIN-26DEC08-MIA,"Will it rain in Miami on Dec 8, 2026?",NO,No rain,0.96,10,9.63,24.0,open,,,
-Rain storm filter,Rain,2026-12-08T05:02,,KXRAIN-26DEC08-WPB,Rain in WPB on 2026-12-08,NO,No rain,0.88,11,9.77,24.0,open,,,
-Rain storm filter,Rain,2026-12-08T05:02,,KXRAIN-26DEC08-MIA,Rain in MIA on 2026-12-08,NO,No rain,0.96,10,9.63,24.0,open,,,
-Favorite rule,Rain,2026-12-08T05:17,,KXRAIN-26DEC08-ORL,"Will it rain in Orlando on Dec 8, 2026?",NO,No rain,0.79,12,9.62,23.7,open,,,
+Favorite rule,Rain,2026-12-08T05:02,2026-12-09T13:02,KXRAIN-26DEC08-WPB,"Will it rain in West Palm Beach on Dec 8, 2026?",NO,No rain,0.88,11,9.77,24.0,settled,no,1,1.23
+Favorite rule,Rain,2026-12-08T05:02,2026-12-09T13:02,KXRAIN-26DEC08-MIA,"Will it rain in Miami on Dec 8, 2026?",NO,No rain,0.96,10,9.63,24.0,settled,no,1,0.37
+Rain storm filter,Rain,2026-12-08T05:02,2026-12-09T13:02,KXRAIN-26DEC08-WPB,Rain in WPB on 2026-12-08,NO,No rain,0.88,11,9.77,24.0,settled,no,1,1.23
+Rain storm filter,Rain,2026-12-08T05:02,2026-12-09T13:02,KXRAIN-26DEC08-MIA,Rain in MIA on 2026-12-08,NO,No rain,0.96,10,9.63,24.0,settled,no,1,0.37
+Favorite rule,Rain,2026-12-08T05:17,2026-12-09T13:02,KXRAIN-26DEC08-ORL,"Will it rain in Orlando on Dec 8, 2026?",NO,No rain,0.79,12,9.62,23.7,settled,no,1,2.38
 Polymarket favorite,Polymarket: economics,2026-12-08T05:32,2026-12-09T03:47,6991538,Will China's monthly inflation increase by ≥0.4% in November?,NO,No,0.98,10,9.8,20.0,settled,No,1,0.2
-Favorite rule,Rain,2026-12-08T06:02,,KXRAIN-26DEC08-SATX,"Will it rain in San Antonio on Dec 8, 2026?",NO,No rain,0.82,12,9.97,24.0,open,,,
-Favorite rule,Rain,2026-12-08T06:02,,KXRAIN-26DEC08-NOLA,"Will it rain in New Orleans on Dec 8, 2026?",NO,No rain,0.97,10,9.73,24.0,open,,,
-Favorite rule,Rain,2026-12-08T06:02,,KXRAIN-26DEC08-HOU,"Will it rain in Houston on Dec 8, 2026?",NO,No rain,0.79,12,9.62,24.0,open,,,
-Favorite rule,Rain,2026-12-08T06:02,,KXRAIN-26DEC08-AUS,"Will it rain in Austin on Dec 8, 2026?",NO,No rain,0.76,13,10.05,24.0,open,,,
-Rain storm filter,Rain,2026-12-08T06:02,,KXRAIN-26DEC08-SATX,Rain in SATX on 2026-12-08,NO,No rain,0.82,12,9.97,24.0,open,,,
-Rain storm filter,Rain,2026-12-08T06:02,,KXRAIN-26DEC08-NOLA,Rain in NOLA on 2026-12-08,NO,No rain,0.98,10,9.82,24.0,open,,,
-Rain storm filter,Rain,2026-12-08T06:02,,KXRAIN-26DEC08-HOU,Rain in HOU on 2026-12-08,NO,No rain,0.8,12,9.74,24.0,open,,,
-Rain storm filter,Rain,2026-12-08T06:02,,KXRAIN-26DEC08-AUS,Rain in AUS on 2026-12-08,NO,No rain,0.76,13,10.05,24.0,open,,,
+Favorite rule,Rain,2026-12-08T06:02,2026-12-09T13:02,KXRAIN-26DEC08-SATX,"Will it rain in San Antonio on Dec 8, 2026?",NO,No rain,0.82,12,9.97,24.0,settled,yes,0,-9.97
+Favorite rule,Rain,2026-12-08T06:02,2026-12-09T13:02,KXRAIN-26DEC08-NOLA,"Will it rain in New Orleans on Dec 8, 2026?",NO,No rain,0.97,10,9.73,24.0,settled,no,1,0.27
+Favorite rule,Rain,2026-12-08T06:02,2026-12-09T13:02,KXRAIN-26DEC08-HOU,"Will it rain in Houston on Dec 8, 2026?",NO,No rain,0.79,12,9.62,24.0,settled,no,1,2.38
+Favorite rule,Rain,2026-12-08T06:02,2026-12-09T13:02,KXRAIN-26DEC08-AUS,"Will it rain in Austin on Dec 8, 2026?",NO,No rain,0.76,13,10.05,24.0,settled,yes,0,-10.05
+Rain storm filter,Rain,2026-12-08T06:02,2026-12-09T13:02,KXRAIN-26DEC08-SATX,Rain in SATX on 2026-12-08,NO,No rain,0.82,12,9.97,24.0,settled,yes,0,-9.97
+Rain storm filter,Rain,2026-12-08T06:02,2026-12-09T13:02,KXRAIN-26DEC08-NOLA,Rain in NOLA on 2026-12-08,NO,No rain,0.98,10,9.82,24.0,settled,no,1,0.18
+Rain storm filter,Rain,2026-12-08T06:02,2026-12-09T13:02,KXRAIN-26DEC08-HOU,Rain in HOU on 2026-12-08,NO,No rain,0.8,12,9.74,24.0,settled,no,1,2.26
+Rain storm filter,Rain,2026-12-08T06:02,2026-12-09T13:02,KXRAIN-26DEC08-AUS,Rain in AUS on 2026-12-08,NO,No rain,0.76,13,10.05,24.0,settled,yes,0,-10.05
 Polymarket favorite,Polymarket: economics,2026-12-08T07:02,2026-12-09T03:47,6991535,Will China's monthly inflation increase by 0.1% in November?,NO,No,0.966,10,9.66,18.5,settled,No,1,0.34
-Favorite rule,Rain,2026-12-08T07:32,,KXRAIN-26DEC08-CLL,"Will it rain in College Station on Dec 8, 2026?",NO,No rain,0.7,14,10.01,22.5,open,,,
-Favorite rule,Rain,2026-12-08T08:02,,KXRAIN-26DEC08-TPA,"Will it rain in Tampa on Dec 8, 2026?",NO,No rain,0.82,12,9.97,21.0,open,,,
-Rain storm filter,Rain,2026-12-08T08:17,,KXRAIN-26DEC08-TPA,Rain in TPA on 2026-12-08,NO,No rain,0.98,10,9.82,20.7,open,,,
+Favorite rule,Rain,2026-12-08T07:32,2026-12-09T13:02,KXRAIN-26DEC08-CLL,"Will it rain in College Station on Dec 8, 2026?",NO,No rain,0.7,14,10.01,22.5,settled,yes,0,-10.01
+Favorite rule,Rain,2026-12-08T08:02,2026-12-09T13:02,KXRAIN-26DEC08-TPA,"Will it rain in Tampa on Dec 8, 2026?",NO,No rain,0.82,12,9.97,21.0,settled,no,1,2.03
+Rain storm filter,Rain,2026-12-08T08:17,2026-12-09T13:02,KXRAIN-26DEC08-TPA,Rain in TPA on 2026-12-08,NO,No rain,0.98,10,9.82,20.7,settled,no,1,0.18
 Favorite rule,Diesel,2026-12-08T13:17,,KXDIESELD-26DEC09-T5.415,"Will Diesel Price on December 9, 2026 be above $5.415?",NO,NO,0.96,10,9.63,15.7,open,,,
 Favorite rule,Diesel,2026-12-08T13:17,,KXDIESELD-26DEC09-T5.395,"Will Diesel Price on December 9, 2026 be above $5.395?",YES,YES,0.98,10,9.82,15.7,open,,,
 Favorite rule,Diesel,2026-12-08T13:32,,KXDIESELD-26DEC09-T5.400,"Will Diesel Price on December 9, 2026 be above $5.400?",YES,YES,0.82,12,9.97,15.4,open,,,
@@ -533,3 +533,5 @@ Polymarket favorite,Polymarket: culture,2026-12-09T08:32,,4425434,Will Inde Nava
 Favorite rule,Trump approval,2026-12-09T11:02,,KXTRUMPAPPROVE-26DEC09-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 9, 2026?",NO,NO,0.75,13,9.93,6.9,open,,,
 Favorite rule,Rain,2026-12-09T11:17,,KXRAIN-26DEC09-CLL,"Will it rain in College Station on Dec 9, 2026?",NO,No rain,0.72,13,9.55,18.7,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-09T11:47,,4425435,Will Tom Holland rank in Google’s Top 5 Most Searched Actors of 2026?,NO,No,0.959,10,9.59,17.2,open,,,
+Favorite rule,Diesel,2026-12-09T13:02,,KXDIESELD-26DEC10-T5.380,"Will Diesel Price on December 10, 2026 be above $5.380?",NO,NO,0.86,11,9.56,15.9,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T13:02,,5015133,Exact Score: Rayo Vallecano de Madrid 0 - 0 Athletic Club?,NO,No,0.91,10,9.14,6.0,open,,,

@@ -511,9 +511,9 @@ Rain storm filter,Rain,2026-12-09T05:03,,KXRAIN-26DEC09-LEX,Rain in LEX on 2026-
 Rain storm filter,Rain,2026-12-09T05:03,,KXRAIN-26DEC09-IND,Rain in IND on 2026-12-09,NO,No rain,0.98,10,9.82,23.9,open,,,
 Rain storm filter,Rain,2026-12-09T05:03,,KXRAIN-26DEC09-CMH,Rain in CMH on 2026-12-09,NO,No rain,0.96,10,9.63,23.9,open,,,
 Polymarket favorite,Polymarket: economics,2026-12-09T05:14,,3215055,Will one person dissent the December Fed decision?,NO,No,0.808,12,9.72,23.7,open,,,
-Polymarket favorite,Polymarket: culture,2026-12-09T05:14,,4425380,Will Lindsay Clancy rank in Google’s Top 5 Most Searched People of 2026?,YES,Yes,0.86,11,9.48,23.7,open,,,
-Polymarket favorite,Polymarket: culture,2026-12-09T05:14,,4425383,Will Erling Haaland rank in Google’s Top 5 Most Searched People of 2026?,YES,Yes,0.75,13,9.78,23.7,open,,,
-Polymarket favorite,Polymarket: culture,2026-12-09T05:14,,4425386,Will Bad Bunny rank in Google’s Top 5 Most Searched People of 2026?,YES,Yes,0.71,14,9.98,23.7,open,,,
+Polymarket favorite,Polymarket: culture,2026-12-09T05:14,2026-12-09T11:02,4425380,Will Lindsay Clancy rank in Google’s Top 5 Most Searched People of 2026?,YES,Yes,0.86,11,9.48,23.7,settled,No,0,-9.48
+Polymarket favorite,Polymarket: culture,2026-12-09T05:14,2026-12-09T11:02,4425383,Will Erling Haaland rank in Google’s Top 5 Most Searched People of 2026?,YES,Yes,0.75,13,9.78,23.7,settled,Yes,1,3.22
+Polymarket favorite,Polymarket: culture,2026-12-09T05:14,2026-12-09T11:02,4425386,Will Bad Bunny rank in Google’s Top 5 Most Searched People of 2026?,YES,Yes,0.71,14,9.98,23.7,settled,Yes,1,4.02
 Polymarket favorite,Polymarket: culture,2026-12-09T05:14,2026-12-09T10:17,4425388,Will Donald Trump rank in Google’s Top 5 Most Searched People of 2026?,NO,No,0.969,10,9.69,23.7,settled,No,1,0.31
 Polymarket favorite,Polymarket: culture,2026-12-09T05:14,2026-12-09T10:32,4425410,Will Donald Trump rank in Google’s Top 5 Most Searched People in the US of 2026?,NO,No,0.98,10,9.8,23.7,settled,No,1,0.2
 Polymarket favorite,Polymarket: culture,2026-12-09T05:14,2026-12-09T10:47,4425442,Will Spider-Man: Brand New Day rank in Google’s Top 5 Most Searched Movies of 2026?,YES,Yes,0.737,13,9.62,23.7,settled,Yes,1,3.38
@@ -530,3 +530,4 @@ Rain storm filter,Rain,2026-12-09T06:02,,KXRAIN-26DEC09-HOU,Rain in HOU on 2026-
 Polymarket favorite,Polymarket: culture,2026-12-09T06:32,2026-12-09T10:47,4425446,Will The Super Mario Galaxy Movie rank in Google’s Top 5 Most Searched Movies of 2026?,NO,No,0.87,11,9.58,22.4,settled,No,1,1.42
 Favorite rule,TSA daily,2026-12-09T08:17,,KXTSAD-26DEC08-T1800000,"At least 1,800,000 passengers TSA passenger screenings on December 08, 2026?",YES,YES,0.91,10,9.16,3.7,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-09T08:32,,4425434,Will Inde Navarrette rank in Google’s Top 5 Most Searched Actors of 2026?,NO,No,0.96,10,9.6,20.4,open,,,
+Favorite rule,Trump approval,2026-12-09T11:02,,KXTRUMPAPPROVE-26DEC09-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 9, 2026?",NO,NO,0.75,13,9.93,6.9,open,,,

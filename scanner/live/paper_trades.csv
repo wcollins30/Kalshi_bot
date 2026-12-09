@@ -214,3 +214,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-09T06:02:00+00:00,KXRAIN,KXRAIN-26DEC09,KXRAIN-26DEC09-MIN,"Will it rain in Minneapolis on Dec 9, 2026?",NO,0.85,11,0.1,9.45,113.0,0.03,24.0,open,,,,7,0.0,21
 2026-12-09T06:02:00+00:00,KXRAIN,KXRAIN-26DEC09,KXRAIN-26DEC09-HOU,"Will it rain in Houston on Dec 9, 2026?",NO,0.96,10,0.03,9.63,538.0,0.01,24.0,open,,,,3,0.0,7
 2026-12-09T08:17:01+00:00,KXTSAD,KXTSAD-26DEC08,KXTSAD-26DEC08-T1800000,"At least 1,800,000 passengers TSA passenger screenings on December 08, 2026?",YES,0.91,10,0.06,9.16,197.83,0.04,3.7,open,,,,,,
+2026-12-09T11:02:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC09,KXTRUMPAPPROVE-26DEC09-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 9, 2026?",NO,0.75,13,0.18,9.93,51.4,0.04,6.9,open,,,,,,

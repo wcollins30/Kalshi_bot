@@ -172,7 +172,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-08T00:02:40+00:00,4393678,Reserve Bank of New Zealand decision in December?,No change in Reserve Bank of New Zealand's interest rates at the December 2026 meeting?,economics,economics_fees,NO,No,0.961,10,0.0039,9.61,66.0,0.024,24.0,1703,open,,,
 2026-12-08T00:02:40+00:00,4393683,Reserve Bank of New Zealand decision in December?,Reserve Bank of New Zealand increases interest rates by 25 bps at the December 2026 meeting?,economics,economics_fees,YES,Yes,0.94,10,0.006,9.41,666.74,0.01,24.0,631,open,,,
 2026-12-08T00:02:40+00:00,6966506,Bruins vs. Panthers,Bruins vs. Panthers: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.77,12,0.138,9.38,450.0,0.02,24.0,0,settled,Over,2.62,2026-12-09T01:47:14+00:00
-2026-12-08T00:02:40+00:00,6966509,Bruins vs. Panthers,Bruins vs. Panthers: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.78,12,0.132,9.49,1172.39,0.03,24.0,0,open,,,
+2026-12-08T00:02:40+00:00,6966509,Bruins vs. Panthers,Bruins vs. Panthers: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.78,12,0.132,9.49,1172.39,0.03,24.0,0,settled,Over,-9.49,2026-12-09T02:02:14+00:00
 2026-12-08T00:02:40+00:00,6966516,Ducks vs. Senators,Ducks vs. Senators: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.82,12,0.108,9.95,1377.04,0.03,24.0,13,open,,,
 2026-12-08T00:02:40+00:00,6966519,Ducks vs. Senators,Ducks vs. Senators: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.72,13,0.182,9.54,424.0,0.02,24.0,0,open,,,
 2026-12-08T00:02:40+00:00,6966524,Golden Knights vs. Canadiens,Golden Knights vs. Canadiens: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.76,13,0.156,10.04,1336.33,0.02,24.0,0,open,,,
@@ -187,7 +187,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-08T00:02:40+00:00,7302521,Fairfield Stags vs. Providence Friars,Fairfield Stags vs. Providence Friars,sports v3,sports_fees_v3,1,Providence Friars,0.969,10,0.0155,9.71,20.0,0.007,24.0,0,open,,,
 2026-12-08T00:02:40+00:00,7302530,Boston Terriers vs. Saint Joseph's Hawks,Boston Terriers vs. Saint Joseph's Hawks,sports v3,sports_fees_v3,1,Saint Joseph's Hawks,0.84,11,0.088,9.33,35.62,0.04,24.0,0,open,,,
 2026-12-08T00:02:40+00:00,7302590,Illinois Fighting Illini vs. Minnesota Golden Gophers,Illinois Fighting Illini vs. Minnesota Golden Gophers,sports v3,sports_fees_v3,0,Illinois Fighting Illini,0.86,11,0.077,9.54,350.0,0.02,24.0,24,open,,,
-2026-12-08T00:17:38+00:00,6966521,Golden Knights vs. Canadiens,Golden Knights vs. Canadiens: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.79,12,0.126,9.61,124.0,0.03,23.7,0,open,,,
+2026-12-08T00:17:38+00:00,6966521,Golden Knights vs. Canadiens,Golden Knights vs. Canadiens: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.79,12,0.126,9.61,124.0,0.03,23.7,0,settled,Over,2.39,2026-12-09T02:02:14+00:00
 2026-12-08T00:17:38+00:00,7302528,LIU Sharks vs. Notre Dame Fighting Irish,LIU Sharks vs. Notre Dame Fighting Irish,sports v3,sports_fees_v3,1,Notre Dame Fighting Irish,0.979,10,0.0105,9.8,18.97,0.009,23.7,0,open,,,
 2026-12-08T00:17:38+00:00,7302589,Albany Great Danes vs. Cornell Big Red,Albany Great Danes vs. Cornell Big Red,sports v3,sports_fees_v3,1,Cornell Big Red,0.88,11,0.066,9.75,8386.0,0.02,23.7,0,open,,,
 2026-12-08T00:17:38+00:00,7302592,Hofstra Pride vs. Columbia Lions,Hofstra Pride vs. Columbia Lions,sports v3,sports_fees_v3,1,Columbia Lions,0.71,14,0.203,10.14,224.1,0.02,23.7,0,open,,,

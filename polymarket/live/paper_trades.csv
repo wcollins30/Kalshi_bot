@@ -174,13 +174,13 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-08T00:02:40+00:00,6966506,Bruins vs. Panthers,Bruins vs. Panthers: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.77,12,0.138,9.38,450.0,0.02,24.0,0,settled,Over,2.62,2026-12-09T01:47:14+00:00
 2026-12-08T00:02:40+00:00,6966509,Bruins vs. Panthers,Bruins vs. Panthers: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.78,12,0.132,9.49,1172.39,0.03,24.0,0,settled,Over,-9.49,2026-12-09T02:02:14+00:00
 2026-12-08T00:02:40+00:00,6966516,Ducks vs. Senators,Ducks vs. Senators: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.82,12,0.108,9.95,1377.04,0.03,24.0,13,settled,Over,2.05,2026-12-09T02:32:14+00:00
-2026-12-08T00:02:40+00:00,6966519,Ducks vs. Senators,Ducks vs. Senators: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.72,13,0.182,9.54,424.0,0.02,24.0,0,open,,,
+2026-12-08T00:02:40+00:00,6966519,Ducks vs. Senators,Ducks vs. Senators: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.72,13,0.182,9.54,424.0,0.02,24.0,0,settled,Under,3.46,2026-12-09T03:02:14+00:00
 2026-12-08T00:02:40+00:00,6966524,Golden Knights vs. Canadiens,Golden Knights vs. Canadiens: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.76,13,0.156,10.04,1336.33,0.02,24.0,0,open,,,
 2026-12-08T00:02:40+00:00,6966525,Rangers vs. Hurricanes,Rangers vs. Hurricanes,sports v3,sports_fees_v3,1,Hurricanes,0.75,13,0.1625,9.91,6970.98,0.02,24.0,5776,open,,,
 2026-12-08T00:02:40+00:00,6966526,Rangers vs. Hurricanes,Rangers vs. Hurricanes: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.8,12,0.12,9.72,581.0,0.03,24.0,0,settled,Over,2.28,2026-12-09T02:47:14+00:00
 2026-12-08T00:02:40+00:00,6966529,Rangers vs. Hurricanes,Rangers vs. Hurricanes: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.75,13,0.1625,9.91,1928.46,0.02,24.0,0,open,,,
 2026-12-08T00:02:40+00:00,6966531,Flyers vs. Jets,Flyers vs. Jets: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.78,12,0.132,9.49,361.0,0.02,24.0,21,settled,Over,2.51,2026-12-09T01:47:14+00:00
-2026-12-08T00:02:40+00:00,6966534,Flyers vs. Jets,Flyers vs. Jets: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.77,12,0.138,9.38,1710.99,0.02,24.0,0,open,,,
+2026-12-08T00:02:40+00:00,6966534,Flyers vs. Jets,Flyers vs. Jets: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.77,12,0.138,9.38,1710.99,0.02,24.0,0,settled,Under,2.62,2026-12-09T03:02:14+00:00
 2026-12-08T00:02:40+00:00,7280959,Cowboys vs. Seahawks,Exact Margin: Seahawks by 1-6,sports v3,sports_fees_v3,NO,No,0.81,12,0.114,9.83,100.0,0.04,1.2,0,settled,No,2.17,2026-12-08T04:32:52+00:00
 2026-12-08T00:02:40+00:00,7280964,Cowboys vs. Seahawks,Cowboys vs. Seahawks: Both Teams to Score Points - 2Q,sports v3,sports_fees_v3,YES,Yes,0.73,13,0.1755,9.67,100.0,0.03,1.2,89,settled,No,-9.67,2026-12-08T04:32:52+00:00
 2026-12-08T00:02:40+00:00,7280966,Cowboys vs. Seahawks,Cowboys vs. Seahawks: Both Teams to Score Points - 4Q,sports v3,sports_fees_v3,YES,Yes,0.7,14,0.21,10.01,100.0,0.05,1.2,14,settled,No,-10.01,2026-12-08T04:32:52+00:00
@@ -195,12 +195,12 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-08T00:32:42+00:00,6966514,Blackhawks vs. Penguins,Blackhawks vs. Penguins: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.73,13,0.1755,9.67,95.0,0.01,24.0,0,open,,,
 2026-12-08T00:32:42+00:00,7302533,Loyola Maryland Greyhounds vs. Manhattan Jaspers,Loyola Maryland Greyhounds vs. Manhattan Jaspers,sports v3,sports_fees_v3,1,Manhattan Jaspers,0.75,13,0.1625,9.91,20.0,0.04,23.5,6,open,,,
 2026-12-08T00:32:42+00:00,7302586,Bryant Bulldogs vs. Kentucky Wildcats,Bryant Bulldogs vs. Kentucky Wildcats,sports v3,sports_fees_v3,1,Kentucky Wildcats,0.979,10,0.0105,9.8,17.96,0.008,24.0,1,open,,,
-2026-12-08T00:47:38+00:00,7302824,Merrimack College Warriors vs. Bryant Bulldogs (W),Merrimack College Warriors vs. Bryant Bulldogs (W),sports v3,sports_fees_v3,1,Bryant Bulldogs,0.97,10,0.015,9.71,26.0,0.05,22.2,0,open,,,
-2026-12-08T01:02:38+00:00,6966536,Avalanche vs. Blues,Avalanche vs. Blues: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.8,12,0.12,9.72,1394.59,0.02,24.0,0,open,,,
+2026-12-08T00:47:38+00:00,7302824,Merrimack College Warriors vs. Bryant Bulldogs (W),Merrimack College Warriors vs. Bryant Bulldogs (W),sports v3,sports_fees_v3,1,Bryant Bulldogs,0.97,10,0.015,9.71,26.0,0.05,22.2,0,settled,Bryant Bulldogs,0.29,2026-12-09T03:02:14+00:00
+2026-12-08T01:02:38+00:00,6966536,Avalanche vs. Blues,Avalanche vs. Blues: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.8,12,0.12,9.72,1394.59,0.02,24.0,0,settled,Over,2.28,2026-12-09T03:02:14+00:00
 2026-12-08T01:02:38+00:00,6966539,Avalanche vs. Blues,Avalanche vs. Blues: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.74,13,0.169,9.79,750.0,0.02,24.0,0,open,,,
 2026-12-08T01:02:38+00:00,6966541,Predators vs. Flames,Predators vs. Flames: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.78,12,0.132,9.49,455.0,0.02,24.0,0,settled,Over,2.51,2026-12-09T02:17:15+00:00
 2026-12-08T01:02:38+00:00,6966544,Predators vs. Flames,Predators vs. Flames: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.77,12,0.138,9.38,1544.35,0.02,24.0,0,settled,Over,-9.38,2026-12-09T02:47:14+00:00
-2026-12-08T01:02:38+00:00,6966546,Oilers vs. Wild,Oilers vs. Wild: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.78,12,0.132,9.49,321.0,0.01,24.0,22,open,,,
+2026-12-08T01:02:38+00:00,6966546,Oilers vs. Wild,Oilers vs. Wild: O/U 4.5,sports v3,sports_fees_v3,0,Over,0.78,12,0.132,9.49,321.0,0.01,24.0,22,settled,Over,2.51,2026-12-09T03:02:14+00:00
 2026-12-08T01:02:38+00:00,6966549,Oilers vs. Wild,Oilers vs. Wild: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.77,12,0.138,9.38,1034.66,0.03,24.0,0,open,,,
 2026-12-08T01:02:38+00:00,7302515,UTSA Roadrunners vs. SMU Mustangs,UTSA Roadrunners vs. SMU Mustangs,sports v3,sports_fees_v3,1,SMU Mustangs,0.98,10,0.01,9.81,1824.0,0.01,24.0,1232,open,,,
 2026-12-08T01:02:38+00:00,7302584,Nebraska Cornhuskers vs. Penn State Nittany Lions,Nebraska Cornhuskers vs. Penn State Nittany Lions,sports v3,sports_fees_v3,0,Nebraska Cornhuskers,0.76,13,0.156,10.04,100.0,0.03,24.0,20,open,,,

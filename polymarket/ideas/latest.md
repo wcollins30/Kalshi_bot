@@ -1,71 +1,71 @@
-# Polymarket idea scan — 2026-12-09 04:48 UTC
+# Polymarket idea scan — 2026-12-09 04:51 UTC
 
-1639 events, 6420 open markets (politics, elections, world). Candidates only: each needs research before it's a bet.
+1639 events, 6421 open markets (politics, elections, world). Candidates only: each needs research before it's a bet.
 
 ## 1. Favorites in quieter markets (80-97c side, spread <= 4c, settles in 2-75 days)
 
 | Market | Favored side | Price | Spread | Days left | Liquidity | 24h vol | 1-week move |
 |---|---|---|---|---|---|---|---|
-| Will Donald Trump post 140-159 Truth Social posts from December 4 to December 11, 2026? | NO | 85c | 0c | 2 | $2,645 | $1,522 | +10c |
-| Will Donald Trump post 160-179 Truth Social posts from December 4 to December 11, 2026? | NO | 95c | 2c | 2 | $3,394 | $941 | +4c |
-| Will Elon Musk post 340-359 tweets from December 4 to December 11, 2026? | NO | 94c | 1c | 2 | $28,163 | $14,319 | -3c |
-| Will Elon Musk post 360-379 tweets from December 4 to December 11, 2026? | NO | 84c | 1c | 2 | $30,779 | $12,393 | +11c |
+| Will Donald Trump post 140-159 Truth Social posts from December 4 to December 11, 2026? | NO | 85c | 0c | 2 | $2,854 | $1,522 | +10c |
+| Will Donald Trump post 160-179 Truth Social posts from December 4 to December 11, 2026? | NO | 95c | 2c | 2 | $3,471 | $941 | +4c |
+| Will Elon Musk post 340-359 tweets from December 4 to December 11, 2026? | NO | 94c | 1c | 2 | $32,187 | $14,319 | -3c |
+| Will Elon Musk post 360-379 tweets from December 4 to December 11, 2026? | NO | 84c | 1c | 2 | $31,044 | $12,393 | +11c |
 | Will Elon Musk post 380-399 tweets from December 4 to December 11, 2026? | NO | 80c | 0c | 2 | $32,857 | $20,681 | +15c |
-| Will Elon Musk post 400-419 tweets from December 4 to December 11, 2026? | NO | 80c | 0c | 2 | $27,449 | $18,636 | +16c |
-| Will Elon Musk post 420-439 tweets from December 4 to December 11, 2026? | NO | 84c | 0c | 2 | $28,782 | $15,675 | +13c |
-| Will Elon Musk post 440-459 tweets from December 4 to December 11, 2026? | NO | 89c | 1c | 2 | $33,386 | $15,951 | +9c |
-| Will Elon Musk post 460-479 tweets from December 4 to December 11, 2026? | NO | 95c | 0c | 2 | $30,549 | $14,211 | +4c |
-| Democratic 2028 presidential odds 66-68% on December 11? | YES | 86c | 1c | 2 | $8,624 | $1,788 | +0c |
-| Next Israeli government formed by December 11, 2026? | YES | 87c | 2c | 3 | $31,954 | $31,730 | +0c |
-| Will Andi Amran Sulaiman be the next Vice President of Indonesia? | NO | 91c | 3c | 3 | $7,391 | $2,234 | -1c |
-| Will Elon Musk post 40-64 tweets from December 10 to December 12, 2026? | NO | 89c | 2c | 4 | $4,110 | $706 | +0c |
-| Will Elon Musk post 115-139 tweets from December 10 to December 12, 2026? | NO | 84c | 2c | 4 | $2,834 | $1,921 | +0c |
-| Next Israeli government formed by December 12, 2026? | YES | 88c | 1c | 4 | $35,555 | $21,130 | +0c |
-| Will the Republican Party candidate win the 2026 LA-06 House runoff by 12%-16%? | NO | 81c | 1c | 4 | $7,904 | $0 | -2c |
-| Will the Republican Party candidate win the 2026 LA-06 House runoff by 8%-12%? | NO | 83c | 4c | 4 | $9,030 | $1,118 | -0c |
-| Will the Republican Party candidate win the 2026 LA-06 House runoff by 4%-8%? | NO | 96c | 4c | 4 | $10,637 | $339 | -1c |
-| Will the Republican Party candidate win the 2026 LA-05 House runoff by 24%-28%? | NO | 89c | 2c | 4 | $12,715 | $74 | -1c |
-| Will the Republican Party candidate win the 2026 LA-05 House runoff by 20%-24%? | NO | 85c | 2c | 4 | $10,113 | $626 | +0c |
-| Will the Republican Party candidate win the 2026 LA-05 House runoff by 16%-20%? | NO | 83c | 2c | 4 | $3,148 | $10 | +0c |
-| Will the Republican Party candidate win the 2026 LA-05 House runoff by 12%-16%? | NO | 92c | 1c | 4 | $8,946 | $10 | -1c |
-| Will the Republican Party candidate win the 2026 LA-05 House runoff by 0%-4%? | NO | 99c | 4c | 4 | $7,593 | $40 | -1c |
-| Will GPS win fewer than 68 seats in the 2026 Sarawak state election? | NO | 99c | 4c | 4 | $6,437 | $376 | -39c |
-| Netanyahu out by December 13, 2026? | YES | 88c | 2c | 5 | $37,408 | $33,087 | +20c |
-| Israel x Iran ceasefire continues through December 13? | YES | 96c | 0c | 5 | $39,225 | $3,645 | +0c |
-| Will Donald Trump post 40-59 Truth Social posts from December 8 to December 15, 2026? | NO | 94c | 2c | 6 | $2,470 | $62 | +0c |
-| Will Donald Trump post 60-79 Truth Social posts from December 8 to December 15, 2026? | NO | 82c | 2c | 6 | $2,765 | $1,133 | +0c |
-| Will Donald Trump post 100-119 Truth Social posts from December 8 to December 15, 2026? | NO | 83c | 1c | 6 | $2,521 | $705 | +0c |
-| Will Donald Trump post 120-139 Truth Social posts from December 8 to December 15, 2026? | NO | 88c | 1c | 6 | $2,461 | $280 | +0c |
-| Will Donald Trump post 140-159 Truth Social posts from December 8 to December 15, 2026? | NO | 94c | 2c | 6 | $2,136 | $941 | +0c |
-| Will Donald Trump post 160-179 Truth Social posts from December 8 to December 15, 2026? | NO | 95c | 0c | 6 | $2,220 | $410 | +0c |
-| Will Donald Trump post 200+ Truth Social posts from December 8 to December 15, 2026? | NO | 95c | 1c | 6 | $2,644 | $4,982 | +0c |
-| Will Elon Musk post 220-239 tweets from December 8 to December 15, 2026? | NO | 97c | 0c | 6 | $4,060 | $3,408 | +0c |
-| Will Elon Musk post 240-259 tweets from December 8 to December 15, 2026? | NO | 94c | 0c | 6 | $4,009 | $3,735 | +0c |
-| Will Elon Musk post 260-279 tweets from December 8 to December 15, 2026? | NO | 93c | 1c | 6 | $4,715 | $2,178 | +0c |
-| Will Elon Musk post 280-299 tweets from December 8 to December 15, 2026? | NO | 90c | 1c | 6 | $6,565 | $5,113 | +0c |
-| Will Elon Musk post 300-319 tweets from December 8 to December 15, 2026? | NO | 88c | 1c | 6 | $6,294 | $3,235 | +0c |
-| Will Elon Musk post 320-339 tweets from December 8 to December 15, 2026? | NO | 89c | 1c | 6 | $6,118 | $1,615 | +0c |
-| Will Elon Musk post 340-359 tweets from December 8 to December 15, 2026? | NO | 89c | 1c | 6 | $5,492 | $1,752 | +0c |
-| Will Elon Musk post 360-379 tweets from December 8 to December 15, 2026? | NO | 90c | 1c | 6 | $4,698 | $5,564 | +0c |
-| Will Elon Musk post 380-399 tweets from December 8 to December 15, 2026? | NO | 94c | 1c | 6 | $5,261 | $5,324 | +0c |
-| Will Elon Musk post 400-419 tweets from December 8 to December 15, 2026? | NO | 95c | 0c | 6 | $3,909 | $2,098 | +0c |
-| Will Elon Musk post 420-439 tweets from December 8 to December 15, 2026? | NO | 96c | 0c | 6 | $3,669 | $1,803 | +0c |
-| Next Israeli government formed by December 15, 2026? | YES | 95c | 1c | 7 | $54,456 | $21,262 | +17c |
-| Military action against Crimean Bridge by December 15? | NO | 93c | 2c | 7 | $11,749 | $466 | -12c |
+| Will Elon Musk post 400-419 tweets from December 4 to December 11, 2026? | NO | 80c | 0c | 2 | $26,953 | $18,636 | +16c |
+| Will Elon Musk post 420-439 tweets from December 4 to December 11, 2026? | NO | 84c | 0c | 2 | $29,043 | $15,675 | +13c |
+| Will Elon Musk post 440-459 tweets from December 4 to December 11, 2026? | NO | 89c | 1c | 2 | $33,234 | $15,951 | +9c |
+| Will Elon Musk post 460-479 tweets from December 4 to December 11, 2026? | NO | 95c | 1c | 2 | $30,677 | $14,211 | +4c |
+| Democratic 2028 presidential odds 66-68% on December 11? | YES | 86c | 1c | 2 | $8,628 | $1,788 | +0c |
+| Next Israeli government formed by December 11, 2026? | YES | 87c | 2c | 3 | $32,380 | $31,730 | +0c |
+| Will Andi Amran Sulaiman be the next Vice President of Indonesia? | NO | 91c | 3c | 3 | $8,749 | $2,234 | -1c |
+| Will Elon Musk post 40-64 tweets from December 10 to December 12, 2026? | NO | 89c | 2c | 4 | $3,863 | $706 | +0c |
+| Will Elon Musk post 115-139 tweets from December 10 to December 12, 2026? | NO | 84c | 2c | 4 | $3,006 | $1,921 | +0c |
+| Next Israeli government formed by December 12, 2026? | YES | 88c | 1c | 4 | $35,099 | $21,130 | +0c |
+| Will the Republican Party candidate win the 2026 LA-06 House runoff by 12%-16%? | NO | 81c | 1c | 4 | $7,943 | $0 | -2c |
+| Will the Republican Party candidate win the 2026 LA-06 House runoff by 8%-12%? | NO | 83c | 4c | 4 | $8,349 | $1,118 | -0c |
+| Will the Republican Party candidate win the 2026 LA-06 House runoff by 4%-8%? | NO | 96c | 4c | 4 | $10,601 | $339 | -1c |
+| Will the Republican Party candidate win the 2026 LA-05 House runoff by 24%-28%? | NO | 89c | 2c | 4 | $12,461 | $74 | -1c |
+| Will the Republican Party candidate win the 2026 LA-05 House runoff by 20%-24%? | NO | 85c | 2c | 4 | $10,101 | $626 | +0c |
+| Will the Republican Party candidate win the 2026 LA-05 House runoff by 16%-20%? | NO | 83c | 2c | 4 | $2,523 | $10 | +0c |
+| Will the Republican Party candidate win the 2026 LA-05 House runoff by 12%-16%? | NO | 91c | 1c | 4 | $8,862 | $10 | -0c |
+| Will the Republican Party candidate win the 2026 LA-05 House runoff by 0%-4%? | NO | 99c | 4c | 4 | $7,676 | $40 | -1c |
+| Will GPS win fewer than 68 seats in the 2026 Sarawak state election? | NO | 99c | 4c | 4 | $6,438 | $376 | -39c |
+| Netanyahu out by December 13, 2026? | YES | 88c | 2c | 5 | $37,325 | $33,087 | +20c |
+| Israel x Iran ceasefire continues through December 13? | YES | 96c | 0c | 5 | $40,104 | $3,645 | +0c |
+| Will Donald Trump post 40-59 Truth Social posts from December 8 to December 15, 2026? | NO | 94c | 2c | 6 | $2,614 | $62 | +0c |
+| Will Donald Trump post 60-79 Truth Social posts from December 8 to December 15, 2026? | NO | 82c | 2c | 6 | $2,856 | $1,133 | +0c |
+| Will Donald Trump post 100-119 Truth Social posts from December 8 to December 15, 2026? | NO | 83c | 1c | 6 | $2,729 | $705 | +0c |
+| Will Donald Trump post 120-139 Truth Social posts from December 8 to December 15, 2026? | NO | 88c | 1c | 6 | $2,469 | $280 | +0c |
+| Will Donald Trump post 140-159 Truth Social posts from December 8 to December 15, 2026? | NO | 94c | 2c | 6 | $2,162 | $941 | +0c |
+| Will Donald Trump post 160-179 Truth Social posts from December 8 to December 15, 2026? | NO | 95c | 0c | 6 | $2,151 | $410 | +0c |
+| Will Donald Trump post 200+ Truth Social posts from December 8 to December 15, 2026? | NO | 95c | 1c | 6 | $2,702 | $4,982 | +0c |
+| Will Elon Musk post 220-239 tweets from December 8 to December 15, 2026? | NO | 97c | 0c | 6 | $4,062 | $3,408 | +0c |
+| Will Elon Musk post 240-259 tweets from December 8 to December 15, 2026? | NO | 94c | 0c | 6 | $4,013 | $3,735 | +0c |
+| Will Elon Musk post 260-279 tweets from December 8 to December 15, 2026? | NO | 93c | 1c | 6 | $4,681 | $2,178 | +0c |
+| Will Elon Musk post 280-299 tweets from December 8 to December 15, 2026? | NO | 90c | 1c | 6 | $6,637 | $5,113 | +0c |
+| Will Elon Musk post 300-319 tweets from December 8 to December 15, 2026? | NO | 88c | 1c | 6 | $6,216 | $3,235 | +0c |
+| Will Elon Musk post 320-339 tweets from December 8 to December 15, 2026? | NO | 89c | 1c | 6 | $5,992 | $1,615 | +0c |
+| Will Elon Musk post 340-359 tweets from December 8 to December 15, 2026? | NO | 89c | 1c | 6 | $5,650 | $1,752 | +0c |
+| Will Elon Musk post 360-379 tweets from December 8 to December 15, 2026? | NO | 90c | 1c | 6 | $4,710 | $5,564 | +0c |
+| Will Elon Musk post 380-399 tweets from December 8 to December 15, 2026? | NO | 94c | 1c | 6 | $5,141 | $5,324 | +0c |
+| Will Elon Musk post 400-419 tweets from December 8 to December 15, 2026? | NO | 95c | 0c | 6 | $3,952 | $2,098 | +0c |
+| Will Elon Musk post 420-439 tweets from December 8 to December 15, 2026? | NO | 96c | 0c | 6 | $3,704 | $1,803 | +0c |
+| Next Israeli government formed by December 15, 2026? | YES | 95c | 1c | 7 | $55,470 | $21,262 | +17c |
+| Military action against Crimean Bridge by December 15? | NO | 93c | 2c | 7 | $11,051 | $466 | -12c |
 | Russian missile or drone impact in an EU country by December 15, 2026? | NO | 93c | 1c | 7 | $3,431 | $1,915 | -7c |
-| Military action against Saudi Oil Pipeline (East-West) by December 15? | NO | 89c | 3c | 7 | $9,373 | $6 | -4c |
+| Military action against Saudi Oil Pipeline (East-West) by December 15? | NO | 89c | 3c | 7 | $9,313 | $6 | -4c |
+| Will Riyadh airport be closed by December 15, 2026? | NO | 96c | 4c | 7 | $5,708 | $186 | +1c |
 | Will Javier Milei attend the G20 Summit? | YES | 98c | 3c | 7 | $6,022 | $0 | +0c |
-| Will Claudia Sheinbaum attend the G20 Summit? | YES | 98c | 4c | 7 | $6,454 | $158 | +0c |
 | Will Trump and Xi hug at the G20? | NO | 87c | 3c | 7 | $5,533 | $323 | +0c |
-| Will Sergey Lavrov represent Russia at the G20 Summit? | YES | 98c | 3c | 7 | $11,907 | $1,519 | +0c |
-| Will Trump and Xi not shake hands at the G20? | NO | 96c | 4c | 7 | $10,777 | $320 | +0c |
-| Will the Trump and Xi handshake last less than 2 seconds at the G20? | NO | 98c | 3c | 7 | $8,799 | $0 | +0c |
-| Will the Trump and Xi handshake last 2–6 seconds at the G20? | NO | 82c | 2c | 7 | $10,327 | $30 | +0c |
-| Iran full airspace closure by December 15, 2026? | NO | 97c | 0c | 7 | $37,397 | $21,098 | -4c |
-| Israel x Iran ceasefire continues through December 15? | YES | 96c | 1c | 7 | $50,944 | $29,837 | +10c |
-| Will Donald Trump post 40-59 Truth Social posts from December 11 to December 18, 2026? | NO | 94c | 2c | 10 | $2,233 | $1,313 | +0c |
-| Will Donald Trump post 60-79 Truth Social posts from December 11 to December 18, 2026? | NO | 84c | 2c | 10 | $2,821 | $2,400 | +0c |
-| Will Donald Trump post 80-99 Truth Social posts from December 11 to December 18, 2026? | NO | 83c | 3c | 10 | $2,113 | $893 | +0c |
+| Will Sergey Lavrov represent Russia at the G20 Summit? | YES | 98c | 3c | 7 | $11,910 | $1,519 | +0c |
+| Will Trump and Xi not shake hands at the G20? | NO | 96c | 4c | 7 | $11,136 | $320 | +0c |
+| Will the Trump and Xi handshake last less than 2 seconds at the G20? | NO | 98c | 3c | 7 | $8,782 | $0 | +0c |
+| Will the Trump and Xi handshake last 2–6 seconds at the G20? | NO | 82c | 2c | 7 | $10,312 | $30 | +0c |
+| Iran full airspace closure by December 15, 2026? | NO | 97c | 0c | 7 | $37,228 | $21,098 | -4c |
+| Israel x Iran ceasefire continues through December 15? | YES | 96c | 1c | 7 | $52,955 | $29,837 | +10c |
+| Will Donald Trump post 40-59 Truth Social posts from December 11 to December 18, 2026? | NO | 94c | 2c | 10 | $2,204 | $1,313 | +0c |
+| Will Donald Trump post 60-79 Truth Social posts from December 11 to December 18, 2026? | NO | 84c | 2c | 10 | $2,935 | $2,400 | +0c |
+| Will Donald Trump post 80-99 Truth Social posts from December 11 to December 18, 2026? | NO | 83c | 3c | 10 | $2,080 | $893 | +0c |
 
 ## 2. Big recent moves (check the news behind them)
 
@@ -119,58 +119,57 @@ Sum of Yes asks below $1 = buying every Yes costs less than the guaranteed $1 pa
 | Event | Outcomes | Sum of Yes asks | Sum of Yes bids | Liquidity |
 |---|---|---|---|---|
 | Abbotsford-Mission By-Election Winner | 3 | 0.077 | 0.046 | $43,843 |
-| 2027 Mississippi Governor Democratic Nominee | 4 | 0.427 | 0.231 | $14,307 |
-| B.C. Conservative Party Leadership Election Winner | 8 | 0.457 | 0.244 | $59,708 |
-| Next Chairman of the Council of Ministers of Bosnia and Herzegovina? | 18 | 0.644 | 0.073 | $130,609 |
-| Guinea-Bissau Presidential Election | 12 | 0.646 | 0.040 | $68,030 |
-| Guinea-Bissau National People's Assembly Election Winner | 6 | 0.716 | 0.043 | $16,333 |
-| Tlaxcala Governor Election Winner | 15 | 0.920 | 0.739 | $154,367 |
-| Next Senator in Klobuchar's Minnesota seat? | 6 | 0.934 | 0.668 | $30,783 |
-| Republican VP Nominee 2028 | 35 | 0.939 | 0.409 | $2,549,158 |
-| LA-05 House Runoff Margin of Victory | 10 | 0.946 | 0.584 | $83,381 |
-| Melilla Assembly Election Winner | 4 | 0.950 | 0.755 | $28,636 |
+| 2027 Mississippi Governor Democratic Nominee | 4 | 0.427 | 0.231 | $14,000 |
+| B.C. Conservative Party Leadership Election Winner | 8 | 0.457 | 0.244 | $59,716 |
+| Next Chairman of the Council of Ministers of Bosnia and Herzegovina? | 18 | 0.644 | 0.073 | $130,653 |
+| Guinea-Bissau Presidential Election | 12 | 0.646 | 0.040 | $67,956 |
+| Guinea-Bissau National People's Assembly Election Winner | 6 | 0.710 | 0.043 | $16,427 |
+| Tlaxcala Governor Election Winner | 15 | 0.920 | 0.739 | $154,062 |
+| Next Senator in Klobuchar's Minnesota seat? | 6 | 0.934 | 0.668 | $30,780 |
+| Republican VP Nominee 2028 | 35 | 0.939 | 0.409 | $2,555,767 |
+| LA-05 House Runoff Margin of Victory | 10 | 0.946 | 0.591 | $79,452 |
 | Niger, Nigeria Governor Election Winner | 3 | 0.960 | 0.815 | $4,296 |
-| South Carolina Republican Presidential Primary Winner 2028 | 21 | 0.972 | 0.518 | $169,516 |
-| Tucker Carlson 2028 election exact outcome? | 4 | 0.975 | 0.939 | $142,123 |
-| Next Prime Minister of Greece? | 11 | 0.977 | 0.932 | $213,559 |
-| Ebonyi, Nigeria Governor Election Winner | 3 | 0.986 | 0.826 | $18,437 |
-| Marco Rubio 2028 election exact outcome? | 4 | 0.988 | 0.942 | $157,203 |
-| Bank of Korea Decision in February? | 5 | 0.988 | 0.924 | $11,606 |
-| Delta, Nigeria Governor Election Winner | 6 | 0.990 | 0.815 | $42,907 |
-| Ron DeSantis 2028 election exact outcome? | 4 | 0.990 | 0.950 | $163,387 |
-| Republican nomination odds leader on March 31? | 6 | 0.993 | 0.906 | $173,509 |
+| South Carolina Republican Presidential Primary Winner 2028 | 21 | 0.971 | 0.518 | $168,130 |
+| Tucker Carlson 2028 election exact outcome? | 4 | 0.975 | 0.939 | $142,460 |
+| Next Prime Minister of Greece? | 11 | 0.977 | 0.932 | $213,180 |
+| Melilla Assembly Election Winner | 4 | 0.980 | 0.736 | $28,037 |
+| Marco Rubio 2028 election exact outcome? | 4 | 0.988 | 0.942 | $158,791 |
+| Bank of Korea Decision in February? | 5 | 0.988 | 0.924 | $11,980 |
+| Delta, Nigeria Governor Election Winner | 6 | 0.990 | 0.810 | $42,923 |
+| Ron DeSantis 2028 election exact outcome? | 4 | 0.990 | 0.950 | $162,773 |
+| Republican nomination odds leader on March 31? | 6 | 0.993 | 0.906 | $173,727 |
 
 ## 4. Longshots in crowded fields (3-12c Yes; the No side is the favorite)
 
 | Market | Yes | Days left | Liquidity |
 |---|---|---|---|
-| Will Benjamin Netanyahu be the next Prime Minister of Israel? | 4c | -42 | $209,935 |
-| Will Delcy Rodríguez be the leader of Venezuela end of 2026? | 8c | 23 | $151,249 |
-| Will the Fed decrease interest rates by 25 bps after the March 2027 meeting? | 5c | 99 | $136,337 |
-| Will the next US-Iran senior diplomatic meeting take place in Qatar by December 31, 2026? | 5c | 23 | $67,656 |
-| Will no listed leader be out before 2027? | 8c | 23 | $61,736 |
-| JD Vance 2028 presidential odds leader on December 31? | 6c | 22 | $59,797 |
-| Will Israel strike 5 countries in 2026? | 3c | 23 | $49,596 |
-| Ron DeSantis Republican nomination odds runner-up on December 31? | 4c | 22 | $44,987 |
-| Will no next Israeli Minister of Defense be appointed by February 28, 2027? | 3c | 82 | $39,403 |
-| Ron DeSantis Republican nomination odds leader on March 31? | 4c | 112 | $35,461 |
-| Will no next Israeli Minister of Foreign Affairs be appointed by February 28, 2027? | 4c | 82 | $35,332 |
-| Will Elon Musk post 440-459 tweets from December 4 to December 11, 2026? | 11c | 2 | $33,386 |
-| Will Elon Musk post 460-479 tweets from December 4 to December 11, 2026? | 5c | 2 | $30,549 |
-| Will Elon Musk post 340-359 tweets from December 4 to December 11, 2026? | 6c | 2 | $28,163 |
-| Will no next Israeli Minister of Finance be appointed by February 28, 2027? | 4c | 82 | $27,481 |
-| Will Brandon Johnson win the 2027 Chicago mayoral election? | 3c | 119 | $25,174 |
-| Will Viktor Orbán be the next Secretary-General of the United Nations? | 4c | 22 | $22,548 |
-| Will no next Israeli Minister of Justice be appointed by February 28, 2027? | 5c | 82 | $22,037 |
-| Will no next Israeli Minister of Interior be appointed by February 28, 2027? | 4c | 82 | $20,870 |
-| Will the Democratic Party win the popular vote in the 2026 U.S. House of Representatives m | 4c | -35 | $20,626 |
-| Will no Knesset vote of confidence in a new government occur by February 28? | 4c | 82 | $12,827 |
-| Will the Republican Party candidate win the 2026 LA-05 House runoff by 24%-28%? | 12c | 4 | $12,715 |
-| Will there be between 120m and 125m votes cast in the 2026 U.S. House of Representatives m | 4c | -35 | $12,431 |
-| Will Chang Chun win the next Hualien County Magistrate election? | 5c | -10 | $11,063 |
+| Will Benjamin Netanyahu be the next Prime Minister of Israel? | 4c | -42 | $210,353 |
+| Will Delcy Rodríguez be the leader of Venezuela end of 2026? | 8c | 23 | $151,510 |
+| Will the Fed decrease interest rates by 25 bps after the March 2027 meeting? | 5c | 99 | $136,221 |
+| Will the next US-Iran senior diplomatic meeting take place in Qatar by December 31, 2026? | 5c | 23 | $67,457 |
+| Will no listed leader be out before 2027? | 8c | 23 | $62,047 |
+| JD Vance 2028 presidential odds leader on December 31? | 6c | 22 | $59,663 |
+| Will Israel strike 5 countries in 2026? | 3c | 23 | $48,996 |
+| Ron DeSantis Republican nomination odds runner-up on December 31? | 4c | 22 | $43,953 |
+| Will no next Israeli Minister of Defense be appointed by February 28, 2027? | 3c | 82 | $39,016 |
+| Ron DeSantis Republican nomination odds leader on March 31? | 4c | 112 | $35,825 |
+| Will no next Israeli Minister of Foreign Affairs be appointed by February 28, 2027? | 4c | 82 | $35,620 |
+| Will Elon Musk post 440-459 tweets from December 4 to December 11, 2026? | 11c | 2 | $33,234 |
+| Will Elon Musk post 340-359 tweets from December 4 to December 11, 2026? | 6c | 2 | $32,187 |
+| Will Elon Musk post 460-479 tweets from December 4 to December 11, 2026? | 6c | 2 | $30,677 |
+| Will Atiku Abubakar win the 2027 Nigerian Presidential Election? | 4c | 38 | $28,996 |
+| Will no next Israeli Minister of Finance be appointed by February 28, 2027? | 4c | 82 | $28,942 |
+| Will Brandon Johnson win the 2027 Chicago mayoral election? | 3c | 119 | $25,173 |
+| Will the Democratic Party win the popular vote in the 2026 U.S. House of Representatives m | 4c | -35 | $23,973 |
+| Will no next Israeli Minister of Justice be appointed by February 28, 2027? | 5c | 82 | $22,014 |
+| Will Viktor Orbán be the next Secretary-General of the United Nations? | 4c | 22 | $21,989 |
+| Will no next Israeli Minister of Interior be appointed by February 28, 2027? | 4c | 82 | $20,921 |
+| Will no Knesset vote of confidence in a new government occur by February 28? | 4c | 82 | $12,826 |
+| Will the Republican Party candidate win the 2026 LA-05 House runoff by 24%-28%? | 12c | 4 | $12,461 |
+| Will Chang Chun win the next Hualien County Magistrate election? | 5c | -10 | $11,250 |
+| Will Trump and Xi not shake hands at the G20? | 5c | 7 | $11,136 |
 | Will Chima Boms win the 2027 Rivers State gubernatorial election? | 4c | 60 | $10,923 |
-| Will Trump and Xi not shake hands at the G20? | 5c | 7 | $10,777 |
-| Will the Republican Party candidate win the 2026 LA-06 House runoff by 4%-8%? | 5c | 4 | $10,637 |
+| Will the Republican Party candidate win the 2026 LA-06 House runoff by 4%-8%? | 5c | 4 | $10,601 |
+| Will there be between 120m and 125m votes cast in the 2026 U.S. House of Representatives m | 4c | -35 | $10,157 |
 | Will PAIS gain the most seats in the 2027 Salvadoran legislative election? | 3c | 82 | $9,417 |
 | Will Salvadoran Democracy (DS) win the second most seats in the 2027 Salvadoran legislativ | 3c | 82 | $9,336 |
-| Will FPS win the second most seats in the 2027 Salvadoran legislative election? | 3c | 82 | $9,206 |

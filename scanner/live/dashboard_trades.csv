@@ -401,15 +401,15 @@ Polymarket favorite,Polymarket: sports v3,2026-12-07T23:47,2026-12-08T06:32,7279
 Polymarket favorite,Polymarket: economics,2026-12-08T00:02,,4393418,Will the Bank of Canada increase the target for the overnight rate by 25 bps at the December interest rate announcement?,YES,Yes,0.966,10,9.66,24.0,open,,,
 Polymarket favorite,Polymarket: economics,2026-12-08T00:02,,4393420,Will the Bank of Canada make no change to the target for the overnight rate at the December interest rate announcement?,NO,No,0.966,10,9.66,24.0,open,,,
 Polymarket favorite,Polymarket: economics,2026-12-08T00:02,,4393678,No change in Reserve Bank of New Zealand's interest rates at the December 2026 meeting?,NO,No,0.961,10,9.61,24.0,open,,,
-Polymarket favorite,Polymarket: economics,2026-12-08T00:02,,4393683,Reserve Bank of New Zealand increases interest rates by 25 bps at the December 2026 meeting?,YES,Yes,0.94,10,9.41,24.0,open,,,
+Polymarket favorite,Polymarket: economics,2026-12-08T00:02,2026-12-09T03:17,4393683,Reserve Bank of New Zealand increases interest rates by 25 bps at the December 2026 meeting?,YES,Yes,0.94,10,9.41,24.0,settled,Yes,1,0.59
 Polymarket favorite,Polymarket: sports v3,2026-12-08T00:02,2026-12-09T01:47,6966506,Bruins vs. Panthers: O/U 4.5,0,Over,0.77,12,9.38,24.0,settled,Over,1,2.62
 Polymarket favorite,Polymarket: sports v3,2026-12-08T00:02,2026-12-09T02:02,6966509,Bruins vs. Panthers: O/U 7.5,1,Under,0.78,12,9.49,24.0,settled,Over,0,-9.49
 Polymarket favorite,Polymarket: sports v3,2026-12-08T00:02,2026-12-09T02:32,6966516,Ducks vs. Senators: O/U 4.5,0,Over,0.82,12,9.95,24.0,settled,Over,1,2.05
 Polymarket favorite,Polymarket: sports v3,2026-12-08T00:02,2026-12-09T03:02,6966519,Ducks vs. Senators: O/U 7.5,1,Under,0.72,13,9.54,24.0,settled,Under,1,3.46
-Polymarket favorite,Polymarket: sports v3,2026-12-08T00:02,,6966524,Golden Knights vs. Canadiens: O/U 7.5,1,Under,0.76,13,10.04,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-08T00:02,,6966525,Rangers vs. Hurricanes,1,Hurricanes,0.75,13,9.91,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-08T00:02,2026-12-09T03:17,6966524,Golden Knights vs. Canadiens: O/U 7.5,1,Under,0.76,13,10.04,24.0,settled,Over,0,-10.04
+Polymarket favorite,Polymarket: sports v3,2026-12-08T00:02,2026-12-09T03:17,6966525,Rangers vs. Hurricanes,1,Hurricanes,0.75,13,9.91,24.0,settled,Hurricanes,1,3.09
 Polymarket favorite,Polymarket: sports v3,2026-12-08T00:02,2026-12-09T02:47,6966526,Rangers vs. Hurricanes: O/U 4.5,0,Over,0.8,12,9.72,24.0,settled,Over,1,2.28
-Polymarket favorite,Polymarket: sports v3,2026-12-08T00:02,,6966529,Rangers vs. Hurricanes: O/U 7.5,1,Under,0.75,13,9.91,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-08T00:02,2026-12-09T03:17,6966529,Rangers vs. Hurricanes: O/U 7.5,1,Under,0.75,13,9.91,24.0,settled,Under,1,3.09
 Polymarket favorite,Polymarket: sports v3,2026-12-08T00:02,2026-12-09T01:47,6966531,Flyers vs. Jets: O/U 4.5,0,Over,0.78,12,9.49,24.0,settled,Over,1,2.51
 Polymarket favorite,Polymarket: sports v3,2026-12-08T00:02,2026-12-09T03:02,6966534,Flyers vs. Jets: O/U 7.5,1,Under,0.77,12,9.38,24.0,settled,Under,1,2.62
 Polymarket favorite,Polymarket: sports v3,2026-12-08T00:02,2026-12-08T04:32,7280959,Exact Margin: Seahawks by 1-6,NO,No,0.81,12,9.83,1.2,settled,No,1,2.17
@@ -422,8 +422,8 @@ Polymarket favorite,Polymarket: sports v3,2026-12-08T00:17,2026-12-09T02:02,6966
 Polymarket favorite,Polymarket: sports v3,2026-12-08T00:17,,7302528,LIU Sharks vs. Notre Dame Fighting Irish,1,Notre Dame Fighting Irish,0.979,10,9.8,23.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-08T00:17,,7302589,Albany Great Danes vs. Cornell Big Red,1,Cornell Big Red,0.88,11,9.75,23.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-08T00:17,,7302592,Hofstra Pride vs. Columbia Lions,1,Columbia Lions,0.71,14,10.14,23.7,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-08T00:32,,6966511,Blackhawks vs. Penguins: O/U 4.5,0,Over,0.83,12,10.06,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-08T00:32,,6966514,Blackhawks vs. Penguins: O/U 7.5,1,Under,0.73,13,9.67,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-08T00:32,2026-12-09T03:17,6966511,Blackhawks vs. Penguins: O/U 4.5,0,Over,0.83,12,10.06,24.0,settled,Over,1,1.94
+Polymarket favorite,Polymarket: sports v3,2026-12-08T00:32,2026-12-09T03:17,6966514,Blackhawks vs. Penguins: O/U 7.5,1,Under,0.73,13,9.67,24.0,settled,Over,0,-9.67
 Polymarket favorite,Polymarket: sports v3,2026-12-08T00:32,,7302533,Loyola Maryland Greyhounds vs. Manhattan Jaspers,1,Manhattan Jaspers,0.75,13,9.91,23.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-08T00:32,,7302586,Bryant Bulldogs vs. Kentucky Wildcats,1,Kentucky Wildcats,0.979,10,9.8,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-08T00:47,2026-12-09T03:02,7302824,Merrimack College Warriors vs. Bryant Bulldogs (W),1,Bryant Bulldogs,0.97,10,9.71,22.2,settled,Bryant Bulldogs,1,0.29

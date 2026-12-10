@@ -589,7 +589,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,,7336529,California B
 Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,2026-12-10T04:32,7336530,The Citadel Bulldogs vs. Georgia Tech Yellow Jackets,1,Georgia Tech Yellow Jackets,0.93,10,9.34,5.0,settled,Georgia Tech Yellow Jackets,1,0.66
 Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,2026-12-10T03:47,7336550,Eastern Illinois Panthers vs. Kansas City Roos,1,Kansas City Roos,0.85,11,9.43,4.5,settled,Kansas City Roos,1,1.57
 Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,2026-12-10T04:47,7336552,Campbell Fighting Camels vs. Davidson Wildcats,1,Davidson Wildcats,0.86,11,9.54,5.5,settled,Davidson Wildcats,1,1.46
-Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,,7336554,Southeast Missouri State Redhawks vs. Southern Illinois Salukis,1,Southern Illinois Salukis,0.85,11,9.43,6.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,2026-12-10T05:19,7336554,Southeast Missouri State Redhawks vs. Southern Illinois Salukis,1,Southern Illinois Salukis,0.85,11,9.43,6.0,settled,Southern Illinois Salukis,1,1.57
 Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,,7336559,Duquesne Dukes vs. Robert Morris Colonials,0,Duquesne Dukes,0.83,12,10.06,6.5,open,,,
 Polymarket favorite,Polymarket: economics,2026-12-09T19:17,,7104712,Hike 25 bps or No change favored for January Fed on December 10?,0,Hike 25 bps,0.71,14,9.98,21.7,open,,,
 Polymarket favorite,Polymarket: economics,2026-12-09T19:47,,6971956,Will November 2026 Core CPI MoM be 0.4%?,NO,No,0.98,10,9.8,17.7,open,,,
@@ -604,7 +604,7 @@ Favorite rule,Trump approval,2026-12-09T22:32,,KXTRUMPAPPROVE-26DEC10-E38.3,"Wil
 Gas trader,Gas daily (national),2026-12-09T22:46,,KXAAAGASD-26DEC10-3.4650,Above 3.4650,NO,NO,0.72,13,9.55,,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-09T23:02,,4425436,Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026?,NO,No,0.98,10,9.8,5.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-09T23:02,2026-12-10T04:47,7336874,Iowa State Cyclones vs. Iowa Hawkeyes (W),1,Iowa Hawkeyes,0.96,10,9.62,2.0,settled,Iowa Hawkeyes,1,0.38
-Polymarket favorite,Polymarket: sports v3,2026-12-09T23:02,,7336884,Utah State Aggies vs. Utah Valley Wolverines (W),1,Utah Valley Wolverines,0.84,11,9.33,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T23:02,2026-12-10T05:19,7336884,Utah State Aggies vs. Utah Valley Wolverines (W),1,Utah Valley Wolverines,0.84,11,9.33,2.0,settled,Utah Valley Wolverines,1,1.67
 Polymarket favorite,Polymarket: sports v3,2026-12-09T23:02,,7336899,Kansas City Roos vs. Air Force Falcons (W),1,Air Force Falcons,0.8,12,9.72,2.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-09T23:02,,7363996,Central Michigan Chippewas vs. Purdue Boilermakers (W),1,Purdue Boilermakers,0.98,10,9.81,17.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-09T23:32,,7380564,Will Kerala Blasters FC vs. SC Delhi end in a draw?,NO,No,0.75,13,9.91,12.0,open,,,
@@ -636,3 +636,24 @@ Polymarket favorite,Polymarket: sports v3,2026-12-10T02:32,,7363970,Army Black K
 Polymarket favorite,Polymarket: sports v3,2026-12-10T03:02,,7363702,Southeastern Louisiana Lions vs. California Golden Bears,1,California Golden Bears,0.966,10,9.68,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-10T04:02,,7364005,Louisiana Tech Bulldogs vs. Stephen F. Austin Lumberjacks (W),0,Louisiana Tech Bulldogs,0.82,12,9.95,20.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-10T04:17,,7364003,Georgetown Hoyas vs. St. John's Red Storm (W),1,St. John's Red Storm,0.83,12,10.06,19.7,open,,,
+Favorite rule,Rain,2026-12-10T05:02,,KXRAIN-26DEC10-TTN,"Will it rain in Trenton on Dec 10, 2026?",NO,No rain,0.8,12,9.74,24.0,open,,,
+Favorite rule,Rain,2026-12-10T05:02,,KXRAIN-26DEC10-TPA,"Will it rain in Tampa on Dec 10, 2026?",YES,Rain,0.98,10,9.82,24.0,open,,,
+Favorite rule,Rain,2026-12-10T05:02,,KXRAIN-26DEC10-SDF,"Will it rain in Louisville on Dec 10, 2026?",YES,Rain,0.71,14,10.15,24.0,open,,,
+Favorite rule,Rain,2026-12-10T05:02,,KXRAIN-26DEC10-PIT,"Will it rain in Pittsburgh on Dec 10, 2026?",NO,No rain,0.77,12,9.39,24.0,open,,,
+Favorite rule,Rain,2026-12-10T05:02,,KXRAIN-26DEC10-NYC,"Will it rain in New York City on Dec 10, 2026?",NO,No rain,0.95,10,9.54,24.0,open,,,
+Favorite rule,Rain,2026-12-10T05:02,,KXRAIN-26DEC10-MIA,"Will it rain in Miami on Dec 10, 2026?",NO,No rain,0.72,13,9.55,24.0,open,,,
+Favorite rule,Rain,2026-12-10T05:02,,KXRAIN-26DEC10-EWR,"Will it rain in Newark on Dec 10, 2026?",NO,No rain,0.96,10,9.63,24.0,open,,,
+Favorite rule,Rain,2026-12-10T05:02,,KXRAIN-26DEC10-DTW,"Will it rain in Detroit on Dec 10, 2026?",NO,No rain,0.96,10,9.63,24.0,open,,,
+Favorite rule,Rain,2026-12-10T05:02,,KXRAIN-26DEC10-DC,"Will it rain in Washington DC on Dec 10, 2026?",NO,No rain,0.76,13,10.05,24.0,open,,,
+Favorite rule,Rain,2026-12-10T05:02,,KXRAIN-26DEC10-CMH,"Will it rain in Columbus on Dec 10, 2026?",NO,No rain,0.92,10,9.26,24.0,open,,,
+Favorite rule,Rain,2026-12-10T05:02,,KXRAIN-26DEC10-CLE,"Will it rain in Cleveland on Dec 10, 2026?",NO,No rain,0.98,10,9.82,24.0,open,,,
+Rain storm filter,Rain,2026-12-10T05:03,,KXRAIN-26DEC10-NYC,Rain in NYC on 2026-12-10,NO,No rain,0.95,10,9.54,23.9,open,,,
+Rain storm filter,Rain,2026-12-10T05:03,,KXRAIN-26DEC10-MIA,Rain in MIA on 2026-12-10,NO,No rain,0.71,14,10.15,23.9,open,,,
+Rain storm filter,Rain,2026-12-10T05:03,,KXRAIN-26DEC10-EWR,Rain in EWR on 2026-12-10,NO,No rain,0.96,10,9.63,23.9,open,,,
+Rain storm filter,Rain,2026-12-10T05:03,,KXRAIN-26DEC10-DC,Rain in DC on 2026-12-10,NO,No rain,0.75,13,9.93,23.9,open,,,
+Rain storm filter,Rain,2026-12-10T05:03,,KXRAIN-26DEC10-CMH,Rain in CMH on 2026-12-10,NO,No rain,0.92,10,9.26,23.9,open,,,
+Rain storm filter,Rain,2026-12-10T05:03,,KXRAIN-26DEC10-CLE,Rain in CLE on 2026-12-10,NO,No rain,0.98,10,9.82,23.9,open,,,
+Polymarket favorite,Polymarket: economics,2026-12-10T05:19,,7001284,Will November 2026 CPI MoM be -0.3% or lower?,NO,No,0.972,10,9.72,23.7,open,,,
+Polymarket favorite,Polymarket: economics,2026-12-10T05:19,,7001285,Will November 2026 CPI MoM be -0.2%?,NO,No,0.76,13,9.91,23.7,open,,,
+Polymarket favorite,Polymarket: economics,2026-12-10T05:19,,7001287,Will November 2026 CPI MoM be 0.0%?,NO,No,0.82,12,9.86,23.7,open,,,
+Polymarket favorite,Polymarket: economics,2026-12-10T05:19,,7001288,Will November 2026 CPI MoM be 0.1%?,NO,No,0.969,10,9.69,23.7,open,,,

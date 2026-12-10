@@ -142,3 +142,5 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-10T05:47:03+00:00,demo,KXRAIN-26DEC10-PHIL,no,0.81,12,pb-f432336a1f73391238bbc9c5,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
 2026-12-10T06:02:02+00:00,demo,KXRAIN-26DEC10-STL,yes,0.88,11,pb-d2d288b18a2debdca52d7387,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
 2026-12-10T06:02:03+00:00,demo,KXRAIN-26DEC10-ORL,yes,0.72,13,pb-e439fcf65c841c99b192fdb4,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-10T06:32:03+00:00,demo,KXRAIN-26DEC10-CHI,no,0.76,13,pb-625a7af9efd119ef8b1f8188,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-10T06:32:04+00:00,demo,KXRAIN-26DEC10-ATL,no,0.7,14,pb-2244a04b186f41bb3e589371,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,

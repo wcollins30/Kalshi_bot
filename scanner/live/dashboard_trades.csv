@@ -583,7 +583,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,2026-12-10T04:32,7336
 Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,,7336493,New Mexico State Aggies vs. Saint Mary's Gaels,1,Saint Mary's Gaels,0.94,10,9.43,8.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,,7336494,Loyola Marymount Lions vs. Nevada Wolf Pack,1,Nevada Wolf Pack,0.89,11,9.85,8.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,2026-12-10T04:02,7336496,American Eagles vs. George Washington Revolutionaries,1,George Washington Revolutionaries,0.91,10,9.14,5.0,settled,George Washington Revolutionaries,1,0.85
-Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,,7336502,Northeastern Huskies vs. Boston College Eagles,1,Boston College Eagles,0.93,10,9.34,7.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,2026-12-10T06:04,7336502,Northeastern Huskies vs. Boston College Eagles,1,Boston College Eagles,0.93,10,9.34,7.0,settled,Boston College Eagles,1,0.66
 Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,2026-12-10T04:17,7336513,Coastal Carolina Chanticleers vs. East Carolina Pirates,1,East Carolina Pirates,0.7,14,10.01,5.0,settled,Coastal Carolina Chanticleers,0,-10.01
 Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,,7336529,California Baptist Lancers vs. Utah Utes,1,Utah Utes,0.89,11,9.85,7.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,2026-12-10T04:32,7336530,The Citadel Bulldogs vs. Georgia Tech Yellow Jackets,1,Georgia Tech Yellow Jackets,0.93,10,9.34,5.0,settled,Georgia Tech Yellow Jackets,1,0.66
@@ -662,3 +662,5 @@ Favorite rule,Trump approval,2026-12-10T05:32,,KXTRUMPAPPROVE-26DEC10-U38.1,"Wil
 Rain storm filter,Rain,2026-12-10T05:32,,KXRAIN-26DEC10-WPB,Rain in WPB on 2026-12-10,NO,No rain,0.73,13,9.67,23.5,open,,,
 Favorite rule,Rain,2026-12-10T05:47,,KXRAIN-26DEC10-PHIL,"Will it rain in Philadelphia on Dec 10, 2026?",NO,No rain,0.81,12,9.85,23.2,open,,,
 Rain storm filter,Rain,2026-12-10T05:47,,KXRAIN-26DEC10-PHIL,Rain in PHIL on 2026-12-10,NO,No rain,0.81,12,9.85,23.2,open,,,
+Favorite rule,Rain,2026-12-10T06:02,,KXRAIN-26DEC10-STL,"Will it rain in St. Louis on Dec 10, 2026?",YES,Rain,0.88,11,9.77,24.0,open,,,
+Favorite rule,Rain,2026-12-10T06:02,,KXRAIN-26DEC10-ORL,"Will it rain in Orlando on Dec 10, 2026?",YES,Rain,0.72,13,9.55,23.0,open,,,

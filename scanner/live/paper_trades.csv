@@ -261,3 +261,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-10T18:02:00+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC11,KXTRUMPAPPROVE-26DEC11-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 11, 2026?",NO,0.98,10,0.02,9.82,255.4,0.05,23.9,open,,,,,,,
 2026-12-10T18:17:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC11,KXTRUMPAPPROVE-26DEC11-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 11, 2026?",NO,0.94,10,0.04,9.44,76.3,0.04,23.7,open,,,,,,,
 2026-12-10T18:32:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC11,KXTRUMPAPPROVE-26DEC11-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 11, 2026?",NO,0.84,11,0.11,9.35,129.3,0.05,23.4,open,,,,,,,
+2026-12-10T19:47:31+00:00,KXRAIN,KXRAIN-26DEC10,KXRAIN-26DEC10-IND,"Will it rain in Indianapolis on Dec 10, 2026?",YES,0.7,14,0.21,10.01,21.0,0.03,9.2,open,,,,20,0.4,34,34

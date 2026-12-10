@@ -1,3 +1,3 @@
-2026-12-10T23:22+00:00 polymarket=19435 kalshi=20026 pairs=42 locked_edge>0=9
+2026-12-10T23:25+00:00 polymarket=18714 kalshi=20029 pairs=43 locked_edge>0=10
 sample kalshi: New England wins New England || Kansas City wins Kansas City || Minnesota wins Minnesota || Detroit wins Detroit || Las Vegas wins Las Vegas
 sample polymarket: Dota 2: Natus Vincere vs Team Liquid - Game 1 Winner Game 1 Winner || Games Total: O/U 2.5 O/U 2.5 Games || Total Kills Over/Under 55.5 in Game 2? Total Kills Over/Under 55.5 in Game 2? || Total Kills Over/Under 50.5 in Game 2? Total Kills Over/Under 50.5 in Game 2? || Total Kills Over/Under 60.5 in Game 2? Total Kills Over/Under 60.5 in Game 2?

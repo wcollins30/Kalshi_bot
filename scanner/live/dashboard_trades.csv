@@ -605,7 +605,7 @@ Gas trader,Gas daily (national),2026-12-09T22:46,,KXAAAGASD-26DEC10-3.4650,Above
 Polymarket favorite,Polymarket: culture,2026-12-09T23:02,,4425436,Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026?,NO,No,0.98,10,9.8,5.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-09T23:02,2026-12-10T04:47,7336874,Iowa State Cyclones vs. Iowa Hawkeyes (W),1,Iowa Hawkeyes,0.96,10,9.62,2.0,settled,Iowa Hawkeyes,1,0.38
 Polymarket favorite,Polymarket: sports v3,2026-12-09T23:02,2026-12-10T05:19,7336884,Utah State Aggies vs. Utah Valley Wolverines (W),1,Utah Valley Wolverines,0.84,11,9.33,2.0,settled,Utah Valley Wolverines,1,1.67
-Polymarket favorite,Polymarket: sports v3,2026-12-09T23:02,,7336899,Kansas City Roos vs. Air Force Falcons (W),1,Air Force Falcons,0.8,12,9.72,2.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T23:02,2026-12-10T05:32,7336899,Kansas City Roos vs. Air Force Falcons (W),1,Air Force Falcons,0.8,12,9.72,2.5,settled,Air Force Falcons,1,2.28
 Polymarket favorite,Polymarket: sports v3,2026-12-09T23:02,,7363996,Central Michigan Chippewas vs. Purdue Boilermakers (W),1,Purdue Boilermakers,0.98,10,9.81,17.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-09T23:32,,7380564,Will Kerala Blasters FC vs. SC Delhi end in a draw?,NO,No,0.75,13,9.91,12.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-09T23:32,,7380565,Will SC Delhi win on 2026-12-10?,NO,No,0.75,13,9.91,12.0,open,,,
@@ -657,3 +657,6 @@ Polymarket favorite,Polymarket: economics,2026-12-10T05:19,,7001284,Will Novembe
 Polymarket favorite,Polymarket: economics,2026-12-10T05:19,,7001285,Will November 2026 CPI MoM be -0.2%?,NO,No,0.76,13,9.91,23.7,open,,,
 Polymarket favorite,Polymarket: economics,2026-12-10T05:19,,7001287,Will November 2026 CPI MoM be 0.0%?,NO,No,0.82,12,9.86,23.7,open,,,
 Polymarket favorite,Polymarket: economics,2026-12-10T05:19,,7001288,Will November 2026 CPI MoM be 0.1%?,NO,No,0.969,10,9.69,23.7,open,,,
+Favorite rule,Rain,2026-12-10T05:32,,KXRAIN-26DEC10-WPB,"Will it rain in West Palm Beach on Dec 10, 2026?",NO,No rain,0.73,13,9.67,23.5,open,,,
+Favorite rule,Trump approval,2026-12-10T05:32,,KXTRUMPAPPROVE-26DEC10-U38.1,"Will Trump's RCP approval average be below 38.1 on Dec 10, 2026?",NO,NO,0.94,10,9.44,12.4,open,,,
+Rain storm filter,Rain,2026-12-10T05:32,,KXRAIN-26DEC10-WPB,Rain in WPB on 2026-12-10,NO,No rain,0.73,13,9.67,23.5,open,,,

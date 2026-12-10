@@ -240,3 +240,5 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-10T05:02:01+00:00,KXRAIN,KXRAIN-26DEC10,KXRAIN-26DEC10-DC,"Will it rain in Washington DC on Dec 10, 2026?",NO,0.76,13,0.17,10.05,145.72,0.01,24.0,open,,,,,,40,40
 2026-12-10T05:02:01+00:00,KXRAIN,KXRAIN-26DEC10,KXRAIN-26DEC10-CMH,"Will it rain in Columbus on Dec 10, 2026?",NO,0.92,10,0.06,9.26,527.0,0.01,24.0,open,,,,,,26,14
 2026-12-10T05:02:01+00:00,KXRAIN,KXRAIN-26DEC10,KXRAIN-26DEC10-CLE,"Will it rain in Cleveland on Dec 10, 2026?",NO,0.98,10,0.02,9.82,299.0,0.01,24.0,open,,,,,,33,10
+2026-12-10T05:32:00+00:00,KXRAIN,KXRAIN-26DEC10,KXRAIN-26DEC10-WPB,"Will it rain in West Palm Beach on Dec 10, 2026?",NO,0.73,13,0.18,9.67,1226.0,0.01,23.5,open,,,,9,0.0,19,19
+2026-12-10T05:32:00+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC10,KXTRUMPAPPROVE-26DEC10-U38.1,"Will Trump's RCP approval average be below 38.1 on Dec 10, 2026?",NO,0.94,10,0.04,9.44,242.01,0.04,12.4,open,,,,,,,

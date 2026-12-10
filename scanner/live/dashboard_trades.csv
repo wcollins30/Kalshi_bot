@@ -578,7 +578,7 @@ Polymarket favorite,Polymarket: economics,2026-12-09T19:02,,6971967,Will Novembe
 Polymarket favorite,Polymarket: economics,2026-12-09T19:02,,7004031,Will annual inflation be 3.5% in November?,NO,No,0.93,10,9.31,18.5,open,,,
 Polymarket favorite,Polymarket: economics,2026-12-09T19:02,,7004032,Will annual inflation be 3.6% in November?,NO,No,0.74,13,9.65,18.5,open,,,
 Polymarket favorite,Polymarket: economics,2026-12-09T19:02,,7004034,Will annual inflation be 3.8% in November?,NO,No,0.84,11,9.26,18.5,open,,,
-Polymarket favorite,Polymarket: tech,2026-12-09T19:02,,7319585,"Next Grok Model (4.8+) released by December 9, 2026?",NO,No,0.9,11,9.96,9.9,open,,,
+Polymarket favorite,Polymarket: tech,2026-12-09T19:02,2026-12-10T07:02,7319585,"Next Grok Model (4.8+) released by December 9, 2026?",NO,No,0.9,11,9.96,9.9,settled,No,1,1.04
 Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,2026-12-10T04:32,7336492,Jacksonville Dolphins vs. South Florida Bulls,1,South Florida Bulls,0.953,10,9.55,5.0,settled,South Florida Bulls,1,0.45
 Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,,7336493,New Mexico State Aggies vs. Saint Mary's Gaels,1,Saint Mary's Gaels,0.94,10,9.43,8.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,,7336494,Loyola Marymount Lions vs. Nevada Wolf Pack,1,Nevada Wolf Pack,0.89,11,9.85,8.0,open,,,
@@ -667,3 +667,5 @@ Favorite rule,Rain,2026-12-10T06:02,,KXRAIN-26DEC10-ORL,"Will it rain in Orlando
 Favorite rule,Rain,2026-12-10T06:32,,KXRAIN-26DEC10-CHI,"Will it rain in Chicago on Dec 10, 2026?",NO,No rain,0.76,13,10.05,23.5,open,,,
 Favorite rule,Rain,2026-12-10T06:32,,KXRAIN-26DEC10-ATL,"Will it rain in Atlanta on Dec 10, 2026?",NO,No rain,0.7,14,10.01,22.5,open,,,
 Favorite rule,Trump approval,2026-12-10T06:47,,KXTRUMPAPPROVE-26DEC10-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 10, 2026?",NO,NO,0.87,11,9.66,11.2,open,,,
+Favorite rule,Rain,2026-12-10T07:02,,KXRAIN-26DEC10-MKE,"Will it rain in Milwaukee on Dec 10, 2026?",NO,No rain,0.72,13,9.55,23.0,open,,,
+Rain storm filter,Rain,2026-12-10T07:02,,KXRAIN-26DEC10-DTW,Rain in DTW on 2026-12-10,NO,No rain,0.97,10,9.73,22.0,open,,,

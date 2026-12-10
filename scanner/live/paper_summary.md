@@ -1,6 +1,6 @@
 # Favorite rule, all live categories: PAPER results
 
-Updated 2026-12-10T17:47+00:00. $10 per trade, live prices.
+Updated 2026-12-10T18:02+00:00. $10 per trade, live prices.
 
 - Settled: 225 trades, won 204, P&L $35.63 (+1.6%)
   - KXBBSINGLE: 1 trades, won 1, P&L $0.18
@@ -14,4 +14,4 @@ Updated 2026-12-10T17:47+00:00. $10 per trade, live prices.
   - KXTSAW: 2 trades, won 1, P&L $-9.97
     - KXRAIN 'rain' bets: 45 trades, won 41, P&L $7.80
     - KXRAIN 'no rain' bets: 78 trades, won 70, P&L $36.18
-- Open: 34
+- Open: 35

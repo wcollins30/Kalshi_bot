@@ -588,7 +588,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,2026-12-10T04:17,7336
 Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,,7336529,California Baptist Lancers vs. Utah Utes,1,Utah Utes,0.89,11,9.85,7.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,2026-12-10T04:32,7336530,The Citadel Bulldogs vs. Georgia Tech Yellow Jackets,1,Georgia Tech Yellow Jackets,0.93,10,9.34,5.0,settled,Georgia Tech Yellow Jackets,1,0.66
 Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,2026-12-10T03:47,7336550,Eastern Illinois Panthers vs. Kansas City Roos,1,Kansas City Roos,0.85,11,9.43,4.5,settled,Kansas City Roos,1,1.57
-Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,,7336552,Campbell Fighting Camels vs. Davidson Wildcats,1,Davidson Wildcats,0.86,11,9.54,5.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,2026-12-10T04:47,7336552,Campbell Fighting Camels vs. Davidson Wildcats,1,Davidson Wildcats,0.86,11,9.54,5.5,settled,Davidson Wildcats,1,1.46
 Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,,7336554,Southeast Missouri State Redhawks vs. Southern Illinois Salukis,1,Southern Illinois Salukis,0.85,11,9.43,6.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,,7336559,Duquesne Dukes vs. Robert Morris Colonials,0,Duquesne Dukes,0.83,12,10.06,6.5,open,,,
 Polymarket favorite,Polymarket: economics,2026-12-09T19:17,,7104712,Hike 25 bps or No change favored for January Fed on December 10?,0,Hike 25 bps,0.71,14,9.98,21.7,open,,,
@@ -596,14 +596,14 @@ Polymarket favorite,Polymarket: economics,2026-12-09T19:47,,6971956,Will Novembe
 Gas trader,Gas state change,2026-12-09T20:31,,KXAAAGASCDNV-26DEC10-SD,:: Above $4.4271 through $4.4371/gal,NO,NO,0.9,11,9.97,,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-09T20:32,2026-12-10T04:02,7336556,Michigan Wolverines vs. Rutgers Scarlet Knights,0,Michigan Wolverines,0.7,14,10.01,3.0,settled,Rutgers Scarlet Knights,0,-10.01
 Favorite rule,TSA daily,2026-12-09T20:47,,KXTSAD-26DEC09-T2000000,"At least 2,000,000 passengers TSA passenger screenings on December 09, 2026?",YES,YES,0.95,10,9.54,15.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-09T21:02,,7336563,UT Arlington Mavericks vs. Stephen F. Austin Lumberjacks,1,Stephen F. Austin Lumberjacks,0.74,13,9.79,3.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T21:02,2026-12-10T04:47,7336563,UT Arlington Mavericks vs. Stephen F. Austin Lumberjacks,1,Stephen F. Austin Lumberjacks,0.74,13,9.79,3.5,settled,Stephen F. Austin Lumberjacks,1,3.21
 Polymarket favorite,Polymarket: sports v3,2026-12-09T21:02,,7336564,Prairie View A&M Panthers vs. Pepperdine Waves,1,Pepperdine Waves,0.95,10,9.53,5.5,open,,,
 Polymarket favorite,Polymarket: economics,2026-12-09T21:17,,6971965,Will November 2026 Core CPI YoY be 2.8%?,NO,No,0.7,14,9.84,16.2,open,,,
 Gas trader,Gas daily (national),2026-12-09T22:01,,KXAAAGASD-26DEC10-3.4700,Above 3.4700,NO,NO,0.98,10,9.82,,open,,,
 Favorite rule,Trump approval,2026-12-09T22:32,,KXTRUMPAPPROVE-26DEC10-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 10, 2026?",NO,NO,0.87,11,9.66,19.4,open,,,
 Gas trader,Gas daily (national),2026-12-09T22:46,,KXAAAGASD-26DEC10-3.4650,Above 3.4650,NO,NO,0.72,13,9.55,,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-09T23:02,,4425436,Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026?,NO,No,0.98,10,9.8,5.9,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-09T23:02,,7336874,Iowa State Cyclones vs. Iowa Hawkeyes (W),1,Iowa Hawkeyes,0.96,10,9.62,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-09T23:02,2026-12-10T04:47,7336874,Iowa State Cyclones vs. Iowa Hawkeyes (W),1,Iowa Hawkeyes,0.96,10,9.62,2.0,settled,Iowa Hawkeyes,1,0.38
 Polymarket favorite,Polymarket: sports v3,2026-12-09T23:02,,7336884,Utah State Aggies vs. Utah Valley Wolverines (W),1,Utah Valley Wolverines,0.84,11,9.33,2.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-09T23:02,,7336899,Kansas City Roos vs. Air Force Falcons (W),1,Air Force Falcons,0.8,12,9.72,2.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-09T23:02,,7363996,Central Michigan Chippewas vs. Purdue Boilermakers (W),1,Purdue Boilermakers,0.98,10,9.81,17.0,open,,,

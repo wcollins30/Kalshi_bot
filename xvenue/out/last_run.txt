@@ -1,3 +1,3 @@
-2026-12-10T00:44+00:00 polymarket=17934 kalshi=17429 pairs=20 locked_edge>0=10
+2026-12-10T03:31+00:00 polymarket=18217 kalshi=17488 pairs=22 locked_edge>0=13
 sample kalshi: New England wins New England || Kansas City wins Kansas City || Minnesota wins Minnesota || Detroit wins Detroit || Las Vegas wins Las Vegas
-sample polymarket: Total Kills Over/Under 55.5 in Game 1? Total Kills Over/Under 55.5 in Game 1? || Total Kills Over/Under 55.5 in Game 2? Total Kills Over/Under 55.5 in Game 2? || Will Jeremy Hansen be TIME Person of the Year 2026? Jeremy Hansen || Will Bad Bunny be TIME Person of the Year 2026? Bad Bunny || Will Benjamin Netanyahu be TIME Person of the Year 2026? Benjamin Netanyahu
+sample polymarket: Will Jeremy Hansen be TIME Person of the Year 2026? Jeremy Hansen || Will Bad Bunny be TIME Person of the Year 2026? Bad Bunny || Will Benjamin Netanyahu be TIME Person of the Year 2026? Benjamin Netanyahu || Will Elon Musk be TIME Person of the Year 2026? Elon Musk || Will Alysa Liu be TIME Person of the Year 2026? Alysa Liu

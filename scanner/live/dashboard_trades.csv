@@ -572,11 +572,11 @@ Polymarket favorite,Polymarket: sports v3,2026-12-09T18:02,2026-12-10T00:02,6150
 Polymarket favorite,Polymarket: sports v3,2026-12-09T18:02,2026-12-10T00:02,6150296,CD Castellón vs. SD Eibar: O/U 5.5,1,Under,0.93,10,9.34,2.0,settled,Under,1,0.66
 Polymarket favorite,Polymarket: sports v3,2026-12-09T18:02,2026-12-10T00:02,6150305,CD Castellón vs. SD Eibar: Both Teams to Score in First Half,NO,No,0.84,11,9.33,2.0,settled,No,1,1.67
 Gas trader,Gas state change,2026-12-09T19:01,2026-12-10T15:01,KXAAAGASCDOR-26DEC10-MC,:: Above $3.9547 and below $3.9647/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
-Polymarket favorite,Polymarket: economics,2026-12-09T19:02,,6971953,Will November 2026 Core CPI MoM be 0.1% or lower?,NO,No,0.86,11,9.48,18.5,open,,,
-Polymarket favorite,Polymarket: economics,2026-12-09T19:02,,6971964,Will November 2026 Core CPI YoY be 2.7%?,NO,No,0.959,10,9.59,18.5,open,,,
+Polymarket favorite,Polymarket: economics,2026-12-09T19:02,2026-12-10T15:47,6971953,Will November 2026 Core CPI MoM be 0.1% or lower?,NO,No,0.86,11,9.48,18.5,settled,No,1,1.52
+Polymarket favorite,Polymarket: economics,2026-12-09T19:02,2026-12-10T15:47,6971964,Will November 2026 Core CPI YoY be 2.7%?,NO,No,0.959,10,9.59,18.5,settled,No,1,0.41
 Polymarket favorite,Polymarket: economics,2026-12-09T19:02,2026-12-10T15:32,6971967,Will November 2026 Core CPI YoY be 3.0%?,NO,No,0.84,11,9.26,18.5,settled,No,1,1.74
-Polymarket favorite,Polymarket: economics,2026-12-09T19:02,,7004031,Will annual inflation be 3.5% in November?,NO,No,0.93,10,9.31,18.5,open,,,
-Polymarket favorite,Polymarket: economics,2026-12-09T19:02,,7004032,Will annual inflation be 3.6% in November?,NO,No,0.74,13,9.65,18.5,open,,,
+Polymarket favorite,Polymarket: economics,2026-12-09T19:02,2026-12-10T15:47,7004031,Will annual inflation be 3.5% in November?,NO,No,0.93,10,9.31,18.5,settled,No,1,0.69
+Polymarket favorite,Polymarket: economics,2026-12-09T19:02,2026-12-10T15:47,7004032,Will annual inflation be 3.6% in November?,NO,No,0.74,13,9.65,18.5,settled,No,1,3.35
 Polymarket favorite,Polymarket: economics,2026-12-09T19:02,2026-12-10T15:32,7004034,Will annual inflation be 3.8% in November?,NO,No,0.84,11,9.26,18.5,settled,No,1,1.74
 Polymarket favorite,Polymarket: tech,2026-12-09T19:02,2026-12-10T07:02,7319585,"Next Grok Model (4.8+) released by December 9, 2026?",NO,No,0.9,11,9.96,9.9,settled,No,1,1.04
 Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,2026-12-10T04:32,7336492,Jacksonville Dolphins vs. South Florida Bulls,1,South Florida Bulls,0.953,10,9.55,5.0,settled,South Florida Bulls,1,0.45
@@ -592,13 +592,13 @@ Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,2026-12-10T04:47,7336
 Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,2026-12-10T05:19,7336554,Southeast Missouri State Redhawks vs. Southern Illinois Salukis,1,Southern Illinois Salukis,0.85,11,9.43,6.0,settled,Southern Illinois Salukis,1,1.57
 Polymarket favorite,Polymarket: sports v3,2026-12-09T19:02,2026-12-10T05:47,7336559,Duquesne Dukes vs. Robert Morris Colonials,0,Duquesne Dukes,0.83,12,10.06,6.5,settled,Duquesne Dukes,1,1.94
 Polymarket favorite,Polymarket: economics,2026-12-09T19:17,,7104712,Hike 25 bps or No change favored for January Fed on December 10?,0,Hike 25 bps,0.71,14,9.98,21.7,open,,,
-Polymarket favorite,Polymarket: economics,2026-12-09T19:47,,6971956,Will November 2026 Core CPI MoM be 0.4%?,NO,No,0.98,10,9.8,17.7,open,,,
+Polymarket favorite,Polymarket: economics,2026-12-09T19:47,2026-12-10T15:47,6971956,Will November 2026 Core CPI MoM be 0.4%?,NO,No,0.98,10,9.8,17.7,settled,No,1,0.2
 Gas trader,Gas state change,2026-12-09T20:31,2026-12-10T15:01,KXAAAGASCDNV-26DEC10-SD,:: Above $4.4271 through $4.4371/gal,NO,NO,0.9,11,9.97,,settled,no,1,1.03
 Polymarket favorite,Polymarket: sports v3,2026-12-09T20:32,2026-12-10T04:02,7336556,Michigan Wolverines vs. Rutgers Scarlet Knights,0,Michigan Wolverines,0.7,14,10.01,3.0,settled,Rutgers Scarlet Knights,0,-10.01
 Favorite rule,TSA daily,2026-12-09T20:47,2026-12-10T15:02,KXTSAD-26DEC09-T2000000,"At least 2,000,000 passengers TSA passenger screenings on December 09, 2026?",YES,YES,0.95,10,9.54,15.2,settled,yes,1,0.46
 Polymarket favorite,Polymarket: sports v3,2026-12-09T21:02,2026-12-10T04:47,7336563,UT Arlington Mavericks vs. Stephen F. Austin Lumberjacks,1,Stephen F. Austin Lumberjacks,0.74,13,9.79,3.5,settled,Stephen F. Austin Lumberjacks,1,3.21
 Polymarket favorite,Polymarket: sports v3,2026-12-09T21:02,2026-12-10T06:32,7336564,Prairie View A&M Panthers vs. Pepperdine Waves,1,Pepperdine Waves,0.95,10,9.53,5.5,settled,Pepperdine Waves,1,0.48
-Polymarket favorite,Polymarket: economics,2026-12-09T21:17,,6971965,Will November 2026 Core CPI YoY be 2.8%?,NO,No,0.7,14,9.84,16.2,open,,,
+Polymarket favorite,Polymarket: economics,2026-12-09T21:17,2026-12-10T15:47,6971965,Will November 2026 Core CPI YoY be 2.8%?,NO,No,0.7,14,9.84,16.2,settled,No,1,4.16
 Gas trader,Gas daily (national),2026-12-09T22:01,2026-12-10T12:01,KXAAAGASD-26DEC10-3.4700,Above 3.4700,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-09T22:32,,KXTRUMPAPPROVE-26DEC10-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 10, 2026?",NO,NO,0.87,11,9.66,19.4,open,,,
 Gas trader,Gas daily (national),2026-12-09T22:46,2026-12-10T12:01,KXAAAGASD-26DEC10-3.4650,Above 3.4650,NO,NO,0.72,13,9.55,,settled,no,1,3.45
@@ -654,8 +654,8 @@ Rain storm filter,Rain,2026-12-10T05:03,,KXRAIN-26DEC10-DC,Rain in DC on 2026-12
 Rain storm filter,Rain,2026-12-10T05:03,,KXRAIN-26DEC10-CMH,Rain in CMH on 2026-12-10,NO,No rain,0.92,10,9.26,23.9,open,,,
 Rain storm filter,Rain,2026-12-10T05:03,,KXRAIN-26DEC10-CLE,Rain in CLE on 2026-12-10,NO,No rain,0.98,10,9.82,23.9,open,,,
 Polymarket favorite,Polymarket: economics,2026-12-10T05:19,2026-12-10T15:32,7001284,Will November 2026 CPI MoM be -0.3% or lower?,NO,No,0.972,10,9.72,23.7,settled,No,1,0.28
-Polymarket favorite,Polymarket: economics,2026-12-10T05:19,,7001285,Will November 2026 CPI MoM be -0.2%?,NO,No,0.76,13,9.91,23.7,open,,,
-Polymarket favorite,Polymarket: economics,2026-12-10T05:19,,7001287,Will November 2026 CPI MoM be 0.0%?,NO,No,0.82,12,9.86,23.7,open,,,
+Polymarket favorite,Polymarket: economics,2026-12-10T05:19,2026-12-10T15:47,7001285,Will November 2026 CPI MoM be -0.2%?,NO,No,0.76,13,9.91,23.7,settled,No,1,3.09
+Polymarket favorite,Polymarket: economics,2026-12-10T05:19,2026-12-10T15:47,7001287,Will November 2026 CPI MoM be 0.0%?,NO,No,0.82,12,9.86,23.7,settled,No,1,2.14
 Polymarket favorite,Polymarket: economics,2026-12-10T05:19,2026-12-10T15:32,7001288,Will November 2026 CPI MoM be 0.1%?,NO,No,0.969,10,9.69,23.7,settled,No,1,0.31
 Favorite rule,Rain,2026-12-10T05:32,,KXRAIN-26DEC10-WPB,"Will it rain in West Palm Beach on Dec 10, 2026?",NO,No rain,0.73,13,9.67,23.5,open,,,
 Favorite rule,Trump approval,2026-12-10T05:32,,KXTRUMPAPPROVE-26DEC10-U38.1,"Will Trump's RCP approval average be below 38.1 on Dec 10, 2026?",NO,NO,0.94,10,9.44,12.4,open,,,
@@ -670,10 +670,10 @@ Favorite rule,Trump approval,2026-12-10T06:47,,KXTRUMPAPPROVE-26DEC10-E38.2,"Wil
 Favorite rule,Rain,2026-12-10T07:02,,KXRAIN-26DEC10-MKE,"Will it rain in Milwaukee on Dec 10, 2026?",NO,No rain,0.72,13,9.55,23.0,open,,,
 Rain storm filter,Rain,2026-12-10T07:02,,KXRAIN-26DEC10-DTW,Rain in DTW on 2026-12-10,NO,No rain,0.97,10,9.73,22.0,open,,,
 Favorite rule,Rain,2026-12-10T08:02,,KXRAIN-26DEC10-SFO,"Will it rain in San Francisco on Dec 10, 2026?",NO,No rain,0.75,13,9.93,24.0,open,,,
-Polymarket favorite,Polymarket: economics,2026-12-10T08:32,,7024548,Will a dozen eggs cost between $2.20 and $2.30 in November?,NO,No,0.924,10,9.25,20.4,open,,,
+Polymarket favorite,Polymarket: economics,2026-12-10T08:32,2026-12-10T15:47,7024548,Will a dozen eggs cost between $2.20 and $2.30 in November?,NO,No,0.924,10,9.25,20.4,settled,No,1,0.75
 Favorite rule,Trump approval,2026-12-10T10:17,,KXTRUMPAPPROVE-26DEC10-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 10, 2026?",NO,NO,0.96,10,9.63,7.7,open,,,
-Polymarket favorite,Polymarket: economics,2026-12-10T10:32,,7024550,Will a dozen eggs cost between $2.40 and $2.50 in November?,NO,No,0.8,12,9.62,18.4,open,,,
-Polymarket favorite,Polymarket: economics,2026-12-10T11:02,,7004035,Will annual inflation be 3.9% in November?,NO,No,0.98,10,9.8,2.5,open,,,
+Polymarket favorite,Polymarket: economics,2026-12-10T10:32,2026-12-10T15:47,7024550,Will a dozen eggs cost between $2.40 and $2.50 in November?,NO,No,0.8,12,9.62,18.4,settled,No,1,2.38
+Polymarket favorite,Polymarket: economics,2026-12-10T11:02,2026-12-10T15:47,7004035,Will annual inflation be 3.9% in November?,NO,No,0.98,10,9.8,2.5,settled,No,1,0.2
 Rain storm filter,Rain,2026-12-10T11:17,,KXRAIN-26DEC10-TTN,Rain in TTN on 2026-12-10,NO,No rain,0.87,11,9.66,17.7,open,,,
 Rain storm filter,Rain,2026-12-10T11:32,,KXRAIN-26DEC10-PIT,Rain in PIT on 2026-12-10,NO,No rain,0.93,10,9.35,17.5,open,,,
 Favorite rule,Trump approval,2026-12-10T12:02,,KXTRUMPAPPROVE-26DEC10-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 10, 2026?",NO,NO,0.82,12,9.97,5.9,open,,,
@@ -691,3 +691,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-10T14:32,,7364004,Butler Bulld
 Polymarket favorite,Polymarket: sports v3,2026-12-10T15:32,,7403331,Will Adelaide United FC vs. Macarthur FC end in a draw?,NO,No,0.76,13,10.04,17.1,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-10T15:32,,7403360,Will Perth Glory FC vs. Melbourne City FC end in a draw?,NO,No,0.75,13,9.91,19.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-10T15:32,,7415554,Bulls vs. Magic,1,Magic,0.75,13,9.91,8.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-10T15:47,,7415558,Raptors vs. Bucks,0,Raptors,0.71,14,10.14,9.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-10T15:47,,7415562,Timberwolves vs. Kings,0,Timberwolves,0.78,12,9.49,11.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-10T15:47,,7415563,Rockets vs. Clippers,0,Rockets,0.78,12,9.49,11.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-10T15:47,,7426338,Spread: Perth Glory FC (-1.5),1,Melbourne City FC,0.88,11,9.75,19.0,open,,,

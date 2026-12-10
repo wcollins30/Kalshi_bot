@@ -677,3 +677,4 @@ Polymarket favorite,Polymarket: economics,2026-12-10T11:02,,7004035,Will annual 
 Rain storm filter,Rain,2026-12-10T11:17,,KXRAIN-26DEC10-TTN,Rain in TTN on 2026-12-10,NO,No rain,0.87,11,9.66,17.7,open,,,
 Rain storm filter,Rain,2026-12-10T11:32,,KXRAIN-26DEC10-PIT,Rain in PIT on 2026-12-10,NO,No rain,0.93,10,9.35,17.5,open,,,
 Favorite rule,Trump approval,2026-12-10T12:02,,KXTRUMPAPPROVE-26DEC10-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 10, 2026?",NO,NO,0.82,12,9.97,5.9,open,,,
+Favorite rule,Rain,2026-12-10T12:32,,KXRAIN-26DEC10-LEX,"Will it rain in Lexington on Dec 10, 2026?",YES,Rain,0.72,13,9.55,16.5,open,,,

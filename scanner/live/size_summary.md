@@ -1,8 +1,8 @@
 # Bet size test: what if the paper bets were bigger? (PAPER, data only)
 
-Updated 2026-12-10T13:17+00:00. Each paper bet is re-priced at $25/$50/$100 from the live order book.
+Updated 2026-12-10T13:32+00:00. Each paper bet is re-priced at $25/$50/$100 from the live order book.
 - **One-shot**: buy it all at once, walking up the book. **Split**: take at most half the best-price depth per 15-min check, only within 1c of the signal price, for up to ~2 hours.
-- Bets logged: 198 (47 open, 151 settled).
+- Bets logged: 198 (43 open, 155 settled).
 
 ## Fills (all logged bets)
 
@@ -25,34 +25,34 @@ Updated 2026-12-10T13:17+00:00. Each paper bet is re-priced at $25/$50/$100 from
 | KXRAIN | 61 | $-8.02 (-1.4%) | $-14.42 (-1.0%) | $-17.51 (-1.2%) | $-18.65 (-0.6%) | $-19.68 (-0.7%) | $-53.15 (-0.9%) | $-149.67 (-2.9%) |
 | KXTSAD | 8 | $-15.25 (-19.7%) | $-37.17 (-19.0%) | $-31.88 (-16.8%) | $-76.61 (-19.4%) | $-45.49 (-12.4%) | $-154.81 (-19.4%) | $-32.76 (-4.8%) |
 | KXTRUMPAPPROVE | 32 | $+2.79 (+0.9%) | $+6.14 (+0.8%) | $+6.03 (+0.8%) | $+5.35 (+0.3%) | $+25.04 (+1.7%) | $-10.63 (-0.3%) | $+62.40 (+2.3%) |
-| KXDIESELD | 14 | $+4.85 (+3.6%) | $+12.77 (+3.7%) | $+12.76 (+3.7%) | $+25.02 (+3.6%) | $+23.60 (+3.4%) | $+48.92 (+3.5%) | $+40.96 (+3.1%) |
+| KXDIESELD | 18 | $+10.80 (+6.2%) | $+28.05 (+6.4%) | $+28.04 (+6.4%) | $+55.95 (+6.3%) | $+54.53 (+6.2%) | $+111.20 (+6.2%) | $+104.30 (+6.0%) |
 | KXTSAW | 2 | $-9.97 (-49.9%) | $-24.18 (-49.2%) | $-24.18 (-49.2%) | $-49.06 (-49.5%) | $-49.06 (-49.5%) | $-98.09 (-49.3%) | $-98.11 (-49.3%) |
 | KXRAIN (storm filter) | 30 | $-23.93 (-8.2%) | $-61.46 (-8.4%) | $-61.80 (-8.6%) | $-121.21 (-8.2%) | $-109.38 (-7.7%) | $-251.35 (-8.4%) | $-200.26 (-7.3%) |
 | KXRT | 2 | $+1.50 (+7.7%) | $+3.84 (+7.8%) | $+3.84 (+7.8%) | $+7.72 (+7.8%) | $+7.72 (+7.8%) | $+15.46 (+7.8%) | $+15.46 (+7.8%) |
 | KXBBSINGLE | 1 | $+0.18 (+1.8%) | $+0.46 (+1.9%) | $+0.46 (+1.9%) | $+0.85 (+1.7%) | $+0.90 (+1.8%) | $+1.32 (+1.3%) | $+0.96 (+1.8%) |
 | KXTRUMPACTD | 1 | $+1.13 (+11.4%) | $+2.78 (+11.5%) | $+2.78 (+11.5%) | $+5.67 (+11.5%) | $+5.66 (+11.5%) | $+9.06 (+9.1%) | $+11.43 (+11.5%) |
-| **All** | 151 | $-46.72 (-3.2%) | $-111.24 (-3.0%) | $-109.50 (-3.0%) | $-220.92 (-3.0%) | $-160.69 (-2.2%) | $-493.27 (-3.3%) | $-349.59 (-2.7%) |
+| **All** | 155 | $-40.77 (-2.7%) | $-95.96 (-2.5%) | $-94.22 (-2.5%) | $-189.99 (-2.5%) | $-129.76 (-1.8%) | $-430.99 (-2.8%) | $-286.25 (-2.1%) |
 
 ## Entry timing (same bets, $10, entered closer to the close)
 
 | Entered | Bets placed | Won | P&L | Return |
 |---|---|---|---|---|
-| As now (first chance, up to 24h) | 151 | 132 | $-46.72 | -3.2% |
-| 12h before close | 86 | 75 | $-30.50 | -3.7% |
-| 6h before close | 64 | 54 | $-60.75 | -9.8% |
-| 2h before close | 22 | 18 | $-30.17 | -14.2% |
+| As now (first chance, up to 24h) | 155 | 136 | $-40.77 | -2.7% |
+| 12h before close | 89 | 78 | $-27.41 | -3.2% |
+| 6h before close | 67 | 57 | $-57.59 | -8.9% |
+| 2h before close | 24 | 20 | $-28.07 | -12.1% |
 
-Only bets logged after Dec 5 with all three checkpoints (151 so far). 'late' entries keep their real price.
+Only bets logged after Dec 5 with all three checkpoints (155 so far). 'late' entries keep their real price.
 
 ## Rule variants (favorite rule, settled bets, $10 each)
 
 | Rule | Bets | Won | P&L | Return |
 |---|---|---|---|---|
-| Current rule (ex Truth Social) | 208 | 190 | $+50.70 | +2.5% |
-| Price 80-95c only | 89 | 81 | $+19.94 | +2.3% |
-| Rain: 'no rain' only | 163 | 149 | $+42.90 | +2.7% |
-| One bet per event on clustered markets | 166 | 150 | $+40.89 | +2.5% |
-| All three filters | 51 | 45 | $-1.15 | -0.2% |
+| Current rule (ex Truth Social) | 212 | 194 | $+56.65 | +2.7% |
+| Price 80-95c only | 92 | 84 | $+23.28 | +2.6% |
+| Rain: 'no rain' only | 167 | 153 | $+48.85 | +3.0% |
+| One bet per event on clustered markets | 170 | 154 | $+46.84 | +2.8% |
+| All three filters | 54 | 48 | $+2.19 | +0.4% |
 
 Slip = average price paid above the signal price, in cents (the edge is only ~3-4c, so 1-2c of slip is a lot).
 Filled = share of the target dollars that could actually be bought within 5 price levels (one-shot) or within the split rules.

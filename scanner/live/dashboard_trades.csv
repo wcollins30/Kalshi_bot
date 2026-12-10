@@ -533,10 +533,10 @@ Polymarket favorite,Polymarket: culture,2026-12-09T08:32,,4425434,Will Inde Nava
 Favorite rule,Trump approval,2026-12-09T11:02,2026-12-09T18:02,KXTRUMPAPPROVE-26DEC09-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 9, 2026?",NO,NO,0.75,13,9.93,6.9,settled,no,1,3.07
 Favorite rule,Rain,2026-12-09T11:17,2026-12-10T13:02,KXRAIN-26DEC09-CLL,"Will it rain in College Station on Dec 9, 2026?",NO,No rain,0.72,13,9.55,18.7,settled,no,1,3.45
 Polymarket favorite,Polymarket: culture,2026-12-09T11:47,,4425435,Will Tom Holland rank in Google’s Top 5 Most Searched Actors of 2026?,NO,No,0.959,10,9.59,17.2,open,,,
-Favorite rule,Diesel,2026-12-09T13:02,,KXDIESELD-26DEC10-T5.380,"Will Diesel Price on December 10, 2026 be above $5.380?",NO,NO,0.86,11,9.56,15.9,open,,,
+Favorite rule,Diesel,2026-12-09T13:02,2026-12-10T13:32,KXDIESELD-26DEC10-T5.380,"Will Diesel Price on December 10, 2026 be above $5.380?",NO,NO,0.86,11,9.56,15.9,settled,no,1,1.44
 Polymarket favorite,Polymarket: sports v3,2026-12-09T13:02,2026-12-09T21:02,5015133,Exact Score: Rayo Vallecano de Madrid 0 - 0 Athletic Club?,NO,No,0.91,10,9.14,6.0,settled,No,1,0.85
-Favorite rule,Diesel,2026-12-09T13:17,,KXDIESELD-26DEC10-T5.365,"Will Diesel Price on December 10, 2026 be above $5.365?",YES,YES,0.94,10,9.44,15.7,open,,,
-Favorite rule,Diesel,2026-12-09T13:32,,KXDIESELD-26DEC10-T5.370,"Will Diesel Price on December 10, 2026 be above $5.370?",YES,YES,0.77,12,9.39,15.4,open,,,
+Favorite rule,Diesel,2026-12-09T13:17,2026-12-10T13:32,KXDIESELD-26DEC10-T5.365,"Will Diesel Price on December 10, 2026 be above $5.365?",YES,YES,0.94,10,9.44,15.7,settled,yes,1,0.56
+Favorite rule,Diesel,2026-12-09T13:32,2026-12-10T13:32,KXDIESELD-26DEC10-T5.370,"Will Diesel Price on December 10, 2026 be above $5.370?",YES,YES,0.77,12,9.39,15.4,settled,yes,1,2.61
 Favorite rule,Trump approval,2026-12-09T13:32,2026-12-09T18:02,KXTRUMPAPPROVE-26DEC09-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 9, 2026?",YES,YES,0.89,11,9.87,4.4,settled,yes,1,1.13
 Favorite rule,Rain,2026-12-09T14:17,2026-12-10T13:02,KXRAIN-26DEC09-AUS,"Will it rain in Austin on Dec 9, 2026?",NO,No rain,0.89,11,9.87,15.7,settled,no,1,1.13
 Polymarket favorite,Polymarket: sports v3,2026-12-09T14:17,2026-12-09T21:02,5015137,Exact Score: Rayo Vallecano de Madrid 1 - 0 Athletic Club?,NO,No,0.91,10,9.14,4.7,settled,No,1,0.85
@@ -544,7 +544,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-09T14:17,2026-12-09T21:02,5015
 Polymarket favorite,Polymarket: sports v3,2026-12-09T14:17,2026-12-09T21:17,5015147,Exact Score: Rayo Vallecano de Madrid 1 - 2 Athletic Club?,NO,No,0.94,10,9.43,4.7,settled,No,1,0.57
 Polymarket favorite,Polymarket: sports v3,2026-12-09T14:17,2026-12-09T21:02,5015158,Exact Score: Rayo Vallecano de Madrid 1 - 3 Athletic Club?,NO,No,0.979,10,9.8,4.7,settled,No,1,0.2
 Polymarket favorite,Polymarket: sports v3,2026-12-09T14:17,2026-12-09T21:02,5015161,Exact Score: Rayo Vallecano de Madrid 2 - 2 Athletic Club?,NO,No,0.973,10,9.74,4.7,settled,No,1,0.26
-Favorite rule,Diesel,2026-12-09T16:02,,KXDIESELD-26DEC10-T5.375,"Will Diesel Price on December 10, 2026 be above $5.375?",NO,NO,0.87,11,9.66,12.9,open,,,
+Favorite rule,Diesel,2026-12-09T16:02,2026-12-10T13:32,KXDIESELD-26DEC10-T5.375,"Will Diesel Price on December 10, 2026 be above $5.375?",NO,NO,0.87,11,9.66,12.9,settled,no,1,1.34
 Favorite rule,Rain,2026-12-09T18:02,2026-12-10T13:02,KXRAIN-26DEC09-SDF,"Will it rain in Louisville on Dec 9, 2026?",NO,No rain,0.96,10,9.63,11.0,settled,no,1,0.37
 Favorite rule,Trump approval,2026-12-09T18:02,,KXTRUMPAPPROVE-26DEC10-E38.7,"Will Trump's RCP approval average be exactly 38.7 on Dec 10, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
 Favorite rule,Trump approval,2026-12-09T18:02,,KXTRUMPAPPROVE-26DEC10-E38.6,"Will Trump's RCP approval average be exactly 38.6 on Dec 10, 2026?",NO,NO,0.97,10,9.73,23.9,open,,,

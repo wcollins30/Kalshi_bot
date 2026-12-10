@@ -495,8 +495,8 @@ Polymarket favorite,Polymarket: sports v3,2026-12-08T23:02,2026-12-09T21:02,5016
 Polymarket favorite,Polymarket: sports v3,2026-12-08T23:17,2026-12-09T21:02,5016547,Spread: Athletic Club (-2.5),1,Rayo Vallecano de Madrid,0.963,10,9.65,19.7,settled,Athletic Club,0,-9.65
 Polymarket favorite,Polymarket: sports v3,2026-12-08T23:47,2026-12-09T21:02,5016554,Rayo Vallecano de Madrid vs. Athletic Club: O/U 0.5,0,Over,0.9,11,9.96,19.2,settled,Over,1,1.04
 Polymarket favorite,Polymarket: economics,2026-12-09T00:02,2026-12-09T21:17,3215008,Will the Fed increase interest rates by 25 bps after the December 2026 meeting?,YES,Yes,0.98,10,9.8,23.9,settled,Yes,1,0.2
-Polymarket favorite,Polymarket: economics,2026-12-09T00:02,,4911209,Will the Swiss National Bank increase the SNB policy rate by 25 bps at the December meeting?,NO,No,0.878,11,9.67,24.0,open,,,
-Polymarket favorite,Polymarket: economics,2026-12-09T00:02,,4911210,Will the Swiss National Bank make no change to the SNB policy rate at the December meeting?,YES,Yes,0.865,11,9.53,24.0,open,,,
+Polymarket favorite,Polymarket: economics,2026-12-09T00:02,2026-12-10T10:47,4911209,Will the Swiss National Bank increase the SNB policy rate by 25 bps at the December meeting?,NO,No,0.878,11,9.67,24.0,settled,No,1,1.33
+Polymarket favorite,Polymarket: economics,2026-12-09T00:02,2026-12-10T10:47,4911210,Will the Swiss National Bank make no change to the SNB policy rate at the December meeting?,YES,Yes,0.865,11,9.53,24.0,settled,Yes,1,1.47
 Favorite rule,Trump approval,2026-12-09T00:17,2026-12-09T18:02,KXTRUMPAPPROVE-26DEC09-E38.6,"Will Trump's RCP approval average be exactly 38.6 on Dec 9, 2026?",NO,NO,0.98,10,9.82,17.7,settled,no,1,0.18
 Favorite rule,Rain,2026-12-09T05:02,,KXRAIN-26DEC09-WPB,"Will it rain in West Palm Beach on Dec 9, 2026?",NO,No rain,0.8,12,9.74,24.0,open,,,
 Favorite rule,Rain,2026-12-09T05:02,,KXRAIN-26DEC09-TPA,"Will it rain in Tampa on Dec 9, 2026?",NO,No rain,0.96,10,9.63,24.0,open,,,

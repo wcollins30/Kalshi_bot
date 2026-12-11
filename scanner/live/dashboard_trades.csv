@@ -810,3 +810,4 @@ Gas trader,Gas state change,2026-12-11T19:01,,KXAAAGASCDOH-26DEC12-MC,:: Above $
 Gas trader,Gas state change,2026-12-11T19:16,,KXAAAGASCDTN-26DEC12-MC,:: Above $3.1160 and below $3.1260/gal,NO,NO,0.98,10,9.82,,open,,,
 Gas trader,Gas state change,2026-12-11T19:16,,KXAAAGASCDVA-26DEC12-MC,:: Above $3.3877 and below $3.3977/gal,NO,NO,0.94,10,9.44,,open,,,
 Favorite rule,Trump approval,2026-12-11T21:32,,KXTRUMPAPPROVE-26DEC12-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 12, 2026?",NO,NO,0.95,10,9.54,20.4,open,,,
+Gas trader,Gas daily (national),2026-12-11T22:01,,KXAAAGASD-26DEC12-3.4400,Above 3.4400,NO,NO,0.98,10,9.82,,open,,,

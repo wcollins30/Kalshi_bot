@@ -280,3 +280,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-11T06:02:00+00:00,KXRAIN,KXRAIN-26DEC11,KXRAIN-26DEC11-AUS,"Will it rain in Austin on Dec 11, 2026?",NO,0.8,12,0.14,9.74,114.13,0.01,24.0,open,,,,29,0.7,13,13
 2026-12-11T06:17:00+00:00,KXRAIN,KXRAIN-26DEC11,KXRAIN-26DEC11-SATX,"Will it rain in San Antonio on Dec 11, 2026?",NO,0.85,11,0.1,9.45,51.0,0.01,23.7,open,,,,8,0.0,14,14
 2026-12-11T06:32:01+00:00,KXRAIN,KXRAIN-26DEC11,KXRAIN-26DEC11-DC,"Will it rain in Washington DC on Dec 11, 2026?",NO,0.84,11,0.11,9.35,12.0,0.03,22.5,open,,,,26,0.0,63,66
+2026-12-11T07:02:01+00:00,KXRAIN,KXRAIN-26DEC11,KXRAIN-26DEC11-HOU,"Will it rain in Houston on Dec 11, 2026?",NO,0.72,13,0.19,9.55,95.0,0.02,23.0,open,,,,16,0.0,56,36

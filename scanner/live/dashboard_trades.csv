@@ -622,8 +622,8 @@ Polymarket favorite,Polymarket: culture,2026-12-10T00:02,,3357528,Will Mina the 
 Polymarket favorite,Polymarket: sports v3,2026-12-10T00:02,2026-12-11T04:02,7363704,Bryant Bulldogs vs. Fordham Rams,1,Fordham Rams,0.93,10,9.34,24.0,settled,Fordham Rams,1,0.66
 Polymarket favorite,Polymarket: sports v3,2026-12-10T00:02,2026-12-11T04:02,7363719,Long Beach State Beach vs. Illinois State Redbirds,1,Illinois State Redbirds,0.91,10,9.14,24.0,settled,Illinois State Redbirds,1,0.85
 Polymarket favorite,Polymarket: culture,2026-12-10T00:32,,3357537,Will Big Walk win Best Independent Game at the 2026 Game Awards?,NO,No,0.765,13,9.98,23.4,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-10T00:32,,7363725,Southern Miss Golden Eagles vs. McNeese State Cowboys,1,McNeese State Cowboys,0.88,11,9.75,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-10T00:32,,7363954,North Dakota State Bison vs. Kansas Jayhawks (W),1,Kansas Jayhawks,0.82,12,9.95,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-10T00:32,2026-12-11T04:32,7363725,Southern Miss Golden Eagles vs. McNeese State Cowboys,1,McNeese State Cowboys,0.88,11,9.75,24.0,settled,McNeese State Cowboys,1,1.25
+Polymarket favorite,Polymarket: sports v3,2026-12-10T00:32,2026-12-11T04:32,7363954,North Dakota State Bison vs. Kansas Jayhawks (W),1,Kansas Jayhawks,0.82,12,9.95,24.0,settled,Kansas Jayhawks,1,2.05
 Favorite rule,Trump approval,2026-12-10T00:47,2026-12-10T18:17,KXTRUMPAPPROVE-26DEC10-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 10, 2026?",NO,NO,0.87,11,9.66,17.2,settled,no,1,1.34
 Polymarket favorite,Polymarket: sports v3,2026-12-10T00:47,2026-12-10T20:02,7363948,Bryant Bulldogs vs. Boston College Eagles (W),1,Boston College Eagles,0.81,12,9.83,15.2,settled,Boston College Eagles,1,2.17
 Polymarket favorite,Polymarket: sports v3,2026-12-10T01:02,,7363703,Air Force Falcons vs. Austin Peay Governors,1,Austin Peay Governors,0.71,14,10.14,24.0,open,,,
@@ -634,7 +634,7 @@ Polymarket favorite,Polymarket: culture,2026-12-10T02:02,,3357285,Will Resident 
 Polymarket favorite,Polymarket: sports v3,2026-12-10T02:02,,7363969,Loyola Marymount Lions vs. Gonzaga Bulldogs (W),1,Gonzaga Bulldogs,0.81,12,9.83,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-10T02:32,2026-12-11T03:02,7363970,Army Black Knights vs. Penn State Nittany Lions (W),0,Army Black Knights,0.71,14,10.14,20.5,settled,Army Black Knights,1,3.86
 Polymarket favorite,Polymarket: sports v3,2026-12-10T03:02,,7363702,Southeastern Louisiana Lions vs. California Golden Bears,1,California Golden Bears,0.966,10,9.68,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-10T04:02,,7364005,Louisiana Tech Bulldogs vs. Stephen F. Austin Lumberjacks (W),0,Louisiana Tech Bulldogs,0.82,12,9.95,20.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-10T04:02,2026-12-11T04:32,7364005,Louisiana Tech Bulldogs vs. Stephen F. Austin Lumberjacks (W),0,Louisiana Tech Bulldogs,0.82,12,9.95,20.5,settled,Louisiana Tech Bulldogs,1,2.05
 Polymarket favorite,Polymarket: sports v3,2026-12-10T04:17,2026-12-11T04:02,7364003,Georgetown Hoyas vs. St. John's Red Storm (W),1,St. John's Red Storm,0.83,12,10.06,19.7,settled,St. John's Red Storm,1,1.94
 Favorite rule,Rain,2026-12-10T05:02,,KXRAIN-26DEC10-TTN,"Will it rain in Trenton on Dec 10, 2026?",NO,No rain,0.8,12,9.74,24.0,open,,,
 Favorite rule,Rain,2026-12-10T05:02,,KXRAIN-26DEC10-TPA,"Will it rain in Tampa on Dec 10, 2026?",YES,Rain,0.98,10,9.82,24.0,open,,,
@@ -746,3 +746,4 @@ Polymarket favorite,Polymarket: sports v3,2026-12-11T03:02,,7387143,Montana Stat
 Polymarket favorite,Polymarket: sports v3,2026-12-11T03:02,,7387156,Northern Iowa Panthers vs. UC Irvine Anteaters,1,UC Irvine Anteaters,0.87,11,9.64,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-11T03:02,,7387389,Michigan Wolverines vs. Maryland Terrapins (W),0,Michigan Wolverines,0.82,12,9.95,21.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-11T04:02,,7426343,Spread: Melbourne City FC (-3.5),1,Perth Glory FC,0.98,10,9.81,6.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-11T04:32,,7426361,Perth Glory FC vs. Melbourne City FC: 1st Half O/U 3.5,1,Under,0.97,10,9.71,6.2,open,,,

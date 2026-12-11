@@ -162,3 +162,14 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-10T20:47:08+00:00,demo,KXTRUMPAPPROVE-26DEC11-E38.3,no,0.81,12,pb-6f74beb7d41917aeddacab73,error,"403 {""error"":{""code"":""Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions."",""message"":""Trading is not currently allowed in",0,,0,,
 2026-12-10T21:47:07+00:00,demo,KXTRUMPAPPROVE-26DEC11-U38.1,no,0.92,10,pb-7fce83e645c039ab2c137c7e,error,"403 {""error"":{""code"":""Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions."",""message"":""Trading is not currently allowed in",0,,0,,
 2026-12-11T01:32:33+00:00,demo,KXTSAD-26DEC10-T2500000,no,0.7,14,pb-9746a029e788300696683d21,no_fill,,0.0,0.0,0.0,,01a262bb-0368-7045-962d-fead54a11d8a
+2026-12-11T05:02:02+00:00,demo,KXRAIN-26DEC11-SDF,no,0.95,10,pb-dae066c1307e3766dfd68efc,filled,,10.0,0.95,9.53,0.0,01a2637a-d0f8-7dc6-8b3d-4a828ddeddae
+2026-12-11T05:02:03+00:00,demo,KXRAIN-26DEC11-PVD,no,0.98,10,pb-e3adb9d4aa430c12a0f59eb4,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-11T05:02:04+00:00,demo,KXRAIN-26DEC11-PIT,yes,0.79,12,pb-86f34bfebb7951b99fedf6be,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-11T05:02:05+00:00,demo,KXRAIN-26DEC11-PHIL,yes,0.94,10,pb-01f5eeaadeca5822f56f0187,no_fill,,0.0,0.0,0.0,,01a2637a-d8c8-7a05-a2f6-4b382dce40d5
+2026-12-11T05:02:06+00:00,demo,KXRAIN-26DEC11-NYC,no,0.84,11,pb-2bcb5ed2df157edd9945cb35,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-11T05:02:07+00:00,demo,KXRAIN-26DEC11-LEX,no,0.73,13,pb-6a3663a20ae12d9fcfe68ec2,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-11T05:02:08+00:00,demo,KXRAIN-26DEC11-EWR,no,0.88,11,pb-fddcd8170899602239e9a648,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-11T05:02:24+00:00,demo,KXRAIN-26DEC11-DTW,no,0.81,12,pb-a17a11906eb23c757fb7ae9d,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-11T05:02:39+00:00,demo,KXRAIN-26DEC11-CMH,no,0.8,12,pb-b46fbd43940b75713aca77f4,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-11T05:02:55+00:00,demo,KXRAIN-26DEC11-CLE,yes,0.76,13,pb-5f744c49b486aa46b5811cd5,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-11T05:03:11+00:00,demo,KXRAIN-26DEC11-BOS,no,0.93,10,pb-c692514e95b3f9fa245e4536,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,

@@ -1,86 +1,86 @@
-# Big movers in the last 24h (2026-12-11T04:33+00:00)
+# Big movers in the last 24h (2026-12-11T05:33+00:00)
 
-407 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
+343 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
 
 | Venue | Category | Event | Market | Day ago | Now | Move | Bid/Ask | 24h vol | Closes |
 |---|---|---|---|---|---|---|---|---|---|
-| Polymarket | politics | Will the highest temperature in Seattle be between 58-59°F on December 10? | 58-59°F | 2c | 100c | +98 | 100c/100c | $2,522 | 2026-12-10 |
-| Polymarket | politics | Spread: Mavericks (-27.5) | Spread -27.5 | 3c | 100c | +97 | 100c/100c | $3,072 | 2026-12-11 |
-| Polymarket | politics | Spread: Mavericks (-25.5) | Spread -25.5 | 3c | 100c | +97 | 100c/100c | $4,798 | 2026-12-11 |
-| Polymarket | politics | Spread: Mavericks (-23.5) | Spread -23.5 | 5c | 100c | +95 | 100c/100c | $3,111 | 2026-12-11 |
-| Polymarket | politics | Spread: Mavericks (-21.5) | Spread -21.5 | 5c | 100c | +95 | 100c/100c | $3,301 | 2026-12-11 |
-| Polymarket | politics | Will NVIDIA file its 10-Q by December 9 and NVDA fall 4%+ on December 10? | 10-Q Filed & NVDA Down 4%+ | 6c | 100c | +94 | 99c/100c | $3,703 | 2026-12-11 |
-| Polymarket | politics | Will Mohammed bin Salman attend the G20 Summit? | Mohammed bin Salman | 97c | 3c | -93 | 2c/5c | $13,005 | 2026-12-16 |
-| Polymarket | politics | Will the highest temperature in New York City be between 48-49°F on December 10? | 48-49°F | 7c | 99c | +92 | 99c/100c | $6,633 | 2026-12-10 |
-| Polymarket | politics | Spread: Mavericks (-19.5) | Spread -19.5 | 8c | 100c | +92 | 100c/100c | $6,232 | 2026-12-11 |
-| Polymarket | politics | Will the highest temperature in Chicago be between 44-45°F on December 10? | 44-45°F | 10c | 100c | +90 | 100c/100c | $2,977 | 2026-12-10 |
-| Polymarket | politics | Spread: Mavericks (-17.5) | Spread -17.5 | 10c | 100c | +90 | 100c/100c | $3,372 | 2026-12-11 |
-| Polymarket | politics | Vikings vs. Patriots: O/U 24.5 | O/U 24.5 | 90c | 0c | -89 | -/0c | $107,736 | 2026-12-11 |
-| Polymarket | politics | Will Trump meet with Mohammed bin Salman in 2026? | Mohammed bin Salman | 95c | 5c | -89 | 4c/6c | $53,039 | 2027-01-01 |
-| Polymarket | politics | Will the highest temperature in London be 8°C on December 11? | 8°C | 7c | 94c | +87 | 92c/95c | $9,041 | 2026-12-11 |
-| Polymarket | politics | Vikings vs. Patriots: O/U 26.5 | O/U 26.5 | 86c | 0c | -86 | -/0c | $15,985 | 2026-12-11 |
-| Polymarket | politics | Trump declassifies new UFO files by December 15? | December 15 | 6c | 92c | +86 | 89c/95c | $18,910 | 2026-12-16 |
-| Kalshi | Politics | How many Executive Orders will Trump sign this week? (12/6 - 12/12) | At least 3 | 14c | 99c | +85 | 99c/100c | $26,339 | 2026-12-26 |
-| Polymarket | politics | Will the highest temperature in Wellington be 21°C on December 11? | 21°C | 16c | 100c | +84 | 100c/100c | $4,642 | 2026-12-11 |
-| Polymarket | politics | Spread: Mavericks (-13.5) | Spread -13.5 | 16c | 100c | +84 | 100c/100c | $5,916 | 2026-12-11 |
-| Polymarket | politics | Vikings vs. Patriots: O/U 28.5 | O/U 28.5 | 82c | 0c | -82 | -/0c | $29,328 | 2026-12-11 |
-| Polymarket | politics | Spread: Mavericks (-11.5) | Spread -11.5 | 21c | 100c | +79 | 100c/100c | $27,662 | 2026-12-11 |
-| Polymarket | politics | Vikings vs. Patriots: O/U 30.5 | O/U 30.5 | 77c | 0c | -77 | -/0c | $26,283 | 2026-12-11 |
-| Polymarket | politics | Spread: Thunder (-12.5) | Spread -12.5 | 24c | 100c | +76 | 100c/100c | $2,260 | 2026-12-11 |
+| Polymarket | politics | Will the highest temperature in Seattle be between 58-59°F on December 10? | 58-59°F | 2c | 100c | +98 | 100c/100c | $2,477 | 2026-12-10 |
+| Polymarket | politics | Spread: Warriors (-24.5) | Spread -24.5 | 3c | 100c | +97 | 100c/100c | $3,351 | 2026-12-11 |
+| Polymarket | politics | Will Mohammed bin Salman attend the G20 Summit? | Mohammed bin Salman | 97c | 3c | -93 | 2c/4c | $13,117 | 2026-12-16 |
+| Polymarket | politics | Spread: Warriors (-20.5) | Spread -20.5 | 6c | 100c | +93 | 100c/100c | $3,419 | 2026-12-11 |
+| Polymarket | politics | Will NVIDIA file its 10-Q by December 9 and NVDA fall 4%+ on December 10? | 10-Q Filed & NVDA Down 4%+ | 6c | 100c | +93 | 99c/100c | $3,703 | 2026-12-11 |
+| Polymarket | politics | Will the highest temperature in New York City be between 48-49°F on December 10? | 48-49°F | 7c | 100c | +93 | 100c/100c | $7,978 | 2026-12-10 |
+| Polymarket | politics | Spread: Warriors (-18.5) | Spread -18.5 | 8c | 100c | +92 | 100c/100c | $2,071 | 2026-12-11 |
+| Polymarket | politics | Will the highest temperature in San Francisco be between 54-55°F on December 10? | 54-55°F | 8c | 99c | +92 | 99c/100c | $2,128 | 2026-12-10 |
+| Polymarket | politics | Nuggets vs. Warriors: O/U 255.5 | O/U 255.5 | 9c | 100c | +91 | 100c/100c | $40,504 | 2026-12-11 |
+| Polymarket | politics | Trump declassifies new UFO files by December 15? | December 15 | 6c | 96c | +90 | 94c/98c | $30,966 | 2026-12-16 |
+| Polymarket | politics | Will Trump meet with Mohammed bin Salman in 2026? | Mohammed bin Salman | 95c | 5c | -90 | 4c/6c | $53,039 | 2027-01-01 |
+| Polymarket | politics | Spread: Warriors (-14.5) | Spread -14.5 | 13c | 100c | +87 | 100c/100c | $12,214 | 2026-12-11 |
+| Polymarket | politics | Will Where Winds Meet win Best Mobile Game at the 2026 Game Awards? | Where Winds Meet | 14c | 100c | +86 | 100c/100c | $2,189 | 2026-12-10 |
+| Polymarket | politics | Will the highest temperature in Chicago be between 44-45°F on December 10? | 44-45°F | 14c | 100c | +86 | 100c/100c | $2,977 | 2026-12-10 |
+| Polymarket | politics | Nuggets vs. Warriors: O/U 251.5 | O/U 251.5 | 14c | 100c | +86 | 100c/100c | $6,550 | 2026-12-11 |
+| Kalshi | Politics | How many Executive Orders will Trump sign this week? (12/6 - 12/12) | At least 3 | 14c | 99c | +85 | 99c/100c | $27,584 | 2026-12-26 |
+| Polymarket | politics | Will the highest temperature in London be 8°C on December 11? | 8°C | 8c | 93c | +84 | 91c/95c | $9,068 | 2026-12-11 |
+| Polymarket | politics | Will the highest temperature in Wellington be 21°C on December 11? | 21°C | 16c | 100c | +84 | 100c/100c | $5,074 | 2026-12-11 |
+| Polymarket | politics | Nuggets vs. Warriors: O/U 249.5 | O/U 249.5 | 16c | 100c | +84 | 100c/100c | $3,004 | 2026-12-11 |
+| Polymarket | politics | Spread: Warriors (-12.5) | Spread -12.5 | 18c | 100c | +82 | 100c/100c | $7,941 | 2026-12-11 |
+| Polymarket | politics | Nuggets vs. Warriors: O/U 247.5 | O/U 247.5 | 20c | 100c | +80 | 100c/100c | $6,055 | 2026-12-11 |
+| Polymarket | politics | Timberwolves vs. Kings |  | 78c | 0c | -78 | -/0c | $507,763 | 2026-12-11 |
+| Polymarket | politics | Spread: Warriors (-10.5) | Spread -10.5 | 22c | 100c | +78 | 100c/100c | $8,744 | 2026-12-11 |
+| Polymarket | politics | Nuggets vs. Warriors: O/U 245.5 | O/U 245.5 | 22c | 100c | +77 | 100c/100c | $5,362 | 2026-12-11 |
+| Kalshi | Science and Technology | When will OpenAI release Astra 6.3+? | Before Dec 11, 2026 | 78c | 1c | -77 | 0c/100c | $18,193 | 2026-12-11 |
+| Polymarket | politics | Capitals vs. Kraken: O/U 8.5 | O/U 8.5 | 23c | 100c | +77 | 100c/100c | $3,283 | 2026-12-11 |
 | Kalshi | Politics | How many Executive Orders will Trump sign this week? (12/6 - 12/12) | At least 2 | 24c | 99c | +75 | 99c/100c | $24,238 | 2026-12-26 |
-| Kalshi | Science and Technology | DeepSeek share of requests on Dec 10, 2026 (Vercel) | Above 13.8% | 16c | 91c | +75 | 91c/100c | $3,249 | 2026-12-11 |
-| Polymarket | politics | Spread: Mavericks (-9.5) | Spread -9.5 | 26c | 100c | +74 | 100c/100c | $6,302 | 2026-12-11 |
-| Polymarket | politics | Will Arknights: Endfield win Best Mobile Game at the 2026 Game Awards? | Arknights: Endfield | 74c | 0c | -74 | -/0c | $4,971 | 2027-01-01 |
-| Polymarket | politics | Vikings vs. Patriots: O/U 32.5 | O/U 32.5 | 74c | 0c | -74 | -/0c | $6,225 | 2026-12-11 |
-| Polymarket | politics | Spread: Thunder (-10.5) | Spread -10.5 | 28c | 100c | +72 | 100c/100c | $5,507 | 2026-12-11 |
-| Polymarket | politics | Nicholls Colonels vs. Rice Owls: O/U 147.5 | O/U 147.5 | 71c | 0c | -71 | -/0c | $4,080 | 2026-12-11 |
-| Polymarket | politics | Will Sporting FC vs. CS Cartaginés end in a draw? | Draw (Sporting FC vs. CS Cartaginés) | 30c | 100c | +70 | 100c/100c | $3,654 | 2026-12-11 |
-| Polymarket | politics | Will the highest temperature in Atlanta be between 58-59°F on December 10? | 58-59°F | 30c | 100c | +70 | 100c/100c | $2,468 | 2026-12-10 |
-| Polymarket | politics | Pakistan Women Tour of West Indies T20s: West Indies Women vs Pakistan Women |  | 70c | 0c | -70 | -/0c | $59,687 | 2026-12-17 |
-| Polymarket | politics | Spread: Mavericks (-7.5) | Spread -7.5 | 31c | 100c | +69 | 100c/100c | $9,649 | 2026-12-11 |
-| Polymarket | politics | Will GPT Astra 6.3+ be released on December 10, 2026? | December 10 | 70c | 1c | -69 | -/3c | $33,033 | 2026-12-11 |
-| Polymarket | politics | Jordan Mason: Anytime Touchdown | Jordan Mason: Anytime Touchdown | 32c | 100c | +67 | 100c/100c | $2,503 | 2026-12-11 |
-| Polymarket | politics | Spread: Thunder (-8.5) | Spread -8.5 | 33c | 100c | +67 | 100c/100c | $3,667 | 2026-12-11 |
-| Polymarket | politics | Will the highest temperature in Los Angeles be between 80-81°F on December 10? | 80-81°F | 34c | 100c | +66 | 100c/100c | $3,669 | 2026-12-10 |
-| Polymarket | politics | Valorant: YFP Gaming vs Fnatic (BO3) - Red Bull Home Ground Group Brimstone | Match Winner | 34c | 100c | +66 | 100c/100c | $27,255 | 2026-12-11 |
-| Polymarket | politics | Vikings vs. Patriots: O/U 34.5 | O/U 34.5 | 66c | 0c | -66 | -/0c | $11,125 | 2026-12-11 |
-| Polymarket | politics | Spread: Vikings (-1.5) | Spread -1.5 | 66c | 0c | -65 | -/0c | $27,002 | 2026-12-11 |
-| Polymarket | politics | Will the highest temperature in Wellington be 20°C on December 11? | 20°C | 65c | 0c | -65 | -/0c | $5,798 | 2026-12-11 |
-| Polymarket | politics | Spread: Thunder (-7.5) | Spread -7.5 | 36c | 100c | +64 | 100c/100c | $6,379 | 2026-12-11 |
-| Polymarket | politics | Will the highest temperature in Atlanta be between 56-57°F on December 10? | 56-57°F | 64c | 0c | -64 | -/0c | $3,272 | 2026-12-10 |
-| Polymarket | politics | Will Sugiono be the next Vice President of Indonesia? | Sugiono | 88c | 25c | -64 | 21c/29c | $23,783 | 2026-12-12 |
-| Polymarket | politics | Will the highest temperature in Seattle be between 54-55°F on December 10? | 54-55°F | 64c | 0c | -63 | -/0c | $2,504 | 2026-12-10 |
-| Polymarket | politics | Spread: Vikings (-2.5) | Spread -2.5 | 63c | 0c | -63 | -/0c | $55,507 | 2026-12-11 |
-| Polymarket | politics | Thunder vs. Suns: O/U 226.5 | O/U 226.5 | 38c | 100c | +62 | 100c/100c | $7,466 | 2026-12-11 |
-| Polymarket | politics | Will Andi Amran Sulaiman be the next Vice President of Indonesia? | Andi Amran Sulaiman | 12c | 74c | +62 | 68c/79c | $22,205 | 2026-12-12 |
-| Polymarket | politics | Spread: Thunder (-6.5) | Spread -6.5 | 38c | 100c | +62 | 100c/100c | $10,995 | 2026-12-11 |
-| Polymarket | politics | Vikings vs. Patriots: O/U 36.5 | O/U 36.5 | 60c | 0c | -60 | -/0c | $36,092 | 2026-12-11 |
-| Polymarket | politics | Spread: Mavericks (-4.5) | Spread -4.5 | 40c | 100c | +60 | 100c/100c | $2,439 | 2026-12-11 |
-| Polymarket | politics | Valorant: LOUD vs 100 Thieves - Map 1 Winner | Map 1 Winner | 40c | 100c | +60 | 100c/100c | $3,638 | 2026-12-11 |
-| Polymarket | politics | Counter-Strike: ShindeN vs DENDELE CS - Map 1 Winner | Map 1 Winner | 41c | 100c | +59 | 100c/100c | $69,406 | 2026-12-11 |
+| Polymarket | politics | Spread: Warriors (-8.5) | Spread -8.5 | 26c | 100c | +74 | 100c/100c | $25,112 | 2026-12-11 |
+| Polymarket | politics | Nuggets vs. Warriors: O/U 243.5 | O/U 243.5 | 26c | 100c | +74 | 100c/100c | $9,409 | 2026-12-11 |
+| Polymarket | politics | Spread: Capitals (-2.5) | Spread -2.5 | 28c | 100c | +72 | 100c/100c | $2,150 | 2026-12-11 |
+| Polymarket | politics | Nuggets vs. Warriors: O/U 241.5 | O/U 241.5 | 28c | 100c | +72 | 100c/100c | $12,434 | 2026-12-11 |
+| Polymarket | politics | Will GPT Astra 6.3+ be released on December 10, 2026? | December 10 | 71c | 0c | -71 | -/0c | $32,001 | 2026-12-11 |
+| Polymarket | politics | Will Sporting FC vs. CS Cartaginés end in a draw? | Draw (Sporting FC vs. CS Cartaginés) | 30c | 100c | +70 | 100c/100c | $3,849 | 2026-12-11 |
+| Polymarket | politics | Spread: Timberwolves (-3.5) | Spread -3.5 | 70c | 0c | -70 | -/0c | $5,238 | 2026-12-11 |
+| Polymarket | politics | Pakistan Women Tour of West Indies T20s: West Indies Women vs Pakistan Women |  | 70c | 0c | -70 | -/0c | $59,893 | 2026-12-17 |
+| Polymarket | politics | Spread: Warriors (-6.5) | Spread -6.5 | 30c | 100c | +70 | 100c/100c | $3,776 | 2026-12-11 |
+| Polymarket | politics | Will the highest temperature in Los Angeles be between 80-81°F on December 10? | 80-81°F | 32c | 100c | +68 | 100c/100c | $3,664 | 2026-12-10 |
+| Polymarket | politics | Will Ethereum reach $1,500 on December 10? | ↑ 1,500 | 68c | 0c | -68 | -/0c | $19,312 | 2026-12-11 |
+| Polymarket | politics | Will the highest temperature in Atlanta be between 58-59°F on December 10? | 58-59°F | 32c | 100c | +67 | 100c/100c | $2,468 | 2026-12-10 |
+| Polymarket | politics | Nuggets vs. Warriors: O/U 239.5 | O/U 239.5 | 33c | 100c | +67 | 100c/100c | $7,393 | 2026-12-11 |
+| Polymarket | politics | Spread: Timberwolves (-4.5) | Spread -4.5 | 67c | 0c | -67 | -/0c | $3,763 | 2026-12-11 |
+| Polymarket | politics | Will the highest temperature in Seattle be between 54-55°F on December 10? | 54-55°F | 66c | 0c | -66 | -/0c | $2,462 | 2026-12-10 |
+| Polymarket | politics | Will the highest temperature in Wellington be 20°C on December 11? | 20°C | 66c | 0c | -65 | -/0c | $5,667 | 2026-12-11 |
+| Polymarket | politics | Valorant: YFP Gaming vs Fnatic (BO3) - Red Bull Home Ground Group Brimstone | Match Winner | 35c | 100c | +65 | 100c/100c | $27,435 | 2026-12-11 |
+| Polymarket | politics | Valorant: Team Envy vs T1 (BO3) - Red Bull Home Ground Group Brimstone | Match Winner | 36c | 100c | +64 | 100c/100c | $53,606 | 2026-12-11 |
+| Polymarket | politics | Nuggets vs. Warriors: O/U 237.5 | O/U 237.5 | 36c | 100c | +63 | 100c/100c | $42,790 | 2026-12-11 |
+| Polymarket | politics | Spread: Warriors (-4.5) | Spread -4.5 | 36c | 100c | +63 | 100c/100c | $10,987 | 2026-12-11 |
+| Polymarket | politics | Spread: Timberwolves (-5.5) | Spread -5.5 | 64c | 0c | -63 | -/0c | $8,965 | 2026-12-11 |
+| Polymarket | politics | Jazz vs. Lakers: O/U 229.5 | O/U 229.5 | 36c | 98c | +62 | 96c/100c | $3,340 | 2026-12-11 |
+| Polymarket | politics | Jazz vs. Lakers: O/U 227.5 | O/U 227.5 | 39c | 100c | +61 | 99c/100c | $4,202 | 2026-12-11 |
+| Polymarket | politics | Spread: Timberwolves (-6.5) | Spread -6.5 | 60c | 0c | -60 | -/0c | $5,225 | 2026-12-11 |
+| Polymarket | politics | Spread: Capitals (-1.5) | Spread -1.5 | 40c | 100c | +60 | 100c/100c | $2,973 | 2026-12-11 |
+| Polymarket | politics | Spread: Warriors (-3.5) | Spread -3.5 | 40c | 100c | +60 | 100c/100c | $14,422 | 2026-12-11 |
 | Polymarket | politics | Counter-Strike: Marsborne vs Detonate - Map 2 Winner | Map 2 Winner | 59c | 0c | -59 | -/0c | $7,598 | 2026-12-11 |
-| Polymarket | politics | Thunder vs. Suns: O/U 224.5 | O/U 224.5 | 42c | 100c | +58 | 100c/100c | $100,529 | 2026-12-11 |
-| Polymarket | politics | UNC Asheville Bulldogs vs. St. Thomas (MN) Tommies: O/U 154.5 | O/U 154.5 | 42c | 100c | +58 | 100c/100c | $5,646 | 2026-12-11 |
-| Kalshi | Science and Technology | Moonshot AI share of spend on Dec 10, 2026 (Vercel) | Above 8.9% | 64c | 6c | -58 | 1c/5c | $944 | 2026-12-11 |
-| Polymarket | politics | Spread: Thunder (-5.5) | Spread -5.5 | 42c | 100c | +57 | 100c/100c | $8,521 | 2026-12-11 |
-| Polymarket | politics | Will the highest temperature in Moscow be -6°C on December 11? | -6°C | 29c | 86c | +57 | 83c/89c | $2,484 | 2026-12-11 |
-| Polymarket | politics | CF Cruz Azul vs. CD Guadalajara: O/U 2.5 | O/U 2.5 | 44c | 100c | +56 | 100c/100c | $69,087 | 2026-12-11 |
-| Polymarket | politics | Blues vs. Utah: O/U 5.5 |  | 59c | 4c | -56 | 2c/5c | $11,169 | 2026-12-11 |
-| Polymarket | politics | Will CF Cruz Azul win on 2026-12-10? | CF Cruz Azul | 44c | 100c | +55 | 100c/100c | $105,759 | 2026-12-11 |
-| Polymarket | politics | Vikings vs. Patriots: O/U 38.5 | O/U 38.5 | 56c | 0c | -55 | -/0c | $27,358 | 2026-12-11 |
-| Polymarket | politics | Spread: Mavericks (-2.5) | Spread -2.5 | 44c | 100c | +55 | 100c/100c | $14,956 | 2026-12-11 |
-| Polymarket | politics | Trail Blazers vs. Mavericks: O/U 224.5 | O/U 224.5 | 56c | 0c | -55 | -/0c | $5,749 | 2026-12-11 |
-| Kalshi | Economics | US gas prices this week | Above 3.4400 | 56c | 1c | -55 | 0c/2c | $70,758 | 2026-12-14 |
-| Polymarket | politics | Spread: Predators (-1.5) | Spread -1.5 | 45c | 100c | +55 | 100c/100c | $25,486 | 2026-12-11 |
-| Polymarket | politics | Thunder vs. Suns: O/U 222.5 | O/U 222.5 | 46c | 100c | +54 | 100c/100c | $50,159 | 2026-12-11 |
-| Polymarket | politics | Spread: Thunder (-4.5) | Spread -4.5 | 46c | 100c | +54 | 100c/100c | $13,677 | 2026-12-11 |
-| Polymarket | politics | Spread: Vikings (-3.5) | Spread -3.5 | 54c | 0c | -53 | -/0c | $137,414 | 2026-12-11 |
+| Polymarket | politics | Nuggets vs. Warriors: O/U 235.5 | O/U 235.5 | 42c | 100c | +58 | 100c/100c | $58,516 | 2026-12-11 |
+| Polymarket | politics | Spread: Timberwolves (-7.5) | Spread -7.5 | 57c | 0c | -57 | -/0c | $10,427 | 2026-12-11 |
+| Polymarket | politics | Spread: Warriors (-2.5) | Spread -2.5 | 42c | 100c | +57 | 100c/100c | $9,773 | 2026-12-11 |
+| Polymarket | politics | Will NVIDIA close below its pre-Jensen return closing low by December 11, 2026? | December 11 | 27c | 84c | +57 | 78c/90c | $5,793 | 2026-12-12 |
+| Polymarket | politics | Jazz vs. Lakers: O/U 231.5 | O/U 231.5 | 31c | 88c | +56 | 84c/91c | $4,296 | 2026-12-11 |
+| Polymarket | politics | Will the highest temperature in Atlanta be between 56-57°F on December 10? | 56-57°F | 56c | 0c | -56 | -/0c | $3,085 | 2026-12-10 |
+| Polymarket | politics | Will the highest temperature in Moscow be -6°C on December 11? | -6°C | 32c | 88c | +56 | 83c/93c | $2,673 | 2026-12-11 |
+| Kalshi | Economics | US gas prices this week | Above 3.4400 | 57c | 1c | -56 | 0c/1c | $71,304 | 2026-12-14 |
+| Polymarket | politics | Will Kai Cenat finish his Marvel movie marathon by December 11, 11:59 PM ET? | December 11 (11:59 PM ET) | 21c | 76c | +56 | 75c/78c | $12,948 | 2026-12-12 |
+| Polymarket | politics | Nuggets vs. Warriors: O/U 233.5 | O/U 233.5 | 44c | 100c | +55 | 100c/100c | $239,577 | 2026-12-11 |
+| Polymarket | politics | Jazz vs. Lakers: O/U 225.5 | O/U 225.5 | 44c | 100c | +55 | 100c/100c | $18,341 | 2026-12-11 |
+| Polymarket | politics | Will Trump speak to Mohammed bin Salman by December 31? | Mohammed bin Salman | 95c | 40c | -55 | 27c/53c | $3,640 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in Seoul (Incheon) be 6°C on December 11? | 6°C | 38c | 94c | +55 | 92c/95c | $3,962 | 2026-12-11 |
+| Polymarket | politics | Spread: Timberwolves (-8.5) | Spread -8.5 | 55c | 0c | -54 | -/0c | $42,678 | 2026-12-11 |
+| Polymarket | politics | Spread: Warriors (-1.5) | Spread -1.5 | 46c | 100c | +54 | 100c/100c | $7,649 | 2026-12-11 |
+| Polymarket | politics | Counter-Strike: LAG Gaming vs Voca - Map 2 Winner | Map 2 Winner | 46c | 100c | +53 | 100c/100c | $23,861 | 2026-12-11 |
 | Kalshi | Politics | How many presidential actions will Trump take this week? (12/6-12/12) | At least 3 | 46c | 99c | +53 | 0c/100c | $6,622 | 2026-12-11 |
-| Polymarket | politics | Will the highest temperature in London be 9°C on December 11? | 9°C | 57c | 4c | -52 | 3c/6c | $5,918 | 2026-12-11 |
-| Polymarket | politics | Thunder vs. Suns: O/U 221.5 | O/U 221.5 | 48c | 100c | +52 | 100c/100c | $10,368 | 2026-12-11 |
-| Polymarket | politics | Will NVIDIA file its 10-Q by December 9 and NVDA rise 4%+ on December 10? | 10-Q Filed & NVDA Up 4%+ | 52c | 1c | -52 | -/1c | $3,115 | 2026-12-11 |
-| Polymarket | politics | Spread: Austin Peay Governors (-7.5) | Spread -7.5 | 48c | 100c | +51 | 100c/100c | $9,925 | 2026-12-11 |
-| Polymarket | politics | Spread: Mavericks (-1.5) | Spread -1.5 | 48c | 100c | +51 | 100c/100c | $6,825 | 2026-12-11 |
+| Polymarket | politics | Will Sugiono be the next Vice President of Indonesia? | Sugiono | 78c | 25c | -53 | 22c/28c | $24,997 | 2026-12-12 |
+| Polymarket | politics | Timberwolves vs. Kings: O/U 215.5 | O/U 215.5 | 54c | 0c | -53 | -/1c | $15,580 | 2026-12-11 |
+| Polymarket | politics | Will the highest temperature in Chicago be between 42-43°F on December 10? | 42-43°F | 53c | 0c | -53 | -/0c | $3,883 | 2026-12-10 |
+| Polymarket | politics | Will the highest temperature in London be 9°C on December 11? | 9°C | 56c | 4c | -52 | 3c/6c | $5,918 | 2026-12-11 |
+| Polymarket | politics | Jazz vs. Lakers: O/U 223.5 | O/U 223.5 | 48c | 100c | +51 | 100c/100c | $123,096 | 2026-12-11 |
+| Polymarket | politics | Will Bitcoin reach $50,000 on December 10? | ↑ 50,000 | 52c | 0c | -51 | -/0c | $25,718 | 2026-12-11 |
 | Polymarket | politics | Valorant: YFP Gaming vs Fnatic - Map 1 Winner | Map 1 Winner | 48c | 100c | +51 | 100c/100c | $2,366 | 2026-12-11 |
-| Polymarket | politics | Valorant: T1 vs G2 Esports - Map 1 Winner | Map 1 Winner | 49c | 100c | +51 | 100c/100c | $9,500 | 2026-12-11 |
-| Polymarket | politics | Will the highest temperature in Denver be between 54-55°F on December 10? | 54-55°F | 51c | 0c | -51 | -/0c | $2,839 | 2026-12-10 |
+| Polymarket | politics | Counter-Strike: LAG Gaming vs Voca - Map 1 Winner | Map 1 Winner | 51c | 0c | -51 | -/0c | $18,740 | 2026-12-11 |
+| Polymarket | politics | Will NVIDIA file its 10-Q by December 9 and NVDA rise 4%+ on December 10? | 10-Q Filed & NVDA Up 4%+ | 52c | 1c | -51 | -/1c | $3,055 | 2026-12-11 |

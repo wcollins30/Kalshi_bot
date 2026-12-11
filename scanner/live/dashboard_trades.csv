@@ -619,8 +619,8 @@ Polymarket favorite,Polymarket: culture,2026-12-10T00:02,,3357362,Will Big Walk 
 Polymarket favorite,Polymarket: culture,2026-12-10T00:02,,3357363,Will Meccha Chameleon win Best Multiplayer at the 2026 Game Awards?,NO,No,0.74,13,9.65,23.9,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-10T00:02,,3357502,Will Where Winds Meet win Best Mobile Game at the 2026 Game Awards?,NO,No,0.87,11,9.58,23.9,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-10T00:02,,3357528,Will Mina the Hollower win Best Independent Game at the 2026 Game Awards?,YES,Yes,0.7,14,9.84,23.9,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-10T00:02,,7363704,Bryant Bulldogs vs. Fordham Rams,1,Fordham Rams,0.93,10,9.34,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-10T00:02,,7363719,Long Beach State Beach vs. Illinois State Redbirds,1,Illinois State Redbirds,0.91,10,9.14,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-10T00:02,2026-12-11T04:02,7363704,Bryant Bulldogs vs. Fordham Rams,1,Fordham Rams,0.93,10,9.34,24.0,settled,Fordham Rams,1,0.66
+Polymarket favorite,Polymarket: sports v3,2026-12-10T00:02,2026-12-11T04:02,7363719,Long Beach State Beach vs. Illinois State Redbirds,1,Illinois State Redbirds,0.91,10,9.14,24.0,settled,Illinois State Redbirds,1,0.85
 Polymarket favorite,Polymarket: culture,2026-12-10T00:32,,3357537,Will Big Walk win Best Independent Game at the 2026 Game Awards?,NO,No,0.765,13,9.98,23.4,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-10T00:32,,7363725,Southern Miss Golden Eagles vs. McNeese State Cowboys,1,McNeese State Cowboys,0.88,11,9.75,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-10T00:32,,7363954,North Dakota State Bison vs. Kansas Jayhawks (W),1,Kansas Jayhawks,0.82,12,9.95,24.0,open,,,
@@ -635,7 +635,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-10T02:02,,7363969,Loyola Marym
 Polymarket favorite,Polymarket: sports v3,2026-12-10T02:32,2026-12-11T03:02,7363970,Army Black Knights vs. Penn State Nittany Lions (W),0,Army Black Knights,0.71,14,10.14,20.5,settled,Army Black Knights,1,3.86
 Polymarket favorite,Polymarket: sports v3,2026-12-10T03:02,,7363702,Southeastern Louisiana Lions vs. California Golden Bears,1,California Golden Bears,0.966,10,9.68,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-10T04:02,,7364005,Louisiana Tech Bulldogs vs. Stephen F. Austin Lumberjacks (W),0,Louisiana Tech Bulldogs,0.82,12,9.95,20.5,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-10T04:17,,7364003,Georgetown Hoyas vs. St. John's Red Storm (W),1,St. John's Red Storm,0.83,12,10.06,19.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-10T04:17,2026-12-11T04:02,7364003,Georgetown Hoyas vs. St. John's Red Storm (W),1,St. John's Red Storm,0.83,12,10.06,19.7,settled,St. John's Red Storm,1,1.94
 Favorite rule,Rain,2026-12-10T05:02,,KXRAIN-26DEC10-TTN,"Will it rain in Trenton on Dec 10, 2026?",NO,No rain,0.8,12,9.74,24.0,open,,,
 Favorite rule,Rain,2026-12-10T05:02,,KXRAIN-26DEC10-TPA,"Will it rain in Tampa on Dec 10, 2026?",YES,Rain,0.98,10,9.82,24.0,open,,,
 Favorite rule,Rain,2026-12-10T05:02,,KXRAIN-26DEC10-SDF,"Will it rain in Louisville on Dec 10, 2026?",YES,Rain,0.71,14,10.15,24.0,open,,,
@@ -687,11 +687,11 @@ Polymarket favorite,Polymarket: sports v3,2026-12-10T13:17,,7364002,Villanova Wi
 Favorite rule,Diesel,2026-12-10T14:02,,KXDIESELD-26DEC11-T5.345,"Will Diesel Price on December 11, 2026 be above $5.345?",NO,NO,0.88,11,9.77,14.9,open,,,
 Favorite rule,Diesel,2026-12-10T14:17,,KXDIESELD-26DEC11-T5.335,"Will Diesel Price on December 11, 2026 be above $5.335?",YES,YES,0.83,12,10.08,14.7,open,,,
 Favorite rule,Diesel,2026-12-10T14:32,,KXDIESELD-26DEC11-T5.340,"Will Diesel Price on December 11, 2026 be above $5.340?",NO,NO,0.9,11,9.97,14.4,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-10T14:32,,7364004,Butler Bulldogs vs. DePaul Blue Demons (W),0,Butler Bulldogs,0.82,12,9.95,9.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-10T14:32,2026-12-11T04:02,7364004,Butler Bulldogs vs. DePaul Blue Demons (W),0,Butler Bulldogs,0.82,12,9.95,9.5,settled,Butler Bulldogs,1,2.05
 Polymarket favorite,Polymarket: sports v3,2026-12-10T15:32,,7403331,Will Adelaide United FC vs. Macarthur FC end in a draw?,NO,No,0.76,13,10.04,17.1,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-10T15:32,,7403360,Will Perth Glory FC vs. Melbourne City FC end in a draw?,NO,No,0.75,13,9.91,19.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-10T15:32,2026-12-11T03:02,7415554,Bulls vs. Magic,1,Magic,0.75,13,9.91,8.5,settled,Bulls,0,-9.91
-Polymarket favorite,Polymarket: sports v3,2026-12-10T15:47,,7415558,Raptors vs. Bucks,0,Raptors,0.71,14,10.14,9.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-10T15:47,2026-12-11T04:02,7415558,Raptors vs. Bucks,0,Raptors,0.71,14,10.14,9.2,settled,Raptors,1,3.86
 Polymarket favorite,Polymarket: sports v3,2026-12-10T15:47,,7415562,Timberwolves vs. Kings,0,Timberwolves,0.78,12,9.49,11.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-10T15:47,,7415563,Rockets vs. Clippers,0,Rockets,0.78,12,9.49,11.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-10T15:47,,7426338,Spread: Perth Glory FC (-1.5),1,Melbourne City FC,0.88,11,9.75,19.0,open,,,
@@ -745,3 +745,4 @@ Polymarket favorite,Polymarket: sports v3,2026-12-11T02:47,,7426409,Adelaide Uni
 Polymarket favorite,Polymarket: sports v3,2026-12-11T03:02,,7387143,Montana State Bobcats vs. San Diego State Aztecs,1,San Diego State Aztecs,0.92,10,9.24,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-11T03:02,,7387156,Northern Iowa Panthers vs. UC Irvine Anteaters,1,UC Irvine Anteaters,0.87,11,9.64,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-11T03:02,,7387389,Michigan Wolverines vs. Maryland Terrapins (W),0,Michigan Wolverines,0.82,12,9.95,21.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-11T04:02,,7426343,Spread: Melbourne City FC (-3.5),1,Perth Glory FC,0.98,10,9.81,6.7,open,,,

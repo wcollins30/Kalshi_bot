@@ -611,7 +611,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-09T23:32,2026-12-10T15:32,7380
 Polymarket favorite,Polymarket: sports v3,2026-12-09T23:32,2026-12-10T15:32,7380565,Will SC Delhi win on 2026-12-10?,NO,No,0.75,13,9.91,12.0,settled,No,1,3.09
 Polymarket favorite,Polymarket: sports v3,2026-12-09T23:32,2026-12-10T18:02,7380567,Will Chennaiyin FC vs. Churchill Brothers SC end in a draw?,NO,No,0.77,12,9.38,14.5,settled,No,1,2.62
 Polymarket favorite,Polymarket: sports v3,2026-12-09T23:32,2026-12-10T18:02,7380568,Will Churchill Brothers SC win on 2026-12-10?,NO,No,0.83,12,10.06,14.5,settled,No,1,1.94
-Polymarket favorite,Polymarket: culture,2026-12-10T00:02,,3344920,Will The Legend of Zelda: Ocarina of Time win Game of the Year at the 2026 Game Awards?,NO,No,0.974,10,9.74,23.9,open,,,
+Polymarket favorite,Polymarket: culture,2026-12-10T00:02,2026-12-11T06:32,3344920,Will The Legend of Zelda: Ocarina of Time win Game of the Year at the 2026 Game Awards?,NO,No,0.974,10,9.74,23.9,settled,No,1,0.26
 Polymarket favorite,Polymarket: culture,2026-12-10T00:02,2026-12-11T04:47,3357292,Will Grand Theft Auto VI win Best Audio Design at the 2026 Game Awards?,YES,Yes,0.725,13,9.46,23.9,settled,Yes,1,3.54
 Polymarket favorite,Polymarket: culture,2026-12-10T00:02,,3357310,Will Ace Combat 8: Wings of Theve win Best Audio Design at the 2026 Game Awards?,NO,No,0.899,11,9.9,23.9,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-10T00:02,2026-12-11T05:14,3357312,Will Star Wars: Galactic Racer win Best Audio Design at the 2026 Game Awards?,NO,No,0.925,10,9.26,23.9,settled,No,1,0.74
@@ -693,7 +693,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-10T15:32,,7403360,Will Perth G
 Polymarket favorite,Polymarket: sports v3,2026-12-10T15:32,2026-12-11T03:02,7415554,Bulls vs. Magic,1,Magic,0.75,13,9.91,8.5,settled,Bulls,0,-9.91
 Polymarket favorite,Polymarket: sports v3,2026-12-10T15:47,2026-12-11T04:02,7415558,Raptors vs. Bucks,0,Raptors,0.71,14,10.14,9.2,settled,Raptors,1,3.86
 Polymarket favorite,Polymarket: sports v3,2026-12-10T15:47,2026-12-11T06:06,7415562,Timberwolves vs. Kings,0,Timberwolves,0.78,12,9.49,11.2,settled,Kings,0,-9.49
-Polymarket favorite,Polymarket: sports v3,2026-12-10T15:47,,7415563,Rockets vs. Clippers,0,Rockets,0.78,12,9.49,11.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-10T15:47,2026-12-11T06:32,7415563,Rockets vs. Clippers,0,Rockets,0.78,12,9.49,11.7,settled,Rockets,1,2.51
 Polymarket favorite,Polymarket: sports v3,2026-12-10T15:47,,7426338,Spread: Perth Glory FC (-1.5),1,Melbourne City FC,0.88,11,9.75,19.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-10T17:32,2026-12-11T05:14,7364006,Missouri Tigers vs. Illinois Fighting Illini (W),1,Illinois Fighting Illini,0.973,10,9.74,7.5,settled,Illinois Fighting Illini,1,0.26
 Favorite rule,Trump approval,2026-12-10T18:02,,KXTRUMPAPPROVE-26DEC11-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 11, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
@@ -772,3 +772,4 @@ Favorite rule,Rain,2026-12-11T06:02,,KXRAIN-26DEC11-AUS,"Will it rain in Austin 
 Rain storm filter,Rain,2026-12-11T06:02,,KXRAIN-26DEC11-DAL,Rain in DAL on 2026-12-11,NO,No rain,0.97,10,9.73,24.0,open,,,
 Favorite rule,Rain,2026-12-11T06:17,,KXRAIN-26DEC11-SATX,"Will it rain in San Antonio on Dec 11, 2026?",NO,No rain,0.85,11,9.45,23.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-11T06:17,,7387392,South Carolina State Bulldogs vs. Mississippi Valley State Delta Devils (W),0,South Carolina State Bulldogs,0.75,13,9.91,17.2,open,,,
+Favorite rule,Rain,2026-12-11T06:32,,KXRAIN-26DEC11-DC,"Will it rain in Washington DC on Dec 11, 2026?",NO,No rain,0.84,11,9.35,22.5,open,,,

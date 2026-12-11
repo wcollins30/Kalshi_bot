@@ -613,7 +613,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-09T23:32,2026-12-10T18:02,7380
 Polymarket favorite,Polymarket: sports v3,2026-12-09T23:32,2026-12-10T18:02,7380568,Will Churchill Brothers SC win on 2026-12-10?,NO,No,0.83,12,10.06,14.5,settled,No,1,1.94
 Polymarket favorite,Polymarket: culture,2026-12-10T00:02,2026-12-11T06:32,3344920,Will The Legend of Zelda: Ocarina of Time win Game of the Year at the 2026 Game Awards?,NO,No,0.974,10,9.74,23.9,settled,No,1,0.26
 Polymarket favorite,Polymarket: culture,2026-12-10T00:02,2026-12-11T04:47,3357292,Will Grand Theft Auto VI win Best Audio Design at the 2026 Game Awards?,YES,Yes,0.725,13,9.46,23.9,settled,Yes,1,3.54
-Polymarket favorite,Polymarket: culture,2026-12-10T00:02,,3357310,Will Ace Combat 8: Wings of Theve win Best Audio Design at the 2026 Game Awards?,NO,No,0.899,11,9.9,23.9,open,,,
+Polymarket favorite,Polymarket: culture,2026-12-10T00:02,2026-12-11T07:47,3357310,Will Ace Combat 8: Wings of Theve win Best Audio Design at the 2026 Game Awards?,NO,No,0.899,11,9.9,23.9,settled,No,1,1.1
 Polymarket favorite,Polymarket: culture,2026-12-10T00:02,2026-12-11T05:14,3357312,Will Star Wars: Galactic Racer win Best Audio Design at the 2026 Game Awards?,NO,No,0.925,10,9.26,23.9,settled,No,1,0.74
 Polymarket favorite,Polymarket: culture,2026-12-10T00:02,,3357362,Will Big Walk win Best Multiplayer at the 2026 Game Awards?,YES,Yes,0.71,14,9.98,23.9,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-10T00:02,,3357363,Will Meccha Chameleon win Best Multiplayer at the 2026 Game Awards?,NO,No,0.74,13,9.65,23.9,open,,,
@@ -777,3 +777,5 @@ Polymarket favorite,Polymarket: sports v3,2026-12-11T06:47,,7426351,Perth Glory 
 Favorite rule,Rain,2026-12-11T07:02,,KXRAIN-26DEC11-HOU,"Will it rain in Houston on Dec 11, 2026?",NO,No rain,0.72,13,9.55,23.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-11T07:02,,7387398,Southern Miss Golden Eagles vs. Fresno State Bulldogs (W),1,Fresno State Bulldogs,0.72,13,9.54,19.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-11T07:17,,6644888,Will Stephon Castle win the 2026 NBA Cup MVP?,NO,No,0.973,10,9.74,21.7,open,,,
+Favorite rule,Rain,2026-12-11T07:47,,KXRAIN-26DEC11-CLL,"Will it rain in College Station on Dec 11, 2026?",NO,No rain,0.72,13,9.55,22.2,open,,,
+Rain storm filter,Rain,2026-12-11T07:47,,KXRAIN-26DEC11-CLL,Rain in CLL on 2026-12-11,NO,No rain,0.72,13,9.55,22.2,open,,,

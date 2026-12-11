@@ -679,7 +679,7 @@ Rain storm filter,Rain,2026-12-10T11:32,,KXRAIN-26DEC10-PIT,Rain in PIT on 2026-
 Favorite rule,Trump approval,2026-12-10T12:02,2026-12-10T18:17,KXTRUMPAPPROVE-26DEC10-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 10, 2026?",NO,NO,0.82,12,9.97,5.9,settled,no,1,2.03
 Favorite rule,Rain,2026-12-10T12:32,,KXRAIN-26DEC10-LEX,"Will it rain in Lexington on Dec 10, 2026?",YES,Rain,0.72,13,9.55,16.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-10T12:47,,7364020,Tennessee State Tigers vs. North Alabama Lions (W),1,North Alabama Lions,0.88,11,9.75,11.7,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-10T12:47,,7364026,Buffalo Bulls vs. Detroit Titans (W),1,Detroit Titans,0.75,13,9.91,8.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-10T12:47,2026-12-11T01:17,7364026,Buffalo Bulls vs. Detroit Titans (W),1,Detroit Titans,0.75,13,9.91,8.2,settled,Detroit Titans,1,3.09
 Favorite rule,Diesel,2026-12-10T13:02,,KXDIESELD-26DEC11-T5.350,"Will Diesel Price on December 11, 2026 be above $5.350?",NO,NO,0.94,10,9.44,15.9,open,,,
 Favorite rule,Diesel,2026-12-10T13:02,,KXDIESELD-26DEC11-T5.330,"Will Diesel Price on December 11, 2026 be above $5.330?",YES,YES,0.93,10,9.35,15.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-10T13:02,2026-12-10T20:17,7364001,Seton Hall Pirates vs. Providence Friars (W),0,Seton Hall Pirates,0.79,12,9.61,3.0,settled,Seton Hall Pirates,1,2.39

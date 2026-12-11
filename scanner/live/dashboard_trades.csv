@@ -696,18 +696,18 @@ Polymarket favorite,Polymarket: sports v3,2026-12-10T15:47,2026-12-11T06:06,7415
 Polymarket favorite,Polymarket: sports v3,2026-12-10T15:47,2026-12-11T06:32,7415563,Rockets vs. Clippers,0,Rockets,0.78,12,9.49,11.7,settled,Rockets,1,2.51
 Polymarket favorite,Polymarket: sports v3,2026-12-10T15:47,2026-12-11T14:47,7426338,Spread: Perth Glory FC (-1.5),1,Melbourne City FC,0.88,11,9.75,19.0,settled,Melbourne City FC,1,1.25
 Polymarket favorite,Polymarket: sports v3,2026-12-10T17:32,2026-12-11T05:14,7364006,Missouri Tigers vs. Illinois Fighting Illini (W),1,Illinois Fighting Illini,0.973,10,9.74,7.5,settled,Illinois Fighting Illini,1,0.26
-Favorite rule,Trump approval,2026-12-10T18:02,,KXTRUMPAPPROVE-26DEC11-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 11, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
-Favorite rule,Trump approval,2026-12-10T18:17,,KXTRUMPAPPROVE-26DEC11-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 11, 2026?",NO,NO,0.94,10,9.44,23.7,open,,,
-Favorite rule,Trump approval,2026-12-10T18:32,,KXTRUMPAPPROVE-26DEC11-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 11, 2026?",NO,NO,0.84,11,9.35,23.4,open,,,
+Favorite rule,Trump approval,2026-12-10T18:02,2026-12-11T18:17,KXTRUMPAPPROVE-26DEC11-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 11, 2026?",NO,NO,0.98,10,9.82,23.9,settled,no,1,0.18
+Favorite rule,Trump approval,2026-12-10T18:17,2026-12-11T18:17,KXTRUMPAPPROVE-26DEC11-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 11, 2026?",NO,NO,0.94,10,9.44,23.7,settled,no,1,0.56
+Favorite rule,Trump approval,2026-12-10T18:32,2026-12-11T18:17,KXTRUMPAPPROVE-26DEC11-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 11, 2026?",NO,NO,0.84,11,9.35,23.4,settled,no,1,1.65
 Polymarket favorite,Polymarket: sports v3,2026-12-10T18:47,2026-12-11T14:47,7403356,Will Perth Glory FC win on 2026-12-11?,NO,No,0.7,14,10.01,16.0,settled,No,1,3.99
 Gas trader,Gas state change,2026-12-10T19:01,2026-12-11T14:31,KXAAAGASCDOR-26DEC11-MC,:: Above $3.9308 and below $3.9408/gal,NO,NO,0.97,10,9.73,,settled,no,1,0.27
 Gas trader,Gas state change,2026-12-10T19:31,2026-12-11T14:31,KXAAAGASCDFL-26DEC11-MC,:: Above $3.3616 and below $3.3716/gal,NO,NO,0.95,10,9.54,,settled,no,1,0.46
 Favorite rule,Rain,2026-12-10T19:47,2026-12-11T13:02,KXRAIN-26DEC10-IND,"Will it rain in Indianapolis on Dec 10, 2026?",YES,Rain,0.7,14,10.01,9.2,settled,yes,1,3.99
 Polymarket favorite,Polymarket: culture,2026-12-10T20:32,2026-12-11T05:14,3357501,Will Pokémon Champions win Best Mobile Game at the 2026 Game Awards?,NO,No,0.98,10,9.8,3.4,settled,No,1,0.2
 Polymarket favorite,Polymarket: culture,2026-12-10T20:32,2026-12-11T04:47,3357529,Will Mewgenics win Best Independent Game at the 2026 Game Awards?,NO,No,0.98,10,9.8,3.4,settled,No,1,0.2
-Favorite rule,Trump approval,2026-12-10T20:47,,KXTRUMPAPPROVE-26DEC11-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 11, 2026?",NO,NO,0.81,12,9.85,21.2,open,,,
+Favorite rule,Trump approval,2026-12-10T20:47,2026-12-11T18:17,KXTRUMPAPPROVE-26DEC11-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 11, 2026?",NO,NO,0.81,12,9.85,21.2,settled,yes,0,-9.85
 Polymarket favorite,Polymarket: sports v3,2026-12-10T21:02,2026-12-11T14:47,7426339,Spread: Melbourne City FC (-1.5),1,Perth Glory FC,0.8,12,9.72,13.7,settled,Perth Glory FC,1,2.28
-Favorite rule,Trump approval,2026-12-10T21:47,,KXTRUMPAPPROVE-26DEC11-U38.1,"Will Trump's RCP approval average be below 38.1 on Dec 11, 2026?",NO,NO,0.92,10,9.26,20.2,open,,,
+Favorite rule,Trump approval,2026-12-10T21:47,2026-12-11T18:17,KXTRUMPAPPROVE-26DEC11-U38.1,"Will Trump's RCP approval average be below 38.1 on Dec 11, 2026?",NO,NO,0.92,10,9.26,20.2,settled,no,1,0.74
 Gas trader,Gas daily (national),2026-12-10T22:01,2026-12-11T14:16,KXAAAGASD-26DEC11-3.4550,Above 3.4550,NO,NO,0.97,10,9.73,,settled,no,1,0.27
 Gas trader,Gas daily (national),2026-12-10T22:01,2026-12-11T14:16,KXAAAGASD-26DEC11-3.4500,Above 3.4500,YES,YES,0.96,10,9.63,,settled,yes,1,0.37
 Polymarket favorite,Polymarket: sports v3,2026-12-10T22:02,2026-12-11T14:47,7426341,Spread: Melbourne City FC (-2.5),1,Perth Glory FC,0.92,10,9.24,12.7,settled,Perth Glory FC,1,0.76
@@ -794,8 +794,8 @@ Polymarket favorite,Polymarket: sports v3,2026-12-11T12:32,,2998863,Will FK Dyna
 Favorite rule,Diesel,2026-12-11T14:32,,KXDIESELD-26DEC12-T5.310,"Will Diesel Price on December 12, 2026 be above $5.310?",NO,NO,0.94,10,9.44,14.4,open,,,
 Favorite rule,Diesel,2026-12-11T14:47,,KXDIESELD-26DEC12-T5.305,"Will Diesel Price on December 12, 2026 be above $5.305?",NO,NO,0.82,12,9.97,14.2,open,,,
 Favorite rule,Diesel,2026-12-11T14:47,,KXDIESELD-26DEC12-T5.295,"Will Diesel Price on December 12, 2026 be above $5.295?",YES,YES,0.91,10,9.16,14.2,open,,,
-Favorite rule,Trump approval,2026-12-11T15:02,,KXTRUMPAPPROVE-26DEC11-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 11, 2026?",NO,NO,0.92,10,9.26,2.9,open,,,
-Favorite rule,Trump approval,2026-12-11T15:02,,KXTRUMPAPPROVE-26DEC11-A38.7,"Will Trump's RCP approval average be above 38.7 on Dec 11, 2026?",NO,NO,0.98,10,9.82,2.9,open,,,
+Favorite rule,Trump approval,2026-12-11T15:02,2026-12-11T18:17,KXTRUMPAPPROVE-26DEC11-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 11, 2026?",NO,NO,0.92,10,9.26,2.9,settled,no,1,0.74
+Favorite rule,Trump approval,2026-12-11T15:02,2026-12-11T18:17,KXTRUMPAPPROVE-26DEC11-A38.7,"Will Trump's RCP approval average be above 38.7 on Dec 11, 2026?",NO,NO,0.98,10,9.82,2.9,settled,no,1,0.18
 Favorite rule,TSA daily,2026-12-11T15:32,,KXTSAD-26DEC11-T2600000,"At least 2,600,000 passengers TSA passenger screenings on December 11, 2026?",NO,NO,0.95,10,9.54,20.4,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-11T15:32,,2998864,Will FK Livyi Bereh win on 2026-08-02?,NO,No,0.9,11,9.96,19.5,open,,,
 Favorite rule,Diesel,2026-12-11T16:17,,KXDIESELD-26DEC12-T5.300,"Will Diesel Price on December 12, 2026 be above $5.300?",NO,NO,0.9,11,9.97,12.7,open,,,

@@ -807,3 +807,5 @@ Favorite rule,Trump approval,2026-12-11T18:47,,KXTRUMPAPPROVE-26DEC12-E38.3,"Wil
 Gas trader,Gas state change,2026-12-11T19:01,,KXAAAGASCDMD-26DEC12-SD,:: Above $3.3718 through $3.3818/gal,NO,NO,0.9,11,9.97,,open,,,
 Gas trader,Gas state change,2026-12-11T19:01,,KXAAAGASCDOH-26DEC12-SD,:: Above $2.9077 through $2.9177/gal,NO,NO,0.93,10,9.35,,open,,,
 Gas trader,Gas state change,2026-12-11T19:01,,KXAAAGASCDOH-26DEC12-MC,:: Above $2.9177 and below $2.9277/gal,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-11T19:16,,KXAAAGASCDTN-26DEC12-MC,:: Above $3.1160 and below $3.1260/gal,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-11T19:16,,KXAAAGASCDVA-26DEC12-MC,:: Above $3.3877 and below $3.3977/gal,NO,NO,0.94,10,9.44,,open,,,

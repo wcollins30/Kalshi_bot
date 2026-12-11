@@ -1,3 +1,3 @@
-2026-12-10T23:25+00:00 polymarket=18714 kalshi=20029 pairs=43 locked_edge>0=10
+2026-12-11T02:12+00:00 polymarket=17716 kalshi=19108 pairs=22 locked_edge>0=8
 sample kalshi: New England wins New England || Kansas City wins Kansas City || Minnesota wins Minnesota || Detroit wins Detroit || Las Vegas wins Las Vegas
-sample polymarket: Dota 2: Natus Vincere vs Team Liquid - Game 1 Winner Game 1 Winner || Games Total: O/U 2.5 O/U 2.5 Games || Total Kills Over/Under 55.5 in Game 2? Total Kills Over/Under 55.5 in Game 2? || Total Kills Over/Under 50.5 in Game 2? Total Kills Over/Under 50.5 in Game 2? || Total Kills Over/Under 60.5 in Game 2? Total Kills Over/Under 60.5 in Game 2?
+sample polymarket: Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?  || Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? 2 || Will there be no change in Fed interest rates after the January 2027 meeting? No || Will the Fed increase interest rates by 25 bps after the January 2027 meeting? 2 || Will the Fed increase interest rates by 50+ bps after the January 2027 meeting? 

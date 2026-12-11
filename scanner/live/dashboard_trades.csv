@@ -794,3 +794,5 @@ Polymarket favorite,Polymarket: sports v3,2026-12-11T12:32,,2998863,Will FK Dyna
 Favorite rule,Diesel,2026-12-11T14:32,,KXDIESELD-26DEC12-T5.310,"Will Diesel Price on December 12, 2026 be above $5.310?",NO,NO,0.94,10,9.44,14.4,open,,,
 Favorite rule,Diesel,2026-12-11T14:47,,KXDIESELD-26DEC12-T5.305,"Will Diesel Price on December 12, 2026 be above $5.305?",NO,NO,0.82,12,9.97,14.2,open,,,
 Favorite rule,Diesel,2026-12-11T14:47,,KXDIESELD-26DEC12-T5.295,"Will Diesel Price on December 12, 2026 be above $5.295?",YES,YES,0.91,10,9.16,14.2,open,,,
+Favorite rule,Trump approval,2026-12-11T15:02,,KXTRUMPAPPROVE-26DEC11-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 11, 2026?",NO,NO,0.92,10,9.26,2.9,open,,,
+Favorite rule,Trump approval,2026-12-11T15:02,,KXTRUMPAPPROVE-26DEC11-A38.7,"Will Trump's RCP approval average be above 38.7 on Dec 11, 2026?",NO,NO,0.98,10,9.82,2.9,open,,,

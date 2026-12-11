@@ -183,3 +183,5 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-11T14:32:02+00:00,demo,KXDIESELD-26DEC12-T5.310,no,0.94,10,pb-3abf49de4b5f552b21818eef,error,"404 {""error"":{""code"":""not_found"",""message"":""not found""}}",0,,0,,
 2026-12-11T14:47:02+00:00,demo,KXDIESELD-26DEC12-T5.305,no,0.82,12,pb-bec692af8563a4cadc917f97,error,"404 {""error"":{""code"":""not_found"",""message"":""not found""}}",0,,0,,
 2026-12-11T14:47:02+00:00,demo,KXDIESELD-26DEC12-T5.295,yes,0.91,10,pb-c5521e0c3cf0e4415f8dc934,error,"404 {""error"":{""code"":""not_found"",""message"":""not found""}}",0,,0,,
+2026-12-11T15:02:05+00:00,demo,KXTRUMPAPPROVE-26DEC11-E38.2,no,0.92,10,pb-077c071c56345d38951f40e5,no_fill,,0.0,0.0,0.0,,01a265a0-29c8-7e50-b4c6-190d88e3d7d7
+2026-12-11T15:02:05+00:00,demo,KXTRUMPAPPROVE-26DEC11-A38.7,no,0.98,10,pb-4dc20aed342d3fde03828cf4,no_fill,,0.0,0.0,0.0,,01a265a0-29c8-7b33-a123-8897186b17b2

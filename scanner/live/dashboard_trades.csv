@@ -742,7 +742,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-11T02:32,2026-12-12T06:47,7387
 Polymarket favorite,Polymarket: sports v3,2026-12-11T02:32,2026-12-12T04:32,7387142,South Carolina State Bulldogs vs. Northern Kentucky Norse,1,Northern Kentucky Norse,0.75,13,9.91,21.5,settled,Northern Kentucky Norse,1,3.09
 Polymarket favorite,Polymarket: sports v3,2026-12-11T02:47,2026-12-11T12:47,7426387,Spread: Adelaide United FC (-3.5),1,Macarthur FC,0.979,10,9.8,5.9,settled,Macarthur FC,1,0.2
 Polymarket favorite,Polymarket: sports v3,2026-12-11T02:47,2026-12-11T12:47,7426409,Adelaide United FC vs. Macarthur FC: O/U 6.5,1,Under,0.97,10,9.71,5.9,settled,Under,1,0.29
-Polymarket favorite,Polymarket: sports v3,2026-12-11T03:02,,7387143,Montana State Bobcats vs. San Diego State Aztecs,1,San Diego State Aztecs,0.92,10,9.24,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-11T03:02,2026-12-12T07:04,7387143,Montana State Bobcats vs. San Diego State Aztecs,1,San Diego State Aztecs,0.92,10,9.24,24.0,settled,San Diego State Aztecs,1,0.76
 Polymarket favorite,Polymarket: sports v3,2026-12-11T03:02,,7387156,Northern Iowa Panthers vs. UC Irvine Anteaters,1,UC Irvine Anteaters,0.87,11,9.64,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-11T03:02,2026-12-12T04:02,7387389,Michigan Wolverines vs. Maryland Terrapins (W),0,Michigan Wolverines,0.82,12,9.95,21.0,settled,Michigan Wolverines,1,2.05
 Polymarket favorite,Polymarket: sports v3,2026-12-11T04:02,2026-12-11T14:47,7426343,Spread: Melbourne City FC (-3.5),1,Perth Glory FC,0.98,10,9.81,6.7,settled,Perth Glory FC,1,0.19
@@ -828,3 +828,9 @@ Favorite rule,Rain,2026-12-12T06:02,,KXRAIN-26DEC12-STL,"Will it rain in St. Lou
 Favorite rule,Rain,2026-12-12T06:02,,KXRAIN-26DEC12-MIN,"Will it rain in Minneapolis on Dec 12, 2026?",YES,Rain,0.91,10,9.16,24.0,open,,,
 Favorite rule,Rain,2026-12-12T06:02,,KXRAIN-26DEC12-HOU,"Will it rain in Houston on Dec 12, 2026?",YES,Rain,0.83,12,10.08,24.0,open,,,
 Polymarket favorite,Polymarket: politics elections,2026-12-12T06:17,,7163443,Will the Republican Party candidate win the 2026 LA-06 House runoff by 16%-20%?,NO,No,0.83,12,10.06,22.7,open,,,
+Favorite rule,Rain,2026-12-12T07:02,,KXRAIN-26DEC12-DEN,"Will it rain in Denver on Dec 12, 2026?",NO,No rain,0.82,12,9.97,24.0,open,,,
+Favorite rule,Rain,2026-12-12T07:02,,KXRAIN-26DEC12-CLL,"Will it rain in College Station on Dec 12, 2026?",NO,No rain,0.95,10,9.54,23.0,open,,,
+Favorite rule,Rain,2026-12-12T07:02,,KXRAIN-26DEC12-ABQ,"Will it rain in Albuquerque on Dec 12, 2026?",NO,No rain,0.98,10,9.82,24.0,open,,,
+Rain storm filter,Rain,2026-12-12T07:02,,KXRAIN-26DEC12-DEN,Rain in DEN on 2026-12-12,NO,No rain,0.82,12,9.97,24.0,open,,,
+Rain storm filter,Rain,2026-12-12T07:02,,KXRAIN-26DEC12-CLL,Rain in CLL on 2026-12-12,NO,No rain,0.95,10,9.54,23.0,open,,,
+Rain storm filter,Rain,2026-12-12T07:02,,KXRAIN-26DEC12-ABQ,Rain in ABQ on 2026-12-12,NO,No rain,0.98,10,9.82,24.0,open,,,

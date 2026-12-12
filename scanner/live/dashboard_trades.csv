@@ -836,3 +836,4 @@ Rain storm filter,Rain,2026-12-12T07:02,,KXRAIN-26DEC12-CLL,Rain in CLL on 2026-
 Rain storm filter,Rain,2026-12-12T07:02,,KXRAIN-26DEC12-ABQ,Rain in ABQ on 2026-12-12,NO,No rain,0.98,10,9.82,24.0,open,,,
 Favorite rule,Rain,2026-12-12T07:32,,KXRAIN-26DEC12-CHI,"Will it rain in Chicago on Dec 12, 2026?",YES,Rain,0.72,13,9.55,22.5,open,,,
 Favorite rule,Rain,2026-12-12T08:02,,KXRAIN-26DEC12-SEA,"Will it rain in Seattle on Dec 12, 2026?",YES,Rain,0.76,13,10.05,24.0,open,,,
+Favorite rule,Trump approval,2026-12-12T08:47,,KXTRUMPAPPROVE-26DEC12-U37.9,"Will Trump's RCP approval average be below 37.9 on Dec 12, 2026?",NO,NO,0.98,10,9.82,9.2,open,,,

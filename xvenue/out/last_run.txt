@@ -1,3 +1,3 @@
-2026-12-12T19:56+00:00 polymarket=20171 kalshi=20909 pairs=86 locked_edge>0=10
+2026-12-12T22:43+00:00 polymarket=20255 kalshi=19814 pairs=107 locked_edge>0=8
 sample kalshi: New England wins New England || Kansas City wins Kansas City || Minnesota wins Minnesota || Detroit wins Detroit || Las Vegas wins Las Vegas
-sample polymarket: Dota 2: Team Yandex vs Team Liquid - Game 1 Winner Game 1 Winner || Total Kills Over/Under 55.5 in Game 1? Total Kills Over/Under 55.5 in Game 1? || Total Kills Over/Under 55.5 in Game 2? Total Kills Over/Under 55.5 in Game 2? || Total Kills Over/Under 60.5 in Game 1? Total Kills Over/Under 60.5 in Game 1? || Total Kills Over/Under 65.5 in Game 2? Total Kills Over/Under 65.5 in Game 2?
+sample polymarket: Game Handicap: 1W (-1.5) vs DO KONCA (+1.5) Game Handicap: 1W (-1.5) vs DO KONCA || Total Kills Over/Under 55.5 in Game 1? Total Kills Over/Under 55.5 in Game 1? || Total Kills Over/Under 50.5 in Game 1? Total Kills Over/Under 50.5 in Game 1? || Total Kills Over/Under 60.5 in Game 1? Total Kills Over/Under 60.5 in Game 1? || Total Kills Over/Under 65.5 in Game 1? Total Kills Over/Under 65.5 in Game 1?

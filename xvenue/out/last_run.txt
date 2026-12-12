@@ -1,3 +1,3 @@
-2026-12-12T19:53+00:00 polymarket=20138 kalshi=20936 pairs=76 locked_edge>0=9
+2026-12-12T19:56+00:00 polymarket=20171 kalshi=20909 pairs=86 locked_edge>0=10
 sample kalshi: New England wins New England || Kansas City wins Kansas City || Minnesota wins Minnesota || Detroit wins Detroit || Las Vegas wins Las Vegas
-sample polymarket: Dota 2: Team Yandex vs Team Liquid - Game 1 Winner Game 1 Winner || Total Kills Over/Under 55.5 in Game 1? Total Kills Over/Under 55.5 in Game 1? || Total Kills Over/Under 65.5 in Game 2? Total Kills Over/Under 65.5 in Game 2? || Will Manchester City FC vs. Chelsea FC end in a draw? Draw (Manchester City FC v || Dota 2: DO KONCA vs 1win - Game 2 Winner Game 2 Winner
+sample polymarket: Dota 2: Team Yandex vs Team Liquid - Game 1 Winner Game 1 Winner || Total Kills Over/Under 55.5 in Game 1? Total Kills Over/Under 55.5 in Game 1? || Total Kills Over/Under 55.5 in Game 2? Total Kills Over/Under 55.5 in Game 2? || Total Kills Over/Under 60.5 in Game 1? Total Kills Over/Under 60.5 in Game 1? || Total Kills Over/Under 65.5 in Game 2? Total Kills Over/Under 65.5 in Game 2?

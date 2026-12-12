@@ -300,3 +300,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-12T05:02:01+00:00,KXRAIN,KXRAIN-26DEC12,KXRAIN-26DEC12-DTW,"Will it rain in Detroit on Dec 12, 2026?",NO,0.72,13,0.19,9.55,110.0,0.01,24.0,open,,,,24,0.0,27,20
 2026-12-12T05:02:01+00:00,KXRAIN,KXRAIN-26DEC12,KXRAIN-26DEC12-CMH,"Will it rain in Columbus on Dec 12, 2026?",NO,0.97,10,0.03,9.73,51.0,0.01,24.0,open,,,,4,0.0,55,1
 2026-12-12T05:02:01+00:00,KXRAIN,KXRAIN-26DEC12,KXRAIN-26DEC12-CLE,"Will it rain in Cleveland on Dec 12, 2026?",NO,0.98,10,0.02,9.82,398.68,0.01,24.0,open,,,,4,0.0,56,22
+2026-12-12T05:17:00+00:00,KXRAIN,KXRAIN-26DEC12,KXRAIN-26DEC12-LEX,"Will it rain in Lexington on Dec 12, 2026?",NO,0.85,11,0.1,9.45,118.0,0.01,23.7,open,,,,4,1.1,54,6

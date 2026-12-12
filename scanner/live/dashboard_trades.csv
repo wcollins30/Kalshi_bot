@@ -723,9 +723,9 @@ Polymarket favorite,Polymarket: sports v3,2026-12-10T23:02,2026-12-11T14:47,7426
 Polymarket favorite,Polymarket: sports v3,2026-12-10T23:17,2026-12-12T03:32,7387384,Monmouth Hawks vs. Coppin State Eagles (W),0,Monmouth Hawks,0.96,10,9.62,23.7,settled,Monmouth Hawks,1,0.38
 Polymarket favorite,Polymarket: sports v3,2026-12-10T23:32,2026-12-11T12:47,7426385,Spread: Adelaide United FC (-2.5),1,Macarthur FC,0.93,10,9.34,9.1,settled,Macarthur FC,1,0.66
 Polymarket favorite,Polymarket: sports v3,2026-12-10T23:47,2026-12-11T12:47,7426384,Spread: Macarthur FC (-1.5),1,Adelaide United FC,0.83,12,10.06,8.9,settled,Adelaide United FC,1,1.94
-Polymarket favorite,Polymarket: sports v3,2026-12-11T00:02,,7387135,Army Black Knights vs. Columbia Lions,1,Columbia Lions,0.85,11,9.43,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-11T00:02,2026-12-12T04:02,7387135,Army Black Knights vs. Columbia Lions,1,Columbia Lions,0.85,11,9.43,24.0,settled,Columbia Lions,1,1.57
 Polymarket favorite,Polymarket: sports v3,2026-12-11T00:02,,7387139,Tennessee State Tigers vs. Western Illinois Leathernecks,0,Tennessee State Tigers,0.86,11,9.54,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-11T00:02,,7387375,New Orleans Privateers vs. Bethune-Cookman Wildcats (W),1,Bethune-Cookman Wildcats,0.97,10,9.71,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-11T00:02,2026-12-12T04:02,7387375,New Orleans Privateers vs. Bethune-Cookman Wildcats (W),1,Bethune-Cookman Wildcats,0.97,10,9.71,24.0,settled,Bethune-Cookman Wildcats,1,0.29
 Polymarket favorite,Polymarket: sports v3,2026-12-11T00:02,2026-12-12T03:47,7387378,Mercyhurst Lakers vs. Cleveland State Vikings (W),1,Cleveland State Vikings,0.84,11,9.33,24.0,settled,Mercyhurst Lakers,0,-9.33
 Polymarket favorite,Polymarket: sports v3,2026-12-11T00:17,2026-12-11T12:47,7426383,Spread: Adelaide United FC (-1.5),1,Macarthur FC,0.82,12,9.95,8.4,settled,Macarthur FC,1,2.05
 Polymarket favorite,Polymarket: sports v3,2026-12-11T00:17,2026-12-11T12:47,7426386,Spread: Macarthur FC (-2.5),1,Adelaide United FC,0.93,10,9.34,8.4,settled,Adelaide United FC,1,0.66
@@ -736,7 +736,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-11T00:32,,7387162,North Caroli
 Polymarket favorite,Polymarket: sports v3,2026-12-11T01:02,2026-12-11T12:47,7426408,Adelaide United FC vs. Macarthur FC: O/U 5.5,1,Under,0.9,11,9.96,7.6,settled,Under,1,1.04
 Favorite rule,TSA daily,2026-12-11T01:32,2026-12-11T14:17,KXTSAD-26DEC10-T2500000,"At least 2,500,000 passengers TSA passenger screenings on December 10, 2026?",NO,NO,0.7,14,10.01,10.4,settled,no,1,3.99
 Polymarket favorite,Polymarket: sports v3,2026-12-11T01:32,,7387137,Wichita State Shockers vs. Kansas State Wildcats,0,Wichita State Shockers,0.74,13,9.79,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-11T02:32,,7387133,UNCG Spartans vs. North Carolina State Wolfpack,1,North Carolina State Wolfpack,0.98,10,9.81,21.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-11T02:32,2026-12-12T04:02,7387133,UNCG Spartans vs. North Carolina State Wolfpack,1,North Carolina State Wolfpack,0.98,10,9.81,21.5,settled,North Carolina State Wolfpack,1,0.19
 Polymarket favorite,Polymarket: sports v3,2026-12-11T02:32,,7387134,Prairie View A&M Panthers vs. San Diego Toreros,1,San Diego Toreros,0.949,10,9.52,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-11T02:32,,7387140,Lamar Cardinals vs. Oregon State Beavers,1,Oregon State Beavers,0.91,10,9.14,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-11T02:32,,7387142,South Carolina State Bulldogs vs. Northern Kentucky Norse,1,Northern Kentucky Norse,0.75,13,9.91,21.5,open,,,
@@ -744,7 +744,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-11T02:47,2026-12-11T12:47,7426
 Polymarket favorite,Polymarket: sports v3,2026-12-11T02:47,2026-12-11T12:47,7426409,Adelaide United FC vs. Macarthur FC: O/U 6.5,1,Under,0.97,10,9.71,5.9,settled,Under,1,0.29
 Polymarket favorite,Polymarket: sports v3,2026-12-11T03:02,,7387143,Montana State Bobcats vs. San Diego State Aztecs,1,San Diego State Aztecs,0.92,10,9.24,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-11T03:02,,7387156,Northern Iowa Panthers vs. UC Irvine Anteaters,1,UC Irvine Anteaters,0.87,11,9.64,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-11T03:02,,7387389,Michigan Wolverines vs. Maryland Terrapins (W),0,Michigan Wolverines,0.82,12,9.95,21.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-11T03:02,2026-12-12T04:02,7387389,Michigan Wolverines vs. Maryland Terrapins (W),0,Michigan Wolverines,0.82,12,9.95,21.0,settled,Michigan Wolverines,1,2.05
 Polymarket favorite,Polymarket: sports v3,2026-12-11T04:02,2026-12-11T14:47,7426343,Spread: Melbourne City FC (-3.5),1,Perth Glory FC,0.98,10,9.81,6.7,settled,Perth Glory FC,1,0.19
 Polymarket favorite,Polymarket: sports v3,2026-12-11T04:32,2026-12-11T14:47,7426361,Perth Glory FC vs. Melbourne City FC: 1st Half O/U 3.5,1,Under,0.97,10,9.71,6.2,settled,Under,1,0.29
 Favorite rule,Rain,2026-12-11T05:02,,KXRAIN-26DEC11-SDF,"Will it rain in Louisville on Dec 11, 2026?",NO,No rain,0.95,10,9.54,24.0,open,,,

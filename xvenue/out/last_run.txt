@@ -1,3 +1,3 @@
-2026-12-12T22:43+00:00 polymarket=20255 kalshi=19814 pairs=107 locked_edge>0=8
+2026-12-12T22:46+00:00 polymarket=20404 kalshi=19785 pairs=116 locked_edge>0=9
 sample kalshi: New England wins New England || Kansas City wins Kansas City || Minnesota wins Minnesota || Detroit wins Detroit || Las Vegas wins Las Vegas
 sample polymarket: Game Handicap: 1W (-1.5) vs DO KONCA (+1.5) Game Handicap: 1W (-1.5) vs DO KONCA || Total Kills Over/Under 55.5 in Game 1? Total Kills Over/Under 55.5 in Game 1? || Total Kills Over/Under 50.5 in Game 1? Total Kills Over/Under 50.5 in Game 1? || Total Kills Over/Under 60.5 in Game 1? Total Kills Over/Under 60.5 in Game 1? || Total Kills Over/Under 65.5 in Game 1? Total Kills Over/Under 65.5 in Game 1?

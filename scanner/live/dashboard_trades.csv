@@ -846,14 +846,14 @@ Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-12T22:17,7411
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7411992,Elon Phoenix vs. Richmond Spiders,1,Richmond Spiders,0.77,12,9.38,13.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-12T22:17,7411994,Miami (OH) RedHawks vs. High Point Panthers,1,High Point Panthers,0.79,12,9.61,8.0,settled,High Point Panthers,1,2.39
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7411995,Massachusetts Minutemen vs. Kent State Golden Flashes,1,Kent State Golden Flashes,0.7,14,10.01,14.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7411997,Central Michigan Chippewas vs. Eastern Michigan Eagles,1,Eastern Michigan Eagles,0.7,14,10.01,9.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-12T23:02,7411997,Central Michigan Chippewas vs. Eastern Michigan Eagles,1,Eastern Michigan Eagles,0.7,14,10.01,9.0,settled,Eastern Michigan Eagles,1,3.99
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7411999,Central Arkansas Bears vs. Colorado Buffaloes,1,Colorado Buffaloes,0.86,11,9.54,16.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412021,Florida International Golden Panthers vs. Xavier Musketeers,1,Xavier Musketeers,0.979,10,9.8,13.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412043,Oklahoma State Cowboys vs. Oklahoma Sooners,0,Oklahoma State Cowboys,0.74,13,9.79,9.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412046,Mississippi State Bulldogs vs. Marquette Golden Eagles,1,Marquette Golden Eagles,0.79,12,9.61,13.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412048,UAB Blazers vs. Western Kentucky Hilltoppers,1,Western Kentucky Hilltoppers,0.74,13,9.79,14.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412049,Southern Utah Thunderbirds vs. San Jose State Spartans,1,San Jose State Spartans,0.91,10,9.14,12.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412051,Stonehill Skyhawks vs. Massachusetts-Lowell River Hawks,1,Massachusetts-Lowell River Hawks,0.82,12,9.95,9.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-12T23:02,7412051,Stonehill Skyhawks vs. Massachusetts-Lowell River Hawks,1,Massachusetts-Lowell River Hawks,0.82,12,9.95,9.0,settled,Stonehill Skyhawks,0,-9.95
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-12T22:17,7412052,Princeton Tigers vs. LIU Sharks,0,Princeton Tigers,0.72,13,9.54,8.0,settled,LIU Sharks,0,-9.54
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412053,Chicago State Cougars vs. Valparaiso Beacons,1,Valparaiso Beacons,0.95,10,9.53,10.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-12T21:32,7412054,Georgia Tech Yellow Jackets vs. Florida Gators,1,Florida Gators,0.969,10,9.71,7.0,settled,Florida Gators,1,0.29
@@ -867,7 +867,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412070,North Caroli
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412073,UNCW Seahawks vs. Georgia Southern Eagles,0,UNCW Seahawks,0.76,13,10.04,12.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412080,Youngstown State Penguins vs. South Carolina Gamecocks,1,South Carolina Gamecocks,0.945,10,9.48,11.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412081,Butler Bulldogs vs. Providence Friars,1,Providence Friars,0.75,13,9.91,9.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412082,Purdue Fort Wayne Mastodons vs. Buffalo Bulls,1,Buffalo Bulls,0.74,13,9.79,9.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-12T23:02,7412082,Purdue Fort Wayne Mastodons vs. Buffalo Bulls,1,Buffalo Bulls,0.74,13,9.79,9.0,settled,Buffalo Bulls,1,3.21
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412098,North Florida Ospreys vs. South Dakota Coyotes,1,South Dakota Coyotes,0.76,13,10.04,9.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:32,,7412003,Mercyhurst Lakers vs. Syracuse Orange,1,Syracuse Orange,0.98,10,9.81,11.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:47,,7412000,Tennessee Tech Golden Eagles vs. Arizona Wildcats,1,Arizona Wildcats,0.98,10,9.81,8.7,open,,,
@@ -885,7 +885,7 @@ Favorite rule,KXALBUMEQUIV,2026-12-12T16:02,,KXALBUMEQUIV-NIT26DEC10-210K,"Will 
 Polymarket favorite,Polymarket: sports v3,2026-12-12T16:02,,7412102,Northwestern Wildcats vs. Michigan Wolverines,1,Michigan Wolverines,0.95,10,9.53,5.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T16:02,,7412114,USC Upstate Spartans vs. Davidson Wildcats,1,Davidson Wildcats,0.975,10,9.76,5.0,open,,,
 Favorite rule,KXALBUMEQUIV,2026-12-12T16:17,,KXALBUMEQUIV-PLA26DEC10-10K,Will Playaz Only Live Once by 2 Chainz have above 10000 Album Equivalent Units during the December 0,NO,NO,0.97,10,9.73,22.7,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-12T16:32,,7412115,Longwood Lancers vs. Delaware State Hornets,0,Longwood Lancers,0.7,14,10.01,2.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-12T16:32,2026-12-12T23:02,7412115,Longwood Lancers vs. Delaware State Hornets,0,Longwood Lancers,0.7,14,10.01,2.5,settled,Delaware State Hornets,0,-10.01
 Favorite rule,Rain,2026-12-12T17:02,,KXRAIN-26DEC12-SDF,"Will it rain in Louisville on Dec 12, 2026?",YES,Rain,0.7,14,10.01,12.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T17:02,,7412119,Siena Saints vs. Albany Great Danes,0,Siena Saints,0.84,11,9.33,7.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T17:02,,7412129,Texas A&M-Corpus Christi Islanders vs. Boise State Broncos,1,Boise State Broncos,0.95,10,9.53,2.5,open,,,
@@ -925,3 +925,4 @@ Polymarket favorite,Polymarket: sports v3,2026-12-12T22:02,,7441737,UT Arlington
 Polymarket favorite,Polymarket: sports v3,2026-12-12T22:32,,7441668,East Carolina Pirates vs. Appalachian State Mountaineers,1,Appalachian State Mountaineers,0.73,13,9.67,19.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T22:32,,7441901,Boston College Eagles vs. Quinnipiac Bobcats (W),0,Boston College Eagles,0.9,11,9.96,20.5,open,,,
 Polymarket favorite,Polymarket: politics elections,2026-12-12T22:47,,7163459,Will the Republican Party candidate win the 2026 LA-05 House runoff by 0%-4%?,NO,No,0.951,10,9.53,6.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-12T23:02,,7441946,New Hampshire Wildcats vs. VCU Rams (W),1,VCU Rams,0.92,10,9.24,20.0,open,,,

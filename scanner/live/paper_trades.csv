@@ -315,3 +315,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-12T13:17:01+00:00,KXDIESELD,KXDIESELD-26DEC13,KXDIESELD-26DEC13-T5.285,"Will Diesel Price on December 13, 2026 be above $5.285?",NO,0.97,10,0.03,9.73,2000.0,0.02,15.7,open,,,,,,,
 2026-12-12T13:17:01+00:00,KXDIESELD,KXDIESELD-26DEC13,KXDIESELD-26DEC13-T5.275,"Will Diesel Price on December 13, 2026 be above $5.275?",YES,0.91,10,0.06,9.16,2000.0,0.03,15.7,open,,,,,,,
 2026-12-12T14:02:00+00:00,KXDIESELD,KXDIESELD-26DEC13,KXDIESELD-26DEC13-T5.280,"Will Diesel Price on December 13, 2026 be above $5.280?",NO,0.82,12,0.13,9.97,2000.52,0.04,14.9,open,,,,,,,
+2026-12-12T14:17:01+00:00,KXRAIN,KXRAIN-26DEC12,KXRAIN-26DEC12-MKE,"Will it rain in Milwaukee on Dec 12, 2026?",YES,0.7,14,0.21,10.01,53.68,0.02,15.7,open,,,,36,1.5,60,60

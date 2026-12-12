@@ -310,3 +310,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-12T07:32:01+00:00,KXRAIN,KXRAIN-26DEC12,KXRAIN-26DEC12-CHI,"Will it rain in Chicago on Dec 12, 2026?",YES,0.72,13,0.19,9.55,87.0,0.03,22.5,open,,,,45,0.4,64,64
 2026-12-12T08:02:00+00:00,KXRAIN,KXRAIN-26DEC12,KXRAIN-26DEC12-SEA,"Will it rain in Seattle on Dec 12, 2026?",YES,0.76,13,0.17,10.05,22.0,0.01,24.0,open,,,,62,0.4,69,69
 2026-12-12T08:47:02+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC12,KXTRUMPAPPROVE-26DEC12-U37.9,"Will Trump's RCP approval average be below 37.9 on Dec 12, 2026?",NO,0.98,10,0.02,9.82,140.67,0.05,9.2,open,,,,,,,
+2026-12-12T10:02:00+00:00,KXRAIN,KXRAIN-26DEC12,KXRAIN-26DEC12-SGF,"Will it rain in Springfield on Dec 12, 2026?",NO,0.71,14,0.21,10.15,129.0,0.02,20.0,open,,,,20,0.0,19,19

@@ -216,3 +216,4 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-12T15:02:09+00:00,demo,KXALBUMEQUIV-WOR26DEC10-25K,no,0.95,10,pb-83b7fd167b62cc8e217581d1,no_fill,,0.0,0.0,0.0,,01a26ac6-9950-777f-85ec-0e43a5379199
 2026-12-12T15:02:10+00:00,demo,KXALBUMEQUIV-NIT26DEC10-220K,no,0.95,10,pb-4ed4006f6fb01ccb8d3ea4f6,no_fill,,0.0,0.0,0.0,,01a26ac6-9d38-754e-bed4-9319bd167efd
 2026-12-12T15:02:11+00:00,demo,KXALBUMEQUIV-NIT26DEC10-200K,yes,0.96,10,pb-b8ffc4888443e888c28a959d,no_fill,,0.0,0.0,0.0,,01a26ac6-9d38-70be-9d16-726c3399540c
+2026-12-12T16:02:08+00:00,demo,KXALBUMEQUIV-NIT26DEC10-210K,yes,0.91,10,pb-9b05c0ca2f4a2ce72eb32435,error,"404 {""error"":{""code"":""not_found"",""message"":""not found""}}",0,,0,,

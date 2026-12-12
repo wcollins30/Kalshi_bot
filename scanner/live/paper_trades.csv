@@ -322,3 +322,5 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-12T16:02:01+00:00,KXALBUMEQUIV,KXALBUMEQUIV-NIT26DEC10,KXALBUMEQUIV-NIT26DEC10-210K,"Will NITROUS by Don Toliver have above 210000 Album Equivalent Units during the December 04, 2026 - ",YES,0.91,10,0.06,9.16,168.88,0.04,23.0,open,,,,,,,
 2026-12-12T16:17:00+00:00,KXALBUMEQUIV,KXALBUMEQUIV-PLA26DEC10,KXALBUMEQUIV-PLA26DEC10-10K,Will Playaz Only Live Once by 2 Chainz have above 10000 Album Equivalent Units during the December 0,NO,0.97,10,0.03,9.73,47.0,0.01,22.7,open,,,,,,,
 2026-12-12T17:02:00+00:00,KXRAIN,KXRAIN-26DEC12,KXRAIN-26DEC12-SDF,"Will it rain in Louisville on Dec 12, 2026?",YES,0.7,14,0.21,10.01,481.95,0.01,12.0,open,,,,44,0.0,81,37
+2026-12-12T18:02:00+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC13,KXTRUMPAPPROVE-26DEC13-U38.0,"Will Trump's RCP approval average be below 38.0 on Dec 13, 2026?",NO,0.87,11,0.09,9.66,468.2,0.04,23.9,open,,,,,,,
+2026-12-12T18:02:00+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC13,KXTRUMPAPPROVE-26DEC13-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 13, 2026?",NO,0.98,10,0.02,9.82,127.2,0.04,23.9,open,,,,,,,

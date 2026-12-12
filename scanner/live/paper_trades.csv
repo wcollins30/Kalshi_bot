@@ -308,3 +308,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-12T07:02:01+00:00,KXRAIN,KXRAIN-26DEC12,KXRAIN-26DEC12-CLL,"Will it rain in College Station on Dec 12, 2026?",NO,0.95,10,0.04,9.54,148.0,0.01,23.0,open,,,,4,0.0,32,8
 2026-12-12T07:02:01+00:00,KXRAIN,KXRAIN-26DEC12,KXRAIN-26DEC12-ABQ,"Will it rain in Albuquerque on Dec 12, 2026?",NO,0.98,10,0.02,9.82,617.0,0.01,24.0,open,,,,9,0.0,11,8
 2026-12-12T07:32:01+00:00,KXRAIN,KXRAIN-26DEC12,KXRAIN-26DEC12-CHI,"Will it rain in Chicago on Dec 12, 2026?",YES,0.72,13,0.19,9.55,87.0,0.03,22.5,open,,,,45,0.4,64,64
+2026-12-12T08:02:00+00:00,KXRAIN,KXRAIN-26DEC12,KXRAIN-26DEC12-SEA,"Will it rain in Seattle on Dec 12, 2026?",YES,0.76,13,0.17,10.05,22.0,0.01,24.0,open,,,,62,0.4,69,69

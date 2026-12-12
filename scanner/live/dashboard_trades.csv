@@ -781,7 +781,7 @@ Favorite rule,Rain,2026-12-11T07:47,,KXRAIN-26DEC11-CLL,"Will it rain in College
 Rain storm filter,Rain,2026-12-11T07:47,,KXRAIN-26DEC11-CLL,Rain in CLL on 2026-12-11,NO,No rain,0.72,13,9.55,22.2,open,,,
 Favorite rule,Rain,2026-12-11T08:17,,KXRAIN-26DEC11-TTN,"Will it rain in Trenton on Dec 11, 2026?",YES,Rain,0.72,13,9.55,20.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-11T09:47,2026-12-12T06:02,7387364,San Diego State Aztecs vs. Pacific Tigers (W),0,San Diego State Aztecs,0.74,13,9.79,16.2,settled,San Diego State Aztecs,1,3.21
-Polymarket favorite,Polymarket: sports v3,2026-12-11T09:47,,7433346,Will Auckland FC vs. Sydney FC end in a draw?,NO,No,0.72,13,9.54,18.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-11T09:47,2026-12-12T08:02,7433346,Will Auckland FC vs. Sydney FC end in a draw?,NO,No,0.72,13,9.54,18.2,settled,No,1,3.46
 Polymarket favorite,Polymarket: sports v3,2026-12-11T09:47,,7433348,Will Central Coast Mariners FC win on 2026-12-12?,NO,No,0.73,13,9.67,20.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-11T09:47,,7433349,Will Central Coast Mariners FC vs. Brisbane Roar FC end in a draw?,NO,No,0.75,13,9.91,20.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-11T09:47,,7433352,Will Melbourne Victory FC vs. Newcastle United Jets FC end in a draw?,NO,No,0.77,12,9.38,22.9,open,,,
@@ -835,3 +835,4 @@ Rain storm filter,Rain,2026-12-12T07:02,,KXRAIN-26DEC12-DEN,Rain in DEN on 2026-
 Rain storm filter,Rain,2026-12-12T07:02,,KXRAIN-26DEC12-CLL,Rain in CLL on 2026-12-12,NO,No rain,0.95,10,9.54,23.0,open,,,
 Rain storm filter,Rain,2026-12-12T07:02,,KXRAIN-26DEC12-ABQ,Rain in ABQ on 2026-12-12,NO,No rain,0.98,10,9.82,24.0,open,,,
 Favorite rule,Rain,2026-12-12T07:32,,KXRAIN-26DEC12-CHI,"Will it rain in Chicago on Dec 12, 2026?",YES,Rain,0.72,13,9.55,22.5,open,,,
+Favorite rule,Rain,2026-12-12T08:02,,KXRAIN-26DEC12-SEA,"Will it rain in Seattle on Dec 12, 2026?",YES,Rain,0.76,13,10.05,24.0,open,,,

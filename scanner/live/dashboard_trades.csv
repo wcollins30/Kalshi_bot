@@ -812,3 +812,5 @@ Gas trader,Gas state change,2026-12-11T19:16,,KXAAAGASCDVA-26DEC12-MC,:: Above $
 Favorite rule,Trump approval,2026-12-11T21:32,,KXTRUMPAPPROVE-26DEC12-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 12, 2026?",NO,NO,0.95,10,9.54,20.4,open,,,
 Gas trader,Gas daily (national),2026-12-11T22:01,,KXAAAGASD-26DEC12-3.4400,Above 3.4400,NO,NO,0.98,10,9.82,,open,,,
 Gas trader,Gas daily (national),2026-12-11T22:16,,KXAAAGASD-26DEC12-3.4350,Above 3.4350,NO,NO,0.82,12,9.97,,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-12T00:02,,3957741,Will St. Louis City SC win the 2026 MLS Western Conference?,NO,No,0.75,13,9.91,23.9,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-12T00:02,,3957742,Will Vancouver Whitecaps FC win the 2026 MLS Western Conference?,YES,Yes,0.75,13,9.91,23.9,open,,,

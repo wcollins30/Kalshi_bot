@@ -116,6 +116,7 @@ prism_id,entity,kind,date,value
 09f90945-e871-41b0-8ab8-d05233e5a439,Bella All Natural,share,2026-12-07,22.48
 09f90945-e871-41b0-8ab8-d05233e5a439,Bella All Natural,share,2026-12-08,22.29
 09f90945-e871-41b0-8ab8-d05233e5a439,Bella All Natural,share,2026-12-09,22.47
+09f90945-e871-41b0-8ab8-d05233e5a439,Bella All Natural,share,2026-12-10,21.87
 09f90945-e871-41b0-8ab8-d05233e5a439,Bella All Natural,yoy,2026-12-01,85.09
 09f90945-e871-41b0-8ab8-d05233e5a439,Bella All Natural,yoy,2026-12-02,106.52
 09f90945-e871-41b0-8ab8-d05233e5a439,Bella All Natural,yoy,2026-12-03,127.47
@@ -125,6 +126,7 @@ prism_id,entity,kind,date,value
 09f90945-e871-41b0-8ab8-d05233e5a439,Bella All Natural,yoy,2026-12-07,134.99
 09f90945-e871-41b0-8ab8-d05233e5a439,Bella All Natural,yoy,2026-12-08,135.64
 09f90945-e871-41b0-8ab8-d05233e5a439,Bella All Natural,yoy,2026-12-09,135.44
+09f90945-e871-41b0-8ab8-d05233e5a439,Bella All Natural,yoy,2026-12-10,135.29
 09f90945-e871-41b0-8ab8-d05233e5a439,Goli Nutrition,share,2026-12-01,9.19
 09f90945-e871-41b0-8ab8-d05233e5a439,Goli Nutrition,share,2026-12-02,11.19
 09f90945-e871-41b0-8ab8-d05233e5a439,Goli Nutrition,share,2026-12-03,10.03
@@ -134,6 +136,7 @@ prism_id,entity,kind,date,value
 09f90945-e871-41b0-8ab8-d05233e5a439,Goli Nutrition,share,2026-12-07,9.7
 09f90945-e871-41b0-8ab8-d05233e5a439,Goli Nutrition,share,2026-12-08,9.55
 09f90945-e871-41b0-8ab8-d05233e5a439,Goli Nutrition,share,2026-12-09,9.44
+09f90945-e871-41b0-8ab8-d05233e5a439,Goli Nutrition,share,2026-12-10,9.51
 09f90945-e871-41b0-8ab8-d05233e5a439,Goli Nutrition,yoy,2026-12-01,18.14
 09f90945-e871-41b0-8ab8-d05233e5a439,Goli Nutrition,yoy,2026-12-02,24.77
 09f90945-e871-41b0-8ab8-d05233e5a439,Goli Nutrition,yoy,2026-12-03,25.01
@@ -143,6 +146,7 @@ prism_id,entity,kind,date,value
 09f90945-e871-41b0-8ab8-d05233e5a439,Goli Nutrition,yoy,2026-12-07,26.79
 09f90945-e871-41b0-8ab8-d05233e5a439,Goli Nutrition,yoy,2026-12-08,26.57
 09f90945-e871-41b0-8ab8-d05233e5a439,Goli Nutrition,yoy,2026-12-09,26.65
+09f90945-e871-41b0-8ab8-d05233e5a439,Goli Nutrition,yoy,2026-12-10,26.9
 09f90945-e871-41b0-8ab8-d05233e5a439,Micro Ingredients,share,2026-12-01,49.46
 09f90945-e871-41b0-8ab8-d05233e5a439,Micro Ingredients,share,2026-12-02,45.19
 09f90945-e871-41b0-8ab8-d05233e5a439,Micro Ingredients,share,2026-12-03,44.89
@@ -152,6 +156,7 @@ prism_id,entity,kind,date,value
 09f90945-e871-41b0-8ab8-d05233e5a439,Micro Ingredients,share,2026-12-07,44.91
 09f90945-e871-41b0-8ab8-d05233e5a439,Micro Ingredients,share,2026-12-08,45.12
 09f90945-e871-41b0-8ab8-d05233e5a439,Micro Ingredients,share,2026-12-09,44.87
+09f90945-e871-41b0-8ab8-d05233e5a439,Micro Ingredients,share,2026-12-10,45.4
 09f90945-e871-41b0-8ab8-d05233e5a439,Micro Ingredients,yoy,2026-12-01,77.89
 09f90945-e871-41b0-8ab8-d05233e5a439,Micro Ingredients,yoy,2026-12-02,78.12
 09f90945-e871-41b0-8ab8-d05233e5a439,Micro Ingredients,yoy,2026-12-03,85.65
@@ -161,6 +166,7 @@ prism_id,entity,kind,date,value
 09f90945-e871-41b0-8ab8-d05233e5a439,Micro Ingredients,yoy,2026-12-07,92.88
 09f90945-e871-41b0-8ab8-d05233e5a439,Micro Ingredients,yoy,2026-12-08,94.29
 09f90945-e871-41b0-8ab8-d05233e5a439,Micro Ingredients,yoy,2026-12-09,94.54
+09f90945-e871-41b0-8ab8-d05233e5a439,Micro Ingredients,yoy,2026-12-10,96.94
 09f90945-e871-41b0-8ab8-d05233e5a439,Physician's Choice,share,2026-12-01,14.42
 09f90945-e871-41b0-8ab8-d05233e5a439,Physician's Choice,share,2026-12-02,14.96
 09f90945-e871-41b0-8ab8-d05233e5a439,Physician's Choice,share,2026-12-03,15.36
@@ -170,6 +176,7 @@ prism_id,entity,kind,date,value
 09f90945-e871-41b0-8ab8-d05233e5a439,Physician's Choice,share,2026-12-07,16.29
 09f90945-e871-41b0-8ab8-d05233e5a439,Physician's Choice,share,2026-12-08,16.34
 09f90945-e871-41b0-8ab8-d05233e5a439,Physician's Choice,share,2026-12-09,16.57
+09f90945-e871-41b0-8ab8-d05233e5a439,Physician's Choice,share,2026-12-10,16.38
 09f90945-e871-41b0-8ab8-d05233e5a439,Physician's Choice,yoy,2026-12-01,83.49
 09f90945-e871-41b0-8ab8-d05233e5a439,Physician's Choice,yoy,2026-12-02,86.46
 09f90945-e871-41b0-8ab8-d05233e5a439,Physician's Choice,yoy,2026-12-03,91.93
@@ -179,6 +186,7 @@ prism_id,entity,kind,date,value
 09f90945-e871-41b0-8ab8-d05233e5a439,Physician's Choice,yoy,2026-12-07,88.75
 09f90945-e871-41b0-8ab8-d05233e5a439,Physician's Choice,yoy,2026-12-08,87.89
 09f90945-e871-41b0-8ab8-d05233e5a439,Physician's Choice,yoy,2026-12-09,89.11
+09f90945-e871-41b0-8ab8-d05233e5a439,Physician's Choice,yoy,2026-12-10,88.64
 09f90945-e871-41b0-8ab8-d05233e5a439,Snap Supplements,share,2026-12-01,6.29
 09f90945-e871-41b0-8ab8-d05233e5a439,Snap Supplements,share,2026-12-02,6.61
 09f90945-e871-41b0-8ab8-d05233e5a439,Snap Supplements,share,2026-12-03,6.48
@@ -188,6 +196,7 @@ prism_id,entity,kind,date,value
 09f90945-e871-41b0-8ab8-d05233e5a439,Snap Supplements,share,2026-12-07,6.62
 09f90945-e871-41b0-8ab8-d05233e5a439,Snap Supplements,share,2026-12-08,6.7
 09f90945-e871-41b0-8ab8-d05233e5a439,Snap Supplements,share,2026-12-09,6.65
+09f90945-e871-41b0-8ab8-d05233e5a439,Snap Supplements,share,2026-12-10,6.84
 09f90945-e871-41b0-8ab8-d05233e5a439,Snap Supplements,yoy,2026-12-01,64.36
 09f90945-e871-41b0-8ab8-d05233e5a439,Snap Supplements,yoy,2026-12-02,68.18
 09f90945-e871-41b0-8ab8-d05233e5a439,Snap Supplements,yoy,2026-12-03,68.32
@@ -197,6 +206,7 @@ prism_id,entity,kind,date,value
 09f90945-e871-41b0-8ab8-d05233e5a439,Snap Supplements,yoy,2026-12-07,67.42
 09f90945-e871-41b0-8ab8-d05233e5a439,Snap Supplements,yoy,2026-12-08,67.17
 09f90945-e871-41b0-8ab8-d05233e5a439,Snap Supplements,yoy,2026-12-09,66.89
+09f90945-e871-41b0-8ab8-d05233e5a439,Snap Supplements,yoy,2026-12-10,68.73
 0b0c3253-c8a8-4478-98ea-759c7c057212,Playa Bowls,share,2026-12-01,5.55
 0b0c3253-c8a8-4478-98ea-759c7c057212,Playa Bowls,share,2026-12-02,6.4
 0b0c3253-c8a8-4478-98ea-759c7c057212,Playa Bowls,share,2026-12-03,6.16
@@ -724,6 +734,7 @@ prism_id,entity,kind,date,value
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Brumate,share,2026-12-07,30.84
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Brumate,share,2026-12-08,30.61
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Brumate,share,2026-12-09,31.14
+3f8cbb74-a9d0-478d-9261-3137c46d91c8,Brumate,share,2026-12-10,32.69
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Brumate,yoy,2026-12-01,193.61
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Brumate,yoy,2026-12-02,224.99
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Brumate,yoy,2026-12-03,243.0
@@ -733,6 +744,7 @@ prism_id,entity,kind,date,value
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Brumate,yoy,2026-12-07,304.18
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Brumate,yoy,2026-12-08,315.13
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Brumate,yoy,2026-12-09,311.63
+3f8cbb74-a9d0-478d-9261-3137c46d91c8,Brumate,yoy,2026-12-10,321.21
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Dr. Squatch,share,2026-12-01,50.58
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Dr. Squatch,share,2026-12-02,57.72
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Dr. Squatch,share,2026-12-03,61.45
@@ -742,6 +754,7 @@ prism_id,entity,kind,date,value
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Dr. Squatch,share,2026-12-07,59.63
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Dr. Squatch,share,2026-12-08,59.7
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Dr. Squatch,share,2026-12-09,58.92
+3f8cbb74-a9d0-478d-9261-3137c46d91c8,Dr. Squatch,share,2026-12-10,57.5
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Dr. Squatch,yoy,2026-12-01,208.36
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Dr. Squatch,yoy,2026-12-02,231.33
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Dr. Squatch,yoy,2026-12-03,233.44
@@ -751,6 +764,7 @@ prism_id,entity,kind,date,value
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Dr. Squatch,yoy,2026-12-07,220.9
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Dr. Squatch,yoy,2026-12-08,223.97
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Dr. Squatch,yoy,2026-12-09,223.87
+3f8cbb74-a9d0-478d-9261-3137c46d91c8,Dr. Squatch,yoy,2026-12-10,226.84
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Loop Ear Plugs,share,2026-12-01,6.89
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Loop Ear Plugs,share,2026-12-02,6.57
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Loop Ear Plugs,share,2026-12-03,5.77
@@ -760,6 +774,7 @@ prism_id,entity,kind,date,value
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Loop Ear Plugs,share,2026-12-07,6.33
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Loop Ear Plugs,share,2026-12-08,6.5
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Loop Ear Plugs,share,2026-12-09,6.71
+3f8cbb74-a9d0-478d-9261-3137c46d91c8,Loop Ear Plugs,share,2026-12-10,6.67
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Loop Ear Plugs,yoy,2026-12-01,120.38
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Loop Ear Plugs,yoy,2026-12-02,109.48
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Loop Ear Plugs,yoy,2026-12-03,95.13
@@ -769,6 +784,7 @@ prism_id,entity,kind,date,value
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Loop Ear Plugs,yoy,2026-12-07,93.88
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Loop Ear Plugs,yoy,2026-12-08,95.58
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Loop Ear Plugs,yoy,2026-12-09,96.66
+3f8cbb74-a9d0-478d-9261-3137c46d91c8,Loop Ear Plugs,yoy,2026-12-10,93.68
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Scrub Daddy,share,2026-12-01,2.34
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Scrub Daddy,share,2026-12-02,2.3
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Scrub Daddy,share,2026-12-03,2.55
@@ -778,6 +794,7 @@ prism_id,entity,kind,date,value
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Scrub Daddy,share,2026-12-07,3.21
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Scrub Daddy,share,2026-12-08,3.19
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Scrub Daddy,share,2026-12-09,3.23
+3f8cbb74-a9d0-478d-9261-3137c46d91c8,Scrub Daddy,share,2026-12-10,3.14
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Scrub Daddy,yoy,2026-12-01,48.19
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Scrub Daddy,yoy,2026-12-02,54.77
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Scrub Daddy,yoy,2026-12-03,63.15
@@ -787,6 +804,7 @@ prism_id,entity,kind,date,value
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Scrub Daddy,yoy,2026-12-07,71.11
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Scrub Daddy,yoy,2026-12-08,69.92
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Scrub Daddy,yoy,2026-12-09,68.23
+3f8cbb74-a9d0-478d-9261-3137c46d91c8,Scrub Daddy,yoy,2026-12-10,66.67
 531c117e-393f-46f7-8de5-aa80b4f678d4,House of the Dragon (2022 - TV),share,2026-12-01,69.58
 531c117e-393f-46f7-8de5-aa80b4f678d4,House of the Dragon (2022 - TV),share,2026-12-02,69.52
 531c117e-393f-46f7-8de5-aa80b4f678d4,House of the Dragon (2022 - TV),share,2026-12-03,69.02
@@ -1236,7 +1254,8 @@ prism_id,entity,kind,date,value
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Anua,share,2026-12-07,6.28
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Anua,share,2026-12-08,6.2
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Anua,share,2026-12-09,6.19
-5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Anua,share,2026-12-10,6.19
+5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Anua,share,2026-12-10,6.11
+5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Anua,share,2026-12-11,6.14
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Anua,yoy,2026-12-01,60.54
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Anua,yoy,2026-12-02,72.29
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Anua,yoy,2026-12-03,86.14
@@ -1246,7 +1265,8 @@ prism_id,entity,kind,date,value
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Anua,yoy,2026-12-07,96.86
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Anua,yoy,2026-12-08,98.85
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Anua,yoy,2026-12-09,100.29
-5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Anua,yoy,2026-12-10,93.56
+5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Anua,yoy,2026-12-10,101.36
+5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Anua,yoy,2026-12-11,94.53
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Beauty of Joseon,share,2026-12-01,4.4
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Beauty of Joseon,share,2026-12-02,4.15
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Beauty of Joseon,share,2026-12-03,3.87
@@ -1257,6 +1277,7 @@ prism_id,entity,kind,date,value
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Beauty of Joseon,share,2026-12-08,3.95
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Beauty of Joseon,share,2026-12-09,3.93
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Beauty of Joseon,share,2026-12-10,3.92
+5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Beauty of Joseon,share,2026-12-11,3.95
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Beauty of Joseon,yoy,2026-12-01,135.04
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Beauty of Joseon,yoy,2026-12-02,110.79
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Beauty of Joseon,yoy,2026-12-03,91.59
@@ -1266,7 +1287,8 @@ prism_id,entity,kind,date,value
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Beauty of Joseon,yoy,2026-12-07,100.81
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Beauty of Joseon,yoy,2026-12-08,103.52
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Beauty of Joseon,yoy,2026-12-09,106.01
-5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Beauty of Joseon,yoy,2026-12-10,98.72
+5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Beauty of Joseon,yoy,2026-12-10,108.07
+5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Beauty of Joseon,yoy,2026-12-11,100.59
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Dr. Melaxin,share,2026-12-01,25.83
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Dr. Melaxin,share,2026-12-02,32.26
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Dr. Melaxin,share,2026-12-03,31.96
@@ -1276,7 +1298,8 @@ prism_id,entity,kind,date,value
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Dr. Melaxin,share,2026-12-07,31.11
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Dr. Melaxin,share,2026-12-08,30.47
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Dr. Melaxin,share,2026-12-09,30.16
-5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Dr. Melaxin,share,2026-12-10,30.14
+5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Dr. Melaxin,share,2026-12-10,29.55
+5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Dr. Melaxin,share,2026-12-11,29.46
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Dr. Melaxin,yoy,2026-12-01,133.08
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Dr. Melaxin,yoy,2026-12-02,121.47
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Dr. Melaxin,yoy,2026-12-03,124.07
@@ -1286,7 +1309,8 @@ prism_id,entity,kind,date,value
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Dr. Melaxin,yoy,2026-12-07,87.62
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Dr. Melaxin,yoy,2026-12-08,83.83
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Dr. Melaxin,yoy,2026-12-09,82.65
-5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Dr. Melaxin,yoy,2026-12-10,74.72
+5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Dr. Melaxin,yoy,2026-12-10,80.31
+5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Dr. Melaxin,yoy,2026-12-11,72.58
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Medicube,share,2026-12-01,62.63
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Medicube,share,2026-12-02,56.77
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Medicube,share,2026-12-03,57.52
@@ -1296,7 +1320,8 @@ prism_id,entity,kind,date,value
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Medicube,share,2026-12-07,58.67
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Medicube,share,2026-12-08,59.38
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Medicube,share,2026-12-09,59.73
-5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Medicube,share,2026-12-10,59.74
+5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Medicube,share,2026-12-10,60.41
+5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Medicube,share,2026-12-11,60.46
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Medicube,yoy,2026-12-01,107.6
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Medicube,yoy,2026-12-02,111.36
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Medicube,yoy,2026-12-03,130.28
@@ -1306,7 +1331,8 @@ prism_id,entity,kind,date,value
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Medicube,yoy,2026-12-07,143.76
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Medicube,yoy,2026-12-08,147.47
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Medicube,yoy,2026-12-09,151.63
-5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Medicube,yoy,2026-12-10,141.97
+5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Medicube,yoy,2026-12-10,157.39
+5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Medicube,yoy,2026-12-11,146.69
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,share,2026-12-01,16.36
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,share,2026-12-02,16.38
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,share,2026-12-03,16.41
@@ -2314,6 +2340,7 @@ prism_id,entity,kind,date,value
 9705ecb2-d711-4f67-b67e-de444ed2490f,Fenty Beauty,share,2026-12-07,24.5
 9705ecb2-d711-4f67-b67e-de444ed2490f,Fenty Beauty,share,2026-12-08,24.98
 9705ecb2-d711-4f67-b67e-de444ed2490f,Fenty Beauty,share,2026-12-09,26.0
+9705ecb2-d711-4f67-b67e-de444ed2490f,Fenty Beauty,share,2026-12-10,26.38
 9705ecb2-d711-4f67-b67e-de444ed2490f,Fenty Beauty,yoy,2026-12-01,62.18
 9705ecb2-d711-4f67-b67e-de444ed2490f,Fenty Beauty,yoy,2026-12-02,90.98
 9705ecb2-d711-4f67-b67e-de444ed2490f,Fenty Beauty,yoy,2026-12-03,83.83
@@ -2323,6 +2350,7 @@ prism_id,entity,kind,date,value
 9705ecb2-d711-4f67-b67e-de444ed2490f,Fenty Beauty,yoy,2026-12-07,59.16
 9705ecb2-d711-4f67-b67e-de444ed2490f,Fenty Beauty,yoy,2026-12-08,58.67
 9705ecb2-d711-4f67-b67e-de444ed2490f,Fenty Beauty,yoy,2026-12-09,60.89
+9705ecb2-d711-4f67-b67e-de444ed2490f,Fenty Beauty,yoy,2026-12-10,59.31
 9705ecb2-d711-4f67-b67e-de444ed2490f,Haus Labs,share,2026-12-01,55.91
 9705ecb2-d711-4f67-b67e-de444ed2490f,Haus Labs,share,2026-12-02,56.3
 9705ecb2-d711-4f67-b67e-de444ed2490f,Haus Labs,share,2026-12-03,54.11
@@ -2332,6 +2360,7 @@ prism_id,entity,kind,date,value
 9705ecb2-d711-4f67-b67e-de444ed2490f,Haus Labs,share,2026-12-07,46.84
 9705ecb2-d711-4f67-b67e-de444ed2490f,Haus Labs,share,2026-12-08,45.65
 9705ecb2-d711-4f67-b67e-de444ed2490f,Haus Labs,share,2026-12-09,44.04
+9705ecb2-d711-4f67-b67e-de444ed2490f,Haus Labs,share,2026-12-10,42.65
 9705ecb2-d711-4f67-b67e-de444ed2490f,Haus Labs,yoy,2026-12-01,451.29
 9705ecb2-d711-4f67-b67e-de444ed2490f,Haus Labs,yoy,2026-12-02,495.39
 9705ecb2-d711-4f67-b67e-de444ed2490f,Haus Labs,yoy,2026-12-03,484.92
@@ -2341,6 +2370,7 @@ prism_id,entity,kind,date,value
 9705ecb2-d711-4f67-b67e-de444ed2490f,Haus Labs,yoy,2026-12-07,420.78
 9705ecb2-d711-4f67-b67e-de444ed2490f,Haus Labs,yoy,2026-12-08,417.0
 9705ecb2-d711-4f67-b67e-de444ed2490f,Haus Labs,yoy,2026-12-09,422.58
+9705ecb2-d711-4f67-b67e-de444ed2490f,Haus Labs,yoy,2026-12-10,409.1
 9705ecb2-d711-4f67-b67e-de444ed2490f,Rare Beauty,share,2026-12-01,16.54
 9705ecb2-d711-4f67-b67e-de444ed2490f,Rare Beauty,share,2026-12-02,14.05
 9705ecb2-d711-4f67-b67e-de444ed2490f,Rare Beauty,share,2026-12-03,14.42
@@ -2350,6 +2380,7 @@ prism_id,entity,kind,date,value
 9705ecb2-d711-4f67-b67e-de444ed2490f,Rare Beauty,share,2026-12-07,14.62
 9705ecb2-d711-4f67-b67e-de444ed2490f,Rare Beauty,share,2026-12-08,14.62
 9705ecb2-d711-4f67-b67e-de444ed2490f,Rare Beauty,share,2026-12-09,14.89
+9705ecb2-d711-4f67-b67e-de444ed2490f,Rare Beauty,share,2026-12-10,15.44
 9705ecb2-d711-4f67-b67e-de444ed2490f,Rare Beauty,yoy,2026-12-01,182.53
 9705ecb2-d711-4f67-b67e-de444ed2490f,Rare Beauty,yoy,2026-12-02,181.04
 9705ecb2-d711-4f67-b67e-de444ed2490f,Rare Beauty,yoy,2026-12-03,187.6
@@ -2359,6 +2390,7 @@ prism_id,entity,kind,date,value
 9705ecb2-d711-4f67-b67e-de444ed2490f,Rare Beauty,yoy,2026-12-07,186.98
 9705ecb2-d711-4f67-b67e-de444ed2490f,Rare Beauty,yoy,2026-12-08,186.79
 9705ecb2-d711-4f67-b67e-de444ed2490f,Rare Beauty,yoy,2026-12-09,196.71
+9705ecb2-d711-4f67-b67e-de444ed2490f,Rare Beauty,yoy,2026-12-10,200.67
 9705ecb2-d711-4f67-b67e-de444ed2490f,Rhode,share,2026-12-01,4.88
 9705ecb2-d711-4f67-b67e-de444ed2490f,Rhode,share,2026-12-02,5.25
 9705ecb2-d711-4f67-b67e-de444ed2490f,Rhode,share,2026-12-03,6.62
@@ -2368,6 +2400,7 @@ prism_id,entity,kind,date,value
 9705ecb2-d711-4f67-b67e-de444ed2490f,Rhode,share,2026-12-07,9.23
 9705ecb2-d711-4f67-b67e-de444ed2490f,Rhode,share,2026-12-08,9.72
 9705ecb2-d711-4f67-b67e-de444ed2490f,Rhode,share,2026-12-09,9.92
+9705ecb2-d711-4f67-b67e-de444ed2490f,Rhode,share,2026-12-10,10.25
 9705ecb2-d711-4f67-b67e-de444ed2490f,Rhode,yoy,2026-12-01,37.12
 9705ecb2-d711-4f67-b67e-de444ed2490f,Rhode,yoy,2026-12-02,47.76
 9705ecb2-d711-4f67-b67e-de444ed2490f,Rhode,yoy,2026-12-03,55.76
@@ -2377,6 +2410,7 @@ prism_id,entity,kind,date,value
 9705ecb2-d711-4f67-b67e-de444ed2490f,Rhode,yoy,2026-12-07,62.16
 9705ecb2-d711-4f67-b67e-de444ed2490f,Rhode,yoy,2026-12-08,61.07
 9705ecb2-d711-4f67-b67e-de444ed2490f,Rhode,yoy,2026-12-09,61.6
+9705ecb2-d711-4f67-b67e-de444ed2490f,Rhode,yoy,2026-12-10,61.76
 9705ecb2-d711-4f67-b67e-de444ed2490f,r.e.m. beauty,share,2026-12-01,4.26
 9705ecb2-d711-4f67-b67e-de444ed2490f,r.e.m. beauty,share,2026-12-02,3.67
 9705ecb2-d711-4f67-b67e-de444ed2490f,r.e.m. beauty,share,2026-12-03,3.57
@@ -2386,6 +2420,7 @@ prism_id,entity,kind,date,value
 9705ecb2-d711-4f67-b67e-de444ed2490f,r.e.m. beauty,share,2026-12-07,4.81
 9705ecb2-d711-4f67-b67e-de444ed2490f,r.e.m. beauty,share,2026-12-08,5.03
 9705ecb2-d711-4f67-b67e-de444ed2490f,r.e.m. beauty,share,2026-12-09,5.14
+9705ecb2-d711-4f67-b67e-de444ed2490f,r.e.m. beauty,share,2026-12-10,5.29
 9705ecb2-d711-4f67-b67e-de444ed2490f,r.e.m. beauty,yoy,2026-12-01,101.51
 9705ecb2-d711-4f67-b67e-de444ed2490f,r.e.m. beauty,yoy,2026-12-02,101.36
 9705ecb2-d711-4f67-b67e-de444ed2490f,r.e.m. beauty,yoy,2026-12-03,91.61
@@ -2395,6 +2430,7 @@ prism_id,entity,kind,date,value
 9705ecb2-d711-4f67-b67e-de444ed2490f,r.e.m. beauty,yoy,2026-12-07,117.33
 9705ecb2-d711-4f67-b67e-de444ed2490f,r.e.m. beauty,yoy,2026-12-08,127.26
 9705ecb2-d711-4f67-b67e-de444ed2490f,r.e.m. beauty,yoy,2026-12-09,135.61
+9705ecb2-d711-4f67-b67e-de444ed2490f,r.e.m. beauty,yoy,2026-12-10,136.84
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Dillard's,share,2026-12-01,27.04
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Dillard's,share,2026-12-02,27.68
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Dillard's,share,2026-12-03,27.62

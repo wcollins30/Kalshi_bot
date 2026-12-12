@@ -1,13 +1,13 @@
 # Gas favorite strategy: live PAPER results
 
-Updated 2026-12-12 04:46 ET. Fake money, real live prices. $10 per trade.
+Updated 2026-12-12 05:01 ET. Fake money, real live prices. $10 per trade.
 
-- Settled: 34 trades, won 33 (97.1%), P&L $13.77 (+4.2% of money risked)
+- Settled: 37 trades, won 36 (97.3%), P&L $15.63 (+4.4% of money risked)
 - Backtest expectation: roughly +2% to +5% of money risked, win rate ~94-97%
   - daily_evening: 15 trades, won 14, P&L $3.00
-  - state_change_12h: 17 trades, won 17, P&L $7.17
+  - state_change_12h: 20 trades, won 20, P&L $9.03
   - weekly_last24h: 2 trades, won 2, P&L $3.60
-- Open: 7 trades, $68.19 at risk
+- Open: 4 trades, $39.05 at risk
 
 | Opened (ET) | Strategy | Market | Side | Price | Contracts | Result | P&L |
 |---|---|---|---|---|---|---|---|
@@ -15,9 +15,9 @@ Updated 2026-12-12 04:46 ET. Fake money, real live prices. $10 per trade.
 | 12-11 17:01 | daily_evening | KXAAAGASD-26DEC12-3.4400 Above 3.4400 | NO | 98c | 10 | open |  |
 | 12-11 14:16 | state_change_12h | KXAAAGASCDTN-26DEC12-MC :: Above $3.1160 and below $3.1260/gal | NO | 98c | 10 | open |  |
 | 12-11 14:16 | state_change_12h | KXAAAGASCDVA-26DEC12-MC :: Above $3.3877 and below $3.3977/gal | NO | 94c | 10 | open |  |
-| 12-11 14:01 | state_change_12h | KXAAAGASCDMD-26DEC12-SD :: Above $3.3718 through $3.3818/gal | NO | 90c | 11 | open |  |
-| 12-11 14:01 | state_change_12h | KXAAAGASCDOH-26DEC12-SD :: Above $2.9077 through $2.9177/gal | NO | 93c | 10 | open |  |
-| 12-11 14:01 | state_change_12h | KXAAAGASCDOH-26DEC12-MC :: Above $2.9177 and below $2.9277/gal | NO | 98c | 10 | open |  |
+| 12-11 14:01 | state_change_12h | KXAAAGASCDMD-26DEC12-SD :: Above $3.3718 through $3.3818/gal | NO | 90c | 11 | no | 1.03 |
+| 12-11 14:01 | state_change_12h | KXAAAGASCDOH-26DEC12-SD :: Above $2.9077 through $2.9177/gal | NO | 93c | 10 | no | 0.65 |
+| 12-11 14:01 | state_change_12h | KXAAAGASCDOH-26DEC12-MC :: Above $2.9177 and below $2.9277/gal | NO | 98c | 10 | no | 0.18 |
 | 12-10 17:01 | daily_evening | KXAAAGASD-26DEC11-3.4550 Above 3.4550 | NO | 97c | 10 | no | 0.27 |
 | 12-10 17:01 | daily_evening | KXAAAGASD-26DEC11-3.4500 Above 3.4500 | YES | 96c | 10 | yes | 0.37 |
 | 12-10 14:31 | state_change_12h | KXAAAGASCDFL-26DEC11-MC :: Above $3.3616 and below $3.3716/gal | NO | 95c | 10 | no | 0.46 |

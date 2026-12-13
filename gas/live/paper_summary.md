@@ -1,16 +1,17 @@
 # Gas favorite strategy: live PAPER results
 
-Updated 2026-12-13 02:01 ET. Fake money, real live prices. $10 per trade.
+Updated 2026-12-13 02:16 ET. Fake money, real live prices. $10 per trade.
 
 - Settled: 41 trades, won 40 (97.6%), P&L $18.58 (+4.7% of money risked)
 - Backtest expectation: roughly +2% to +5% of money risked, win rate ~94-97%
   - daily_evening: 17 trades, won 16, P&L $5.21
   - state_change_12h: 22 trades, won 22, P&L $9.77
   - weekly_last24h: 2 trades, won 2, P&L $3.60
-- Open: 2 trades, $19.60 at risk
+- Open: 3 trades, $29.23 at risk
 
 | Opened (ET) | Strategy | Market | Side | Price | Contracts | Result | P&L |
 |---|---|---|---|---|---|---|---|
+| 12-13 02:16 | weekly_last24h | KXAAAGASW-26DEC14-3.4250 Above 3.4250 | NO | 96c | 10 | open |  |
 | 12-13 00:01 | weekly_last24h | KXAAAGASW-26DEC14-3.4200 Above 3.4200 | NO | 90c | 11 | open |  |
 | 12-12 17:01 | daily_evening | KXAAAGASD-26DEC13-3.4250 Above 3.4250 | NO | 96c | 10 | open |  |
 | 12-11 17:16 | daily_evening | KXAAAGASD-26DEC12-3.4350 Above 3.4350 | NO | 82c | 12 | no | 2.03 |

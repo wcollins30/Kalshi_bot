@@ -812,8 +812,8 @@ Gas trader,Gas state change,2026-12-11T19:16,2026-12-12T15:31,KXAAAGASCDVA-26DEC
 Favorite rule,Trump approval,2026-12-11T21:32,2026-12-12T18:17,KXTRUMPAPPROVE-26DEC12-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 12, 2026?",NO,NO,0.95,10,9.54,20.4,settled,no,1,0.46
 Gas trader,Gas daily (national),2026-12-11T22:01,2026-12-12T12:01,KXAAAGASD-26DEC12-3.4400,Above 3.4400,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas daily (national),2026-12-11T22:16,2026-12-12T12:01,KXAAAGASD-26DEC12-3.4350,Above 3.4350,NO,NO,0.82,12,9.97,,settled,no,1,2.03
-Polymarket favorite,Polymarket: sports v3,2026-12-12T00:02,,3957741,Will St. Louis City SC win the 2026 MLS Western Conference?,NO,No,0.75,13,9.91,23.9,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-12T00:02,,3957742,Will Vancouver Whitecaps FC win the 2026 MLS Western Conference?,YES,Yes,0.75,13,9.91,23.9,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-12T00:02,2026-12-13T06:17,3957741,Will St. Louis City SC win the 2026 MLS Western Conference?,NO,No,0.75,13,9.91,23.9,settled,No,1,3.09
+Polymarket favorite,Polymarket: sports v3,2026-12-12T00:02,2026-12-13T06:17,3957742,Will Vancouver Whitecaps FC win the 2026 MLS Western Conference?,YES,Yes,0.75,13,9.91,23.9,settled,Yes,1,3.09
 Favorite rule,Trump approval,2026-12-12T01:47,2026-12-12T18:17,KXTRUMPAPPROVE-26DEC12-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 12, 2026?",NO,NO,0.97,10,9.73,16.2,settled,no,1,0.27
 Polymarket favorite,Polymarket: sports v3,2026-12-12T02:32,2026-12-12T05:06,6053357,"Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",1,Joshua,0.86,11,9.54,2.4,settled,Joshua,1,1.46
 Favorite rule,Rain,2026-12-12T05:02,,KXRAIN-26DEC12-DTW,"Will it rain in Detroit on Dec 12, 2026?",NO,No rain,0.72,13,9.55,24.0,open,,,
@@ -847,7 +847,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-13T03:02,7411
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-12T22:17,7411994,Miami (OH) RedHawks vs. High Point Panthers,1,High Point Panthers,0.79,12,9.61,8.0,settled,High Point Panthers,1,2.39
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-13T04:17,7411995,Massachusetts Minutemen vs. Kent State Golden Flashes,1,Kent State Golden Flashes,0.7,14,10.01,14.0,settled,Kent State Golden Flashes,1,3.99
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-12T23:02,7411997,Central Michigan Chippewas vs. Eastern Michigan Eagles,1,Eastern Michigan Eagles,0.7,14,10.01,9.0,settled,Eastern Michigan Eagles,1,3.99
-Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7411999,Central Arkansas Bears vs. Colorado Buffaloes,1,Colorado Buffaloes,0.86,11,9.54,16.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-13T06:17,7411999,Central Arkansas Bears vs. Colorado Buffaloes,1,Colorado Buffaloes,0.86,11,9.54,16.0,settled,Central Arkansas Bears,0,-9.54
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-13T03:17,7412021,Florida International Golden Panthers vs. Xavier Musketeers,1,Xavier Musketeers,0.979,10,9.8,13.0,settled,Xavier Musketeers,1,0.2
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-13T00:02,7412043,Oklahoma State Cowboys vs. Oklahoma Sooners,0,Oklahoma State Cowboys,0.74,13,9.79,9.5,settled,Oklahoma Sooners,0,-9.79
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-13T04:02,7412046,Mississippi State Bulldogs vs. Marquette Golden Eagles,1,Marquette Golden Eagles,0.79,12,9.61,13.5,settled,Marquette Golden Eagles,1,2.39

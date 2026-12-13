@@ -849,7 +849,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7411995,Massachusett
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-12T23:02,7411997,Central Michigan Chippewas vs. Eastern Michigan Eagles,1,Eastern Michigan Eagles,0.7,14,10.01,9.0,settled,Eastern Michigan Eagles,1,3.99
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7411999,Central Arkansas Bears vs. Colorado Buffaloes,1,Colorado Buffaloes,0.86,11,9.54,16.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412021,Florida International Golden Panthers vs. Xavier Musketeers,1,Xavier Musketeers,0.979,10,9.8,13.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412043,Oklahoma State Cowboys vs. Oklahoma Sooners,0,Oklahoma State Cowboys,0.74,13,9.79,9.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-13T00:02,7412043,Oklahoma State Cowboys vs. Oklahoma Sooners,0,Oklahoma State Cowboys,0.74,13,9.79,9.5,settled,Oklahoma Sooners,0,-9.79
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412046,Mississippi State Bulldogs vs. Marquette Golden Eagles,1,Marquette Golden Eagles,0.79,12,9.61,13.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412048,UAB Blazers vs. Western Kentucky Hilltoppers,1,Western Kentucky Hilltoppers,0.74,13,9.79,14.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412049,Southern Utah Thunderbirds vs. San Jose State Spartans,1,San Jose State Spartans,0.91,10,9.14,12.0,open,,,
@@ -858,7 +858,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-12T22:17,7412
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412053,Chicago State Cougars vs. Valparaiso Beacons,1,Valparaiso Beacons,0.95,10,9.53,10.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-12T21:32,7412054,Georgia Tech Yellow Jackets vs. Florida Gators,1,Florida Gators,0.969,10,9.71,7.0,settled,Florida Gators,1,0.29
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412055,Canisius Golden Griffins vs. Duquesne Dukes,1,Duquesne Dukes,0.972,10,9.73,14.5,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412062,VCU Rams vs. Florida Atlantic Owls,0,VCU Rams,0.85,11,9.43,9.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-13T00:02,7412062,VCU Rams vs. Florida Atlantic Owls,0,VCU Rams,0.85,11,9.43,9.5,settled,VCU Rams,1,1.57
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-12T22:02,7412063,Old Dominion Monarchs vs. George Mason Patriots,1,George Mason Patriots,0.85,11,9.43,7.5,settled,George Mason Patriots,1,1.57
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412064,Cal State Fullerton Titans vs. BYU Cougars,1,BYU Cougars,0.973,10,9.74,11.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412068,North Dakota Fighting Hawks vs. CSUN Matadors,1,CSUN Matadors,0.82,12,9.95,17.0,open,,,
@@ -894,8 +894,8 @@ Polymarket favorite,Polymarket: sports v3,2026-12-12T17:32,,7412133,UC Santa Bar
 Favorite rule,Trump approval,2026-12-12T18:02,,KXTRUMPAPPROVE-26DEC13-U38.0,"Will Trump's RCP approval average be below 38.0 on Dec 13, 2026?",NO,NO,0.87,11,9.66,23.9,open,,,
 Favorite rule,Trump approval,2026-12-12T18:02,,KXTRUMPAPPROVE-26DEC13-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 13, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T18:02,,7412150,Indiana State Sycamores vs. Oregon Ducks,1,Oregon Ducks,0.964,10,9.66,3.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-12T18:02,,7412173,Arkansas-Pine Bluff Golden Lions vs. Eastern Illinois Panthers,1,Eastern Illinois Panthers,0.9,11,9.96,2.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-12T18:02,,7412184,UIC Flames vs. Milwaukee Panthers,0,UIC Flames,0.7,14,10.01,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-12T18:02,2026-12-13T00:02,7412173,Arkansas-Pine Bluff Golden Lions vs. Eastern Illinois Panthers,1,Eastern Illinois Panthers,0.9,11,9.96,2.0,settled,Eastern Illinois Panthers,1,1.04
+Polymarket favorite,Polymarket: sports v3,2026-12-12T18:02,2026-12-13T00:02,7412184,UIC Flames vs. Milwaukee Panthers,0,UIC Flames,0.7,14,10.01,2.0,settled,UIC Flames,1,3.99
 Polymarket favorite,Polymarket: sports v3,2026-12-12T18:02,2026-12-12T22:17,7412185,Missouri State Bears vs. Tarleton State Texans,1,Tarleton State Texans,0.74,13,9.79,4.0,settled,Tarleton State Texans,1,3.21
 Polymarket favorite,Polymarket: sports v3,2026-12-12T18:02,,7412190,Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors,1,Hawaii Rainbow Warriors,0.87,11,9.64,10.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T18:32,,7412199,Texas Southern Tigers vs. Georgia State Panthers,1,Georgia State Panthers,0.91,10,9.14,1.5,open,,,
@@ -928,3 +928,4 @@ Polymarket favorite,Polymarket: politics elections,2026-12-12T22:47,,7163459,Wil
 Polymarket favorite,Polymarket: sports v3,2026-12-12T23:02,,7441946,New Hampshire Wildcats vs. VCU Rams (W),1,VCU Rams,0.92,10,9.24,20.0,open,,,
 Favorite rule,Trump approval,2026-12-12T23:17,,KXTRUMPAPPROVE-26DEC13-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 13, 2026?",NO,NO,0.96,10,9.63,18.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T23:17,,7441734,North Dakota State Bison vs. Illinois State Redbirds,1,Illinois State Redbirds,0.88,11,9.75,22.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-13T00:02,,7441665,American Eagles vs. Maryland Eastern Shore Hawks,0,American Eagles,0.9,11,9.96,19.0,open,,,

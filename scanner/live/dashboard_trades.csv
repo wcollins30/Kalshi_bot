@@ -981,3 +981,5 @@ Polymarket favorite,Polymarket: sports v3,2026-12-13T12:47,,7442010,Northern Ken
 Favorite rule,Diesel,2026-12-13T13:17,,KXDIESELD-26DEC14-T5.235,"Will Diesel Price on December 14, 2026 be above $5.235?",YES,YES,0.98,10,9.82,15.7,open,,,
 Favorite rule,Trump approval,2026-12-13T13:47,,KXTRUMPAPPROVE-26DEC13-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 13, 2026?",NO,NO,0.98,10,9.82,4.2,open,,,
 Favorite rule,Diesel,2026-12-13T14:17,,KXDIESELD-26DEC14-T5.245,"Will Diesel Price on December 14, 2026 be above $5.245?",NO,NO,0.87,11,9.66,14.7,open,,,
+Favorite rule,Diesel,2026-12-13T14:32,,KXDIESELD-26DEC14-T5.240,"Will Diesel Price on December 14, 2026 be above $5.240?",YES,YES,0.8,12,9.74,14.4,open,,,
+Favorite rule,Rain,2026-12-13T14:32,,KXRAIN-26DEC13-SATX,"Will it rain in San Antonio on Dec 13, 2026?",NO,No rain,0.73,13,9.67,15.5,open,,,

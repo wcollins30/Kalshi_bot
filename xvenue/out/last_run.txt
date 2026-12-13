@@ -1,3 +1,3 @@
-2026-12-13T12:54+00:00 polymarket=19979 kalshi=17988 pairs=142 locked_edge>0=2
+2026-12-13T12:57+00:00 polymarket=20431 kalshi=17980 pairs=154 locked_edge>0=3
 sample kalshi: New England wins New England || Kansas City wins Kansas City || Minnesota wins Minnesota || Detroit wins Detroit || Las Vegas wins Las Vegas
 sample polymarket: Counter-Strike: Natus Vincere vs FURIA - Map 3 Winner Map 3 Winner || Counter-Strike: Natus Vincere vs FURIA - Map 4 Winner Map 4 Winner || Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs Matc || Games Total: O/U 3.5 O/U 3.5 Games || Games Total: O/U 4.5 O/U 4.5 Games

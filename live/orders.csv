@@ -260,3 +260,4 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-13T19:32:05+00:00,demo,KXTRUMPAPPROVE-26DEC14-E38.1,no,0.95,10,pb-b705fec1b1a7d3299d9fe8ca,no_fill,,0.0,0.0,0.0,,01a270e4-1308-79e2-bc4c-baa722ba079a
 2026-12-13T19:47:06+00:00,demo,KXTRUMPAPPROVE-26DEC14-E38.6,no,0.92,10,pb-e872a409dae371c070a1eaf9,no_fill,,0.0,0.0,0.0,,01a270f1-d290-7017-a297-58040b8b9828
 2026-12-13T20:32:05+00:00,demo,KXRAIN-26DEC13-MIA,yes,0.7,14,pb-7b88b345fe9454a93e1dfbd1,filled,,14.0,0.69,9.87,-1.0,01a2711b-0188-7d90-84e9-c7604c94548f
+2026-12-13T21:47:06+00:00,demo,KXTRUMPAPPROVE-26DEC14-E38.0,no,0.98,10,pb-a849f9677d00c4af1d2f3d80,error,"503 {""error"":{""code"":""service_unavailable"",""message"":""service_unavailable""}}",0,,0,,

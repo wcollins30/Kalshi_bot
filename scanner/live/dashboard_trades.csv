@@ -934,7 +934,7 @@ Favorite rule,Trump approval,2026-12-13T01:47,2026-12-13T18:17,KXTRUMPAPPROVE-26
 Favorite rule,Rain,2026-12-13T02:02,2026-12-13T13:32,KXRAIN-26DEC12-IND,"Will it rain in Indianapolis on Dec 12, 2026?",YES,Rain,0.79,12,9.62,3.0,settled,yes,1,2.38
 Polymarket favorite,Polymarket: sports v3,2026-12-13T02:02,,7441953,Maine Black Bears vs. Rhode Island Rams (W),1,Rhode Island Rams,0.97,10,9.71,16.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T03:32,,7441916,Liberty Flames vs. Richmond Spiders (W),1,Richmond Spiders,0.8,12,9.72,15.5,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-13T03:47,,7441955,Bryant Bulldogs vs. Central Connecticut State Blue Devils (W),0,Bryant Bulldogs,0.92,10,9.24,14.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-13T03:47,2026-12-13T21:47,7441955,Bryant Bulldogs vs. Central Connecticut State Blue Devils (W),0,Bryant Bulldogs,0.92,10,9.24,14.2,settled,Bryant Bulldogs,1,0.76
 Polymarket favorite,Polymarket: sports v3,2026-12-13T04:02,,7441970,Howard Bison vs. Fairfield Stags (W),1,Fairfield Stags,0.97,10,9.71,14.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T04:02,,7441983,Austin Peay Governors vs. Murray State Racers (W),1,Murray State Racers,0.9,11,9.96,16.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T04:02,,7441987,Louisiana-Lafayette Ragin' Cajuns vs. Tulane Green Wave (W),1,Tulane Green Wave,0.97,10,9.71,16.0,open,,,
@@ -977,7 +977,7 @@ Favorite rule,Rain,2026-12-13T12:32,,KXRAIN-26DEC13-OKC,"Will it rain in Oklahom
 Favorite rule,Trump approval,2026-12-13T12:32,2026-12-13T18:17,KXTRUMPAPPROVE-26DEC13-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 13, 2026?",YES,YES,0.74,13,9.8,5.4,settled,no,0,-9.8
 Polymarket favorite,Polymarket: sports v3,2026-12-13T12:32,,7441940,UNCW Seahawks vs. Queens (NC) Royals (W),0,UNCW Seahawks,0.87,11,9.64,6.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T12:47,,7441985,Tarleton State Texans vs. Texas Southern Tigers (W),0,Tarleton State Texans,0.86,11,9.54,11.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-13T12:47,,7442010,Northern Kentucky Norse vs. Morehead State Eagles (W),1,Morehead State Eagles,0.73,13,9.67,5.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-13T12:47,2026-12-13T21:47,7442010,Northern Kentucky Norse vs. Morehead State Eagles (W),1,Morehead State Eagles,0.73,13,9.67,5.2,settled,Northern Kentucky Norse,0,-9.67
 Favorite rule,Diesel,2026-12-13T13:17,,KXDIESELD-26DEC14-T5.235,"Will Diesel Price on December 14, 2026 be above $5.235?",YES,YES,0.98,10,9.82,15.7,open,,,
 Favorite rule,Trump approval,2026-12-13T13:47,2026-12-13T18:17,KXTRUMPAPPROVE-26DEC13-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 13, 2026?",NO,NO,0.98,10,9.82,4.2,settled,no,1,0.18
 Favorite rule,Diesel,2026-12-13T14:17,,KXDIESELD-26DEC14-T5.245,"Will Diesel Price on December 14, 2026 be above $5.245?",NO,NO,0.87,11,9.66,14.7,open,,,
@@ -1024,3 +1024,4 @@ Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,,7488997,Kerala Blast
 Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,,7489002,Kerala Blasters FC vs. Punjab FC: O/U 4.5,1,Under,0.87,11,9.64,17.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,,7489004,Kerala Blasters FC vs. Punjab FC: O/U 5.5,1,Under,0.95,10,9.53,17.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,,7489021,Kerala Blasters FC vs. Punjab FC: 1st Half O/U 0.5,0,Over,0.71,14,10.14,17.5,open,,,
+Favorite rule,Trump approval,2026-12-13T21:47,,KXTRUMPAPPROVE-26DEC14-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 14, 2026?",NO,NO,0.98,10,9.82,20.2,open,,,

@@ -1,86 +1,86 @@
-# Big movers in the last 24h (2026-12-13T20:48+00:00)
+# Big movers in the last 24h (2026-12-13T21:48+00:00)
 
-405 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
+328 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
 
 | Venue | Category | Event | Market | Day ago | Now | Move | Bid/Ask | 24h vol | Closes |
 |---|---|---|---|---|---|---|---|---|---|
-| Polymarket | politics | Exact Score: AZ 0 - 1 NEC? | AZ 0 - 1 NEC | 4c | 100c | +96 | 100c/100c | $4,569 | 2026-12-13 |
-| Polymarket | politics | CS Cartaginés vs. Sporting FC: O/U 0.5 | O/U 0.5 | 92c | 0c | -92 | -/0c | $2,990 | 2026-12-13 |
-| Polymarket | politics | Exact Score: FK Jablonec 0 - 0 Bohemians Praha 1905? | FK Jablonec 0 - 0 Bohemians Praha 1905 | 12c | 98c | +87 | 96c/100c | $3,724 | 2026-12-13 |
-| Polymarket | politics | La Laguna Tenerife vs. Basquet Girona |  | 86c | 0c | -86 | -/0c | $10,171 | 2026-12-20 |
-| Polymarket | politics | Will the highest temperature in Karachi be 28°C on December 13? | 28°C | 17c | 100c | +83 | 100c/100c | $2,428 | 2026-12-13 |
-| Polymarket | politics | Will the highest temperature in Istanbul be 6°C on December 13? | 6°C | 82c | 0c | -82 | -/0c | $3,436 | 2026-12-13 |
-| Polymarket | politics | Bryan Mbeumo: Anytime Goalscorer | Goalscorer: Bryan Mbeumo | 17c | 100c | +82 | 99c/100c | $2,489 | 2026-12-13 |
-| Polymarket | politics | Will NEC win on 2026-12-13? | NEC | 20c | 100c | +79 | 100c/100c | $27,627 | 2026-12-13 |
-| Polymarket | politics | Modena FC 2018 vs. US Catanzaro 1929: O/U 1.5 | O/U 1.5 | 80c | 0c | -79 | -/0c | $9,141 | 2026-12-13 |
-| Polymarket | politics | Will Hansa Rostock vs. SC Verl end in a draw? | Draw (Hansa Rostock vs. SC Verl) | 20c | 100c | +79 | 100c/100c | $5,245 | 2026-12-13 |
-| Polymarket | politics | NEC leading at halftime? | NEC | 21c | 100c | +79 | 100c/100c | $5,984 | 2026-12-13 |
-| Polymarket | politics | Will "Bad Day" be the top US Netflix movie this week? | Bad Day | 84c | 6c | -78 | 4c/8c | $5,730 | 2026-12-16 |
-| Polymarket | politics | Will Trump meet with Gadi Eisenkot by December 31, 2026? | Gadi Eisenkot | 16c | 94c | +77 | 92c/95c | $21,968 | 2027-01-01 |
-| Polymarket | politics | Will FC Rapid 1923 vs. FC UTA Arad end in a draw? | Draw (FC Rapid 1923 vs. FC UTA Arad) | 26c | 100c | +74 | 100c/100c | $5,357 | 2026-12-13 |
-| Polymarket | politics | Viking FK vs. Hamarkameratene: Draw at halftime? | Draw | 26c | 100c | +74 | 100c/100c | $3,473 | 2026-12-13 |
-| Polymarket | politics | Will CS Cartaginés vs. Sporting FC end in a draw? | Draw (CS Cartaginés vs. Sporting FC) | 26c | 100c | +74 | 100c/100c | $7,980 | 2026-12-13 |
+| Polymarket | politics | Will the highest temperature in Toronto be 12°C on December 13? | 12°C | 3c | 100c | +97 | 100c/100c | $2,005 | 2026-12-13 |
+| Polymarket | politics | Exact Score: Crystal Palace FC 2 - 1 Manchester United FC? | Crystal Palace FC 2 - 1 Manchester United FC | 8c | 100c | +92 | 100c/100c | $2,975 | 2026-12-13 |
+| Polymarket | politics | Exact Score: SSC Napoli 1 - 1 AC Milan? | SSC Napoli 1 - 1 AC Milan | 12c | 100c | +88 | 100c/100c | $3,177 | 2026-12-13 |
+| Polymarket | politics | Will the highest temperature in Madrid be 14°C on December 13? | 14°C | 13c | 100c | +87 | 100c/100c | $2,199 | 2026-12-13 |
+| Polymarket | politics | Exact Score: FK Jablonec 0 - 0 Bohemians Praha 1905? | FK Jablonec 0 - 0 Bohemians Praha 1905 | 12c | 98c | +87 | 96c/100c | $3,474 | 2026-12-13 |
+| Polymarket | politics | Will the highest temperature in Chicago be between 40-41°F on December 13? | 40-41°F | 18c | 99c | +81 | 99c/100c | $3,058 | 2026-12-13 |
+| Polymarket | politics | Jalen McMillan: Receptions O/U 1.5 | Jalen McMillan: Receptions O/U 1.5 | 21c | 100c | +79 | 100c/100c | $3,425 | 2026-12-13 |
+| Polymarket | politics | Will Trump meet with Gadi Eisenkot by December 31, 2026? | Gadi Eisenkot | 16c | 92c | +76 | 92c/93c | $22,144 | 2027-01-01 |
+| Polymarket | politics | Olympique de Marseille leading at halftime? | Olympique de Marseille | 25c | 100c | +75 | 100c/100c | $3,007 | 2026-12-13 |
+| Polymarket | politics | Will FC Rapid 1923 vs. FC UTA Arad end in a draw? | Draw (FC Rapid 1923 vs. FC UTA Arad) | 26c | 100c | +74 | 100c/100c | $5,457 | 2026-12-13 |
+| Polymarket | politics | Exact Score: Real Madrid CF 5 - 0 CA Osasuna? | Real Madrid CF 5 - 0 CA Osasuna | 5c | 79c | +74 | 76c/81c | $2,396 | 2026-12-13 |
+| Polymarket | politics | Dota 2: Zero Tenacity vs Red John - Game 1 Winner | Game 1 Winner | 74c | 0c | -74 | -/0c | $17,154 | 2026-12-13 |
 | Polymarket | politics | Crystal Palace FC leading at halftime? | Crystal Palace FC | 26c | 100c | +74 | 100c/100c | $15,156 | 2026-12-13 |
-| Polymarket | politics | Spread: Browns (-13.5) | Spread -13.5 | 19c | 92c | +73 | 87c/96c | $9,208 | 2026-12-13 |
-| Polymarket | politics | Israel military action against Syria by December 31, 2026? | December 31 | 28c | 100c | +72 | 100c/100c | $66,575 | 2027-01-01 |
-| Polymarket | politics | SSC Napoli vs. AC Milan: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 72c | 0c | -72 | -/0c | $24,168 | 2026-12-13 |
-| Polymarket | politics | Spread: Colts (-3.5) | Spread -3.5 | 28c | 100c | +72 | 100c/100c | $4,098 | 2026-12-13 |
-| Polymarket | politics | Will the highest temperature in Buenos Aires be 29°C on December 13? | 29°C | 28c | 100c | +71 | 100c/100c | $2,777 | 2026-12-13 |
-| Polymarket | politics | Pallacanestro Trieste vs. Universo Treviso Basket |  | 71c | 0c | -71 | -/0c | $5,769 | 2026-12-20 |
-| Polymarket | politics | Will "Dr. Seuss' The Grinch" be the top US Netflix movie this week? | Dr. Seuss' The Grinch | 14c | 85c | +70 | 84c/86c | $8,203 | 2026-12-16 |
-| Polymarket | politics | Spread: Browns (-10.5) | Spread -10.5 | 24c | 94c | +70 | 91c/98c | $9,718 | 2026-12-13 |
-| Polymarket | politics | Will Moreirense FC vs. FC Famalicão end in a draw? | Draw (Moreirense FC vs. FC Famalicão) | 32c | 100c | +68 | 100c/100c | $15,112 | 2026-12-13 |
-| Polymarket | politics | Will the highest temperature in Ankara be 6°C on December 13? | 6°C | 32c | 100c | +68 | 100c/100c | $3,197 | 2026-12-13 |
-| Kalshi | Science and Technology | OpenAI market share this week | Above 20.2% | 30c | 98c | +68 | 98c/99c | $8,372 | 2026-12-14 |
-| Kalshi | Politics | When will Trump golf this weekend? (12/11-12/13) | Not this weekend (Dec 11-13) | 77c | 9c | -68 | 4c/10c | $6,577 | 2026-12-15 |
-| Polymarket | politics | Will the highest temperature in Chicago be between 40-41°F on December 13? | 40-41°F | 18c | 86c | +68 | 84c/88c | $2,444 | 2026-12-13 |
+| Polymarket | politics | Will CS Cartaginés vs. Sporting FC end in a draw? | Draw (CS Cartaginés vs. Sporting FC) | 26c | 100c | +74 | 100c/100c | $7,980 | 2026-12-13 |
+| Polymarket | politics | Spread: Real Madrid CF (-4.5) | Real Madrid CF (-4.5) | 22c | 94c | +72 | 92c/97c | $2,376 | 2026-12-13 |
+| Polymarket | politics | Will Olympique de Marseille win on 2026-12-13? | Olympique de Marseille | 28c | 100c | +72 | 100c/100c | $83,483 | 2026-12-13 |
+| Polymarket | politics | Will SSC Napoli vs. AC Milan end in a draw? | Draw (SSC Napoli vs. AC Milan) | 28c | 100c | +72 | 100c/100c | $59,088 | 2026-12-13 |
+| Polymarket | politics | SSC Napoli vs. AC Milan: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 72c | 0c | -72 | -/0c | $24,306 | 2026-12-13 |
+| Polymarket | politics | Will Club Bolívar win on 2026-12-13? | Club Bolívar | 81c | 10c | -71 | 8c/11c | $15,532 | 2026-12-13 |
+| Polymarket | politics | Will the highest temperature in Buenos Aires be 29°C on December 13? | 29°C | 28c | 100c | +71 | 99c/100c | $3,396 | 2026-12-13 |
+| Polymarket | politics | Spread: Real Madrid CF (-3.5) | Real Madrid CF (-3.5) | 30c | 100c | +70 | 99c/100c | $19,138 | 2026-12-13 |
+| Polymarket | politics | Israel military action against Syria by December 31, 2026? | December 31 | 30c | 100c | +70 | 100c/100c | $65,675 | 2027-01-01 |
 | Polymarket | politics | Will FK Jablonec vs. Bohemians Praha 1905 end in a draw? | Draw (FK Jablonec vs. Bohemians Praha 1905) | 32c | 99c | +68 | 99c/100c | $67,298 | 2026-12-13 |
-| Polymarket | politics | Navy Midshipmen vs. West Florida Argonauts |  | 32c | 100c | +67 | 100c/100c | $5,310 | 2026-12-13 |
-| Polymarket | politics | Will the highest temperature in Austin be between 60-61°F on December 13? | 60-61°F | 32c | 99c | +67 | 99c/100c | $3,731 | 2026-12-13 |
-| Polymarket | politics | Colts vs. Eagles: O/U 36.5 | O/U 36.5 | 68c | 0c | -67 | -/1c | $2,696 | 2026-12-13 |
+| Polymarket | politics | Will "Dr. Seuss' The Grinch" be the top US Netflix movie this week? | Dr. Seuss' The Grinch | 11c | 78c | +68 | 76c/81c | $8,769 | 2026-12-16 |
+| Polymarket | politics | Will the highest temperature in Austin be between 60-61°F on December 13? | 60-61°F | 32c | 100c | +67 | 100c/100c | $3,926 | 2026-12-13 |
+| Polymarket | politics | Navy Midshipmen vs. West Florida Argonauts |  | 34c | 100c | +66 | 100c/100c | $5,310 | 2026-12-13 |
 | Polymarket | politics | Will Wydad Athletic Club vs. Maghreb AS de Fès end in a draw? | Draw (Wydad Athletic Club vs. Maghreb AS de Fès) | 34c | 100c | +66 | 100c/100c | $5,228 | 2026-12-13 |
-| Polymarket | politics | Spread: Browns (-8.5) | Spread -8.5 | 30c | 94c | +65 | 92c/98c | $14,297 | 2026-12-13 |
-| Polymarket | politics | Hansa Rostock vs. SC Verl: O/U 2.5 | O/U 2.5 | 65c | 0c | -65 | -/0c | $5,543 | 2026-12-13 |
-| Polymarket | politics | Will Kai Cenat's Marvel marathon peak viewers be between 150,000 and 169,999? | 150,000–169,999 | 97c | 32c | -65 | 22c/43c | $20,077 | 2026-12-25 |
-| Polymarket | politics | Will the highest temperature in Dallas be between 52-53°F on December 13? | 52-53°F | 35c | 100c | +65 | 99c/100c | $3,532 | 2026-12-13 |
-| Polymarket | politics | Olympique Lyonnais vs. Olympique de Marseille: 1st Half O/U 1.5 | 1st Half O/U 1.5 | 36c | 100c | +63 | 100c/100c | $2,536 | 2026-12-13 |
-| Polymarket | politics | Will Kai Cenat's Marvel marathon peak viewers be between 110,000 and 129,999? | 110,000–129,999 | 3c | 66c | +63 | 58c/74c | $32,610 | 2026-12-25 |
-| Polymarket | politics | Will Tromsø IL win on 2026-12-13? | Tromsø IL | 38c | 100c | +62 | 100c/100c | $3,061 | 2026-12-13 |
-| Polymarket | politics | Will CD Castellón win on 2026-12-13? | CD Castellón | 38c | 100c | +62 | 100c/100c | $24,510 | 2026-12-13 |
-| Polymarket | politics | Aston Villa FC leading at halftime? | Aston Villa FC | 38c | 100c | +62 | 100c/100c | $18,117 | 2026-12-13 |
-| Polymarket | politics | Travis Kelce: Anytime Touchdown | Travis Kelce: Anytime Touchdown | 30c | 92c | +62 | 84c/100c | $10,589 | 2026-12-13 |
-| Polymarket | politics | Spread: Browns (-6.5) | Spread -6.5 | 38c | 99c | +61 | 98c/100c | $5,039 | 2026-12-13 |
-| Polymarket | politics | Bruins vs. Hurricanes: O/U 5.5 |  | 61c | 0c | -61 | -/0c | $37,835 | 2026-12-13 |
-| Polymarket | politics | Will Europe's Solheim Cup team win the 2026 BBC Sports Personality Team of the Year award? | Europe Solheim Cup Team | 40c | 100c | +60 | 100c/100c | $12,612 | 2027-01-01 |
-| Polymarket | politics | Spread: Hurricanes (-2.5) | Spread -2.5 | 40c | 100c | +60 | 100c/100c | $8,671 | 2026-12-13 |
-| Polymarket | politics | Will GKS Katowice win on 2026-12-13? | GKS Katowice | 40c | 100c | +60 | 100c/100c | $3,073 | 2026-12-13 |
-| Polymarket | politics | Spread: Colts (-1.5) | Spread -1.5 | 40c | 100c | +60 | 100c/100c | $4,110 | 2026-12-13 |
-| Polymarket | politics | Buccaneers vs. Ravens: O/U 46.5 | O/U 46.5 | 40c | 100c | +60 | 100c/100c | $15,059 | 2026-12-13 |
-| Polymarket | politics | Bamin Real Potosí vs. Club Always Ready: 1st Half O/U 1.5 | 1st Half O/U 1.5 | 40c | 100c | +60 | 100c/100c | $9,101 | 2026-12-13 |
-| Polymarket | politics | Will Hansa Rostock win on 2026-12-13? | Hansa Rostock | 59c | 0c | -59 | -/0c | $5,905 | 2026-12-13 |
-| Polymarket | politics | Colts vs. Eagles |  | 42c | 100c | +58 | 100c/100c | $1,149,793 | 2026-12-13 |
-| Polymarket | politics | Will Stade Rennais FC 1901 win on 2026-12-13? | Stade Rennais FC 1901 | 42c | 100c | +58 | 100c/100c | $91,467 | 2026-12-13 |
-| Polymarket | politics | Falcons vs. Browns: O/U 38.5 | O/U 38.5 | 42c | 100c | +58 | 100c/100c | $46,618 | 2026-12-13 |
-| Polymarket | politics | Will Arsenal's men's team win the 2026 BBC Sports Personality Team of the Year award? | Arsenal (Men) | 57c | 0c | -57 | -/0c | $4,234 | 2027-01-01 |
-| Polymarket | politics | Will the highest temperature in Cape Town be 24°C on December 13? | 24°C | 42c | 100c | +57 | 100c/100c | $3,002 | 2026-12-13 |
-| Polymarket | politics | Spread: Browns (-4.5) | Spread -4.5 | 42c | 100c | +57 | 99c/100c | $7,300 | 2026-12-13 |
-| Polymarket | politics | Will the highest temperature in Munich be 6°C on December 13? | 6°C | 37c | 94c | +57 | 93c/95c | $4,430 | 2026-12-13 |
-| Polymarket | politics | Will the highest temperature in Taipei be 22°C on December 14? | 22°C | 26c | 82c | +57 | 79c/86c | $6,252 | 2026-12-14 |
-| Polymarket | politics | Colts vs. Eagles: O/U 40.5 | O/U 40.5 | 56c | 0c | -56 | -/0c | $43,827 | 2026-12-13 |
-| Polymarket | politics | Modena FC 2018 vs. US Catanzaro 1929: O/U 2.5 | O/U 2.5 | 56c | 0c | -55 | -/0c | $30,394 | 2026-12-13 |
-| Polymarket | politics | Spread: Eagles (-1.5) | Spread -1.5 | 56c | 0c | -55 | -/0c | $4,703 | 2026-12-13 |
-| Polymarket | politics | Will the highest temperature in Helsinki be -4°C on December 13? | -4°C | 44c | 100c | +55 | 100c/100c | $4,959 | 2026-12-13 |
-| Polymarket | politics | Will Crystal Palace FC win on 2026-12-13? | Crystal Palace FC | 30c | 86c | +55 | 85c/86c | $210,715 | 2026-12-13 |
-| Polymarket | politics | FK Jablonec vs. Bohemians Praha 1905: Draw at halftime? | Draw | 44c | 98c | +55 | 97c/100c | $20,742 | 2026-12-13 |
-| Polymarket | politics | Crystal Palace FC vs. Manchester United FC: Manchester United FC O/U 5.5 Corners | Manchester United FC Corners: O/U 5.5 | 45c | 100c | +55 | 99c/100c | $5,832 | 2026-12-13 |
-| Polymarket | politics | Buccaneers vs. Ravens: O/U 44.5 | O/U 44.5 | 46c | 100c | +54 | 100c/100c | $20,612 | 2026-12-13 |
-| Polymarket | politics | Will FC Rapid 1923 win on 2026-12-13? | FC Rapid 1923 | 54c | 0c | -53 | -/0c | $19,751 | 2026-12-13 |
-| Polymarket | politics | Spread: Browns (-3.5) | Spread -3.5 | 46c | 100c | +53 | 99c/100c | $245,968 | 2026-12-13 |
-| Polymarket | politics | Buccaneers vs. Ravens: O/U 56.5 | O/U 56.5 | 16c | 70c | +53 | 69c/70c | $12,245 | 2026-12-13 |
-| Polymarket | politics | Monmouth Hawks vs. Robert Morris Colonials |  | 53c | 0c | -53 | -/0c | $5,702 | 2026-12-13 |
+| Polymarket | politics | Will the highest temperature in Dallas be between 52-53°F on December 13? | 52-53°F | 34c | 100c | +65 | 100c/100c | $3,868 | 2026-12-13 |
+| Polymarket | politics | Real Madrid CF vs. CA Osasuna: O/U 4.5 | O/U 4.5 | 34c | 100c | +65 | 99c/100c | $45,097 | 2026-12-13 |
+| Polymarket | politics | Olympique Lyonnais vs. Olympique de Marseille: 1st Half O/U 1.5 | 1st Half O/U 1.5 | 36c | 100c | +63 | 100c/100c | $2,736 | 2026-12-13 |
+| Polymarket | politics | Will Kai Cenat's Marvel marathon peak viewers be between 110,000 and 129,999? | 110,000–129,999 | 8c | 71c | +63 | 67c/75c | $31,268 | 2026-12-25 |
+| Polymarket | politics | FC Porto leading at halftime? | FC Porto | 62c | 0c | -62 | -/0c | $7,068 | 2026-12-13 |
+| Polymarket | politics | Will "Dr. Seuss' The Grinch" be the #2 US Netflix movie this week? | Dr. Seuss' The Grinch | 82c | 19c | -62 | 16c/22c | $2,394 | 2026-12-16 |
+| Kalshi | Science and Technology | OpenAI market share this week | Above 20.2% | 36c | 98c | +62 | 97c/99c | $8,250 | 2026-12-14 |
+| Polymarket | politics | USC Trojans vs. Texas Tech Red Raiders |  | 38c | 100c | +62 | 100c/100c | $35,742 | 2026-12-13 |
+| Polymarket | politics | Will CD Castellón win on 2026-12-13? | CD Castellón | 38c | 100c | +62 | 100c/100c | $24,537 | 2026-12-13 |
+| Polymarket | politics | Bamin Real Potosí vs. Club Always Ready: O/U 3.5 | O/U 3.5 | 39c | 100c | +61 | 100c/100c | $3,183 | 2026-12-13 |
+| Polymarket | politics | Will Kai Cenat's Marvel marathon peak viewers be between 150,000 and 169,999? | 150,000–169,999 | 90c | 30c | -60 | 25c/34c | $19,341 | 2026-12-25 |
+| Polymarket | politics | Real Madrid CF vs. CA Osasuna: Real Madrid CF O/U 3.5 | Real Madrid CF O/U 3.5 | 40c | 100c | +60 | 100c/100c | $6,315 | 2026-12-13 |
+| Polymarket | politics | Spread: Club Bolívar (-1.5) | Club Bolívar (-1.5) | 62c | 3c | -59 | -/6c | $10,559 | 2026-12-13 |
+| Polymarket | politics | Will the highest temperature in Los Angeles be between 68-69°F on December 13? | 68-69°F | 38c | 97c | +59 | 94c/99c | $2,340 | 2026-12-13 |
+| Polymarket | politics | Bamin Real Potosí vs. Club Always Ready: 1st Half O/U 1.5 | 1st Half O/U 1.5 | 42c | 100c | +58 | 100c/100c | $9,101 | 2026-12-13 |
+| Polymarket | politics | Will the highest temperature in Cape Town be 24°C on December 13? | 24°C | 42c | 100c | +58 | 100c/100c | $3,002 | 2026-12-13 |
+| Polymarket | politics | Will "Bad Day" be the top US Netflix movie this week? | Bad Day | 78c | 20c | -58 | 15c/24c | $6,592 | 2026-12-16 |
+| Polymarket | politics | Will the highest temperature in Munich be 6°C on December 13? | 6°C | 39c | 96c | +57 | 95c/98c | $4,415 | 2026-12-13 |
+| Polymarket | politics | FC Porto vs. CF Estrela da Amadora: 1st Half O/U 1.5 | 1st Half O/U 1.5 | 43c | 100c | +57 | 100c/100c | $6,660 | 2026-12-13 |
+| Polymarket | politics | Will the highest temperature in Los Angeles be between 66-67°F on December 13? | 66-67°F | 56c | 0c | -56 | -/0c | $2,639 | 2026-12-13 |
+| Polymarket | politics | Will the highest temperature in Taipei be 22°C on December 14? | 22°C | 27c | 82c | +56 | 79c/86c | $6,363 | 2026-12-14 |
+| Polymarket | politics | FK Jablonec vs. Bohemians Praha 1905: Draw at halftime? | Draw | 44c | 98c | +55 | 97c/100c | $20,183 | 2026-12-13 |
+| Polymarket | politics | Will the highest temperature in Helsinki be -4°C on December 13? | -4°C | 45c | 100c | +55 | 100c/100c | $5,419 | 2026-12-13 |
+| Polymarket | politics | Will the highest temperature in Hong Kong be 23°C on December 13? | 23°C | 46c | 100c | +54 | 99c/100c | $23,140 | 2026-12-13 |
+| Polymarket | politics | Real Valladolid CF vs. CD Tenerife: O/U 2.5 | O/U 2.5 | 46c | 100c | +54 | 100c/100c | $17,225 | 2026-12-13 |
+| Polymarket | politics | Eastern Washington Eagles vs. Portland Pilots |  | 40c | 94c | +54 | 93c/94c | $2,157 | 2026-12-13 |
+| Polymarket | politics | SSC Napoli vs. AC Milan: O/U 2.5 | O/U 2.5 | 54c | 0c | -53 | -/0c | $81,423 | 2026-12-13 |
 | Polymarket | politics | Erislandy Lara vs. Tim Tszyu |  | 47c | 100c | +52 | 99c/100c | $33,503 | 2026-12-14 |
-| Polymarket | politics | Will CSD Independiente del Valle win on 2026-12-13? | CSD Independiente del Valle | 70c | 18c | -52 | 16c/19c | $11,697 | 2026-12-13 |
-| Polymarket | politics | Spread: Eagles (-2.5) | Spread -2.5 | 52c | 0c | -52 | -/0c | $217,117 | 2026-12-13 |
-| Polymarket | politics | LoL: VfB eSports vs The Bandits Prime (BO5) - Prime League 2nd Division Playoffs | Match Winner | 52c | 0c | -52 | -/0c | $22,594 | 2026-12-13 |
-| Polymarket | politics | Will the highest temperature in Hong Kong be 23°C on December 13? | 23°C | 48c | 100c | +52 | 99c/100c | $23,195 | 2026-12-13 |
-| Polymarket | politics | Will the highest temperature in Helsinki be -3°C on December 13? | -3°C | 52c | 0c | -52 | 0c/1c | $4,994 | 2026-12-13 |
+| Polymarket | politics | Monmouth Hawks vs. Robert Morris Colonials |  | 52c | 0c | -52 | -/0c | $5,739 | 2026-12-13 |
+| Polymarket | politics | Will the highest temperature in Munich be 7°C on December 13? | 7°C | 55c | 3c | -52 | 1c/4c | $3,826 | 2026-12-13 |
+| Polymarket | politics | Will the highest temperature in Helsinki be -3°C on December 13? | -3°C | 52c | 0c | -51 | -/0c | $5,196 | 2026-12-13 |
+| Polymarket | politics | LoL: VfB eSports vs The Bandits Prime (BO5) - Prime League 2nd Division Playoffs | Match Winner | 50c | 0c | -50 | -/0c | $36,244 | 2026-12-13 |
+| Polymarket | politics | Spread: Real Madrid CF (-2.5) | Real Madrid CF (-2.5) | 50c | 100c | +50 | 99c/100c | $70,596 | 2026-12-13 |
+| Polymarket | politics | Dota 2: Kalmychata vs V - Game 1 Winner | Game 1 Winner | 50c | 100c | +50 | 100c/100c | $11,030 | 2026-12-14 |
+| Polymarket | politics | Dota 2: Kalmychata vs V - Game 2 Winner | Game 2 Winner | 50c | 100c | +50 | 100c/100c | $8,671 | 2026-12-14 |
+| Polymarket | politics | Game Handicap: KALMY (-1.5) vs V (+1.5) | Game Handicap: KALMY (-1.5) vs V (+1.5) | 50c | 100c | +50 | 100c/100c | $4,312 | 2026-12-14 |
+| Polymarket | politics | M15 San Diego, CA: Manvydas Balciunas vs Olaf Pieczkowski |  | 50c | 100c | +50 | 100c/100c | $2,172 | 2026-12-20 |
+| Polymarket | politics | Will WTI Crude Oil (WTI) hit (LOW) $40 in December? | ↓ $40 | 50c | 1c | -50 | 0c/1c | $2,020 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in Chengdu be 8°C on December 14? | 8°C | 45c | 94c | +48 | 92c/95c | $4,767 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Buenos Aires be 30°C or higher on December 13? | 30°C or higher | 48c | 0c | -48 | -/0c | $3,197 | 2026-12-13 |
+| Polymarket | politics | CD San Antonio Bulo Bulo vs. Club Bolívar: O/U 3.5 | O/U 3.5 | 53c | 5c | -48 | 0c/10c | $9,667 | 2026-12-13 |
+| Polymarket | politics | United States vs. Jamaica: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 52c | 100c | +48 | 100c/100c | $9,346 | 2026-12-13 |
+| Polymarket | politics | Will the highest temperature in Madrid be 13°C on December 13? | 13°C | 48c | 0c | -48 | -/0c | $2,567 | 2026-12-13 |
+| Polymarket | politics | Will the highest temperature in Shanghai be 10°C on December 14? | 10°C | 46c | 94c | +48 | 92c/96c | $5,544 | 2026-12-14 |
+| Polymarket | politics | Elnur Samedov vs. Liam Wilson |  | 48c | 1c | -47 | 0c/1c | $7,040 | 2026-12-14 |
+| Polymarket | politics | United States vs. Jamaica: 1st Half O/U 1.5 | 1st Half O/U 1.5 | 47c | 0c | -47 | -/0c | $2,020 | 2026-12-13 |
+| Polymarket | politics | CD San Antonio Bulo Bulo vs. Club Bolívar: O/U 2.5 | O/U 2.5 | 72c | 26c | -46 | 23c/29c | $14,278 | 2026-12-13 |
+| Polymarket | politics | Ethereum Up or Down - December 13, 4:00PM-5:00PM ET |  | 50c | 4c | -46 | 3c/4c | $3,070 | 2026-12-13 |
+| Polymarket | politics | Exact Score: SSC Napoli 4 - 3 ACF Fiorentina? | SSC Napoli 4 - 3 ACF Fiorentina | 48c | 2c | -46 | -/5c | $2,500 | 2026-12-16 |
+| Polymarket | politics | Will FK Jablonec win on 2026-12-13? | FK Jablonec | 46c | 1c | -46 | 0c/1c | $27,429 | 2026-12-13 |
+| Polymarket | politics | Olympique Lyonnais vs. Olympique de Marseille: O/U 2.5 | O/U 2.5 | 55c | 100c | +46 | 100c/100c | $22,276 | 2026-12-13 |
+| Polymarket | politics | Spread: SSC Napoli (-3.5) | SSC Napoli (-3.5) | 50c | 4c | -46 | 1c/7c | $2,604 | 2026-12-20 |
+| Kalshi | Science and Technology | DeepSeek market share this week | Above 31.5% | 47c | 92c | +45 | 81c/87c | $26,404 | 2026-12-14 |

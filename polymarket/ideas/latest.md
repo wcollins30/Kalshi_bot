@@ -1,4 +1,4 @@
-# Polymarket idea scan — 2026-12-13 04:23 UTC
+# Polymarket idea scan — 2026-12-13 04:26 UTC
 
 1549 events, 6092 open markets (politics, elections, world). Candidates only: each needs research before it's a bet.
 
@@ -14,8 +14,8 @@
 | Will Elon Musk post 360-379 tweets from December 8 to December 15, 2026? | NO | 89c | 0c | 2 | $25,214 | $11,789 | +5c |
 | Will Elon Musk post 380-399 tweets from December 8 to December 15, 2026? | NO | 95c | 0c | 2 | $29,843 | $11,031 | +0c |
 | EU country blames Russia for new sabotage attack by December 15, 2026? | NO | 94c | 4c | 3 | $6,546 | $314 | -34c |
-| EU country expels a Russian diplomat by December 15, 2026? | NO | 98c | 4c | 3 | $7,895 | $0 | -16c |
-| Russian missile or drone impact in an EU country by December 15, 2026? | NO | 96c | 1c | 3 | $4,397 | $1,547 | -18c |
+| EU country expels a Russian diplomat by December 15, 2026? | NO | 98c | 4c | 3 | $7,907 | $0 | -16c |
+| Russian missile or drone impact in an EU country by December 15, 2026? | NO | 96c | 1c | 3 | $4,393 | $1,547 | -18c |
 | Will Riyadh airport be closed by December 15, 2026? | NO | 97c | 2c | 3 | $7,471 | $0 | -1c |
 | US x Iran effective ceasefire continues through December 15, 2026? | YES | 82c | 4c | 3 | $10,563 | $28,212 | +32c |
 | Will Mohammed bin Salman attend the G20 Summit? | NO | 98c | 2c | 3 | $30,553 | $1,025 | -91c |
@@ -45,8 +45,8 @@
 | Howard Lutnick publicly testifies before Congress by December 17? | YES | 90c | 2c | 6 | $8,020 | $1,566 | +2c |
 | Will Trump's approval rating be at least 39.0 on December 18, 2026? | NO | 97c | 1c | 6 | $6,154 | $114 | +0c |
 | Israel x Iran ceasefire continues through December 18? | YES | 97c | 0c | 6 | $59,332 | $9,801 | +10c |
-| Russia x Ukraine prisoner exchange by December 20, 2026? | YES | 93c | 3c | 8 | $42,681 | $1,780 | +0c |
-| Russia x Ukraine major prisoner exchange by December 20, 2026? | YES | 89c | 1c | 8 | $39,132 | $2,731 | +0c |
+| Russia x Ukraine prisoner exchange by December 20, 2026? | YES | 93c | 3c | 8 | $42,657 | $1,780 | +0c |
+| Russia x Ukraine major prisoner exchange by December 20, 2026? | YES | 89c | 1c | 8 | $38,426 | $2,731 | +0c |
 | Will Russia and Ukraine hold any diplomatic meeting by December 20, 2026? | YES | 85c | 2c | 8 | $30,813 | $4,369 | +0c |
 | Will 3+ ships transit the Strait of Hormuz on any day week of December 14? | YES | 96c | 3c | 8 | $3,475 | $0 | +0c |
 | Israel x Iran ceasefire continues through December 21? | YES | 96c | 0c | 9 | $77,797 | $8,432 | +0c |
@@ -115,8 +115,8 @@ Sum of Yes asks below $1 = buying every Yes costs less than the guaranteed $1 pa
 | 2027 Mississippi Governor Democratic Nominee | 4 | 0.535 | 0.200 | $29,287 |
 | Next Chairman of the Council of Ministers of Bosnia and Herzegovina? | 18 | 0.568 | 0.124 | $151,849 |
 | 2028 Utah Senate Democratic Primary Winner | 3 | 0.660 | 0.590 | $13,876 |
-| Guinea-Bissau National People's Assembly Election Winner | 6 | 0.764 | 0.040 | $15,646 |
-| Republican VP Nominee 2028 | 35 | 0.836 | 0.375 | $2,628,818 |
+| Guinea-Bissau National People's Assembly Election Winner | 6 | 0.764 | 0.040 | $15,808 |
+| Republican VP Nominee 2028 | 35 | 0.836 | 0.375 | $2,640,811 |
 | Tlaxcala Governor Election Winner | 15 | 0.925 | 0.739 | $162,897 |
 | Delta, Nigeria Governor Election Winner | 6 | 0.931 | 0.734 | $46,284 |
 | Next Senator in Klobuchar's Minnesota seat? | 6 | 0.942 | 0.659 | $35,246 |
@@ -128,7 +128,7 @@ Sum of Yes asks below $1 = buying every Yes costs less than the guaranteed $1 pa
 | Ebonyi, Nigeria Governor Election Winner | 3 | 0.982 | 0.822 | $17,906 |
 | Tucker Carlson 2028 election exact outcome? | 4 | 0.984 | 0.916 | $157,263 |
 | Querétaro Governor Election Winner | 21 | 0.985 | 0.521 | $155,417 |
-| Bank of Korea Decision in February? | 5 | 0.987 | 0.910 | $14,810 |
+| Bank of Korea Decision in February? | 5 | 0.987 | 0.910 | $14,934 |
 | Marco Rubio 2028 election exact outcome? | 4 | 0.989 | 0.921 | $175,004 |
 | Josh Shapiro 2028 election exact outcome? | 4 | 0.992 | 0.909 | $186,433 |
 
@@ -146,7 +146,7 @@ Sum of Yes asks below $1 = buying every Yes costs less than the guaranteed $1 pa
 | Will the Democratic Party win the popular vote in the 2026 U.S. House of Representatives m | 6c | -39 | $28,697 |
 | Will Elon Musk post 380-399 tweets from December 11 to December 18, 2026? | 10c | 6 | $28,654 |
 | Will Elon Musk post 260-279 tweets from December 8 to December 15, 2026? | 6c | 2 | $28,198 |
-| Will Santa deliver between 8,300,000,000 and 8,400,000,000 gifts for Christmas 2026? | 4c | 13 | $26,361 |
+| Will Santa deliver between 8,300,000,000 and 8,400,000,000 gifts for Christmas 2026? | 4c | 13 | $26,612 |
 | Will Brandon Johnson win the 2027 Chicago mayoral election? | 4c | 115 | $25,933 |
 | Will Elon Musk post 280-299 tweets from December 11 to December 18, 2026? | 8c | 6 | $25,798 |
 | Will Elon Musk post 360-379 tweets from December 8 to December 15, 2026? | 11c | 2 | $25,214 |

@@ -857,7 +857,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-12T23:02,7412
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-12T22:17,7412052,Princeton Tigers vs. LIU Sharks,0,Princeton Tigers,0.72,13,9.54,8.0,settled,LIU Sharks,0,-9.54
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-13T00:32,7412053,Chicago State Cougars vs. Valparaiso Beacons,1,Valparaiso Beacons,0.95,10,9.53,10.0,settled,Valparaiso Beacons,1,0.48
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-12T21:32,7412054,Georgia Tech Yellow Jackets vs. Florida Gators,1,Florida Gators,0.969,10,9.71,7.0,settled,Florida Gators,1,0.29
-Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412055,Canisius Golden Griffins vs. Duquesne Dukes,1,Duquesne Dukes,0.972,10,9.73,14.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-13T04:32,7412055,Canisius Golden Griffins vs. Duquesne Dukes,1,Duquesne Dukes,0.972,10,9.73,14.5,settled,Duquesne Dukes,1,0.27
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-13T00:02,7412062,VCU Rams vs. Florida Atlantic Owls,0,VCU Rams,0.85,11,9.43,9.5,settled,VCU Rams,1,1.57
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-12T22:02,7412063,Old Dominion Monarchs vs. George Mason Patriots,1,George Mason Patriots,0.85,11,9.43,7.5,settled,George Mason Patriots,1,1.57
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-13T01:47,7412064,Cal State Fullerton Titans vs. BYU Cougars,1,BYU Cougars,0.973,10,9.74,11.5,settled,BYU Cougars,1,0.26
@@ -877,7 +877,7 @@ Favorite rule,Diesel,2026-12-12T13:17,,KXDIESELD-26DEC13-T5.275,"Will Diesel Pri
 Favorite rule,Diesel,2026-12-12T14:02,,KXDIESELD-26DEC13-T5.280,"Will Diesel Price on December 13, 2026 be above $5.280?",NO,NO,0.82,12,9.97,14.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T14:02,2026-12-13T00:32,7412009,Texas A&M Aggies vs. Florida State Seminoles,0,Texas A&M Aggies,0.7,14,10.01,6.0,settled,Texas A&M Aggies,1,3.99
 Favorite rule,Rain,2026-12-12T14:17,,KXRAIN-26DEC12-MKE,"Will it rain in Milwaukee on Dec 12, 2026?",YES,Rain,0.7,14,10.01,15.7,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-12T14:32,,7411985,Saint Mary's Gaels vs. New Mexico Lobos,1,New Mexico Lobos,0.7,14,10.01,9.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-12T14:32,2026-12-13T04:32,7411985,Saint Mary's Gaels vs. New Mexico Lobos,1,New Mexico Lobos,0.7,14,10.01,9.0,settled,New Mexico Lobos,1,3.99
 Favorite rule,KXALBUMEQUIV,2026-12-12T15:02,,KXALBUMEQUIV-WOR26DEC10-25K,Will WOR$T GIRL IN AMERICA / wor$t man in america by Slayyyter have above 25000 Album Equivalent Uni,NO,NO,0.95,10,9.54,24.0,open,,,
 Favorite rule,KXALBUMEQUIV,2026-12-12T15:02,,KXALBUMEQUIV-NIT26DEC10-220K,"Will NITROUS by Don Toliver have above 220000 Album Equivalent Units during the December 04, 2026 - ",NO,NO,0.95,10,9.54,24.0,open,,,
 Favorite rule,KXALBUMEQUIV,2026-12-12T15:02,,KXALBUMEQUIV-NIT26DEC10-200K,"Will NITROUS by Don Toliver have above 200000 Album Equivalent Units during the December 04, 2026 - ",YES,YES,0.96,10,9.63,24.0,open,,,
@@ -942,3 +942,4 @@ Polymarket favorite,Polymarket: sports v3,2026-12-13T04:02,,7442017,Mercer Bears
 Polymarket favorite,Polymarket: sports v3,2026-12-13T04:02,,7442021,Valparaiso Beacons vs. Eastern Michigan Eagles (W),1,Eastern Michigan Eagles,0.9,11,9.96,14.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T04:02,,7442036,Temple Owls vs. St. John's Red Storm (W),1,St. John's Red Storm,0.84,11,9.33,15.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T04:02,,7442051,Loyola Maryland Greyhounds vs. Georgetown Hoyas (W),1,Georgetown Hoyas,0.97,10,9.71,15.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-13T04:32,,7442066,Pittsburgh Panthers vs. Georgia Tech Yellow Jackets (W),1,Georgia Tech Yellow Jackets,0.72,13,9.54,14.5,open,,,

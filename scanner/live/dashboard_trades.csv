@@ -962,3 +962,4 @@ Favorite rule,Rain,2026-12-13T06:02,,KXRAIN-26DEC13-CLL,"Will it rain in College
 Rain storm filter,Rain,2026-12-13T06:02,,KXRAIN-26DEC13-STL,Rain in STL on 2026-12-13,NO,No rain,0.87,11,9.66,24.0,open,,,
 Favorite rule,Rain,2026-12-13T06:32,,KXRAIN-26DEC13-DTW,"Will it rain in Detroit on Dec 13, 2026?",NO,No rain,0.71,14,10.15,22.5,open,,,
 Favorite rule,Rain,2026-12-13T06:32,,KXRAIN-26DEC13-AUS,"Will it rain in Austin on Dec 13, 2026?",YES,Rain,0.7,14,10.01,23.5,open,,,
+Favorite rule,Rain,2026-12-13T06:47,,KXRAIN-26DEC13-SGF,"Will it rain in Springfield on Dec 13, 2026?",YES,Rain,0.92,10,9.26,23.2,open,,,

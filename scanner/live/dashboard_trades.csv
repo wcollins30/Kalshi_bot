@@ -838,7 +838,7 @@ Favorite rule,Rain,2026-12-12T07:32,,KXRAIN-26DEC12-CHI,"Will it rain in Chicago
 Favorite rule,Rain,2026-12-12T08:02,,KXRAIN-26DEC12-SEA,"Will it rain in Seattle on Dec 12, 2026?",YES,Rain,0.76,13,10.05,24.0,open,,,
 Favorite rule,Trump approval,2026-12-12T08:47,2026-12-12T18:17,KXTRUMPAPPROVE-26DEC12-U37.9,"Will Trump's RCP approval average be below 37.9 on Dec 12, 2026?",NO,NO,0.98,10,9.82,9.2,settled,no,1,0.18
 Favorite rule,Rain,2026-12-12T10:02,,KXRAIN-26DEC12-SGF,"Will it rain in Springfield on Dec 12, 2026?",NO,No rain,0.71,14,10.15,20.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7411980,Clemson Tigers vs. TCU Horned Frogs,1,TCU Horned Frogs,0.83,12,10.06,11.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-13T01:47,7411980,Clemson Tigers vs. TCU Horned Frogs,1,TCU Horned Frogs,0.83,12,10.06,11.5,settled,TCU Horned Frogs,1,1.94
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-13T00:17,7411981,UC Riverside Highlanders vs. California Golden Bears,1,California Golden Bears,0.932,10,9.35,10.0,settled,California Golden Bears,1,0.65
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-12T21:17,7411989,UCF Knights vs. Indiana Hoosiers,1,Indiana Hoosiers,0.89,11,9.85,7.0,settled,Indiana Hoosiers,1,1.15
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7411990,Sam Houston Bearkats vs. Nevada Wolf Pack,1,Nevada Wolf Pack,0.91,10,9.14,17.0,open,,,
@@ -860,7 +860,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-12T21:32,7412
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412055,Canisius Golden Griffins vs. Duquesne Dukes,1,Duquesne Dukes,0.972,10,9.73,14.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-13T00:02,7412062,VCU Rams vs. Florida Atlantic Owls,0,VCU Rams,0.85,11,9.43,9.5,settled,VCU Rams,1,1.57
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-12T22:02,7412063,Old Dominion Monarchs vs. George Mason Patriots,1,George Mason Patriots,0.85,11,9.43,7.5,settled,George Mason Patriots,1,1.57
-Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412064,Cal State Fullerton Titans vs. BYU Cougars,1,BYU Cougars,0.973,10,9.74,11.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-13T01:47,7412064,Cal State Fullerton Titans vs. BYU Cougars,1,BYU Cougars,0.973,10,9.74,11.5,settled,BYU Cougars,1,0.26
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412068,North Dakota Fighting Hawks vs. CSUN Matadors,1,CSUN Matadors,0.82,12,9.95,17.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412069,IU Indy Jaguars vs. Loyola Chicago Ramblers,1,Loyola Chicago Ramblers,0.89,11,9.85,15.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-13T01:02,7412070,North Carolina A&T Aggies vs. Furman Paladins,1,Furman Paladins,0.85,11,9.43,11.0,settled,Furman Paladins,1,1.57
@@ -882,7 +882,7 @@ Favorite rule,KXALBUMEQUIV,2026-12-12T15:02,,KXALBUMEQUIV-WOR26DEC10-25K,Will WO
 Favorite rule,KXALBUMEQUIV,2026-12-12T15:02,,KXALBUMEQUIV-NIT26DEC10-220K,"Will NITROUS by Don Toliver have above 220000 Album Equivalent Units during the December 04, 2026 - ",NO,NO,0.95,10,9.54,24.0,open,,,
 Favorite rule,KXALBUMEQUIV,2026-12-12T15:02,,KXALBUMEQUIV-NIT26DEC10-200K,"Will NITROUS by Don Toliver have above 200000 Album Equivalent Units during the December 04, 2026 - ",YES,YES,0.96,10,9.63,24.0,open,,,
 Favorite rule,KXALBUMEQUIV,2026-12-12T16:02,,KXALBUMEQUIV-NIT26DEC10-210K,"Will NITROUS by Don Toliver have above 210000 Album Equivalent Units during the December 04, 2026 - ",YES,YES,0.91,10,9.16,23.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-12T16:02,,7412102,Northwestern Wildcats vs. Michigan Wolverines,1,Michigan Wolverines,0.95,10,9.53,5.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-12T16:02,2026-12-13T01:47,7412102,Northwestern Wildcats vs. Michigan Wolverines,1,Michigan Wolverines,0.95,10,9.53,5.5,settled,Michigan Wolverines,1,0.48
 Polymarket favorite,Polymarket: sports v3,2026-12-12T16:02,2026-12-13T01:17,7412114,USC Upstate Spartans vs. Davidson Wildcats,1,Davidson Wildcats,0.975,10,9.76,5.0,settled,Davidson Wildcats,1,0.24
 Favorite rule,KXALBUMEQUIV,2026-12-12T16:17,,KXALBUMEQUIV-PLA26DEC10-10K,Will Playaz Only Live Once by 2 Chainz have above 10000 Album Equivalent Units during the December 0,NO,NO,0.97,10,9.73,22.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T16:32,2026-12-12T23:02,7412115,Longwood Lancers vs. Delaware State Hornets,0,Longwood Lancers,0.7,14,10.01,2.5,settled,Delaware State Hornets,0,-10.01
@@ -930,3 +930,4 @@ Favorite rule,Trump approval,2026-12-12T23:17,,KXTRUMPAPPROVE-26DEC13-E38.4,"Wil
 Polymarket favorite,Polymarket: sports v3,2026-12-12T23:17,,7441734,North Dakota State Bison vs. Illinois State Redbirds,1,Illinois State Redbirds,0.88,11,9.75,22.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T00:02,,7441665,American Eagles vs. Maryland Eastern Shore Hawks,0,American Eagles,0.9,11,9.96,19.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T01:17,,7441720,UCLA Bruins vs. Washington Huskies,0,UCLA Bruins,0.8,12,9.72,23.7,open,,,
+Favorite rule,Trump approval,2026-12-13T01:47,,KXTRUMPAPPROVE-26DEC13-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 13, 2026?",NO,NO,0.93,10,9.35,16.2,open,,,

@@ -915,7 +915,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-12T19:32,2026-12-13T01:32,7412
 Favorite rule,KXALBUMEQUIV,2026-12-12T19:47,,KXALBUMEQUIV-NIT26DEC10-240K,"Will NITROUS by Don Toliver have above 240000 Album Equivalent Units during the December 04, 2026 - ",NO,NO,0.95,10,9.54,19.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T19:47,2026-12-13T00:47,7412604,Bucks vs. Grizzlies,1,Grizzlies,0.76,13,10.04,2.2,settled,Grizzlies,1,2.96
 Polymarket favorite,Polymarket: sports v3,2026-12-12T20:02,,7441663,Abilene Christian Wildcats vs. Utah Utes,1,Utah Utes,0.88,11,9.75,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-12T20:02,,7441667,Alabama A&M Bulldogs vs. Georgia Bulldogs,1,Georgia Bulldogs,0.98,10,9.81,23.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-12T20:02,2026-12-13T23:17,7441667,Alabama A&M Bulldogs vs. Georgia Bulldogs,1,Georgia Bulldogs,0.98,10,9.81,23.0,settled,Georgia Bulldogs,1,0.19
 Polymarket favorite,Polymarket: sports v3,2026-12-12T20:32,2026-12-13T22:17,7441672,Radford Highlanders vs. Virginia Tech Hokies,1,Virginia Tech Hokies,0.98,10,9.81,21.5,settled,Virginia Tech Hokies,1,0.19
 Polymarket favorite,Polymarket: sports v3,2026-12-12T20:32,2026-12-13T21:17,7441719,Alcorn State Braves vs. Florida Gulf Coast Eagles,1,Florida Gulf Coast Eagles,0.98,10,9.81,20.5,settled,Florida Gulf Coast Eagles,1,0.19
 Polymarket favorite,Polymarket: sports v3,2026-12-12T21:02,,7441722,LSU Tigers vs. Houston Cougars,1,Houston Cougars,0.83,12,10.06,23.5,open,,,
@@ -941,8 +941,8 @@ Polymarket favorite,Polymarket: sports v3,2026-12-13T04:02,,7441987,Louisiana-La
 Polymarket favorite,Polymarket: sports v3,2026-12-13T04:02,2026-12-13T22:47,7442017,Mercer Bears vs. Bellarmine Knights (W),0,Mercer Bears,0.84,11,9.33,14.0,settled,Mercer Bears,1,1.67
 Polymarket favorite,Polymarket: sports v3,2026-12-13T04:02,2026-12-13T22:32,7442021,Valparaiso Beacons vs. Eastern Michigan Eagles (W),1,Eastern Michigan Eagles,0.9,11,9.96,14.0,settled,Eastern Michigan Eagles,1,1.04
 Polymarket favorite,Polymarket: sports v3,2026-12-13T04:02,2026-12-13T23:02,7442036,Temple Owls vs. St. John's Red Storm (W),1,St. John's Red Storm,0.84,11,9.33,15.0,settled,St. John's Red Storm,1,1.67
-Polymarket favorite,Polymarket: sports v3,2026-12-13T04:02,,7442051,Loyola Maryland Greyhounds vs. Georgetown Hoyas (W),1,Georgetown Hoyas,0.97,10,9.71,15.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-13T04:32,,7442066,Pittsburgh Panthers vs. Georgia Tech Yellow Jackets (W),1,Georgia Tech Yellow Jackets,0.72,13,9.54,14.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-13T04:02,2026-12-13T23:17,7442051,Loyola Maryland Greyhounds vs. Georgetown Hoyas (W),1,Georgetown Hoyas,0.97,10,9.71,15.0,settled,Georgetown Hoyas,1,0.29
+Polymarket favorite,Polymarket: sports v3,2026-12-13T04:32,2026-12-13T23:17,7442066,Pittsburgh Panthers vs. Georgia Tech Yellow Jackets (W),1,Georgia Tech Yellow Jackets,0.72,13,9.54,14.5,settled,Pittsburgh Panthers,0,-9.54
 Polymarket favorite,Polymarket: sports v3,2026-12-13T04:47,,7442006,Tennessee State Tigers vs. Tennessee Tech Golden Eagles (W),1,Tennessee Tech Golden Eagles,0.87,11,9.64,15.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T04:47,2026-12-13T23:02,7442052,Illinois State Redbirds vs. Indiana Hoosiers (W),1,Indiana Hoosiers,0.9,11,9.96,14.2,settled,Indiana Hoosiers,1,1.04
 Gas trader,Gas weekly,2026-12-13T05:01,,KXAAAGASW-26DEC14-3.4200,Above 3.4200,NO,NO,0.9,11,9.97,,open,,,
@@ -966,8 +966,8 @@ Favorite rule,Rain,2026-12-13T06:47,,KXRAIN-26DEC13-SGF,"Will it rain in Springf
 Favorite rule,Rain,2026-12-13T07:02,,KXRAIN-26DEC13-ABQ,"Will it rain in Albuquerque on Dec 13, 2026?",NO,No rain,0.86,11,9.56,24.0,open,,,
 Rain storm filter,Rain,2026-12-13T07:02,,KXRAIN-26DEC13-ABQ,Rain in ABQ on 2026-12-13,NO,No rain,0.86,11,9.56,24.0,open,,,
 Gas trader,Gas weekly,2026-12-13T07:16,,KXAAAGASW-26DEC14-3.4250,Above 3.4250,NO,NO,0.96,10,9.63,,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-13T08:02,,7441688,USC Trojans vs. Texas Tech Red Raiders,1,Texas Tech Red Raiders,0.7,14,10.01,11.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-13T08:17,,7441911,UIC Flames vs. Loyola Chicago Ramblers (W),0,UIC Flames,0.84,11,9.33,10.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-13T08:02,2026-12-13T23:17,7441688,USC Trojans vs. Texas Tech Red Raiders,1,Texas Tech Red Raiders,0.7,14,10.01,11.0,settled,USC Trojans,0,-10.01
+Polymarket favorite,Polymarket: sports v3,2026-12-13T08:17,2026-12-13T23:17,7441911,UIC Flames vs. Loyola Chicago Ramblers (W),0,UIC Flames,0.84,11,9.33,10.7,settled,Loyola Chicago Ramblers,0,-9.33
 Polymarket favorite,Polymarket: sports v3,2026-12-13T08:47,2026-12-13T22:17,7441941,Sacred Heart Pioneers vs. NJIT Highlanders (W),1,NJIT Highlanders,0.71,14,10.14,9.2,settled,NJIT Highlanders,1,3.86
 Polymarket favorite,Polymarket: sports v3,2026-12-13T09:32,2026-12-13T22:02,7442022,St. Thomas (MN) Tommies vs. Detroit Titans (W),0,St. Thomas (MN) Tommies,0.74,13,9.79,8.5,settled,St. Thomas (MN) Tommies,1,3.21
 Polymarket favorite,Polymarket: sports v3,2026-12-13T10:17,,7441907,Northwestern Wildcats vs. Kansas Jayhawks (W),1,Kansas Jayhawks,0.85,11,9.43,9.7,open,,,
@@ -975,7 +975,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-13T11:02,2026-12-13T22:17,7441
 Polymarket favorite,Polymarket: sports v3,2026-12-13T11:32,2026-12-13T22:02,7441910,Radford Highlanders vs. Davidson Wildcats (W),1,Davidson Wildcats,0.86,11,9.54,6.5,settled,Davidson Wildcats,1,1.46
 Favorite rule,Rain,2026-12-13T12:32,,KXRAIN-26DEC13-OKC,"Will it rain in Oklahoma City on Dec 13, 2026?",YES,Rain,0.71,14,10.15,17.5,open,,,
 Favorite rule,Trump approval,2026-12-13T12:32,2026-12-13T18:17,KXTRUMPAPPROVE-26DEC13-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 13, 2026?",YES,YES,0.74,13,9.8,5.4,settled,no,0,-9.8
-Polymarket favorite,Polymarket: sports v3,2026-12-13T12:32,,7441940,UNCW Seahawks vs. Queens (NC) Royals (W),0,UNCW Seahawks,0.87,11,9.64,6.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-13T12:32,2026-12-13T23:17,7441940,UNCW Seahawks vs. Queens (NC) Royals (W),0,UNCW Seahawks,0.87,11,9.64,6.5,settled,UNCW Seahawks,1,1.36
 Polymarket favorite,Polymarket: sports v3,2026-12-13T12:47,,7441985,Tarleton State Texans vs. Texas Southern Tigers (W),0,Tarleton State Texans,0.86,11,9.54,11.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T12:47,2026-12-13T21:47,7442010,Northern Kentucky Norse vs. Morehead State Eagles (W),1,Morehead State Eagles,0.73,13,9.67,5.2,settled,Northern Kentucky Norse,0,-9.67
 Favorite rule,Diesel,2026-12-13T13:17,,KXDIESELD-26DEC14-T5.235,"Will Diesel Price on December 14, 2026 be above $5.235?",YES,YES,0.98,10,9.82,15.7,open,,,
@@ -986,7 +986,7 @@ Favorite rule,Rain,2026-12-13T14:32,,KXRAIN-26DEC13-SATX,"Will it rain in San An
 Favorite rule,Rotten Tomatoes,2026-12-13T15:02,,KXRT-ZER-40,ZERO A.D.: The Birth of Christ Rotten Tomatoes score? | Above 40,YES,YES,0.97,10,9.73,24.0,open,,,
 Favorite rule,Rotten Tomatoes,2026-12-13T15:32,,KXRT-ZER-45,ZERO A.D.: The Birth of Christ Rotten Tomatoes score? | Above 45,NO,NO,0.88,11,9.77,23.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T16:02,,7442042,Elon Phoenix vs. Norfolk State Spartans (W),0,Elon Phoenix,0.83,12,10.06,3.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-13T16:02,,7442058,Drake Bulldogs vs. North Dakota Fighting Hawks (W),0,Drake Bulldogs,0.88,11,9.75,3.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-13T16:02,2026-12-13T23:17,7442058,Drake Bulldogs vs. North Dakota Fighting Hawks (W),0,Drake Bulldogs,0.88,11,9.75,3.0,settled,Drake Bulldogs,1,1.25
 Polymarket favorite,Polymarket: sports v3,2026-12-13T16:02,2026-12-13T23:02,7442064,High Point Panthers vs. James Madison Dukes (W),1,James Madison Dukes,0.89,11,9.85,3.0,settled,James Madison Dukes,1,1.15
 Polymarket favorite,Polymarket: sports v3,2026-12-13T16:02,2026-12-13T23:02,7442072,Clemson Tigers vs. Wake Forest Demon Deacons (W),0,Clemson Tigers,0.81,12,9.83,3.0,settled,Clemson Tigers,1,2.17
 Polymarket favorite,Polymarket: sports v3,2026-12-13T17:02,,7442105,East Texas A&M Lions vs. Louisiana Tech Bulldogs (W),1,Louisiana Tech Bulldogs,0.95,10,9.53,3.0,open,,,

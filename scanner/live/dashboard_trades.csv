@@ -916,7 +916,7 @@ Favorite rule,KXALBUMEQUIV,2026-12-12T19:47,,KXALBUMEQUIV-NIT26DEC10-240K,"Will 
 Polymarket favorite,Polymarket: sports v3,2026-12-12T19:47,2026-12-13T00:47,7412604,Bucks vs. Grizzlies,1,Grizzlies,0.76,13,10.04,2.2,settled,Grizzlies,1,2.96
 Polymarket favorite,Polymarket: sports v3,2026-12-12T20:02,,7441663,Abilene Christian Wildcats vs. Utah Utes,1,Utah Utes,0.88,11,9.75,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T20:02,,7441667,Alabama A&M Bulldogs vs. Georgia Bulldogs,1,Georgia Bulldogs,0.98,10,9.81,23.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-12T20:32,,7441672,Radford Highlanders vs. Virginia Tech Hokies,1,Virginia Tech Hokies,0.98,10,9.81,21.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-12T20:32,2026-12-13T22:17,7441672,Radford Highlanders vs. Virginia Tech Hokies,1,Virginia Tech Hokies,0.98,10,9.81,21.5,settled,Virginia Tech Hokies,1,0.19
 Polymarket favorite,Polymarket: sports v3,2026-12-12T20:32,2026-12-13T21:17,7441719,Alcorn State Braves vs. Florida Gulf Coast Eagles,1,Florida Gulf Coast Eagles,0.98,10,9.81,20.5,settled,Florida Gulf Coast Eagles,1,0.19
 Polymarket favorite,Polymarket: sports v3,2026-12-12T21:02,,7441722,LSU Tigers vs. Houston Cougars,1,Houston Cougars,0.83,12,10.06,23.5,open,,,
 Gas trader,Gas daily (national),2026-12-12T22:01,2026-12-13T12:01,KXAAAGASD-26DEC13-3.4250,Above 3.4250,NO,NO,0.96,10,9.63,,settled,no,1,0.37
@@ -935,7 +935,7 @@ Favorite rule,Rain,2026-12-13T02:02,2026-12-13T13:32,KXRAIN-26DEC12-IND,"Will it
 Polymarket favorite,Polymarket: sports v3,2026-12-13T02:02,2026-12-13T22:02,7441953,Maine Black Bears vs. Rhode Island Rams (W),1,Rhode Island Rams,0.97,10,9.71,16.0,settled,Rhode Island Rams,1,0.29
 Polymarket favorite,Polymarket: sports v3,2026-12-13T03:32,,7441916,Liberty Flames vs. Richmond Spiders (W),1,Richmond Spiders,0.8,12,9.72,15.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T03:47,2026-12-13T21:47,7441955,Bryant Bulldogs vs. Central Connecticut State Blue Devils (W),0,Bryant Bulldogs,0.92,10,9.24,14.2,settled,Bryant Bulldogs,1,0.76
-Polymarket favorite,Polymarket: sports v3,2026-12-13T04:02,,7441970,Howard Bison vs. Fairfield Stags (W),1,Fairfield Stags,0.97,10,9.71,14.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-13T04:02,2026-12-13T22:17,7441970,Howard Bison vs. Fairfield Stags (W),1,Fairfield Stags,0.97,10,9.71,14.0,settled,Fairfield Stags,1,0.29
 Polymarket favorite,Polymarket: sports v3,2026-12-13T04:02,,7441983,Austin Peay Governors vs. Murray State Racers (W),1,Murray State Racers,0.9,11,9.96,16.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T04:02,,7441987,Louisiana-Lafayette Ragin' Cajuns vs. Tulane Green Wave (W),1,Tulane Green Wave,0.97,10,9.71,16.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T04:02,,7442017,Mercer Bears vs. Bellarmine Knights (W),0,Mercer Bears,0.84,11,9.33,14.0,open,,,
@@ -968,10 +968,10 @@ Rain storm filter,Rain,2026-12-13T07:02,,KXRAIN-26DEC13-ABQ,Rain in ABQ on 2026-
 Gas trader,Gas weekly,2026-12-13T07:16,,KXAAAGASW-26DEC14-3.4250,Above 3.4250,NO,NO,0.96,10,9.63,,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T08:02,,7441688,USC Trojans vs. Texas Tech Red Raiders,1,Texas Tech Red Raiders,0.7,14,10.01,11.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T08:17,,7441911,UIC Flames vs. Loyola Chicago Ramblers (W),0,UIC Flames,0.84,11,9.33,10.7,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-13T08:47,,7441941,Sacred Heart Pioneers vs. NJIT Highlanders (W),1,NJIT Highlanders,0.71,14,10.14,9.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-13T08:47,2026-12-13T22:17,7441941,Sacred Heart Pioneers vs. NJIT Highlanders (W),1,NJIT Highlanders,0.71,14,10.14,9.2,settled,NJIT Highlanders,1,3.86
 Polymarket favorite,Polymarket: sports v3,2026-12-13T09:32,2026-12-13T22:02,7442022,St. Thomas (MN) Tommies vs. Detroit Titans (W),0,St. Thomas (MN) Tommies,0.74,13,9.79,8.5,settled,St. Thomas (MN) Tommies,1,3.21
 Polymarket favorite,Polymarket: sports v3,2026-12-13T10:17,,7441907,Northwestern Wildcats vs. Kansas Jayhawks (W),1,Kansas Jayhawks,0.85,11,9.43,9.7,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-13T11:02,,7441925,Seton Hall Pirates vs. Columbia Lions (W),1,Columbia Lions,0.77,12,9.38,7.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-13T11:02,2026-12-13T22:17,7441925,Seton Hall Pirates vs. Columbia Lions (W),1,Columbia Lions,0.77,12,9.38,7.0,settled,Columbia Lions,1,2.62
 Polymarket favorite,Polymarket: sports v3,2026-12-13T11:32,2026-12-13T22:02,7441910,Radford Highlanders vs. Davidson Wildcats (W),1,Davidson Wildcats,0.86,11,9.54,6.5,settled,Davidson Wildcats,1,1.46
 Favorite rule,Rain,2026-12-13T12:32,,KXRAIN-26DEC13-OKC,"Will it rain in Oklahoma City on Dec 13, 2026?",YES,Rain,0.71,14,10.15,17.5,open,,,
 Favorite rule,Trump approval,2026-12-13T12:32,2026-12-13T18:17,KXTRUMPAPPROVE-26DEC13-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 13, 2026?",YES,YES,0.74,13,9.8,5.4,settled,no,0,-9.8
@@ -1026,3 +1026,4 @@ Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,,7489004,Kerala Blast
 Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,,7489021,Kerala Blasters FC vs. Punjab FC: 1st Half O/U 0.5,0,Over,0.71,14,10.14,17.5,open,,,
 Favorite rule,Trump approval,2026-12-13T21:47,,KXTRUMPAPPROVE-26DEC14-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 14, 2026?",NO,NO,0.98,10,9.82,20.2,open,,,
 Gas trader,Gas daily (national),2026-12-13T22:01,,KXAAAGASD-26DEC14-3.4150,Above 3.4150,YES,YES,0.91,10,9.16,,open,,,
+Favorite rule,Trump approval,2026-12-13T22:17,,KXTRUMPAPPROVE-26DEC14-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 14, 2026?",NO,NO,0.73,13,9.67,19.7,open,,,

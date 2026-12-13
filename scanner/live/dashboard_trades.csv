@@ -890,7 +890,7 @@ Favorite rule,Rain,2026-12-12T17:02,,KXRAIN-26DEC12-SDF,"Will it rain in Louisvi
 Polymarket favorite,Polymarket: sports v3,2026-12-12T17:02,2026-12-13T04:17,7412119,Siena Saints vs. Albany Great Danes,0,Siena Saints,0.84,11,9.33,7.0,settled,Siena Saints,1,1.67
 Polymarket favorite,Polymarket: sports v3,2026-12-12T17:02,2026-12-12T23:32,7412129,Texas A&M-Corpus Christi Islanders vs. Boise State Broncos,1,Boise State Broncos,0.95,10,9.53,2.5,settled,Boise State Broncos,1,0.48
 Polymarket favorite,Polymarket: politics elections,2026-12-12T17:32,,7163445,Will the Republican Party candidate win the 2026 LA-06 House runoff by 8%-12%?,NO,No,0.84,11,9.33,11.4,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-12T17:32,,7412133,UC Santa Barbara Gauchos vs. Yale Bulldogs,0,UC Santa Barbara Gauchos,0.76,13,10.04,9.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-12T17:32,2026-12-13T05:02,7412133,UC Santa Barbara Gauchos vs. Yale Bulldogs,0,UC Santa Barbara Gauchos,0.76,13,10.04,9.5,settled,UC Santa Barbara Gauchos,1,2.96
 Favorite rule,Trump approval,2026-12-12T18:02,,KXTRUMPAPPROVE-26DEC13-U38.0,"Will Trump's RCP approval average be below 38.0 on Dec 13, 2026?",NO,NO,0.87,11,9.66,23.9,open,,,
 Favorite rule,Trump approval,2026-12-12T18:02,,KXTRUMPAPPROVE-26DEC13-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 13, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T18:02,2026-12-13T01:17,7412150,Indiana State Sycamores vs. Oregon Ducks,1,Oregon Ducks,0.964,10,9.66,3.0,settled,Oregon Ducks,1,0.34
@@ -945,3 +945,10 @@ Polymarket favorite,Polymarket: sports v3,2026-12-13T04:02,,7442051,Loyola Maryl
 Polymarket favorite,Polymarket: sports v3,2026-12-13T04:32,,7442066,Pittsburgh Panthers vs. Georgia Tech Yellow Jackets (W),1,Georgia Tech Yellow Jackets,0.72,13,9.54,14.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T04:47,,7442006,Tennessee State Tigers vs. Tennessee Tech Golden Eagles (W),1,Tennessee Tech Golden Eagles,0.87,11,9.64,15.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T04:47,,7442052,Illinois State Redbirds vs. Indiana Hoosiers (W),1,Indiana Hoosiers,0.9,11,9.96,14.2,open,,,
+Gas trader,Gas weekly,2026-12-13T05:01,,KXAAAGASW-26DEC14-3.4200,Above 3.4200,NO,NO,0.9,11,9.97,,open,,,
+Favorite rule,Rain,2026-12-13T05:02,,KXRAIN-26DEC13-WPB,"Will it rain in West Palm Beach on Dec 13, 2026?",YES,Rain,0.8,12,9.74,24.0,open,,,
+Favorite rule,Rain,2026-12-13T05:02,,KXRAIN-26DEC13-TPA,"Will it rain in Tampa on Dec 13, 2026?",YES,Rain,0.93,10,9.35,24.0,open,,,
+Favorite rule,Rain,2026-12-13T05:02,,KXRAIN-26DEC13-PIT,"Will it rain in Pittsburgh on Dec 13, 2026?",YES,Rain,0.88,11,9.77,24.0,open,,,
+Favorite rule,Rain,2026-12-13T05:02,,KXRAIN-26DEC13-IND,"Will it rain in Indianapolis on Dec 13, 2026?",YES,Rain,0.98,10,9.82,24.0,open,,,
+Favorite rule,Rain,2026-12-13T05:02,,KXRAIN-26DEC13-CLE,"Will it rain in Cleveland on Dec 13, 2026?",YES,Rain,0.96,10,9.63,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-13T05:02,,7442037,Saint Louis Billikens vs. Missouri Tigers (W),1,Missouri Tigers,0.9,11,9.96,14.0,open,,,

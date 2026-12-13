@@ -354,3 +354,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-13T14:32:01+00:00,KXRAIN,KXRAIN-26DEC13,KXRAIN-26DEC13-SATX,"Will it rain in San Antonio on Dec 13, 2026?",NO,0.73,13,0.18,9.67,798.0,0.02,15.5,open,,,,17,1.1,26,26
 2026-12-13T15:02:01+00:00,KXRT,KXRT-ZER,KXRT-ZER-40,ZERO A.D.: The Birth of Christ Rotten Tomatoes score? | Above 40,YES,0.97,10,0.03,9.73,5206.89,0.01,24.0,open,,,,,,,
 2026-12-13T15:32:00+00:00,KXRT,KXRT-ZER,KXRT-ZER-45,ZERO A.D.: The Birth of Christ Rotten Tomatoes score? | Above 45,NO,0.88,11,0.09,9.77,89.14,0.04,23.5,open,,,,,,,
+2026-12-13T18:02:00+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC14,KXTRUMPAPPROVE-26DEC14-A38.6,"Will Trump's RCP approval average be above 38.6 on Dec 14, 2026?",NO,0.98,10,0.02,9.82,60.9,0.02,23.9,open,,,,,,,

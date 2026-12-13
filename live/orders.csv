@@ -251,3 +251,4 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-13T14:32:07+00:00,demo,KXRAIN-26DEC13-SATX,no,0.73,13,pb-b465c73964d0620785636fae,filled,,13.0,0.73,9.67,0.0,01a26fd1-7258-79ea-b71e-9c94c059c9d5
 2026-12-13T15:02:11+00:00,demo,KXRT-ZER-40,yes,0.97,10,pb-9ffb5ce6ae393d5ebb5cf513,error,"404 {""error"":{""code"":""not_found"",""message"":""not found""}}",0,,0,,
 2026-12-13T15:32:12+00:00,demo,KXRT-ZER-45,no,0.88,11,pb-950f13e7a8043785e94eb30a,filled,,11.0,0.87,9.66,-1.0,01a27008-7460-719a-ad70-45574b54455b
+2026-12-13T18:02:05+00:00,demo,KXTRUMPAPPROVE-26DEC14-A38.6,no,0.98,10,pb-233d08810a8365e8221e1a42,no_fill,,0.0,0.0,0.0,,01a27091-ad48-76c2-a391-84e9f1f8982b

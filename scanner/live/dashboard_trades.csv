@@ -855,7 +855,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412048,UAB Blazers 
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412049,Southern Utah Thunderbirds vs. San Jose State Spartans,1,San Jose State Spartans,0.91,10,9.14,12.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-12T23:02,7412051,Stonehill Skyhawks vs. Massachusetts-Lowell River Hawks,1,Massachusetts-Lowell River Hawks,0.82,12,9.95,9.0,settled,Stonehill Skyhawks,0,-9.95
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-12T22:17,7412052,Princeton Tigers vs. LIU Sharks,0,Princeton Tigers,0.72,13,9.54,8.0,settled,LIU Sharks,0,-9.54
-Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412053,Chicago State Cougars vs. Valparaiso Beacons,1,Valparaiso Beacons,0.95,10,9.53,10.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-13T00:32,7412053,Chicago State Cougars vs. Valparaiso Beacons,1,Valparaiso Beacons,0.95,10,9.53,10.0,settled,Valparaiso Beacons,1,0.48
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-12T21:32,7412054,Georgia Tech Yellow Jackets vs. Florida Gators,1,Florida Gators,0.969,10,9.71,7.0,settled,Florida Gators,1,0.29
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412055,Canisius Golden Griffins vs. Duquesne Dukes,1,Duquesne Dukes,0.972,10,9.73,14.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-13T00:02,7412062,VCU Rams vs. Florida Atlantic Owls,0,VCU Rams,0.85,11,9.43,9.5,settled,VCU Rams,1,1.57
@@ -875,7 +875,7 @@ Favorite rule,Rain,2026-12-12T12:47,,KXRAIN-26DEC12-NOLA,"Will it rain in New Or
 Favorite rule,Diesel,2026-12-12T13:17,,KXDIESELD-26DEC13-T5.285,"Will Diesel Price on December 13, 2026 be above $5.285?",NO,NO,0.97,10,9.73,15.7,open,,,
 Favorite rule,Diesel,2026-12-12T13:17,,KXDIESELD-26DEC13-T5.275,"Will Diesel Price on December 13, 2026 be above $5.275?",YES,YES,0.91,10,9.16,15.7,open,,,
 Favorite rule,Diesel,2026-12-12T14:02,,KXDIESELD-26DEC13-T5.280,"Will Diesel Price on December 13, 2026 be above $5.280?",NO,NO,0.82,12,9.97,14.9,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-12T14:02,,7412009,Texas A&M Aggies vs. Florida State Seminoles,0,Texas A&M Aggies,0.7,14,10.01,6.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-12T14:02,2026-12-13T00:32,7412009,Texas A&M Aggies vs. Florida State Seminoles,0,Texas A&M Aggies,0.7,14,10.01,6.0,settled,Texas A&M Aggies,1,3.99
 Favorite rule,Rain,2026-12-12T14:17,,KXRAIN-26DEC12-MKE,"Will it rain in Milwaukee on Dec 12, 2026?",YES,Rain,0.7,14,10.01,15.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T14:32,,7411985,Saint Mary's Gaels vs. New Mexico Lobos,1,New Mexico Lobos,0.7,14,10.01,9.0,open,,,
 Favorite rule,KXALBUMEQUIV,2026-12-12T15:02,,KXALBUMEQUIV-WOR26DEC10-25K,Will WOR$T GIRL IN AMERICA / wor$t man in america by Slayyyter have above 25000 Album Equivalent Uni,NO,NO,0.95,10,9.54,24.0,open,,,
@@ -899,14 +899,14 @@ Polymarket favorite,Polymarket: sports v3,2026-12-12T18:02,2026-12-13T00:02,7412
 Polymarket favorite,Polymarket: sports v3,2026-12-12T18:02,2026-12-12T22:17,7412185,Missouri State Bears vs. Tarleton State Texans,1,Tarleton State Texans,0.74,13,9.79,4.0,settled,Tarleton State Texans,1,3.21
 Polymarket favorite,Polymarket: sports v3,2026-12-12T18:02,,7412190,Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors,1,Hawaii Rainbow Warriors,0.87,11,9.64,10.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T18:32,,7412199,Texas Southern Tigers vs. Georgia State Panthers,1,Georgia State Panthers,0.91,10,9.14,1.5,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-12T18:32,,7412200,Louisiana-Lafayette Ragin' Cajuns vs. Oral Roberts Golden Eagles,1,Oral Roberts Golden Eagles,0.71,14,10.14,1.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-12T18:32,2026-12-13T00:32,7412200,Louisiana-Lafayette Ragin' Cajuns vs. Oral Roberts Golden Eagles,1,Oral Roberts Golden Eagles,0.71,14,10.14,1.5,settled,Oral Roberts Golden Eagles,1,3.86
 Polymarket favorite,Polymarket: sports v3,2026-12-12T18:32,,7412289,Arizona State Sun Devils vs. Washington State Cougars (W),0,Arizona State Sun Devils,0.96,10,9.62,5.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T18:32,,7412290,West Virginia Mountaineers vs. Villanova Wildcats (W),0,West Virginia Mountaineers,0.71,14,10.14,4.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T18:47,,7412300,Creighton Bluejays vs. Kansas State Wildcats (W),1,Kansas State Wildcats,0.7,14,10.01,4.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T19:02,,7412335,California Baptist Lancers vs. BYU Cougars (W),1,BYU Cougars,0.95,10,9.53,5.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T19:02,,7412350,San Francisco Dons vs. Colorado Buffaloes (W),1,Colorado Buffaloes,0.92,10,9.24,4.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T19:02,,7412351,Saint Mary's Gaels vs. Nevada Wolf Pack (W),1,Nevada Wolf Pack,0.73,13,9.67,2.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-12T19:02,,7412369,Marshall Thundering Herd vs. Kent State Golden Flashes (W),0,Marshall Thundering Herd,0.83,12,10.06,1.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-12T19:02,2026-12-13T00:32,7412369,Marshall Thundering Herd vs. Kent State Golden Flashes (W),0,Marshall Thundering Herd,0.83,12,10.06,1.5,settled,Marshall Thundering Herd,1,1.94
 Polymarket favorite,Polymarket: sports v3,2026-12-12T19:02,,7412371,Green Bay Phoenix vs. Utah Utes (W),1,Utah Utes,0.76,13,10.04,2.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-12T19:02,,7412400,UTEP Miners vs. UC Irvine Anteaters (W),1,UC Irvine Anteaters,0.91,10,9.14,3.0,open,,,
 Favorite rule,TSA daily,2026-12-12T19:17,,KXTSAD-26DEC12-T2100000,"At least 2,100,000 passengers TSA passenger screenings on December 12, 2026?",NO,NO,0.87,11,9.66,16.7,open,,,

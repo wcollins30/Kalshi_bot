@@ -347,3 +347,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-13T07:02:01+00:00,KXRAIN,KXRAIN-26DEC13,KXRAIN-26DEC13-ABQ,"Will it rain in Albuquerque on Dec 13, 2026?",NO,0.86,11,0.1,9.56,153.0,0.01,24.0,open,,,,15,0.0,9,9
 2026-12-13T12:32:00+00:00,KXRAIN,KXRAIN-26DEC13,KXRAIN-26DEC13-OKC,"Will it rain in Oklahoma City on Dec 13, 2026?",YES,0.71,14,0.21,10.15,48.41,0.02,17.5,open,,,,48,0.4,65,65
 2026-12-13T12:32:00+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC13,KXTRUMPAPPROVE-26DEC13-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 13, 2026?",YES,0.74,13,0.18,9.8,29.52,0.01,5.4,open,,,,,,,
+2026-12-13T13:17:00+00:00,KXDIESELD,KXDIESELD-26DEC14,KXDIESELD-26DEC14-T5.235,"Will Diesel Price on December 14, 2026 be above $5.235?",YES,0.98,10,0.02,9.82,2002.0,0.02,15.7,open,,,,,,,

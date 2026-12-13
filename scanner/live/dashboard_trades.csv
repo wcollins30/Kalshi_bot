@@ -953,3 +953,6 @@ Favorite rule,Rain,2026-12-13T05:02,,KXRAIN-26DEC13-IND,"Will it rain in Indiana
 Favorite rule,Rain,2026-12-13T05:02,,KXRAIN-26DEC13-CLE,"Will it rain in Cleveland on Dec 13, 2026?",YES,Rain,0.96,10,9.63,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T05:02,,7442037,Saint Louis Billikens vs. Missouri Tigers (W),1,Missouri Tigers,0.9,11,9.96,14.0,open,,,
 Favorite rule,Rain,2026-12-13T05:17,,KXRAIN-26DEC13-ATL,"Will it rain in Atlanta on Dec 13, 2026?",YES,Rain,0.93,10,9.35,23.7,open,,,
+Favorite rule,Rain,2026-12-13T05:32,,KXRAIN-26DEC13-ORL,"Will it rain in Orlando on Dec 13, 2026?",YES,Rain,0.93,10,9.35,23.5,open,,,
+Favorite rule,Rain,2026-12-13T05:32,,KXRAIN-26DEC13-DC,"Will it rain in Washington DC on Dec 13, 2026?",NO,No rain,0.77,12,9.39,23.5,open,,,
+Rain storm filter,Rain,2026-12-13T05:32,,KXRAIN-26DEC13-DC,Rain in DC on 2026-12-13,NO,No rain,0.77,12,9.39,23.5,open,,,

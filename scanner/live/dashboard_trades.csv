@@ -862,7 +862,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-13T00:02,7412
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-12T22:02,7412063,Old Dominion Monarchs vs. George Mason Patriots,1,George Mason Patriots,0.85,11,9.43,7.5,settled,George Mason Patriots,1,1.57
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-13T01:47,7412064,Cal State Fullerton Titans vs. BYU Cougars,1,BYU Cougars,0.973,10,9.74,11.5,settled,BYU Cougars,1,0.26
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412068,North Dakota Fighting Hawks vs. CSUN Matadors,1,CSUN Matadors,0.82,12,9.95,17.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,,7412069,IU Indy Jaguars vs. Loyola Chicago Ramblers,1,Loyola Chicago Ramblers,0.89,11,9.85,15.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-13T05:17,7412069,IU Indy Jaguars vs. Loyola Chicago Ramblers,1,Loyola Chicago Ramblers,0.89,11,9.85,15.0,settled,Loyola Chicago Ramblers,1,1.15
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-13T01:02,7412070,North Carolina A&T Aggies vs. Furman Paladins,1,Furman Paladins,0.85,11,9.43,11.0,settled,Furman Paladins,1,1.57
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-13T02:17,7412073,UNCW Seahawks vs. Georgia Southern Eagles,0,UNCW Seahawks,0.76,13,10.04,12.0,settled,UNCW Seahawks,1,2.96
 Polymarket favorite,Polymarket: sports v3,2026-12-12T10:02,2026-12-13T01:17,7412080,Youngstown State Penguins vs. South Carolina Gamecocks,1,South Carolina Gamecocks,0.945,10,9.48,11.0,settled,South Carolina Gamecocks,1,0.52
@@ -952,3 +952,4 @@ Favorite rule,Rain,2026-12-13T05:02,,KXRAIN-26DEC13-PIT,"Will it rain in Pittsbu
 Favorite rule,Rain,2026-12-13T05:02,,KXRAIN-26DEC13-IND,"Will it rain in Indianapolis on Dec 13, 2026?",YES,Rain,0.98,10,9.82,24.0,open,,,
 Favorite rule,Rain,2026-12-13T05:02,,KXRAIN-26DEC13-CLE,"Will it rain in Cleveland on Dec 13, 2026?",YES,Rain,0.96,10,9.63,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T05:02,,7442037,Saint Louis Billikens vs. Missouri Tigers (W),1,Missouri Tigers,0.9,11,9.96,14.0,open,,,
+Favorite rule,Rain,2026-12-13T05:17,,KXRAIN-26DEC13-ATL,"Will it rain in Atlanta on Dec 13, 2026?",YES,Rain,0.93,10,9.35,23.7,open,,,

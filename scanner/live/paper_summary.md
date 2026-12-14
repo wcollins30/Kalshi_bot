@@ -1,6 +1,6 @@
 # Favorite rule, all live categories: PAPER results
 
-Updated 2026-12-14T16:02+00:00. $10 per trade, live prices.
+Updated 2026-12-14T16:17+00:00. $10 per trade, live prices.
 
 - Settled: 358 trades, won 325, P&L $96.61 (+2.8%)
   - KXALBUMEQUIV: 7 trades, won 7, P&L $3.13

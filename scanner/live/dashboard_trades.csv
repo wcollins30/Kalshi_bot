@@ -1017,13 +1017,13 @@ Polymarket favorite,Polymarket: sports v3,2026-12-13T19:47,2026-12-14T02:17,7442
 Favorite rule,Rain,2026-12-13T20:32,2026-12-14T15:47,KXRAIN-26DEC13-MIA,"Will it rain in Miami on Dec 13, 2026?",YES,Rain,0.7,14,10.01,8.5,settled,no,0,-10.01
 Rain storm filter,Rain,2026-12-13T20:32,2026-12-14T15:48,KXRAIN-26DEC13-PIT,Rain in PIT on 2026-12-13,NO,No rain,0.77,12,9.39,8.5,settled,yes,0,-9.39
 Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,,7488504,Will Kerala Blasters FC vs. Punjab FC end in a draw?,NO,No,0.73,13,9.67,17.5,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,,7488963,Spread: Kerala Blasters FC (-2.5),1,Punjab FC,0.94,10,9.43,17.5,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,,7488966,Spread: Punjab FC (-2.5),1,Kerala Blasters FC,0.96,10,9.62,17.5,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,,7488990,Kerala Blasters FC vs. Punjab FC: O/U 1.5,0,Over,0.76,13,10.04,17.5,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,,7488997,Kerala Blasters FC vs. Punjab FC: O/U 3.5,1,Under,0.72,13,9.54,17.5,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,,7489002,Kerala Blasters FC vs. Punjab FC: O/U 4.5,1,Under,0.87,11,9.64,17.5,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,,7489004,Kerala Blasters FC vs. Punjab FC: O/U 5.5,1,Under,0.95,10,9.53,17.5,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,,7489021,Kerala Blasters FC vs. Punjab FC: 1st Half O/U 0.5,0,Over,0.71,14,10.14,17.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,2026-12-14T18:02,7488963,Spread: Kerala Blasters FC (-2.5),1,Punjab FC,0.94,10,9.43,17.5,settled,Punjab FC,1,0.57
+Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,2026-12-14T18:02,7488966,Spread: Punjab FC (-2.5),1,Kerala Blasters FC,0.96,10,9.62,17.5,settled,Kerala Blasters FC,1,0.38
+Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,2026-12-14T18:02,7488990,Kerala Blasters FC vs. Punjab FC: O/U 1.5,0,Over,0.76,13,10.04,17.5,settled,Under,0,-10.04
+Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,2026-12-14T18:02,7488997,Kerala Blasters FC vs. Punjab FC: O/U 3.5,1,Under,0.72,13,9.54,17.5,settled,Under,1,3.46
+Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,2026-12-14T18:02,7489002,Kerala Blasters FC vs. Punjab FC: O/U 4.5,1,Under,0.87,11,9.64,17.5,settled,Under,1,1.36
+Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,2026-12-14T18:02,7489004,Kerala Blasters FC vs. Punjab FC: O/U 5.5,1,Under,0.95,10,9.53,17.5,settled,Under,1,0.48
+Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,2026-12-14T18:02,7489021,Kerala Blasters FC vs. Punjab FC: 1st Half O/U 0.5,0,Over,0.71,14,10.14,17.5,settled,Under,0,-10.14
 Favorite rule,Trump approval,2026-12-13T21:47,,KXTRUMPAPPROVE-26DEC14-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 14, 2026?",NO,NO,0.98,10,9.82,20.2,open,,,
 Gas trader,Gas daily (national),2026-12-13T22:01,2026-12-14T12:01,KXAAAGASD-26DEC14-3.4150,Above 3.4150,YES,YES,0.91,10,9.16,,settled,yes,1,0.84
 Favorite rule,Trump approval,2026-12-13T22:17,,KXTRUMPAPPROVE-26DEC14-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 14, 2026?",NO,NO,0.73,13,9.67,19.7,open,,,
@@ -1050,7 +1050,7 @@ Polymarket favorite,Polymarket: economics,2026-12-14T00:02,,5673503,Will the Cen
 Polymarket favorite,Polymarket: economics,2026-12-14T00:02,,5673504,Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?,NO,No,0.92,10,9.21,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-14T00:02,,7469667,Nets vs. Pistons,1,Pistons,0.73,13,9.67,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-14T00:17,,7469162,Northwestern State Demons vs. UT Martin Skyhawks,1,UT Martin Skyhawks,0.82,12,9.95,23.7,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-14T00:17,,7488988,Kerala Blasters FC vs. Punjab FC: O/U 0.5,0,Over,0.94,10,9.43,13.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-14T00:17,2026-12-14T18:02,7488988,Kerala Blasters FC vs. Punjab FC: O/U 0.5,0,Over,0.94,10,9.43,13.7,settled,Under,0,-9.43
 Polymarket favorite,Polymarket: sports v3,2026-12-14T00:32,,7469675,Wizards vs. Celtics,1,Celtics,0.8,12,9.72,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-14T00:47,,7469412,Alabama State Hornets vs. Southeastern Louisiana Lions (W),1,Southeastern Louisiana Lions,0.71,14,10.14,23.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-14T01:02,,7469683,Heat vs. Bulls,0,Heat,0.74,13,9.79,24.0,open,,,
@@ -1061,9 +1061,9 @@ Polymarket favorite,Polymarket: sports v3,2026-12-14T01:47,,7469158,Queens (NC) 
 Polymarket favorite,Polymarket: sports v3,2026-12-14T02:02,,7469423,New Mexico State Aggies vs. UC Irvine Anteaters (W),1,UC Irvine Anteaters,0.81,12,9.83,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-14T02:02,,7469426,Pacific Tigers vs. California-San Diego Tritons (W),1,California-San Diego Tritons,0.84,11,9.33,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-14T03:17,,7469157,Northern Colorado Bears vs. Stanford Cardinal,1,Stanford Cardinal,0.98,10,9.81,23.7,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-14T04:17,,7488958,Spread: Kerala Blasters FC (-1.5),1,Punjab FC,0.83,12,10.06,9.7,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-14T04:17,,7488961,Spread: Punjab FC (-1.5),1,Kerala Blasters FC,0.87,11,9.64,9.7,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-14T04:17,,7489028,Kerala Blasters FC vs. Punjab FC: 1st Half O/U 2.5,1,Under,0.89,11,9.85,9.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-14T04:17,2026-12-14T18:02,7488958,Spread: Kerala Blasters FC (-1.5),1,Punjab FC,0.83,12,10.06,9.7,settled,Punjab FC,1,1.94
+Polymarket favorite,Polymarket: sports v3,2026-12-14T04:17,2026-12-14T18:02,7488961,Spread: Punjab FC (-1.5),1,Kerala Blasters FC,0.87,11,9.64,9.7,settled,Kerala Blasters FC,1,1.36
+Polymarket favorite,Polymarket: sports v3,2026-12-14T04:17,2026-12-14T18:02,7489028,Kerala Blasters FC vs. Punjab FC: 1st Half O/U 2.5,1,Under,0.89,11,9.85,9.7,settled,Under,1,1.15
 Polymarket favorite,Polymarket: sports v3,2026-12-14T04:47,,7469711,Pelicans vs. Lakers,1,Lakers,0.7,14,10.01,22.2,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-14T05:02,,6977274,Will Koumba Diallo win The Voice: Season 30?,NO,No,0.942,10,9.43,23.9,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-14T05:02,,6977277,Will Kyle Davis win The Voice: Season 30?,NO,No,0.951,10,9.51,23.9,open,,,
@@ -1094,3 +1094,7 @@ Favorite rule,Diesel,2026-12-14T13:47,,KXDIESELD-26DEC15-T5.205,"Will Diesel Pri
 Favorite rule,TSA daily,2026-12-14T14:17,,KXTSAD-26DEC14-T2400000,"At least 2,400,000 passengers TSA passenger screenings on December 14, 2026?",NO,NO,0.87,11,9.66,21.7,open,,,
 Favorite rule,Diesel,2026-12-14T14:32,,KXDIESELD-26DEC15-T5.215,"Will Diesel Price on December 15, 2026 be above $5.215?",YES,YES,0.79,12,9.62,14.4,open,,,
 Favorite rule,Rain,2026-12-14T14:32,,KXRAIN-26DEC14-NOLA,"Will it rain in New Orleans on Dec 14, 2026?",YES,Rain,0.7,14,10.01,15.5,open,,,
+Favorite rule,Trump approval,2026-12-14T18:02,,KXTRUMPAPPROVE-26DEC15-E38.7,"Will Trump's RCP approval average be exactly 38.7 on Dec 15, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
+Favorite rule,Trump approval,2026-12-14T18:02,,KXTRUMPAPPROVE-26DEC15-E38.6,"Will Trump's RCP approval average be exactly 38.6 on Dec 15, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
+Favorite rule,Trump approval,2026-12-14T18:02,,KXTRUMPAPPROVE-26DEC15-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 15, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
+Favorite rule,KXYTVIEWSW,2026-12-14T18:02,,KXYTVIEWSW-FUT26DEC13-9.0M,"Will Future have above 9M daily views at any point during December 7, 2026 - December 13, 2026?",YES,YES,0.96,10,9.63,21.0,open,,,

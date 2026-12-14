@@ -279,3 +279,7 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-14T14:17:07+00:00,demo,KXTSAD-26DEC14-T2400000,no,0.87,11,pb-91ff8a7ba256664809ce81ab,error,"409 {""error"":{""code"":""market_inactive"",""message"":""market inactive""}}",0,,0,,
 2026-12-14T14:32:03+00:00,demo,KXDIESELD-26DEC15-T5.215,yes,0.79,12,pb-1490575335abc48553545445,no_fill,,0.0,0.0,0.0,,01a274f7-c2a0-71a4-acf8-9ab38211257f
 2026-12-14T14:32:05+00:00,demo,KXRAIN-26DEC14-NOLA,yes,0.7,14,pb-0b31c4d4fb09b930d122a1c8,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-14T18:02:06+00:00,demo,KXTRUMPAPPROVE-26DEC15-E38.7,no,0.98,10,pb-08148929d5506ac6f4e1b6af,no_fill,,0.0,0.0,0.0,,01a275b8-0d30-72eb-9fbf-eae97598d32b
+2026-12-14T18:02:06+00:00,demo,KXTRUMPAPPROVE-26DEC15-E38.6,no,0.98,10,pb-505c5a60e2b3bf93f0fa7d5c,no_fill,,0.0,0.0,0.0,,01a275b8-0d30-7c85-9cd7-811cd6d6c93c
+2026-12-14T18:02:07+00:00,demo,KXTRUMPAPPROVE-26DEC15-E38.4,no,0.98,10,pb-0a519dba5cc5c7d6a7b50e17,no_fill,,0.0,0.0,0.0,,01a275b8-1118-7105-a180-d07853d2b39a
+2026-12-14T18:02:10+00:00,demo,KXYTVIEWSW-FUT26DEC13-9.0M,yes,0.96,10,pb-0f40d8de9484bde990f23a7d,filled,,10.0,0.96,9.63,0.0,01a275b8-1cd0-7e97-9793-aa2c1f1ba33e

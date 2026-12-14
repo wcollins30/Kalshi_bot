@@ -1,86 +1,86 @@
-# Big movers in the last 24h (2026-12-14T21:34+00:00)
+# Big movers in the last 24h (2026-12-14T22:33+00:00)
 
-322 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
+291 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
 
 | Venue | Category | Event | Market | Day ago | Now | Move | Bid/Ask | 24h vol | Closes |
 |---|---|---|---|---|---|---|---|---|---|
-| Kalshi | Science and Technology | Anthropic share of spend on Dec 14, 2026 (Vercel) | Above 48.6% | 4c | 99c | +95 | 99c/100c | $1,467 | 2026-12-15 |
-| Kalshi | Science and Technology | Anthropic share of spend on Dec 14, 2026 (Vercel) | Above 50.3% | 4c | 99c | +95 | 92c/99c | $3,308 | 2026-12-15 |
-| Kalshi | Science and Technology | Moonshot AI share of spend on Dec 14, 2026 (Vercel) | Above 6.6% | 97c | 2c | -95 | 0c/2c | $1,006 | 2026-12-15 |
-| Polymarket | politics | FC Sochaux-Montbéliard vs. Montpellier HSC: O/U 0.5 | O/U 0.5 | 92c | 1c | -92 | -/2c | $13,310 | 2026-12-14 |
-| Polymarket | politics | Exact Score: CD Eldense 1 - 2 FC Andorra? | CD Eldense 1 - 2 FC Andorra | 8c | 100c | +91 | 100c/100c | $2,137 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Buenos Aires be 31°C on December 14? | 31°C | 9c | 100c | +91 | 100c/100c | $2,972 | 2026-12-14 |
-| Polymarket | politics | Will Russia capture all of Bilohirya by December 31, 2026? | December 31, 2026 | 10c | 99c | +88 | 98c/100c | $2,606 | 2027-01-01 |
-| Polymarket | politics | Exact Score: Juventus FC 1 - 2 AC Monza? | Juventus FC 1 - 2 AC Monza | 3c | 88c | +84 | 87c/88c | $13,142 | 2026-12-14 |
-| Polymarket | politics | Oliver McBurnie: Anytime Goalscorer | Goalscorer: Oliver McBurnie | 15c | 99c | +84 | 99c/100c | $2,253 | 2026-12-14 |
-| Polymarket | politics | Hull City AFC leading at halftime? | Hull City AFC | 18c | 100c | +82 | 100c/100c | $8,911 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Toronto be 8°C on December 14? | 8°C | 18c | 100c | +82 | 100c/100c | $4,882 | 2026-12-14 |
-| Polymarket | politics | Juventus FC vs. AC Monza: AC Monza O/U 1.5 | AC Monza O/U 1.5 | 19c | 100c | +81 | 100c/100c | $5,267 | 2026-12-14 |
-| Polymarket | politics | PDC World Championship: Kim Huybrechts vs Haruki Muramatsu |  | 81c | 0c | -81 | -/0c | $5,090 | 2026-12-21 |
-| Polymarket | politics | Will AC Monza win on 2026-12-14? | AC Monza | 12c | 91c | +79 | 91c/91c | $188,059 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Milan be 12°C on December 14? | 12°C | 22c | 100c | +78 | 100c/100c | $3,027 | 2026-12-14 |
-| Polymarket | politics | FC Sochaux-Montbéliard vs. Montpellier HSC: O/U 1.5 | O/U 1.5 | 74c | 0c | -74 | -/0c | $2,072 | 2026-12-14 |
-| Polymarket | politics | RCD Espanyol de Barcelona leading at halftime? | RCD Espanyol de Barcelona | 28c | 100c | +72 | 100c/100c | $20,995 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Chicago be between 34-35°F on December 14? | 34-35°F | 16c | 86c | +71 | 82c/91c | $3,600 | 2026-12-14 |
-| Polymarket | politics | Will Trump meet with Dario Amodei by December 31, 2026? | Dario Amodei | 14c | 85c | +71 | 82c/88c | $2,621 | 2027-01-01 |
-| Polymarket | politics | Will Hull City AFC win on 2026-12-14? | Hull City AFC | 20c | 90c | +70 | 90c/91c | $491,890 | 2026-12-14 |
-| Polymarket | politics | Will FC Sochaux-Montbéliard vs. Montpellier HSC end in a draw? | Draw (FC Sochaux-Montbéliard vs. Montpellier HSC) | 28c | 98c | +70 | 97c/98c | $7,442 | 2026-12-14 |
-| Polymarket | politics | Will Juventus FC win on 2026-12-14? | Juventus FC | 70c | 0c | -69 | 0c/0c | $249,644 | 2026-12-14 |
-| Polymarket | politics | FC Sochaux-Montbéliard vs. Montpellier HSC: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 69c | 0c | -69 | -/0c | $9,001 | 2026-12-14 |
-| Polymarket | politics | CD Eldense vs. FC Andorra: 1st Half O/U 1.5 | 1st Half O/U 1.5 | 31c | 100c | +69 | 100c/100c | $3,816 | 2026-12-14 |
-| Polymarket | politics | Will Barletta Calcio vs. ASD Sorrento 1945 end in a draw? | Draw (Barletta Calcio vs. ASD Sorrento 1945) | 31c | 100c | +69 | 100c/100c | $3,720 | 2026-12-14 |
-| Polymarket | politics | Hull City AFC vs. Tottenham Hotspur FC: 1st Half O/U 1.5 | 1st Half O/U 1.5 | 32c | 100c | +68 | 100c/100c | $13,324 | 2026-12-14 |
-| Polymarket | politics | Hapoel Galil Elyon vs. Hapoel Beer Sheva |  | 68c | 0c | -68 | -/0c | $5,610 | 2026-12-21 |
-| Polymarket | politics | Hull City AFC to score first vs. Tottenham Hotspur FC? | Hull City AFC | 33c | 100c | +67 | 100c/100c | $6,385 | 2026-12-14 |
-| Polymarket | politics | Will FC Andorra win on 2026-12-14? | FC Andorra | 34c | 100c | +65 | 100c/100c | $42,541 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Cape Town be 30°C on December 14? | 30°C | 34c | 100c | +65 | 100c/100c | $2,218 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Paris be 12°C on December 14? | 12°C | 37c | 100c | +63 | 100c/100c | $3,251 | 2026-12-14 |
-| Polymarket | politics | Will "Pride and Prejudice: Limited Series" be the #2 global Netflix show this week? | Pride and Prejudice: Limited Series | 35c | 97c | +62 | 97c/98c | $3,889 | 2026-12-16 |
-| Polymarket | politics | Will NVIDIA close below its pre-Jensen return closing low by December 18, 2026? | December 18 | 40c | 100c | +60 | 100c/100c | $3,652 | 2026-12-19 |
-| Polymarket | politics | Spread: Hull City AFC (-1.5) | Hull City AFC (-1.5) | 6c | 64c | +58 | 64c/65c | $26,785 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Paris be 11°C on December 14? | 11°C | 57c | 0c | -57 | -/0c | $3,822 | 2026-12-14 |
-| Polymarket | politics | Sabres vs. Senators: O/U 6.5 |  | 44c | 100c | +55 | 100c/100c | $30,708 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Sao Paulo be 34°C on December 14? | 34°C | 44c | 100c | +55 | 100c/100c | $2,229 | 2026-12-14 |
-| Polymarket | politics | Juventus FC vs. AC Monza: Juventus FC O/U 1.5 | Juventus FC O/U 1.5 | 64c | 9c | -55 | 8c/10c | $15,823 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Tel Aviv be 17°C on December 14? | 17°C | 47c | 100c | +53 | 100c/100c | $2,079 | 2026-12-14 |
-| Polymarket | politics | Juventus FC vs. AC Monza: Both Teams to Score | Both Teams to Score | 48c | 100c | +52 | 100c/100c | $57,341 | 2026-12-14 |
-| Polymarket | politics | Dota 2: Spirit Academy vs MODUS - Game 2 Winner | Game 2 Winner | 52c | 0c | -52 | -/0c | $53,675 | 2026-12-15 |
-| Polymarket | politics | Maccabi Ashdod vs. Hapoel Eilat |  | 48c | 100c | +52 | 100c/100c | $8,058 | 2026-12-21 |
-| Polymarket | politics | Hapoel Galil Elyon vs. Hapoel Beer Sheva: O/U 173.5 | O/U 173.5 | 52c | 0c | -52 | -/0c | $3,830 | 2026-12-14 |
-| Polymarket | politics | Will Tottenham Hotspur FC win on 2026-12-14? | Tottenham Hotspur FC | 54c | 1c | -52 | 1c/2c | $1,712,273 | 2026-12-14 |
-| Polymarket | politics | Dota 2: Spirit Academy vs MODUS - Game 1 Winner | Game 1 Winner | 52c | 0c | -52 | -/0c | $50,939 | 2026-12-15 |
-| Polymarket | politics | CD Eldense vs. FC Andorra: O/U 2.5 | O/U 2.5 | 48c | 100c | +51 | 100c/100c | $24,345 | 2026-12-14 |
-| Polymarket | politics | Dota 2: Spirit Academy vs MODUS (BO3) - EPL Masters Play-In Group A | Match Winner | 50c | 0c | -50 | -/0c | $28,015 | 2026-12-15 |
+| Polymarket | politics | Exact Score: Sport Lisboa e Benfica 3 - 2 SC Braga? | Sport Lisboa e Benfica 3 - 2 SC Braga | 4c | 100c | +96 | 100c/100c | $2,200 | 2026-12-14 |
+| Kalshi | Science and Technology | Anthropic share of spend on Dec 14, 2026 (Vercel) | Above 50.3% | 4c | 99c | +95 | 92c/100c | $3,308 | 2026-12-15 |
+| Kalshi | Science and Technology | Moonshot AI share of spend on Dec 14, 2026 (Vercel) | Above 6.6% | 97c | 2c | -95 | 0c/1c | $1,006 | 2026-12-15 |
+| Polymarket | politics | Will the highest temperature in Buenos Aires be 31°C on December 14? | 31°C | 7c | 100c | +93 | 100c/100c | $2,972 | 2026-12-14 |
+| Kalshi | Science and Technology | Anthropic share of spend on Dec 14, 2026 (Vercel) | Above 48.6% | 7c | 99c | +92 | 99c/100c | $1,466 | 2026-12-15 |
+| Polymarket | politics | Will Russia capture all of Bilohirya by December 31, 2026? | December 31, 2026 | 10c | 99c | +89 | 98c/100c | $2,606 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in Toronto be 8°C on December 14? | 8°C | 19c | 100c | +81 | 100c/100c | $4,882 | 2026-12-14 |
+| Polymarket | politics | Will Oracle (ORCL) Q2 remaining performance obligations be above $667.5B? | $667.5B | 78c | 0c | -78 | -/0c | $2,030 | 2027-02-01 |
+| Polymarket | politics | Will Oracle (ORCL) Q2 remaining performance obligations be above $677.5B? | $677.5B | 77c | 0c | -77 | -/0c | $2,162 | 2027-02-01 |
+| Polymarket | politics | Sport Lisboa e Benfica vs. SC Braga: O/U 4.5 | O/U 4.5 | 24c | 100c | +76 | 100c/100c | $102,785 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Milan be 12°C on December 14? | 12°C | 24c | 100c | +76 | 100c/100c | $3,008 | 2026-12-14 |
+| Polymarket | politics | Will Trump meet with Dario Amodei by December 31, 2026? | Dario Amodei | 12c | 88c | +76 | 85c/90c | $2,621 | 2027-01-01 |
+| Polymarket | politics | Blumenau: Enzo Camargo Lima vs Bruno Malacarne |  | 72c | 0c | -72 | -/0c | $235,614 | 2026-12-21 |
+| Polymarket | politics | Will the highest temperature in Paris be 12°C on December 14? | 12°C | 34c | 100c | +66 | 100c/100c | $3,538 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Cape Town be 30°C on December 14? | 30°C | 36c | 100c | +64 | 100c/100c | $2,203 | 2026-12-14 |
+| Polymarket | politics | Counter-Strike: Fortress vs Borealis - Map 1 Winner | Map 1 Winner | 40c | 100c | +60 | 100c/100c | $8,345 | 2026-12-15 |
+| Polymarket | politics | Will NVIDIA close below its pre-Jensen return closing low by December 18, 2026? | December 18 | 40c | 100c | +60 | 100c/100c | $4,211 | 2026-12-19 |
+| Polymarket | politics | Will the highest temperature in Paris be 11°C on December 14? | 11°C | 59c | 0c | -59 | -/0c | $3,729 | 2026-12-14 |
+| Polymarket | politics | Sport Lisboa e Benfica vs. SC Braga: O/U 3.5 | O/U 3.5 | 42c | 100c | +58 | 100c/100c | $47,360 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Hong Kong be 23°C on December 14? | 23°C | 43c | 100c | +57 | 100c/100c | $7,736 | 2026-12-14 |
+| Polymarket | politics | Counter-Strike: ENCELADE vs jouluposti2005 (BO3) - CCT Europe Contenders #12 Playoffs | Match Winner | 68c | 12c | -55 | 12c/13c | $13,818 | 2026-12-15 |
+| Polymarket | politics | Dota 2: Spirit Academy vs MODUS - Game 1 Winner | Game 1 Winner | 55c | 0c | -55 | -/0c | $50,939 | 2026-12-15 |
+| Polymarket | politics | Will the highest temperature in Sao Paulo be 34°C on December 14? | 34°C | 45c | 100c | +55 | 100c/100c | $2,227 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Chicago be between 36-37°F on December 14? | 36-37°F | 45c | 99c | +54 | 98c/100c | $1,811 | 2026-12-14 |
+| Polymarket | politics | Will "Pride and Prejudice: Limited Series" be the #2 global Netflix show this week? | Pride and Prejudice: Limited Series | 44c | 97c | +53 | 97c/98c | $3,889 | 2026-12-16 |
+| Polymarket | politics | Will the highest temperature in Tel Aviv be 17°C on December 14? | 17°C | 46c | 100c | +53 | 100c/100c | $2,074 | 2026-12-14 |
+| Polymarket | politics | Counter-Strike: Fortress vs Borealis - Map 2 Winner | Map 2 Winner | 53c | 0c | -53 | -/0c | $2,720 | 2026-12-15 |
+| Polymarket | politics | Will the highest temperature in Madrid be 13°C on December 14? | 13°C | 48c | 100c | +51 | 100c/100c | $3,188 | 2026-12-14 |
+| Polymarket | politics | Dota 2: Spirit Academy vs MODUS - Game 2 Winner | Game 2 Winner | 51c | 0c | -51 | -/0c | $54,313 | 2026-12-15 |
+| Polymarket | politics | Dota 2: Spirit Academy vs MODUS (BO3) - EPL Masters Play-In Group A | Match Winner | 50c | 0c | -50 | -/0c | $28,572 | 2026-12-15 |
+| Polymarket | politics | Will NVIDIA close below its pre-Jensen return closing low by December 31, 2026? | December 31 | 50c | 100c | +50 | 100c/100c | $6,992 | 2027-01-01 |
 | Kalshi | Politics | Who will Donald Trump talk to in Dec 2026? | Mohammed bin Salman | 48c | 98c | +50 | 0c/100c | $4,998 | 2026-12-14 |
-| Kalshi | Politics | Who will Donald Trump talk to in Dec 2026? | Elon Musk | 43c | 93c | +50 | 93c/94c | $830 | 2027-01-01 |
-| Polymarket | politics | Dota 2: 7Hope eSports vs Level UP - Game 2 Winner | Game 2 Winner | 50c | 100c | +50 | 100c/100c | $88,698 | 2026-12-14 |
-| Polymarket | politics | Dota 2: 7Hope eSports vs Level UP - Game 1 Winner | Game 1 Winner | 50c | 100c | +50 | 100c/100c | $36,999 | 2026-12-14 |
-| Polymarket | politics | Counter-Strike: Fortress vs Borealis - Map 1 Winner | Map 1 Winner | 50c | 100c | +50 | 100c/100c | $8,345 | 2026-12-15 |
-| Polymarket | politics | Juventus FC leading at halftime? | Juventus FC | 50c | 100c | +49 | 100c/100c | $9,729 | 2026-12-14 |
-| Polymarket | politics | Sport Lisboa e Benfica leading at halftime? | Sport Lisboa e Benfica | 50c | 100c | +49 | 100c/100c | $7,938 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Madrid be 13°C on December 14? | 13°C | 50c | 100c | +49 | 100c/100c | $4,819 | 2026-12-14 |
-| Kalshi | Science and Technology | Moonshot AI share of spend on Dec 14, 2026 (Vercel) | Above 19.7% | 50c | 1c | -49 | 0c/2c | $6,028 | 2026-12-15 |
-| Polymarket | politics | La Paz 2: Bruno Fernandez vs Tomas Farjat |  | 56c | 8c | -49 | 7c/8c | $5,747 | 2026-12-21 |
-| Polymarket | politics | Will Melania say "Foster" or "Fostering" 5+ times during the G20 Fostering the Future Together event? | Foster / Fostering (5+ times) | 64c | 14c | -49 | 14c/15c | $3,793 | 2026-12-16 |
-| Kalshi | Science and Technology | Moonshot AI share of spend on Dec 14, 2026 (Vercel) | Above 14.8% | 50c | 2c | -48 | 0c/2c | $1,871 | 2026-12-15 |
-| Polymarket | politics | Will the highest temperature in Hong Kong be 23°C on December 14? | 23°C | 52c | 100c | +47 | 100c/100c | $7,761 | 2026-12-14 |
-| Polymarket | politics | Will NVIDIA close below its pre-Jensen return closing low by December 31, 2026? | December 31 | 52c | 100c | +47 | 100c/100c | $6,787 | 2027-01-01 |
-| Polymarket | politics | FC Sochaux-Montbéliard vs. Montpellier HSC: O/U 2.5 | O/U 2.5 | 48c | 0c | -47 | -/0c | $2,633 | 2026-12-14 |
-| Polymarket | politics | CD Eldense vs. FC Andorra: O/U 6.5 | O/U 6.5 | 47c | 0c | -47 | -/0c | $5,814 | 2026-12-14 |
-| Polymarket | politics | Will Montpellier HSC win on 2026-12-14? | Montpellier HSC | 48c | 1c | -46 | -/2c | $15,355 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Houston be between 54-55°F on December 14? | 54-55°F | 51c | 97c | +46 | 95c/99c | $2,548 | 2026-12-14 |
-| Polymarket | politics | Juventus FC vs. AC Monza: AC Monza O/U 0.5 | AC Monza O/U 0.5 | 54c | 100c | +46 | 100c/100c | $7,133 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Helsinki be 1°C on December 15? | 1°C | 13c | 58c | +46 | 57c/60c | $2,639 | 2026-12-15 |
-| Polymarket | politics | Will the lowest temperature in Hong Kong be 19°C on December 15? | 19°C | 6c | 52c | +45 | 9c/95c | $2,255 | 2026-12-15 |
-| Polymarket | politics | CD Eldense vs. FC Andorra: Both Teams to Score | Both Teams to Score | 55c | 100c | +45 | 100c/100c | $9,806 | 2026-12-14 |
-| Polymarket | politics | Exact Score: Hull City AFC 2 - 0 Tottenham Hotspur FC? | Hull City AFC 2 - 0 Tottenham Hotspur FC | 3c | 47c | +45 | 46c/49c | $8,136 | 2026-12-14 |
-| Polymarket | politics | Spread: Juventus FC (-1.5) | Juventus FC (-1.5) | 44c | 0c | -44 | -/0c | $74,474 | 2026-12-14 |
-| Polymarket | politics | Sabres vs. Senators: O/U 5.5 |  | 56c | 100c | +44 | 100c/100c | $27,160 | 2026-12-14 |
-| Polymarket | politics | RCD Espanyol de Barcelona vs. RC Celta de Vigo: Draw at halftime? | Draw | 44c | 0c | -44 | -/0c | $25,354 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Wuhan be 1°C on December 15? | 1°C | 53c | 97c | +44 | 96c/99c | $3,325 | 2026-12-15 |
-| Polymarket | politics | Gold (XAUUSD) Up or Down on December 14? |  | 46c | 2c | -44 | 0c/3c | $1,995 | 2026-12-14 |
-| Polymarket | politics | Hull City AFC vs. Tottenham Hotspur FC: O/U 9.5 Total Corners | Total Corners: O/U 9.5 | 56c | 100c | +44 | 99c/100c | $8,945 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Atlanta be between 64-65°F on December 14? | 64-65°F | 44c | 0c | -44 | -/0c | $3,573 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Dallas be between 56-57°F on December 15? | 56-57°F | 28c | 72c | +44 | 70c/73c | $3,553 | 2026-12-15 |
-| Polymarket | politics | Juventus FC vs. AC Monza: O/U 2.5 | O/U 2.5 | 56c | 100c | +43 | 100c/100c | $242,266 | 2026-12-14 |
-| Polymarket | politics | Dota 2: 7Hope eSports vs Level UP (BO3) - CIS Battle Group Stage | Match Winner | 56c | 100c | +43 | 100c/100c | $49,146 | 2026-12-14 |
+| Kalshi | Politics | Who will Donald Trump talk to in Dec 2026? | Elon Musk | 43c | 93c | +50 | 93c/94c | $840 | 2027-01-01 |
+| Polymarket | politics | Bitcoin Up or Down - December 14, 5:30PM-5:35PM ET |  | 50c | 0c | -50 | -/1c | $67,730 | 2026-12-14 |
+| Polymarket | politics | Ethereum Up or Down - December 14, 5:30PM-5:35PM ET |  | 50c | 0c | -50 | -/1c | $3,352 | 2026-12-14 |
+| Polymarket | politics | Dogecoin Up or Down - December 14, 5:30PM-5:35PM ET |  | 50c | 0c | -50 | -/1c | $3,048 | 2026-12-14 |
+| Polymarket | politics | Sport Lisboa e Benfica leading at halftime? | Sport Lisboa e Benfica | 51c | 100c | +49 | 100c/100c | $7,948 | 2026-12-14 |
+| Polymarket | politics | Will Melania say "Foster" or "Fostering" 5+ times during the G20 Fostering the Future Together event? | Foster / Fostering (5+ times) | 62c | 14c | -48 | 11c/16c | $4,420 | 2026-12-16 |
+| Polymarket | politics | GD Chaves vs. FC Porto B: O/U 8.5 | O/U 8.5 | 49c | 1c | -48 | 0c/1c | $121,523 | 2026-12-14 |
+| Polymarket | politics | Ethereum Up or Down - December 14, 5:00PM-6:00PM ET |  | 50c | 2c | -48 | 1c/3c | $4,093 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Houston be between 54-55°F on December 14? | 54-55°F | 52c | 100c | +48 | 100c/100c | $2,732 | 2026-12-14 |
+| Polymarket | politics | Ethereum Up or Down - December 14, 5:30PM-5:45PM ET |  | 50c | 2c | -48 | 2c/3c | $5,137 | 2026-12-14 |
+| Polymarket | politics | BNB Up or Down - December 14, 5:30PM-5:45PM ET |  | 51c | 4c | -48 | 1c/4c | $2,175 | 2026-12-14 |
+| Polymarket | elections | Bitcoin Up or Down - December 14, 5:00PM-6:00PM ET |  | 50c | 2c | -48 | 2c/3c | $14,932 | 2026-12-14 |
+| Kalshi | Science and Technology | Moonshot AI share of spend on Dec 14, 2026 (Vercel) | Above 14.8% | 49c | 2c | -47 | 0c/1c | $1,870 | 2026-12-15 |
+| Polymarket | politics | Dogecoin Up or Down - December 14, 5:30PM-5:45PM ET |  | 50c | 4c | -47 | 2c/4c | $2,061 | 2026-12-14 |
+| Polymarket | politics | Bitcoin Up or Down - December 14, 5:30PM-5:45PM ET |  | 51c | 4c | -46 | 3c/4c | $27,572 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Atlanta be between 64-65°F on December 14? | 64-65°F | 46c | 0c | -46 | -/0c | $3,560 | 2026-12-14 |
+| Polymarket | politics | Solana Up or Down - December 14, 5:30PM-5:45PM ET |  | 50c | 4c | -46 | 4c/5c | $3,695 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Houston be between 56-57°F on December 15? | 56-57°F | 14c | 60c | +46 | 58c/61c | $2,680 | 2026-12-15 |
+| Polymarket | politics | Will the highest temperature in Dallas be between 50-51°F on December 14? | 50-51°F | 54c | 99c | +46 | 98c/100c | $2,315 | 2026-12-14 |
+| Polymarket | politics | GD Chaves vs. FC Porto B: O/U 7.5 | O/U 7.5 | 49c | 4c | -45 | -/8c | $5,185 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Wuhan be 1°C on December 15? | 1°C | 52c | 98c | +45 | 96c/99c | $3,290 | 2026-12-15 |
+| Polymarket | politics | Ethereum Up or Down - December 14, 4:00PM-8:00PM ET |  | 50c | 5c | -45 | 4c/6c | $3,235 | 2026-12-15 |
+| Polymarket | politics | Spread: Cincinnati Bearcats (-55.5) | Spread -55.5 | 50c | 5c | -45 | 1c/9c | $2,586 | 2026-12-15 |
+| Polymarket | politics | Will the highest temperature in Dallas be between 56-57°F on December 15? | 56-57°F | 26c | 71c | +44 | 70c/72c | $3,605 | 2026-12-15 |
+| Kalshi | Science and Technology | Google share of requests on Dec 14, 2026 (Vercel) | Above 8.9% | 51c | 95c | +44 | 26c/99c | $515 | 2026-12-15 |
+| Kalshi | Science and Technology | Google share of requests on Dec 14, 2026 (Vercel) | Above 9.1% | 44c | 88c | +44 | 8c/96c | $656 | 2026-12-15 |
+| Polymarket | politics | Will "Trinity: Season 1" be the #2 US Netflix show this week? | Trinity: Season 1 | 55c | 99c | +44 | 98c/100c | $2,747 | 2026-12-16 |
+| Polymarket | politics | XRP Up or Down - December 14, 5:30PM-5:45PM ET |  | 49c | 6c | -44 | 5c/8c | $2,612 | 2026-12-14 |
+| Polymarket | politics | Spread: Sport Lisboa e Benfica (-1.5) | Sport Lisboa e Benfica (-1.5) | 44c | 0c | -43 | -/0c | $66,431 | 2026-12-14 |
+| Polymarket | politics | PDC World Championship: Michael Smith vs Brody Klinge |  | 50c | 92c | +43 | 92c/93c | $8,255 | 2026-12-21 |
+| Polymarket | politics | Will the highest temperature in Hong Kong be 24°C on December 14? | 24°C | 43c | 0c | -43 | -/0c | $4,434 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Wuhan be 0°C on December 15? | 0°C | 43c | 0c | -43 | -/0c | $4,000 | 2026-12-15 |
+| Polymarket | politics | La Paz 2: Bruno Fernandez vs Tomas Farjat |  | 57c | 100c | +42 | 100c/100c | $47,355 | 2026-12-21 |
+| Polymarket | politics | Sport Lisboa e Benfica vs. SC Braga: Both Teams to Score | Both Teams to Score | 57c | 100c | +42 | 100c/100c | $5,949 | 2026-12-14 |
+| Kalshi | Science and Technology | Open vs. Closed Token Volume (open weights share) in Dec 14, 2026 | Above 53.4% | 43c | 1c | -42 | 0c/1c | $2,130 | 2026-12-15 |
+| Polymarket | politics | Sport Lisboa e Benfica vs. SC Braga: 1st Half O/U 1.5 | 1st Half O/U 1.5 | 42c | 0c | -42 | -/0c | $23,624 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Toronto be 7°C on December 14? | 7°C | 42c | 0c | -42 | -/0c | $2,768 | 2026-12-14 |
+| Polymarket | politics | Bitcoin Up or Down - December 14, 4:00PM-8:00PM ET |  | 50c | 8c | -42 | 7c/10c | $10,234 | 2026-12-15 |
+| Polymarket | politics | Counter-Strike: Fortress vs Borealis (BO3) - CCT Europe Contenders #12 Playoffs | Match Winner | 58c | 100c | +41 | 100c/100c | $20,112 | 2026-12-15 |
+| Polymarket | politics | Blumenau: Francisco Fontes D Amorim vs Vitor Costa Goncalves |  | 58c | 100c | +41 | 100c/100c | $5,732 | 2026-12-21 |
+| Kalshi | Science and Technology | Anthropic share of requests on Dec 14, 2026 (Vercel) | Above 10.3% | 42c | 1c | -41 | 0c/8c | $1,632 | 2026-12-15 |
+| Polymarket | politics | Will the price of Bitcoin be above $48,000 on December 15? | 48,000 | 47c | 6c | -41 | 5c/7c | $21,081 | 2026-12-15 |
+| Polymarket | politics | Will the highest temperature in Austin be between 54-55°F on December 14? | 54-55°F | 59c | 100c | +41 | 99c/100c | $2,258 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Warsaw be -1°C on December 14? | -1°C | 58c | 98c | +40 | 97c/100c | $3,205 | 2026-12-14 |
+| Polymarket | politics | Solana Up or Down - December 14, 4:00PM-8:00PM ET |  | 50c | 10c | -40 | 8c/11c | $2,246 | 2026-12-15 |
+| Polymarket | politics | Will the price of Ethereum be above $1,400 on December 15? | 1,400 | 86c | 46c | -40 | 44c/47c | $3,996 | 2026-12-15 |
+| Polymarket | politics | Will the highest temperature in Austin be between 58-59°F on December 15? | 58-59°F | 36c | 76c | +40 | 75c/78c | $2,909 | 2026-12-15 |
+| Polymarket | politics | Will the highest temperature in Dallas be between 58-59°F on December 15? | 58-59°F | 60c | 20c | -39 | 19c/22c | $4,121 | 2026-12-15 |

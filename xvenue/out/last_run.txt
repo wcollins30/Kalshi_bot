@@ -1,3 +1,3 @@
-2026-12-14T00:15+00:00 polymarket=16016 kalshi=9179 pairs=53 locked_edge>0=10
+2026-12-14T00:17+00:00 polymarket=16095 kalshi=9115 pairs=53 locked_edge>0=10
 sample kalshi: New England wins New England || Kansas City wins Kansas City || Minnesota wins Minnesota || Detroit wins Detroit || Las Vegas wins Las Vegas
 sample polymarket: Games Total: O/U 3.5 O/U 3.5 Games || Total Kills Over/Under 55.5 in Game 3? Total Kills Over/Under 55.5 in Game 3? || Total Kills Over/Under 55.5 in Game 2? Total Kills Over/Under 55.5 in Game 2? || Total Kills Over/Under 45.5 in Game 1? Total Kills Over/Under 45.5 in Game 1? || Total Kills Over/Under 60.5 in Game 2? Total Kills Over/Under 60.5 in Game 2?

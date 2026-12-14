@@ -373,3 +373,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-14T06:17:00+00:00,KXRAIN,KXRAIN-26DEC14,KXRAIN-26DEC14-ORL,"Will it rain in Orlando on Dec 14, 2026?",YES,0.98,10,0.02,9.82,1000.0,0.01,22.7,open,,,,66,4.2,73,59
 2026-12-14T06:17:00+00:00,KXRAIN,KXRAIN-26DEC14,KXRAIN-26DEC14-OKC,"Will it rain in Oklahoma City on Dec 14, 2026?",NO,0.7,14,0.21,10.01,106.07,0.01,23.7,open,,,,22,0.0,1,70
 2026-12-14T06:32:00+00:00,KXRAIN,KXRAIN-26DEC14,KXRAIN-26DEC14-PVD,"Will it rain in Providence on Dec 14, 2026?",YES,0.97,10,0.03,9.73,1670.7,0.01,22.5,open,,,,100,30.2,99,99
+2026-12-14T08:47:00+00:00,KXRAIN,KXRAIN-26DEC14,KXRAIN-26DEC14-WPB,"Will it rain in West Palm Beach on Dec 14, 2026?",YES,0.73,13,0.18,9.67,40.0,0.04,20.2,open,,,,24,4.4,25,25

@@ -1083,3 +1083,4 @@ Favorite rule,Rain,2026-12-14T06:02,,KXRAIN-26DEC14-BOS,"Will it rain in Boston 
 Rain storm filter,Rain,2026-12-14T06:02,,KXRAIN-26DEC14-MKE,Rain in MKE on 2026-12-14,NO,No rain,0.96,10,9.63,24.0,open,,,
 Favorite rule,Rain,2026-12-14T06:17,,KXRAIN-26DEC14-ORL,"Will it rain in Orlando on Dec 14, 2026?",YES,Rain,0.98,10,9.82,22.7,open,,,
 Favorite rule,Rain,2026-12-14T06:17,,KXRAIN-26DEC14-OKC,"Will it rain in Oklahoma City on Dec 14, 2026?",NO,No rain,0.7,14,10.01,23.7,open,,,
+Favorite rule,Rain,2026-12-14T06:32,,KXRAIN-26DEC14-PVD,"Will it rain in Providence on Dec 14, 2026?",YES,Rain,0.97,10,9.73,22.5,open,,,

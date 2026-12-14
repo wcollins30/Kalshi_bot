@@ -946,25 +946,25 @@ Polymarket favorite,Polymarket: sports v3,2026-12-13T04:32,2026-12-13T23:17,7442
 Polymarket favorite,Polymarket: sports v3,2026-12-13T04:47,2026-12-14T00:17,7442006,Tennessee State Tigers vs. Tennessee Tech Golden Eagles (W),1,Tennessee Tech Golden Eagles,0.87,11,9.64,15.2,settled,Tennessee State Tigers,0,-9.64
 Polymarket favorite,Polymarket: sports v3,2026-12-13T04:47,2026-12-13T23:02,7442052,Illinois State Redbirds vs. Indiana Hoosiers (W),1,Indiana Hoosiers,0.9,11,9.96,14.2,settled,Indiana Hoosiers,1,1.04
 Gas trader,Gas weekly,2026-12-13T05:01,2026-12-14T13:46,KXAAAGASW-26DEC14-3.4200,Above 3.4200,NO,NO,0.9,11,9.97,,settled,no,1,1.03
-Favorite rule,Rain,2026-12-13T05:02,,KXRAIN-26DEC13-WPB,"Will it rain in West Palm Beach on Dec 13, 2026?",YES,Rain,0.8,12,9.74,24.0,open,,,
-Favorite rule,Rain,2026-12-13T05:02,,KXRAIN-26DEC13-TPA,"Will it rain in Tampa on Dec 13, 2026?",YES,Rain,0.93,10,9.35,24.0,open,,,
-Favorite rule,Rain,2026-12-13T05:02,,KXRAIN-26DEC13-PIT,"Will it rain in Pittsburgh on Dec 13, 2026?",YES,Rain,0.88,11,9.77,24.0,open,,,
-Favorite rule,Rain,2026-12-13T05:02,,KXRAIN-26DEC13-IND,"Will it rain in Indianapolis on Dec 13, 2026?",YES,Rain,0.98,10,9.82,24.0,open,,,
-Favorite rule,Rain,2026-12-13T05:02,,KXRAIN-26DEC13-CLE,"Will it rain in Cleveland on Dec 13, 2026?",YES,Rain,0.96,10,9.63,24.0,open,,,
+Favorite rule,Rain,2026-12-13T05:02,2026-12-14T15:47,KXRAIN-26DEC13-WPB,"Will it rain in West Palm Beach on Dec 13, 2026?",YES,Rain,0.8,12,9.74,24.0,settled,yes,1,2.26
+Favorite rule,Rain,2026-12-13T05:02,2026-12-14T15:47,KXRAIN-26DEC13-TPA,"Will it rain in Tampa on Dec 13, 2026?",YES,Rain,0.93,10,9.35,24.0,settled,yes,1,0.65
+Favorite rule,Rain,2026-12-13T05:02,2026-12-14T15:47,KXRAIN-26DEC13-PIT,"Will it rain in Pittsburgh on Dec 13, 2026?",YES,Rain,0.88,11,9.77,24.0,settled,yes,1,1.23
+Favorite rule,Rain,2026-12-13T05:02,2026-12-14T15:47,KXRAIN-26DEC13-IND,"Will it rain in Indianapolis on Dec 13, 2026?",YES,Rain,0.98,10,9.82,24.0,settled,yes,1,0.18
+Favorite rule,Rain,2026-12-13T05:02,2026-12-14T15:47,KXRAIN-26DEC13-CLE,"Will it rain in Cleveland on Dec 13, 2026?",YES,Rain,0.96,10,9.63,24.0,settled,yes,1,0.37
 Polymarket favorite,Polymarket: sports v3,2026-12-13T05:02,2026-12-13T23:32,7442037,Saint Louis Billikens vs. Missouri Tigers (W),1,Missouri Tigers,0.9,11,9.96,14.0,settled,Missouri Tigers,1,1.04
-Favorite rule,Rain,2026-12-13T05:17,,KXRAIN-26DEC13-ATL,"Will it rain in Atlanta on Dec 13, 2026?",YES,Rain,0.93,10,9.35,23.7,open,,,
+Favorite rule,Rain,2026-12-13T05:17,2026-12-14T15:47,KXRAIN-26DEC13-ATL,"Will it rain in Atlanta on Dec 13, 2026?",YES,Rain,0.93,10,9.35,23.7,settled,yes,1,0.65
 Favorite rule,Rain,2026-12-13T05:32,,KXRAIN-26DEC13-ORL,"Will it rain in Orlando on Dec 13, 2026?",YES,Rain,0.93,10,9.35,23.5,open,,,
-Favorite rule,Rain,2026-12-13T05:32,,KXRAIN-26DEC13-DC,"Will it rain in Washington DC on Dec 13, 2026?",NO,No rain,0.77,12,9.39,23.5,open,,,
-Rain storm filter,Rain,2026-12-13T05:32,,KXRAIN-26DEC13-DC,Rain in DC on 2026-12-13,NO,No rain,0.77,12,9.39,23.5,open,,,
-Favorite rule,Rain,2026-12-13T06:02,,KXRAIN-26DEC13-STL,"Will it rain in St. Louis on Dec 13, 2026?",NO,No rain,0.87,11,9.66,24.0,open,,,
-Favorite rule,Rain,2026-12-13T06:02,,KXRAIN-26DEC13-DAL,"Will it rain in Dallas on Dec 13, 2026?",YES,Rain,0.95,10,9.54,24.0,open,,,
-Favorite rule,Rain,2026-12-13T06:02,,KXRAIN-26DEC13-CLL,"Will it rain in College Station on Dec 13, 2026?",YES,Rain,0.94,10,9.44,24.0,open,,,
-Rain storm filter,Rain,2026-12-13T06:02,,KXRAIN-26DEC13-STL,Rain in STL on 2026-12-13,NO,No rain,0.87,11,9.66,24.0,open,,,
-Favorite rule,Rain,2026-12-13T06:32,,KXRAIN-26DEC13-DTW,"Will it rain in Detroit on Dec 13, 2026?",NO,No rain,0.71,14,10.15,22.5,open,,,
-Favorite rule,Rain,2026-12-13T06:32,,KXRAIN-26DEC13-AUS,"Will it rain in Austin on Dec 13, 2026?",YES,Rain,0.7,14,10.01,23.5,open,,,
-Favorite rule,Rain,2026-12-13T06:47,,KXRAIN-26DEC13-SGF,"Will it rain in Springfield on Dec 13, 2026?",YES,Rain,0.92,10,9.26,23.2,open,,,
-Favorite rule,Rain,2026-12-13T07:02,,KXRAIN-26DEC13-ABQ,"Will it rain in Albuquerque on Dec 13, 2026?",NO,No rain,0.86,11,9.56,24.0,open,,,
-Rain storm filter,Rain,2026-12-13T07:02,,KXRAIN-26DEC13-ABQ,Rain in ABQ on 2026-12-13,NO,No rain,0.86,11,9.56,24.0,open,,,
+Favorite rule,Rain,2026-12-13T05:32,2026-12-14T15:47,KXRAIN-26DEC13-DC,"Will it rain in Washington DC on Dec 13, 2026?",NO,No rain,0.77,12,9.39,23.5,settled,no,1,2.61
+Rain storm filter,Rain,2026-12-13T05:32,2026-12-14T15:48,KXRAIN-26DEC13-DC,Rain in DC on 2026-12-13,NO,No rain,0.77,12,9.39,23.5,settled,no,1,2.61
+Favorite rule,Rain,2026-12-13T06:02,2026-12-14T15:47,KXRAIN-26DEC13-STL,"Will it rain in St. Louis on Dec 13, 2026?",NO,No rain,0.87,11,9.66,24.0,settled,no,1,1.34
+Favorite rule,Rain,2026-12-13T06:02,2026-12-14T15:47,KXRAIN-26DEC13-DAL,"Will it rain in Dallas on Dec 13, 2026?",YES,Rain,0.95,10,9.54,24.0,settled,yes,1,0.46
+Favorite rule,Rain,2026-12-13T06:02,2026-12-14T15:47,KXRAIN-26DEC13-CLL,"Will it rain in College Station on Dec 13, 2026?",YES,Rain,0.94,10,9.44,24.0,settled,yes,1,0.56
+Rain storm filter,Rain,2026-12-13T06:02,2026-12-14T15:48,KXRAIN-26DEC13-STL,Rain in STL on 2026-12-13,NO,No rain,0.87,11,9.66,24.0,settled,no,1,1.34
+Favorite rule,Rain,2026-12-13T06:32,2026-12-14T15:47,KXRAIN-26DEC13-DTW,"Will it rain in Detroit on Dec 13, 2026?",NO,No rain,0.71,14,10.15,22.5,settled,no,1,3.85
+Favorite rule,Rain,2026-12-13T06:32,2026-12-14T15:47,KXRAIN-26DEC13-AUS,"Will it rain in Austin on Dec 13, 2026?",YES,Rain,0.7,14,10.01,23.5,settled,no,0,-10.01
+Favorite rule,Rain,2026-12-13T06:47,2026-12-14T15:47,KXRAIN-26DEC13-SGF,"Will it rain in Springfield on Dec 13, 2026?",YES,Rain,0.92,10,9.26,23.2,settled,yes,1,0.74
+Favorite rule,Rain,2026-12-13T07:02,2026-12-14T15:47,KXRAIN-26DEC13-ABQ,"Will it rain in Albuquerque on Dec 13, 2026?",NO,No rain,0.86,11,9.56,24.0,settled,no,1,1.44
+Rain storm filter,Rain,2026-12-13T07:02,2026-12-14T15:48,KXRAIN-26DEC13-ABQ,Rain in ABQ on 2026-12-13,NO,No rain,0.86,11,9.56,24.0,settled,no,1,1.44
 Gas trader,Gas weekly,2026-12-13T07:16,2026-12-14T13:46,KXAAAGASW-26DEC14-3.4250,Above 3.4250,NO,NO,0.96,10,9.63,,settled,no,1,0.37
 Polymarket favorite,Polymarket: sports v3,2026-12-13T08:02,2026-12-13T23:17,7441688,USC Trojans vs. Texas Tech Red Raiders,1,Texas Tech Red Raiders,0.7,14,10.01,11.0,settled,USC Trojans,0,-10.01
 Polymarket favorite,Polymarket: sports v3,2026-12-13T08:17,2026-12-13T23:17,7441911,UIC Flames vs. Loyola Chicago Ramblers (W),0,UIC Flames,0.84,11,9.33,10.7,settled,Loyola Chicago Ramblers,0,-9.33
@@ -973,7 +973,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-13T09:32,2026-12-13T22:02,7442
 Polymarket favorite,Polymarket: sports v3,2026-12-13T10:17,2026-12-14T00:17,7441907,Northwestern Wildcats vs. Kansas Jayhawks (W),1,Kansas Jayhawks,0.85,11,9.43,9.7,settled,Northwestern Wildcats,0,-9.43
 Polymarket favorite,Polymarket: sports v3,2026-12-13T11:02,2026-12-13T22:17,7441925,Seton Hall Pirates vs. Columbia Lions (W),1,Columbia Lions,0.77,12,9.38,7.0,settled,Columbia Lions,1,2.62
 Polymarket favorite,Polymarket: sports v3,2026-12-13T11:32,2026-12-13T22:02,7441910,Radford Highlanders vs. Davidson Wildcats (W),1,Davidson Wildcats,0.86,11,9.54,6.5,settled,Davidson Wildcats,1,1.46
-Favorite rule,Rain,2026-12-13T12:32,,KXRAIN-26DEC13-OKC,"Will it rain in Oklahoma City on Dec 13, 2026?",YES,Rain,0.71,14,10.15,17.5,open,,,
+Favorite rule,Rain,2026-12-13T12:32,2026-12-14T15:47,KXRAIN-26DEC13-OKC,"Will it rain in Oklahoma City on Dec 13, 2026?",YES,Rain,0.71,14,10.15,17.5,settled,no,0,-10.15
 Favorite rule,Trump approval,2026-12-13T12:32,2026-12-13T18:17,KXTRUMPAPPROVE-26DEC13-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 13, 2026?",YES,YES,0.74,13,9.8,5.4,settled,no,0,-9.8
 Polymarket favorite,Polymarket: sports v3,2026-12-13T12:32,2026-12-13T23:17,7441940,UNCW Seahawks vs. Queens (NC) Royals (W),0,UNCW Seahawks,0.87,11,9.64,6.5,settled,UNCW Seahawks,1,1.36
 Polymarket favorite,Polymarket: sports v3,2026-12-13T12:47,2026-12-14T01:17,7441985,Tarleton State Texans vs. Texas Southern Tigers (W),0,Tarleton State Texans,0.86,11,9.54,11.2,settled,Tarleton State Texans,1,1.46
@@ -982,7 +982,7 @@ Favorite rule,Diesel,2026-12-13T13:17,2026-12-14T14:17,KXDIESELD-26DEC14-T5.235,
 Favorite rule,Trump approval,2026-12-13T13:47,2026-12-13T18:17,KXTRUMPAPPROVE-26DEC13-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 13, 2026?",NO,NO,0.98,10,9.82,4.2,settled,no,1,0.18
 Favorite rule,Diesel,2026-12-13T14:17,2026-12-14T14:17,KXDIESELD-26DEC14-T5.245,"Will Diesel Price on December 14, 2026 be above $5.245?",NO,NO,0.87,11,9.66,14.7,settled,no,1,1.34
 Favorite rule,Diesel,2026-12-13T14:32,2026-12-14T14:17,KXDIESELD-26DEC14-T5.240,"Will Diesel Price on December 14, 2026 be above $5.240?",YES,YES,0.8,12,9.74,14.4,settled,yes,1,2.26
-Favorite rule,Rain,2026-12-13T14:32,,KXRAIN-26DEC13-SATX,"Will it rain in San Antonio on Dec 13, 2026?",NO,No rain,0.73,13,9.67,15.5,open,,,
+Favorite rule,Rain,2026-12-13T14:32,2026-12-14T15:47,KXRAIN-26DEC13-SATX,"Will it rain in San Antonio on Dec 13, 2026?",NO,No rain,0.73,13,9.67,15.5,settled,no,1,3.33
 Favorite rule,Rotten Tomatoes,2026-12-13T15:02,2026-12-14T15:17,KXRT-ZER-40,ZERO A.D.: The Birth of Christ Rotten Tomatoes score? | Above 40,YES,YES,0.97,10,9.73,24.0,settled,yes,1,0.27
 Favorite rule,Rotten Tomatoes,2026-12-13T15:32,2026-12-14T15:17,KXRT-ZER-45,ZERO A.D.: The Birth of Christ Rotten Tomatoes score? | Above 45,NO,NO,0.88,11,9.77,23.5,settled,no,1,1.23
 Polymarket favorite,Polymarket: sports v3,2026-12-13T16:02,2026-12-13T23:32,7442042,Elon Phoenix vs. Norfolk State Spartans (W),0,Elon Phoenix,0.83,12,10.06,3.0,settled,Elon Phoenix,1,1.94
@@ -1014,8 +1014,8 @@ Favorite rule,Trump approval,2026-12-13T19:02,,KXTRUMPAPPROVE-26DEC14-E38.3,"Wil
 Favorite rule,Trump approval,2026-12-13T19:32,,KXTRUMPAPPROVE-26DEC14-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 14, 2026?",NO,NO,0.95,10,9.54,22.4,open,,,
 Favorite rule,Trump approval,2026-12-13T19:47,,KXTRUMPAPPROVE-26DEC14-E38.6,"Will Trump's RCP approval average be exactly 38.6 on Dec 14, 2026?",NO,NO,0.92,10,9.26,22.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T19:47,2026-12-14T02:17,7442217,Montana Grizzlies vs. UC Davis Aggies (W),1,UC Davis Aggies,0.72,13,9.54,2.2,settled,Montana Grizzlies,0,-9.54
-Favorite rule,Rain,2026-12-13T20:32,,KXRAIN-26DEC13-MIA,"Will it rain in Miami on Dec 13, 2026?",YES,Rain,0.7,14,10.01,8.5,open,,,
-Rain storm filter,Rain,2026-12-13T20:32,,KXRAIN-26DEC13-PIT,Rain in PIT on 2026-12-13,NO,No rain,0.77,12,9.39,8.5,open,,,
+Favorite rule,Rain,2026-12-13T20:32,2026-12-14T15:47,KXRAIN-26DEC13-MIA,"Will it rain in Miami on Dec 13, 2026?",YES,Rain,0.7,14,10.01,8.5,settled,no,0,-10.01
+Rain storm filter,Rain,2026-12-13T20:32,2026-12-14T15:48,KXRAIN-26DEC13-PIT,Rain in PIT on 2026-12-13,NO,No rain,0.77,12,9.39,8.5,settled,yes,0,-9.39
 Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,,7488504,Will Kerala Blasters FC vs. Punjab FC end in a draw?,NO,No,0.73,13,9.67,17.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,,7488963,Spread: Kerala Blasters FC (-2.5),1,Punjab FC,0.94,10,9.43,17.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,,7488966,Spread: Punjab FC (-2.5),1,Kerala Blasters FC,0.96,10,9.62,17.5,open,,,

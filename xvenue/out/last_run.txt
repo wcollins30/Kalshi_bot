@@ -1,3 +1,3 @@
-2026-12-14T17:18+00:00 polymarket=18859 kalshi=10646 pairs=52 locked_edge>0=12
+2026-12-14T20:05+00:00 polymarket=20033 kalshi=11072 pairs=53 locked_edge>0=16
 sample kalshi: New England wins New England || Kansas City wins Kansas City || Minnesota wins Minnesota || Detroit wins Detroit || Las Vegas wins Las Vegas
 sample polymarket: Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?  || Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? 2 || Will there be no change in Fed interest rates after the January 2027 meeting? No || Will the Fed increase interest rates by 25 bps after the January 2027 meeting? 2 || Will the Fed increase interest rates by 50+ bps after the January 2027 meeting? 

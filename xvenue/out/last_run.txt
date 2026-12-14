@@ -1,3 +1,3 @@
-2026-12-14T14:28+00:00 polymarket=17302 kalshi=10453 pairs=44 locked_edge>0=11
+2026-12-14T17:15+00:00 polymarket=18897 kalshi=10651 pairs=51 locked_edge>0=12
 sample kalshi: New England wins New England || Kansas City wins Kansas City || Minnesota wins Minnesota || Detroit wins Detroit || Las Vegas wins Las Vegas
-sample polymarket: Will Marine Le Pen win the 2027 French presidential election? Marine Le Pen || Will Jordan Bardella win the 2027 French presidential election? Jordan Bardella || Will Édouard Philippe win the 2027 French presidential election? Édouard Philipp || Will David Lisnard win the 2027 French presidential election? David Lisnard || Will Gabriel Attal win the 2027 French presidential election? Gabriel Attal
+sample polymarket: Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?  || Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? 2 || Will there be no change in Fed interest rates after the January 2027 meeting? No || Will the Fed increase interest rates by 25 bps after the January 2027 meeting? 2 || Will the Fed increase interest rates by 50+ bps after the January 2027 meeting? 

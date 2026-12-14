@@ -1077,3 +1077,7 @@ Polymarket favorite,Polymarket: culture,2026-12-14T05:02,,6977299,Will Connor Cl
 Polymarket favorite,Polymarket: culture,2026-12-14T05:02,,6977306,Will Mia Knight come in third-place on The Voice season 30?,NO,No,0.81,12,9.74,23.9,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-14T05:02,,6977307,Will Joe Henley come in second-place on The Voice season 30?,NO,No,0.8,12,9.62,23.9,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-14T05:02,,6977318,Will Joe Henley come in third-place on The Voice season 30?,NO,No,0.973,10,9.73,23.9,open,,,
+Favorite rule,Rain,2026-12-14T06:02,,KXRAIN-26DEC14-MKE,"Will it rain in Milwaukee on Dec 14, 2026?",NO,No rain,0.96,10,9.63,24.0,open,,,
+Favorite rule,Rain,2026-12-14T06:02,,KXRAIN-26DEC14-DAL,"Will it rain in Dallas on Dec 14, 2026?",YES,Rain,0.77,12,9.39,24.0,open,,,
+Favorite rule,Rain,2026-12-14T06:02,,KXRAIN-26DEC14-BOS,"Will it rain in Boston on Dec 14, 2026?",YES,Rain,0.98,10,9.82,23.0,open,,,
+Rain storm filter,Rain,2026-12-14T06:02,,KXRAIN-26DEC14-MKE,Rain in MKE on 2026-12-14,NO,No rain,0.96,10,9.63,24.0,open,,,

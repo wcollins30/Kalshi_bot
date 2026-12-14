@@ -276,3 +276,4 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-14T13:02:03+00:00,demo,KXDIESELD-26DEC15-T5.220,no,0.91,10,pb-d7229067592731017902a99e,no_fill,,0.0,0.0,0.0,,01a274a5-5ce0-7f18-b87a-4fbae0337725
 2026-12-14T13:32:03+00:00,demo,KXDIESELD-26DEC15-T5.210,yes,0.91,10,pb-4e25fbc217f336d2c1517dae,no_fill,,0.0,0.0,0.0,,01a274c0-d038-7db5-9691-2f6eca1c9b3e
 2026-12-14T13:47:03+00:00,demo,KXDIESELD-26DEC15-T5.205,yes,0.98,10,pb-8e1b606d6b2db422ebcd741a,no_fill,,0.0,0.0,0.0,,01a274ce-8fc0-7e02-8bb4-f6560fee7682
+2026-12-14T14:17:07+00:00,demo,KXTSAD-26DEC14-T2400000,no,0.87,11,pb-91ff8a7ba256664809ce81ab,error,"409 {""error"":{""code"":""market_inactive"",""message"":""market inactive""}}",0,,0,,

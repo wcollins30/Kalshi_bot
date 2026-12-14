@@ -796,13 +796,13 @@ Favorite rule,Diesel,2026-12-11T14:47,2026-12-12T12:02,KXDIESELD-26DEC12-T5.305,
 Favorite rule,Diesel,2026-12-11T14:47,2026-12-12T12:02,KXDIESELD-26DEC12-T5.295,"Will Diesel Price on December 12, 2026 be above $5.295?",YES,YES,0.91,10,9.16,14.2,settled,yes,1,0.84
 Favorite rule,Trump approval,2026-12-11T15:02,2026-12-11T18:17,KXTRUMPAPPROVE-26DEC11-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 11, 2026?",NO,NO,0.92,10,9.26,2.9,settled,no,1,0.74
 Favorite rule,Trump approval,2026-12-11T15:02,2026-12-11T18:17,KXTRUMPAPPROVE-26DEC11-A38.7,"Will Trump's RCP approval average be above 38.7 on Dec 11, 2026?",NO,NO,0.98,10,9.82,2.9,settled,no,1,0.18
-Favorite rule,TSA daily,2026-12-11T15:32,,KXTSAD-26DEC11-T2600000,"At least 2,600,000 passengers TSA passenger screenings on December 11, 2026?",NO,NO,0.95,10,9.54,20.4,open,,,
+Favorite rule,TSA daily,2026-12-11T15:32,2026-12-14T14:17,KXTSAD-26DEC11-T2600000,"At least 2,600,000 passengers TSA passenger screenings on December 11, 2026?",NO,NO,0.95,10,9.54,20.4,settled,no,1,0.46
 Polymarket favorite,Polymarket: sports v3,2026-12-11T15:32,2026-12-12T15:02,2998864,Will FK Livyi Bereh win on 2026-08-02?,NO,No,0.9,11,9.96,19.5,settled,No,1,1.04
 Favorite rule,Diesel,2026-12-11T16:17,2026-12-12T12:02,KXDIESELD-26DEC12-T5.300,"Will Diesel Price on December 12, 2026 be above $5.300?",NO,NO,0.9,11,9.97,12.7,settled,yes,0,-9.97
 Favorite rule,Rain,2026-12-11T16:32,2026-12-12T15:02,KXRAIN-26DEC11-SEA,"Will it rain in Seattle on Dec 11, 2026?",NO,No rain,0.74,13,9.8,15.5,settled,no,1,3.2
 Favorite rule,Trump approval,2026-12-11T18:02,2026-12-12T18:17,KXTRUMPAPPROVE-26DEC12-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 12, 2026?",NO,NO,0.98,10,9.82,23.9,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-11T18:02,2026-12-12T18:17,KXTRUMPAPPROVE-26DEC12-E37.9,"Will Trump's RCP approval average be exactly 37.9 on Dec 12, 2026?",NO,NO,0.98,10,9.82,23.9,settled,no,1,0.18
-Favorite rule,TSA daily,2026-12-11T18:02,,KXTSAD-26DEC11-T2500000,"At least 2,500,000 passengers TSA passenger screenings on December 11, 2026?",YES,YES,0.8,12,9.74,17.9,open,,,
+Favorite rule,TSA daily,2026-12-11T18:02,2026-12-14T14:17,KXTSAD-26DEC11-T2500000,"At least 2,500,000 passengers TSA passenger screenings on December 11, 2026?",YES,YES,0.8,12,9.74,17.9,settled,no,0,-9.74
 Favorite rule,Trump approval,2026-12-11T18:47,2026-12-12T18:17,KXTRUMPAPPROVE-26DEC12-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 12, 2026?",YES,YES,0.72,13,9.55,23.2,settled,yes,1,3.45
 Gas trader,Gas state change,2026-12-11T19:01,2026-12-12T10:01,KXAAAGASCDMD-26DEC12-SD,:: Above $3.3718 through $3.3818/gal,NO,NO,0.9,11,9.97,,settled,no,1,1.03
 Gas trader,Gas state change,2026-12-11T19:01,2026-12-12T10:01,KXAAAGASCDOH-26DEC12-SD,:: Above $2.9077 through $2.9177/gal,NO,NO,0.93,10,9.35,,settled,no,1,0.65
@@ -909,7 +909,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-12T19:02,2026-12-13T01:02,7412
 Polymarket favorite,Polymarket: sports v3,2026-12-12T19:02,2026-12-13T00:32,7412369,Marshall Thundering Herd vs. Kent State Golden Flashes (W),0,Marshall Thundering Herd,0.83,12,10.06,1.5,settled,Marshall Thundering Herd,1,1.94
 Polymarket favorite,Polymarket: sports v3,2026-12-12T19:02,2026-12-13T01:02,7412371,Green Bay Phoenix vs. Utah Utes (W),1,Utah Utes,0.76,13,10.04,2.0,settled,Green Bay Phoenix,0,-10.04
 Polymarket favorite,Polymarket: sports v3,2026-12-12T19:02,2026-12-13T02:02,7412400,UTEP Miners vs. UC Irvine Anteaters (W),1,UC Irvine Anteaters,0.91,10,9.14,3.0,settled,UC Irvine Anteaters,1,0.85
-Favorite rule,TSA daily,2026-12-12T19:17,,KXTSAD-26DEC12-T2100000,"At least 2,100,000 passengers TSA passenger screenings on December 12, 2026?",NO,NO,0.87,11,9.66,16.7,open,,,
+Favorite rule,TSA daily,2026-12-12T19:17,2026-12-14T14:17,KXTSAD-26DEC12-T2100000,"At least 2,100,000 passengers TSA passenger screenings on December 12, 2026?",NO,NO,0.87,11,9.66,16.7,settled,no,1,1.34
 Favorite rule,KXALBUMEQUIV,2026-12-12T19:17,2026-12-14T04:02,KXALBUMEQUIV-NIT26DEC10-190K,"Will NITROUS by Don Toliver have above 190000 Album Equivalent Units during the December 04, 2026 - ",YES,YES,0.97,10,9.73,19.7,settled,yes,1,0.27
 Polymarket favorite,Polymarket: sports v3,2026-12-12T19:32,2026-12-13T01:32,7412433,Colorado State Rams vs. Troy Trojans (W),0,Colorado State Rams,0.79,12,9.61,1.7,settled,Colorado State Rams,1,2.39
 Favorite rule,KXALBUMEQUIV,2026-12-12T19:47,2026-12-14T04:02,KXALBUMEQUIV-NIT26DEC10-240K,"Will NITROUS by Don Toliver have above 240000 Album Equivalent Units during the December 04, 2026 - ",NO,NO,0.95,10,9.54,19.2,settled,no,1,0.46
@@ -978,10 +978,10 @@ Favorite rule,Trump approval,2026-12-13T12:32,2026-12-13T18:17,KXTRUMPAPPROVE-26
 Polymarket favorite,Polymarket: sports v3,2026-12-13T12:32,2026-12-13T23:17,7441940,UNCW Seahawks vs. Queens (NC) Royals (W),0,UNCW Seahawks,0.87,11,9.64,6.5,settled,UNCW Seahawks,1,1.36
 Polymarket favorite,Polymarket: sports v3,2026-12-13T12:47,2026-12-14T01:17,7441985,Tarleton State Texans vs. Texas Southern Tigers (W),0,Tarleton State Texans,0.86,11,9.54,11.2,settled,Tarleton State Texans,1,1.46
 Polymarket favorite,Polymarket: sports v3,2026-12-13T12:47,2026-12-13T21:47,7442010,Northern Kentucky Norse vs. Morehead State Eagles (W),1,Morehead State Eagles,0.73,13,9.67,5.2,settled,Northern Kentucky Norse,0,-9.67
-Favorite rule,Diesel,2026-12-13T13:17,,KXDIESELD-26DEC14-T5.235,"Will Diesel Price on December 14, 2026 be above $5.235?",YES,YES,0.98,10,9.82,15.7,open,,,
+Favorite rule,Diesel,2026-12-13T13:17,2026-12-14T14:17,KXDIESELD-26DEC14-T5.235,"Will Diesel Price on December 14, 2026 be above $5.235?",YES,YES,0.98,10,9.82,15.7,settled,yes,1,0.18
 Favorite rule,Trump approval,2026-12-13T13:47,2026-12-13T18:17,KXTRUMPAPPROVE-26DEC13-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 13, 2026?",NO,NO,0.98,10,9.82,4.2,settled,no,1,0.18
-Favorite rule,Diesel,2026-12-13T14:17,,KXDIESELD-26DEC14-T5.245,"Will Diesel Price on December 14, 2026 be above $5.245?",NO,NO,0.87,11,9.66,14.7,open,,,
-Favorite rule,Diesel,2026-12-13T14:32,,KXDIESELD-26DEC14-T5.240,"Will Diesel Price on December 14, 2026 be above $5.240?",YES,YES,0.8,12,9.74,14.4,open,,,
+Favorite rule,Diesel,2026-12-13T14:17,2026-12-14T14:17,KXDIESELD-26DEC14-T5.245,"Will Diesel Price on December 14, 2026 be above $5.245?",NO,NO,0.87,11,9.66,14.7,settled,no,1,1.34
+Favorite rule,Diesel,2026-12-13T14:32,2026-12-14T14:17,KXDIESELD-26DEC14-T5.240,"Will Diesel Price on December 14, 2026 be above $5.240?",YES,YES,0.8,12,9.74,14.4,settled,yes,1,2.26
 Favorite rule,Rain,2026-12-13T14:32,,KXRAIN-26DEC13-SATX,"Will it rain in San Antonio on Dec 13, 2026?",NO,No rain,0.73,13,9.67,15.5,open,,,
 Favorite rule,Rotten Tomatoes,2026-12-13T15:02,,KXRT-ZER-40,ZERO A.D.: The Birth of Christ Rotten Tomatoes score? | Above 40,YES,YES,0.97,10,9.73,24.0,open,,,
 Favorite rule,Rotten Tomatoes,2026-12-13T15:32,,KXRT-ZER-45,ZERO A.D.: The Birth of Christ Rotten Tomatoes score? | Above 45,NO,NO,0.88,11,9.77,23.5,open,,,
@@ -1008,7 +1008,7 @@ Favorite rule,TSA weekly,2026-12-13T18:17,2026-12-14T14:02,KXTSAW-26DEC13-A2.30,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T18:32,2026-12-14T01:17,7442153,East Tennessee State Buccaneers vs. Southern Indiana Screaming Eagles (W),1,Southern Indiana Screaming Eagles,0.77,12,9.38,2.5,settled,Southern Indiana Screaming Eagles,1,2.62
 Polymarket favorite,Polymarket: sports v3,2026-12-13T18:32,2026-12-14T01:02,7442166,UC Santa Barbara Gauchos vs. UNLV Runnin' Rebels (W),1,UNLV Runnin' Rebels,0.76,13,10.04,2.5,settled,UNLV Runnin' Rebels,1,2.96
 Favorite rule,Trump approval,2026-12-13T18:47,,KXTRUMPAPPROVE-26DEC14-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 14, 2026?",NO,NO,0.97,10,9.73,23.2,open,,,
-Favorite rule,TSA daily,2026-12-13T18:47,,KXTSAD-26DEC13-T2600000,"At least 2,600,000 passengers TSA passenger screenings on December 13, 2026?",NO,NO,0.98,10,9.82,17.2,open,,,
+Favorite rule,TSA daily,2026-12-13T18:47,2026-12-14T14:17,KXTSAD-26DEC13-T2600000,"At least 2,600,000 passengers TSA passenger screenings on December 13, 2026?",NO,NO,0.98,10,9.82,17.2,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-13T19:02,,KXTRUMPAPPROVE-26DEC14-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 14, 2026?",NO,NO,0.89,11,9.87,22.9,open,,,
 Favorite rule,Trump approval,2026-12-13T19:02,,KXTRUMPAPPROVE-26DEC14-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 14, 2026?",NO,NO,0.91,10,9.16,22.9,open,,,
 Favorite rule,Trump approval,2026-12-13T19:32,,KXTRUMPAPPROVE-26DEC14-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 14, 2026?",NO,NO,0.95,10,9.54,22.4,open,,,
@@ -1044,7 +1044,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-13T23:02,2026-12-14T05:17,7509
 Polymarket favorite,Polymarket: sports v3,2026-12-13T23:02,2026-12-14T05:02,7509494,Spread: Packers (-6.5),1,Bills,0.78,12,9.49,2.3,settled,Bills,1,2.51
 Polymarket favorite,Polymarket: sports v3,2026-12-13T23:02,2026-12-14T05:02,7509495,Spread: Packers (-7.5),1,Bills,0.83,12,10.06,2.3,settled,Bills,1,1.94
 Gas trader,Gas daily (national),2026-12-13T23:31,2026-12-14T12:01,KXAAAGASD-26DEC14-3.4200,Above 3.4200,NO,NO,0.98,10,9.82,,settled,no,1,0.18
-Favorite rule,TSA daily,2026-12-13T23:32,,KXTSAD-26DEC13-T2500000,"At least 2,500,000 passengers TSA passenger screenings on December 13, 2026?",NO,NO,0.72,13,9.55,12.4,open,,,
+Favorite rule,TSA daily,2026-12-13T23:32,2026-12-14T14:17,KXTSAD-26DEC13-T2500000,"At least 2,500,000 passengers TSA passenger screenings on December 13, 2026?",NO,NO,0.72,13,9.55,12.4,settled,no,1,3.45
 Favorite rule,Trump approval,2026-12-14T00:02,,KXTRUMPAPPROVE-26DEC14-U38.0,"Will Trump's RCP approval average be below 38.0 on Dec 14, 2026?",NO,NO,0.86,11,9.56,17.9,open,,,
 Polymarket favorite,Polymarket: economics,2026-12-14T00:02,,5673503,Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?,YES,Yes,0.92,10,9.21,24.0,open,,,
 Polymarket favorite,Polymarket: economics,2026-12-14T00:02,,5673504,Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?,NO,No,0.92,10,9.21,24.0,open,,,
@@ -1091,3 +1091,4 @@ Favorite rule,Diesel,2026-12-14T13:02,,KXDIESELD-26DEC15-T5.225,"Will Diesel Pri
 Favorite rule,Diesel,2026-12-14T13:02,,KXDIESELD-26DEC15-T5.220,"Will Diesel Price on December 15, 2026 be above $5.220?",NO,NO,0.91,10,9.16,15.9,open,,,
 Favorite rule,Diesel,2026-12-14T13:32,,KXDIESELD-26DEC15-T5.210,"Will Diesel Price on December 15, 2026 be above $5.210?",YES,YES,0.91,10,9.16,15.4,open,,,
 Favorite rule,Diesel,2026-12-14T13:47,,KXDIESELD-26DEC15-T5.205,"Will Diesel Price on December 15, 2026 be above $5.205?",YES,YES,0.98,10,9.82,15.2,open,,,
+Favorite rule,TSA daily,2026-12-14T14:17,,KXTSAD-26DEC14-T2400000,"At least 2,400,000 passengers TSA passenger screenings on December 14, 2026?",NO,NO,0.87,11,9.66,21.7,open,,,

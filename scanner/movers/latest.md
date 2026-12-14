@@ -1,86 +1,86 @@
-# Big movers in the last 24h (2026-12-14T11:03+00:00)
+# Big movers in the last 24h (2026-12-14T12:03+00:00)
 
-233 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
+226 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
 
 | Venue | Category | Event | Market | Day ago | Now | Move | Bid/Ask | 24h vol | Closes |
 |---|---|---|---|---|---|---|---|---|---|
+| Polymarket | politics | Will the highest temperature in Lucknow be 19°C on December 14? | 19°C | 4c | 100c | +96 | 100c/100c | $4,319 | 2026-12-14 |
 | Polymarket | politics | Will the highest temperature in Wuhan be 4°C on December 14? | 4°C | 7c | 100c | +93 | 100c/100c | $5,778 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Guangzhou be 21°C on December 14? | 21°C | 8c | 100c | +92 | 100c/100c | $2,881 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Guangzhou be 21°C on December 14? | 21°C | 7c | 100c | +93 | 100c/100c | $2,858 | 2026-12-14 |
+| Kalshi | Science and Technology | Top Coding AI this week | ChatGPT | 7c | 99c | +92 | 91c/100c | $1,220 | 2026-12-14 |
 | Polymarket | politics | Will the highest temperature in Kuala Lumpur be 35°C on December 14? | 35°C | 10c | 100c | +90 | 100c/100c | $2,228 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Lucknow be 19°C on December 14? | 19°C | 7c | 96c | +90 | 93c/99c | $3,838 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Toronto be 8°C on December 14? | 8°C | 15c | 100c | +85 | 99c/100c | $4,274 | 2026-12-14 |
-| Polymarket | politics | Will Iran target a Gulf State by December 15, 2026? | December 15, 2026 | 16c | 100c | +84 | 99c/100c | $3,481 | 2026-12-16 |
-| Polymarket | politics | Will the highest temperature in Wellington be 21°C on December 14? | 21°C | 17c | 100c | +83 | 100c/100c | $6,021 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Beijing be -2°C on December 14? | -2°C | 18c | 100c | +82 | 100c/100c | $4,933 | 2026-12-14 |
-| Polymarket | politics | Will "Bad Day" be the #2 US Netflix movie this week? | Bad Day | 14c | 96c | +82 | 95c/96c | $1,374 | 2026-12-16 |
-| Polymarket | politics | Will Polymarket mindshare hit 90% by December 31? | 90% | 14c | 93c | +78 | 89c/97c | $4,667 | 2027-01-01 |
-| Kalshi | Science and Technology | Moonshot AI share of spend on Dec 14, 2026 (Vercel) | Above 14.8% | 79c | 1c | -78 | 0c/7c | $1,446 | 2026-12-15 |
-| Polymarket | politics | Will the highest temperature in Helsinki be -6°C on December 14? | -6°C | 22c | 100c | +77 | 100c/100c | $6,214 | 2026-12-14 |
-| Polymarket | politics | Will Trump meet with Gadi Eisenkot by December 31, 2026? | Gadi Eisenkot | 18c | 94c | +76 | 93c/94c | $24,611 | 2027-01-01 |
-| Polymarket | politics | Will the highest temperature in Taipei be 22°C on December 14? | 22°C | 26c | 100c | +74 | 100c/100c | $9,289 | 2026-12-14 |
-| Polymarket | politics | Will "Dr. Seuss' The Grinch" be the top US Netflix movie this week? | Dr. Seuss' The Grinch | 26c | 98c | +72 | 97c/99c | $9,816 | 2026-12-16 |
-| Polymarket | politics | Will the lowest temperature in Hong Kong be 19°C on December 14? | 19°C | 3c | 75c | +72 | 60c/90c | $1,798 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Seoul (Incheon) be 9°C on December 14? | 9°C | 28c | 100c | +72 | 100c/100c | $2,840 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Wuhan be 3°C on December 14? | 3°C | 70c | 0c | -70 | -/0c | $4,387 | 2026-12-14 |
-| Polymarket | politics | Will "Dr. Seuss' The Grinch" be the #2 US Netflix movie this week? | Dr. Seuss' The Grinch | 74c | 4c | -70 | 3c/4c | $2,686 | 2026-12-16 |
-| Polymarket | politics | Psim Yogyakarta leading at halftime? | Psim Yogyakarta | 30c | 100c | +70 | 100c/100c | $1,723 | 2026-12-14 |
-| Polymarket | politics | Will "Bad Day" be the top US Netflix movie this week? | Bad Day | 72c | 2c | -69 | 1c/3c | $6,009 | 2026-12-16 |
-| Polymarket | politics | Will Iran target Kuwait by December 31, 2026? | December 31 | 34c | 100c | +65 | 100c/100c | $11,600 | 2027-01-01 |
-| Polymarket | politics | Will the highest temperature in Chongqing be 8°C on December 14? | 8°C | 37c | 100c | +63 | 100c/100c | $3,942 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Busan be 11°C on December 14? | 11°C | 38c | 100c | +62 | 100c/100c | $4,127 | 2026-12-14 |
-| Polymarket | politics | Will Iran target a Gulf State by December 31, 2026? | December 31, 2026 | 39c | 99c | +60 | 99c/100c | $2,680 | 2027-01-01 |
-| Polymarket | politics | Will the highest temperature in Wellington be 20°C on December 14? | 20°C | 60c | 0c | -60 | -/0c | $5,355 | 2026-12-14 |
-| Polymarket | politics | Will Polymarket mindshare hit 85% by December 31? | 85% | 35c | 94c | +59 | 90c/98c | $1,358 | 2027-01-01 |
-| Polymarket | politics | Will the highest temperature in Shanghai be 10°C on December 14? | 10°C | 42c | 100c | +58 | 100c/100c | $5,436 | 2026-12-14 |
-| Polymarket | politics | Will Psim Yogyakarta win on 2026-12-14? | Psim Yogyakarta | 42c | 100c | +57 | 100c/100c | $12,616 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Tokyo be 10°C on December 14? | 10°C | 42c | 99c | +57 | 98c/100c | $3,558 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Karachi be 28°C on December 14? | 28°C | 43c | 99c | +56 | 99c/100c | $2,050 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Kuala Lumpur be 34°C on December 14? | 34°C | 56c | 0c | -55 | -/0c | $1,871 | 2026-12-14 |
-| Polymarket | politics | Psim Yogyakarta vs. Arema FC: O/U 2.5 | O/U 2.5 | 55c | 0c | -54 | -/0c | $13,783 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Helsinki be -5°C on December 14? | -5°C | 56c | 1c | -54 | 0c/2c | $6,413 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Seoul (Incheon) be 8°C on December 14? | 8°C | 54c | 0c | -54 | -/0c | $4,960 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Beijing be -1°C on December 14? | -1°C | 54c | 0c | -54 | -/0c | $2,537 | 2026-12-14 |
-| Polymarket | politics | Counter-Strike: Spectre Esports vs Lunacy Team (BO3) - European Pro League Group A | Match Winner | 46c | 100c | +53 | 100c/100c | $48,461 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Toronto be 8°C on December 14? | 8°C | 10c | 100c | +90 | 99c/100c | $4,819 | 2026-12-14 |
+| Polymarket | politics | Will Iran target a Gulf State by December 15, 2026? | December 15, 2026 | 15c | 100c | +85 | 99c/100c | $3,580 | 2026-12-16 |
+| Polymarket | politics | Will the highest temperature in Beijing be -2°C on December 14? | -2°C | 19c | 100c | +81 | 100c/100c | $4,933 | 2026-12-14 |
+| Kalshi | Science and Technology | Moonshot AI share of spend on Dec 14, 2026 (Vercel) | Above 14.8% | 79c | 1c | -78 | 0c/6c | $1,446 | 2026-12-15 |
+| Polymarket | politics | Will the highest temperature in Helsinki be -6°C on December 14? | -6°C | 22c | 100c | +77 | 100c/100c | $6,272 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Taipei be 22°C on December 14? | 22°C | 23c | 100c | +77 | 100c/100c | $9,387 | 2026-12-14 |
+| Polymarket | politics | Will Trump meet with Gadi Eisenkot by December 31, 2026? | Gadi Eisenkot | 18c | 94c | +76 | 93c/94c | $24,572 | 2027-01-01 |
+| Polymarket | politics | Will Iran target Kuwait by December 31, 2026? | December 31 | 27c | 100c | +73 | 100c/100c | $11,600 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in Wuhan be 3°C on December 14? | 3°C | 72c | 0c | -72 | -/0c | $4,382 | 2026-12-14 |
+| Polymarket | politics | Will the lowest temperature in Hong Kong be 19°C on December 14? | 19°C | 3c | 74c | +71 | 60c/89c | $1,797 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Seoul (Incheon) be 9°C on December 14? | 9°C | 31c | 100c | +69 | 100c/100c | $2,835 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Chongqing be 8°C on December 14? | 8°C | 37c | 100c | +63 | 100c/100c | $4,208 | 2026-12-14 |
+| Polymarket | politics | Will "Dr. Seuss' The Grinch" be the #2 US Netflix movie this week? | Dr. Seuss' The Grinch | 66c | 3c | -63 | 3c/4c | $2,717 | 2026-12-16 |
+| Polymarket | politics | Will the highest temperature in Karachi be 28°C on December 14? | 28°C | 38c | 100c | +62 | 100c/100c | $1,454 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Busan be 11°C on December 14? | 11°C | 38c | 100c | +62 | 100c/100c | $4,102 | 2026-12-14 |
+| Polymarket | politics | Will "Dr. Seuss' The Grinch" be the top US Netflix movie this week? | Dr. Seuss' The Grinch | 38c | 98c | +60 | 97c/99c | $9,821 | 2026-12-16 |
+| Polymarket | politics | Will FK Obolon Kyiv win on 2026-12-14? | FK Obolon Kyiv | 26c | 84c | +59 | 84c/85c | $4,363 | 2026-12-14 |
+| Polymarket | politics | Will Iran target a Gulf State by December 31, 2026? | December 31, 2026 | 41c | 100c | +59 | 100c/100c | $2,780 | 2027-01-01 |
+| Polymarket | politics | Will "Bad Day" be the top US Netflix movie this week? | Bad Day | 60c | 2c | -58 | 1c/4c | $6,000 | 2026-12-16 |
+| Polymarket | politics | Will the highest temperature in Shanghai be 10°C on December 14? | 10°C | 43c | 100c | +57 | 100c/100c | $4,846 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Tokyo be 10°C on December 14? | 10°C | 42c | 99c | +57 | 98c/100c | $3,528 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Seoul (Incheon) be 8°C on December 14? | 8°C | 56c | 0c | -56 | -/0c | $4,960 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Kuala Lumpur be 34°C on December 14? | 34°C | 56c | 0c | -55 | -/0c | $1,854 | 2026-12-14 |
+| Polymarket | politics | Will Polymarket mindshare hit 90% by December 31? | 90% | 38c | 93c | +55 | 89c/96c | $4,952 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in Lucknow be 21°C on December 14? | 21°C | 55c | 0c | -55 | -/0c | $4,152 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Taipei be 23°C on December 14? | 23°C | 55c | 0c | -55 | -/0c | $3,575 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Beijing be -1°C on December 14? | -1°C | 55c | 0c | -55 | -/0c | $2,528 | 2026-12-14 |
+| Polymarket | politics | Counter-Strike: Spectre Esports vs Lunacy Team (BO3) - European Pro League Group A | Match Winner | 46c | 100c | +53 | 100c/100c | $61,688 | 2026-12-14 |
 | Polymarket | politics | Will the highest temperature in Chongqing be 9°C on December 14? | 9°C | 53c | 0c | -53 | 0c/0c | $3,009 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Chengdu be 8°C on December 14? | 8°C | 48c | 100c | +52 | 100c/100c | $5,910 | 2026-12-14 |
-| Polymarket | politics | Will any AI model reach 1900 WebDev Arena Score by March 31, 2027? | 1900 | 48c | 100c | +51 | 100c/100c | $2,649 | 2027-04-01 |
-| Kalshi | Science and Technology | Open vs. Closed Token Volume (open weights share) in Dec 13, 2026 | Above 57.3% | 52c | 1c | -51 | 0c/1c | $3,838 | 2026-12-14 |
-| Polymarket | politics | Counter-Strike: Spectre Esports vs Lunacy Team - Map 1 Winner | Map 1 Winner | 50c | 100c | +50 | 100c/100c | $36,513 | 2026-12-14 |
-| Polymarket | politics | Counter-Strike: Spectre Esports vs Lunacy Team - Map 2 Winner | Map 2 Winner | 50c | 100c | +50 | 100c/100c | $32,089 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Hong Kong be 23°C on December 14? | 23°C | 50c | 100c | +50 | 100c/100c | $7,261 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Taipei be 23°C on December 14? | 23°C | 50c | 0c | -50 | -/0c | $3,617 | 2026-12-14 |
-| Polymarket | politics | Psim Yogyakarta vs. Arema FC: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 50c | 100c | +50 | 100c/100c | $2,611 | 2026-12-14 |
-| Polymarket | politics | Will any AI model reach 1890 WebDev Arena Score by March 31, 2027? | 1890 | 50c | 99c | +50 | 99c/100c | $1,387 | 2027-04-01 |
-| Polymarket | politics | Will the highest temperature in Karachi be 27°C on December 14? | 27°C | 49c | 0c | -49 | -/0c | $2,019 | 2026-12-14 |
-| Polymarket | politics | Will Iran target an Arab country by December 31, 2026? | December 31 | 52c | 100c | +48 | 99c/100c | $3,396 | 2027-01-01 |
-| Polymarket | politics | Will the highest temperature in Busan be 10°C on December 14? | 10°C | 48c | 0c | -48 | -/0c | $5,169 | 2026-12-14 |
-| Polymarket | politics | Will any AI model reach 1875 WebDev Arena Score by March 31, 2027? | 1875 | 52c | 100c | +47 | 100c/100c | $4,135 | 2027-04-01 |
-| Polymarket | politics | Will OpenAI have the best Code Arena | WebDev AI at the end of December 2026? | OpenAI | 40c | 87c | +47 | 83c/91c | $1,554 | 2027-01-01 |
-| Polymarket | politics | Spread: Psim Yogyakarta (-3.5) | Psim Yogyakarta (-3.5) | 47c | 0c | -47 | -/0c | $1,666 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Qingdao be 0°C on December 14? | 0°C | 54c | 100c | +46 | 99c/100c | $2,168 | 2026-12-14 |
-| Polymarket | politics | ICC Cricket World Cup Qualifiers Playoff: Nepal vs Canada |  | 55c | 100c | +46 | 100c/100c | $25,314 | 2026-12-21 |
-| Polymarket | politics | Will Iran target Iraq by December 31, 2026? | December 31 | 50c | 96c | +46 | 95c/96c | $2,092 | 2027-01-01 |
-| Polymarket | politics | Will the highest temperature in Singapore be 33°C on December 14? | 33°C | 56c | 100c | +44 | 100c/100c | $1,410 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Moscow be -4°C on December 14? | -4°C | 42c | 0c | -42 | -/0c | $1,753 | 2026-12-14 |
-| Kalshi | Science and Technology | Anthropic share of spend on Dec 14, 2026 (Vercel) | Above 48.6% | 18c | 60c | +42 | 46c/94c | $1,043 | 2026-12-15 |
-| Polymarket | politics | Will the highest temperature in Shanghai be 11°C on December 14? | 11°C | 42c | 0c | -42 | -/0c | $5,104 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Lucknow be 21°C on December 14? | 21°C | 42c | 0c | -42 | 0c/0c | $4,411 | 2026-12-14 |
-| Polymarket | politics | Ethereum Up or Down - December 14, 4:00AM-8:00AM ET |  | 50c | 8c | -42 | 7c/10c | $5,192 | 2026-12-14 |
-| Polymarket | politics | Games Total: O/U 4.5 | O/U 4.5 Games | 50c | 91c | +41 | 84c/97c | $55,832 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Chengdu be 7°C on December 14? | 7°C | 40c | 0c | -40 | -/0c | $6,493 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Tokyo be 11°C on December 14? | 11°C | 42c | 1c | -40 | 0c/2c | $2,266 | 2026-12-14 |
-| Polymarket | politics | Will Polymarket mindshare hit 80% by December 31? | 80% | 55c | 94c | +40 | 91c/97c | $4,180 | 2027-01-01 |
-| Polymarket | politics | Will the highest temperature in Lucknow be 20°C on December 14? | 20°C | 42c | 4c | -39 | 1c/6c | $3,699 | 2026-12-14 |
-| Polymarket | politics | Nonthaburi 4: Karan Singh vs Robert Strombachs |  | 38c | 0c | -38 | -/0c | $35,228 | 2026-12-21 |
-| Polymarket | politics | Will the highest temperature in Toronto be 7°C on December 14? | 7°C | 38c | 0c | -38 | -/0c | $3,749 | 2026-12-14 |
-| Polymarket | politics | Spread: CF Estrela da Amadora (-3.5) | CF Estrela da Amadora (-3.5) | 50c | 12c | -38 | -/23c | $2,604 | 2026-12-20 |
-| Polymarket | politics | Will Elon Musk post 65-89 tweets from December 12 to December 14, 2026? | 65-89 | 38c | 74c | +36 | 74c/75c | $32,463 | 2026-12-14 |
-| Polymarket | politics | Russia x Ukraine prisoner exchange by December 15, 2026? | December 15 | 56c | 93c | +36 | 92c/94c | $20,469 | 2026-12-16 |
-| Polymarket | politics | Will Polymarket mindshare hit 75% by December 31? | 75% | 59c | 96c | +36 | 93c/99c | $1,843 | 2027-01-01 |
-| Polymarket | politics | Next Claude Sonnet (5.6+) released by December 31, 2026? | December 31 | 67c | 32c | -36 | 31c/32c | $5,461 | 2027-01-01 |
-| Polymarket | politics | Will "Trinity: Season 1" be the top global Netflix show this week? | Trinity: Season 1 | 62c | 97c | +35 | 96c/98c | $4,236 | 2026-12-16 |
-| Polymarket | politics | Will the price of Bitcoin be above $48,000 on December 14? | 48,000 | 46c | 12c | -34 | 11c/12c | $20,875 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Paris be 11°C on December 14? | 11°C | 52c | 0c | -52 | -/0c | $3,076 | 2026-12-14 |
+| Polymarket | politics | Will "Pride and Prejudice: Limited Series" be the #2 global Netflix show this week? | Pride and Prejudice: Limited Series | 38c | 89c | +52 | 88c/90c | $2,931 | 2026-12-16 |
+| Kalshi | Science and Technology | Open vs. Closed Token Volume (open weights share) in Dec 13, 2026 | Above 57.3% | 52c | 1c | -51 | 0c/1c | $3,931 | 2026-12-14 |
+| Polymarket | politics | Counter-Strike: Spectre Esports vs Lunacy Team - Map 2 Winner | Map 2 Winner | 50c | 100c | +50 | 100c/100c | $49,602 | 2026-12-14 |
+| Polymarket | politics | Will Polymarket mindshare hit 85% by December 31? | 85% | 36c | 86c | +50 | 76c/96c | $2,240 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in Karachi be 27°C on December 14? | 27°C | 50c | 0c | -50 | -/0c | $1,797 | 2026-12-14 |
+| Polymarket | politics | LG Sakers vs. Seoul Thunders: O/U 167.5 | O/U 167.5 | 50c | 0c | -50 | 0c/1c | $2,164 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Hong Kong be 23°C on December 14? | 23°C | 50c | 100c | +49 | 100c/100c | $7,155 | 2026-12-14 |
+| Polymarket | politics | Game Spread: Maria Timofeeva (-6.5) vs Emma Lene (+6.5) | Limoges: Emma Lene vs Maria Timofeeva Game Spread +/-6.5 | 51c | 100c | +49 | 100c/100c | $7,375 | 2026-12-21 |
+| Polymarket | politics | Will the highest temperature in Busan be 10°C on December 14? | 10°C | 48c | 0c | -48 | -/0c | $5,110 | 2026-12-14 |
+| Polymarket | politics | Ethereum Up or Down - December 14, 4:00AM-8:00AM ET |  | 50c | 2c | -48 | 1c/3c | $12,602 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Helsinki be -5°C on December 14? | -5°C | 55c | 7c | -47 | 0c/14c | $6,423 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Shanghai be 11°C on December 14? | 11°C | 46c | 0c | -46 | -/0c | $4,812 | 2026-12-14 |
+| Polymarket | politics | Will Iran target an Arab country by December 31, 2026? | December 31 | 54c | 100c | +46 | 100c/100c | $3,358 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in Qingdao be 0°C on December 14? | 0°C | 54c | 100c | +46 | 99c/100c | $2,317 | 2026-12-14 |
+| Polymarket | politics | Counter-Strike: Spectre Esports vs Lunacy Team - Map 1 Winner | Map 1 Winner | 55c | 100c | +46 | 100c/100c | $36,513 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Paris be 12°C on December 14? | 12°C | 40c | 86c | +46 | 81c/91c | $2,006 | 2026-12-14 |
+| Polymarket | politics | Will OpenAI have the best Code Arena | WebDev AI at the end of December 2026? | OpenAI | 42c | 87c | +45 | 83c/91c | $1,554 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in Chengdu be 8°C on December 14? | 8°C | 56c | 100c | +44 | 100c/100c | $5,950 | 2026-12-14 |
+| Kalshi | Science and Technology | Anthropic share of spend on Dec 14, 2026 (Vercel) | Above 50.3% | 17c | 61c | +44 | 6c/70c | $4,657 | 2026-12-15 |
+| Polymarket | politics | Will the highest temperature in Tel Aviv be 17°C on December 14? | 17°C | 54c | 97c | +43 | 95c/98c | $3,027 | 2026-12-14 |
+| Polymarket | politics | Will "How to Fish" win Defies Description at the 2026 Steam Awards? | How to Fish | 58c | 16c | -42 | 6c/26c | $1,407 | 2027-02-01 |
+| Polymarket | politics | Will FK Epitsentr Dunaivtsi win on 2026-12-14? | FK Epitsentr Dunaivtsi | 45c | 3c | -42 | 3c/4c | $4,247 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Moscow be -4°C on December 14? | -4°C | 42c | 0c | -42 | -/0c | $1,733 | 2026-12-14 |
+| Polymarket | politics | Counter-Strike: NAVI Junior vs Prestige - Map 1 Winner | Map 1 Winner | 53c | 95c | +42 | 94c/95c | $27,199 | 2026-12-14 |
+| Polymarket | politics | LG Sakers vs. Seoul Thunders |  | 58c | 100c | +41 | 100c/100c | $41,818 | 2026-12-21 |
+| Polymarket | politics | Will the highest temperature in Toronto be 6°C on December 14? | 6°C | 42c | 0c | -41 | -/0c | $2,691 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Tokyo be 11°C on December 14? | 11°C | 41c | 1c | -40 | 0c/2c | $2,249 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Chicago be between 34-35°F on December 14? | 34-35°F | 10c | 49c | +40 | 46c/52c | $2,461 | 2026-12-14 |
+| Kalshi | Science and Technology | Anthropic share of spend on Dec 14, 2026 (Vercel) | Above 48.6% | 18c | 57c | +39 | 46c/94c | $1,243 | 2026-12-15 |
+| Kalshi | Politics | When will Trump golf this weekend? (12/11-12/13) | Not this weekend (Dec 11-13) | 40c | 1c | -39 | 0c/100c | $18,462 | 2026-12-14 |
+| Kalshi | Science and Technology | Top Coding AI this week | Claude | 48c | 10c | -38 | 0c/10c | $2,245 | 2026-12-14 |
+| Polymarket | politics | Spread: CF Estrela da Amadora (-3.5) | CF Estrela da Amadora (-3.5) | 50c | 12c | -38 | -/24c | $2,604 | 2026-12-20 |
+| Polymarket | politics | FK Obolon Kyiv vs. FK Epitsentr Dunaivtsi: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 64c | 100c | +36 | 100c/100c | $1,504 | 2026-12-14 |
+| Polymarket | politics | Will Elon Musk post 65-89 tweets from December 12 to December 14, 2026? | 65-89 | 38c | 74c | +36 | 74c/75c | $33,367 | 2026-12-14 |
+| Polymarket | politics | Will Iran target Iraq by December 31, 2026? | December 31 | 54c | 90c | +36 | 84c/95c | $1,721 | 2027-01-01 |
+| Polymarket | politics | FK Obolon Kyiv vs. FK Epitsentr Dunaivtsi: O/U 4.5 | O/U 4.5 | 50c | 14c | -36 | 13c/15c | $1,720 | 2026-12-14 |
+| Polymarket | politics | Russia x Ukraine major prisoner exchange by December 15, 2026? | December 15 | 28c | 64c | +36 | 63c/65c | $16,094 | 2026-12-16 |
+| Polymarket | politics | Next Claude Sonnet (5.6+) released by December 31, 2026? | December 31 | 67c | 32c | -36 | 31c/32c | $5,441 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in Toronto be 7°C on December 14? | 7°C | 34c | 0c | -34 | -/0c | $3,729 | 2026-12-14 |
+| Kalshi | Politics | When will Trump golf this weekend? (12/11-12/13) | Dec 13 | 65c | 99c | +34 | 0c/100c | $18,813 | 2026-12-14 |
+| Polymarket | politics | Russia x Ukraine prisoner exchange by December 15, 2026? | December 15 | 56c | 90c | +34 | 90c/91c | $22,958 | 2026-12-16 |
+| Polymarket | politics | Will the highest temperature in Chengdu be 7°C on December 14? | 7°C | 34c | 0c | -34 | -/0c | $6,459 | 2026-12-14 |
+| Polymarket | politics | Will the highest temperature in Lucknow be 20°C on December 14? | 20°C | 34c | 0c | -34 | -/0c | $3,825 | 2026-12-14 |
 | Polymarket | politics | Will the highest temperature in Shenzhen be 22°C on December 14? | 22°C | 34c | 0c | -34 | -/0c | $1,515 | 2026-12-14 |
-| Polymarket | politics | Russia x Ukraine major prisoner exchange by December 15, 2026? | December 15 | 30c | 62c | +33 | 59c/66c | $16,390 | 2026-12-16 |
-| Polymarket | politics | Will the highest temperature in Toronto be 6°C on December 14? | 6°C | 33c | 0c | -33 | -/0c | $2,902 | 2026-12-14 |
-| Polymarket | politics | Will the highest temperature in Chicago be between 34-35°F on December 14? | 34-35°F | 10c | 43c | +33 | 41c/45c | $2,451 | 2026-12-14 |
+| Polymarket | politics | Will "Trinity: Season 1" be the top global Netflix show this week? | Trinity: Season 1 | 62c | 96c | +34 | 95c/97c | $5,010 | 2026-12-16 |

@@ -983,8 +983,8 @@ Favorite rule,Trump approval,2026-12-13T13:47,2026-12-13T18:17,KXTRUMPAPPROVE-26
 Favorite rule,Diesel,2026-12-13T14:17,2026-12-14T14:17,KXDIESELD-26DEC14-T5.245,"Will Diesel Price on December 14, 2026 be above $5.245?",NO,NO,0.87,11,9.66,14.7,settled,no,1,1.34
 Favorite rule,Diesel,2026-12-13T14:32,2026-12-14T14:17,KXDIESELD-26DEC14-T5.240,"Will Diesel Price on December 14, 2026 be above $5.240?",YES,YES,0.8,12,9.74,14.4,settled,yes,1,2.26
 Favorite rule,Rain,2026-12-13T14:32,,KXRAIN-26DEC13-SATX,"Will it rain in San Antonio on Dec 13, 2026?",NO,No rain,0.73,13,9.67,15.5,open,,,
-Favorite rule,Rotten Tomatoes,2026-12-13T15:02,,KXRT-ZER-40,ZERO A.D.: The Birth of Christ Rotten Tomatoes score? | Above 40,YES,YES,0.97,10,9.73,24.0,open,,,
-Favorite rule,Rotten Tomatoes,2026-12-13T15:32,,KXRT-ZER-45,ZERO A.D.: The Birth of Christ Rotten Tomatoes score? | Above 45,NO,NO,0.88,11,9.77,23.5,open,,,
+Favorite rule,Rotten Tomatoes,2026-12-13T15:02,2026-12-14T15:17,KXRT-ZER-40,ZERO A.D.: The Birth of Christ Rotten Tomatoes score? | Above 40,YES,YES,0.97,10,9.73,24.0,settled,yes,1,0.27
+Favorite rule,Rotten Tomatoes,2026-12-13T15:32,2026-12-14T15:17,KXRT-ZER-45,ZERO A.D.: The Birth of Christ Rotten Tomatoes score? | Above 45,NO,NO,0.88,11,9.77,23.5,settled,no,1,1.23
 Polymarket favorite,Polymarket: sports v3,2026-12-13T16:02,2026-12-13T23:32,7442042,Elon Phoenix vs. Norfolk State Spartans (W),0,Elon Phoenix,0.83,12,10.06,3.0,settled,Elon Phoenix,1,1.94
 Polymarket favorite,Polymarket: sports v3,2026-12-13T16:02,2026-12-13T23:17,7442058,Drake Bulldogs vs. North Dakota Fighting Hawks (W),0,Drake Bulldogs,0.88,11,9.75,3.0,settled,Drake Bulldogs,1,1.25
 Polymarket favorite,Polymarket: sports v3,2026-12-13T16:02,2026-12-13T23:02,7442064,High Point Panthers vs. James Madison Dukes (W),1,James Madison Dukes,0.89,11,9.85,3.0,settled,James Madison Dukes,1,1.15

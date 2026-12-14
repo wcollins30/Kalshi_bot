@@ -937,7 +937,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-13T03:32,2026-12-13T23:02,7441
 Polymarket favorite,Polymarket: sports v3,2026-12-13T03:47,2026-12-13T21:47,7441955,Bryant Bulldogs vs. Central Connecticut State Blue Devils (W),0,Bryant Bulldogs,0.92,10,9.24,14.2,settled,Bryant Bulldogs,1,0.76
 Polymarket favorite,Polymarket: sports v3,2026-12-13T04:02,2026-12-13T22:17,7441970,Howard Bison vs. Fairfield Stags (W),1,Fairfield Stags,0.97,10,9.71,14.0,settled,Fairfield Stags,1,0.29
 Polymarket favorite,Polymarket: sports v3,2026-12-13T04:02,,7441983,Austin Peay Governors vs. Murray State Racers (W),1,Murray State Racers,0.9,11,9.96,16.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-13T04:02,,7441987,Louisiana-Lafayette Ragin' Cajuns vs. Tulane Green Wave (W),1,Tulane Green Wave,0.97,10,9.71,16.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-13T04:02,2026-12-14T00:02,7441987,Louisiana-Lafayette Ragin' Cajuns vs. Tulane Green Wave (W),1,Tulane Green Wave,0.97,10,9.71,16.0,settled,Tulane Green Wave,1,0.29
 Polymarket favorite,Polymarket: sports v3,2026-12-13T04:02,2026-12-13T22:47,7442017,Mercer Bears vs. Bellarmine Knights (W),0,Mercer Bears,0.84,11,9.33,14.0,settled,Mercer Bears,1,1.67
 Polymarket favorite,Polymarket: sports v3,2026-12-13T04:02,2026-12-13T22:32,7442021,Valparaiso Beacons vs. Eastern Michigan Eagles (W),1,Eastern Michigan Eagles,0.9,11,9.96,14.0,settled,Eastern Michigan Eagles,1,1.04
 Polymarket favorite,Polymarket: sports v3,2026-12-13T04:02,2026-12-13T23:02,7442036,Temple Owls vs. St. John's Red Storm (W),1,St. John's Red Storm,0.84,11,9.33,15.0,settled,St. John's Red Storm,1,1.67
@@ -989,11 +989,11 @@ Polymarket favorite,Polymarket: sports v3,2026-12-13T16:02,2026-12-13T23:32,7442
 Polymarket favorite,Polymarket: sports v3,2026-12-13T16:02,2026-12-13T23:17,7442058,Drake Bulldogs vs. North Dakota Fighting Hawks (W),0,Drake Bulldogs,0.88,11,9.75,3.0,settled,Drake Bulldogs,1,1.25
 Polymarket favorite,Polymarket: sports v3,2026-12-13T16:02,2026-12-13T23:02,7442064,High Point Panthers vs. James Madison Dukes (W),1,James Madison Dukes,0.89,11,9.85,3.0,settled,James Madison Dukes,1,1.15
 Polymarket favorite,Polymarket: sports v3,2026-12-13T16:02,2026-12-13T23:02,7442072,Clemson Tigers vs. Wake Forest Demon Deacons (W),0,Clemson Tigers,0.81,12,9.83,3.0,settled,Clemson Tigers,1,2.17
-Polymarket favorite,Polymarket: sports v3,2026-12-13T17:02,,7442105,East Texas A&M Lions vs. Louisiana Tech Bulldogs (W),1,Louisiana Tech Bulldogs,0.95,10,9.53,3.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-13T17:02,,7442119,Memphis Tigers vs. Bradley Braves (W),0,Memphis Tigers,0.7,14,10.01,3.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-13T17:02,2026-12-14T00:02,7442105,East Texas A&M Lions vs. Louisiana Tech Bulldogs (W),1,Louisiana Tech Bulldogs,0.95,10,9.53,3.0,settled,Louisiana Tech Bulldogs,1,0.48
+Polymarket favorite,Polymarket: sports v3,2026-12-13T17:02,2026-12-14T00:02,7442119,Memphis Tigers vs. Bradley Braves (W),0,Memphis Tigers,0.7,14,10.01,3.0,settled,Memphis Tigers,1,3.99
 Polymarket favorite,Polymarket: sports v3,2026-12-13T17:02,,7442144,Texas Tech Red Raiders vs. Mississippi State Bulldogs (W),1,Mississippi State Bulldogs,0.83,12,10.06,3.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T17:02,,7442179,Stanford Cardinal vs. California Golden Bears (W),1,California Golden Bears,0.93,10,9.34,4.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-13T17:17,,7442098,Miami (OH) RedHawks vs. Western Kentucky Hilltoppers (W),0,Miami (OH) RedHawks,0.85,11,9.43,2.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-13T17:17,2026-12-14T00:02,7442098,Miami (OH) RedHawks vs. Western Kentucky Hilltoppers (W),0,Miami (OH) RedHawks,0.85,11,9.43,2.7,settled,Miami (OH) RedHawks,1,1.57
 Polymarket favorite,Polymarket: sports v3,2026-12-13T17:17,,7442173,Oregon Ducks vs. Oregon State Beavers (W),0,Oregon Ducks,0.82,12,9.95,3.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-13T17:17,,7442185,Santa Clara Broncos vs. Boise State Broncos (W),0,Santa Clara Broncos,0.82,12,9.95,3.7,open,,,
 Favorite rule,Trump approval,2026-12-13T18:02,,KXTRUMPAPPROVE-26DEC14-A38.6,"Will Trump's RCP approval average be above 38.6 on Dec 14, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
@@ -1045,3 +1045,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-13T23:02,,7509494,Spread: Pack
 Polymarket favorite,Polymarket: sports v3,2026-12-13T23:02,,7509495,Spread: Packers (-7.5),1,Bills,0.83,12,10.06,2.3,open,,,
 Gas trader,Gas daily (national),2026-12-13T23:31,,KXAAAGASD-26DEC14-3.4200,Above 3.4200,NO,NO,0.98,10,9.82,,open,,,
 Favorite rule,TSA daily,2026-12-13T23:32,,KXTSAD-26DEC13-T2500000,"At least 2,500,000 passengers TSA passenger screenings on December 13, 2026?",NO,NO,0.72,13,9.55,12.4,open,,,
+Favorite rule,Trump approval,2026-12-14T00:02,,KXTRUMPAPPROVE-26DEC14-U38.0,"Will Trump's RCP approval average be below 38.0 on Dec 14, 2026?",NO,NO,0.86,11,9.56,17.9,open,,,
+Polymarket favorite,Polymarket: economics,2026-12-14T00:02,,5673503,Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?,YES,Yes,0.92,10,9.21,24.0,open,,,
+Polymarket favorite,Polymarket: economics,2026-12-14T00:02,,5673504,Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?,NO,No,0.92,10,9.21,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-14T00:02,,7469667,Nets vs. Pistons,1,Pistons,0.73,13,9.67,24.0,open,,,

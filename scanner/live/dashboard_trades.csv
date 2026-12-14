@@ -996,7 +996,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-13T17:02,2026-12-14T01:17,7442
 Polymarket favorite,Polymarket: sports v3,2026-12-13T17:17,2026-12-14T00:02,7442098,Miami (OH) RedHawks vs. Western Kentucky Hilltoppers (W),0,Miami (OH) RedHawks,0.85,11,9.43,2.7,settled,Miami (OH) RedHawks,1,1.57
 Polymarket favorite,Polymarket: sports v3,2026-12-13T17:17,2026-12-14T01:32,7442173,Oregon Ducks vs. Oregon State Beavers (W),0,Oregon Ducks,0.82,12,9.95,3.7,settled,Oregon State Beavers,0,-9.95
 Polymarket favorite,Polymarket: sports v3,2026-12-13T17:17,2026-12-14T01:02,7442185,Santa Clara Broncos vs. Boise State Broncos (W),0,Santa Clara Broncos,0.82,12,9.95,3.7,settled,Santa Clara Broncos,1,2.05
-Favorite rule,Trump approval,2026-12-13T18:02,,KXTRUMPAPPROVE-26DEC14-A38.6,"Will Trump's RCP approval average be above 38.6 on Dec 14, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
+Favorite rule,Trump approval,2026-12-13T18:02,2026-12-14T18:17,KXTRUMPAPPROVE-26DEC14-A38.6,"Will Trump's RCP approval average be above 38.6 on Dec 14, 2026?",NO,NO,0.98,10,9.82,23.9,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-13T18:02,2026-12-14T03:02,7442242,Navy Midshipmen vs. Virginia Cavaliers (W),1,Virginia Cavaliers,0.97,10,9.71,5.0,settled,Virginia Cavaliers,1,0.29
 Polymarket favorite,Polymarket: sports v3,2026-12-13T18:02,2026-12-14T03:47,7442247,Colorado State Rams vs. Arizona State Sun Devils (W),1,Arizona State Sun Devils,0.93,10,9.34,5.5,settled,Arizona State Sun Devils,1,0.66
 Polymarket favorite,Polymarket: sports v3,2026-12-13T18:02,2026-12-13T23:02,7442252,Celtics vs. Nets,0,Celtics,0.74,13,9.79,2.0,settled,Celtics,1,3.21
@@ -1007,16 +1007,16 @@ Polymarket favorite,Polymarket: sports v3,2026-12-13T18:02,2026-12-14T00:47,7442
 Favorite rule,TSA weekly,2026-12-13T18:17,2026-12-14T14:02,KXTSAW-26DEC13-A2.30,Will more than 2300000 people be **screened by the TSA** on average this week? | 2.3 million,NO,NO,0.98,10,9.82,10.7,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-13T18:32,2026-12-14T01:17,7442153,East Tennessee State Buccaneers vs. Southern Indiana Screaming Eagles (W),1,Southern Indiana Screaming Eagles,0.77,12,9.38,2.5,settled,Southern Indiana Screaming Eagles,1,2.62
 Polymarket favorite,Polymarket: sports v3,2026-12-13T18:32,2026-12-14T01:02,7442166,UC Santa Barbara Gauchos vs. UNLV Runnin' Rebels (W),1,UNLV Runnin' Rebels,0.76,13,10.04,2.5,settled,UNLV Runnin' Rebels,1,2.96
-Favorite rule,Trump approval,2026-12-13T18:47,,KXTRUMPAPPROVE-26DEC14-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 14, 2026?",NO,NO,0.97,10,9.73,23.2,open,,,
+Favorite rule,Trump approval,2026-12-13T18:47,2026-12-14T18:17,KXTRUMPAPPROVE-26DEC14-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 14, 2026?",NO,NO,0.97,10,9.73,23.2,settled,no,1,0.27
 Favorite rule,TSA daily,2026-12-13T18:47,2026-12-14T14:17,KXTSAD-26DEC13-T2600000,"At least 2,600,000 passengers TSA passenger screenings on December 13, 2026?",NO,NO,0.98,10,9.82,17.2,settled,no,1,0.18
-Favorite rule,Trump approval,2026-12-13T19:02,,KXTRUMPAPPROVE-26DEC14-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 14, 2026?",NO,NO,0.89,11,9.87,22.9,open,,,
-Favorite rule,Trump approval,2026-12-13T19:02,,KXTRUMPAPPROVE-26DEC14-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 14, 2026?",NO,NO,0.91,10,9.16,22.9,open,,,
-Favorite rule,Trump approval,2026-12-13T19:32,,KXTRUMPAPPROVE-26DEC14-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 14, 2026?",NO,NO,0.95,10,9.54,22.4,open,,,
-Favorite rule,Trump approval,2026-12-13T19:47,,KXTRUMPAPPROVE-26DEC14-E38.6,"Will Trump's RCP approval average be exactly 38.6 on Dec 14, 2026?",NO,NO,0.92,10,9.26,22.2,open,,,
+Favorite rule,Trump approval,2026-12-13T19:02,2026-12-14T18:17,KXTRUMPAPPROVE-26DEC14-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 14, 2026?",NO,NO,0.89,11,9.87,22.9,settled,no,1,1.13
+Favorite rule,Trump approval,2026-12-13T19:02,2026-12-14T18:17,KXTRUMPAPPROVE-26DEC14-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 14, 2026?",NO,NO,0.91,10,9.16,22.9,settled,no,1,0.84
+Favorite rule,Trump approval,2026-12-13T19:32,2026-12-14T18:17,KXTRUMPAPPROVE-26DEC14-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 14, 2026?",NO,NO,0.95,10,9.54,22.4,settled,no,1,0.46
+Favorite rule,Trump approval,2026-12-13T19:47,2026-12-14T18:17,KXTRUMPAPPROVE-26DEC14-E38.6,"Will Trump's RCP approval average be exactly 38.6 on Dec 14, 2026?",NO,NO,0.92,10,9.26,22.2,settled,no,1,0.74
 Polymarket favorite,Polymarket: sports v3,2026-12-13T19:47,2026-12-14T02:17,7442217,Montana Grizzlies vs. UC Davis Aggies (W),1,UC Davis Aggies,0.72,13,9.54,2.2,settled,Montana Grizzlies,0,-9.54
 Favorite rule,Rain,2026-12-13T20:32,2026-12-14T15:47,KXRAIN-26DEC13-MIA,"Will it rain in Miami on Dec 13, 2026?",YES,Rain,0.7,14,10.01,8.5,settled,no,0,-10.01
 Rain storm filter,Rain,2026-12-13T20:32,2026-12-14T15:48,KXRAIN-26DEC13-PIT,Rain in PIT on 2026-12-13,NO,No rain,0.77,12,9.39,8.5,settled,yes,0,-9.39
-Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,,7488504,Will Kerala Blasters FC vs. Punjab FC end in a draw?,NO,No,0.73,13,9.67,17.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,2026-12-14T18:17,7488504,Will Kerala Blasters FC vs. Punjab FC end in a draw?,NO,No,0.73,13,9.67,17.5,settled,Yes,0,-9.67
 Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,2026-12-14T18:02,7488963,Spread: Kerala Blasters FC (-2.5),1,Punjab FC,0.94,10,9.43,17.5,settled,Punjab FC,1,0.57
 Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,2026-12-14T18:02,7488966,Spread: Punjab FC (-2.5),1,Kerala Blasters FC,0.96,10,9.62,17.5,settled,Kerala Blasters FC,1,0.38
 Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,2026-12-14T18:02,7488990,Kerala Blasters FC vs. Punjab FC: O/U 1.5,0,Over,0.76,13,10.04,17.5,settled,Under,0,-10.04
@@ -1024,9 +1024,9 @@ Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,2026-12-14T18:02,7488
 Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,2026-12-14T18:02,7489002,Kerala Blasters FC vs. Punjab FC: O/U 4.5,1,Under,0.87,11,9.64,17.5,settled,Under,1,1.36
 Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,2026-12-14T18:02,7489004,Kerala Blasters FC vs. Punjab FC: O/U 5.5,1,Under,0.95,10,9.53,17.5,settled,Under,1,0.48
 Polymarket favorite,Polymarket: sports v3,2026-12-13T20:32,2026-12-14T18:02,7489021,Kerala Blasters FC vs. Punjab FC: 1st Half O/U 0.5,0,Over,0.71,14,10.14,17.5,settled,Under,0,-10.14
-Favorite rule,Trump approval,2026-12-13T21:47,,KXTRUMPAPPROVE-26DEC14-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 14, 2026?",NO,NO,0.98,10,9.82,20.2,open,,,
+Favorite rule,Trump approval,2026-12-13T21:47,2026-12-14T18:17,KXTRUMPAPPROVE-26DEC14-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 14, 2026?",NO,NO,0.98,10,9.82,20.2,settled,no,1,0.18
 Gas trader,Gas daily (national),2026-12-13T22:01,2026-12-14T12:01,KXAAAGASD-26DEC14-3.4150,Above 3.4150,YES,YES,0.91,10,9.16,,settled,yes,1,0.84
-Favorite rule,Trump approval,2026-12-13T22:17,,KXTRUMPAPPROVE-26DEC14-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 14, 2026?",NO,NO,0.73,13,9.67,19.7,open,,,
+Favorite rule,Trump approval,2026-12-13T22:17,2026-12-14T18:17,KXTRUMPAPPROVE-26DEC14-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 14, 2026?",NO,NO,0.73,13,9.67,19.7,settled,yes,0,-9.67
 Polymarket favorite,Polymarket: sports v3,2026-12-13T23:02,2026-12-14T05:02,7509478,Spread: Bills (-7.5),1,Packers,0.71,14,10.14,2.3,settled,Packers,1,3.86
 Polymarket favorite,Polymarket: sports v3,2026-12-13T23:02,2026-12-14T05:02,7509479,Spread: Bills (-8.5),1,Packers,0.75,13,9.91,2.3,settled,Packers,1,3.09
 Polymarket favorite,Polymarket: sports v3,2026-12-13T23:02,2026-12-14T05:02,7509480,Spread: Bills (-9.5),1,Packers,0.76,13,10.04,2.3,settled,Packers,1,2.96
@@ -1045,7 +1045,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-13T23:02,2026-12-14T05:02,7509
 Polymarket favorite,Polymarket: sports v3,2026-12-13T23:02,2026-12-14T05:02,7509495,Spread: Packers (-7.5),1,Bills,0.83,12,10.06,2.3,settled,Bills,1,1.94
 Gas trader,Gas daily (national),2026-12-13T23:31,2026-12-14T12:01,KXAAAGASD-26DEC14-3.4200,Above 3.4200,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Favorite rule,TSA daily,2026-12-13T23:32,2026-12-14T14:17,KXTSAD-26DEC13-T2500000,"At least 2,500,000 passengers TSA passenger screenings on December 13, 2026?",NO,NO,0.72,13,9.55,12.4,settled,no,1,3.45
-Favorite rule,Trump approval,2026-12-14T00:02,,KXTRUMPAPPROVE-26DEC14-U38.0,"Will Trump's RCP approval average be below 38.0 on Dec 14, 2026?",NO,NO,0.86,11,9.56,17.9,open,,,
+Favorite rule,Trump approval,2026-12-14T00:02,2026-12-14T18:17,KXTRUMPAPPROVE-26DEC14-U38.0,"Will Trump's RCP approval average be below 38.0 on Dec 14, 2026?",NO,NO,0.86,11,9.56,17.9,settled,no,1,1.44
 Polymarket favorite,Polymarket: economics,2026-12-14T00:02,,5673503,Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?,YES,Yes,0.92,10,9.21,24.0,open,,,
 Polymarket favorite,Polymarket: economics,2026-12-14T00:02,,5673504,Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?,NO,No,0.92,10,9.21,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-14T00:02,,7469667,Nets vs. Pistons,1,Pistons,0.73,13,9.67,24.0,open,,,
@@ -1098,3 +1098,6 @@ Favorite rule,Trump approval,2026-12-14T18:02,,KXTRUMPAPPROVE-26DEC15-E38.7,"Wil
 Favorite rule,Trump approval,2026-12-14T18:02,,KXTRUMPAPPROVE-26DEC15-E38.6,"Will Trump's RCP approval average be exactly 38.6 on Dec 15, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
 Favorite rule,Trump approval,2026-12-14T18:02,,KXTRUMPAPPROVE-26DEC15-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 15, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
 Favorite rule,KXYTVIEWSW,2026-12-14T18:02,,KXYTVIEWSW-FUT26DEC13-9.0M,"Will Future have above 9M daily views at any point during December 7, 2026 - December 13, 2026?",YES,YES,0.96,10,9.63,21.0,open,,,
+Favorite rule,Trump approval,2026-12-14T18:17,,KXTRUMPAPPROVE-26DEC15-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 15, 2026?",NO,NO,0.96,10,9.63,23.7,open,,,
+Favorite rule,TSA daily,2026-12-14T18:17,,KXTSAD-26DEC14-T2100000,"At least 2,100,000 passengers TSA passenger screenings on December 14, 2026?",YES,YES,0.94,10,9.44,17.7,open,,,
+Favorite rule,KXYTVIEWSW,2026-12-14T18:17,,KXYTVIEWSW-FUT26DEC13-8.5M,"Will Future have above 8.5M daily views at any point during December 7, 2026 - December 13, 2026?",YES,YES,0.96,10,9.63,20.7,open,,,

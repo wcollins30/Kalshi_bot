@@ -1159,3 +1159,7 @@ Favorite rule,Rain,2026-12-15T13:02,,KXRAIN-26DEC15-STL,"Will it rain in St. Lou
 Rain storm filter,Rain,2026-12-15T13:02,,KXRAIN-26DEC15-STL,Rain in STL on 2026-12-15,NO,No rain,0.98,10,9.82,17.0,open,,,
 Favorite rule,Diesel,2026-12-15T13:17,,KXDIESELD-26DEC16-T5.195,"Will Diesel Price on December 16, 2026 be above $5.195?",NO,NO,0.98,10,9.82,15.7,open,,,
 Favorite rule,Diesel,2026-12-15T13:17,,KXDIESELD-26DEC16-T5.190,"Will Diesel Price on December 16, 2026 be above $5.190?",NO,NO,0.89,11,9.87,15.7,open,,,
+Favorite rule,Diesel,2026-12-15T13:47,,KXDIESELD-26DEC16-T5.180,"Will Diesel Price on December 16, 2026 be above $5.180?",YES,YES,0.75,13,9.93,15.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-15T13:47,,4518250,Doncaster Rovers FC vs. Oxford United FC: Neither team to score first?,NO,No,0.96,10,9.62,6.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-15T13:47,,4519132,Doncaster Rovers FC vs. Oxford United FC: O/U 8.5 Total Corners,0,Over,0.77,12,9.38,6.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-15T13:47,,4519148,Doncaster Rovers FC vs. Oxford United FC: Oxford United FC O/U 2.5 Corners,0,Over,0.92,10,9.24,6.0,open,,,

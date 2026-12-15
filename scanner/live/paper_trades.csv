@@ -408,3 +408,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-15T14:02:00+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC15,KXTRUMPAPPROVE-26DEC15-U38.2,"Will Trump's RCP approval average be below 38.2 on Dec 15, 2026?",NO,0.76,13,0.17,10.05,88.0,0.02,3.9,open,,,,,,,
 2026-12-15T14:17:00+00:00,KXDIESELD,KXDIESELD-26DEC16,KXDIESELD-26DEC16-T5.185,"Will Diesel Price on December 16, 2026 be above $5.185?",NO,0.76,13,0.17,10.05,1008.0,0.04,14.7,open,,,,,,,
 2026-12-15T16:17:00+00:00,KXRAIN,KXRAIN-26DEC15,KXRAIN-26DEC15-CMH,"Will it rain in Columbus on Dec 15, 2026?",NO,0.71,14,0.21,10.15,23.41,0.04,12.7,open,,,,9,0.0,42,42
+2026-12-15T17:32:01+00:00,KXTSAD,KXTSAD-26DEC15,KXTSAD-26DEC15-T2000000,"At least 2,000,000 passengers TSA passenger screenings on December 15, 2026?",NO,0.76,13,0.17,10.05,195.0,0.03,18.4,open,,,,,,,

@@ -1,8 +1,8 @@
 # Bet size test: what if the paper bets were bigger? (PAPER, data only)
 
-Updated 2026-12-15T18:02+00:00. Each paper bet is re-priced at $25/$50/$100 from the live order book.
+Updated 2026-12-15T18:17+00:00. Each paper bet is re-priced at $25/$50/$100 from the live order book.
 - **One-shot**: buy it all at once, walking up the book. **Split**: take at most half the best-price depth per 15-min check, only within 1c of the signal price, for up to ~2 hours.
-- Bets logged: 377 (27 open, 350 settled).
+- Bets logged: 377 (21 open, 356 settled).
 
 ## Fills (all logged bets)
 
@@ -26,7 +26,7 @@ Updated 2026-12-15T18:02+00:00. Each paper bet is re-priced at $25/$50/$100 from
 |---|---|---|---|---|---|---|---|---|
 | KXRAIN | 145 | $+86.27 (+6.1%) | $+223.94 (+6.3%) | $+226.44 (+6.4%) | $+448.50 (+6.3%) | $+436.85 (+6.4%) | $+816.66 (+5.8%) | $+641.09 (+5.2%) |
 | KXTSAD | 17 | $-13.21 (-8.0%) | $-33.82 (-8.1%) | $-24.68 (-6.0%) | $-74.10 (-8.8%) | $-43.41 (-5.7%) | $-155.28 (-9.2%) | $-49.89 (-3.7%) |
-| KXTRUMPAPPROVE | 69 | $-23.10 (-3.5%) | $-57.95 (-3.4%) | $-55.48 (-3.3%) | $-127.71 (-3.8%) | $-72.48 (-2.2%) | $-269.25 (-4.0%) | $-80.39 (-1.3%) |
+| KXTRUMPAPPROVE | 75 | $-32.06 (-4.4%) | $-79.91 (-4.3%) | $-77.50 (-4.3%) | $-172.20 (-4.7%) | $-116.72 (-3.3%) | $-359.91 (-4.9%) | $-170.31 (-2.6%) |
 | KXDIESELD | 38 | $+20.99 (+5.7%) | $+55.02 (+5.9%) | $+55.01 (+5.9%) | $+109.62 (+5.8%) | $+108.64 (+5.8%) | $+219.10 (+5.8%) | $+215.72 (+5.8%) |
 | KXTSAW | 3 | $-9.79 (-32.9%) | $-23.72 (-32.2%) | $-23.72 (-32.2%) | $-48.13 (-32.5%) | $-48.13 (-32.5%) | $-96.21 (-32.3%) | $-96.24 (-32.3%) |
 | KXRAIN (storm filter) | 62 | $+11.28 (+1.9%) | $+27.68 (+1.8%) | $+25.13 (+1.7%) | $+56.69 (+1.8%) | $+61.69 (+2.1%) | $+100.87 (+1.6%) | $+160.05 (+2.9%) |
@@ -35,27 +35,27 @@ Updated 2026-12-15T18:02+00:00. Each paper bet is re-priced at $25/$50/$100 from
 | KXTRUMPACTD | 1 | $+1.13 (+11.4%) | $+2.78 (+11.5%) | $+2.78 (+11.5%) | $+5.67 (+11.5%) | $+5.66 (+11.5%) | $+9.06 (+9.1%) | $+11.43 (+11.5%) |
 | KXALBUMEQUIV | 7 | $+3.13 (+4.7%) | $+8.09 (+4.7%) | $+8.20 (+4.8%) | $+16.08 (+4.7%) | $+16.68 (+4.8%) | $+30.85 (+4.8%) | $+33.10 (+4.8%) |
 | KXYTVIEWSW | 3 | $-19.08 (-65.6%) | $-47.68 (-65.6%) | $-47.68 (-65.6%) | $-97.27 (-66.0%) | $-97.27 (-66.0%) | $-196.96 (-66.1%) | $-196.46 (-66.0%) |
-| **All** | 350 | $+60.80 (+1.8%) | $+162.48 (+1.9%) | $+174.14 (+2.0%) | $+305.64 (+1.8%) | $+384.57 (+2.3%) | $+490.86 (+1.4%) | $+670.50 (+2.2%) |
+| **All** | 356 | $+51.84 (+1.5%) | $+140.52 (+1.6%) | $+152.12 (+1.8%) | $+261.15 (+1.5%) | $+340.33 (+2.0%) | $+400.20 (+1.1%) | $+580.58 (+1.9%) |
 
 ## Entry timing (same bets, $10, entered closer to the close)
 
 | Entered | Bets placed | Won | P&L | Return |
 |---|---|---|---|---|
-| As now (first chance, up to 24h) | 347 | 314 | $+79.88 | +2.4% |
-| 12h before close | 197 | 176 | $+1.67 | +0.1% |
-| 6h before close | 137 | 120 | $-65.24 | -4.9% |
+| As now (first chance, up to 24h) | 353 | 319 | $+70.92 | +2.1% |
+| 12h before close | 203 | 181 | $-5.89 | -0.3% |
+| 6h before close | 142 | 124 | $-72.59 | -5.3% |
 | 2h before close | 68 | 61 | $-13.83 | -2.1% |
 
-Only bets logged after Dec 5 with all three checkpoints (347 so far). 'late' entries keep their real price.
+Only bets logged after Dec 5 with all three checkpoints (353 so far). 'late' entries keep their real price.
 
 ## Rule variants (favorite rule, settled bets, $10 each)
 
 | Rule | Bets | Won | P&L | Return |
 |---|---|---|---|---|
-| Current rule (ex Truth Social) | 375 | 342 | $+123.01 | +3.4% |
+| Current rule (ex Truth Social) | 381 | 347 | $+114.05 | +3.1% |
 | Price 80-95c only | 165 | 152 | $+50.05 | +3.2% |
-| Rain: 'no rain' only | 292 | 268 | $+101.88 | +3.6% |
-| One bet per event on clustered markets | 301 | 275 | $+141.15 | +4.8% |
+| Rain: 'no rain' only | 298 | 273 | $+92.92 | +3.2% |
+| One bet per event on clustered markets | 302 | 276 | $+141.33 | +4.8% |
 | All three filters | 99 | 90 | $+22.69 | +2.4% |
 
 Slip = average price paid above the signal price, in cents (the edge is only ~3-4c, so 1-2c of slip is a lot).

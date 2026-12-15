@@ -561,7 +561,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-13T23:02:25+00:00,7509495,Bills vs. Packers,Spread: Packers (-7.5),sports v3,sports_fees_v3,1,Bills,0.83,12,0.102,10.06,1391.0,0.02,2.3,0,settled,Bills,1.94,2026-12-14T05:02:30+00:00
 2026-12-14T00:02:24+00:00,5673503,Central Bank of Chile decision in December,Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?,economics,economics_fees,YES,Yes,0.92,10,0.008,9.21,3003.61,0.03,24.0,3549,open,,,
 2026-12-14T00:02:24+00:00,5673504,Central Bank of Chile decision in December,Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?,economics,economics_fees,NO,No,0.92,10,0.008,9.21,100.0,0.01,24.0,643,open,,,
-2026-12-14T00:02:24+00:00,7469667,Nets vs. Pistons,Nets vs. Pistons,sports v3,sports_fees_v3,1,Pistons,0.73,13,0.1755,9.67,1069.0,0.01,24.0,1147,open,,,
+2026-12-14T00:02:24+00:00,7469667,Nets vs. Pistons,Nets vs. Pistons,sports v3,sports_fees_v3,1,Pistons,0.73,13,0.1755,9.67,1069.0,0.01,24.0,1147,settled,Nets,-9.67,2026-12-15T03:02:14+00:00
 2026-12-14T00:17:23+00:00,7469162,Northwestern State Demons vs. UT Martin Skyhawks,Northwestern State Demons vs. UT Martin Skyhawks,sports v3,sports_fees_v3,1,UT Martin Skyhawks,0.82,12,0.108,9.95,100.0,0.02,23.7,0,open,,,
 2026-12-14T00:17:23+00:00,7488988,Kerala Blasters FC vs. Punjab FC - More Markets,Kerala Blasters FC vs. Punjab FC: O/U 0.5,sports v3,sports_fees_v3,0,Over,0.94,10,0.03,9.43,1251.43,0.05,13.7,0,settled,Under,-9.43,2026-12-14T18:02:21+00:00
 2026-12-14T00:32:24+00:00,7469675,Wizards vs. Celtics,Wizards vs. Celtics,sports v3,sports_fees_v3,1,Celtics,0.8,12,0.12,9.72,1004.0,0.02,24.0,4422,open,,,
@@ -590,7 +590,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-14T05:02:30+00:00,6977306,The Voice Season 30: 3rd Place,Will Mia Knight come in third-place on The Voice season 30?,culture,culture_fees,NO,No,0.81,12,0.0228,9.74,132.0,0.02,23.9,0,open,,,
 2026-12-14T05:02:30+00:00,6977307,The Voice Season 30: 2nd Place,Will Joe Henley come in second-place on The Voice season 30?,culture,culture_fees,NO,No,0.8,12,0.024,9.62,21.0,0.04,23.9,0,open,,,
 2026-12-14T05:02:30+00:00,6977318,The Voice Season 30: 3rd Place,Will Joe Henley come in third-place on The Voice season 30?,culture,culture_fees,NO,No,0.973,10,0.0027,9.73,20.0,0.018,23.9,41,open,,,
-2026-12-14T12:47:27+00:00,7469393,Cleveland State Vikings vs. Akron Zips (W),Cleveland State Vikings vs. Akron Zips (W),sports v3,sports_fees_v3,1,Akron Zips,0.71,14,0.203,10.14,2122.0,0.04,10.2,4,open,,,
+2026-12-14T12:47:27+00:00,7469393,Cleveland State Vikings vs. Akron Zips (W),Cleveland State Vikings vs. Akron Zips (W),sports v3,sports_fees_v3,1,Akron Zips,0.71,14,0.203,10.14,2122.0,0.04,10.2,4,settled,Akron Zips,3.86,2026-12-15T03:02:14+00:00
 2026-12-14T19:47:20+00:00,4518094,Doncaster Rovers FC vs. Oxford United FC,Will Doncaster Rovers FC vs. Oxford United FC end in a draw?,sports v3,sports_fees_v3,NO,No,0.75,13,0.1625,9.91,3080.4,0.01,24.0,51,open,,,
 2026-12-14T19:47:20+00:00,4518225,Doncaster Rovers FC vs. Oxford United FC - Halftime Result,Doncaster Rovers FC leading at halftime?,sports v3,sports_fees_v3,NO,No,0.76,13,0.156,10.04,94.0,0.05,24.0,0,open,,,
 2026-12-14T19:47:20+00:00,4518228,Doncaster Rovers FC vs. Oxford United FC - Second Half Result,Doncaster Rovers FC to win the second half?,sports v3,sports_fees_v3,NO,No,0.74,13,0.169,9.79,20.0,0.04,24.0,0,open,,,

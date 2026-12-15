@@ -1048,7 +1048,7 @@ Favorite rule,TSA daily,2026-12-13T23:32,2026-12-14T14:17,KXTSAD-26DEC13-T250000
 Favorite rule,Trump approval,2026-12-14T00:02,2026-12-14T18:17,KXTRUMPAPPROVE-26DEC14-U38.0,"Will Trump's RCP approval average be below 38.0 on Dec 14, 2026?",NO,NO,0.86,11,9.56,17.9,settled,no,1,1.44
 Polymarket favorite,Polymarket: economics,2026-12-14T00:02,,5673503,Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?,YES,Yes,0.92,10,9.21,24.0,open,,,
 Polymarket favorite,Polymarket: economics,2026-12-14T00:02,,5673504,Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?,NO,No,0.92,10,9.21,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-14T00:02,,7469667,Nets vs. Pistons,1,Pistons,0.73,13,9.67,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-14T00:02,2026-12-15T03:02,7469667,Nets vs. Pistons,1,Pistons,0.73,13,9.67,24.0,settled,Nets,0,-9.67
 Polymarket favorite,Polymarket: sports v3,2026-12-14T00:17,,7469162,Northwestern State Demons vs. UT Martin Skyhawks,1,UT Martin Skyhawks,0.82,12,9.95,23.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-14T00:17,2026-12-14T18:02,7488988,Kerala Blasters FC vs. Punjab FC: O/U 0.5,0,Over,0.94,10,9.43,13.7,settled,Under,0,-9.43
 Polymarket favorite,Polymarket: sports v3,2026-12-14T00:32,,7469675,Wizards vs. Celtics,1,Celtics,0.8,12,9.72,24.0,open,,,
@@ -1086,7 +1086,7 @@ Favorite rule,Rain,2026-12-14T06:17,,KXRAIN-26DEC14-OKC,"Will it rain in Oklahom
 Favorite rule,Rain,2026-12-14T06:32,,KXRAIN-26DEC14-PVD,"Will it rain in Providence on Dec 14, 2026?",YES,Rain,0.97,10,9.73,22.5,open,,,
 Favorite rule,Rain,2026-12-14T08:47,,KXRAIN-26DEC14-WPB,"Will it rain in West Palm Beach on Dec 14, 2026?",YES,Rain,0.73,13,9.67,20.2,open,,,
 Favorite rule,Rain,2026-12-14T09:02,,KXRAIN-26DEC14-CHI,"Will it rain in Chicago on Dec 14, 2026?",YES,Rain,0.74,13,9.8,21.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-14T12:47,,7469393,Cleveland State Vikings vs. Akron Zips (W),1,Akron Zips,0.71,14,10.14,10.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-14T12:47,2026-12-15T03:02,7469393,Cleveland State Vikings vs. Akron Zips (W),1,Akron Zips,0.71,14,10.14,10.2,settled,Akron Zips,1,3.86
 Favorite rule,Diesel,2026-12-14T13:02,,KXDIESELD-26DEC15-T5.225,"Will Diesel Price on December 15, 2026 be above $5.225?",NO,NO,0.98,10,9.82,15.9,open,,,
 Favorite rule,Diesel,2026-12-14T13:02,,KXDIESELD-26DEC15-T5.220,"Will Diesel Price on December 15, 2026 be above $5.220?",NO,NO,0.91,10,9.16,15.9,open,,,
 Favorite rule,Diesel,2026-12-14T13:32,,KXDIESELD-26DEC15-T5.210,"Will Diesel Price on December 15, 2026 be above $5.210?",YES,YES,0.91,10,9.16,15.4,open,,,

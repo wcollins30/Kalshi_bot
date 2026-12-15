@@ -1091,7 +1091,7 @@ Favorite rule,Diesel,2026-12-14T13:02,2026-12-15T14:02,KXDIESELD-26DEC15-T5.225,
 Favorite rule,Diesel,2026-12-14T13:02,2026-12-15T14:02,KXDIESELD-26DEC15-T5.220,"Will Diesel Price on December 15, 2026 be above $5.220?",NO,NO,0.91,10,9.16,15.9,settled,no,1,0.84
 Favorite rule,Diesel,2026-12-14T13:32,2026-12-15T14:02,KXDIESELD-26DEC15-T5.210,"Will Diesel Price on December 15, 2026 be above $5.210?",YES,YES,0.91,10,9.16,15.4,settled,yes,1,0.84
 Favorite rule,Diesel,2026-12-14T13:47,2026-12-15T14:02,KXDIESELD-26DEC15-T5.205,"Will Diesel Price on December 15, 2026 be above $5.205?",YES,YES,0.98,10,9.82,15.2,settled,yes,1,0.18
-Favorite rule,TSA daily,2026-12-14T14:17,,KXTSAD-26DEC14-T2400000,"At least 2,400,000 passengers TSA passenger screenings on December 14, 2026?",NO,NO,0.87,11,9.66,21.7,open,,,
+Favorite rule,TSA daily,2026-12-14T14:17,2026-12-15T14:17,KXTSAD-26DEC14-T2400000,"At least 2,400,000 passengers TSA passenger screenings on December 14, 2026?",NO,NO,0.87,11,9.66,21.7,settled,no,1,1.34
 Favorite rule,Diesel,2026-12-14T14:32,2026-12-15T14:02,KXDIESELD-26DEC15-T5.215,"Will Diesel Price on December 15, 2026 be above $5.215?",YES,YES,0.79,12,9.62,14.4,settled,yes,1,2.38
 Favorite rule,Rain,2026-12-14T14:32,,KXRAIN-26DEC14-NOLA,"Will it rain in New Orleans on Dec 14, 2026?",YES,Rain,0.7,14,10.01,15.5,open,,,
 Favorite rule,Trump approval,2026-12-14T18:02,,KXTRUMPAPPROVE-26DEC15-E38.7,"Will Trump's RCP approval average be exactly 38.7 on Dec 15, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
@@ -1099,7 +1099,7 @@ Favorite rule,Trump approval,2026-12-14T18:02,,KXTRUMPAPPROVE-26DEC15-E38.6,"Wil
 Favorite rule,Trump approval,2026-12-14T18:02,,KXTRUMPAPPROVE-26DEC15-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 15, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
 Favorite rule,KXYTVIEWSW,2026-12-14T18:02,2026-12-15T02:32,KXYTVIEWSW-FUT26DEC13-9.0M,"Will Future have above 9M daily views at any point during December 7, 2026 - December 13, 2026?",YES,YES,0.96,10,9.63,21.0,settled,no,0,-9.63
 Favorite rule,Trump approval,2026-12-14T18:17,,KXTRUMPAPPROVE-26DEC15-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 15, 2026?",NO,NO,0.96,10,9.63,23.7,open,,,
-Favorite rule,TSA daily,2026-12-14T18:17,,KXTSAD-26DEC14-T2100000,"At least 2,100,000 passengers TSA passenger screenings on December 14, 2026?",YES,YES,0.94,10,9.44,17.7,open,,,
+Favorite rule,TSA daily,2026-12-14T18:17,2026-12-15T14:17,KXTSAD-26DEC14-T2100000,"At least 2,100,000 passengers TSA passenger screenings on December 14, 2026?",YES,YES,0.94,10,9.44,17.7,settled,yes,1,0.56
 Favorite rule,KXYTVIEWSW,2026-12-14T18:17,2026-12-15T02:32,KXYTVIEWSW-FUT26DEC13-8.5M,"Will Future have above 8.5M daily views at any point during December 7, 2026 - December 13, 2026?",YES,YES,0.96,10,9.63,20.7,settled,no,0,-9.63
 Favorite rule,Rain,2026-12-14T18:47,,KXRAIN-26DEC14-MIA,"Will it rain in Miami on Dec 14, 2026?",NO,No rain,0.7,14,10.01,10.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-14T19:47,,4518094,Will Doncaster Rovers FC vs. Oxford United FC end in a draw?,NO,No,0.75,13,9.91,24.0,open,,,
@@ -1164,3 +1164,4 @@ Polymarket favorite,Polymarket: sports v3,2026-12-15T13:47,,4518250,Doncaster Ro
 Polymarket favorite,Polymarket: sports v3,2026-12-15T13:47,,4519132,Doncaster Rovers FC vs. Oxford United FC: O/U 8.5 Total Corners,0,Over,0.77,12,9.38,6.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-15T13:47,,4519148,Doncaster Rovers FC vs. Oxford United FC: Oxford United FC O/U 2.5 Corners,0,Over,0.92,10,9.24,6.0,open,,,
 Favorite rule,Trump approval,2026-12-15T14:02,,KXTRUMPAPPROVE-26DEC15-U38.2,"Will Trump's RCP approval average be below 38.2 on Dec 15, 2026?",NO,NO,0.76,13,10.05,3.9,open,,,
+Favorite rule,Diesel,2026-12-15T14:17,,KXDIESELD-26DEC16-T5.185,"Will Diesel Price on December 16, 2026 be above $5.185?",NO,NO,0.76,13,10.05,14.7,open,,,

@@ -564,7 +564,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-14T00:02:24+00:00,7469667,Nets vs. Pistons,Nets vs. Pistons,sports v3,sports_fees_v3,1,Pistons,0.73,13,0.1755,9.67,1069.0,0.01,24.0,1147,settled,Nets,-9.67,2026-12-15T03:02:14+00:00
 2026-12-14T00:17:23+00:00,7469162,Northwestern State Demons vs. UT Martin Skyhawks,Northwestern State Demons vs. UT Martin Skyhawks,sports v3,sports_fees_v3,1,UT Martin Skyhawks,0.82,12,0.108,9.95,100.0,0.02,23.7,0,open,,,
 2026-12-14T00:17:23+00:00,7488988,Kerala Blasters FC vs. Punjab FC - More Markets,Kerala Blasters FC vs. Punjab FC: O/U 0.5,sports v3,sports_fees_v3,0,Over,0.94,10,0.03,9.43,1251.43,0.05,13.7,0,settled,Under,-9.43,2026-12-14T18:02:21+00:00
-2026-12-14T00:32:24+00:00,7469675,Wizards vs. Celtics,Wizards vs. Celtics,sports v3,sports_fees_v3,1,Celtics,0.8,12,0.12,9.72,1004.0,0.02,24.0,4422,open,,,
+2026-12-14T00:32:24+00:00,7469675,Wizards vs. Celtics,Wizards vs. Celtics,sports v3,sports_fees_v3,1,Celtics,0.8,12,0.12,9.72,1004.0,0.02,24.0,4422,settled,Celtics,2.28,2026-12-15T03:32:11+00:00
 2026-12-14T00:47:26+00:00,7469412,Alabama State Hornets vs. Southeastern Louisiana Lions (W),Alabama State Hornets vs. Southeastern Louisiana Lions (W),sports v3,sports_fees_v3,1,Southeastern Louisiana Lions,0.71,14,0.203,10.14,58.77,0.04,23.2,0,open,,,
 2026-12-14T01:02:25+00:00,7469683,Heat vs. Bulls,Heat vs. Bulls,sports v3,sports_fees_v3,0,Heat,0.74,13,0.169,9.79,162.0,0.02,24.0,2311,open,,,
 2026-12-14T01:02:25+00:00,7469684,Bucks vs. Mavericks,Bucks vs. Mavericks,sports v3,sports_fees_v3,1,Mavericks,0.72,13,0.182,9.54,3845.16,0.02,24.0,14055,open,,,

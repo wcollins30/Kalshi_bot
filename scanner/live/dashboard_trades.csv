@@ -1138,3 +1138,8 @@ Polymarket favorite,Polymarket: sports v3,2026-12-15T01:02,,4518093,Will Doncast
 Favorite rule,Trump approval,2026-12-15T04:02,,KXTRUMPAPPROVE-26DEC15-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 15, 2026?",NO,NO,0.98,10,9.82,13.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-15T04:02,,4676780,Spread: Oxford United FC (-3.5),1,Doncaster Rovers FC,0.979,10,9.8,15.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-15T04:17,,4519493,Doncaster Rovers FC vs. Oxford United FC: 1st Half O/U 2.5,1,Under,0.87,11,9.64,15.5,open,,,
+Favorite rule,Rain,2026-12-15T05:02,,KXRAIN-26DEC15-PIT,"Will it rain in Pittsburgh on Dec 15, 2026?",YES,Rain,0.95,10,9.54,24.0,open,,,
+Favorite rule,Rain,2026-12-15T05:02,,KXRAIN-26DEC15-LEX,"Will it rain in Lexington on Dec 15, 2026?",NO,No rain,0.71,14,10.15,24.0,open,,,
+Favorite rule,Rain,2026-12-15T05:02,,KXRAIN-26DEC15-DTW,"Will it rain in Detroit on Dec 15, 2026?",YES,Rain,0.93,10,9.35,24.0,open,,,
+Favorite rule,Rain,2026-12-15T05:02,,KXRAIN-26DEC15-ATL,"Will it rain in Atlanta on Dec 15, 2026?",YES,Rain,0.95,10,9.54,24.0,open,,,
+Rain storm filter,Rain,2026-12-15T05:02,,KXRAIN-26DEC15-LEX,Rain in LEX on 2026-12-15,NO,No rain,0.71,14,10.15,24.0,open,,,

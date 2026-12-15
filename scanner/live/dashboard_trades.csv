@@ -1157,3 +1157,5 @@ Polymarket favorite,Polymarket: sports v3,2026-12-15T10:47,,4519505,Doncaster Ro
 Favorite rule,Diesel,2026-12-15T13:02,,KXDIESELD-26DEC16-T5.175,"Will Diesel Price on December 16, 2026 be above $5.175?",YES,YES,0.89,11,9.87,15.9,open,,,
 Favorite rule,Rain,2026-12-15T13:02,,KXRAIN-26DEC15-STL,"Will it rain in St. Louis on Dec 15, 2026?",NO,No rain,0.98,10,9.82,17.0,open,,,
 Rain storm filter,Rain,2026-12-15T13:02,,KXRAIN-26DEC15-STL,Rain in STL on 2026-12-15,NO,No rain,0.98,10,9.82,17.0,open,,,
+Favorite rule,Diesel,2026-12-15T13:17,,KXDIESELD-26DEC16-T5.195,"Will Diesel Price on December 16, 2026 be above $5.195?",NO,NO,0.98,10,9.82,15.7,open,,,
+Favorite rule,Diesel,2026-12-15T13:17,,KXDIESELD-26DEC16-T5.190,"Will Diesel Price on December 16, 2026 be above $5.190?",NO,NO,0.89,11,9.87,15.7,open,,,

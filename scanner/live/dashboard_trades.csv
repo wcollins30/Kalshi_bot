@@ -1077,15 +1077,15 @@ Polymarket favorite,Polymarket: culture,2026-12-14T05:02,2026-12-15T06:02,697729
 Polymarket favorite,Polymarket: culture,2026-12-14T05:02,2026-12-15T06:02,6977306,Will Mia Knight come in third-place on The Voice season 30?,NO,No,0.81,12,9.74,23.9,settled,No,1,2.26
 Polymarket favorite,Polymarket: culture,2026-12-14T05:02,2026-12-15T06:02,6977307,Will Joe Henley come in second-place on The Voice season 30?,NO,No,0.8,12,9.62,23.9,settled,No,1,2.38
 Polymarket favorite,Polymarket: culture,2026-12-14T05:02,2026-12-15T06:02,6977318,Will Joe Henley come in third-place on The Voice season 30?,NO,No,0.973,10,9.73,23.9,settled,No,1,0.27
-Favorite rule,Rain,2026-12-14T06:02,,KXRAIN-26DEC14-MKE,"Will it rain in Milwaukee on Dec 14, 2026?",NO,No rain,0.96,10,9.63,24.0,open,,,
-Favorite rule,Rain,2026-12-14T06:02,,KXRAIN-26DEC14-DAL,"Will it rain in Dallas on Dec 14, 2026?",YES,Rain,0.77,12,9.39,24.0,open,,,
-Favorite rule,Rain,2026-12-14T06:02,,KXRAIN-26DEC14-BOS,"Will it rain in Boston on Dec 14, 2026?",YES,Rain,0.98,10,9.82,23.0,open,,,
-Rain storm filter,Rain,2026-12-14T06:02,,KXRAIN-26DEC14-MKE,Rain in MKE on 2026-12-14,NO,No rain,0.96,10,9.63,24.0,open,,,
-Favorite rule,Rain,2026-12-14T06:17,,KXRAIN-26DEC14-ORL,"Will it rain in Orlando on Dec 14, 2026?",YES,Rain,0.98,10,9.82,22.7,open,,,
-Favorite rule,Rain,2026-12-14T06:17,,KXRAIN-26DEC14-OKC,"Will it rain in Oklahoma City on Dec 14, 2026?",NO,No rain,0.7,14,10.01,23.7,open,,,
-Favorite rule,Rain,2026-12-14T06:32,,KXRAIN-26DEC14-PVD,"Will it rain in Providence on Dec 14, 2026?",YES,Rain,0.97,10,9.73,22.5,open,,,
-Favorite rule,Rain,2026-12-14T08:47,,KXRAIN-26DEC14-WPB,"Will it rain in West Palm Beach on Dec 14, 2026?",YES,Rain,0.73,13,9.67,20.2,open,,,
-Favorite rule,Rain,2026-12-14T09:02,,KXRAIN-26DEC14-CHI,"Will it rain in Chicago on Dec 14, 2026?",YES,Rain,0.74,13,9.8,21.0,open,,,
+Favorite rule,Rain,2026-12-14T06:02,2026-12-15T14:32,KXRAIN-26DEC14-MKE,"Will it rain in Milwaukee on Dec 14, 2026?",NO,No rain,0.96,10,9.63,24.0,settled,no,1,0.37
+Favorite rule,Rain,2026-12-14T06:02,2026-12-15T14:32,KXRAIN-26DEC14-DAL,"Will it rain in Dallas on Dec 14, 2026?",YES,Rain,0.77,12,9.39,24.0,settled,yes,1,2.61
+Favorite rule,Rain,2026-12-14T06:02,2026-12-15T14:32,KXRAIN-26DEC14-BOS,"Will it rain in Boston on Dec 14, 2026?",YES,Rain,0.98,10,9.82,23.0,settled,yes,1,0.18
+Rain storm filter,Rain,2026-12-14T06:02,2026-12-15T14:32,KXRAIN-26DEC14-MKE,Rain in MKE on 2026-12-14,NO,No rain,0.96,10,9.63,24.0,settled,no,1,0.37
+Favorite rule,Rain,2026-12-14T06:17,2026-12-15T14:32,KXRAIN-26DEC14-ORL,"Will it rain in Orlando on Dec 14, 2026?",YES,Rain,0.98,10,9.82,22.7,settled,yes,1,0.18
+Favorite rule,Rain,2026-12-14T06:17,2026-12-15T14:32,KXRAIN-26DEC14-OKC,"Will it rain in Oklahoma City on Dec 14, 2026?",NO,No rain,0.7,14,10.01,23.7,settled,no,1,3.99
+Favorite rule,Rain,2026-12-14T06:32,2026-12-15T14:32,KXRAIN-26DEC14-PVD,"Will it rain in Providence on Dec 14, 2026?",YES,Rain,0.97,10,9.73,22.5,settled,yes,1,0.27
+Favorite rule,Rain,2026-12-14T08:47,2026-12-15T14:32,KXRAIN-26DEC14-WPB,"Will it rain in West Palm Beach on Dec 14, 2026?",YES,Rain,0.73,13,9.67,20.2,settled,yes,1,3.33
+Favorite rule,Rain,2026-12-14T09:02,2026-12-15T14:32,KXRAIN-26DEC14-CHI,"Will it rain in Chicago on Dec 14, 2026?",YES,Rain,0.74,13,9.8,21.0,settled,yes,1,3.2
 Polymarket favorite,Polymarket: sports v3,2026-12-14T12:47,2026-12-15T03:02,7469393,Cleveland State Vikings vs. Akron Zips (W),1,Akron Zips,0.71,14,10.14,10.2,settled,Akron Zips,1,3.86
 Favorite rule,Diesel,2026-12-14T13:02,2026-12-15T14:02,KXDIESELD-26DEC15-T5.225,"Will Diesel Price on December 15, 2026 be above $5.225?",NO,NO,0.98,10,9.82,15.9,settled,no,1,0.18
 Favorite rule,Diesel,2026-12-14T13:02,2026-12-15T14:02,KXDIESELD-26DEC15-T5.220,"Will Diesel Price on December 15, 2026 be above $5.220?",NO,NO,0.91,10,9.16,15.9,settled,no,1,0.84
@@ -1093,7 +1093,7 @@ Favorite rule,Diesel,2026-12-14T13:32,2026-12-15T14:02,KXDIESELD-26DEC15-T5.210,
 Favorite rule,Diesel,2026-12-14T13:47,2026-12-15T14:02,KXDIESELD-26DEC15-T5.205,"Will Diesel Price on December 15, 2026 be above $5.205?",YES,YES,0.98,10,9.82,15.2,settled,yes,1,0.18
 Favorite rule,TSA daily,2026-12-14T14:17,2026-12-15T14:17,KXTSAD-26DEC14-T2400000,"At least 2,400,000 passengers TSA passenger screenings on December 14, 2026?",NO,NO,0.87,11,9.66,21.7,settled,no,1,1.34
 Favorite rule,Diesel,2026-12-14T14:32,2026-12-15T14:02,KXDIESELD-26DEC15-T5.215,"Will Diesel Price on December 15, 2026 be above $5.215?",YES,YES,0.79,12,9.62,14.4,settled,yes,1,2.38
-Favorite rule,Rain,2026-12-14T14:32,,KXRAIN-26DEC14-NOLA,"Will it rain in New Orleans on Dec 14, 2026?",YES,Rain,0.7,14,10.01,15.5,open,,,
+Favorite rule,Rain,2026-12-14T14:32,2026-12-15T14:32,KXRAIN-26DEC14-NOLA,"Will it rain in New Orleans on Dec 14, 2026?",YES,Rain,0.7,14,10.01,15.5,settled,yes,1,3.99
 Favorite rule,Trump approval,2026-12-14T18:02,,KXTRUMPAPPROVE-26DEC15-E38.7,"Will Trump's RCP approval average be exactly 38.7 on Dec 15, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
 Favorite rule,Trump approval,2026-12-14T18:02,,KXTRUMPAPPROVE-26DEC15-E38.6,"Will Trump's RCP approval average be exactly 38.6 on Dec 15, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
 Favorite rule,Trump approval,2026-12-14T18:02,,KXTRUMPAPPROVE-26DEC15-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 15, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
@@ -1101,7 +1101,7 @@ Favorite rule,KXYTVIEWSW,2026-12-14T18:02,2026-12-15T02:32,KXYTVIEWSW-FUT26DEC13
 Favorite rule,Trump approval,2026-12-14T18:17,,KXTRUMPAPPROVE-26DEC15-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 15, 2026?",NO,NO,0.96,10,9.63,23.7,open,,,
 Favorite rule,TSA daily,2026-12-14T18:17,2026-12-15T14:17,KXTSAD-26DEC14-T2100000,"At least 2,100,000 passengers TSA passenger screenings on December 14, 2026?",YES,YES,0.94,10,9.44,17.7,settled,yes,1,0.56
 Favorite rule,KXYTVIEWSW,2026-12-14T18:17,2026-12-15T02:32,KXYTVIEWSW-FUT26DEC13-8.5M,"Will Future have above 8.5M daily views at any point during December 7, 2026 - December 13, 2026?",YES,YES,0.96,10,9.63,20.7,settled,no,0,-9.63
-Favorite rule,Rain,2026-12-14T18:47,,KXRAIN-26DEC14-MIA,"Will it rain in Miami on Dec 14, 2026?",NO,No rain,0.7,14,10.01,10.2,open,,,
+Favorite rule,Rain,2026-12-14T18:47,2026-12-15T14:32,KXRAIN-26DEC14-MIA,"Will it rain in Miami on Dec 14, 2026?",NO,No rain,0.7,14,10.01,10.2,settled,no,1,3.99
 Polymarket favorite,Polymarket: sports v3,2026-12-14T19:47,,4518094,Will Doncaster Rovers FC vs. Oxford United FC end in a draw?,NO,No,0.75,13,9.91,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-14T19:47,,4518225,Doncaster Rovers FC leading at halftime?,NO,No,0.76,13,10.04,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-14T19:47,,4518228,Doncaster Rovers FC to win the second half?,NO,No,0.74,13,9.79,24.0,open,,,

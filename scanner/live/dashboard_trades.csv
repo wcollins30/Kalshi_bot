@@ -1132,8 +1132,8 @@ Polymarket favorite,Polymarket: sports v3,2026-12-14T20:32,,4676785,Doncaster Ro
 Polymarket favorite,Polymarket: sports v3,2026-12-14T21:47,,4519131,Doncaster Rovers FC vs. Oxford United FC: O/U 7.5 Total Corners,0,Over,0.83,12,10.06,22.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-14T21:47,,4519137,Doncaster Rovers FC vs. Oxford United FC: O/U 13.5 Total Corners,1,Under,0.81,12,9.83,22.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-14T21:47,,4519149,Doncaster Rovers FC vs. Oxford United FC: Oxford United FC O/U 3.5 Corners,0,Over,0.77,12,9.38,22.0,open,,,
-Gas trader,Gas daily (national),2026-12-14T22:01,,KXAAAGASD-26DEC15-3.4000,Above 3.4000,NO,NO,0.95,10,9.54,,open,,,
-Gas trader,Gas daily (national),2026-12-14T22:01,,KXAAAGASD-26DEC15-3.3950,Above 3.3950,YES,YES,0.97,10,9.73,,open,,,
+Gas trader,Gas daily (national),2026-12-14T22:01,2026-12-15T12:01,KXAAAGASD-26DEC15-3.4000,Above 3.4000,NO,NO,0.95,10,9.54,,settled,no,1,0.46
+Gas trader,Gas daily (national),2026-12-14T22:01,2026-12-15T12:01,KXAAAGASD-26DEC15-3.3950,Above 3.3950,YES,YES,0.97,10,9.73,,settled,yes,1,0.27
 Polymarket favorite,Polymarket: sports v3,2026-12-15T01:02,,4518093,Will Doncaster Rovers FC win on 2026-09-26?,NO,No,0.7,14,10.01,18.7,open,,,
 Favorite rule,Trump approval,2026-12-15T04:02,,KXTRUMPAPPROVE-26DEC15-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 15, 2026?",NO,NO,0.98,10,9.82,13.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-15T04:02,,4676780,Spread: Oxford United FC (-3.5),1,Doncaster Rovers FC,0.979,10,9.8,15.7,open,,,

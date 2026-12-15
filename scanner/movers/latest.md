@@ -1,86 +1,86 @@
-# Big movers in the last 24h (2026-12-15T16:48+00:00)
+# Big movers in the last 24h (2026-12-15T17:48+00:00)
 
-309 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
+282 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
 
 | Venue | Category | Event | Market | Day ago | Now | Move | Bid/Ask | 24h vol | Closes |
 |---|---|---|---|---|---|---|---|---|---|
-| Polymarket | politics | AI lab announces Beal conjecture solution in 2026? | Beal's Conjecture | 4c | 100c | +95 | 99c/100c | $71,993 | 2027-01-01 |
-| Polymarket | politics | Will the highest temperature in London be 15°C on December 15? | 15°C | 5c | 100c | +95 | 99c/100c | $3,355 | 2026-12-15 |
-| Polymarket | politics | Al Hazem SC vs. Al Qadisiyah Saudi Club: O/U 5.5 | O/U 5.5 | 13c | 100c | +87 | 100c/100c | $39,121 | 2026-12-15 |
-| Polymarket | politics | Will the price of Ethereum be above $1,400 on December 15? | 1,400 | 85c | 1c | -84 | 0c/2c | $27,577 | 2026-12-15 |
-| Polymarket | politics | Will the highest temperature in Atlanta be between 58-59°F on December 15? | 58-59°F | 16c | 99c | +84 | 99c/99c | $24,739 | 2026-12-15 |
-| Polymarket | politics | Will the price of Ethereum be between $1,300 and $1,400 on December 15? | 1,300-1,400 | 15c | 98c | +83 | 97c/100c | $7,400 | 2026-12-15 |
-| Polymarket | politics | Spread: Al Qadisiyah Saudi Club (-3.5) | Al Qadisiyah Saudi Club (-3.5) | 18c | 100c | +82 | 100c/100c | $2,355 | 2026-12-15 |
-| Polymarket | politics | Will the highest temperature in Madrid be 14°C on December 15? | 14°C | 21c | 100c | +79 | 100c/100c | $2,988 | 2026-12-15 |
-| Polymarket | politics | Will the price of Bitcoin be between $44,000 and $46,000 on December 15? | 44,000-46,000 | 22c | 100c | +77 | 100c/100c | $59,581 | 2026-12-15 |
-| Polymarket | politics | Al Hazem SC vs. Al Qadisiyah Saudi Club: O/U 4.5 | O/U 4.5 | 25c | 100c | +75 | 100c/100c | $19,452 | 2026-12-15 |
-| Polymarket | politics | Will Trump meet with Dario Amodei by December 31, 2026? | Dario Amodei | 9c | 84c | +75 | 79c/89c | $2,684 | 2027-01-01 |
-| Polymarket | politics | Will Salisbury FC vs. Dorking Wanderers end in a draw? | Draw (Salisbury FC vs. Dorking Wanderers) | 24c | 99c | +75 | 98c/99c | $22,630 | 2026-12-15 |
-| Polymarket | politics | Will the highest temperature in Seoul (Incheon) be 8°C on December 16? | 8°C | 19c | 94c | +74 | 92c/95c | $5,159 | 2026-12-16 |
-| Polymarket | politics | Will the price of Bitcoin be above $46,000 on December 15? | 46,000 | 74c | 0c | -73 | 0c/0c | $157,098 | 2026-12-15 |
-| Polymarket | politics | Will the highest temperature in Paris be 13°C on December 15? | 13°C | 27c | 100c | +73 | 100c/100c | $4,191 | 2026-12-15 |
-| Polymarket | politics | Will Elon Musk post 280-299 tweets from December 8 to December 15, 2026? | 280-299 | 24c | 96c | +72 | 95c/97c | $101,073 | 2026-12-15 |
-| Polymarket | politics | Spread: Al Qadisiyah Saudi Club (-2.5) | Al Qadisiyah Saudi Club (-2.5) | 28c | 100c | +72 | 100c/100c | $6,531 | 2026-12-15 |
-| Kalshi | Politics | Will Mamdani sign an executive order this week? (12/13 - 12/19) | Above 0 | 13c | 85c | +72 | 84c/93c | $5,204 | 2026-12-20 |
-| Polymarket | politics | La Paz 2: Franco Agamenone vs Alex Hernandez |  | 71c | 0c | -71 | -/0c | $36,415 | 2026-12-21 |
-| Polymarket | politics | Will the price of Ethereum be between $1,400 and $1,500 on December 15? | 1,400-1,500 | 71c | 1c | -70 | 0c/3c | $6,515 | 2026-12-15 |
-| Polymarket | politics | Will the highest temperature in London be 14°C on December 15? | 14°C | 67c | 0c | -67 | -/0c | $3,790 | 2026-12-15 |
-| Polymarket | politics | Russia x Ukraine major prisoner exchange by December 15, 2026? | December 15 | 34c | 100c | +66 | 99c/100c | $159,640 | 2026-12-16 |
-| Polymarket | politics | Will the highest temperature in Ankara be 3°C on December 15? | 3°C | 36c | 100c | +64 | 99c/100c | $3,102 | 2026-12-15 |
-| Polymarket | politics | Will the highest temperature in Seoul (Incheon) be 7°C on December 16? | 7°C | 60c | 0c | -60 | -/0c | $14,867 | 2026-12-16 |
-| Kalshi | Politics | Who will be the top ActBlue fundraiser on Dec 18, 2026? | Alexandria Ocasio-Cortez | 76c | 16c | -60 | 16c/20c | $19,934 | 2026-12-18 |
-| Polymarket | politics | Will the highest temperature in Paris be 12°C on December 15? | 12°C | 60c | 0c | -60 | -/0c | $4,747 | 2026-12-15 |
-| Polymarket | politics | Will the highest temperature in Milan be 11°C on December 15? | 11°C | 40c | 100c | +60 | 100c/100c | $2,231 | 2026-12-15 |
-| Polymarket | politics | Will Trump speak to Elon Musk by December 31? | Elon Musk | 40c | 99c | +59 | 99c/100c | $4,329 | 2027-01-01 |
-| Polymarket | politics | Will "Avengers: Doomsday" score at least 70 on the Rotten Tomatoes Tomatometer? | 70+ | 84c | 26c | -59 | 22c/29c | $10,386 | 2026-12-21 |
-| Polymarket | politics | Will the highest temperature in Miami be between 78-79°F on December 15? | 78-79°F | 36c | 94c | +59 | 90c/98c | $5,216 | 2026-12-15 |
-| Polymarket | politics | Will "Avengers: Doomsday" score at least 75 on the Rotten Tomatoes Tomatometer? | 75+ | 72c | 15c | -56 | 13c/17c | $5,126 | 2026-12-21 |
-| Polymarket | politics | Will the highest temperature in Munich be 10°C on December 15? | 10°C | 44c | 100c | +56 | 100c/100c | $3,580 | 2026-12-15 |
-| Polymarket | politics | Al Hazem SC vs. Al Qadisiyah Saudi Club: O/U 3.5 | O/U 3.5 | 44c | 100c | +55 | 100c/100c | $47,267 | 2026-12-15 |
-| Polymarket | politics | Games Total: O/U 2.5 | O/U 2.5 Games | 38c | 94c | +55 | 88c/100c | $8,672 | 2026-12-15 |
-| Polymarket | politics | Al Hazem SC vs. Al Qadisiyah Saudi Club: 1st Half O/U 1.5 | 1st Half O/U 1.5 | 46c | 100c | +54 | 100c/100c | $3,989 | 2026-12-15 |
-| Polymarket | politics | Al Hazem SC vs. Al Qadisiyah Saudi Club: 1st Half O/U 2.5 | 1st Half O/U 2.5 | 46c | 100c | +53 | 100c/100c | $6,983 | 2026-12-15 |
-| Polymarket | politics | Gwyneth Paltrow as Pepper Potts? | Gwyneth Paltrow as Pepper Potts | 55c | 1c | -53 | 0c/3c | $13,156 | 2027-07-01 |
-| Polymarket | politics | Will "Avengers: Doomsday" score at least 80 on the Rotten Tomatoes Tomatometer? | 80+ | 60c | 9c | -52 | 8c/10c | $8,647 | 2026-12-21 |
-| Polymarket | politics | Dota 2: casinOK vs Zero Tenacity - Game 1 Winner | Game 1 Winner | 51c | 0c | -51 | -/0c | $28,530 | 2026-12-15 |
-| Polymarket | politics | Will the highest temperature in Madrid be 13°C on December 15? | 13°C | 51c | 0c | -51 | -/0c | $2,792 | 2026-12-15 |
-| Polymarket | politics | Will the price of Bitcoin be between $46,000 and $48,000 on December 15? | 46,000-48,000 | 51c | 0c | -50 | 0c/1c | $41,391 | 2026-12-15 |
-| Polymarket | politics | Will the highest temperature in New York City be between 62-63°F on December 15? | 62-63°F | 35c | 86c | +50 | 80c/91c | $2,675 | 2026-12-15 |
-| Polymarket | politics | Spread: Al Qadisiyah Saudi Club (-1.5) | Al Qadisiyah Saudi Club (-1.5) | 50c | 100c | +50 | 100c/100c | $8,243 | 2026-12-15 |
-| Polymarket | politics | Robert Downey Jr. as Iron Man? | Robert Downey Jr. as Iron Man | 41c | 91c | +50 | 89c/93c | $9,218 | 2027-07-01 |
-| Polymarket | politics | Bitcoin Up or Down - December 15, 8:00AM-12:00PM ET |  | 50c | 0c | -50 | -/1c | $13,965 | 2026-12-15 |
-| Polymarket | politics | Bitcoin Up or Down - December 15, 11:45AM-11:50AM ET |  | 50c | 100c | +50 | 99c/100c | $43,002 | 2026-12-15 |
-| Polymarket | politics | GD Chaves vs. FC Porto B: O/U 0.5 | O/U 0.5 | 94c | 44c | -50 | 42c/46c | $22,480 | 2026-12-14 |
-| Polymarket | politics | Ethereum Up or Down - December 15, 8:00AM-12:00PM ET |  | 50c | 0c | -50 | -/1c | $2,544 | 2026-12-15 |
-| Polymarket | politics | Bitcoin Up or Down on December 15? |  | 50c | 0c | -49 | -/0c | $82,815 | 2026-12-15 |
-| Polymarket | politics | Solana Up or Down on December 15? |  | 50c | 0c | -49 | 0c/1c | $9,281 | 2026-12-15 |
-| Polymarket | politics | Dota 2: casinOK vs Zero Tenacity - Game 2 Winner | Game 2 Winner | 51c | 100c | +49 | 100c/100c | $52,932 | 2026-12-15 |
-| Polymarket | politics | Al Hazem SC vs. Al Qadisiyah Saudi Club: O/U 7.5 | O/U 7.5 | 49c | 0c | -49 | -/0c | $51,078 | 2026-12-15 |
-| Polymarket | politics | Ethereum Up or Down on December 15? |  | 49c | 0c | -49 | -/0c | $40,319 | 2026-12-15 |
-| Polymarket | politics | Al Hazem SC vs. Al Qadisiyah Saudi Club: O/U 6.5 | O/U 6.5 | 52c | 100c | +48 | 100c/100c | $25,309 | 2026-12-15 |
-| Polymarket | politics | Will Zcash dip to $600 by December 31, 2026? | ↓ 600 | 52c | 100c | +48 | 100c/100c | $4,057 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in London be 15°C on December 15? | 15°C | 5c | 100c | +95 | 100c/100c | $3,397 | 2026-12-15 |
+| Polymarket | politics | Will the highest temperature in Atlanta be between 58-59°F on December 15? | 58-59°F | 14c | 99c | +85 | 99c/99c | $25,124 | 2026-12-15 |
+| Polymarket | politics | Will the highest temperature in Madrid be 14°C on December 15? | 14°C | 18c | 100c | +82 | 100c/100c | $2,986 | 2026-12-15 |
+| Polymarket | politics | Will Elon Musk post 280-299 tweets from December 8 to December 15, 2026? | 280-299 | 21c | 100c | +79 | 100c/100c | $113,936 | 2026-12-15 |
+| Polymarket | politics | Will FC Porto B win on 2026-12-14? | FC Porto B | 22c | 100c | +78 | 100c/100c | $11,966 | 2026-12-14 |
+| Kalshi | Politics | Will Mamdani sign an executive order this week? (12/13 - 12/19) | Above 0 | 13c | 90c | +77 | 85c/93c | $5,749 | 2026-12-20 |
+| Polymarket | politics | Will the highest temperature in Seoul (Incheon) be 8°C on December 16? | 8°C | 18c | 94c | +76 | 92c/96c | $5,491 | 2026-12-16 |
+| Polymarket | politics | Will Salisbury FC vs. Dorking Wanderers end in a draw? | Draw (Salisbury FC vs. Dorking Wanderers) | 24c | 99c | +75 | 98c/100c | $23,047 | 2026-12-15 |
+| Polymarket | politics | Will at least 10 ships transit the Strait of Hormuz on any day by December 31, 2026? | 10+ | 27c | 100c | +73 | 100c/100c | $4,531 | 2027-01-01 |
+| Polymarket | politics | Blumenau: Federico Aguilar vs Juan Estevez |  | 30c | 100c | +70 | 99c/100c | $31,347 | 2026-12-21 |
+| Polymarket | politics | Will the highest temperature in Paris be 13°C on December 15? | 13°C | 30c | 100c | +70 | 100c/100c | $4,113 | 2026-12-15 |
+| Polymarket | politics | Will South Korea ETF (EWY) hit (LOW) $116 in December? | ↓ $116 | 10c | 77c | +68 | 74c/80c | $4,577 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in London be 14°C on December 15? | 14°C | 67c | 0c | -67 | -/0c | $3,769 | 2026-12-15 |
+| Polymarket | politics | Will the highest temperature in Ankara be 3°C on December 15? | 3°C | 34c | 100c | +65 | 99c/100c | $3,171 | 2026-12-15 |
+| Kalshi | Politics | Who will be the top ActBlue fundraiser on Dec 18, 2026? | Alexandria Ocasio-Cortez | 76c | 11c | -65 | 12c/14c | $23,098 | 2026-12-18 |
+| Polymarket | politics | Counter-Strike: Spectre Esports vs Young TigeRES - Map 2 Winner | Map 2 Winner | 64c | 0c | -64 | -/0c | $37,942 | 2026-12-15 |
+| Polymarket | politics | Will the highest temperature in Paris be 12°C on December 15? | 12°C | 62c | 0c | -62 | -/0c | $4,671 | 2026-12-15 |
+| Polymarket | politics | Will the highest temperature in Seoul (Incheon) be 7°C on December 16? | 7°C | 62c | 0c | -62 | -/0c | $14,884 | 2026-12-16 |
+| Polymarket | politics | NVIDIA (NVDA) Up or Down on December 15? |  | 67c | 6c | -61 | 3c/9c | $3,004 | 2026-12-15 |
+| Polymarket | politics | Will the highest temperature in Milan be 11°C on December 15? | 11°C | 40c | 100c | +60 | 100c/100c | $2,233 | 2026-12-15 |
+| Polymarket | politics | Will the highest temperature in Miami be between 78-79°F on December 15? | 78-79°F | 37c | 96c | +59 | 95c/98c | $20,776 | 2026-12-15 |
+| Polymarket | politics | Robert Downey Jr. as Iron Man? | Robert Downey Jr. as Iron Man | 32c | 90c | +58 | 88c/93c | $9,396 | 2027-07-01 |
+| Polymarket | politics | Will "Avengers: Doomsday" score at least 70 on the Rotten Tomatoes Tomatometer? | 70+ | 82c | 24c | -57 | 23c/26c | $12,693 | 2026-12-21 |
+| Polymarket | politics | Will South Korea ETF (EWY) hit (LOW) $114 in December? | ↓ $114 | 8c | 65c | +56 | 63c/67c | $4,414 | 2027-01-01 |
+| Polymarket | politics | Canisius Golden Griffins vs. Wright State Raiders (W) |  | 45c | 100c | +55 | 99c/100c | $27,049 | 2026-12-15 |
+| Polymarket | politics | Counter-Strike: Spectre Esports vs Young TigeRES (BO3) - ESL Challenger League Europe Finals Playoffs | Match Winner | 46c | 100c | +54 | 100c/100c | $69,765 | 2026-12-15 |
+| Polymarket | politics | Will the highest temperature in New York City be between 62-63°F on December 15? | 62-63°F | 36c | 89c | +54 | 81c/97c | $2,693 | 2026-12-15 |
+| Polymarket | politics | Will GD Chaves win on 2026-12-14? | GD Chaves | 54c | 0c | -53 | -/0c | $5,985 | 2026-12-14 |
+| Polymarket | politics | Gwyneth Paltrow as Pepper Potts? | Gwyneth Paltrow as Pepper Potts | 55c | 2c | -53 | 0c/3c | $13,143 | 2027-07-01 |
+| Polymarket | politics | Will the highest temperature in Munich be 10°C on December 15? | 10°C | 47c | 100c | +53 | 100c/100c | $3,472 | 2026-12-15 |
+| Polymarket | politics | Will the highest temperature in Madrid be 13°C on December 15? | 13°C | 53c | 0c | -53 | -/0c | $2,765 | 2026-12-15 |
+| Polymarket | politics | Will "Avengers: Doomsday" score at least 80 on the Rotten Tomatoes Tomatometer? | 80+ | 60c | 8c | -52 | 7c/9c | $9,877 | 2026-12-21 |
+| Polymarket | politics | Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: 1st Half O/U 1.5 | 1st Half O/U 1.5 | 48c | 100c | +52 | 100c/100c | $17,472 | 2026-12-15 |
+| Polymarket | politics | GD Chaves vs. FC Porto B: O/U 2.5 | O/U 2.5 | 52c | 0c | -52 | -/0c | $4,816 | 2026-12-14 |
+| Polymarket | politics | Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: 1st Half O/U 2.5 | 1st Half O/U 2.5 | 48c | 100c | +52 | 100c/100c | $8,861 | 2026-12-15 |
+| Polymarket | politics | Will "Avengers: Doomsday" score at least 75 on the Rotten Tomatoes Tomatometer? | 75+ | 67c | 16c | -51 | 13c/19c | $5,095 | 2026-12-21 |
+| Polymarket | politics | Counter-Strike: VELQOR vs XMETA (BO3) - ESL Challenger League Europe Finals Playoffs | Match Winner | 50c | 0c | -50 | -/0c | $480,858 | 2026-12-15 |
+| Polymarket | politics | Counter-Strike: VELQOR vs XMETA - Map 2 Winner | Map 2 Winner | 50c | 100c | +50 | 100c/100c | $103,512 | 2026-12-15 |
+| Polymarket | politics | Dota 2: casinOK vs Zero Tenacity - Game 2 Winner | Game 2 Winner | 50c | 100c | +50 | 100c/100c | $53,767 | 2026-12-15 |
+| Polymarket | politics | Dota 2: casinOK vs Zero Tenacity - Game 1 Winner | Game 1 Winner | 50c | 0c | -50 | -/0c | $28,530 | 2026-12-15 |
+| Polymarket | politics | Counter-Strike: VELQOR vs XMETA - Map 1 Winner | Map 1 Winner | 50c | 0c | -50 | -/0c | $17,649 | 2026-12-15 |
+| Polymarket | politics | Ethereum Up or Down - December 15, 12:45PM-12:50PM ET |  | 50c | 100c | +50 | 99c/100c | $3,949 | 2026-12-15 |
+| Polymarket | politics | Ethereum Up or Down - December 15, 12:00PM-1:00PM ET |  | 50c | 99c | +49 | 99c/100c | $2,753 | 2026-12-15 |
+| Polymarket | politics | Will South Korea ETF (EWY) hit (HIGH) $147 Week of December 14 2026? | ↑ $147 | 53c | 4c | -49 | 1c/6c | $2,393 | 2026-12-18 |
+| Polymarket | politics | Will Trump speak to Elon Musk by December 31? | Elon Musk | 50c | 99c | +49 | 99c/100c | $4,198 | 2027-01-01 |
+| Polymarket | politics | Will "Avengers: Doomsday" score at least 65 on the Rotten Tomatoes Tomatometer? | 65+ | 89c | 40c | -48 | 38c/43c | $10,764 | 2026-12-21 |
+| Polymarket | politics | Will Elon Musk post 300-319 tweets from December 8 to December 15, 2026? | 300-319 | 48c | 0c | -48 | -/0c | $103,665 | 2026-12-15 |
 | Polymarket | politics | Will Sara Nylund be the next Regional Board Chair of Region Västernorrland? | Sara Nylund | 49c | 97c | +48 | 95c/99c | $2,616 | 2026-09-14 |
-| Polymarket | politics | Al Hazem SC vs. Al Qadisiyah Saudi Club: O/U 8.5 | O/U 8.5 | 48c | 0c | -48 | -/0c | $6,472 | 2026-12-15 |
-| Polymarket | politics | Will the highest temperature in Tel Aviv be 18°C on December 15? | 18°C | 52c | 100c | +48 | 100c/100c | $3,600 | 2026-12-15 |
-| Polymarket | politics | Halle Berry as Storm? | Halle Berry as Storm | 54c | 6c | -48 | 4c/7c | $9,635 | 2027-07-01 |
-| Polymarket | politics | Will South Korea ETF (EWY) hit (HIGH) $147 Week of December 14 2026? | ↑ $147 | 51c | 4c | -47 | 0c/7c | $2,393 | 2026-12-18 |
+| Polymarket | politics | Will the highest temperature in Toronto be 3°C on December 15? | 3°C | 50c | 98c | +48 | 97c/99c | $2,434 | 2026-12-15 |
+| Polymarket | politics | Dota 2: casinOK vs Zero Tenacity (BO3) - Esports Pro Circuit  Playoffs | Match Winner | 52c | 100c | +48 | 100c/100c | $35,837 | 2026-12-15 |
+| Polymarket | politics | Will the highest temperature in Tel Aviv be 18°C on December 15? | 18°C | 52c | 100c | +48 | 100c/100c | $3,747 | 2026-12-15 |
+| Kalshi | Politics | Who will be the top ActBlue fundraiser on Dec 18, 2026? | Gina Hinojosa | 16c | 63c | +47 | 57c/61c | $15,979 | 2026-12-18 |
+| Polymarket | politics | Dota 2: V vs Inner Circle - Game 1 Winner | Game 1 Winner | 47c | 0c | -47 | -/0c | $8,550 | 2026-12-14 |
 | Polymarket | politics | Will the highest temperature in Lucknow be 20°C on December 15? | 20°C | 53c | 100c | +47 | 100c/100c | $4,282 | 2026-12-15 |
-| Polymarket | politics | FC Cartagena vs. Sevilla FC: O/U 7.5 | O/U 7.5 | 48c | 2c | -47 | 2c/2c | $2,346 | 2026-12-15 |
-| Polymarket | politics | Al Qadisiyah Saudi Club leading at halftime? | Al Qadisiyah Saudi Club | 54c | 100c | +46 | 100c/100c | $14,658 | 2026-12-15 |
-| Polymarket | politics | Will "Avengers: Doomsday" score at least 65 on the Rotten Tomatoes Tomatometer? | 65+ | 90c | 44c | -46 | 39c/48c | $9,488 | 2026-12-21 |
-| Polymarket | politics | Will El Gouna SC win on 2026-12-15? | El Gouna SC | 36c | 82c | +46 | 81c/82c | $7,968 | 2026-12-15 |
-| Polymarket | politics | Will the highest temperature in Tel Aviv be 19°C on December 15? | 19°C | 46c | 0c | -45 | -/0c | $2,512 | 2026-12-15 |
-| Polymarket | politics | Will the highest temperature in Hong Kong be 21°C on December 15? | 21°C | 55c | 100c | +45 | 100c/100c | $8,056 | 2026-12-15 |
-| Polymarket | politics | Will Variational launch a token by December 31, 2026? | December 31, 2026 | 70c | 25c | -45 | 19c/31c | $62,628 | 2027-01-01 |
-| Polymarket | politics | Will the highest temperature in Atlanta be between 60-61°F on December 15? | 60-61°F | 46c | 1c | -45 | 1c/2c | $7,964 | 2026-12-15 |
-| Polymarket | politics | Counter-Strike: Monte vs Infinite (BO1) - DraculaN Group H | Match Winner | 56c | 100c | +44 | 100c/100c | $149,121 | 2026-12-15 |
-| Polymarket | politics | Dota 2: casinOK vs Zero Tenacity (BO3) - Esports Pro Circuit  Playoffs | Match Winner | 56c | 100c | +44 | 100c/100c | $35,603 | 2026-12-15 |
-| Polymarket | politics | Will the highest temperature in Munich be 9°C on December 15? | 9°C | 44c | 0c | -44 | -/0c | $3,656 | 2026-12-15 |
-| Polymarket | politics | Will Anthropic announce a Millennium Prize solution by December 31, 2026? | December 31, 2026 | 25c | 68c | +43 | 66c/70c | $121,264 | 2027-01-01 |
-| Polymarket | politics | PDC World Championship: Ryan Searle vs Tom Sykes |  | 57c | 100c | +43 | 100c/100c | $6,016 | 2026-12-22 |
-| Polymarket | politics | Will Salisbury FC win on 2026-12-15? | Salisbury FC | 42c | 1c | -41 | 0c/2c | $14,067 | 2026-12-15 |
-| Polymarket | politics | Will Trump meet with Elon Musk by December 31, 2026? | Elon Musk | 56c | 97c | +41 | 95c/99c | $15,130 | 2027-01-01 |
-| Kalshi | Politics | Who will be the top ActBlue fundraiser on Dec 18, 2026? | Gina Hinojosa | 16c | 56c | +40 | 50c/54c | $16,027 | 2026-12-18 |
-| Polymarket | politics | Will the price of Bitcoin be above $46,000 on December 16? | 46,000 | 68c | 28c | -40 | 27c/29c | $33,262 | 2026-12-16 |
-| Polymarket | politics | Will the lowest temperature in Mexico City be 11°C on December 15? | 11°C | 40c | 0c | -40 | -/0c | $5,182 | 2026-12-15 |
-| Polymarket | politics | Will the highest temperature in New York City be between 64-65°F on December 15? | 64-65°F | 51c | 12c | -40 | 9c/14c | $2,834 | 2026-12-15 |
+| Polymarket | politics | FC Cartagena vs. Sevilla FC: O/U 7.5 | O/U 7.5 | 48c | 2c | -47 | 1c/2c | $2,346 | 2026-12-15 |
+| Polymarket | politics | Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 54c | 100c | +46 | 100c/100c | $8,555 | 2026-12-15 |
+| Polymarket | politics | Will the highest temperature in Atlanta be between 60-61°F on December 15? | 60-61°F | 47c | 1c | -46 | 0c/1c | $8,069 | 2026-12-15 |
+| Polymarket | politics | Will South Korea ETF (EWY) hit (HIGH) $148 in December? | ↑ $148 | 52c | 6c | -46 | 4c/8c | $2,152 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in Hong Kong be 21°C on December 15? | 21°C | 54c | 100c | +46 | 100c/100c | $8,064 | 2026-12-15 |
+| Polymarket | politics | PDC World Championship: Ryan Searle vs Tom Sykes |  | 54c | 100c | +46 | 99c/100c | $7,659 | 2026-12-22 |
+| Polymarket | politics | Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: Both Teams to Score | Both Teams to Score | 54c | 100c | +46 | 99c/100c | $7,578 | 2026-12-15 |
+| Polymarket | politics | Counter-Strike: Monte vs Infinite (BO1) - DraculaN Group H | Match Winner | 55c | 100c | +45 | 100c/100c | $162,733 | 2026-12-15 |
+| Polymarket | politics | Will the highest temperature in Tel Aviv be 19°C on December 15? | 19°C | 45c | 0c | -45 | -/0c | $2,512 | 2026-12-15 |
+| Polymarket | politics | Halle Berry as Storm? | Halle Berry as Storm | 50c | 6c | -44 | 5c/7c | $9,714 | 2027-07-01 |
+| Polymarket | politics | Al Ahli Saudi Club leading at halftime? | Al Ahli Saudi Club | 56c | 100c | +43 | 100c/100c | $2,340 | 2026-12-15 |
+| Polymarket | politics | Tesla (TSLA) Up or Down on December 15? |  | 50c | 94c | +43 | 91c/96c | $2,684 | 2026-12-15 |
+| Polymarket | politics | Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: 1st Half O/U 3.5 | 1st Half O/U 3.5 | 43c | 0c | -43 | -/0c | $2,162 | 2026-12-15 |
+| Polymarket | politics | Will the highest temperature in Munich be 9°C on December 15? | 9°C | 42c | 0c | -42 | -/0c | $3,654 | 2026-12-15 |
+| Polymarket | politics | Bitcoin Up or Down - December 15, 12:00PM-1:00PM ET |  | 50c | 92c | +42 | 91c/93c | $18,749 | 2026-12-15 |
+| Polymarket | politics | Games Total: O/U 2.5 | O/U 2.5 Games | 52c | 94c | +42 | 88c/100c | $8,672 | 2026-12-15 |
+| Polymarket | politics | Will the highest temperature in New York City be between 64-65°F on December 15? | 64-65°F | 51c | 10c | -42 | 3c/16c | $2,903 | 2026-12-15 |
+| Polymarket | politics | Will Salisbury FC win on 2026-12-15? | Salisbury FC | 42c | 1c | -41 | 1c/2c | $14,832 | 2026-12-15 |
+| Polymarket | politics | Will Anthropic announce a Millennium Prize solution by December 31, 2026? | December 31, 2026 | 25c | 66c | +41 | 66c/66c | $184,531 | 2027-01-01 |
+| Polymarket | politics | Will South Korea ETF (EWY) hit (HIGH) $146 in December? | ↑ $146 | 50c | 9c | -41 | 7c/12c | $2,294 | 2027-01-01 |
+| Polymarket | politics | Counter-Strike: Spectre Esports vs Young TigeRES - Map 1 Winner | Map 1 Winner | 60c | 100c | +40 | 100c/100c | $25,007 | 2026-12-15 |
+| Polymarket | politics | Will the lowest temperature in Mexico City be 11°C on December 15? | 11°C | 40c | 0c | -40 | -/0c | $5,207 | 2026-12-15 |
+| Polymarket | politics | Will the highest temperature in Miami be between 80-81°F on December 15? | 80-81°F | 42c | 2c | -39 | 1c/3c | $20,419 | 2026-12-15 |
+| Polymarket | politics | Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: O/U 6.5 | O/U 6.5 | 49c | 10c | -39 | 10c/10c | $4,776 | 2026-12-15 |
+| Polymarket | politics | Will Micron Technology, Inc. (MU) hit (HIGH) $780 in December? | ↑ $780 | 50c | 89c | +39 | 87c/91c | $3,837 | 2027-01-01 |
+| Polymarket | politics | Will South Korea ETF (EWY) hit (HIGH) $144 in December? | ↑ $144 | 50c | 12c | -39 | 10c/14c | $3,558 | 2027-01-01 |

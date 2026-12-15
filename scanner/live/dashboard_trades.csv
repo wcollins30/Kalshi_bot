@@ -1104,7 +1104,7 @@ Favorite rule,KXYTVIEWSW,2026-12-14T18:17,2026-12-15T02:32,KXYTVIEWSW-FUT26DEC13
 Favorite rule,Rain,2026-12-14T18:47,2026-12-15T14:32,KXRAIN-26DEC14-MIA,"Will it rain in Miami on Dec 14, 2026?",NO,No rain,0.7,14,10.01,10.2,settled,no,1,3.99
 Polymarket favorite,Polymarket: sports v3,2026-12-14T19:47,2026-12-15T22:02,4518094,Will Doncaster Rovers FC vs. Oxford United FC end in a draw?,NO,No,0.75,13,9.91,24.0,settled,No,1,3.09
 Polymarket favorite,Polymarket: sports v3,2026-12-14T19:47,2026-12-15T22:02,4518225,Doncaster Rovers FC leading at halftime?,NO,No,0.76,13,10.04,24.0,settled,No,1,2.96
-Polymarket favorite,Polymarket: sports v3,2026-12-14T19:47,,4518228,Doncaster Rovers FC to win the second half?,NO,No,0.74,13,9.79,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-14T19:47,2026-12-15T22:17,4518228,Doncaster Rovers FC to win the second half?,NO,No,0.74,13,9.79,24.0,settled,Yes,0,-9.79
 Polymarket favorite,Polymarket: sports v3,2026-12-14T19:47,2026-12-15T22:02,4518231,Exact Score: Doncaster Rovers FC 0 - 0 Oxford United FC?,NO,No,0.95,10,9.53,24.0,settled,No,1,0.48
 Polymarket favorite,Polymarket: sports v3,2026-12-14T19:47,2026-12-15T22:02,4518232,Exact Score: Doncaster Rovers FC 0 - 1 Oxford United FC?,NO,No,0.93,10,9.34,24.0,settled,No,1,0.66
 Polymarket favorite,Polymarket: sports v3,2026-12-14T19:47,2026-12-15T22:02,4518233,Exact Score: Doncaster Rovers FC 1 - 0 Oxford United FC?,NO,No,0.94,10,9.43,24.0,settled,Yes,0,-9.43
@@ -1162,7 +1162,7 @@ Favorite rule,Diesel,2026-12-15T13:17,,KXDIESELD-26DEC16-T5.190,"Will Diesel Pri
 Favorite rule,Diesel,2026-12-15T13:47,,KXDIESELD-26DEC16-T5.180,"Will Diesel Price on December 16, 2026 be above $5.180?",YES,YES,0.75,13,9.93,15.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-15T13:47,2026-12-15T22:02,4518250,Doncaster Rovers FC vs. Oxford United FC: Neither team to score first?,NO,No,0.96,10,9.62,6.0,settled,No,1,0.38
 Polymarket favorite,Polymarket: sports v3,2026-12-15T13:47,2026-12-15T22:02,4519132,Doncaster Rovers FC vs. Oxford United FC: O/U 8.5 Total Corners,0,Over,0.77,12,9.38,6.0,settled,Over,1,2.62
-Polymarket favorite,Polymarket: sports v3,2026-12-15T13:47,,4519148,Doncaster Rovers FC vs. Oxford United FC: Oxford United FC O/U 2.5 Corners,0,Over,0.92,10,9.24,6.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-15T13:47,2026-12-15T22:17,4519148,Doncaster Rovers FC vs. Oxford United FC: Oxford United FC O/U 2.5 Corners,0,Over,0.92,10,9.24,6.0,settled,Over,1,0.76
 Favorite rule,Trump approval,2026-12-15T14:02,2026-12-15T18:17,KXTRUMPAPPROVE-26DEC15-U38.2,"Will Trump's RCP approval average be below 38.2 on Dec 15, 2026?",NO,NO,0.76,13,10.05,3.9,settled,yes,0,-10.05
 Favorite rule,Diesel,2026-12-15T14:17,,KXDIESELD-26DEC16-T5.185,"Will Diesel Price on December 16, 2026 be above $5.185?",NO,NO,0.76,13,10.05,14.7,open,,,
 Favorite rule,Rain,2026-12-15T16:17,,KXRAIN-26DEC15-CMH,"Will it rain in Columbus on Dec 15, 2026?",NO,No rain,0.71,14,10.15,12.7,open,,,
@@ -1195,3 +1195,4 @@ Favorite rule,Trump approval,2026-12-15T20:47,,KXTRUMPAPPROVE-26DEC16-E38.4,"Wil
 Favorite rule,Trump approval,2026-12-15T20:47,,KXTRUMPAPPROVE-26DEC16-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 16, 2026?",NO,NO,0.98,10,9.82,21.2,open,,,
 Gas trader,Gas state change,2026-12-15T21:01,,KXAAAGASCDNV-26DEC16-SD,:: Above $4.3253 through $4.3353/gal,NO,NO,0.97,10,9.73,,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-15T21:17,,7495318,Central Connecticut State Blue Devils vs. Manhattan Jaspers (W),1,Manhattan Jaspers,0.78,12,9.49,2.7,open,,,
+Gas trader,Gas daily (national),2026-12-15T22:16,,KXAAAGASD-26DEC16-3.3800,Above 3.3800,NO,NO,0.86,11,9.56,,open,,,

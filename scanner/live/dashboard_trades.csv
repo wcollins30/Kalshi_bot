@@ -1053,7 +1053,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-14T00:17,,7469162,Northwestern
 Polymarket favorite,Polymarket: sports v3,2026-12-14T00:17,2026-12-14T18:02,7488988,Kerala Blasters FC vs. Punjab FC: O/U 0.5,0,Over,0.94,10,9.43,13.7,settled,Under,0,-9.43
 Polymarket favorite,Polymarket: sports v3,2026-12-14T00:32,2026-12-15T03:32,7469675,Wizards vs. Celtics,1,Celtics,0.8,12,9.72,24.0,settled,Celtics,1,2.28
 Polymarket favorite,Polymarket: sports v3,2026-12-14T00:47,,7469412,Alabama State Hornets vs. Southeastern Louisiana Lions (W),1,Southeastern Louisiana Lions,0.71,14,10.14,23.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-14T01:02,,7469683,Heat vs. Bulls,0,Heat,0.74,13,9.79,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-14T01:02,2026-12-15T04:02,7469683,Heat vs. Bulls,0,Heat,0.74,13,9.79,24.0,settled,Heat,1,3.21
 Polymarket favorite,Polymarket: sports v3,2026-12-14T01:02,2026-12-15T03:47,7469684,Bucks vs. Mavericks,1,Mavericks,0.72,13,9.54,24.0,settled,Mavericks,1,3.46
 Polymarket favorite,Polymarket: sports v3,2026-12-14T01:17,,7469766,Steelers vs. Jaguars,1,Jaguars,0.73,13,9.67,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-14T01:32,,7469159,Winthrop Eagles vs. Wyoming Cowboys,1,Wyoming Cowboys,0.979,10,9.8,24.0,open,,,
@@ -1135,3 +1135,5 @@ Polymarket favorite,Polymarket: sports v3,2026-12-14T21:47,,4519149,Doncaster Ro
 Gas trader,Gas daily (national),2026-12-14T22:01,,KXAAAGASD-26DEC15-3.4000,Above 3.4000,NO,NO,0.95,10,9.54,,open,,,
 Gas trader,Gas daily (national),2026-12-14T22:01,,KXAAAGASD-26DEC15-3.3950,Above 3.3950,YES,YES,0.97,10,9.73,,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-15T01:02,,4518093,Will Doncaster Rovers FC win on 2026-09-26?,NO,No,0.7,14,10.01,18.7,open,,,
+Favorite rule,Trump approval,2026-12-15T04:02,,KXTRUMPAPPROVE-26DEC15-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 15, 2026?",NO,NO,0.98,10,9.82,13.9,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-15T04:02,,4676780,Spread: Oxford United FC (-3.5),1,Doncaster Rovers FC,0.979,10,9.8,15.7,open,,,

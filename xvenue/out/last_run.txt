@@ -1,3 +1,3 @@
-2026-12-16T20:21+00:00 polymarket=20024 kalshi=18807 pairs=20 locked_edge>0=7
+2026-12-16T20:24+00:00 polymarket=20249 kalshi=18813 pairs=20 locked_edge>0=7
 sample kalshi: Pittsburgh wins Pittsburgh || Carolina wins Carolina || Tampa Bay wins Tampa Bay || Atlanta wins Atlanta || Washington wins Washington
 sample polymarket: Will Marine Le Pen win the 2027 French presidential election? Marine Le Pen || Will Jordan Bardella win the 2027 French presidential election? Jordan Bardella || Will Édouard Philippe win the 2027 French presidential election? Édouard Philipp || Will David Lisnard win the 2027 French presidential election? David Lisnard || Will Gabriel Attal win the 2027 French presidential election? Gabriel Attal

@@ -1193,7 +1193,7 @@ Polymarket favorite,Polymarket: no fee,2026-12-15T20:17,,7397286,NATO downs anot
 Favorite rule,Trump approval,2026-12-15T20:47,,KXTRUMPAPPROVE-26DEC16-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 16, 2026?",NO,NO,0.98,10,9.82,21.2,open,,,
 Favorite rule,Trump approval,2026-12-15T20:47,,KXTRUMPAPPROVE-26DEC16-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 16, 2026?",NO,NO,0.98,10,9.82,21.2,open,,,
 Favorite rule,Trump approval,2026-12-15T20:47,,KXTRUMPAPPROVE-26DEC16-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 16, 2026?",NO,NO,0.98,10,9.82,21.2,open,,,
-Gas trader,Gas state change,2026-12-15T21:01,,KXAAAGASCDNV-26DEC16-SD,:: Above $4.3253 through $4.3353/gal,NO,NO,0.97,10,9.73,,open,,,
+Gas trader,Gas state change,2026-12-15T21:01,2026-12-16T10:46,KXAAAGASCDNV-26DEC16-SD,:: Above $4.3253 through $4.3353/gal,NO,NO,0.97,10,9.73,,settled,no,1,0.27
 Polymarket favorite,Polymarket: sports v3,2026-12-15T21:17,2026-12-16T04:02,7495318,Central Connecticut State Blue Devils vs. Manhattan Jaspers (W),1,Manhattan Jaspers,0.78,12,9.49,2.7,settled,Manhattan Jaspers,1,2.51
 Gas trader,Gas daily (national),2026-12-15T22:16,,KXAAAGASD-26DEC16-3.3800,Above 3.3800,NO,NO,0.86,11,9.56,,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-15T22:47,2026-12-16T05:12,7495327,Drake Bulldogs vs. South Dakota Coyotes (W),1,South Dakota Coyotes,0.72,13,9.54,2.2,settled,Drake Bulldogs,0,-9.54

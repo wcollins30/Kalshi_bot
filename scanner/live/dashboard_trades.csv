@@ -1170,7 +1170,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-15T17:02,2026-12-15T22:02,4676
 Favorite rule,TSA daily,2026-12-15T17:32,,KXTSAD-26DEC15-T2000000,"At least 2,000,000 passengers TSA passenger screenings on December 15, 2026?",NO,NO,0.76,13,10.05,18.4,open,,,
 Polymarket favorite,Polymarket: no fee,2026-12-15T18:47,,7404322,Military action against Saudi Oil Pipeline (East-West) by December 15?,NO,No,0.95,10,9.5,10.2,open,,,
 Polymarket favorite,Polymarket: no fee,2026-12-15T18:47,,7488574,"US x Iran effective ceasefire continues through December 15, 2026?",YES,Yes,0.93,10,9.3,10.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-15T18:47,,7495057,Austin Peay Governors vs. Seattle Redhawks,1,Seattle Redhawks,0.91,10,9.14,8.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-15T18:47,2026-12-16T07:17,7495057,Austin Peay Governors vs. Seattle Redhawks,1,Seattle Redhawks,0.91,10,9.14,8.2,settled,Seattle Redhawks,1,0.85
 Polymarket favorite,Polymarket: sports v3,2026-12-15T18:47,2026-12-16T03:17,7495058,Stony Brook Seawolves vs. Ohio State Buckeyes,1,Ohio State Buckeyes,0.952,10,9.54,4.2,settled,Ohio State Buckeyes,1,0.46
 Polymarket favorite,Polymarket: sports v3,2026-12-15T18:47,2026-12-16T04:17,7495062,Texas-Rio Grande Valley Vaqueros vs. Dayton Flyers,1,Dayton Flyers,0.9,11,9.96,5.2,settled,Dayton Flyers,1,1.04
 Polymarket favorite,Polymarket: sports v3,2026-12-15T18:47,2026-12-16T06:17,7495063,Cal Poly Mustangs vs. Colorado Buffaloes,1,Colorado Buffaloes,0.94,10,9.43,7.2,settled,Colorado Buffaloes,1,0.57
@@ -1202,7 +1202,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-15T23:02,2026-12-16T04:32,7495
 Polymarket favorite,Polymarket: sports v3,2026-12-15T23:02,2026-12-16T05:12,7495394,Lamar Cardinals vs. Texas A&M-Corpus Christi Islanders (W),0,Lamar Cardinals,0.79,12,9.61,2.0,settled,Lamar Cardinals,1,2.39
 Polymarket favorite,Polymarket: sports v3,2026-12-15T23:02,2026-12-16T05:47,7495397,Montana Grizzlies vs. Utah Utes (W),1,Utah Utes,0.976,10,9.77,3.0,settled,Utah Utes,1,0.23
 Polymarket favorite,Polymarket: sports v3,2026-12-15T23:02,,7525682,Norfolk State Spartans vs. Columbia Lions,1,Columbia Lions,0.88,11,9.75,24.0,open,,,
-Polymarket favorite,Polymarket: tech,2026-12-15T23:32,,7510426,"Next Qwen Flash (3.9+) released by December 15, 2026?",NO,No,0.97,10,9.71,5.4,open,,,
+Polymarket favorite,Polymarket: tech,2026-12-15T23:32,2026-12-16T07:17,7510426,"Next Qwen Flash (3.9+) released by December 15, 2026?",NO,No,0.97,10,9.71,5.4,settled,No,1,0.29
 Polymarket favorite,Polymarket: sports v3,2026-12-15T23:32,,7525599,UT Martin Skyhawks vs. Penn State Nittany Lions,1,Penn State Nittany Lions,0.77,12,9.38,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-15T23:32,,7525613,Sacred Heart Pioneers vs. Georgetown Hoyas,1,Georgetown Hoyas,0.98,10,9.81,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-15T23:32,,7525621,Dartmouth Big Green vs. Temple Owls,1,Temple Owls,0.81,12,9.83,24.0,open,,,
@@ -1266,3 +1266,4 @@ Rain storm filter,Rain,2026-12-16T06:02,,KXRAIN-26DEC16-STL,Rain in STL on 2026-
 Polymarket favorite,Polymarket: tech,2026-12-16T06:02,,7504075,"Next Claude Opus (5.6+) released by December 16, 2026?",NO,No,0.89,11,9.85,22.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T06:02,,7525984,Austin Peay Governors vs. Lipscomb Bisons (W),0,Austin Peay Governors,0.86,11,9.54,18.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T07:02,,7525992,North Carolina A&T Aggies vs. North Carolina Central Eagles (W),0,North Carolina A&T Aggies,0.92,10,9.24,16.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-16T07:17,,7525944,Appalachian State Mountaineers vs. Marshall Thundering Herd (W),1,Marshall Thundering Herd,0.82,12,9.95,8.7,open,,,

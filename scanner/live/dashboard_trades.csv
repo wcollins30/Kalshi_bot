@@ -1138,25 +1138,25 @@ Polymarket favorite,Polymarket: sports v3,2026-12-15T01:02,2026-12-15T22:02,4518
 Favorite rule,Trump approval,2026-12-15T04:02,2026-12-15T18:17,KXTRUMPAPPROVE-26DEC15-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 15, 2026?",NO,NO,0.98,10,9.82,13.9,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-15T04:02,2026-12-15T22:02,4676780,Spread: Oxford United FC (-3.5),1,Doncaster Rovers FC,0.979,10,9.8,15.7,settled,Doncaster Rovers FC,1,0.2
 Polymarket favorite,Polymarket: sports v3,2026-12-15T04:17,2026-12-15T22:02,4519493,Doncaster Rovers FC vs. Oxford United FC: 1st Half O/U 2.5,1,Under,0.87,11,9.64,15.5,settled,Under,1,1.36
-Favorite rule,Rain,2026-12-15T05:02,,KXRAIN-26DEC15-PIT,"Will it rain in Pittsburgh on Dec 15, 2026?",YES,Rain,0.95,10,9.54,24.0,open,,,
-Favorite rule,Rain,2026-12-15T05:02,,KXRAIN-26DEC15-LEX,"Will it rain in Lexington on Dec 15, 2026?",NO,No rain,0.71,14,10.15,24.0,open,,,
-Favorite rule,Rain,2026-12-15T05:02,,KXRAIN-26DEC15-DTW,"Will it rain in Detroit on Dec 15, 2026?",YES,Rain,0.93,10,9.35,24.0,open,,,
-Favorite rule,Rain,2026-12-15T05:02,,KXRAIN-26DEC15-ATL,"Will it rain in Atlanta on Dec 15, 2026?",YES,Rain,0.95,10,9.54,24.0,open,,,
-Rain storm filter,Rain,2026-12-15T05:02,,KXRAIN-26DEC15-LEX,Rain in LEX on 2026-12-15,NO,No rain,0.71,14,10.15,24.0,open,,,
-Favorite rule,Rain,2026-12-15T06:02,,KXRAIN-26DEC15-NOLA,"Will it rain in New Orleans on Dec 15, 2026?",NO,No rain,0.97,10,9.73,24.0,open,,,
-Rain storm filter,Rain,2026-12-15T06:02,,KXRAIN-26DEC15-NOLA,Rain in NOLA on 2026-12-15,NO,No rain,0.96,10,9.63,24.0,open,,,
-Favorite rule,Rain,2026-12-15T06:17,,KXRAIN-26DEC15-CHI,"Will it rain in Chicago on Dec 15, 2026?",NO,No rain,0.98,10,9.82,23.7,open,,,
-Rain storm filter,Rain,2026-12-15T06:17,,KXRAIN-26DEC15-CHI,Rain in CHI on 2026-12-15,NO,No rain,0.98,10,9.82,23.7,open,,,
-Favorite rule,Rain,2026-12-15T07:02,,KXRAIN-26DEC15-IND,"Will it rain in Indianapolis on Dec 15, 2026?",NO,No rain,0.74,13,9.8,22.0,open,,,
+Favorite rule,Rain,2026-12-15T05:02,2026-12-16T19:02,KXRAIN-26DEC15-PIT,"Will it rain in Pittsburgh on Dec 15, 2026?",YES,Rain,0.95,10,9.54,24.0,settled,yes,1,0.46
+Favorite rule,Rain,2026-12-15T05:02,2026-12-16T19:02,KXRAIN-26DEC15-LEX,"Will it rain in Lexington on Dec 15, 2026?",NO,No rain,0.71,14,10.15,24.0,settled,yes,0,-10.15
+Favorite rule,Rain,2026-12-15T05:02,2026-12-16T19:02,KXRAIN-26DEC15-DTW,"Will it rain in Detroit on Dec 15, 2026?",YES,Rain,0.93,10,9.35,24.0,settled,yes,1,0.65
+Favorite rule,Rain,2026-12-15T05:02,2026-12-16T19:02,KXRAIN-26DEC15-ATL,"Will it rain in Atlanta on Dec 15, 2026?",YES,Rain,0.95,10,9.54,24.0,settled,yes,1,0.46
+Rain storm filter,Rain,2026-12-15T05:02,2026-12-16T19:02,KXRAIN-26DEC15-LEX,Rain in LEX on 2026-12-15,NO,No rain,0.71,14,10.15,24.0,settled,yes,0,-10.15
+Favorite rule,Rain,2026-12-15T06:02,2026-12-16T19:02,KXRAIN-26DEC15-NOLA,"Will it rain in New Orleans on Dec 15, 2026?",NO,No rain,0.97,10,9.73,24.0,settled,no,1,0.27
+Rain storm filter,Rain,2026-12-15T06:02,2026-12-16T19:02,KXRAIN-26DEC15-NOLA,Rain in NOLA on 2026-12-15,NO,No rain,0.96,10,9.63,24.0,settled,no,1,0.37
+Favorite rule,Rain,2026-12-15T06:17,2026-12-16T19:02,KXRAIN-26DEC15-CHI,"Will it rain in Chicago on Dec 15, 2026?",NO,No rain,0.98,10,9.82,23.7,settled,no,1,0.18
+Rain storm filter,Rain,2026-12-15T06:17,2026-12-16T19:02,KXRAIN-26DEC15-CHI,Rain in CHI on 2026-12-15,NO,No rain,0.98,10,9.82,23.7,settled,no,1,0.18
+Favorite rule,Rain,2026-12-15T07:02,2026-12-16T19:02,KXRAIN-26DEC15-IND,"Will it rain in Indianapolis on Dec 15, 2026?",NO,No rain,0.74,13,9.8,22.0,settled,yes,0,-9.8
 Polymarket favorite,Polymarket: sports v3,2026-12-15T08:02,2026-12-15T22:02,4519491,Doncaster Rovers FC vs. Oxford United FC: 1st Half O/U 0.5,0,Over,0.74,13,9.79,11.7,settled,Under,0,-9.79
-Favorite rule,Rain,2026-12-15T08:32,,KXRAIN-26DEC15-SEA,"Will it rain in Seattle on Dec 15, 2026?",NO,No rain,0.81,12,9.85,23.5,open,,,
+Favorite rule,Rain,2026-12-15T08:32,2026-12-16T19:02,KXRAIN-26DEC15-SEA,"Will it rain in Seattle on Dec 15, 2026?",NO,No rain,0.81,12,9.85,23.5,settled,no,1,2.15
 Polymarket favorite,Polymarket: sports v3,2026-12-15T08:32,2026-12-15T22:02,4518245,Exact Score: Doncaster Rovers FC 3 - 2 Oxford United FC?,NO,No,0.98,10,9.81,11.2,settled,No,1,0.19
 Polymarket favorite,Polymarket: sports v3,2026-12-15T09:17,2026-12-15T22:02,4519494,Doncaster Rovers FC vs. Oxford United FC: Doncaster Rovers FC O/U 0.5,0,Over,0.75,13,9.91,10.5,settled,Over,1,3.09
 Polymarket favorite,Polymarket: sports v3,2026-12-15T10:32,2026-12-15T22:02,4518241,Exact Score: Doncaster Rovers FC 1 - 3 Oxford United FC?,NO,No,0.958,10,9.6,9.2,settled,No,1,0.4
 Polymarket favorite,Polymarket: sports v3,2026-12-15T10:47,2026-12-15T22:02,4519505,Doncaster Rovers FC vs. Oxford United FC: 2nd Half O/U 0.5,0,Over,0.83,12,10.06,9.0,settled,Over,1,1.94
 Favorite rule,Diesel,2026-12-15T13:02,2026-12-16T14:02,KXDIESELD-26DEC16-T5.175,"Will Diesel Price on December 16, 2026 be above $5.175?",YES,YES,0.89,11,9.87,15.9,settled,yes,1,1.13
-Favorite rule,Rain,2026-12-15T13:02,,KXRAIN-26DEC15-STL,"Will it rain in St. Louis on Dec 15, 2026?",NO,No rain,0.98,10,9.82,17.0,open,,,
-Rain storm filter,Rain,2026-12-15T13:02,,KXRAIN-26DEC15-STL,Rain in STL on 2026-12-15,NO,No rain,0.98,10,9.82,17.0,open,,,
+Favorite rule,Rain,2026-12-15T13:02,2026-12-16T19:02,KXRAIN-26DEC15-STL,"Will it rain in St. Louis on Dec 15, 2026?",NO,No rain,0.98,10,9.82,17.0,settled,no,1,0.18
+Rain storm filter,Rain,2026-12-15T13:02,2026-12-16T19:02,KXRAIN-26DEC15-STL,Rain in STL on 2026-12-15,NO,No rain,0.98,10,9.82,17.0,settled,no,1,0.18
 Favorite rule,Diesel,2026-12-15T13:17,2026-12-16T14:02,KXDIESELD-26DEC16-T5.195,"Will Diesel Price on December 16, 2026 be above $5.195?",NO,NO,0.98,10,9.82,15.7,settled,no,1,0.18
 Favorite rule,Diesel,2026-12-15T13:17,2026-12-16T14:02,KXDIESELD-26DEC16-T5.190,"Will Diesel Price on December 16, 2026 be above $5.190?",NO,NO,0.89,11,9.87,15.7,settled,no,1,1.13
 Favorite rule,Diesel,2026-12-15T13:47,2026-12-16T14:02,KXDIESELD-26DEC16-T5.180,"Will Diesel Price on December 16, 2026 be above $5.180?",YES,YES,0.75,13,9.93,15.2,settled,yes,1,3.07
@@ -1165,7 +1165,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-15T13:47,2026-12-15T22:02,4519
 Polymarket favorite,Polymarket: sports v3,2026-12-15T13:47,2026-12-15T22:17,4519148,Doncaster Rovers FC vs. Oxford United FC: Oxford United FC O/U 2.5 Corners,0,Over,0.92,10,9.24,6.0,settled,Over,1,0.76
 Favorite rule,Trump approval,2026-12-15T14:02,2026-12-15T18:17,KXTRUMPAPPROVE-26DEC15-U38.2,"Will Trump's RCP approval average be below 38.2 on Dec 15, 2026?",NO,NO,0.76,13,10.05,3.9,settled,yes,0,-10.05
 Favorite rule,Diesel,2026-12-15T14:17,2026-12-16T14:02,KXDIESELD-26DEC16-T5.185,"Will Diesel Price on December 16, 2026 be above $5.185?",NO,NO,0.76,13,10.05,14.7,settled,yes,0,-10.05
-Favorite rule,Rain,2026-12-15T16:17,,KXRAIN-26DEC15-CMH,"Will it rain in Columbus on Dec 15, 2026?",NO,No rain,0.71,14,10.15,12.7,open,,,
+Favorite rule,Rain,2026-12-15T16:17,2026-12-16T19:02,KXRAIN-26DEC15-CMH,"Will it rain in Columbus on Dec 15, 2026?",NO,No rain,0.71,14,10.15,12.7,settled,yes,0,-10.15
 Polymarket favorite,Polymarket: sports v3,2026-12-15T17:02,2026-12-15T22:02,4676791,Doncaster Rovers FC vs. Oxford United FC: 1st Half O/U 3.5,1,Under,0.96,10,9.62,2.7,settled,Under,1,0.38
 Favorite rule,TSA daily,2026-12-15T17:32,2026-12-16T14:17,KXTSAD-26DEC15-T2000000,"At least 2,000,000 passengers TSA passenger screenings on December 15, 2026?",NO,NO,0.76,13,10.05,18.4,settled,yes,0,-10.05
 Polymarket favorite,Polymarket: no fee,2026-12-15T18:47,,7404322,Military action against Saudi Oil Pipeline (East-West) by December 15?,NO,No,0.95,10,9.5,10.2,open,,,
@@ -1221,7 +1221,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-16T00:32,,7525927,Winthrop Eag
 Polymarket favorite,Polymarket: sports v3,2026-12-16T01:02,,7525619,Mercyhurst Lakers vs. Northwestern Wildcats,1,Northwestern Wildcats,0.94,10,9.43,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T01:02,,7525687,Winthrop Eagles vs. North Texas Mean Green,1,North Texas Mean Green,0.92,10,9.24,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T01:02,,7525916,Tennessee Tech Golden Eagles vs. Gardner-Webb Runnin' Bulldogs (W),0,Tennessee Tech Golden Eagles,0.82,12,9.95,15.0,open,,,
-Favorite rule,Rain,2026-12-16T01:17,,KXRAIN-26DEC15-SDF,"Will it rain in Louisville on Dec 15, 2026?",YES,Rain,0.8,12,9.74,3.7,open,,,
+Favorite rule,Rain,2026-12-16T01:17,2026-12-16T19:02,KXRAIN-26DEC15-SDF,"Will it rain in Louisville on Dec 15, 2026?",YES,Rain,0.8,12,9.74,3.7,settled,yes,1,2.26
 Polymarket favorite,Polymarket: sports v3,2026-12-16T01:17,,7525694,Louisiana-Monroe Warhawks vs. Louisiana-Lafayette Ragin' Cajuns,1,Louisiana-Lafayette Ragin' Cajuns,0.8,12,9.72,23.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T01:32,,7525633,San Francisco Dons vs. Texas State Bobcats,1,Texas State Bobcats,0.81,12,9.83,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T02:02,,7525598,Portland Pilots vs. Utah Utes,1,Utah Utes,0.83,12,10.06,24.0,open,,,

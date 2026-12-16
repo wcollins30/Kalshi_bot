@@ -1,4 +1,4 @@
-# Polymarket idea scan — 2026-12-16 11:49 UTC
+# Polymarket idea scan — 2026-12-16 11:52 UTC
 
 1563 events, 6254 open markets (politics, elections, world). Candidates only: each needs research before it's a bet.
 
@@ -45,7 +45,7 @@
 | Will Elon Musk post 420-439 tweets from December 18 to December 25, 2026? | NO | 96c | 2c | 9 | $6,738 | $440 | +0c |
 | Will Elon Musk post 440-459 tweets from December 18 to December 25, 2026? | NO | 98c | 3c | 9 | $6,716 | $553 | +0c |
 | Israel x Iran ceasefire continues through December 25? | YES | 95c | 0c | 10 | $48,437 | $7,759 | +2c |
-| Will Santa deliver between 8,200,000,000 and 8,300,000,000 gifts for Christmas 2026? | YES | 96c | 0c | 10 | $27,449 | $8,075 | +2c |
+| Will Santa deliver between 8,200,000,000 and 8,300,000,000 gifts for Christmas 2026? | YES | 96c | 0c | 10 | $27,299 | $8,075 | +2c |
 | Will Santa deliver between 8,300,000,000 and 8,400,000,000 gifts for Christmas 2026? | NO | 97c | 1c | 10 | $48,694 | $7,227 | -3c |
 | Will Radomir Saičić receive 65% or more of the vote in the first round of the 2026 Serbian | YES | 97c | 4c | 12 | $8,297 | $0 | +12c |
 | Will Bogoljub Karić win the second-most votes in the first round of the 2026 Serbian presi | NO | 86c | 2c | 12 | $21,117 | $1 | +8c |
@@ -119,7 +119,7 @@ Sum of Yes asks below $1 = buying every Yes costs less than the guaranteed $1 pa
 | B.C. Conservative Party Leadership Election Winner | 8 | 0.477 | 0.237 | $61,886 |
 | Next Chairman of the Council of Ministers of Bosnia and Herzegovina? | 18 | 0.588 | 0.072 | $146,373 |
 | 2028 Utah Senate Democratic Primary Winner | 3 | 0.660 | 0.630 | $22,807 |
-| Guinea-Bissau National People's Assembly Election Winner | 6 | 0.704 | 0.040 | $49,808 |
+| Guinea-Bissau National People's Assembly Election Winner | 6 | 0.696 | 0.040 | $54,761 |
 | Republican VP Nominee 2028 | 35 | 0.820 | 0.408 | $2,506,788 |
 | Prime Minister of Australia after next election? | 6 | 0.865 | 0.706 | $47,366 |
 | Next Senator in Klobuchar's Minnesota seat? | 6 | 0.868 | 0.501 | $27,297 |

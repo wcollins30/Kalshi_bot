@@ -425,3 +425,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-16T05:02:01+00:00,KXRAIN,KXRAIN-26DEC16,KXRAIN-26DEC16-DC,"Will it rain in Washington DC on Dec 16, 2026?",NO,0.95,10,0.04,9.54,101.0,0.01,24.0,open,,,,4,0.0,7,26
 2026-12-16T05:02:01+00:00,KXRAIN,KXRAIN-26DEC16,KXRAIN-26DEC16-CMH,"Will it rain in Columbus on Dec 16, 2026?",NO,0.92,10,0.06,9.26,1678.69,0.01,24.0,open,,,,6,0.0,15,15
 2026-12-16T05:17:00+00:00,KXRAIN,KXRAIN-26DEC16,KXRAIN-26DEC16-SDF,"Will it rain in Louisville on Dec 16, 2026?",NO,0.96,10,0.03,9.63,580.0,0.01,23.7,open,,,,28,0.0,1,40
+2026-12-16T05:32:00+00:00,KXRAIN,KXRAIN-26DEC16,KXRAIN-26DEC16-CLE,"Will it rain in Cleveland on Dec 16, 2026?",NO,0.75,13,0.18,9.93,1088.6,0.01,23.5,open,,,,9,0.0,75,75

@@ -1256,7 +1256,7 @@ Rain storm filter,Rain,2026-12-16T05:03,,KXRAIN-26DEC16-IND,Rain in IND on 2026-
 Rain storm filter,Rain,2026-12-16T05:03,,KXRAIN-26DEC16-DC,Rain in DC on 2026-12-16,NO,No rain,0.95,10,9.54,23.9,open,,,
 Rain storm filter,Rain,2026-12-16T05:03,,KXRAIN-26DEC16-CMH,Rain in CMH on 2026-12-16,NO,No rain,0.92,10,9.26,23.9,open,,,
 Polymarket favorite,Polymarket: no fee,2026-12-16T05:12,,7492158,Israel military action against Lebanon on December 16?,YES,Yes,0.8,12,9.6,23.8,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-16T05:12,,7525978,North Florida Ospreys vs. Texas Tech Red Raiders (W),1,Texas Tech Red Raiders,0.977,10,9.78,12.3,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-16T05:12,2026-12-16T21:32,7525978,North Florida Ospreys vs. Texas Tech Red Raiders (W),1,Texas Tech Red Raiders,0.977,10,9.78,12.3,settled,Texas Tech Red Raiders,1,0.22
 Favorite rule,Rain,2026-12-16T05:17,,KXRAIN-26DEC16-SDF,"Will it rain in Louisville on Dec 16, 2026?",NO,No rain,0.96,10,9.63,23.7,open,,,
 Favorite rule,Rain,2026-12-16T05:32,,KXRAIN-26DEC16-CLE,"Will it rain in Cleveland on Dec 16, 2026?",NO,No rain,0.75,13,9.93,23.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T05:32,2026-12-16T21:02,7525923,Northwestern Wildcats vs. Loyola Chicago Ramblers (W),0,Northwestern Wildcats,0.87,11,9.64,11.5,settled,Northwestern Wildcats,1,1.36

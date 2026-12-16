@@ -1190,9 +1190,9 @@ Polymarket favorite,Polymarket: sports v3,2026-12-15T19:17,2026-12-16T06:02,7495
 Gas trader,Gas state change,2026-12-15T19:46,2026-12-16T10:31,KXAAAGASCDMO-26DEC16-LI,:: $2.9987/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-15T20:02,2026-12-16T04:17,7495306,Jacksonville State Gamecocks vs. Wichita State Shockers (W),1,Wichita State Shockers,0.83,12,10.06,4.0,settled,Wichita State Shockers,1,1.94
 Polymarket favorite,Polymarket: no fee,2026-12-15T20:17,,7397286,NATO downs another Russian drone by December 15?,NO,No,0.98,10,9.8,8.7,open,,,
-Favorite rule,Trump approval,2026-12-15T20:47,,KXTRUMPAPPROVE-26DEC16-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 16, 2026?",NO,NO,0.98,10,9.82,21.2,open,,,
-Favorite rule,Trump approval,2026-12-15T20:47,,KXTRUMPAPPROVE-26DEC16-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 16, 2026?",NO,NO,0.98,10,9.82,21.2,open,,,
-Favorite rule,Trump approval,2026-12-15T20:47,,KXTRUMPAPPROVE-26DEC16-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 16, 2026?",NO,NO,0.98,10,9.82,21.2,open,,,
+Favorite rule,Trump approval,2026-12-15T20:47,2026-12-16T18:02,KXTRUMPAPPROVE-26DEC16-E38.5,"Will Trump's RCP approval average be exactly 38.5 on Dec 16, 2026?",NO,NO,0.98,10,9.82,21.2,settled,no,1,0.18
+Favorite rule,Trump approval,2026-12-15T20:47,2026-12-16T18:02,KXTRUMPAPPROVE-26DEC16-E38.4,"Will Trump's RCP approval average be exactly 38.4 on Dec 16, 2026?",NO,NO,0.98,10,9.82,21.2,settled,no,1,0.18
+Favorite rule,Trump approval,2026-12-15T20:47,2026-12-16T18:02,KXTRUMPAPPROVE-26DEC16-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 16, 2026?",NO,NO,0.98,10,9.82,21.2,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-15T21:01,2026-12-16T10:46,KXAAAGASCDNV-26DEC16-SD,:: Above $4.3253 through $4.3353/gal,NO,NO,0.97,10,9.73,,settled,no,1,0.27
 Polymarket favorite,Polymarket: sports v3,2026-12-15T21:17,2026-12-16T04:02,7495318,Central Connecticut State Blue Devils vs. Manhattan Jaspers (W),1,Manhattan Jaspers,0.78,12,9.49,2.7,settled,Manhattan Jaspers,1,2.51
 Gas trader,Gas daily (national),2026-12-15T22:16,2026-12-16T14:16,KXAAAGASD-26DEC16-3.3800,Above 3.3800,NO,NO,0.86,11,9.56,,settled,no,1,1.44
@@ -1232,8 +1232,8 @@ Polymarket favorite,Polymarket: sports v3,2026-12-16T02:17,,7525602,South Alabam
 Polymarket favorite,Polymarket: sports v3,2026-12-16T02:47,,7525889,UNLV Runnin' Rebels vs. Washington State Cougars (W),0,UNLV Runnin' Rebels,0.74,13,9.79,23.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T03:17,,7525596,Oral Roberts Golden Eagles vs. Oklahoma State Cowboys,1,Oklahoma State Cowboys,0.979,10,9.8,21.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T03:17,,7525684,Saint Peter's Peacocks vs. Rutgers Scarlet Knights,1,Rutgers Scarlet Knights,0.975,10,9.76,20.2,open,,,
-Favorite rule,Trump approval,2026-12-16T04:02,,KXTRUMPAPPROVE-26DEC16-U38.2,"Will Trump's RCP approval average be below 38.2 on Dec 16, 2026?",YES,YES,0.89,11,9.87,13.9,open,,,
-Favorite rule,Trump approval,2026-12-16T04:02,,KXTRUMPAPPROVE-26DEC16-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 16, 2026?",NO,NO,0.97,10,9.73,13.9,open,,,
+Favorite rule,Trump approval,2026-12-16T04:02,2026-12-16T18:02,KXTRUMPAPPROVE-26DEC16-U38.2,"Will Trump's RCP approval average be below 38.2 on Dec 16, 2026?",YES,YES,0.89,11,9.87,13.9,settled,yes,1,1.13
+Favorite rule,Trump approval,2026-12-16T04:02,2026-12-16T18:02,KXTRUMPAPPROVE-26DEC16-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 16, 2026?",NO,NO,0.97,10,9.73,13.9,settled,no,1,0.27
 Polymarket favorite,Polymarket: sports v3,2026-12-16T04:02,,7525943,South Alabama Jaguars vs. Southern Miss Golden Eagles (W),1,Southern Miss Golden Eagles,0.89,11,9.85,20.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T04:02,,7525959,Oakland Golden Grizzlies vs. Arizona Wildcats (W),1,Arizona Wildcats,0.96,10,9.62,21.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T04:02,,7525970,USC Trojans vs. Miami Hurricanes (W),0,USC Trojans,0.971,10,9.72,22.5,open,,,

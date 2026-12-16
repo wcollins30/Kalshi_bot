@@ -1220,7 +1220,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-16T00:32,,7525648,South Caroli
 Polymarket favorite,Polymarket: sports v3,2026-12-16T00:32,,7525927,Winthrop Eagles vs. Charlotte 49ers (W),1,Charlotte 49ers,0.85,11,9.43,15.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T01:02,,7525619,Mercyhurst Lakers vs. Northwestern Wildcats,1,Northwestern Wildcats,0.94,10,9.43,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T01:02,,7525687,Winthrop Eagles vs. North Texas Mean Green,1,North Texas Mean Green,0.92,10,9.24,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-16T01:02,,7525916,Tennessee Tech Golden Eagles vs. Gardner-Webb Runnin' Bulldogs (W),0,Tennessee Tech Golden Eagles,0.82,12,9.95,15.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-16T01:02,2026-12-16T19:47,7525916,Tennessee Tech Golden Eagles vs. Gardner-Webb Runnin' Bulldogs (W),0,Tennessee Tech Golden Eagles,0.82,12,9.95,15.0,settled,Tennessee Tech Golden Eagles,1,2.05
 Favorite rule,Rain,2026-12-16T01:17,2026-12-16T19:02,KXRAIN-26DEC15-SDF,"Will it rain in Louisville on Dec 15, 2026?",YES,Rain,0.8,12,9.74,3.7,settled,yes,1,2.26
 Polymarket favorite,Polymarket: sports v3,2026-12-16T01:17,,7525694,Louisiana-Monroe Warhawks vs. Louisiana-Lafayette Ragin' Cajuns,1,Louisiana-Lafayette Ragin' Cajuns,0.8,12,9.72,23.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T01:32,,7525633,San Francisco Dons vs. Texas State Bobcats,1,Texas State Bobcats,0.81,12,9.83,24.0,open,,,
@@ -1279,3 +1279,4 @@ Favorite rule,Diesel,2026-12-16T14:32,,KXDIESELD-26DEC17-T5.145,"Will Diesel Pri
 Polymarket favorite,Polymarket: sports v3,2026-12-16T14:32,,7525932,Louisiana-Monroe Warhawks vs. Troy Trojans (W),1,Troy Trojans,0.85,11,9.43,8.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T16:32,,7525907,Radford Highlanders vs. Chattanooga Mocs (W),1,Chattanooga Mocs,0.7,14,10.01,5.5,open,,,
 Favorite rule,Trump approval,2026-12-16T19:32,,KXTRUMPAPPROVE-26DEC17-E37.9,"Will Trump's RCP approval average be exactly 37.9 on Dec 17, 2026?",NO,NO,0.98,10,9.82,22.4,open,,,
+Favorite rule,Trump approval,2026-12-16T19:47,,KXTRUMPAPPROVE-26DEC17-E37.5,"Will Trump's RCP approval average be exactly 37.5 on Dec 17, 2026?",NO,NO,0.94,10,9.44,22.2,open,,,

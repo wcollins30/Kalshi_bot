@@ -1,17 +1,17 @@
 # Gas favorite strategy: live PAPER results
 
-Updated 2026-12-16 09:01 ET. Fake money, real live prices. $10 per trade.
+Updated 2026-12-16 09:16 ET. Fake money, real live prices. $10 per trade.
 
-- Settled: 50 trades, won 49 (98.0%), P&L $22.55 (+4.7% of money risked)
+- Settled: 51 trades, won 50 (98.0%), P&L $23.99 (+4.9% of money risked)
 - Backtest expectation: roughly +2% to +5% of money risked, win rate ~94-97%
-  - daily_evening: 22 trades, won 21, P&L $7.33
+  - daily_evening: 23 trades, won 22, P&L $8.77
   - state_change_12h: 24 trades, won 24, P&L $10.22
   - weekly_last24h: 4 trades, won 4, P&L $5.00
-- Open: 1 trades, $9.56 at risk
+- Open: 0 trades, $0.00 at risk
 
 | Opened (ET) | Strategy | Market | Side | Price | Contracts | Result | P&L |
 |---|---|---|---|---|---|---|---|
-| 12-15 17:16 | daily_evening | KXAAAGASD-26DEC16-3.3800 Above 3.3800 | NO | 86c | 11 | open |  |
+| 12-15 17:16 | daily_evening | KXAAAGASD-26DEC16-3.3800 Above 3.3800 | NO | 86c | 11 | no | 1.44 |
 | 12-15 16:01 | state_change_12h | KXAAAGASCDNV-26DEC16-SD :: Above $4.3253 through $4.3353/gal | NO | 97c | 10 | no | 0.27 |
 | 12-15 14:46 | state_change_12h | KXAAAGASCDMO-26DEC16-LI :: $2.9987/gal or more | NO | 98c | 10 | no | 0.18 |
 | 12-14 17:01 | daily_evening | KXAAAGASD-26DEC15-3.4000 Above 3.4000 | NO | 95c | 10 | no | 0.46 |

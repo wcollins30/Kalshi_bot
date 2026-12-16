@@ -1167,7 +1167,7 @@ Favorite rule,Trump approval,2026-12-15T14:02,2026-12-15T18:17,KXTRUMPAPPROVE-26
 Favorite rule,Diesel,2026-12-15T14:17,2026-12-16T14:02,KXDIESELD-26DEC16-T5.185,"Will Diesel Price on December 16, 2026 be above $5.185?",NO,NO,0.76,13,10.05,14.7,settled,yes,0,-10.05
 Favorite rule,Rain,2026-12-15T16:17,,KXRAIN-26DEC15-CMH,"Will it rain in Columbus on Dec 15, 2026?",NO,No rain,0.71,14,10.15,12.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-15T17:02,2026-12-15T22:02,4676791,Doncaster Rovers FC vs. Oxford United FC: 1st Half O/U 3.5,1,Under,0.96,10,9.62,2.7,settled,Under,1,0.38
-Favorite rule,TSA daily,2026-12-15T17:32,,KXTSAD-26DEC15-T2000000,"At least 2,000,000 passengers TSA passenger screenings on December 15, 2026?",NO,NO,0.76,13,10.05,18.4,open,,,
+Favorite rule,TSA daily,2026-12-15T17:32,2026-12-16T14:17,KXTSAD-26DEC15-T2000000,"At least 2,000,000 passengers TSA passenger screenings on December 15, 2026?",NO,NO,0.76,13,10.05,18.4,settled,yes,0,-10.05
 Polymarket favorite,Polymarket: no fee,2026-12-15T18:47,,7404322,Military action against Saudi Oil Pipeline (East-West) by December 15?,NO,No,0.95,10,9.5,10.2,open,,,
 Polymarket favorite,Polymarket: no fee,2026-12-15T18:47,,7488574,"US x Iran effective ceasefire continues through December 15, 2026?",YES,Yes,0.93,10,9.3,10.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-15T18:47,2026-12-16T07:17,7495057,Austin Peay Governors vs. Seattle Redhawks,1,Seattle Redhawks,0.91,10,9.14,8.2,settled,Seattle Redhawks,1,0.85
@@ -1195,7 +1195,7 @@ Favorite rule,Trump approval,2026-12-15T20:47,,KXTRUMPAPPROVE-26DEC16-E38.4,"Wil
 Favorite rule,Trump approval,2026-12-15T20:47,,KXTRUMPAPPROVE-26DEC16-E38.3,"Will Trump's RCP approval average be exactly 38.3 on Dec 16, 2026?",NO,NO,0.98,10,9.82,21.2,open,,,
 Gas trader,Gas state change,2026-12-15T21:01,2026-12-16T10:46,KXAAAGASCDNV-26DEC16-SD,:: Above $4.3253 through $4.3353/gal,NO,NO,0.97,10,9.73,,settled,no,1,0.27
 Polymarket favorite,Polymarket: sports v3,2026-12-15T21:17,2026-12-16T04:02,7495318,Central Connecticut State Blue Devils vs. Manhattan Jaspers (W),1,Manhattan Jaspers,0.78,12,9.49,2.7,settled,Manhattan Jaspers,1,2.51
-Gas trader,Gas daily (national),2026-12-15T22:16,,KXAAAGASD-26DEC16-3.3800,Above 3.3800,NO,NO,0.86,11,9.56,,open,,,
+Gas trader,Gas daily (national),2026-12-15T22:16,2026-12-16T14:16,KXAAAGASD-26DEC16-3.3800,Above 3.3800,NO,NO,0.86,11,9.56,,settled,no,1,1.44
 Polymarket favorite,Polymarket: sports v3,2026-12-15T22:47,2026-12-16T05:12,7495327,Drake Bulldogs vs. South Dakota Coyotes (W),1,South Dakota Coyotes,0.72,13,9.54,2.2,settled,Drake Bulldogs,0,-9.54
 Favorite rule,Rain,2026-12-15T23:02,,KXRAIN-26DEC15-MIA,"Will it rain in Miami on Dec 15, 2026?",YES,Rain,0.94,10,9.44,6.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-15T23:02,2026-12-16T04:32,7495383,Central Arkansas Bears vs. Arkansas Razorbacks (W),1,Arkansas Razorbacks,0.84,11,9.33,1.5,settled,Arkansas Razorbacks,1,1.67

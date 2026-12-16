@@ -432,3 +432,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-16T11:17:01+00:00,KXRAIN,KXRAIN-26DEC16,KXRAIN-26DEC16-PHIL,"Will it rain in Philadelphia on Dec 16, 2026?",YES,0.72,13,0.19,9.55,31.89,0.02,17.7,open,,,,86,1.1,48,48
 2026-12-16T13:02:00+00:00,KXDIESELD,KXDIESELD-26DEC17,KXDIESELD-26DEC17-T5.140,"Will Diesel Price on December 17, 2026 be above $5.140?",YES,0.95,10,0.04,9.54,1002.0,0.02,15.9,open,,,,,,,
 2026-12-16T13:17:00+00:00,KXDIESELD,KXDIESELD-26DEC17,KXDIESELD-26DEC17-T5.155,"Will Diesel Price on December 17, 2026 be above $5.155?",NO,0.91,10,0.06,9.16,1000.0,0.02,15.7,open,,,,,,,
+2026-12-16T13:47:36+00:00,KXDIESELD,KXDIESELD-26DEC17,KXDIESELD-26DEC17-T5.150,"Will Diesel Price on December 17, 2026 be above $5.150?",NO,0.82,12,0.13,9.97,1000.0,0.03,15.2,open,,,,,,,

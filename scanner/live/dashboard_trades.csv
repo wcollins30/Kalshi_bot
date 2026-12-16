@@ -1116,7 +1116,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-14T19:47,2026-12-15T22:02,4518
 Polymarket favorite,Polymarket: sports v3,2026-12-14T19:47,2026-12-15T22:02,4518239,Exact Score: Doncaster Rovers FC 2 - 1 Oxford United FC?,NO,No,0.93,10,9.34,24.0,settled,No,1,0.66
 Polymarket favorite,Polymarket: sports v3,2026-12-14T19:47,2026-12-15T22:02,4518242,Exact Score: Doncaster Rovers FC 2 - 2 Oxford United FC?,NO,No,0.94,10,9.43,24.0,settled,No,1,0.57
 Polymarket favorite,Polymarket: sports v3,2026-12-14T19:47,2026-12-15T22:02,4518243,Exact Score: Doncaster Rovers FC 3 - 1 Oxford United FC?,NO,No,0.972,10,9.73,24.0,settled,No,1,0.27
-Polymarket favorite,Polymarket: sports v3,2026-12-14T19:47,,4519144,Doncaster Rovers FC vs. Oxford United FC: Doncaster Rovers FC O/U 2.5 Corners,0,Over,0.83,12,10.06,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-14T19:47,2026-12-16T01:17,4519144,Doncaster Rovers FC vs. Oxford United FC: Doncaster Rovers FC O/U 2.5 Corners,0,Over,0.83,12,10.06,24.0,settled,Over,1,1.94
 Polymarket favorite,Polymarket: sports v3,2026-12-14T19:47,2026-12-15T22:02,4519483,Doncaster Rovers FC vs. Oxford United FC: O/U 0.5,0,Over,0.95,10,9.53,24.0,settled,Over,1,0.48
 Polymarket favorite,Polymarket: sports v3,2026-12-14T19:47,2026-12-15T22:02,4519484,Doncaster Rovers FC vs. Oxford United FC: O/U 1.5,0,Over,0.81,12,9.83,24.0,settled,Under,0,-9.83
 Polymarket favorite,Polymarket: sports v3,2026-12-14T19:47,2026-12-15T22:02,4519487,Doncaster Rovers FC vs. Oxford United FC: O/U 4.5,1,Under,0.83,12,10.06,24.0,settled,Under,1,1.94
@@ -1221,3 +1221,5 @@ Polymarket favorite,Polymarket: sports v3,2026-12-16T00:32,,7525927,Winthrop Eag
 Polymarket favorite,Polymarket: sports v3,2026-12-16T01:02,,7525619,Mercyhurst Lakers vs. Northwestern Wildcats,1,Northwestern Wildcats,0.94,10,9.43,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T01:02,,7525687,Winthrop Eagles vs. North Texas Mean Green,1,North Texas Mean Green,0.92,10,9.24,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T01:02,,7525916,Tennessee Tech Golden Eagles vs. Gardner-Webb Runnin' Bulldogs (W),0,Tennessee Tech Golden Eagles,0.82,12,9.95,15.0,open,,,
+Favorite rule,Rain,2026-12-16T01:17,,KXRAIN-26DEC15-SDF,"Will it rain in Louisville on Dec 15, 2026?",YES,Rain,0.8,12,9.74,3.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-16T01:17,,7525694,Louisiana-Monroe Warhawks vs. Louisiana-Lafayette Ragin' Cajuns,1,Louisiana-Lafayette Ragin' Cajuns,0.8,12,9.72,23.7,open,,,

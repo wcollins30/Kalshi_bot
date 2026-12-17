@@ -1223,7 +1223,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-16T01:02,2026-12-17T05:32,7525
 Polymarket favorite,Polymarket: sports v3,2026-12-16T01:02,2026-12-16T19:47,7525916,Tennessee Tech Golden Eagles vs. Gardner-Webb Runnin' Bulldogs (W),0,Tennessee Tech Golden Eagles,0.82,12,9.95,15.0,settled,Tennessee Tech Golden Eagles,1,2.05
 Favorite rule,Rain,2026-12-16T01:17,2026-12-16T19:02,KXRAIN-26DEC15-SDF,"Will it rain in Louisville on Dec 15, 2026?",YES,Rain,0.8,12,9.74,3.7,settled,yes,1,2.26
 Polymarket favorite,Polymarket: sports v3,2026-12-16T01:17,2026-12-17T05:32,7525694,Louisiana-Monroe Warhawks vs. Louisiana-Lafayette Ragin' Cajuns,1,Louisiana-Lafayette Ragin' Cajuns,0.8,12,9.72,23.7,settled,Louisiana-Monroe Warhawks,0,-9.72
-Polymarket favorite,Polymarket: sports v3,2026-12-16T01:32,,7525633,San Francisco Dons vs. Texas State Bobcats,1,Texas State Bobcats,0.81,12,9.83,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-16T01:32,2026-12-17T05:47,7525633,San Francisco Dons vs. Texas State Bobcats,1,Texas State Bobcats,0.81,12,9.83,24.0,settled,San Francisco Dons,0,-9.83
 Polymarket favorite,Polymarket: sports v3,2026-12-16T02:02,,7525598,Portland Pilots vs. Utah Utes,1,Utah Utes,0.83,12,10.06,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T02:02,,7525614,Memphis Tigers vs. Texas Longhorns,1,Texas Longhorns,0.92,10,9.24,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T02:02,,7525620,Utah Valley Wolverines vs. Boise State Broncos,1,Boise State Broncos,0.91,10,9.14,24.0,open,,,
@@ -1338,3 +1338,4 @@ Favorite rule,Trump approval,2026-12-17T05:02,,KXTRUMPAPPROVE-26DEC17-E37.8,"Wil
 Rain storm filter,Rain,2026-12-17T05:02,,KXRAIN-26DEC17-DC,Rain in DC on 2026-12-17,NO,No rain,0.98,10,9.82,24.0,open,,,
 Rain storm filter,Rain,2026-12-17T05:02,,KXRAIN-26DEC17-CLE,Rain in CLE on 2026-12-17,NO,No rain,0.71,14,10.15,24.0,open,,,
 Rain storm filter,Rain,2026-12-17T05:17,,KXRAIN-26DEC17-PIT,Rain in PIT on 2026-12-17,NO,No rain,0.75,13,9.93,23.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-17T05:47,,7552669,Alabama State Hornets vs. South Carolina State Bulldogs (W),0,Alabama State Hornets,0.76,13,10.04,17.2,open,,,

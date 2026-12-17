@@ -1,3 +1,3 @@
-2026-12-17T16:12+00:00 polymarket=18410 kalshi=16691 pairs=44 locked_edge>0=10
+2026-12-17T16:15+00:00 polymarket=18415 kalshi=16686 pairs=44 locked_edge>0=10
 sample kalshi: Pittsburgh wins Pittsburgh || Carolina wins Carolina || Tampa Bay wins Tampa Bay || Atlanta wins Atlanta || Washington wins Washington
 sample polymarket: Counter-Strike: fnatic vs magic (BO3) - ESL Challenger League Europe Finals Play || Games Total: O/U 2.5 O/U 2.5 Games || Will Donald Trump win the 2028 Republican presidential nomination? Donald Trump || Will J.D. Vance win the 2028 Republican presidential nomination? J.D. Vance || Will Marco Rubio win the 2028 Republican presidential nomination? Marco Rubio

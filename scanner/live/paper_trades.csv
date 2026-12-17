@@ -454,3 +454,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-17T06:02:01+00:00,KXRAIN,KXRAIN-26DEC17,KXRAIN-26DEC17-MKE,"Will it rain in Milwaukee on Dec 17, 2026?",YES,0.87,11,0.09,9.66,160.27,0.01,24.0,open,,,,37,2.4,82,82
 2026-12-17T06:02:01+00:00,KXRAIN,KXRAIN-26DEC17,KXRAIN-26DEC17-MIN,"Will it rain in Minneapolis on Dec 17, 2026?",NO,0.84,11,0.11,9.35,56.61,0.03,24.0,open,,,,,,0,0
 2026-12-17T06:02:01+00:00,KXRAIN,KXRAIN-26DEC17,KXRAIN-26DEC17-CHI,"Will it rain in Chicago on Dec 17, 2026?",YES,0.94,10,0.04,9.44,1680.89,0.01,24.0,open,,,,,,92,92
+2026-12-17T12:47:42+00:00,KXRAIN,KXRAIN-26DEC17,KXRAIN-26DEC17-ORL,"Will it rain in Orlando on Dec 17, 2026?",NO,0.7,14,0.21,10.01,28.98,0.02,16.2,open,,,,27,0.0,48,48

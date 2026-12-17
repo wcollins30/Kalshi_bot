@@ -1206,7 +1206,7 @@ Polymarket favorite,Polymarket: tech,2026-12-15T23:32,2026-12-16T07:17,7510426,"
 Polymarket favorite,Polymarket: sports v3,2026-12-15T23:32,,7525599,UT Martin Skyhawks vs. Penn State Nittany Lions,1,Penn State Nittany Lions,0.77,12,9.38,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-15T23:32,,7525613,Sacred Heart Pioneers vs. Georgetown Hoyas,1,Georgetown Hoyas,0.98,10,9.81,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-15T23:32,,7525621,Dartmouth Big Green vs. Temple Owls,1,Temple Owls,0.81,12,9.83,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-15T23:47,,7525938,Georgia State Panthers vs. Coastal Carolina Chanticleers (W),1,Coastal Carolina Chanticleers,0.93,10,9.34,23.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-15T23:47,2026-12-17T03:17,7525938,Georgia State Panthers vs. Coastal Carolina Chanticleers (W),1,Coastal Carolina Chanticleers,0.93,10,9.34,23.2,settled,Georgia State Panthers,0,-9.34
 Polymarket favorite,Polymarket: sports v3,2026-12-15T23:47,2026-12-17T03:02,7525991,Elon Phoenix vs. Presbyterian Blue Hose (W),0,Elon Phoenix,0.98,10,9.81,23.2,settled,Elon Phoenix,1,0.19
 Polymarket favorite,Polymarket: sports v3,2026-12-16T00:02,,7525607,Albany Great Danes vs. St. Bonaventure Bonnies,1,St. Bonaventure Bonnies,0.959,10,9.61,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T00:02,,7525617,Alabama Crimson Tide vs. South Florida Bulls,0,Alabama Crimson Tide,0.76,13,10.04,24.0,open,,,
@@ -1242,7 +1242,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-16T04:02,,7525975,Ohio Bobcats
 Polymarket favorite,Polymarket: sports v3,2026-12-16T04:02,2026-12-16T20:02,7525989,Kennesaw State Owls vs. USC Upstate Spartans (W),1,USC Upstate Spartans,0.76,13,10.04,12.0,settled,USC Upstate Spartans,1,2.96
 Polymarket favorite,Polymarket: sports v3,2026-12-16T04:02,,7526041,UT Arlington Mavericks vs. Missouri State Bears (W),1,Missouri State Bears,0.89,11,9.85,20.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T04:02,,7526050,Utah State Aggies vs. Idaho Vandals (W),1,Idaho Vandals,0.89,11,9.85,22.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-16T04:02,,7526222,Wizards vs. Celtics,1,Celtics,0.84,11,9.33,20.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-16T04:02,2026-12-17T03:17,7526222,Wizards vs. Celtics,1,Celtics,0.84,11,9.33,20.0,settled,Celtics,1,1.67
 Favorite rule,Rain,2026-12-16T05:02,,KXRAIN-26DEC16-TTN,"Will it rain in Trenton on Dec 16, 2026?",YES,Rain,0.96,10,9.63,24.0,open,,,
 Favorite rule,Rain,2026-12-16T05:02,,KXRAIN-26DEC16-PIT,"Will it rain in Pittsburgh on Dec 16, 2026?",YES,Rain,0.97,10,9.73,24.0,open,,,
 Favorite rule,Rain,2026-12-16T05:02,,KXRAIN-26DEC16-ORL,"Will it rain in Orlando on Dec 16, 2026?",NO,No rain,0.98,10,9.82,24.0,open,,,
@@ -1319,3 +1319,5 @@ Polymarket favorite,Polymarket: sports v3,2026-12-17T02:32,,7552426,Cleveland St
 Polymarket favorite,Polymarket: sports v3,2026-12-17T02:32,,7552951,Mavericks vs. 76ers,1,76ers,0.7,14,10.01,21.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T03:02,,7552676,Delaware Fightin' Blue Hens vs. Stony Brook Seawolves (W),1,Stony Brook Seawolves,0.83,12,10.06,13.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T03:02,,7552740,Santa Clara Broncos vs. Washington Huskies (W),1,Washington Huskies,0.98,10,9.81,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-17T03:17,,7552738,Stephen F. Austin Lumberjacks vs. Texas A&M-Corpus Christi Islanders (W),0,Stephen F. Austin Lumberjacks,0.88,11,9.75,21.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-17T03:17,,7552741,Arizona State Sun Devils vs. Stanford Cardinal (W),0,Arizona State Sun Devils,0.86,11,9.54,23.7,open,,,

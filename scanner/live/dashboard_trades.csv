@@ -1292,11 +1292,11 @@ Polymarket favorite,Polymarket: sports v3,2026-12-16T23:02,,7552645,Jacksonville
 Polymarket favorite,Polymarket: sports v3,2026-12-16T23:02,2026-12-17T14:17,7566293,Will Mumbai City FC win on 2026-12-17?,NO,No,0.82,12,9.95,12.5,settled,No,1,2.05
 Polymarket favorite,Polymarket: sports v3,2026-12-16T23:02,2026-12-17T14:17,7566294,Will Mumbai City FC vs. Mohun Bagan Super Giant end in a draw?,NO,No,0.76,13,10.04,12.5,settled,Yes,0,-10.04
 Polymarket favorite,Polymarket: sports v3,2026-12-16T23:02,,7566297,Will Bengaluru FC vs. East Bengal FC end in a draw?,NO,No,0.77,12,9.38,15.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-16T23:02,,7566298,Will East Bengal FC win on 2026-12-17?,NO,No,0.77,12,9.38,15.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-16T23:02,2026-12-17T16:32,7566298,Will East Bengal FC win on 2026-12-17?,NO,No,0.77,12,9.38,15.0,settled,No,1,2.62
 Polymarket favorite,Polymarket: sports v3,2026-12-16T23:02,,7566433,Spread: Bengaluru FC (-1.5),1,East Bengal FC,0.73,13,9.67,15.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T23:02,,7566434,Spread: East Bengal FC (-1.5),1,Bengaluru FC,0.92,10,9.24,15.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T23:02,,7566435,Spread: Bengaluru FC (-2.5),1,East Bengal FC,0.87,11,9.64,15.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-16T23:02,,7566436,Spread: East Bengal FC (-2.5),1,Bengaluru FC,0.976,10,9.77,15.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-16T23:02,2026-12-17T16:32,7566436,Spread: East Bengal FC (-2.5),1,Bengaluru FC,0.976,10,9.77,15.0,settled,Bengaluru FC,1,0.23
 Polymarket favorite,Polymarket: sports v3,2026-12-16T23:02,,7566443,Bengaluru FC vs. East Bengal FC: O/U 0.5,0,Over,0.96,10,9.62,15.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T23:02,,7566444,Bengaluru FC vs. East Bengal FC: O/U 1.5,0,Over,0.8,12,9.72,15.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T23:02,,7566447,Bengaluru FC vs. East Bengal FC: O/U 4.5,1,Under,0.83,12,10.06,15.0,open,,,
@@ -1361,3 +1361,5 @@ Favorite rule,Diesel,2026-12-17T14:32,,KXDIESELD-26DEC18-T5.110,"Will Diesel Pri
 Polymarket favorite,Polymarket: economics,2026-12-17T15:02,,5785092,Will the Central Bank of Colombia increase the monetary policy interest rate by 25 bps at the December meeting?,NO,No,0.731,13,9.54,9.0,open,,,
 Polymarket favorite,Polymarket: economics,2026-12-17T15:17,,5785091,Will the Central Bank of Colombia make no change to the monetary policy interest rate at the December meeting?,YES,Yes,0.7,14,9.84,8.7,open,,,
 Favorite rule,Rain,2026-12-17T15:32,,KXRAIN-26DEC17-IND,"Will it rain in Indianapolis on Dec 17, 2026?",YES,Rain,0.96,10,9.63,13.5,open,,,
+Favorite rule,Rain,2026-12-17T16:32,,KXRAIN-26DEC17-TPA,"Will it rain in Tampa on Dec 17, 2026?",NO,No rain,0.77,12,9.39,12.5,open,,,
+Favorite rule,Rain,2026-12-17T16:32,,KXRAIN-26DEC17-CMH,"Will it rain in Columbus on Dec 17, 2026?",YES,Rain,0.72,13,9.55,12.5,open,,,

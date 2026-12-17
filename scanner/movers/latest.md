@@ -1,86 +1,86 @@
-# Big movers in the last 24h (2026-12-17T00:33+00:00)
+# Big movers in the last 24h (2026-12-17T01:19+00:00)
 
-283 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
+304 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
 
 | Venue | Category | Event | Market | Day ago | Now | Move | Bid/Ask | 24h vol | Closes |
 |---|---|---|---|---|---|---|---|---|---|
-| Polymarket | politics | Will the highest temperature in Hong Kong be 22°C on December 16? | 22°C | 0c | 100c | +100 | 100c/100c | $11,894 | 2026-12-16 |
-| Kalshi | Science and Technology | Open vs. Closed Token Volume (open weights share) in Dec 16, 2026 | Above 56.5% | 4c | 99c | +95 | 96c/100c | $2,634 | 2026-12-17 |
-| Kalshi | Science and Technology | Google share of requests on Dec 16, 2026 (Vercel) | Above 9.7% | 6c | 99c | +93 | 88c/99c | $1,221 | 2026-12-17 |
-| Kalshi | Science and Technology | Anthropic share of spend on Dec 16, 2026 (Vercel) | Above 47.4% | 90c | 1c | -89 | 0c/4c | $1,386 | 2026-12-17 |
+| Polymarket | politics | Will the highest temperature in Hong Kong be 22°C on December 16? | 22°C | 1c | 100c | +99 | 100c/100c | $11,384 | 2026-12-16 |
+| Kalshi | Science and Technology | Open vs. Closed Token Volume (open weights share) in Dec 16, 2026 | Above 56.5% | 4c | 99c | +95 | 98c/100c | $2,634 | 2026-12-17 |
+| Kalshi | Science and Technology | Google share of requests on Dec 16, 2026 (Vercel) | Above 9.7% | 6c | 99c | +93 | 91c/100c | $1,222 | 2026-12-17 |
+| Polymarket | politics | Georgia State Panthers vs. Coastal Carolina Chanticleers (W) |  | 8c | 100c | +92 | 100c/100c | $5,085 | 2026-12-16 |
+| Kalshi | Science and Technology | Anthropic share of spend on Dec 16, 2026 (Vercel) | Above 47.4% | 90c | 1c | -89 | 0c/2c | $1,386 | 2026-12-17 |
+| Kalshi | Science and Technology | OpenAI share of requests on Dec 16, 2026 (Vercel) | Above 20.4% | 95c | 8c | -87 | 0c/2c | $1,548 | 2026-12-17 |
 | Polymarket | politics | Will the highest temperature in Sao Paulo be 25°C on December 16? | 25°C | 14c | 100c | +86 | 100c/100c | $3,416 | 2026-12-16 |
 | Polymarket | politics | Will the highest temperature in Austin be between 68-69°F on December 16? | 68-69°F | 14c | 100c | +86 | 100c/100c | $5,358 | 2026-12-16 |
-| Kalshi | Science and Technology | Open vs. Closed Token Volume (open weights share) in Dec 16, 2026 | Above 54.6% | 16c | 99c | +83 | 96c/100c | $3,634 | 2026-12-17 |
-| Polymarket | politics | Will the highest temperature in Austin be between 66-67°F on December 16? | 66-67°F | 78c | 0c | -78 | -/0c | $3,055 | 2026-12-16 |
-| Kalshi | Science and Technology | Open vs. Closed Token Volume (open weights share) in Dec 16, 2026 | Above 52.0% | 23c | 99c | +76 | 97c/100c | $4,561 | 2026-12-17 |
-| Polymarket | politics | Will the highest temperature in Hong Kong be 20°C on December 16? | 20°C | 75c | 0c | -75 | -/0c | $5,188 | 2026-12-16 |
-| Kalshi | Politics | Will Trump's approval rating increase this week? (12/11-12/18) | Above 36.9% | 4c | 78c | +74 | 78c/84c | $24,627 | 2026-12-18 |
+| Kalshi | Science and Technology | Open vs. Closed Token Volume (open weights share) in Dec 16, 2026 | Above 54.6% | 16c | 99c | +83 | 97c/100c | $3,634 | 2026-12-17 |
+| Polymarket | politics | Will the highest temperature in New York City be between 52-53°F on December 16? | 52-53°F | 21c | 100c | +79 | 100c/100c | $5,914 | 2026-12-16 |
+| Polymarket | politics | Will the highest temperature in Austin be between 66-67°F on December 16? | 66-67°F | 79c | 0c | -79 | -/0c | $3,028 | 2026-12-16 |
+| Polymarket | politics | Will the highest temperature in Hong Kong be 20°C on December 16? | 20°C | 76c | 0c | -76 | -/0c | $4,169 | 2026-12-16 |
+| Kalshi | Science and Technology | Open vs. Closed Token Volume (open weights share) in Dec 16, 2026 | Above 52.0% | 23c | 99c | +76 | 99c/100c | $4,561 | 2026-12-17 |
+| Kalshi | Politics | Will Trump's approval rating increase this week? (12/11-12/18) | Above 36.9% | 4c | 78c | +74 | 78c/82c | $24,876 | 2026-12-18 |
 | Polymarket | politics | Counter-Strike: Rebels Gaming vs ABT Esports (BO1) - Roman Imperium Cup Group B | Match Winner | 72c | 0c | -72 | -/0c | $42,675 | 2026-12-17 |
-| Polymarket | politics | Will the highest temperature in New York City be between 52-53°F on December 16? | 52-53°F | 28c | 100c | +72 | 100c/100c | $5,973 | 2026-12-16 |
+| Polymarket | politics | Will the highest temperature in Helsinki be 3°C on December 17? | 3°C | 6c | 78c | +72 | 76c/80c | $6,825 | 2026-12-17 |
 | Polymarket | politics | Will the highest temperature in Chicago be between 34-35°F on December 16? | 34-35°F | 30c | 100c | +70 | 100c/100c | $2,687 | 2026-12-16 |
-| Polymarket | politics | Counter-Strike: Rebels Gaming vs FC Famalicão Esports (BO1) - Roman Imperium Cup Group B | Match Winner | 66c | 0c | -66 | -/0c | $36,825 | 2026-12-17 |
-| Polymarket | politics | Will "Avengers: Doomsday" score at least 46 on the Rotten Tomatoes Tomatometer? | 46+ | 84c | 18c | -66 | 18c/19c | $4,466 | 2026-12-21 |
-| Polymarket | politics | Will "Avengers: Doomsday" score at least 48 on the Rotten Tomatoes Tomatometer? | 48+ | 71c | 7c | -64 | 6c/8c | $3,834 | 2026-12-21 |
-| Polymarket | politics | Will the highest temperature in Helsinki be 3°C on December 17? | 3°C | 7c | 70c | +64 | 68c/72c | $6,698 | 2026-12-17 |
+| Polymarket | politics | Counter-Strike: Rebels Gaming vs FC Famalicão Esports (BO1) - Roman Imperium Cup Group B | Match Winner | 68c | 0c | -67 | -/0c | $36,825 | 2026-12-17 |
+| Polymarket | politics | Will "Avengers: Doomsday" score at least 48 on the Rotten Tomatoes Tomatometer? | 48+ | 71c | 4c | -66 | 4c/5c | $5,694 | 2026-12-21 |
+| Polymarket | politics | Counter-Strike: DNK vs yngods (BO3) - CCT Europe Contenders #12 Playoffs | Match Winner | 36c | 100c | +63 | 100c/100c | $36,819 | 2026-12-17 |
 | Kalshi | Politics | How many vulnerabilities will CISA add to the KEV catalog in Dec 2026? | At least 40 | 35c | 98c | +63 | 95c/100c | $708 | 2027-01-01 |
-| Polymarket | politics | Will the highest temperature in Dallas be between 66-67°F on December 16? | 66-67°F | 38c | 100c | +62 | 100c/100c | $4,692 | 2026-12-16 |
-| Polymarket | politics | Will the highest temperature in Chicago be between 32-33°F on December 16? | 32-33°F | 62c | 0c | -62 | -/0c | $2,457 | 2026-12-16 |
-| Polymarket | politics | Counter-Strike: ABT Esports vs SemperFi Esports (BO1) - Roman Imperium Cup Group B | Match Winner | 40c | 100c | +60 | 100c/100c | $38,936 | 2026-12-17 |
-| Polymarket | politics | Counter-Strike: DNK vs yngods (BO3) - CCT Europe Contenders #12 Playoffs | Match Winner | 35c | 94c | +60 | 94c/95c | $31,218 | 2026-12-17 |
-| Polymarket | politics | Will the highest temperature in Buenos Aires be 32°C on December 16? | 32°C | 41c | 100c | +59 | 100c/100c | $2,728 | 2026-12-16 |
-| Polymarket | politics | Maryland Eastern Shore Hawks vs. La Salle Explorers (W) |  | 2c | 61c | +59 | 22c/100c | $26,133 | 2026-12-15 |
-| Kalshi | Science and Technology | Open vs. Closed Token Volume (open weights share) in Dec 17, 2026 | Above 51.1% | 38c | 96c | +58 | 84c/99c | $1,137 | 2026-12-18 |
-| Polymarket | politics | Will the highest temperature in Dallas be between 64-65°F on December 16? | 64-65°F | 57c | 0c | -57 | -/0c | $4,548 | 2026-12-16 |
-| Polymarket | politics | Will the highest temperature in Los Angeles be between 76-77°F on December 16? | 76-77°F | 46c | 100c | +54 | 100c/100c | $2,563 | 2026-12-16 |
-| Polymarket | politics | Will Bucky Barnes die in Avengers: Doomsday? | Bucky Barnes | 57c | 3c | -54 | 1c/4c | $2,979 | 2026-12-19 |
+| Polymarket | politics | Will the highest temperature in Chicago be between 32-33°F on December 16? | 32-33°F | 63c | 0c | -63 | -/0c | $2,457 | 2026-12-16 |
+| Polymarket | politics | Will "Avengers: Doomsday" score at least 46 on the Rotten Tomatoes Tomatometer? | 46+ | 80c | 18c | -62 | 15c/21c | $4,999 | 2026-12-21 |
+| Polymarket | politics | Ausar Thompson: Rebounds O/U 7.5 | Ausar Thompson: Rebounds O/U 7.5 | 28c | 88c | +60 | 76c/100c | $3,078 | 2026-12-17 |
+| Polymarket | politics | Will the highest temperature in Dallas be between 66-67°F on December 16? | 66-67°F | 40c | 100c | +60 | 100c/100c | $4,674 | 2026-12-16 |
+| Polymarket | politics | Counter-Strike: ABT Esports vs SemperFi Esports (BO1) - Roman Imperium Cup Group B | Match Winner | 40c | 100c | +60 | 100c/100c | $39,168 | 2026-12-17 |
+| Polymarket | politics | Maryland Eastern Shore Hawks vs. La Salle Explorers (W) |  | 2c | 61c | +59 | 22c/100c | $26,006 | 2026-12-15 |
+| Kalshi | Science and Technology | Open vs. Closed Token Volume (open weights share) in Dec 17, 2026 | Above 51.1% | 38c | 96c | +58 | 91c/99c | $1,137 | 2026-12-18 |
+| Polymarket | politics | Will the highest temperature in Buenos Aires be 32°C on December 16? | 32°C | 43c | 100c | +57 | 100c/100c | $2,728 | 2026-12-16 |
+| Polymarket | politics | Will the highest temperature in Los Angeles be between 76-77°F on December 16? | 76-77°F | 45c | 100c | +55 | 100c/100c | $2,557 | 2026-12-16 |
 | Polymarket | politics | Will "Avengers: Doomsday" reach $1B domestic box office by January 15? | By Jan 15 | 75c | 21c | -54 | 20c/22c | $8,014 | 2027-02-01 |
 | Kalshi | Science and Technology | DeepSeek market share this week (OpenRouter) | Above 35.2% | 43c | 96c | +53 | 97c/98c | $7,839 | 2026-12-27 |
-| Kalshi | Economics | 30-year mortgage rate this week | Above 7.14% | 10c | 62c | +52 | 61c/62c | $713 | 2026-12-17 |
-| Kalshi | Science and Technology | OpenAI share of requests on Dec 16, 2026 (Vercel) | Above 20.0% | 52c | 1c | -51 | 0c/16c | $686 | 2026-12-17 |
-| Polymarket | politics | International League T20: 1st Place vs 2nd Place |  | 52c | 0c | -51 | 0c/1c | $47,597 | 2026-12-23 |
-| Polymarket | politics | Will "Avengers: Doomsday" score at least 51 on the Rotten Tomatoes Tomatometer? | 51+ | 54c | 3c | -51 | 2c/4c | $4,880 | 2026-12-21 |
-| Polymarket | politics | Bitcoin Up or Down - December 16, 7:30PM-7:35PM ET |  | 50c | 100c | +50 | 100c/100c | $46,183 | 2026-12-17 |
+| Polymarket | politics | Will "Avengers: Doomsday" score at least 51 on the Rotten Tomatoes Tomatometer? | 51+ | 56c | 2c | -53 | 1c/4c | $4,908 | 2026-12-21 |
+| Polymarket | politics | Spread: Penn State Nittany Lions (-9.5) | Spread -9.5 | 44c | 96c | +52 | 94c/98c | $13,448 | 2026-12-16 |
+| Kalshi | Economics | 30-year mortgage rate this week | Above 7.14% | 10c | 62c | +52 | 60c/62c | $713 | 2026-12-17 |
+| Polymarket | politics | International League T20: 1st Place vs 2nd Place |  | 52c | 0c | -52 | 0c/1c | $47,597 | 2026-12-23 |
+| Polymarket | politics | Will the highest temperature in Dallas be between 64-65°F on December 16? | 64-65°F | 52c | 0c | -51 | -/0c | $4,475 | 2026-12-16 |
+| Kalshi | Science and Technology | OpenAI share of requests on Dec 16, 2026 (Vercel) | Above 20.0% | 52c | 1c | -51 | 0c/3c | $686 | 2026-12-17 |
+| Polymarket | politics | Saint Peter's Peacocks vs. Rutgers Scarlet Knights: O/U 136.5 | O/U 136.5 | 47c | 98c | +51 | 96c/100c | $3,970 | 2026-12-16 |
+| Polymarket | politics | Coastal Carolina Chanticleers vs. Georgia Southern Eagles |  | 42c | 93c | +50 | 92c/94c | $4,029 | 2026-12-17 |
+| Polymarket | politics | West Georgia Wolves vs. Georgia Bulldogs: O/U 160.5 | O/U 160.5 | 50c | 100c | +50 | 100c/100c | $4,627 | 2026-12-16 |
+| Polymarket | politics | Wizards vs. Celtics: O/U 224.5 | O/U 224.5 | 34c | 84c | +50 | 82c/86c | $5,489 | 2026-12-17 |
+| Polymarket | politics | Wizards vs. Celtics: O/U 226.5 | O/U 226.5 | 30c | 80c | +50 | 78c/81c | $4,169 | 2026-12-17 |
 | Kalshi | Science and Technology | Open vs. Closed Token Volume (open weights share) in Dec 17, 2026 | Above 55.5% | 12c | 61c | +49 | 34c/79c | $1,520 | 2026-12-18 |
-| Polymarket | politics | Will Spider-Man die in Avengers: Doomsday? | Spider-Man | 74c | 25c | -48 | 23c/27c | $8,004 | 2026-12-19 |
-| Polymarket | politics | Ethereum Up or Down - December 16, 7:30PM-7:35PM ET |  | 52c | 100c | +48 | 100c/100c | $8,368 | 2026-12-17 |
-| Polymarket | politics | Will the highest temperature in Mexico City be 24°C on December 16? | 24°C | 47c | 0c | -47 | -/0c | $2,310 | 2026-12-16 |
-| Polymarket | politics | Bitcoin Up or Down - December 16, 4:00PM-8:00PM ET |  | 50c | 96c | +46 | 95c/97c | $12,845 | 2026-12-17 |
-| Polymarket | politics | Ethereum Up or Down - December 16, 4:00PM-8:00PM ET |  | 50c | 96c | +46 | 95c/96c | $5,330 | 2026-12-17 |
-| Polymarket | politics | PDC World Championship: Niko Springer vs Tom Bissell |  | 56c | 100c | +44 | 100c/100c | $28,783 | 2026-12-23 |
-| Polymarket | politics | Bitcoin Up or Down - December 16, 7:30PM-7:45PM ET |  | 50c | 94c | +44 | 94c/95c | $15,540 | 2026-12-17 |
-| Polymarket | politics | Ethereum Up or Down - December 16, 7:30PM-7:45PM ET |  | 52c | 96c | +44 | 96c/97c | $3,578 | 2026-12-17 |
-| Polymarket | politics | Will South Korea ETF (EWY) hit (LOW) $116 in December? | ↓ $116 | 87c | 42c | -44 | 25c/60c | $2,208 | 2027-01-01 |
+| Polymarket | politics | Wizards vs. Celtics: O/U 228.5 | O/U 228.5 | 27c | 76c | +48 | 73c/78c | $2,708 | 2026-12-17 |
+| Polymarket | politics | Will Bucky Barnes die in Avengers: Doomsday? | Bucky Barnes | 51c | 3c | -48 | 1c/4c | $2,891 | 2026-12-19 |
+| Polymarket | politics | Cavaliers vs. Magic |  | 40c | 88c | +48 | 88c/89c | $838,157 | 2026-12-17 |
+| Polymarket | politics | Wizards vs. Celtics: O/U 222.5 | O/U 222.5 | 40c | 88c | +48 | 86c/89c | $3,453 | 2026-12-17 |
+| Polymarket | politics | Will Magneto die in Avengers: Doomsday? | Magneto | 60c | 12c | -47 | 2c/22c | $4,381 | 2026-12-19 |
+| Polymarket | politics | Sacred Heart Pioneers vs. Georgetown Hoyas: O/U 161.5 | O/U 161.5 | 50c | 96c | +46 | 94c/99c | $2,467 | 2026-12-16 |
+| Polymarket | politics | Wizards vs. Celtics: O/U 220.5 | O/U 220.5 | 45c | 90c | +46 | 90c/91c | $7,377 | 2026-12-17 |
+| Polymarket | politics | Wizards vs. Celtics: O/U 218.5 | O/U 218.5 | 49c | 94c | +45 | 93c/95c | $113,196 | 2026-12-17 |
 | Kalshi | Economics | 30-year mortgage rate this week | Above 7.13% | 32c | 76c | +44 | 76c/81c | $1,451 | 2026-12-17 |
-| Polymarket | politics | Will the highest temperature in Helsinki be 5°C on December 17? | 5°C | 46c | 2c | -44 | 2c/3c | $4,109 | 2026-12-17 |
-| Polymarket | politics | Bauru Basket SP vs. Unifacisa |  | 44c | 0c | -43 | -/0c | $5,098 | 2026-12-23 |
+| Polymarket | politics | Will the highest temperature in Helsinki be 5°C on December 17? | 5°C | 46c | 2c | -44 | 2c/3c | $4,115 | 2026-12-17 |
+| Polymarket | politics | Bauru Basket SP vs. Unifacisa |  | 44c | 0c | -43 | -/0c | $6,230 | 2026-12-23 |
+| Polymarket | politics | Western Kentucky Hilltoppers vs. Holy Cross Crusaders (W) |  | 44c | 0c | -43 | -/0c | $4,073 | 2026-12-16 |
+| Polymarket | politics | Suns vs. Pistons |  | 36c | 80c | +43 | 79c/80c | $711,656 | 2026-12-17 |
+| Polymarket | politics | West Georgia Wolves vs. Georgia Bulldogs: O/U 163.5 | O/U 163.5 | 43c | 0c | -43 | -/0c | $14,260 | 2026-12-16 |
 | Polymarket | politics | Will "Avengers: Doomsday" not reach $1B domestic box office by January 31? | After January | 16c | 59c | +43 | 56c/62c | $2,972 | 2027-02-01 |
-| Polymarket | politics | Counter-Strike: FC Famalicão Esports vs ABT Esports (BO1) - Roman Imperium Cup Group B | Match Winner | 57c | 100c | +43 | 100c/100c | $28,045 | 2026-12-17 |
-| Polymarket | politics | Ethereum Up or Down - December 16, 7:35PM-7:40PM ET |  | 50c | 92c | +42 | 92c/93c | $2,314 | 2026-12-17 |
-| Polymarket | politics | Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be between 500m and 550m? | 500m-550m | 50c | 9c | -41 | 5c/14c | $4,891 | 2026-12-20 |
-| Polymarket | politics | Counter-Strike: DNK vs yngods - Map 2 Winner | Map 2 Winner | 41c | 0c | -41 | -/0c | $8,253 | 2026-12-17 |
-| Polymarket | politics | Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be between 450m and 500m? | 450m-500m | 27c | 68c | +41 | 65c/70c | $3,752 | 2026-12-20 |
-| Polymarket | politics | Western Kentucky Hilltoppers vs. Holy Cross Crusaders (W) |  | 44c | 3c | -41 | 2c/4c | $3,260 | 2026-12-16 |
-| Polymarket | politics | Will the highest temperature in Toronto be 3°C on December 16? | 3°C | 41c | 0c | -41 | 0c/1c | $2,221 | 2026-12-16 |
-| Kalshi | Science and Technology | DeepSeek share of requests on Dec 16, 2026 (Vercel) | Above 12.5% | 58c | 98c | +40 | 85c/99c | $569 | 2026-12-17 |
+| Polymarket | politics | Spread: Suns (-3.5) | Spread -3.5 | 30c | 72c | +42 | 72c/73c | $10,411 | 2026-12-17 |
+| Polymarket | politics | Ethereum Up or Down on December 17? |  | 50c | 92c | +42 | 92c/93c | $8,331 | 2026-12-17 |
+| Polymarket | politics | Counter-Strike: Without a Roof vs Detonate - Map 1 Winner | Map 1 Winner | 58c | 100c | +42 | 100c/100c | $3,312 | 2026-12-17 |
+| Polymarket | politics | Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be between 450m and 500m? | 450m-500m | 25c | 67c | +42 | 65c/68c | $3,777 | 2026-12-20 |
+| Polymarket | politics | Wizards vs. Celtics: O/U 216.5 | O/U 216.5 | 54c | 95c | +42 | 94c/96c | $84,931 | 2026-12-17 |
+| Polymarket | politics | Spread: Pistons (-2.5) | Spread -2.5 | 57c | 16c | -42 | 15c/17c | $3,029 | 2026-12-17 |
+| Polymarket | politics | Duke Blue Devils vs. UCLA Bruins (W) |  | 47c | 89c | +42 | 87c/90c | $2,643 | 2026-12-17 |
+| Polymarket | politics | Wizards vs. Celtics: O/U 215.5 | O/U 215.5 | 55c | 96c | +41 | 95c/97c | $70,665 | 2026-12-17 |
+| Polymarket | politics | Will Spider-Man die in Avengers: Doomsday? | Spider-Man | 66c | 26c | -41 | 25c/26c | $7,878 | 2026-12-19 |
+| Polymarket | politics | Spread: Pistons (-3.5) | Spread -3.5 | 55c | 14c | -41 | 13c/14c | $3,417 | 2026-12-17 |
+| Polymarket | politics | Spread: Suns (-5.5) | Spread -5.5 | 25c | 66c | +40 | 65c/66c | $6,145 | 2026-12-17 |
+| Polymarket | politics | West Georgia Wolves vs. Georgia Bulldogs: O/U 165.5 | O/U 165.5 | 40c | 0c | -40 | -/0c | $5,365 | 2026-12-16 |
+| Polymarket | politics | Will the highest temperature in Hong Kong be 19°C on December 17? | 19°C | 40c | 0c | -40 | 0c/0c | $7,839 | 2026-12-17 |
+| Kalshi | Science and Technology | Open vs. Closed Token Volume (open weights share) in Dec 18, 2026 | Above 55.2% | 22c | 62c | +40 | 62c/66c | $820 | 2026-12-19 |
 | Kalshi | Politics | How many vulnerabilities will CISA add to the KEV catalog in Dec 2026? | At least 35 | 45c | 85c | +40 | 95c/100c | $978 | 2027-01-01 |
-| Polymarket | politics | Will Professor X die in Avengers: Doomsday? | Professor X | 94c | 54c | -40 | 50c/59c | $5,331 | 2026-12-19 |
-| Polymarket | politics | Map Handicap: DEN (-1.5) vs Turma do Pagode (+1.5) | Map Handicap: DEN (-1.5) vs Turma do Pagode (+1.5) | 60c | 100c | +40 | 100c/100c | $87,365 | 2026-12-17 |
-| Polymarket | politics | Will South Korea ETF (EWY) hit (LOW) $118 in December? | ↓ $118 | 87c | 48c | -40 | 24c/71c | $3,381 | 2027-01-01 |
+| Polymarket | politics | Spread: Pistons (-4.5) | Spread -4.5 | 52c | 12c | -40 | 11c/12c | $42,341 | 2026-12-17 |
 | Polymarket | politics | Will the highest temperature in Buenos Aires be 33°C on December 16? | 33°C | 40c | 0c | -40 | -/0c | $2,995 | 2026-12-16 |
-| Polymarket | politics | Will Magneto die in Avengers: Doomsday? | Magneto | 52c | 13c | -39 | 5c/22c | $4,493 | 2026-12-19 |
-| Polymarket | politics | Ethereum Up or Down on December 17? |  | 50c | 89c | +38 | 88c/90c | $5,705 | 2026-12-17 |
-| Polymarket | politics | Will the highest temperature in Hong Kong be 19°C on December 17? | 19°C | 38c | 0c | -38 | 0c/0c | $7,782 | 2026-12-17 |
-| Kalshi | Politics | Trump's approval rating on Dec 18, 2026? | 37.4 to 37.6 | 16c | 54c | +38 | 54c/57c | $11,027 | 2026-12-18 |
-| Polymarket | politics | Will the highest temperature in Lucknow be 21°C on December 17? | 21°C | 24c | 62c | +37 | 60c/63c | $4,853 | 2026-12-17 |
-| Polymarket | politics | Will the highest temperature in Los Angeles be between 74-75°F on December 16? | 74-75°F | 37c | 0c | -37 | -/0c | $3,132 | 2026-12-16 |
-| Polymarket | politics | Will the highest temperature in Atlanta be between 48-49°F on December 16? | 48-49°F | 63c | 100c | +37 | 100c/100c | $2,304 | 2026-12-16 |
-| Kalshi | Economics | 30-year mortgage rate this week | Above 7.12% | 57c | 93c | +36 | 85c/91c | $926 | 2026-12-17 |
-| Polymarket | politics | Will the total domestic gross for "Avengers: Doomsday" be less than $1B by January 31? | <1B | 22c | 58c | +36 | 55c/61c | $2,703 | 2027-02-01 |
-| Polymarket | politics | Mark Ruffalo as Hulk? | Mark Ruffalo as Hulk | 86c | 51c | -35 | 46c/56c | $28,547 | 2027-07-01 |
-| Polymarket | politics | Will Ink launch a token by September 30, 2027? | September 30, 2027 | 58c | 94c | +35 | 92c/95c | $2,612 | 2027-10-01 |
-| Polymarket | politics | Radford Highlanders vs. Chattanooga Mocs (W) |  | 35c | 0c | -35 | -/0c | $33,763 | 2026-12-16 |
-| Polymarket | politics | Bitcoin Up or Down on December 17? |  | 50c | 84c | +34 | 84c/85c | $19,226 | 2026-12-17 |
-| Polymarket | politics | Will the highest temperature in Panama City be 34°C on December 16? | 34°C | 34c | 0c | -34 | -/0c | $2,396 | 2026-12-16 |
-| Polymarket | politics | Cavaliers vs. Magic |  | 42c | 74c | +33 | 74c/75c | $725,593 | 2026-12-17 |
-| Polymarket | politics | Will South Korea ETF (EWY) hit (HIGH) $145 Week of December 14 2026? | ↑ $145 | 35c | 2c | -33 | 0c/3c | $3,343 | 2026-12-18 |
-| Polymarket | politics | Counter-Strike: BIG Academy vs SemperFi Esports (BO1) - Roman Imperium Cup Group B | Match Winner | 68c | 100c | +32 | 100c/100c | $28,692 | 2026-12-17 |
+| Polymarket | politics | Map Handicap: DEN (-1.5) vs Turma do Pagode (+1.5) | Map Handicap: DEN (-1.5) vs Turma do Pagode (+1.5) | 60c | 100c | +40 | 100c/100c | $87,365 | 2026-12-17 |
+| Polymarket | politics | Spread: Pistons (-5.5) | Spread -5.5 | 49c | 10c | -40 | 9c/10c | $33,206 | 2026-12-17 |
+| Polymarket | politics | Old Dominion Monarchs vs. Marshall Thundering Herd |  | 46c | 6c | -40 | 6c/7c | $7,413 | 2026-12-17 |
+| Polymarket | politics | Ausar Thompson: Assists O/U 5.5 | Ausar Thompson: Assists O/U 5.5 | 28c | 67c | +38 | 47c/87c | $3,041 | 2026-12-17 |

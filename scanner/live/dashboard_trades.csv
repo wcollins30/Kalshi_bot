@@ -1304,7 +1304,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-16T23:02,2026-12-17T16:47,7566
 Polymarket favorite,Polymarket: sports v3,2026-12-16T23:02,2026-12-17T16:47,7566449,Bengaluru FC vs. East Bengal FC: O/U 6.5,1,Under,0.977,10,9.78,15.0,settled,Under,1,0.22
 Polymarket favorite,Polymarket: economics,2026-12-17T00:02,2026-12-17T14:17,5727013,No change in Bank of England’s interest rates after December 2026 meeting?,NO,No,0.789,12,9.49,23.9,settled,Yes,0,-9.49
 Polymarket favorite,Polymarket: economics,2026-12-17T00:02,2026-12-17T14:17,5727014,Bank of England increases interest rates by 25 bps after December 2026 meeting?,YES,Yes,0.79,12,9.51,23.9,settled,No,0,-9.51
-Polymarket favorite,Polymarket: economics,2026-12-17T00:02,,5756407,No change in Bank of Mexico’s interest rates after December 2026 meeting?,YES,Yes,0.97,10,9.7,23.9,open,,,
+Polymarket favorite,Polymarket: economics,2026-12-17T00:02,2026-12-17T21:17,5756407,No change in Bank of Mexico’s interest rates after December 2026 meeting?,YES,Yes,0.97,10,9.7,23.9,settled,Yes,1,0.3
 Polymarket favorite,Polymarket: sports v3,2026-12-17T00:02,,7552436,Coppin State Eagles vs. Liberty Flames,1,Liberty Flames,0.97,10,9.71,24.0,open,,,
 Favorite rule,Trump approval,2026-12-17T00:17,2026-12-17T18:02,KXTRUMPAPPROVE-26DEC17-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 17, 2026?",NO,NO,0.89,11,9.87,17.7,settled,no,1,1.13
 Polymarket favorite,Polymarket: sports v3,2026-12-17T00:17,,7552694,Georgia Tech Yellow Jackets vs. North Carolina Tar Heels (W),1,North Carolina Tar Heels,0.9,11,9.96,22.7,open,,,
@@ -1363,3 +1363,5 @@ Polymarket favorite,Polymarket: economics,2026-12-17T15:17,,5785091,Will the Cen
 Favorite rule,Rain,2026-12-17T15:32,,KXRAIN-26DEC17-IND,"Will it rain in Indianapolis on Dec 17, 2026?",YES,Rain,0.96,10,9.63,13.5,open,,,
 Favorite rule,Rain,2026-12-17T16:32,,KXRAIN-26DEC17-TPA,"Will it rain in Tampa on Dec 17, 2026?",NO,No rain,0.77,12,9.39,12.5,open,,,
 Favorite rule,Rain,2026-12-17T16:32,,KXRAIN-26DEC17-CMH,"Will it rain in Columbus on Dec 17, 2026?",YES,Rain,0.72,13,9.55,12.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-17T21:17,,7570717,Morgan State Bears vs. Florida International Golden Panthers (W),1,Florida International Golden Panthers,0.94,10,9.43,18.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-17T21:17,,7587029,Will Sydney FC vs. Perth Glory FC end in a draw?,NO,No,0.77,12,9.38,11.4,open,,,

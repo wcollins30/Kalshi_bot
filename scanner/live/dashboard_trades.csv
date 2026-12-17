@@ -1351,3 +1351,6 @@ Polymarket favorite,Polymarket: sports v3,2026-12-17T06:17,,7552739,New Mexico S
 Rain storm filter,Rain,2026-12-17T07:02,,KXRAIN-26DEC17-NOLA,Rain in NOLA on 2026-12-17,NO,No rain,0.98,10,9.82,23.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T10:32,,7552705,Nicholls Colonels vs. Houston Christian Huskies (W),0,Nicholls Colonels,0.76,13,10.04,12.5,open,,,
 Favorite rule,Rain,2026-12-17T12:47,,KXRAIN-26DEC17-ORL,"Will it rain in Orlando on Dec 17, 2026?",NO,No rain,0.7,14,10.01,16.2,open,,,
+Favorite rule,Diesel,2026-12-17T13:17,,KXDIESELD-26DEC18-T5.120,"Will Diesel Price on December 18, 2026 be above $5.120?",NO,NO,0.98,10,9.82,15.7,open,,,
+Favorite rule,Diesel,2026-12-17T13:17,,KXDIESELD-26DEC18-T5.115,"Will Diesel Price on December 18, 2026 be above $5.115?",NO,NO,0.9,11,9.97,15.7,open,,,
+Favorite rule,Diesel,2026-12-17T13:17,,KXDIESELD-26DEC18-T5.095,"Will Diesel Price on December 18, 2026 be above $5.095?",YES,YES,0.98,10,9.82,15.7,open,,,

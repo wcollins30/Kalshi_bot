@@ -1,3 +1,3 @@
-2026-12-16T23:14+00:00 polymarket=20430 kalshi=19323 pairs=25 locked_edge>0=10
+2026-12-17T02:01+00:00 polymarket=18345 kalshi=18128 pairs=40 locked_edge>0=9
 sample kalshi: Pittsburgh wins Pittsburgh || Carolina wins Carolina || Tampa Bay wins Tampa Bay || Atlanta wins Atlanta || Washington wins Washington
-sample polymarket: Will Marine Le Pen win the 2027 French presidential election? Marine Le Pen || Will Jordan Bardella win the 2027 French presidential election? Jordan Bardella || Will Édouard Philippe win the 2027 French presidential election? Édouard Philipp || Will David Lisnard win the 2027 French presidential election? David Lisnard || Will Gabriel Attal win the 2027 French presidential election? Gabriel Attal
+sample polymarket: Spread: Hornets (-3.5) Spread -3.5 || Clippers vs. Hornets: O/U 213.5 O/U 213.5 || Spread: Hornets (-2.5) Spread -2.5 || Clippers vs. Hornets: O/U 211.5 O/U 211.5 || Spread: Hornets (-4.5) Spread -4.5

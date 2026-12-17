@@ -1,3 +1,3 @@
-2026-12-17T02:04+00:00 polymarket=18523 kalshi=18020 pairs=40 locked_edge>0=8
+2026-12-17T04:51+00:00 polymarket=17427 kalshi=16374 pairs=50 locked_edge>0=9
 sample kalshi: Pittsburgh wins Pittsburgh || Carolina wins Carolina || Tampa Bay wins Tampa Bay || Atlanta wins Atlanta || Washington wins Washington
-sample polymarket: Spread: Hornets (-3.5) Spread -3.5 || Clippers vs. Hornets: O/U 213.5 O/U 213.5 || Spread: Hornets (-2.5) Spread -2.5 || Clippers vs. Hornets: O/U 211.5 O/U 211.5 || Spread: Hornets (-4.5) Spread -4.5
+sample polymarket: Lakers vs. Timberwolves  || Spread: Timberwolves (-2.5) Spread -2.5 || Lakers vs. Timberwolves: O/U 223.5 O/U 223.5 || Spread: Timberwolves (-1.5) Spread -1.5 || Lakers vs. Timberwolves: O/U 221.5 O/U 221.5

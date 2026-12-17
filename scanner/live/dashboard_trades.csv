@@ -1277,7 +1277,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-16T13:17,,7525612,Jacksonville
 Favorite rule,Diesel,2026-12-16T13:47,,KXDIESELD-26DEC17-T5.150,"Will Diesel Price on December 17, 2026 be above $5.150?",NO,NO,0.82,12,9.97,15.2,open,,,
 Favorite rule,Diesel,2026-12-16T14:32,,KXDIESELD-26DEC17-T5.145,"Will Diesel Price on December 17, 2026 be above $5.145?",YES,YES,0.7,14,10.01,14.4,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T14:32,,7525932,Louisiana-Monroe Warhawks vs. Troy Trojans (W),1,Troy Trojans,0.85,11,9.43,8.7,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-16T16:32,,7525907,Radford Highlanders vs. Chattanooga Mocs (W),1,Chattanooga Mocs,0.7,14,10.01,5.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-16T16:32,2026-12-17T02:17,7525907,Radford Highlanders vs. Chattanooga Mocs (W),1,Chattanooga Mocs,0.7,14,10.01,5.5,settled,Chattanooga Mocs,1,3.99
 Favorite rule,Trump approval,2026-12-16T19:32,,KXTRUMPAPPROVE-26DEC17-E37.9,"Will Trump's RCP approval average be exactly 37.9 on Dec 17, 2026?",NO,NO,0.98,10,9.82,22.4,open,,,
 Favorite rule,Trump approval,2026-12-16T19:47,,KXTRUMPAPPROVE-26DEC17-E37.5,"Will Trump's RCP approval average be exactly 37.5 on Dec 17, 2026?",NO,NO,0.94,10,9.44,22.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T21:02,,7526026,Mercer Bears vs. High Point Panthers (W),1,High Point Panthers,0.91,10,9.14,3.0,open,,,
@@ -1314,3 +1314,4 @@ Polymarket favorite,Polymarket: sports v3,2026-12-17T01:17,,7553048,49ers vs. Ch
 Polymarket favorite,Polymarket: sports v3,2026-12-17T01:32,,7552435,Nicholls Colonels vs. Houston Christian Huskies,1,Houston Christian Huskies,0.8,12,9.72,24.0,open,,,
 Favorite rule,Rain,2026-12-17T01:47,,KXRAIN-26DEC16-SGF,"Will it rain in Springfield on Dec 16, 2026?",NO,No rain,0.71,14,10.15,4.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T02:02,,7552432,North Carolina A&T Aggies vs. Howard Bison,1,Howard Bison,0.7,14,10.01,23.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-17T02:17,,7552683,Sam Houston Bearkats vs. Texas A&M Aggies (W),1,Texas A&M Aggies,0.81,12,9.83,17.7,open,,,

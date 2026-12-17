@@ -1283,7 +1283,7 @@ Favorite rule,Trump approval,2026-12-16T19:47,2026-12-17T18:02,KXTRUMPAPPROVE-26
 Polymarket favorite,Polymarket: sports v3,2026-12-16T21:02,2026-12-17T04:02,7526026,Mercer Bears vs. High Point Panthers (W),1,High Point Panthers,0.91,10,9.14,3.0,settled,High Point Panthers,1,0.85
 Polymarket favorite,Polymarket: sports v3,2026-12-16T21:47,2026-12-17T04:17,7525618,USC Upstate Spartans vs. Butler Bulldogs,1,Butler Bulldogs,0.98,10,9.81,2.2,settled,Butler Bulldogs,1,0.19
 Gas trader,Gas daily (national),2026-12-16T22:01,2026-12-17T14:16,KXAAAGASD-26DEC17-3.3650,Above 3.3650,NO,NO,0.78,12,9.51,,settled,yes,0,-9.51
-Polymarket favorite,Polymarket: economics,2026-12-16T22:02,,7354235,Will Micron (MU) beat quarterly earnings?,YES,Yes,0.97,10,9.7,24.0,open,,,
+Polymarket favorite,Polymarket: economics,2026-12-16T22:02,2026-12-17T23:17,7354235,Will Micron (MU) beat quarterly earnings?,YES,Yes,0.97,10,9.7,24.0,settled,Yes,1,0.3
 Polymarket favorite,Polymarket: sports v3,2026-12-16T22:32,2026-12-17T03:47,7526278,Kings vs. Thunder,1,Thunder,0.85,11,9.43,2.5,settled,Thunder,1,1.57
 Polymarket favorite,Polymarket: sports v3,2026-12-16T22:32,2026-12-17T04:32,7526283,Bucks vs. Rockets,1,Rockets,0.88,11,9.75,3.0,settled,Rockets,1,1.25
 Polymarket favorite,Polymarket: sports v3,2026-12-16T23:02,,7552433,Illinois State Redbirds vs. Murray State Racers,1,Murray State Racers,0.8,12,9.72,24.0,open,,,
@@ -1382,3 +1382,5 @@ Polymarket favorite,Polymarket: sports v3,2026-12-17T23:02,,7613011,Sydney FC vs
 Polymarket favorite,Polymarket: sports v3,2026-12-17T23:02,,7613014,Sydney FC vs. Perth Glory FC: O/U 4.5,1,Under,0.84,11,9.33,9.6,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T23:02,,7613015,Sydney FC vs. Perth Glory FC: O/U 5.5,1,Under,0.94,10,9.43,9.6,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T23:02,,7613023,Sydney FC vs. Perth Glory FC: 1st Half O/U 0.5,0,Over,0.73,13,9.67,9.6,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-17T23:17,,7570693,Murray State Racers vs. Indiana State Sycamores (W),0,Murray State Racers,0.94,10,9.43,23.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-17T23:17,,7570733,Tennessee State Tigers vs. Chattanooga Mocs (W),1,Chattanooga Mocs,0.94,10,9.43,23.7,open,,,

@@ -1213,8 +1213,8 @@ Polymarket favorite,Polymarket: sports v3,2026-12-16T00:02,,7525617,Alabama Crim
 Polymarket favorite,Polymarket: sports v3,2026-12-16T00:02,,7525650,Stetson Hatters vs. Wright State Raiders,1,Wright State Raiders,0.929,10,9.33,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T00:02,,7525663,Florida International Golden Panthers vs. UCF Knights,1,UCF Knights,0.95,10,9.53,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T00:02,,7525672,UNC Asheville Bulldogs vs. Queens (NC) Royals,1,Queens (NC) Royals,0.81,12,9.83,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-16T00:02,,7525692,Oakland Golden Grizzlies vs. Toledo Rockets,1,Toledo Rockets,0.72,13,9.54,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-16T00:17,,7525604,Georgia State Panthers vs. James Madison Dukes,1,James Madison Dukes,0.79,12,9.61,23.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-16T00:02,2026-12-17T04:02,7525692,Oakland Golden Grizzlies vs. Toledo Rockets,1,Toledo Rockets,0.72,13,9.54,24.0,settled,Toledo Rockets,1,3.46
+Polymarket favorite,Polymarket: sports v3,2026-12-16T00:17,2026-12-17T04:02,7525604,Georgia State Panthers vs. James Madison Dukes,1,James Madison Dukes,0.79,12,9.61,23.7,settled,James Madison Dukes,1,2.39
 Polymarket favorite,Polymarket: sports v3,2026-12-16T00:32,,7525639,Lipscomb Bisons vs. Western Kentucky Hilltoppers,1,Western Kentucky Hilltoppers,0.94,10,9.43,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T00:32,,7525648,South Carolina State Bulldogs vs. Chattanooga Mocs,1,Chattanooga Mocs,0.88,11,9.75,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T00:32,2026-12-16T20:02,7525927,Winthrop Eagles vs. Charlotte 49ers (W),1,Charlotte 49ers,0.85,11,9.43,15.5,settled,Charlotte 49ers,1,1.57
@@ -1234,7 +1234,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-16T03:17,,7525596,Oral Roberts
 Polymarket favorite,Polymarket: sports v3,2026-12-16T03:17,2026-12-17T03:47,7525684,Saint Peter's Peacocks vs. Rutgers Scarlet Knights,1,Rutgers Scarlet Knights,0.975,10,9.76,20.2,settled,Rutgers Scarlet Knights,1,0.24
 Favorite rule,Trump approval,2026-12-16T04:02,2026-12-16T18:02,KXTRUMPAPPROVE-26DEC16-U38.2,"Will Trump's RCP approval average be below 38.2 on Dec 16, 2026?",YES,YES,0.89,11,9.87,13.9,settled,yes,1,1.13
 Favorite rule,Trump approval,2026-12-16T04:02,2026-12-16T18:02,KXTRUMPAPPROVE-26DEC16-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Dec 16, 2026?",NO,NO,0.97,10,9.73,13.9,settled,no,1,0.27
-Polymarket favorite,Polymarket: sports v3,2026-12-16T04:02,,7525943,South Alabama Jaguars vs. Southern Miss Golden Eagles (W),1,Southern Miss Golden Eagles,0.89,11,9.85,20.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-16T04:02,2026-12-17T04:02,7525943,South Alabama Jaguars vs. Southern Miss Golden Eagles (W),1,Southern Miss Golden Eagles,0.89,11,9.85,20.0,settled,Southern Miss Golden Eagles,1,1.15
 Polymarket favorite,Polymarket: sports v3,2026-12-16T04:02,,7525959,Oakland Golden Grizzlies vs. Arizona Wildcats (W),1,Arizona Wildcats,0.96,10,9.62,21.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T04:02,,7525970,USC Trojans vs. Miami Hurricanes (W),0,USC Trojans,0.971,10,9.72,22.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-16T04:02,2026-12-17T03:02,7525974,UTSA Roadrunners vs. Texas State Bobcats (W),1,Texas State Bobcats,0.76,13,10.04,19.0,settled,Texas State Bobcats,1,2.96
@@ -1280,7 +1280,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-16T14:32,2026-12-17T03:32,7525
 Polymarket favorite,Polymarket: sports v3,2026-12-16T16:32,2026-12-17T02:17,7525907,Radford Highlanders vs. Chattanooga Mocs (W),1,Chattanooga Mocs,0.7,14,10.01,5.5,settled,Chattanooga Mocs,1,3.99
 Favorite rule,Trump approval,2026-12-16T19:32,,KXTRUMPAPPROVE-26DEC17-E37.9,"Will Trump's RCP approval average be exactly 37.9 on Dec 17, 2026?",NO,NO,0.98,10,9.82,22.4,open,,,
 Favorite rule,Trump approval,2026-12-16T19:47,,KXTRUMPAPPROVE-26DEC17-E37.5,"Will Trump's RCP approval average be exactly 37.5 on Dec 17, 2026?",NO,NO,0.94,10,9.44,22.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-16T21:02,,7526026,Mercer Bears vs. High Point Panthers (W),1,High Point Panthers,0.91,10,9.14,3.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-16T21:02,2026-12-17T04:02,7526026,Mercer Bears vs. High Point Panthers (W),1,High Point Panthers,0.91,10,9.14,3.0,settled,High Point Panthers,1,0.85
 Polymarket favorite,Polymarket: sports v3,2026-12-16T21:47,,7525618,USC Upstate Spartans vs. Butler Bulldogs,1,Butler Bulldogs,0.98,10,9.81,2.2,open,,,
 Gas trader,Gas daily (national),2026-12-16T22:01,,KXAAAGASD-26DEC17-3.3650,Above 3.3650,NO,NO,0.78,12,9.51,,open,,,
 Polymarket favorite,Polymarket: economics,2026-12-16T22:02,,7354235,Will Micron (MU) beat quarterly earnings?,YES,Yes,0.97,10,9.7,24.0,open,,,

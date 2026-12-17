@@ -465,3 +465,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-17T15:32:01+00:00,KXRAIN,KXRAIN-26DEC17,KXRAIN-26DEC17-IND,"Will it rain in Indianapolis on Dec 17, 2026?",YES,0.96,10,0.03,9.63,20.0,0.05,13.5,open,,,,13,0.4,31,31
 2026-12-17T16:32:00+00:00,KXRAIN,KXRAIN-26DEC17,KXRAIN-26DEC17-TPA,"Will it rain in Tampa on Dec 17, 2026?",NO,0.77,12,0.15,9.39,306.53,0.03,12.5,open,,,,34,0.0,40,40
 2026-12-17T16:32:00+00:00,KXRAIN,KXRAIN-26DEC17,KXRAIN-26DEC17-CMH,"Will it rain in Columbus on Dec 17, 2026?",YES,0.72,13,0.19,9.55,84.42,0.01,12.5,open,,,,,,38,38
+2026-12-17T21:32:00+00:00,KXTSAD,KXTSAD-26DEC17,KXTSAD-26DEC17-T2600000,"At least 2,600,000 passengers TSA passenger screenings on December 17, 2026?",NO,0.78,12,0.15,9.51,18.0,0.04,14.4,open,,,,,,,

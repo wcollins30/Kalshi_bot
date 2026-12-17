@@ -1317,7 +1317,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-17T02:02,,7552432,North Caroli
 Polymarket favorite,Polymarket: sports v3,2026-12-17T02:17,,7552683,Sam Houston Bearkats vs. Texas A&M Aggies (W),1,Texas A&M Aggies,0.81,12,9.83,17.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T02:32,,7552426,Cleveland State Vikings vs. Oregon State Beavers,1,Oregon State Beavers,0.979,10,9.8,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T02:32,,7552951,Mavericks vs. 76ers,1,76ers,0.7,14,10.01,21.5,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-17T03:02,,7552676,Delaware Fightin' Blue Hens vs. Stony Brook Seawolves (W),1,Stony Brook Seawolves,0.83,12,10.06,13.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-17T03:02,2026-12-17T20:17,7552676,Delaware Fightin' Blue Hens vs. Stony Brook Seawolves (W),1,Stony Brook Seawolves,0.83,12,10.06,13.0,settled,Stony Brook Seawolves,1,1.94
 Polymarket favorite,Polymarket: sports v3,2026-12-17T03:02,,7552740,Santa Clara Broncos vs. Washington Huskies (W),1,Washington Huskies,0.98,10,9.81,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T03:17,,7552738,Stephen F. Austin Lumberjacks vs. Texas A&M-Corpus Christi Islanders (W),0,Stephen F. Austin Lumberjacks,0.88,11,9.75,21.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T03:17,,7552741,Arizona State Sun Devils vs. Stanford Cardinal (W),0,Arizona State Sun Devils,0.86,11,9.54,23.7,open,,,
@@ -1325,7 +1325,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-17T03:47,,7552708,Duquesne Duk
 Polymarket favorite,Polymarket: sports v3,2026-12-17T04:17,,7552698,North Carolina State Wolfpack vs. Florida State Seminoles (W),0,North Carolina State Wolfpack,0.72,13,9.54,18.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T04:17,,7552728,McNeese State Cowboys vs. East Texas A&M Lions (W),1,East Texas A&M Lions,0.79,12,9.61,20.2,open,,,
 Favorite rule,Trump approval,2026-12-17T04:32,2026-12-17T18:02,KXTRUMPAPPROVE-26DEC17-E37.4,"Will Trump's RCP approval average be exactly 37.4 on Dec 17, 2026?",NO,NO,0.98,10,9.82,13.4,settled,no,1,0.18
-Polymarket favorite,Polymarket: sports v3,2026-12-17T04:47,,7552649,Campbell Fighting Camels vs. East Carolina Pirates (W),1,East Carolina Pirates,0.78,12,9.49,11.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-17T04:47,2026-12-17T20:17,7552649,Campbell Fighting Camels vs. East Carolina Pirates (W),1,East Carolina Pirates,0.78,12,9.49,11.2,settled,East Carolina Pirates,1,2.51
 Favorite rule,Rain,2026-12-17T05:02,,KXRAIN-26DEC17-SDF,"Will it rain in Louisville on Dec 17, 2026?",YES,Rain,0.95,10,9.54,24.0,open,,,
 Favorite rule,Rain,2026-12-17T05:02,,KXRAIN-26DEC17-PIT,"Will it rain in Pittsburgh on Dec 17, 2026?",NO,No rain,0.71,14,10.15,24.0,open,,,
 Favorite rule,Rain,2026-12-17T05:02,,KXRAIN-26DEC17-MIA,"Will it rain in Miami on Dec 17, 2026?",YES,Rain,0.91,10,9.16,24.0,open,,,

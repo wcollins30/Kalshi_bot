@@ -1351,13 +1351,13 @@ Polymarket favorite,Polymarket: sports v3,2026-12-17T06:17,2026-12-18T06:02,7552
 Rain storm filter,Rain,2026-12-17T07:02,2026-12-18T13:02,KXRAIN-26DEC17-NOLA,Rain in NOLA on 2026-12-17,NO,No rain,0.98,10,9.82,23.0,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-17T10:32,2026-12-18T03:17,7552705,Nicholls Colonels vs. Houston Christian Huskies (W),0,Nicholls Colonels,0.76,13,10.04,12.5,settled,Houston Christian Huskies,0,-10.04
 Favorite rule,Rain,2026-12-17T12:47,2026-12-18T13:02,KXRAIN-26DEC17-ORL,"Will it rain in Orlando on Dec 17, 2026?",NO,No rain,0.7,14,10.01,16.2,settled,no,1,3.99
-Favorite rule,Diesel,2026-12-17T13:17,,KXDIESELD-26DEC18-T5.120,"Will Diesel Price on December 18, 2026 be above $5.120?",NO,NO,0.98,10,9.82,15.7,open,,,
-Favorite rule,Diesel,2026-12-17T13:17,,KXDIESELD-26DEC18-T5.115,"Will Diesel Price on December 18, 2026 be above $5.115?",NO,NO,0.9,11,9.97,15.7,open,,,
-Favorite rule,Diesel,2026-12-17T13:17,,KXDIESELD-26DEC18-T5.095,"Will Diesel Price on December 18, 2026 be above $5.095?",YES,YES,0.98,10,9.82,15.7,open,,,
-Favorite rule,Diesel,2026-12-17T13:32,,KXDIESELD-26DEC18-T5.100,"Will Diesel Price on December 18, 2026 be above $5.100?",YES,YES,0.98,10,9.82,15.4,open,,,
-Favorite rule,Diesel,2026-12-17T13:47,,KXDIESELD-26DEC18-T5.105,"Will Diesel Price on December 18, 2026 be above $5.105?",YES,YES,0.92,10,9.26,15.2,open,,,
+Favorite rule,Diesel,2026-12-17T13:17,2026-12-18T14:02,KXDIESELD-26DEC18-T5.120,"Will Diesel Price on December 18, 2026 be above $5.120?",NO,NO,0.98,10,9.82,15.7,settled,yes,0,-9.82
+Favorite rule,Diesel,2026-12-17T13:17,2026-12-18T14:02,KXDIESELD-26DEC18-T5.115,"Will Diesel Price on December 18, 2026 be above $5.115?",NO,NO,0.9,11,9.97,15.7,settled,yes,0,-9.97
+Favorite rule,Diesel,2026-12-17T13:17,2026-12-18T14:02,KXDIESELD-26DEC18-T5.095,"Will Diesel Price on December 18, 2026 be above $5.095?",YES,YES,0.98,10,9.82,15.7,settled,yes,1,0.18
+Favorite rule,Diesel,2026-12-17T13:32,2026-12-18T14:02,KXDIESELD-26DEC18-T5.100,"Will Diesel Price on December 18, 2026 be above $5.100?",YES,YES,0.98,10,9.82,15.4,settled,yes,1,0.18
+Favorite rule,Diesel,2026-12-17T13:47,2026-12-18T14:02,KXDIESELD-26DEC18-T5.105,"Will Diesel Price on December 18, 2026 be above $5.105?",YES,YES,0.92,10,9.26,15.2,settled,yes,1,0.74
 Favorite rule,Trump approval,2026-12-17T14:02,2026-12-17T18:02,KXTRUMPAPPROVE-26DEC17-E37.6,"Will Trump's RCP approval average be exactly 37.6 on Dec 17, 2026?",YES,YES,0.87,11,9.66,3.9,settled,yes,1,1.34
-Favorite rule,Diesel,2026-12-17T14:32,,KXDIESELD-26DEC18-T5.110,"Will Diesel Price on December 18, 2026 be above $5.110?",NO,NO,0.76,13,10.05,14.4,open,,,
+Favorite rule,Diesel,2026-12-17T14:32,2026-12-18T14:02,KXDIESELD-26DEC18-T5.110,"Will Diesel Price on December 18, 2026 be above $5.110?",NO,NO,0.76,13,10.05,14.4,settled,yes,0,-10.05
 Polymarket favorite,Polymarket: economics,2026-12-17T15:02,,5785092,Will the Central Bank of Colombia increase the monetary policy interest rate by 25 bps at the December meeting?,NO,No,0.731,13,9.54,9.0,open,,,
 Polymarket favorite,Polymarket: economics,2026-12-17T15:17,,5785091,Will the Central Bank of Colombia make no change to the monetary policy interest rate at the December meeting?,YES,Yes,0.7,14,9.84,8.7,open,,,
 Favorite rule,Rain,2026-12-17T15:32,2026-12-18T13:02,KXRAIN-26DEC17-IND,"Will it rain in Indianapolis on Dec 17, 2026?",YES,Rain,0.96,10,9.63,13.5,settled,yes,1,0.37
@@ -1448,3 +1448,4 @@ Polymarket favorite,Polymarket: culture,2026-12-18T13:17,,2772252,Will Loki die 
 Favorite rule,Diesel,2026-12-18T13:32,,KXDIESELD-26DEC19-T5.065,"Will Diesel Price on December 19, 2026 be above $5.065?",YES,YES,0.96,10,9.63,15.4,open,,,
 Favorite rule,Diesel,2026-12-18T13:32,,KXDIESELD-26DEC19-T5.070,"Will Diesel Price on December 19, 2026 be above $5.070?",YES,YES,0.91,10,9.16,15.4,open,,,
 Favorite rule,Diesel,2026-12-18T13:47,,KXDIESELD-26DEC19-T5.085,"Will Diesel Price on December 19, 2026 be above $5.085?",NO,NO,0.95,10,9.54,15.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-18T14:02,,7570772,Air Force Falcons vs. Pepperdine Waves (W),1,Pepperdine Waves,0.76,13,10.04,12.0,open,,,

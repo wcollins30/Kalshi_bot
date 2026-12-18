@@ -1286,7 +1286,7 @@ Gas trader,Gas daily (national),2026-12-16T22:01,2026-12-17T14:16,KXAAAGASD-26DE
 Polymarket favorite,Polymarket: economics,2026-12-16T22:02,2026-12-17T23:17,7354235,Will Micron (MU) beat quarterly earnings?,YES,Yes,0.97,10,9.7,24.0,settled,Yes,1,0.3
 Polymarket favorite,Polymarket: sports v3,2026-12-16T22:32,2026-12-17T03:47,7526278,Kings vs. Thunder,1,Thunder,0.85,11,9.43,2.5,settled,Thunder,1,1.57
 Polymarket favorite,Polymarket: sports v3,2026-12-16T22:32,2026-12-17T04:32,7526283,Bucks vs. Rockets,1,Rockets,0.88,11,9.75,3.0,settled,Rockets,1,1.25
-Polymarket favorite,Polymarket: sports v3,2026-12-16T23:02,,7552433,Illinois State Redbirds vs. Murray State Racers,1,Murray State Racers,0.8,12,9.72,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-16T23:02,2026-12-18T03:17,7552433,Illinois State Redbirds vs. Murray State Racers,1,Murray State Racers,0.8,12,9.72,24.0,settled,Murray State Racers,1,2.28
 Polymarket favorite,Polymarket: sports v3,2026-12-16T23:02,2026-12-17T21:02,7552638,Eastern Illinois Panthers vs. DePaul Blue Demons (W),1,DePaul Blue Demons,0.977,10,9.78,18.0,settled,DePaul Blue Demons,1,0.22
 Polymarket favorite,Polymarket: sports v3,2026-12-16T23:02,2026-12-18T01:32,7552645,Jacksonville Dolphins vs. Georgia Bulldogs (W),1,Georgia Bulldogs,0.97,10,9.71,22.0,settled,Georgia Bulldogs,1,0.29
 Polymarket favorite,Polymarket: sports v3,2026-12-16T23:02,2026-12-17T14:17,7566293,Will Mumbai City FC win on 2026-12-17?,NO,No,0.82,12,9.95,12.5,settled,No,1,2.05
@@ -1321,7 +1321,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-17T03:02,2026-12-17T20:17,7552
 Polymarket favorite,Polymarket: sports v3,2026-12-17T03:02,,7552740,Santa Clara Broncos vs. Washington Huskies (W),1,Washington Huskies,0.98,10,9.81,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T03:17,,7552738,Stephen F. Austin Lumberjacks vs. Texas A&M-Corpus Christi Islanders (W),0,Stephen F. Austin Lumberjacks,0.88,11,9.75,21.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T03:17,,7552741,Arizona State Sun Devils vs. Stanford Cardinal (W),0,Arizona State Sun Devils,0.86,11,9.54,23.7,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-17T03:47,,7552708,Duquesne Dukes vs. Akron Zips (W),0,Duquesne Dukes,0.77,12,9.38,19.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-17T03:47,2026-12-18T03:17,7552708,Duquesne Dukes vs. Akron Zips (W),0,Duquesne Dukes,0.77,12,9.38,19.2,settled,Akron Zips,0,-9.38
 Polymarket favorite,Polymarket: sports v3,2026-12-17T04:17,,7552698,North Carolina State Wolfpack vs. Florida State Seminoles (W),0,North Carolina State Wolfpack,0.72,13,9.54,18.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T04:17,,7552728,McNeese State Cowboys vs. East Texas A&M Lions (W),1,East Texas A&M Lions,0.79,12,9.61,20.2,open,,,
 Favorite rule,Trump approval,2026-12-17T04:32,2026-12-17T18:02,KXTRUMPAPPROVE-26DEC17-E37.4,"Will Trump's RCP approval average be exactly 37.4 on Dec 17, 2026?",NO,NO,0.98,10,9.82,13.4,settled,no,1,0.18
@@ -1338,7 +1338,7 @@ Favorite rule,Trump approval,2026-12-17T05:02,2026-12-17T18:02,KXTRUMPAPPROVE-26
 Rain storm filter,Rain,2026-12-17T05:02,,KXRAIN-26DEC17-DC,Rain in DC on 2026-12-17,NO,No rain,0.98,10,9.82,24.0,open,,,
 Rain storm filter,Rain,2026-12-17T05:02,,KXRAIN-26DEC17-CLE,Rain in CLE on 2026-12-17,NO,No rain,0.71,14,10.15,24.0,open,,,
 Rain storm filter,Rain,2026-12-17T05:17,,KXRAIN-26DEC17-PIT,Rain in PIT on 2026-12-17,NO,No rain,0.75,13,9.93,23.7,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-17T05:47,,7552669,Alabama State Hornets vs. South Carolina State Bulldogs (W),0,Alabama State Hornets,0.76,13,10.04,17.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-17T05:47,2026-12-18T03:17,7552669,Alabama State Hornets vs. South Carolina State Bulldogs (W),0,Alabama State Hornets,0.76,13,10.04,17.2,settled,South Carolina State Bulldogs,0,-10.04
 Favorite rule,Rain,2026-12-17T06:02,,KXRAIN-26DEC17-STL,"Will it rain in St. Louis on Dec 17, 2026?",YES,Rain,0.82,12,9.97,24.0,open,,,
 Favorite rule,Rain,2026-12-17T06:02,,KXRAIN-26DEC17-SGF,"Will it rain in Springfield on Dec 17, 2026?",NO,No rain,0.98,10,9.82,24.0,open,,,
 Favorite rule,Rain,2026-12-17T06:02,,KXRAIN-26DEC17-NOLA,"Will it rain in New Orleans on Dec 17, 2026?",NO,No rain,0.97,10,9.73,24.0,open,,,
@@ -1349,7 +1349,7 @@ Rain storm filter,Rain,2026-12-17T06:02,,KXRAIN-26DEC17-SGF,Rain in SGF on 2026-
 Rain storm filter,Rain,2026-12-17T06:02,,KXRAIN-26DEC17-MIN,Rain in MIN on 2026-12-17,NO,No rain,0.84,11,9.35,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T06:17,,7552739,New Mexico State Aggies vs. UC Riverside Highlanders (W),0,New Mexico State Aggies,0.86,11,9.54,19.7,open,,,
 Rain storm filter,Rain,2026-12-17T07:02,,KXRAIN-26DEC17-NOLA,Rain in NOLA on 2026-12-17,NO,No rain,0.98,10,9.82,23.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-17T10:32,,7552705,Nicholls Colonels vs. Houston Christian Huskies (W),0,Nicholls Colonels,0.76,13,10.04,12.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-17T10:32,2026-12-18T03:17,7552705,Nicholls Colonels vs. Houston Christian Huskies (W),0,Nicholls Colonels,0.76,13,10.04,12.5,settled,Houston Christian Huskies,0,-10.04
 Favorite rule,Rain,2026-12-17T12:47,,KXRAIN-26DEC17-ORL,"Will it rain in Orlando on Dec 17, 2026?",NO,No rain,0.7,14,10.01,16.2,open,,,
 Favorite rule,Diesel,2026-12-17T13:17,,KXDIESELD-26DEC18-T5.120,"Will Diesel Price on December 18, 2026 be above $5.120?",NO,NO,0.98,10,9.82,15.7,open,,,
 Favorite rule,Diesel,2026-12-17T13:17,,KXDIESELD-26DEC18-T5.115,"Will Diesel Price on December 18, 2026 be above $5.115?",NO,NO,0.9,11,9.97,15.7,open,,,
@@ -1411,3 +1411,4 @@ Polymarket favorite,Polymarket: sports v3,2026-12-18T01:47,,7570770,Cal State Fu
 Polymarket favorite,Polymarket: sports v3,2026-12-18T02:02,,7570490,Weber State Wildcats vs. UC Santa Barbara Gauchos,1,UC Santa Barbara Gauchos,0.97,10,9.71,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T03:02,,7570444,Iona Gaels vs. Saint Mary's Gaels,1,Saint Mary's Gaels,0.97,10,9.71,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T03:02,,7570446,San Jose State Spartans vs. Stanford Cardinal,1,Stanford Cardinal,0.87,11,9.64,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-18T03:17,,7570768,Oregon State Beavers vs. Idaho State Bengals (W),0,Oregon State Beavers,0.85,11,9.43,23.7,open,,,

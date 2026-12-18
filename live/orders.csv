@@ -367,3 +367,12 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-17T23:32:05+00:00,demo,KXTRUMPAPPROVE-26DEC18-E37.5,no,0.77,12,pb-461e9130ab0ade1b179d0ec8,no_fill,,0.0,0.0,0.0,,01a28659-40f0-774c-afcb-1e4098a6942b
 2026-12-18T04:02:05+00:00,demo,KXTRUMPAPPROVE-26DEC18-E37.8,no,0.98,10,pb-1cbfd80266d3fb6fa3ee82c7,no_fill,,0.0,0.0,0.0,,01a28750-6e48-7a2b-9f82-10dc714ce910
 2026-12-18T04:02:05+00:00,demo,KXTRUMPAPPROVE-26DEC18-E37.3,no,0.98,10,pb-c02534aa118212b3aaf3d16e,no_fill,,0.0,0.0,0.0,,01a28750-7230-7d01-865f-a603afe23e72
+2026-12-18T05:02:02+00:00,demo,KXRAIN-26DEC18-WPB,yes,0.93,10,pb-8a39fba17311b2fff3df448d,filled,,10.0,0.93,9.35,0.0,01a28787-5110-7b59-83e6-777236558de7
+2026-12-18T05:02:03+00:00,demo,KXRAIN-26DEC18-TTN,no,0.98,10,pb-b7a6bc901be58e424044e26b,filled,,10.0,0.98,9.81,0.0,01a28787-58e0-7eff-a8fa-25c5b6814708
+2026-12-18T05:02:04+00:00,demo,KXRAIN-26DEC18-TPA,no,0.87,11,pb-c088dc9ec3b06d746ee1912c,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-18T05:02:05+00:00,demo,KXRAIN-26DEC18-PIT,yes,0.75,13,pb-13bc975119e253ca4a76038e,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-18T05:02:06+00:00,demo,KXRAIN-26DEC18-ORL,no,0.96,10,pb-c84647a63a183b444912f5b4,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-18T05:02:07+00:00,demo,KXRAIN-26DEC18-MIA,yes,0.9,11,pb-ce82f7c475f81c998e9d681e,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-18T05:02:23+00:00,demo,KXRAIN-26DEC18-LEX,no,0.97,10,pb-c07c62d36d0924d83716b07a,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-18T05:02:40+00:00,demo,KXRAIN-26DEC18-DTW,no,0.86,11,pb-c8c654c621dcc24cec85d26e,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-18T05:02:41+00:00,demo,KXRAIN-26DEC18-CLE,yes,0.93,10,pb-8865bfaa69f99808f052b3c1,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,

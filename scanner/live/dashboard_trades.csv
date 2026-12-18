@@ -1305,10 +1305,10 @@ Polymarket favorite,Polymarket: sports v3,2026-12-16T23:02,2026-12-17T16:47,7566
 Polymarket favorite,Polymarket: economics,2026-12-17T00:02,2026-12-17T14:17,5727013,No change in Bank of England’s interest rates after December 2026 meeting?,NO,No,0.789,12,9.49,23.9,settled,Yes,0,-9.49
 Polymarket favorite,Polymarket: economics,2026-12-17T00:02,2026-12-17T14:17,5727014,Bank of England increases interest rates by 25 bps after December 2026 meeting?,YES,Yes,0.79,12,9.51,23.9,settled,No,0,-9.51
 Polymarket favorite,Polymarket: economics,2026-12-17T00:02,2026-12-17T21:17,5756407,No change in Bank of Mexico’s interest rates after December 2026 meeting?,YES,Yes,0.97,10,9.7,23.9,settled,Yes,1,0.3
-Polymarket favorite,Polymarket: sports v3,2026-12-17T00:02,,7552436,Coppin State Eagles vs. Liberty Flames,1,Liberty Flames,0.97,10,9.71,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-17T00:02,2026-12-18T04:02,7552436,Coppin State Eagles vs. Liberty Flames,1,Liberty Flames,0.97,10,9.71,24.0,settled,Liberty Flames,1,0.29
 Favorite rule,Trump approval,2026-12-17T00:17,2026-12-17T18:02,KXTRUMPAPPROVE-26DEC17-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 17, 2026?",NO,NO,0.89,11,9.87,17.7,settled,no,1,1.13
 Polymarket favorite,Polymarket: sports v3,2026-12-17T00:17,2026-12-18T03:02,7552694,Georgia Tech Yellow Jackets vs. North Carolina Tar Heels (W),1,North Carolina Tar Heels,0.9,11,9.96,22.7,settled,North Carolina Tar Heels,1,1.04
-Polymarket favorite,Polymarket: sports v3,2026-12-17T00:17,,7552720,New Orleans Privateers vs. Incarnate Word Cardinals (W),1,Incarnate Word Cardinals,0.96,10,9.62,23.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-17T00:17,2026-12-18T04:02,7552720,New Orleans Privateers vs. Incarnate Word Cardinals (W),1,Incarnate Word Cardinals,0.96,10,9.62,23.7,settled,Incarnate Word Cardinals,1,0.38
 Polymarket favorite,Polymarket: sports v3,2026-12-17T01:17,,7552664,Denver Pioneers vs. Kansas City Roos (W),1,Kansas City Roos,0.77,12,9.38,23.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T01:17,,7553048,49ers vs. Chargers,0,49ers,0.85,11,9.43,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T01:32,,7552435,Nicholls Colonels vs. Houston Christian Huskies,1,Houston Christian Huskies,0.8,12,9.72,24.0,open,,,
@@ -1412,3 +1412,8 @@ Polymarket favorite,Polymarket: sports v3,2026-12-18T02:02,,7570490,Weber State 
 Polymarket favorite,Polymarket: sports v3,2026-12-18T03:02,,7570444,Iona Gaels vs. Saint Mary's Gaels,1,Saint Mary's Gaels,0.97,10,9.71,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T03:02,,7570446,San Jose State Spartans vs. Stanford Cardinal,1,Stanford Cardinal,0.87,11,9.64,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T03:17,,7570768,Oregon State Beavers vs. Idaho State Bengals (W),0,Oregon State Beavers,0.85,11,9.43,23.7,open,,,
+Favorite rule,Trump approval,2026-12-18T04:02,,KXTRUMPAPPROVE-26DEC18-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Dec 18, 2026?",NO,NO,0.98,10,9.82,13.9,open,,,
+Favorite rule,Trump approval,2026-12-18T04:02,,KXTRUMPAPPROVE-26DEC18-E37.3,"Will Trump's RCP approval average be exactly 37.3 on Dec 18, 2026?",NO,NO,0.98,10,9.82,13.9,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-18T04:02,,7570443,Southern Jaguars vs. Pacific Tigers,1,Pacific Tigers,0.92,10,9.24,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-18T04:02,,7612996,Spread: Sydney FC (-1.5),1,Perth Glory FC,0.71,14,10.14,4.6,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-18T04:02,,7613001,Spread: Sydney FC (-3.5),1,Perth Glory FC,0.96,10,9.62,4.6,open,,,

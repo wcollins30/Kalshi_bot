@@ -807,3 +807,4 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-18T05:47:15+00:00,2772255,Who will die in Avengers: Doomsday?,Will Shang-Chi die in Avengers: Doomsday?,culture,culture_fees,NO,No,0.975,10,0.0025,9.75,40.0,0.044,23.2,2072,open,,,
 2026-12-18T05:47:15+00:00,4570988,Bank of Russia decision in December?,Will the Bank of Russia announce no change at the December 2026 meeting?,economics,economics_fees,YES,Yes,0.98,10,0.002,9.8,10.0,0.022,18.2,27997,settled,Yes,0.2,2026-12-18T12:47:18+00:00
 2026-12-18T13:02:19+00:00,7570727,Howard Bison vs. California Baptist Lancers (W),Howard Bison vs. California Baptist Lancers (W),sports v3,sports_fees_v3,1,California Baptist Lancers,0.73,13,0.1755,9.67,292.0,0.04,13.0,0,open,,,
+2026-12-18T13:17:17+00:00,2772252,Who will die in Avengers: Doomsday?,Will Loki die in Avengers: Doomsday?,culture,culture_fees,YES,Yes,0.73,13,0.0351,9.53,295.506849,0.02,15.7,159458,open,,,

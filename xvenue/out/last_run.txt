@@ -1,3 +1,3 @@
-2026-12-18T20:38+00:00 polymarket=22545 kalshi=21917 pairs=30 locked_edge>0=7
+2026-12-18T23:26+00:00 polymarket=21240 kalshi=23592 pairs=43 locked_edge>0=5
 sample kalshi: Pittsburgh wins Pittsburgh || Carolina wins Carolina || Tampa Bay wins Tampa Bay || Atlanta wins Atlanta || Washington wins Washington
-sample polymarket: Cincinnati vs. Alabama  || Spread: Cincinnati (-8.5) Spread -8.5 || Spread: Cincinnati (-5.5) Spread -5.5 || Spread: Cincinnati (-4.5) Spread -4.5 || Spread: Cincinnati (-2.5) Spread -2.5
+sample polymarket: Spread: Alabama (-1.5) Spread -1.5 || Spread: Alabama (-3.5) Spread -3.5 || Spread: Alabama (-4.5) Spread -4.5 || Spread: Alabama (-5.5) Spread -5.5 || Spread: Alabama (-6.5) Spread -6.5

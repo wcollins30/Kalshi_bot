@@ -481,3 +481,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-18T05:02:00+00:00,KXRAIN,KXRAIN-26DEC18,KXRAIN-26DEC18-CLE,"Will it rain in Cleveland on Dec 18, 2026?",YES,0.93,10,0.05,9.35,118.0,0.01,24.0,open,,,,21,2.2,38,53
 2026-12-18T05:17:01+00:00,KXRAIN,KXRAIN-26DEC18,KXRAIN-26DEC18-PHIL,"Will it rain in Philadelphia on Dec 18, 2026?",NO,0.98,10,0.02,9.82,552.63,0.01,23.7,open,,,,3,0.4,11,11
 2026-12-18T05:17:01+00:00,KXRAIN,KXRAIN-26DEC18,KXRAIN-26DEC18-CMH,"Will it rain in Columbus on Dec 18, 2026?",NO,0.71,14,0.21,10.15,1230.0,0.01,23.7,open,,,,6,0.8,9,23
+2026-12-18T06:32:02+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC18,KXTRUMPAPPROVE-26DEC18-U37.3,"Will Trump's RCP approval average be below 37.3 on Dec 18, 2026?",NO,0.98,10,0.02,9.82,100.0,0.05,11.4,open,,,,,,,

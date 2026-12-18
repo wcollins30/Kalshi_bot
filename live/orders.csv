@@ -378,3 +378,4 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-18T05:02:41+00:00,demo,KXRAIN-26DEC18-CLE,yes,0.93,10,pb-8865bfaa69f99808f052b3c1,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
 2026-12-18T05:17:03+00:00,demo,KXRAIN-26DEC18-PHIL,no,0.98,10,pb-04dae5ca21c676a793c209d7,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
 2026-12-18T05:17:04+00:00,demo,KXRAIN-26DEC18-CMH,no,0.71,14,pb-12020e5999cd26dd092cc02c,no_fill,,0.0,0.0,0.0,,01a28795-1480-7233-b8c9-a20864bd9392
+2026-12-18T06:32:06+00:00,demo,KXTRUMPAPPROVE-26DEC18-U37.3,no,0.98,10,pb-557e233d2a4dbc34ff78ee0a,no_fill,,0.0,0.0,0.0,,01a287d9-ca58-7930-a22d-66e20c795535

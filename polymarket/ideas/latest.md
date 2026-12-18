@@ -1,109 +1,104 @@
-# Polymarket idea scan — 2026-12-18 17:48 UTC
+# Polymarket idea scan — 2026-12-18 20:35 UTC
 
-1678 events, 6904 open markets (politics, elections, world). Candidates only: each needs research before it's a bet.
+1674 events, 6907 open markets (politics, elections, world). Candidates only: each needs research before it's a bet.
 
 ## 1. Favorites in quieter markets (80-97c side, spread <= 4c, settles in 2-75 days)
 
 | Market | Favored side | Price | Spread | Days left | Liquidity | 24h vol | 1-week move |
 |---|---|---|---|---|---|---|---|
-| Will JD Vance say "American Dream" 5+ times during his AmericaFest 2026 speech? | NO | 90c | 2c | 2 | $12,064 | $2,746 | +0c |
-| Will 16+ ships transit the Strait of Hormuz week of December 14? | YES | 90c | 2c | 2 | $3,968 | $1,737 | +25c |
-| Will 5+ ships transit the Strait of Hormuz on any day week of December 14? | YES | 93c | 3c | 2 | $2,127 | $871 | +42c |
-| Will Elon Musk post 40-64 tweets from December 19 to December 21, 2026? | NO | 88c | 2c | 3 | $6,097 | $1,331 | +0c |
-| Will Elon Musk post 115-139 tweets from December 19 to December 21, 2026? | NO | 86c | 1c | 3 | $8,718 | $1,104 | +0c |
-| Will Elon Musk post 140-164 tweets from December 19 to December 21, 2026? | NO | 96c | 1c | 3 | $4,630 | $1,342 | +0c |
-| Will Elon Musk post 260-279 tweets from December 15 to December 22, 2026? | NO | 94c | 1c | 4 | $27,289 | $5,737 | +0c |
-| Will Elon Musk post 280-299 tweets from December 15 to December 22, 2026? | NO | 88c | 1c | 4 | $20,855 | $8,393 | +0c |
-| Will Elon Musk post 340-359 tweets from December 15 to December 22, 2026? | NO | 86c | 2c | 4 | $28,728 | $5,853 | +0c |
-| Will Elon Musk post 360-379 tweets from December 15 to December 22, 2026? | NO | 90c | 2c | 4 | $26,117 | $4,335 | +0c |
-| Will Elon Musk post 380-399 tweets from December 15 to December 22, 2026? | NO | 94c | 0c | 4 | $26,016 | $6,574 | +0c |
-| Will Elon Musk post 400-419 tweets from December 15 to December 22, 2026? | NO | 97c | 0c | 4 | $28,469 | $9,196 | +0c |
-| US x Iran effective ceasefire continues through December 22, 2026? | YES | 82c | 1c | 4 | $32,944 | $34,916 | +16c |
-| Russia x Ukraine major prisoner exchange by December 23, 2026? | NO | 83c | 4c | 6 | $7,734 | $763 | +0c |
-| UN Security Council formally recommends a Secretary-General by December 24? | NO | 93c | 1c | 6 | $7,281 | $532 | -26c |
-| Will Donald Trump post 20-39 Truth Social posts from December 18 to December 25, 2026? | NO | 91c | 2c | 7 | $2,546 | $1,466 | +0c |
-| Will Donald Trump post 80-99 Truth Social posts from December 18 to December 25, 2026? | NO | 84c | 4c | 7 | $2,591 | $2,079 | +0c |
-| Will Donald Trump post 100-119 Truth Social posts from December 18 to December 25, 2026? | NO | 91c | 1c | 7 | $3,183 | $288 | +0c |
-| Will Donald Trump post 120-139 Truth Social posts from December 18 to December 25, 2026? | NO | 95c | 1c | 7 | $2,873 | $263 | +0c |
-| Will Donald Trump post 140-159 Truth Social posts from December 18 to December 25, 2026? | NO | 97c | 0c | 7 | $2,224 | $601 | +0c |
-| Will Elon Musk post 220-239 tweets from December 18 to December 25, 2026? | NO | 96c | 1c | 7 | $25,357 | $808 | +0c |
-| Will Elon Musk post 240-259 tweets from December 18 to December 25, 2026? | NO | 94c | 1c | 7 | $29,551 | $488 | +0c |
-| Will Elon Musk post 260-279 tweets from December 18 to December 25, 2026? | NO | 92c | 1c | 7 | $29,292 | $1,418 | +0c |
-| Will Elon Musk post 280-299 tweets from December 18 to December 25, 2026? | NO | 90c | 1c | 7 | $26,562 | $1,267 | +0c |
-| Will Elon Musk post 300-319 tweets from December 18 to December 25, 2026? | NO | 88c | 1c | 7 | $30,759 | $2,044 | +0c |
-| Will Elon Musk post 320-339 tweets from December 18 to December 25, 2026? | NO | 88c | 1c | 7 | $31,945 | $2,686 | +0c |
-| Will Elon Musk post 340-359 tweets from December 18 to December 25, 2026? | NO | 91c | 2c | 7 | $28,707 | $1,042 | +0c |
-| Will Elon Musk post 360-379 tweets from December 18 to December 25, 2026? | NO | 92c | 1c | 7 | $30,380 | $817 | +0c |
-| Will Elon Musk post 380-399 tweets from December 18 to December 25, 2026? | NO | 94c | 1c | 7 | $31,087 | $3,694 | +0c |
-| Will Elon Musk post 400-419 tweets from December 18 to December 25, 2026? | NO | 95c | 0c | 7 | $26,842 | $602 | +0c |
-| Will Elon Musk post 420-439 tweets from December 18 to December 25, 2026? | NO | 96c | 0c | 7 | $28,824 | $2,283 | +0c |
-| Israel x Iran ceasefire continues through December 25? | YES | 96c | 0c | 8 | $74,439 | $16,855 | +1c |
-| Will Santa deliver between 8,200,000,000 and 8,300,000,000 gifts for Christmas 2026? | YES | 96c | 1c | 8 | $30,646 | $3,819 | +1c |
-| Will Santa deliver between 8,300,000,000 and 8,400,000,000 gifts for Christmas 2026? | NO | 97c | 0c | 8 | $60,142 | $2,269 | -0c |
-| Will Radomir Saičić receive between 60% and 65% of the vote in the first round of the 2026 | NO | 98c | 4c | 9 | $8,496 | $0 | -0c |
-| Will Radomir Saičić receive 65% or more of the vote in the first round of the 2026 Serbian | YES | 97c | 4c | 9 | $9,020 | $76 | +6c |
-| Will Radomir Saičić receive less than 70% of the vote in the first round of the 2026 Serbi | NO | 90c | 1c | 9 | $8,113 | $30 | -1c |
-| Will Radomir Saičić receive between 70% and 75% of the vote in the first round of the 2026 | NO | 89c | 4c | 9 | $7,964 | $0 | +0c |
-| Will Radomir Saičić receive between 90% and 95% of the vote in the first round of the 2026 | NO | 91c | 3c | 9 | $8,127 | $14 | -9c |
-| Will Radomir Saičić receive 95% or more of the vote in the first round of the 2026 Serbian | NO | 96c | 2c | 9 | $9,135 | $1,000 | -2c |
-| Serbia Presidential Election: Outright winner in 1st round? | YES | 96c | 2c | 10 | $8,448 | $21 | -1c |
-| Will voter turnout in the first round of the 2026 Serbia presidential election be less tha | YES | 97c | 3c | 10 | $8,899 | $95 | +0c |
-| Will voter turnout in the first round of the 2026 Serbia presidential election be 45-50%? | NO | 84c | 3c | 10 | $8,031 | $183 | +0c |
-| Will voter turnout in the first round of the 2026 Serbia presidential election be 55% or m | NO | 94c | 3c | 10 | $7,646 | $58 | +0c |
-| Israel x Iran ceasefire continues through December 28? | YES | 95c | 1c | 10 | $64,514 | $7,618 | +4c |
-| Will the 10-year Treasury yield dip below 4.7% before 2027? | NO | 94c | 3c | 12 | $17,821 | $2,111 | -13c |
-| Will Viktor Orbán be the next Secretary-General of the United Nations? | NO | 98c | 2c | 12 | $17,657 | $2,087 | -0c |
-| Will Kassym-Jomart Tokayev be the next Secretary-General of the United Nations? | NO | 96c | 2c | 12 | $21,575 | $31 | -1c |
-| Will Alexandria Ocasio-Cortez announce a Presidential run before 2028? | NO | 96c | 2c | 12 | $39,528 | $360 | +0c |
-| Will Tim Walz announce a Presidential run before 2028? | NO | 95c | 1c | 12 | $10,569 | $0 | +1c |
-| Will Phil Murphy announce a Presidential run before 2028? | NO | 85c | 4c | 12 | $7,126 | $20 | -3c |
-| Will Matt Gaetz announce a presidential run before 2028? | NO | 90c | 4c | 12 | $6,740 | $0 | -2c |
-| Will John Thune announce a presidential run before 2028? | NO | 95c | 3c | 12 | $7,237 | $0 | +0c |
-| Will Ivanka Trump announce a presidential run before 2028? | NO | 94c | 1c | 12 | $6,855 | $0 | -0c |
-| Will Tom Brady announce a presidential run before 2028? | NO | 97c | 4c | 12 | $7,192 | $0 | +0c |
-| Will Candace Owens announce a presidential run before 2028? | NO | 89c | 4c | 12 | $7,056 | $0 | +0c |
-| Will the U.S. tariff rate on China be between 5% and 15% on December 31? | YES | 94c | 3c | 12 | $7,625 | $130 | -4c |
-| Will the U.S. tariff rate on China be between 15% and 25% on December 31? | NO | 98c | 3c | 12 | $7,155 | $0 | +1c |
-| Will the official USD to ARS exchange rate be 1600.00 or higher at the end of December 202 | YES | 96c | 3c | 12 | $2,082 | $51 | +1c |
-| Jon Ossoff 2028 presidential odds leader on December 31? | YES | 97c | 3c | 13 | $35,631 | $1,304 | -0c |
+| Will JD Vance say "American Dream" 5+ times during his AmericaFest 2026 speech? | NO | 90c | 2c | 2 | $12,288 | $189 | +0c |
+| Will 16+ ships transit the Strait of Hormuz week of December 14? | YES | 89c | 1c | 2 | $4,084 | $1,721 | +12c |
+| Will 5+ ships transit the Strait of Hormuz on any day week of December 14? | YES | 93c | 4c | 2 | $2,471 | $1,035 | +12c |
+| Will Elon Musk post 40-64 tweets from December 19 to December 21, 2026? | NO | 88c | 2c | 3 | $14,010 | $1,192 | +0c |
+| Will Elon Musk post 115-139 tweets from December 19 to December 21, 2026? | NO | 86c | 1c | 3 | $13,659 | $1,203 | +0c |
+| Will Elon Musk post 140-164 tweets from December 19 to December 21, 2026? | NO | 96c | 1c | 3 | $5,004 | $1,436 | +0c |
+| Will Donald Trump post 80-99 Truth Social posts from December 15 to December 22, 2026? | NO | 82c | 2c | 4 | $2,630 | $530 | +0c |
+| Will Donald Trump post 100-119 Truth Social posts from December 15 to December 22, 2026? | NO | 92c | 2c | 4 | $2,275 | $603 | +0c |
+| Will Donald Trump post 120-139 Truth Social posts from December 15 to December 22, 2026? | NO | 98c | 2c | 4 | $2,218 | $444 | +0c |
+| Will Elon Musk post 260-279 tweets from December 15 to December 22, 2026? | NO | 96c | 2c | 4 | $39,742 | $6,205 | +0c |
+| Will Elon Musk post 280-299 tweets from December 15 to December 22, 2026? | NO | 89c | 1c | 4 | $36,641 | $7,786 | +0c |
+| Will Elon Musk post 300-319 tweets from December 15 to December 22, 2026? | NO | 81c | 1c | 4 | $39,684 | $14,106 | +0c |
+| Will Elon Musk post 340-359 tweets from December 15 to December 22, 2026? | NO | 84c | 1c | 4 | $42,976 | $5,810 | +0c |
+| Will Elon Musk post 360-379 tweets from December 15 to December 22, 2026? | NO | 89c | 1c | 4 | $38,264 | $4,963 | +0c |
+| Will Elon Musk post 380-399 tweets from December 15 to December 22, 2026? | NO | 94c | 0c | 4 | $40,419 | $7,486 | +0c |
+| Will Elon Musk post 400-419 tweets from December 15 to December 22, 2026? | NO | 97c | 0c | 4 | $39,302 | $8,728 | +0c |
+| US x Iran effective ceasefire continues through December 22, 2026? | YES | 84c | 2c | 4 | $31,680 | $9,974 | +19c |
+| Russia x Ukraine major prisoner exchange by December 23, 2026? | NO | 84c | 2c | 5 | $9,406 | $1,024 | +0c |
+| Israel x Iran ceasefire continues through December 23? | YES | 97c | 0c | 5 | $47,477 | $13,474 | +0c |
+| UN Security Council formally recommends a Secretary-General by December 24? | NO | 94c | 1c | 6 | $7,324 | $595 | -38c |
+| Will Donald Trump post 20-39 Truth Social posts from December 18 to December 25, 2026? | NO | 94c | 4c | 7 | $5,539 | $1,436 | +0c |
+| Will Donald Trump post 80-99 Truth Social posts from December 18 to December 25, 2026? | NO | 84c | 4c | 7 | $3,620 | $2,079 | +0c |
+| Will Donald Trump post 100-119 Truth Social posts from December 18 to December 25, 2026? | NO | 91c | 2c | 7 | $3,769 | $391 | +0c |
+| Will Donald Trump post 120-139 Truth Social posts from December 18 to December 25, 2026? | NO | 96c | 2c | 7 | $4,288 | $380 | +0c |
+| Will Donald Trump post 140-159 Truth Social posts from December 18 to December 25, 2026? | NO | 97c | 0c | 7 | $3,689 | $601 | +0c |
+| Will Donald Trump post 200+ Truth Social posts from December 18 to December 25, 2026? | NO | 97c | 2c | 7 | $3,645 | $2,551 | +0c |
+| Will Elon Musk post 220-239 tweets from December 18 to December 25, 2026? | NO | 97c | 0c | 7 | $36,840 | $1,699 | +0c |
+| Will Elon Musk post 240-259 tweets from December 18 to December 25, 2026? | NO | 94c | 1c | 7 | $36,964 | $534 | +0c |
+| Will Elon Musk post 260-279 tweets from December 18 to December 25, 2026? | NO | 92c | 1c | 7 | $39,388 | $1,569 | +0c |
+| Will Elon Musk post 280-299 tweets from December 18 to December 25, 2026? | NO | 90c | 1c | 7 | $39,324 | $1,617 | +0c |
+| Will Elon Musk post 300-319 tweets from December 18 to December 25, 2026? | NO | 88c | 2c | 7 | $40,230 | $4,446 | +0c |
+| Will Elon Musk post 320-339 tweets from December 18 to December 25, 2026? | NO | 88c | 1c | 7 | $39,412 | $2,442 | +0c |
+| Will Elon Musk post 340-359 tweets from December 18 to December 25, 2026? | NO | 89c | 1c | 7 | $40,550 | $2,161 | +0c |
+| Will Elon Musk post 360-379 tweets from December 18 to December 25, 2026? | NO | 91c | 1c | 7 | $39,473 | $1,169 | +0c |
+| Will Elon Musk post 380-399 tweets from December 18 to December 25, 2026? | NO | 95c | 2c | 7 | $36,237 | $5,071 | +0c |
+| Will Elon Musk post 400-419 tweets from December 18 to December 25, 2026? | NO | 95c | 0c | 7 | $35,363 | $404 | +0c |
+| Will Elon Musk post 420-439 tweets from December 18 to December 25, 2026? | NO | 97c | 0c | 7 | $37,891 | $931 | +0c |
+| Israel x Iran ceasefire continues through December 25? | YES | 96c | 1c | 7 | $67,646 | $17,525 | +2c |
+| Will Santa deliver between 8,200,000,000 and 8,300,000,000 gifts for Christmas 2026? | YES | 96c | 1c | 7 | $31,119 | $4,238 | +2c |
+| Will Santa deliver between 8,300,000,000 and 8,400,000,000 gifts for Christmas 2026? | NO | 97c | 1c | 7 | $61,551 | $3,347 | -1c |
+| Will Radomir Saičić receive between 60% and 65% of the vote in the first round of the 2026 | NO | 98c | 4c | 9 | $9,498 | $0 | -2c |
+| Will Radomir Saičić receive 65% or more of the vote in the first round of the 2026 Serbian | YES | 97c | 4c | 9 | $8,970 | $76 | +7c |
+| Will Radomir Saičić receive between 70% and 75% of the vote in the first round of the 2026 | NO | 89c | 4c | 9 | $8,594 | $0 | -0c |
+| Will Radomir Saičić receive between 75% and 80% of the vote in the first round of the 2026 | NO | 83c | 4c | 9 | $8,611 | $0 | -8c |
+| Will Radomir Saičić receive between 90% and 95% of the vote in the first round of the 2026 | NO | 91c | 3c | 9 | $13,684 | $14 | -7c |
+| Will Radomir Saičić receive 95% or more of the vote in the first round of the 2026 Serbian | NO | 96c | 2c | 9 | $10,198 | $1,000 | -2c |
+| Serbia Presidential Election: Outright winner in 1st round? | YES | 96c | 2c | 9 | $9,959 | $21 | -1c |
+| Will voter turnout in the first round of the 2026 Serbia presidential election be less tha | YES | 97c | 3c | 9 | $9,898 | $95 | +0c |
+| Will voter turnout in the first round of the 2026 Serbia presidential election be 45-50%? | NO | 84c | 3c | 9 | $8,150 | $182 | +0c |
+| Israel x Iran ceasefire continues through December 28? | YES | 95c | 1c | 10 | $53,488 | $7,021 | +2c |
+| Will the 10-year Treasury yield dip below 4.7% before 2027? | NO | 94c | 3c | 12 | $19,298 | $1,227 | -12c |
+| Will Viktor Orbán be the next Secretary-General of the United Nations? | NO | 98c | 2c | 12 | $19,592 | $2,087 | -1c |
+| Will Kassym-Jomart Tokayev be the next Secretary-General of the United Nations? | NO | 96c | 2c | 12 | $22,298 | $31 | -1c |
+| Will Alexandria Ocasio-Cortez announce a Presidential run before 2028? | NO | 96c | 2c | 12 | $45,757 | $352 | +0c |
+| Will Tim Walz announce a Presidential run before 2028? | NO | 95c | 2c | 12 | $11,642 | $0 | +1c |
+| Will Matt Gaetz announce a presidential run before 2028? | NO | 90c | 4c | 12 | $6,953 | $0 | -4c |
+| Will John Thune announce a presidential run before 2028? | NO | 95c | 3c | 12 | $7,213 | $0 | +0c |
+| Will Ivanka Trump announce a presidential run before 2028? | NO | 94c | 1c | 12 | $7,013 | $0 | +0c |
+| Will Tom Brady announce a presidential run before 2028? | NO | 97c | 4c | 12 | $7,154 | $0 | +0c |
+| Will Candace Owens announce a presidential run before 2028? | NO | 89c | 4c | 12 | $6,966 | $0 | +0c |
 
 ## 2. Big recent moves (check the news behind them)
 
 | Market | Yes price | 1-day | 1-week | 24h vol | Days left |
 |---|---|---|---|---|---|
-| Will Elon Musk post 320-339 tweets from December 11 to December 18, 2026? | 100c | +72c | +87c | $108,792 | -0.0 |
-| Military action against Crimean Bridge by December 31? | 97c | +75c | +79c | $20,026 | 13.5 |
-| Will Donald Trump post 40-59 Truth Social posts from December 11 to December 18, 2026? | 100c | +25c | +87c | $10,333 | -0.0 |
-| Will the next Russia-Ukraine senior diplomatic meeting take place in the UAE by December 3 | 72c | +26c | +14c | $2,777 | 378.5 |
-| Democratic 2028 presidential odds 66-68% on December 18? | 100c | +19c | +20c | $1,634 | -0.0 |
-| Will Alexi Giannoulias win the most votes in the first round of the 2027 Chicago mayoral e | 97c | +12c | +33c | $4,811 | 67.5 |
-| Will Trump meet with Gadi Eisenkot by December 31, 2026? | 98c | +0c | +54c | $1,417 | 13.5 |
-| Will Alice Huang be federally charged by March 31, 2027? | 62c | +5c | +44c | $8,894 | 103.4 |
-| Will Dejan Šoškić be the next Prime Minister of Serbia? | 66c | +12c | +22c | $30,433 | 560.4 |
-| FY2027 NDAA becomes law by December 31, 2026? | 9c | +5c | -32c | $1,804 | 13.5 |
-| Belgium snap election called by December 31? | 5c | -18c | -6c | $1,180 | 13.5 |
-| Shipping targeted in Hormuz on December 19, 2026? | 67c | +10c | +22c | $1,357 | 1.5 |
-| Will Elon Musk post 90-114 tweets from December 17 to December 19, 2026? | 49c | +20c | +0c | $18,067 | 1.0 |
-| Will the Reserve Bank of New Zealand increase the official cash rate by 25 bps at the Marc | 41c | -12c | -14c | $1,785 | 89.3 |
-| Will Ildefonso Castro be the next Spanish Minister of Foreign Affairs? | 78c | +6c | +26c | $1,740 | 103.4 |
-| U.S. anti-cartel operation outside of the U.S. by December 15, 2026? | 100c | +0c | +37c | $1,530 | -2.5 |
-| US x Iran effective ceasefire continues through December 18, 2026? | 97c | +5c | +26c | $15,827 | 0.5 |
-| Will Natacha Polony be on the ballot for the 2027 French presidential election? | 38c | +13c | +8c | $1,951 | 121.3 |
-| Will Elon Musk post 65-89 tweets from December 17 to December 19, 2026? | 20c | -17c | +0c | $28,638 | 1.0 |
-| Will any state enact a data center moratorium by December 31? | 81c | -1c | +30c | $1,059 | 13.5 |
-| Ex-Cuba leader Raul Castro in US custody by June 30, 2027? | 22c | +16c | +0c | $2,495 | 194.4 |
-| Will Export-control chip security become law this year? | 22c | +14c | +6c | $5,708 | 13.5 |
-| Will JD Vance say "Family" 10+ times during his AmericaFest 2026 speech? | 55c | +16c | +0c | $1,061 | 2.5 |
-| Marco Rubio Republican nomination odds leader on March 31? | 24c | -12c | +7c | $5,098 | 102.9 |
-| Will Elon Musk post 40-64 tweets from December 17 to December 19, 2026? | 0c | -15c | +0c | $47,020 | 1.0 |
-| Will Éric Zemmour win the fifth-most votes in the first round of the 2027 French president | 19c | -15c | +0c | $1,006 | 121.4 |
-| Will Lázaro Alberto Álvarez Casas leave Cuba by June 30, 2027? | 48c | +14c | +0c | $1,441 | 194.4 |
-| Russia x Ukraine major prisoner exchange by January 31, 2027? | 75c | -14c | +0c | $3,834 | 44.5 |
-| Will Alice Huang be federally charged by December 31, 2026? | 10c | -12c | +0c | $11,356 | 13.5 |
-| Will Elon Musk post 115-139 tweets from December 17 to December 19, 2026? | 26c | +12c | +0c | $12,773 | 1.0 |
-| Will 16+ ships transit the Strait of Hormuz week of December 14? | 89c | +0c | +25c | $1,737 | 2.5 |
-| Will Lana Nusseibeh be the next Secretary-General of the United Nations? | 34c | -2c | -20c | $8,076 | 12.3 |
-| Will Marco Rubio announce a presidential run before 2028? | 57c | -10c | -1c | $2,835 | 12.3 |
+| Military action against Crimean Bridge by December 31? | 96c | +68c | +78c | $19,821 | 13.3 |
+| Will Marine Le Pen win the most votes in the first round of the 2027 French presidential e | 90c | +40c | +0c | $1,340 | 121.3 |
+| Will Dejan Šoškić be the next Prime Minister of Serbia? | 73c | +16c | +34c | $34,042 | 560.3 |
+| Will Trump meet with Gadi Eisenkot by December 31, 2026? | 98c | +1c | +54c | $1,283 | 13.3 |
+| Will Elon Musk post 90-114 tweets from December 17 to December 19, 2026? | 54c | +28c | +0c | $20,072 | 0.9 |
+| Will Alexi Giannoulias win the most votes in the first round of the 2027 Chicago mayoral e | 96c | +13c | +24c | $5,263 | 67.3 |
+| U.S. anti-cartel operation outside of the U.S. by December 15, 2026? | 100c | +0c | +49c | $1,630 | -2.7 |
+| Will Natacha Polony be on the ballot for the 2027 French presidential election? | 41c | +16c | +16c | $2,252 | 121.1 |
+| Will Alice Huang be federally charged by March 31, 2027? | 56c | -3c | +39c | $7,446 | 103.3 |
+| Iran full airspace closure by December 31? | 4c | -3c | -38c | $3,055 | 13.3 |
+| Will Elon Musk post 65-89 tweets from December 17 to December 19, 2026? | 16c | -22c | +0c | $35,131 | 0.9 |
+| FY2027 NDAA becomes law by December 31, 2026? | 9c | +5c | -33c | $1,753 | 13.3 |
+| Will Lázaro Alberto Álvarez Casas leave Cuba by June 30, 2027? | 48c | +20c | +0c | $1,341 | 194.3 |
+| Will the Bank of Korea make no change to the base rate at the April meeting? | 58c | +14c | +11c | $1,762 | 112.1 |
+| Will Elon Musk post 1400+ tweets in December 2026? | 84c | +12c | +15c | $4,032 | 13.4 |
+| US x Iran effective ceasefire continues through December 18, 2026? | 98c | +5c | +26c | $12,549 | 0.3 |
+| Will 22+ ships transit the Strait of Hormuz week of December 14? | 57c | -2c | +30c | $2,294 | 2.3 |
+| Iran full airspace closure by January 31, 2027? | 15c | +1c | -30c | $2,603 | 44.3 |
+| Marco Rubio out as Secretary of State by June 30, 2027? | 51c | -14c | +4c | $18,472 | 194.3 |
+| Will Lana Nusseibeh be the next Secretary-General of the United Nations? | 32c | -3c | -23c | $9,972 | 12.1 |
+| Will Borja Sanjuán be the next Secretary-General of the PSOE? | 12c | -14c | +0c | $1,006 | 378.3 |
+| Will Elon Musk post 115-139 tweets from December 17 to December 19, 2026? | 26c | +14c | +0c | $17,528 | 0.9 |
+| Russia x Ukraine major prisoner exchange by January 31, 2027? | 72c | -13c | +0c | $4,303 | 44.3 |
+| Howard Lutnick out as Secretary of Commerce by January 31, 2027? | 20c | -10c | -6c | $9,066 | 44.3 |
+| Will Alice Huang be federally charged by December 31, 2026? | 9c | -12c | -0c | $10,772 | 13.3 |
+| Cuba leader Miguel Diaz-Canel in US custody by March 31, 2027? | 26c | +12c | +0c | $4,511 | 103.3 |
+| US x Iran effective ceasefire continues through December 15, 2026? | 100c | +1c | +22c | $15,589 | -2.7 |
+| US x Iran effective ceasefire continues through December 25, 2026? | 76c | -1c | +20c | $11,013 | 7.3 |
 
 ## 3. Multi-candidate markets whose prices don't add to $1
 
@@ -111,54 +106,54 @@ Sum of Yes asks below $1 = buying every Yes costs less than the guaranteed $1 pa
 
 | Event | Outcomes | Sum of Yes asks | Sum of Yes bids | Liquidity |
 |---|---|---|---|---|
-| Abbotsford-Mission By-Election Winner | 3 | 0.077 | 0.039 | $40,604 |
-| Next Brazilian Minister of Foreign Affairs? | 6 | 0.472 | 0.088 | $28,427 |
-| B.C. Conservative Party Leadership Election Winner | 8 | 0.521 | 0.200 | $56,963 |
-| Next Brazilian Minister of Defense? | 5 | 0.628 | 0.058 | $14,908 |
-| Next Chairman of the Council of Ministers of Bosnia and Herzegovina? | 18 | 0.643 | 0.065 | $142,323 |
-| 2028 Utah Senate Democratic Primary Winner | 3 | 0.660 | 0.630 | $21,656 |
-| Next Secretary-General of the United Nations | 11 | 0.827 | 0.605 | $188,814 |
-| Next Spanish Minister of Labour? | 7 | 0.868 | 0.378 | $31,019 |
-| Houston Mayoral Election | 3 | 0.880 | 0.750 | $37,652 |
-| Tlaxcala Governor Election Winner | 15 | 0.912 | 0.729 | $175,225 |
-| Prime Minister of Australia after next election? | 6 | 0.925 | 0.698 | $43,574 |
-| Republican nomination odds leader on March 31? | 6 | 0.938 | 0.884 | $269,661 |
-| 2027 Wisconsin Supreme Court Election Winner | 3 | 0.953 | 0.916 | $22,975 |
-| Columbus Mayoral Election | 4 | 0.980 | 0.873 | $50,468 |
-| Bank of Korea Decision in April? | 5 | 0.981 | 0.906 | $17,961 |
-| Alexandria Ocasio-Cortez 2028 election exact outcome? | 4 | 0.986 | 0.945 | $193,175 |
+| Abbotsford-Mission By-Election Winner | 3 | 0.076 | 0.039 | $46,581 |
+| Next Brazilian Minister of Foreign Affairs? | 6 | 0.479 | 0.082 | $28,263 |
+| B.C. Conservative Party Leadership Election Winner | 8 | 0.521 | 0.200 | $59,679 |
+| Next Chairman of the Council of Ministers of Bosnia and Herzegovina? | 18 | 0.646 | 0.066 | $155,366 |
+| 2028 Utah Senate Democratic Primary Winner | 3 | 0.660 | 0.630 | $24,344 |
+| Next Brazilian Minister of Defense? | 5 | 0.771 | 0.065 | $15,058 |
+| Next Spanish Minister of Labour? | 7 | 0.869 | 0.368 | $30,816 |
+| Houston Mayoral Election | 3 | 0.880 | 0.750 | $49,396 |
+| Orlando Mayoral Election | 3 | 0.900 | 0.850 | $53,778 |
+| Tlaxcala Governor Election Winner | 15 | 0.909 | 0.730 | $184,489 |
+| 2027 Wisconsin Supreme Court Election Winner | 3 | 0.953 | 0.917 | $27,986 |
+| Columbus Mayoral Election | 4 | 0.970 | 0.873 | $75,457 |
+| Next Spanish Minister of Defence? | 7 | 0.984 | 0.382 | $27,324 |
+| Alexandria Ocasio-Cortez 2028 election exact outcome? | 4 | 0.986 | 0.945 | $204,805 |
+| Bank of Korea Decision in April? | 5 | 0.986 | 0.918 | $19,465 |
+| Barcelona City Council Election Winner | 7 | 0.992 | 0.689 | $33,287 |
 
 ## 4. Longshots in crowded fields (3-12c Yes; the No side is the favorite)
 
 | Market | Yes | Days left | Liquidity |
 |---|---|---|---|
-| Will the Fed decrease interest rates by 25 bps after the March 2027 meeting? | 4c | 89 | $158,215 |
-| David Lisnard French presidential odds leader on December 31? | 8c | 13 | $82,297 |
-| Will Santa deliver between 8,300,000,000 and 8,400,000,000 gifts for Christmas 2026? | 3c | 8 | $60,142 |
-| Marine Le Pen French presidential odds runner-up on December 31? | 8c | 13 | $44,994 |
-| JD Vance Republican nomination odds runner-up on December 31? | 6c | 13 | $39,430 |
-| Will Elon Musk post 380-399 tweets from December 18 to December 25, 2026? | 6c | 7 | $31,087 |
-| Will Elon Musk post 360-379 tweets from December 18 to December 25, 2026? | 8c | 7 | $30,380 |
-| Will Elon Musk post 240-259 tweets from December 18 to December 25, 2026? | 6c | 7 | $29,551 |
-| Will Elon Musk post 260-279 tweets from December 18 to December 25, 2026? | 8c | 7 | $29,292 |
-| Will Elon Musk post 420-439 tweets from December 18 to December 25, 2026? | 4c | 7 | $28,824 |
-| Will Elon Musk post 340-359 tweets from December 18 to December 25, 2026? | 10c | 7 | $28,707 |
-| Will Elon Musk post 400-419 tweets from December 15 to December 22, 2026? | 3c | 4 | $28,469 |
-| Will Elon Musk post 260-279 tweets from December 15 to December 22, 2026? | 6c | 4 | $27,289 |
-| Will Elon Musk post 400-419 tweets from December 18 to December 25, 2026? | 5c | 7 | $26,842 |
-| Will Susana Mendoza win the 2027 Chicago mayoral election? | 10c | 109 | $26,717 |
-| Will Elon Musk post 280-299 tweets from December 18 to December 25, 2026? | 10c | 7 | $26,562 |
-| Will Elon Musk post 360-379 tweets from December 15 to December 22, 2026? | 11c | 4 | $26,117 |
-| Will Elon Musk post 380-399 tweets from December 15 to December 22, 2026? | 6c | 4 | $26,016 |
-| Will Elon Musk post 220-239 tweets from December 18 to December 25, 2026? | 4c | 7 | $25,357 |
-| Will Kassym-Jomart Tokayev be the next Secretary-General of the United Nations? | 5c | 12 | $21,575 |
-| Will Viktor Orbán be the next Secretary-General of the United Nations? | 4c | 12 | $17,657 |
-| Will FPS win the second most seats in the 2027 Salvadoran legislative election? | 3c | 72 | $13,301 |
-| Will Salvadoran Democracy (DS) win the second most seats in the 2027 Salvadoran legislativ | 3c | 72 | $12,243 |
-| Will PAIS gain the most seats in the 2027 Salvadoran legislative election? | 3c | 72 | $10,159 |
-| Will Solidary Force (FS) gain the most seats in the 2027 Salvadoran legislative election? | 3c | 72 | $10,054 |
-| Will PDC gain the most seats in the 2027 Salvadoran legislative election? | 3c | 72 | $10,027 |
-| Will FMLN gain the most seats in the 2027 Salvadoran legislative election? | 3c | 72 | $9,961 |
-| Will Salvadoran Democracy (DS) gain the most seats in the 2027 Salvadoran legislative elec | 3c | 72 | $9,960 |
-| Will FPS gain the most seats in the 2027 Salvadoran legislative election? | 3c | 72 | $9,952 |
-| Will the Party for Freedom (PVV) win the most seats in the 2027 Dutch provincial elections | 6c | 89 | $9,563 |
+| Will the Fed decrease interest rates by 25 bps after the March 2027 meeting? | 4c | 89 | $160,548 |
+| David Lisnard French presidential odds leader on December 31? | 8c | 13 | $125,492 |
+| Will Santa deliver between 8,300,000,000 and 8,400,000,000 gifts for Christmas 2026? | 4c | 7 | $61,551 |
+| Marine Le Pen French presidential odds runner-up on December 31? | 8c | 13 | $48,073 |
+| JD Vance Republican nomination odds runner-up on December 31? | 6c | 13 | $47,160 |
+| Will Elon Musk post 340-359 tweets from December 18 to December 25, 2026? | 12c | 7 | $40,550 |
+| Will Elon Musk post 380-399 tweets from December 15 to December 22, 2026? | 7c | 4 | $40,419 |
+| Will Elon Musk post 260-279 tweets from December 15 to December 22, 2026? | 5c | 4 | $39,742 |
+| Will Elon Musk post 360-379 tweets from December 18 to December 25, 2026? | 10c | 7 | $39,473 |
+| Will Elon Musk post 260-279 tweets from December 18 to December 25, 2026? | 8c | 7 | $39,388 |
+| Will Elon Musk post 280-299 tweets from December 18 to December 25, 2026? | 10c | 7 | $39,324 |
+| Will Elon Musk post 400-419 tweets from December 15 to December 22, 2026? | 3c | 4 | $39,302 |
+| Will Elon Musk post 360-379 tweets from December 15 to December 22, 2026? | 12c | 4 | $38,264 |
+| Will Elon Musk post 420-439 tweets from December 18 to December 25, 2026? | 3c | 7 | $37,891 |
+| Will Elon Musk post 240-259 tweets from December 18 to December 25, 2026? | 6c | 7 | $36,964 |
+| Will Elon Musk post 220-239 tweets from December 18 to December 25, 2026? | 4c | 7 | $36,840 |
+| Will Elon Musk post 280-299 tweets from December 15 to December 22, 2026? | 12c | 4 | $36,641 |
+| Will Elon Musk post 380-399 tweets from December 18 to December 25, 2026? | 6c | 7 | $36,237 |
+| Will Elon Musk post 400-419 tweets from December 18 to December 25, 2026? | 5c | 7 | $35,363 |
+| Will Susana Mendoza win the 2027 Chicago mayoral election? | 10c | 109 | $29,870 |
+| Will Kassym-Jomart Tokayev be the next Secretary-General of the United Nations? | 5c | 12 | $22,298 |
+| Will Viktor Orbán be the next Secretary-General of the United Nations? | 4c | 12 | $19,592 |
+| Will Radomir Saičić receive between 90% and 95% of the vote in the first round of the 2026 | 11c | 9 | $13,684 |
+| Will Elon Musk post 1320-1359 tweets in December 2026? | 4c | 13 | $13,087 |
+| Will Brandon Johnson win the 2027 Chicago mayoral election? | 5c | 109 | $12,767 |
+| Will Salvadoran Democracy (DS) win the second most seats in the 2027 Salvadoran legislativ | 3c | 72 | $12,159 |
+| Will FPS win the second most seats in the 2027 Salvadoran legislative election? | 3c | 72 | $12,020 |
+| Will Elon Musk post 140-164 tweets from December 17 to December 19, 2026? | 4c | 1 | $11,491 |
+| Will Elon Musk post 1360-1399 tweets in December 2026? | 8c | 13 | $11,118 |
+| Will Radomir Saičić receive 95% or more of the vote in the first round of the 2026 Serbian | 5c | 9 | $10,198 |

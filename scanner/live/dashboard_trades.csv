@@ -1441,3 +1441,5 @@ Polymarket favorite,Polymarket: economics,2026-12-18T05:47,,4570988,Will the Ban
 Favorite rule,Trump approval,2026-12-18T06:32,,KXTRUMPAPPROVE-26DEC18-U37.3,"Will Trump's RCP approval average be below 37.3 on Dec 18, 2026?",NO,NO,0.98,10,9.82,11.4,open,,,
 Favorite rule,Rain,2026-12-18T10:02,,KXRAIN-26DEC18-SGF,"Will it rain in Springfield on Dec 18, 2026?",NO,No rain,0.98,10,9.82,20.0,open,,,
 Rain storm filter,Rain,2026-12-18T10:02,,KXRAIN-26DEC18-SGF,Rain in SGF on 2026-12-18,NO,No rain,0.98,10,9.82,20.0,open,,,
+Favorite rule,Rain,2026-12-18T10:47,,KXRAIN-26DEC18-IND,"Will it rain in Indianapolis on Dec 18, 2026?",NO,No rain,0.98,10,9.82,18.2,open,,,
+Rain storm filter,Rain,2026-12-18T10:47,,KXRAIN-26DEC18-IND,Rain in IND on 2026-12-18,NO,No rain,0.98,10,9.82,18.2,open,,,

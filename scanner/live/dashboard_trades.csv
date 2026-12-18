@@ -1347,7 +1347,7 @@ Favorite rule,Rain,2026-12-17T06:02,,KXRAIN-26DEC17-MIN,"Will it rain in Minneap
 Favorite rule,Rain,2026-12-17T06:02,,KXRAIN-26DEC17-CHI,"Will it rain in Chicago on Dec 17, 2026?",YES,Rain,0.94,10,9.44,24.0,open,,,
 Rain storm filter,Rain,2026-12-17T06:02,,KXRAIN-26DEC17-SGF,Rain in SGF on 2026-12-17,NO,No rain,0.98,10,9.82,24.0,open,,,
 Rain storm filter,Rain,2026-12-17T06:02,,KXRAIN-26DEC17-MIN,Rain in MIN on 2026-12-17,NO,No rain,0.84,11,9.35,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-17T06:17,,7552739,New Mexico State Aggies vs. UC Riverside Highlanders (W),0,New Mexico State Aggies,0.86,11,9.54,19.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-17T06:17,2026-12-18T06:02,7552739,New Mexico State Aggies vs. UC Riverside Highlanders (W),0,New Mexico State Aggies,0.86,11,9.54,19.7,settled,New Mexico State Aggies,1,1.46
 Rain storm filter,Rain,2026-12-17T07:02,,KXRAIN-26DEC17-NOLA,Rain in NOLA on 2026-12-17,NO,No rain,0.98,10,9.82,23.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T10:32,2026-12-18T03:17,7552705,Nicholls Colonels vs. Houston Christian Huskies (W),0,Nicholls Colonels,0.76,13,10.04,12.5,settled,Houston Christian Huskies,0,-10.04
 Favorite rule,Rain,2026-12-17T12:47,,KXRAIN-26DEC17-ORL,"Will it rain in Orlando on Dec 17, 2026?",NO,No rain,0.7,14,10.01,16.2,open,,,

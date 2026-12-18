@@ -1363,10 +1363,10 @@ Polymarket favorite,Polymarket: economics,2026-12-17T15:17,2026-12-18T20:32,5785
 Favorite rule,Rain,2026-12-17T15:32,2026-12-18T13:02,KXRAIN-26DEC17-IND,"Will it rain in Indianapolis on Dec 17, 2026?",YES,Rain,0.96,10,9.63,13.5,settled,yes,1,0.37
 Favorite rule,Rain,2026-12-17T16:32,2026-12-18T13:02,KXRAIN-26DEC17-TPA,"Will it rain in Tampa on Dec 17, 2026?",NO,No rain,0.77,12,9.39,12.5,settled,no,1,2.61
 Favorite rule,Rain,2026-12-17T16:32,2026-12-18T13:02,KXRAIN-26DEC17-CMH,"Will it rain in Columbus on Dec 17, 2026?",YES,Rain,0.72,13,9.55,12.5,settled,yes,1,3.45
-Polymarket favorite,Polymarket: sports v3,2026-12-17T21:17,,7570717,Morgan State Bears vs. Florida International Golden Panthers (W),1,Florida International Golden Panthers,0.94,10,9.43,18.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-17T21:17,2026-12-18T21:02,7570717,Morgan State Bears vs. Florida International Golden Panthers (W),1,Florida International Golden Panthers,0.94,10,9.43,18.7,settled,Florida International Golden Panthers,1,0.57
 Polymarket favorite,Polymarket: sports v3,2026-12-17T21:17,2026-12-18T11:32,7587029,Will Sydney FC vs. Perth Glory FC end in a draw?,NO,No,0.77,12,9.38,11.4,settled,No,1,2.62
 Favorite rule,TSA daily,2026-12-17T21:32,2026-12-18T14:17,KXTSAD-26DEC17-T2600000,"At least 2,600,000 passengers TSA passenger screenings on December 17, 2026?",NO,NO,0.78,12,9.51,14.4,settled,no,1,2.49
-Polymarket favorite,Polymarket: sports v3,2026-12-17T21:47,,7570688,George Washington Revolutionaries vs. Northwestern Wildcats (W),1,Northwestern Wildcats,0.71,14,10.14,19.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-17T21:47,2026-12-18T21:02,7570688,George Washington Revolutionaries vs. Northwestern Wildcats (W),1,Northwestern Wildcats,0.71,14,10.14,19.2,settled,Northwestern Wildcats,1,3.86
 Polymarket favorite,Polymarket: sports v3,2026-12-17T21:47,2026-12-18T20:17,7570723,William & Mary Tribe vs. Penn Quakers (W),1,Penn Quakers,0.91,10,9.14,18.2,settled,Penn Quakers,1,0.85
 Polymarket favorite,Polymarket: sports v3,2026-12-17T21:47,,7570724,Hampton Pirates vs. North Carolina Central Eagles (W),0,Hampton Pirates,0.89,11,9.85,20.7,open,,,
 Gas trader,Gas daily (national),2026-12-17T22:01,2026-12-18T14:16,KXAAAGASD-26DEC18-3.3650,Above 3.3650,NO,NO,0.98,10,9.82,,settled,yes,0,-9.82

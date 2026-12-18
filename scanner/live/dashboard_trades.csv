@@ -1374,7 +1374,7 @@ Favorite rule,Trump approval,2026-12-17T22:02,,KXTRUMPAPPROVE-26DEC18-E37.7,"Wil
 Polymarket favorite,Polymarket: sports v3,2026-12-17T22:02,2026-12-18T11:32,7587032,Will Perth Glory FC win on 2026-12-18?,NO,No,0.82,12,9.95,10.6,settled,No,1,2.05
 Polymarket favorite,Polymarket: sports v3,2026-12-17T22:02,2026-12-18T11:32,7612998,Spread: Perth Glory FC (-1.5),1,Sydney FC,0.95,10,9.53,10.6,settled,Sydney FC,1,0.48
 Polymarket favorite,Polymarket: sports v3,2026-12-17T22:17,2026-12-18T11:32,7612999,Spread: Sydney FC (-2.5),1,Perth Glory FC,0.86,11,9.54,10.4,settled,Perth Glory FC,1,1.46
-Polymarket favorite,Polymarket: no fee,2026-12-17T22:32,,7519982,Saudi coalition strike in Yemen on December 17?,YES,Yes,0.91,10,9.1,6.4,open,,,
+Polymarket favorite,Polymarket: no fee,2026-12-17T22:32,2026-12-18T13:32,7519982,Saudi coalition strike in Yemen on December 17?,YES,Yes,0.91,10,9.1,6.4,settled,Yes,1,0.9
 Polymarket favorite,Polymarket: sports v3,2026-12-17T23:02,,7570445,Missouri Tigers vs. Indiana Hoosiers,1,Indiana Hoosiers,0.81,12,9.83,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T23:02,,7570450,Florida Gators vs. Grand Canyon Antelopes,0,Florida Gators,0.86,11,9.54,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T23:02,2026-12-18T11:32,7613010,Sydney FC vs. Perth Glory FC: O/U 0.5,0,Over,0.95,10,9.53,9.6,settled,Over,1,0.48
@@ -1445,3 +1445,5 @@ Favorite rule,Rain,2026-12-18T10:47,,KXRAIN-26DEC18-IND,"Will it rain in Indiana
 Rain storm filter,Rain,2026-12-18T10:47,,KXRAIN-26DEC18-IND,Rain in IND on 2026-12-18,NO,No rain,0.98,10,9.82,18.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T13:02,,7570727,Howard Bison vs. California Baptist Lancers (W),1,California Baptist Lancers,0.73,13,9.67,13.0,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-18T13:17,,2772252,Will Loki die in Avengers: Doomsday?,YES,Yes,0.73,13,9.53,15.7,open,,,
+Favorite rule,Diesel,2026-12-18T13:32,,KXDIESELD-26DEC19-T5.065,"Will Diesel Price on December 19, 2026 be above $5.065?",YES,YES,0.96,10,9.63,15.4,open,,,
+Favorite rule,Diesel,2026-12-18T13:32,,KXDIESELD-26DEC19-T5.070,"Will Diesel Price on December 19, 2026 be above $5.070?",YES,YES,0.91,10,9.16,15.4,open,,,

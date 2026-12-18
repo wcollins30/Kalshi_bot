@@ -1370,7 +1370,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-17T21:47,,7570688,George Washi
 Polymarket favorite,Polymarket: sports v3,2026-12-17T21:47,,7570723,William & Mary Tribe vs. Penn Quakers (W),1,Penn Quakers,0.91,10,9.14,18.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T21:47,,7570724,Hampton Pirates vs. North Carolina Central Eagles (W),0,Hampton Pirates,0.89,11,9.85,20.7,open,,,
 Gas trader,Gas daily (national),2026-12-17T22:01,2026-12-18T14:16,KXAAAGASD-26DEC18-3.3650,Above 3.3650,NO,NO,0.98,10,9.82,,settled,yes,0,-9.82
-Favorite rule,Trump approval,2026-12-17T22:02,,KXTRUMPAPPROVE-26DEC18-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 18, 2026?",NO,NO,0.94,10,9.44,19.9,open,,,
+Favorite rule,Trump approval,2026-12-17T22:02,2026-12-18T18:02,KXTRUMPAPPROVE-26DEC18-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 18, 2026?",NO,NO,0.94,10,9.44,19.9,settled,no,1,0.56
 Polymarket favorite,Polymarket: sports v3,2026-12-17T22:02,2026-12-18T11:32,7587032,Will Perth Glory FC win on 2026-12-18?,NO,No,0.82,12,9.95,10.6,settled,No,1,2.05
 Polymarket favorite,Polymarket: sports v3,2026-12-17T22:02,2026-12-18T11:32,7612998,Spread: Perth Glory FC (-1.5),1,Sydney FC,0.95,10,9.53,10.6,settled,Sydney FC,1,0.48
 Polymarket favorite,Polymarket: sports v3,2026-12-17T22:17,2026-12-18T11:32,7612999,Spread: Sydney FC (-2.5),1,Perth Glory FC,0.86,11,9.54,10.4,settled,Perth Glory FC,1,1.46
@@ -1384,7 +1384,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-17T23:02,2026-12-18T11:32,7613
 Polymarket favorite,Polymarket: sports v3,2026-12-17T23:02,2026-12-18T11:32,7613023,Sydney FC vs. Perth Glory FC: 1st Half O/U 0.5,0,Over,0.73,13,9.67,9.6,settled,Under,0,-9.67
 Polymarket favorite,Polymarket: sports v3,2026-12-17T23:17,,7570693,Murray State Racers vs. Indiana State Sycamores (W),0,Murray State Racers,0.94,10,9.43,23.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T23:17,,7570733,Tennessee State Tigers vs. Chattanooga Mocs (W),1,Chattanooga Mocs,0.94,10,9.43,23.7,open,,,
-Favorite rule,Trump approval,2026-12-17T23:32,,KXTRUMPAPPROVE-26DEC18-E37.5,"Will Trump's RCP approval average be exactly 37.5 on Dec 18, 2026?",NO,NO,0.77,12,9.39,18.4,open,,,
+Favorite rule,Trump approval,2026-12-17T23:32,2026-12-18T18:02,KXTRUMPAPPROVE-26DEC18-E37.5,"Will Trump's RCP approval average be exactly 37.5 on Dec 18, 2026?",NO,NO,0.77,12,9.39,18.4,settled,no,1,2.61
 Polymarket favorite,Polymarket: sports v3,2026-12-17T23:32,2026-12-18T05:09,7553336,Exact Margin: 49ers by 25+,NO,No,0.9,11,9.96,1.7,settled,No,1,1.04
 Polymarket favorite,Polymarket: sports v3,2026-12-17T23:32,2026-12-18T05:09,7553340,Exact Margin: 49ers by 1-6,NO,No,0.87,11,9.64,1.7,settled,No,1,1.36
 Polymarket favorite,Polymarket: sports v3,2026-12-17T23:32,,7570513,New Haven Chargers vs. Stony Brook Seawolves,1,Stony Brook Seawolves,0.94,10,9.43,24.0,open,,,
@@ -1412,8 +1412,8 @@ Polymarket favorite,Polymarket: sports v3,2026-12-18T02:02,,7570490,Weber State 
 Polymarket favorite,Polymarket: sports v3,2026-12-18T03:02,,7570444,Iona Gaels vs. Saint Mary's Gaels,1,Saint Mary's Gaels,0.97,10,9.71,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T03:02,,7570446,San Jose State Spartans vs. Stanford Cardinal,1,Stanford Cardinal,0.87,11,9.64,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T03:17,,7570768,Oregon State Beavers vs. Idaho State Bengals (W),0,Oregon State Beavers,0.85,11,9.43,23.7,open,,,
-Favorite rule,Trump approval,2026-12-18T04:02,,KXTRUMPAPPROVE-26DEC18-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Dec 18, 2026?",NO,NO,0.98,10,9.82,13.9,open,,,
-Favorite rule,Trump approval,2026-12-18T04:02,,KXTRUMPAPPROVE-26DEC18-E37.3,"Will Trump's RCP approval average be exactly 37.3 on Dec 18, 2026?",NO,NO,0.98,10,9.82,13.9,open,,,
+Favorite rule,Trump approval,2026-12-18T04:02,2026-12-18T18:02,KXTRUMPAPPROVE-26DEC18-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Dec 18, 2026?",NO,NO,0.98,10,9.82,13.9,settled,no,1,0.18
+Favorite rule,Trump approval,2026-12-18T04:02,2026-12-18T18:02,KXTRUMPAPPROVE-26DEC18-E37.3,"Will Trump's RCP approval average be exactly 37.3 on Dec 18, 2026?",NO,NO,0.98,10,9.82,13.9,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-18T04:02,,7570443,Southern Jaguars vs. Pacific Tigers,1,Pacific Tigers,0.92,10,9.24,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T04:02,2026-12-18T11:17,7612996,Spread: Sydney FC (-1.5),1,Perth Glory FC,0.71,14,10.14,4.6,settled,Perth Glory FC,1,3.86
 Polymarket favorite,Polymarket: sports v3,2026-12-18T04:02,2026-12-18T11:32,7613001,Spread: Sydney FC (-3.5),1,Perth Glory FC,0.96,10,9.62,4.6,settled,Perth Glory FC,1,0.38
@@ -1438,7 +1438,7 @@ Rain storm filter,Rain,2026-12-18T05:17,,KXRAIN-26DEC18-PHIL,Rain in PHIL on 202
 Rain storm filter,Rain,2026-12-18T05:47,,KXRAIN-26DEC18-DTW,Rain in DTW on 2026-12-18,NO,No rain,0.79,12,9.62,23.2,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-18T05:47,,2772255,Will Shang-Chi die in Avengers: Doomsday?,NO,No,0.975,10,9.75,23.2,open,,,
 Polymarket favorite,Polymarket: economics,2026-12-18T05:47,2026-12-18T12:47,4570988,Will the Bank of Russia announce no change at the December 2026 meeting?,YES,Yes,0.98,10,9.8,18.2,settled,Yes,1,0.2
-Favorite rule,Trump approval,2026-12-18T06:32,,KXTRUMPAPPROVE-26DEC18-U37.3,"Will Trump's RCP approval average be below 37.3 on Dec 18, 2026?",NO,NO,0.98,10,9.82,11.4,open,,,
+Favorite rule,Trump approval,2026-12-18T06:32,2026-12-18T18:02,KXTRUMPAPPROVE-26DEC18-U37.3,"Will Trump's RCP approval average be below 37.3 on Dec 18, 2026?",NO,NO,0.98,10,9.82,11.4,settled,no,1,0.18
 Favorite rule,Rain,2026-12-18T10:02,,KXRAIN-26DEC18-SGF,"Will it rain in Springfield on Dec 18, 2026?",NO,No rain,0.98,10,9.82,20.0,open,,,
 Rain storm filter,Rain,2026-12-18T10:02,,KXRAIN-26DEC18-SGF,Rain in SGF on 2026-12-18,NO,No rain,0.98,10,9.82,20.0,open,,,
 Favorite rule,Rain,2026-12-18T10:47,,KXRAIN-26DEC18-IND,"Will it rain in Indianapolis on Dec 18, 2026?",NO,No rain,0.98,10,9.82,18.2,open,,,
@@ -1450,6 +1450,8 @@ Favorite rule,Diesel,2026-12-18T13:32,,KXDIESELD-26DEC19-T5.070,"Will Diesel Pri
 Favorite rule,Diesel,2026-12-18T13:47,,KXDIESELD-26DEC19-T5.085,"Will Diesel Price on December 19, 2026 be above $5.085?",NO,NO,0.95,10,9.54,15.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T14:02,,7570772,Air Force Falcons vs. Pepperdine Waves (W),1,Pepperdine Waves,0.76,13,10.04,12.0,open,,,
 Favorite rule,Diesel,2026-12-18T14:47,,KXDIESELD-26DEC19-T5.080,"Will Diesel Price on December 19, 2026 be above $5.080?",NO,NO,0.87,11,9.66,14.2,open,,,
-Favorite rule,Trump approval,2026-12-18T15:17,,KXTRUMPAPPROVE-26DEC18-A37.9,"Will Trump's RCP approval average be above 37.9 on Dec 18, 2026?",NO,NO,0.95,10,9.54,2.7,open,,,
+Favorite rule,Trump approval,2026-12-18T15:17,2026-12-18T18:02,KXTRUMPAPPROVE-26DEC18-A37.9,"Will Trump's RCP approval average be above 37.9 on Dec 18, 2026?",NO,NO,0.95,10,9.54,2.7,settled,no,1,0.46
 Favorite rule,KXTRUMPACTD,2026-12-18T17:02,,KXTRUMPACTD-26DEC18-YES,"Will Trump issue a presidential action on Dec 18, 2026?",NO,NO,0.74,13,9.8,22.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T17:02,,7596404,Mercyhurst Lakers vs. St. Bonaventure Bonnies,1,St. Bonaventure Bonnies,0.93,10,9.34,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-18T18:02,,7596403,Tennessee Tech Golden Eagles vs. The Citadel Bulldogs,0,Tennessee Tech Golden Eagles,0.86,11,9.54,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-18T18:02,,7596409,Stonehill Skyhawks vs. Massachusetts Minutemen,1,Massachusetts Minutemen,0.89,11,9.85,24.0,open,,,

@@ -490,3 +490,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-18T14:47:00+00:00,KXDIESELD,KXDIESELD-26DEC19,KXDIESELD-26DEC19-T5.080,"Will Diesel Price on December 19, 2026 be above $5.080?",NO,0.87,11,0.09,9.66,2000.0,0.03,14.2,open,,,,,,,
 2026-12-18T15:17:00+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC18,KXTRUMPAPPROVE-26DEC18-A37.9,"Will Trump's RCP approval average be above 37.9 on Dec 18, 2026?",NO,0.95,10,0.04,9.54,2500.0,0.03,2.7,settled,no,0.46,2026-12-18T18:02:02+00:00,,,,
 2026-12-18T17:02:01+00:00,KXTRUMPACTD,KXTRUMPACTD-26DEC18,KXTRUMPACTD-26DEC18-YES,"Will Trump issue a presidential action on Dec 18, 2026?",NO,0.74,13,0.18,9.8,100.0,0.04,22.0,open,,,,,,,
+2026-12-18T18:17:01+00:00,KXDIESELD,KXDIESELD-26DEC19,KXDIESELD-26DEC19-T5.075,"Will Diesel Price on December 19, 2026 be above $5.075?",YES,0.74,13,0.18,9.8,72.0,0.03,10.7,open,,,,,,,

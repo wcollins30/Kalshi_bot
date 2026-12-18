@@ -1,4 +1,4 @@
-# Polymarket idea scan — 2026-12-18 17:45 UTC
+# Polymarket idea scan — 2026-12-18 17:48 UTC
 
 1678 events, 6904 open markets (politics, elections, world). Candidates only: each needs research before it's a bet.
 
@@ -7,8 +7,8 @@
 | Market | Favored side | Price | Spread | Days left | Liquidity | 24h vol | 1-week move |
 |---|---|---|---|---|---|---|---|
 | Will JD Vance say "American Dream" 5+ times during his AmericaFest 2026 speech? | NO | 90c | 2c | 2 | $12,064 | $2,746 | +0c |
-| Will 14+ ships transit the Strait of Hormuz week of December 14? | YES | 97c | 2c | 2 | $2,154 | $2,974 | +30c |
-| Will 16+ ships transit the Strait of Hormuz week of December 14? | YES | 90c | 2c | 2 | $3,826 | $1,737 | +25c |
+| Will 16+ ships transit the Strait of Hormuz week of December 14? | YES | 90c | 2c | 2 | $3,968 | $1,737 | +25c |
+| Will 5+ ships transit the Strait of Hormuz on any day week of December 14? | YES | 93c | 3c | 2 | $2,127 | $871 | +42c |
 | Will Elon Musk post 40-64 tweets from December 19 to December 21, 2026? | NO | 88c | 2c | 3 | $6,097 | $1,331 | +0c |
 | Will Elon Musk post 115-139 tweets from December 19 to December 21, 2026? | NO | 86c | 1c | 3 | $8,718 | $1,104 | +0c |
 | Will Elon Musk post 140-164 tweets from December 19 to December 21, 2026? | NO | 96c | 1c | 3 | $4,630 | $1,342 | +0c |
@@ -40,14 +40,16 @@
 | Israel x Iran ceasefire continues through December 25? | YES | 96c | 0c | 8 | $74,439 | $16,855 | +1c |
 | Will Santa deliver between 8,200,000,000 and 8,300,000,000 gifts for Christmas 2026? | YES | 96c | 1c | 8 | $30,646 | $3,819 | +1c |
 | Will Santa deliver between 8,300,000,000 and 8,400,000,000 gifts for Christmas 2026? | NO | 97c | 0c | 8 | $60,142 | $2,269 | -0c |
-| Will Radomir Saičić receive between 60% and 65% of the vote in the first round of the 2026 | NO | 98c | 4c | 9 | $8,588 | $0 | -0c |
+| Will Radomir Saičić receive between 60% and 65% of the vote in the first round of the 2026 | NO | 98c | 4c | 9 | $8,496 | $0 | -0c |
 | Will Radomir Saičić receive 65% or more of the vote in the first round of the 2026 Serbian | YES | 97c | 4c | 9 | $9,020 | $76 | +6c |
-| Will Radomir Saičić receive less than 70% of the vote in the first round of the 2026 Serbi | NO | 90c | 1c | 9 | $8,003 | $30 | -1c |
-| Will Radomir Saičić receive between 90% and 95% of the vote in the first round of the 2026 | NO | 91c | 3c | 9 | $8,130 | $51 | -9c |
-| Will Radomir Saičić receive 95% or more of the vote in the first round of the 2026 Serbian | NO | 96c | 2c | 9 | $9,196 | $1,000 | -2c |
-| Serbia Presidential Election: Outright winner in 1st round? | YES | 96c | 2c | 10 | $8,465 | $21 | -1c |
-| Will voter turnout in the first round of the 2026 Serbia presidential election be less tha | YES | 97c | 3c | 10 | $8,942 | $95 | +0c |
-| Will voter turnout in the first round of the 2026 Serbia presidential election be 45-50%? | NO | 84c | 3c | 10 | $8,197 | $183 | +0c |
+| Will Radomir Saičić receive less than 70% of the vote in the first round of the 2026 Serbi | NO | 90c | 1c | 9 | $8,113 | $30 | -1c |
+| Will Radomir Saičić receive between 70% and 75% of the vote in the first round of the 2026 | NO | 89c | 4c | 9 | $7,964 | $0 | +0c |
+| Will Radomir Saičić receive between 90% and 95% of the vote in the first round of the 2026 | NO | 91c | 3c | 9 | $8,127 | $14 | -9c |
+| Will Radomir Saičić receive 95% or more of the vote in the first round of the 2026 Serbian | NO | 96c | 2c | 9 | $9,135 | $1,000 | -2c |
+| Serbia Presidential Election: Outright winner in 1st round? | YES | 96c | 2c | 10 | $8,448 | $21 | -1c |
+| Will voter turnout in the first round of the 2026 Serbia presidential election be less tha | YES | 97c | 3c | 10 | $8,899 | $95 | +0c |
+| Will voter turnout in the first round of the 2026 Serbia presidential election be 45-50%? | NO | 84c | 3c | 10 | $8,031 | $183 | +0c |
+| Will voter turnout in the first round of the 2026 Serbia presidential election be 55% or m | NO | 94c | 3c | 10 | $7,646 | $58 | +0c |
 | Israel x Iran ceasefire continues through December 28? | YES | 95c | 1c | 10 | $64,514 | $7,618 | +4c |
 | Will the 10-year Treasury yield dip below 4.7% before 2027? | NO | 94c | 3c | 12 | $17,821 | $2,111 | -13c |
 | Will Viktor Orbán be the next Secretary-General of the United Nations? | NO | 98c | 2c | 12 | $17,657 | $2,087 | -0c |
@@ -64,8 +66,6 @@
 | Will the U.S. tariff rate on China be between 15% and 25% on December 31? | NO | 98c | 3c | 12 | $7,155 | $0 | +1c |
 | Will the official USD to ARS exchange rate be 1600.00 or higher at the end of December 202 | YES | 96c | 3c | 12 | $2,082 | $51 | +1c |
 | Jon Ossoff 2028 presidential odds leader on December 31? | YES | 97c | 3c | 13 | $35,631 | $1,304 | -0c |
-| Jon Ossoff Democratic nomination odds leader on December 31? | YES | 97c | 0c | 13 | $46,855 | $104 | +1c |
-| Marco Rubio Republican nomination odds runner-up on December 31? | YES | 89c | 1c | 13 | $59,951 | $905 | -5c |
 
 ## 2. Big recent moves (check the news behind them)
 
@@ -79,15 +79,15 @@
 | Will Alexi Giannoulias win the most votes in the first round of the 2027 Chicago mayoral e | 97c | +12c | +33c | $4,811 | 67.5 |
 | Will Trump meet with Gadi Eisenkot by December 31, 2026? | 98c | +0c | +54c | $1,417 | 13.5 |
 | Will Alice Huang be federally charged by March 31, 2027? | 62c | +5c | +44c | $8,894 | 103.4 |
-| Belgium snap election called by December 31? | 4c | -19c | -6c | $1,129 | 13.5 |
+| Will Dejan Šoškić be the next Prime Minister of Serbia? | 66c | +12c | +22c | $30,433 | 560.4 |
 | FY2027 NDAA becomes law by December 31, 2026? | 9c | +5c | -32c | $1,804 | 13.5 |
+| Belgium snap election called by December 31? | 5c | -18c | -6c | $1,180 | 13.5 |
 | Shipping targeted in Hormuz on December 19, 2026? | 67c | +10c | +22c | $1,357 | 1.5 |
 | Will Elon Musk post 90-114 tweets from December 17 to December 19, 2026? | 49c | +20c | +0c | $18,067 | 1.0 |
 | Will the Reserve Bank of New Zealand increase the official cash rate by 25 bps at the Marc | 41c | -12c | -14c | $1,785 | 89.3 |
 | Will Ildefonso Castro be the next Spanish Minister of Foreign Affairs? | 78c | +6c | +26c | $1,740 | 103.4 |
 | U.S. anti-cartel operation outside of the U.S. by December 15, 2026? | 100c | +0c | +37c | $1,530 | -2.5 |
 | US x Iran effective ceasefire continues through December 18, 2026? | 97c | +5c | +26c | $15,827 | 0.5 |
-| Will 14+ ships transit the Strait of Hormuz week of December 14? | 96c | +2c | +30c | $2,974 | 2.5 |
 | Will Natacha Polony be on the ballot for the 2027 French presidential election? | 38c | +13c | +8c | $1,951 | 121.3 |
 | Will Elon Musk post 65-89 tweets from December 17 to December 19, 2026? | 20c | -17c | +0c | $28,638 | 1.0 |
 | Will any state enact a data center moratorium by December 31? | 81c | -1c | +30c | $1,059 | 13.5 |
@@ -99,7 +99,6 @@
 | Will Éric Zemmour win the fifth-most votes in the first round of the 2027 French president | 19c | -15c | +0c | $1,006 | 121.4 |
 | Will Lázaro Alberto Álvarez Casas leave Cuba by June 30, 2027? | 48c | +14c | +0c | $1,441 | 194.4 |
 | Russia x Ukraine major prisoner exchange by January 31, 2027? | 75c | -14c | +0c | $3,834 | 44.5 |
-| Will José Ramos-Horta win the 2027 Timor-Leste presidential election? | 34c | -4c | -20c | $1,876 | 133.4 |
 | Will Alice Huang be federally charged by December 31, 2026? | 10c | -12c | +0c | $11,356 | 13.5 |
 | Will Elon Musk post 115-139 tweets from December 17 to December 19, 2026? | 26c | +12c | +0c | $12,773 | 1.0 |
 | Will 16+ ships transit the Strait of Hormuz week of December 14? | 89c | +0c | +25c | $1,737 | 2.5 |
@@ -112,17 +111,17 @@ Sum of Yes asks below $1 = buying every Yes costs less than the guaranteed $1 pa
 
 | Event | Outcomes | Sum of Yes asks | Sum of Yes bids | Liquidity |
 |---|---|---|---|---|
-| Abbotsford-Mission By-Election Winner | 3 | 0.076 | 0.039 | $45,371 |
-| Next Brazilian Minister of Foreign Affairs? | 6 | 0.472 | 0.078 | $28,382 |
-| B.C. Conservative Party Leadership Election Winner | 8 | 0.521 | 0.199 | $57,002 |
-| Next Chairman of the Council of Ministers of Bosnia and Herzegovina? | 18 | 0.643 | 0.066 | $142,608 |
+| Abbotsford-Mission By-Election Winner | 3 | 0.077 | 0.039 | $40,604 |
+| Next Brazilian Minister of Foreign Affairs? | 6 | 0.472 | 0.088 | $28,427 |
+| B.C. Conservative Party Leadership Election Winner | 8 | 0.521 | 0.200 | $56,963 |
+| Next Brazilian Minister of Defense? | 5 | 0.628 | 0.058 | $14,908 |
+| Next Chairman of the Council of Ministers of Bosnia and Herzegovina? | 18 | 0.643 | 0.065 | $142,323 |
 | 2028 Utah Senate Democratic Primary Winner | 3 | 0.660 | 0.630 | $21,656 |
-| Next Brazilian Minister of Defense? | 5 | 0.668 | 0.058 | $14,916 |
 | Next Secretary-General of the United Nations | 11 | 0.827 | 0.605 | $188,814 |
 | Next Spanish Minister of Labour? | 7 | 0.868 | 0.378 | $31,019 |
 | Houston Mayoral Election | 3 | 0.880 | 0.750 | $37,652 |
-| Tlaxcala Governor Election Winner | 15 | 0.912 | 0.729 | $176,726 |
-| Prime Minister of Australia after next election? | 6 | 0.925 | 0.688 | $43,604 |
+| Tlaxcala Governor Election Winner | 15 | 0.912 | 0.729 | $175,225 |
+| Prime Minister of Australia after next election? | 6 | 0.925 | 0.698 | $43,574 |
 | Republican nomination odds leader on March 31? | 6 | 0.938 | 0.884 | $269,661 |
 | 2027 Wisconsin Supreme Court Election Winner | 3 | 0.953 | 0.916 | $22,975 |
 | Columbus Mayoral Election | 4 | 0.980 | 0.873 | $50,468 |
@@ -134,9 +133,9 @@ Sum of Yes asks below $1 = buying every Yes costs less than the guaranteed $1 pa
 | Market | Yes | Days left | Liquidity |
 |---|---|---|---|
 | Will the Fed decrease interest rates by 25 bps after the March 2027 meeting? | 4c | 89 | $158,215 |
-| David Lisnard French presidential odds leader on December 31? | 9c | 13 | $94,904 |
+| David Lisnard French presidential odds leader on December 31? | 8c | 13 | $82,297 |
 | Will Santa deliver between 8,300,000,000 and 8,400,000,000 gifts for Christmas 2026? | 3c | 8 | $60,142 |
-| Marine Le Pen French presidential odds runner-up on December 31? | 8c | 13 | $43,089 |
+| Marine Le Pen French presidential odds runner-up on December 31? | 8c | 13 | $44,994 |
 | JD Vance Republican nomination odds runner-up on December 31? | 6c | 13 | $39,430 |
 | Will Elon Musk post 380-399 tweets from December 18 to December 25, 2026? | 6c | 7 | $31,087 |
 | Will Elon Musk post 360-379 tweets from December 18 to December 25, 2026? | 8c | 7 | $30,380 |
@@ -147,19 +146,19 @@ Sum of Yes asks below $1 = buying every Yes costs less than the guaranteed $1 pa
 | Will Elon Musk post 400-419 tweets from December 15 to December 22, 2026? | 3c | 4 | $28,469 |
 | Will Elon Musk post 260-279 tweets from December 15 to December 22, 2026? | 6c | 4 | $27,289 |
 | Will Elon Musk post 400-419 tweets from December 18 to December 25, 2026? | 5c | 7 | $26,842 |
-| Will Susana Mendoza win the 2027 Chicago mayoral election? | 10c | 109 | $26,629 |
+| Will Susana Mendoza win the 2027 Chicago mayoral election? | 10c | 109 | $26,717 |
 | Will Elon Musk post 280-299 tweets from December 18 to December 25, 2026? | 10c | 7 | $26,562 |
 | Will Elon Musk post 360-379 tweets from December 15 to December 22, 2026? | 11c | 4 | $26,117 |
 | Will Elon Musk post 380-399 tweets from December 15 to December 22, 2026? | 6c | 4 | $26,016 |
 | Will Elon Musk post 220-239 tweets from December 18 to December 25, 2026? | 4c | 7 | $25,357 |
 | Will Kassym-Jomart Tokayev be the next Secretary-General of the United Nations? | 5c | 12 | $21,575 |
 | Will Viktor Orbán be the next Secretary-General of the United Nations? | 4c | 12 | $17,657 |
-| Will FPS win the second most seats in the 2027 Salvadoran legislative election? | 3c | 72 | $13,515 |
-| Will Salvadoran Democracy (DS) win the second most seats in the 2027 Salvadoran legislativ | 3c | 72 | $12,437 |
-| Will PAIS gain the most seats in the 2027 Salvadoran legislative election? | 3c | 72 | $10,154 |
-| Will Solidary Force (FS) gain the most seats in the 2027 Salvadoran legislative election? | 3c | 72 | $10,049 |
-| Will PDC gain the most seats in the 2027 Salvadoran legislative election? | 3c | 72 | $10,022 |
+| Will FPS win the second most seats in the 2027 Salvadoran legislative election? | 3c | 72 | $13,301 |
+| Will Salvadoran Democracy (DS) win the second most seats in the 2027 Salvadoran legislativ | 3c | 72 | $12,243 |
+| Will PAIS gain the most seats in the 2027 Salvadoran legislative election? | 3c | 72 | $10,159 |
+| Will Solidary Force (FS) gain the most seats in the 2027 Salvadoran legislative election? | 3c | 72 | $10,054 |
+| Will PDC gain the most seats in the 2027 Salvadoran legislative election? | 3c | 72 | $10,027 |
 | Will FMLN gain the most seats in the 2027 Salvadoran legislative election? | 3c | 72 | $9,961 |
-| Will Salvadoran Democracy (DS) gain the most seats in the 2027 Salvadoran legislative elec | 3c | 72 | $9,955 |
-| Will FPS gain the most seats in the 2027 Salvadoran legislative election? | 3c | 72 | $9,947 |
-| Will Brandon Johnson win the 2027 Chicago mayoral election? | 4c | 109 | $9,670 |
+| Will Salvadoran Democracy (DS) gain the most seats in the 2027 Salvadoran legislative elec | 3c | 72 | $9,960 |
+| Will FPS gain the most seats in the 2027 Salvadoran legislative election? | 3c | 72 | $9,952 |
+| Will the Party for Freedom (PVV) win the most seats in the 2027 Dutch provincial elections | 6c | 89 | $9,563 |

@@ -1364,31 +1364,31 @@ Favorite rule,Rain,2026-12-17T15:32,,KXRAIN-26DEC17-IND,"Will it rain in Indiana
 Favorite rule,Rain,2026-12-17T16:32,,KXRAIN-26DEC17-TPA,"Will it rain in Tampa on Dec 17, 2026?",NO,No rain,0.77,12,9.39,12.5,open,,,
 Favorite rule,Rain,2026-12-17T16:32,,KXRAIN-26DEC17-CMH,"Will it rain in Columbus on Dec 17, 2026?",YES,Rain,0.72,13,9.55,12.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T21:17,,7570717,Morgan State Bears vs. Florida International Golden Panthers (W),1,Florida International Golden Panthers,0.94,10,9.43,18.7,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-17T21:17,,7587029,Will Sydney FC vs. Perth Glory FC end in a draw?,NO,No,0.77,12,9.38,11.4,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-17T21:17,2026-12-18T11:32,7587029,Will Sydney FC vs. Perth Glory FC end in a draw?,NO,No,0.77,12,9.38,11.4,settled,No,1,2.62
 Favorite rule,TSA daily,2026-12-17T21:32,,KXTSAD-26DEC17-T2600000,"At least 2,600,000 passengers TSA passenger screenings on December 17, 2026?",NO,NO,0.78,12,9.51,14.4,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T21:47,,7570688,George Washington Revolutionaries vs. Northwestern Wildcats (W),1,Northwestern Wildcats,0.71,14,10.14,19.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T21:47,,7570723,William & Mary Tribe vs. Penn Quakers (W),1,Penn Quakers,0.91,10,9.14,18.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T21:47,,7570724,Hampton Pirates vs. North Carolina Central Eagles (W),0,Hampton Pirates,0.89,11,9.85,20.7,open,,,
 Gas trader,Gas daily (national),2026-12-17T22:01,,KXAAAGASD-26DEC18-3.3650,Above 3.3650,NO,NO,0.98,10,9.82,,open,,,
 Favorite rule,Trump approval,2026-12-17T22:02,,KXTRUMPAPPROVE-26DEC18-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 18, 2026?",NO,NO,0.94,10,9.44,19.9,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-17T22:02,,7587032,Will Perth Glory FC win on 2026-12-18?,NO,No,0.82,12,9.95,10.6,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-17T22:02,,7612998,Spread: Perth Glory FC (-1.5),1,Sydney FC,0.95,10,9.53,10.6,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-17T22:17,,7612999,Spread: Sydney FC (-2.5),1,Perth Glory FC,0.86,11,9.54,10.4,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-17T22:02,2026-12-18T11:32,7587032,Will Perth Glory FC win on 2026-12-18?,NO,No,0.82,12,9.95,10.6,settled,No,1,2.05
+Polymarket favorite,Polymarket: sports v3,2026-12-17T22:02,2026-12-18T11:32,7612998,Spread: Perth Glory FC (-1.5),1,Sydney FC,0.95,10,9.53,10.6,settled,Sydney FC,1,0.48
+Polymarket favorite,Polymarket: sports v3,2026-12-17T22:17,2026-12-18T11:32,7612999,Spread: Sydney FC (-2.5),1,Perth Glory FC,0.86,11,9.54,10.4,settled,Perth Glory FC,1,1.46
 Polymarket favorite,Polymarket: no fee,2026-12-17T22:32,,7519982,Saudi coalition strike in Yemen on December 17?,YES,Yes,0.91,10,9.1,6.4,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T23:02,,7570445,Missouri Tigers vs. Indiana Hoosiers,1,Indiana Hoosiers,0.81,12,9.83,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T23:02,,7570450,Florida Gators vs. Grand Canyon Antelopes,0,Florida Gators,0.86,11,9.54,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-17T23:02,,7613010,Sydney FC vs. Perth Glory FC: O/U 0.5,0,Over,0.95,10,9.53,9.6,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-17T23:02,,7613011,Sydney FC vs. Perth Glory FC: O/U 1.5,0,Over,0.79,12,9.61,9.6,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-17T23:02,,7613014,Sydney FC vs. Perth Glory FC: O/U 4.5,1,Under,0.84,11,9.33,9.6,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-17T23:02,,7613015,Sydney FC vs. Perth Glory FC: O/U 5.5,1,Under,0.94,10,9.43,9.6,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-17T23:02,,7613023,Sydney FC vs. Perth Glory FC: 1st Half O/U 0.5,0,Over,0.73,13,9.67,9.6,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-17T23:02,2026-12-18T11:32,7613010,Sydney FC vs. Perth Glory FC: O/U 0.5,0,Over,0.95,10,9.53,9.6,settled,Over,1,0.48
+Polymarket favorite,Polymarket: sports v3,2026-12-17T23:02,2026-12-18T11:32,7613011,Sydney FC vs. Perth Glory FC: O/U 1.5,0,Over,0.79,12,9.61,9.6,settled,Over,1,2.39
+Polymarket favorite,Polymarket: sports v3,2026-12-17T23:02,2026-12-18T11:32,7613014,Sydney FC vs. Perth Glory FC: O/U 4.5,1,Under,0.84,11,9.33,9.6,settled,Under,1,1.67
+Polymarket favorite,Polymarket: sports v3,2026-12-17T23:02,2026-12-18T11:32,7613015,Sydney FC vs. Perth Glory FC: O/U 5.5,1,Under,0.94,10,9.43,9.6,settled,Under,1,0.57
+Polymarket favorite,Polymarket: sports v3,2026-12-17T23:02,2026-12-18T11:32,7613023,Sydney FC vs. Perth Glory FC: 1st Half O/U 0.5,0,Over,0.73,13,9.67,9.6,settled,Under,0,-9.67
 Polymarket favorite,Polymarket: sports v3,2026-12-17T23:17,,7570693,Murray State Racers vs. Indiana State Sycamores (W),0,Murray State Racers,0.94,10,9.43,23.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T23:17,,7570733,Tennessee State Tigers vs. Chattanooga Mocs (W),1,Chattanooga Mocs,0.94,10,9.43,23.7,open,,,
 Favorite rule,Trump approval,2026-12-17T23:32,,KXTRUMPAPPROVE-26DEC18-E37.5,"Will Trump's RCP approval average be exactly 37.5 on Dec 18, 2026?",NO,NO,0.77,12,9.39,18.4,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-17T23:32,2026-12-18T05:09,7553336,Exact Margin: 49ers by 25+,NO,No,0.9,11,9.96,1.7,settled,No,1,1.04
 Polymarket favorite,Polymarket: sports v3,2026-12-17T23:32,2026-12-18T05:09,7553340,Exact Margin: 49ers by 1-6,NO,No,0.87,11,9.64,1.7,settled,No,1,1.36
 Polymarket favorite,Polymarket: sports v3,2026-12-17T23:32,,7570513,New Haven Chargers vs. Stony Brook Seawolves,1,Stony Brook Seawolves,0.94,10,9.43,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-17T23:32,,7613025,Sydney FC vs. Perth Glory FC: 1st Half O/U 2.5,1,Under,0.87,11,9.64,9.1,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-17T23:32,2026-12-18T11:32,7613025,Sydney FC vs. Perth Glory FC: 1st Half O/U 2.5,1,Under,0.87,11,9.64,9.1,settled,Under,1,1.36
 Polymarket favorite,Polymarket: sports v3,2026-12-18T00:02,,7570455,Georgia State Panthers vs. Pittsburgh Panthers,1,Pittsburgh Panthers,0.97,10,9.71,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T00:02,,7570463,Northern Colorado Bears vs. Charleston Cougars,1,Charleston Cougars,0.87,11,9.64,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T00:02,,7570511,SIUE Cougars vs. Valparaiso Beacons,1,Valparaiso Beacons,0.88,11,9.75,24.0,open,,,
@@ -1416,7 +1416,7 @@ Favorite rule,Trump approval,2026-12-18T04:02,,KXTRUMPAPPROVE-26DEC18-E37.8,"Wil
 Favorite rule,Trump approval,2026-12-18T04:02,,KXTRUMPAPPROVE-26DEC18-E37.3,"Will Trump's RCP approval average be exactly 37.3 on Dec 18, 2026?",NO,NO,0.98,10,9.82,13.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T04:02,,7570443,Southern Jaguars vs. Pacific Tigers,1,Pacific Tigers,0.92,10,9.24,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T04:02,2026-12-18T11:17,7612996,Spread: Sydney FC (-1.5),1,Perth Glory FC,0.71,14,10.14,4.6,settled,Perth Glory FC,1,3.86
-Polymarket favorite,Polymarket: sports v3,2026-12-18T04:02,,7613001,Spread: Sydney FC (-3.5),1,Perth Glory FC,0.96,10,9.62,4.6,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-18T04:02,2026-12-18T11:32,7613001,Spread: Sydney FC (-3.5),1,Perth Glory FC,0.96,10,9.62,4.6,settled,Perth Glory FC,1,0.38
 Favorite rule,Rain,2026-12-18T05:02,,KXRAIN-26DEC18-WPB,"Will it rain in West Palm Beach on Dec 18, 2026?",YES,Rain,0.93,10,9.35,24.0,open,,,
 Favorite rule,Rain,2026-12-18T05:02,,KXRAIN-26DEC18-TTN,"Will it rain in Trenton on Dec 18, 2026?",NO,No rain,0.98,10,9.82,24.0,open,,,
 Favorite rule,Rain,2026-12-18T05:02,,KXRAIN-26DEC18-TPA,"Will it rain in Tampa on Dec 18, 2026?",NO,No rain,0.87,11,9.66,24.0,open,,,

@@ -486,3 +486,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-18T10:47:00+00:00,KXRAIN,KXRAIN-26DEC18,KXRAIN-26DEC18-IND,"Will it rain in Indianapolis on Dec 18, 2026?",NO,0.98,10,0.02,9.82,500.0,0.01,18.2,open,,,,1,0.0,1,1
 2026-12-18T13:32:00+00:00,KXDIESELD,KXDIESELD-26DEC19,KXDIESELD-26DEC19-T5.065,"Will Diesel Price on December 19, 2026 be above $5.065?",YES,0.96,10,0.03,9.63,2002.0,0.01,15.4,open,,,,,,,
 2026-12-18T13:32:00+00:00,KXDIESELD,KXDIESELD-26DEC19,KXDIESELD-26DEC19-T5.070,"Will Diesel Price on December 19, 2026 be above $5.070?",YES,0.91,10,0.06,9.16,1002.99,0.02,15.4,open,,,,,,,
+2026-12-18T13:47:00+00:00,KXDIESELD,KXDIESELD-26DEC19,KXDIESELD-26DEC19-T5.085,"Will Diesel Price on December 19, 2026 be above $5.085?",NO,0.95,10,0.04,9.54,1000.0,0.01,15.2,open,,,,,,,

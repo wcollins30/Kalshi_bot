@@ -715,7 +715,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-16T22:32:15+00:00,7526283,Bucks vs. Rockets,Bucks vs. Rockets,sports v3,sports_fees_v3,1,Rockets,0.88,11,0.066,9.75,10295.003699,0.01,3.0,29989,settled,Rockets,1.25,2026-12-17T04:32:11+00:00
 2026-12-16T23:02:14+00:00,7552433,Illinois State Redbirds vs. Murray State Racers,Illinois State Redbirds vs. Murray State Racers,sports v3,sports_fees_v3,1,Murray State Racers,0.8,12,0.12,9.72,100.0,0.03,24.0,0,open,,,
 2026-12-16T23:02:14+00:00,7552638,Eastern Illinois Panthers vs. DePaul Blue Demons (W),Eastern Illinois Panthers vs. DePaul Blue Demons (W),sports v3,sports_fees_v3,1,DePaul Blue Demons,0.977,10,0.0115,9.78,280.0,0.037,18.0,0,settled,DePaul Blue Demons,0.22,2026-12-17T21:02:15+00:00
-2026-12-16T23:02:14+00:00,7552645,Jacksonville Dolphins vs. Georgia Bulldogs (W),Jacksonville Dolphins vs. Georgia Bulldogs (W),sports v3,sports_fees_v3,1,Georgia Bulldogs,0.97,10,0.015,9.71,246.0,0.04,22.0,0,open,,,
+2026-12-16T23:02:14+00:00,7552645,Jacksonville Dolphins vs. Georgia Bulldogs (W),Jacksonville Dolphins vs. Georgia Bulldogs (W),sports v3,sports_fees_v3,1,Georgia Bulldogs,0.97,10,0.015,9.71,246.0,0.04,22.0,0,settled,Georgia Bulldogs,0.29,2026-12-18T01:32:13+00:00
 2026-12-16T23:02:14+00:00,7566293,Mumbai City FC vs. Mohun Bagan Super Giant,Will Mumbai City FC win on 2026-12-17?,sports v3,sports_fees_v3,NO,No,0.82,12,0.108,9.95,600.0,0.02,12.5,34,settled,No,2.05,2026-12-17T14:17:14+00:00
 2026-12-16T23:02:14+00:00,7566294,Mumbai City FC vs. Mohun Bagan Super Giant,Will Mumbai City FC vs. Mohun Bagan Super Giant end in a draw?,sports v3,sports_fees_v3,NO,No,0.76,13,0.156,10.04,556.0,0.01,12.5,0,settled,Yes,-10.04,2026-12-17T14:17:14+00:00
 2026-12-16T23:02:14+00:00,7566297,Bengaluru FC vs. East Bengal FC,Will Bengaluru FC vs. East Bengal FC end in a draw?,sports v3,sports_fees_v3,NO,No,0.77,12,0.138,9.38,570.0,0.02,15.0,100,settled,Yes,-9.38,2026-12-17T16:47:14+00:00
@@ -792,3 +792,4 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-18T01:02:13+00:00,7571022,Suns vs. Bucks,Suns vs. Bucks,sports v3,sports_fees_v3,0,Suns,0.73,13,0.1755,9.67,4386.59,0.01,24.0,2864,open,,,
 2026-12-18T01:02:13+00:00,7571030,Kings vs. Pelicans,Kings vs. Pelicans,sports v3,sports_fees_v3,1,Pelicans,0.76,13,0.156,10.04,2904.49,0.01,24.0,656,open,,,
 2026-12-18T01:02:13+00:00,7571037,Bulls vs. Spurs,Bulls vs. Spurs,sports v3,sports_fees_v3,1,Spurs,0.84,11,0.088,9.33,462.0,0.01,24.0,15099,open,,,
+2026-12-18T01:32:13+00:00,7570458,Alabama State Hornets vs. Air Force Falcons,Alabama State Hornets vs. Air Force Falcons,sports v3,sports_fees_v3,1,Air Force Falcons,0.8,12,0.12,9.72,1288.5,0.02,24.0,0,open,,,

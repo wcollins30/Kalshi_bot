@@ -118139,3 +118139,525 @@ snapshot,prism_id,title,category,cut,entity,kind,month,days_counted,days_in_mont
 2026-12-18T14:57+00:00,3f8cbb74-a9d0-478d-9261-3137c46d91c8,Viral Single-Product Brands on TikTok Shop,TikTok Shop,,Scrub Daddy,share,2026-12,15,31,2026-12-12,2026-12-15,3.05,15
 2026-12-18T14:57+00:00,3f8cbb74-a9d0-478d-9261-3137c46d91c8,Viral Single-Product Brands on TikTok Shop,TikTok Shop,,Loop Ear Plugs,yoy,2026-12,15,31,2026-12-12,2026-12-15,91.42,15
 2026-12-18T14:57+00:00,3f8cbb74-a9d0-478d-9261-3137c46d91c8,Viral Single-Product Brands on TikTok Shop,TikTok Shop,,Loop Ear Plugs,share,2026-12,15,31,2026-12-12,2026-12-15,7.01,15
+2026-12-18T15:00+00:00,5a772bf9-f662-426c-9836-9672cd703560,Back to School Ad Spend,Advertising,,Broadline Retail,yoy,2026-12,9,31,2026-12-08,2026-12-09,117.87,9
+2026-12-18T15:00+00:00,5a772bf9-f662-426c-9836-9672cd703560,Back to School Ad Spend,Advertising,,Broadline Retail,share,2026-12,9,31,2026-12-08,2026-12-09,90.39,9
+2026-12-18T15:00+00:00,5a772bf9-f662-426c-9836-9672cd703560,Back to School Ad Spend,Advertising,,Footwear Retail,yoy,2026-12,9,31,2026-12-08,2026-12-09,106.77,9
+2026-12-18T15:00+00:00,5a772bf9-f662-426c-9836-9672cd703560,Back to School Ad Spend,Advertising,,Footwear Retail,share,2026-12,9,31,2026-12-08,2026-12-09,2.42,9
+2026-12-18T15:00+00:00,5a772bf9-f662-426c-9836-9672cd703560,Back to School Ad Spend,Advertising,,Consumer Electronics Retail,yoy,2026-12,9,31,2026-12-08,2026-12-09,108.18,9
+2026-12-18T15:00+00:00,5a772bf9-f662-426c-9836-9672cd703560,Back to School Ad Spend,Advertising,,Consumer Electronics Retail,share,2026-12,9,31,2026-12-08,2026-12-09,4.28,9
+2026-12-18T15:00+00:00,5a772bf9-f662-426c-9836-9672cd703560,Back to School Ad Spend,Advertising,,Sporting Goods Retail,yoy,2026-12,9,31,2026-12-08,2026-12-09,64.6,9
+2026-12-18T15:00+00:00,5a772bf9-f662-426c-9836-9672cd703560,Back to School Ad Spend,Advertising,,Sporting Goods Retail,share,2026-12,9,31,2026-12-08,2026-12-09,2.01,9
+2026-12-18T15:00+00:00,5a772bf9-f662-426c-9836-9672cd703560,Back to School Ad Spend,Advertising,,Teen Clothing Retail,yoy,2026-12,9,31,2026-12-08,2026-12-09,143.03,9
+2026-12-18T15:00+00:00,5a772bf9-f662-426c-9836-9672cd703560,Back to School Ad Spend,Advertising,,Teen Clothing Retail,share,2026-12,9,31,2026-12-08,2026-12-09,0.89,9
+2026-12-18T15:00+00:00,069134cd-4854-4ba3-9986-1a7a5a331f04,Leisure Ad Spend,Advertising,,Film & Tv Streaming,yoy,2026-12,9,31,2026-12-08,2026-12-09,89.21,9
+2026-12-18T15:00+00:00,069134cd-4854-4ba3-9986-1a7a5a331f04,Leisure Ad Spend,Advertising,,Film & Tv Streaming,share,2026-12,9,31,2026-12-08,2026-12-09,30.84,9
+2026-12-18T15:00+00:00,069134cd-4854-4ba3-9986-1a7a5a331f04,Leisure Ad Spend,Advertising,,Video Games,yoy,2026-12,9,31,2026-12-08,2026-12-09,82.48,9
+2026-12-18T15:00+00:00,069134cd-4854-4ba3-9986-1a7a5a331f04,Leisure Ad Spend,Advertising,,Video Games,share,2026-12,9,31,2026-12-08,2026-12-09,44.42,9
+2026-12-18T15:00+00:00,069134cd-4854-4ba3-9986-1a7a5a331f04,Leisure Ad Spend,Advertising,,Online Sportsbook,yoy,2026-12,9,31,2026-12-08,2026-12-09,72.29,9
+2026-12-18T15:00+00:00,069134cd-4854-4ba3-9986-1a7a5a331f04,Leisure Ad Spend,Advertising,,Online Sportsbook,share,2026-12,9,31,2026-12-08,2026-12-09,12.42,9
+2026-12-18T15:00+00:00,069134cd-4854-4ba3-9986-1a7a5a331f04,Leisure Ad Spend,Advertising,,Casino,yoy,2026-12,9,31,2026-12-08,2026-12-09,64.95,9
+2026-12-18T15:00+00:00,069134cd-4854-4ba3-9986-1a7a5a331f04,Leisure Ad Spend,Advertising,,Casino,share,2026-12,9,31,2026-12-08,2026-12-09,3.62,9
+2026-12-18T15:00+00:00,069134cd-4854-4ba3-9986-1a7a5a331f04,Leisure Ad Spend,Advertising,,Fitness Centers,yoy,2026-12,9,31,2026-12-08,2026-12-09,93.47,9
+2026-12-18T15:00+00:00,069134cd-4854-4ba3-9986-1a7a5a331f04,Leisure Ad Spend,Advertising,,Fitness Centers,share,2026-12,9,31,2026-12-08,2026-12-09,3.13,9
+2026-12-18T15:00+00:00,069134cd-4854-4ba3-9986-1a7a5a331f04,Leisure Ad Spend,Advertising,,Amusement Parks & Tourist Attractions,yoy,2026-12,9,31,2026-12-08,2026-12-09,110.76,9
+2026-12-18T15:00+00:00,069134cd-4854-4ba3-9986-1a7a5a331f04,Leisure Ad Spend,Advertising,,Amusement Parks & Tourist Attractions,share,2026-12,9,31,2026-12-08,2026-12-09,5.57,9
+2026-12-18T15:00+00:00,fba7a204-cb75-490a-b49b-d8595b986eff,AI Chat Apps,App,,ChatGPT,yoy,2026-12,15,31,2026-12-10,2026-12-15,87.66,15
+2026-12-18T15:00+00:00,fba7a204-cb75-490a-b49b-d8595b986eff,AI Chat Apps,App,,ChatGPT,share,2026-12,15,31,2026-12-10,2026-12-15,42.67,15
+2026-12-18T15:00+00:00,fba7a204-cb75-490a-b49b-d8595b986eff,AI Chat Apps,App,,Claude by Anthropic,yoy,2026-12,15,31,2026-12-10,2026-12-15,1944.41,15
+2026-12-18T15:00+00:00,fba7a204-cb75-490a-b49b-d8595b986eff,AI Chat Apps,App,,Claude by Anthropic,share,2026-12,15,31,2026-12-10,2026-12-15,23.08,15
+2026-12-18T15:00+00:00,fba7a204-cb75-490a-b49b-d8595b986eff,AI Chat Apps,App,,Google Gemini,yoy,2026-12,15,31,2026-12-10,2026-12-15,40.25,15
+2026-12-18T15:00+00:00,fba7a204-cb75-490a-b49b-d8595b986eff,AI Chat Apps,App,,Google Gemini,share,2026-12,15,31,2026-12-10,2026-12-15,29.69,15
+2026-12-18T15:00+00:00,fba7a204-cb75-490a-b49b-d8595b986eff,AI Chat Apps,App,,Grok: AI Assistant,yoy,2026-12,15,31,2026-12-10,2026-12-15,29.78,15
+2026-12-18T15:00+00:00,fba7a204-cb75-490a-b49b-d8595b986eff,AI Chat Apps,App,,Grok: AI Assistant,share,2026-12,15,31,2026-12-10,2026-12-15,4.56,15
+2026-12-18T15:00+00:00,afc8cd25-4113-4c7d-8be3-fd501c188cf5,Order Delivery Apps,App,,Uber Eats: Food Delivery,yoy,2026-12,15,31,2026-12-10,2026-12-15,104.13,15
+2026-12-18T15:00+00:00,afc8cd25-4113-4c7d-8be3-fd501c188cf5,Order Delivery Apps,App,,Uber Eats: Food Delivery,share,2026-12,15,31,2026-12-10,2026-12-15,39.49,15
+2026-12-18T15:00+00:00,afc8cd25-4113-4c7d-8be3-fd501c188cf5,Order Delivery Apps,App,,DoorDash - Food Delivery,yoy,2026-12,15,31,2026-12-10,2026-12-15,114.16,15
+2026-12-18T15:00+00:00,afc8cd25-4113-4c7d-8be3-fd501c188cf5,Order Delivery Apps,App,,DoorDash - Food Delivery,share,2026-12,15,31,2026-12-10,2026-12-15,35.76,15
+2026-12-18T15:00+00:00,afc8cd25-4113-4c7d-8be3-fd501c188cf5,Order Delivery Apps,App,,Grubhub: Food Delivery,yoy,2026-12,15,31,2026-12-10,2026-12-15,88.37,15
+2026-12-18T15:00+00:00,afc8cd25-4113-4c7d-8be3-fd501c188cf5,Order Delivery Apps,App,,Grubhub: Food Delivery,share,2026-12,15,31,2026-12-10,2026-12-15,2.65,15
+2026-12-18T15:00+00:00,afc8cd25-4113-4c7d-8be3-fd501c188cf5,Order Delivery Apps,App,,Instacart: Grocery delivery,yoy,2026-12,15,31,2026-12-10,2026-12-15,107.46,15
+2026-12-18T15:00+00:00,afc8cd25-4113-4c7d-8be3-fd501c188cf5,Order Delivery Apps,App,,Instacart: Grocery delivery,share,2026-12,15,31,2026-12-10,2026-12-15,22.1,15
+2026-12-18T15:00+00:00,8cd5a592-fb87-453b-8430-6ca25a2f86e9,Rideshare Apps,App,,Uber - Request a ride,yoy,2026-12,15,31,2026-12-10,2026-12-15,102.05,15
+2026-12-18T15:00+00:00,8cd5a592-fb87-453b-8430-6ca25a2f86e9,Rideshare Apps,App,,Uber - Request a ride,share,2026-12,15,31,2026-12-10,2026-12-15,66.02,15
+2026-12-18T15:00+00:00,8cd5a592-fb87-453b-8430-6ca25a2f86e9,Rideshare Apps,App,,Lyft,yoy,2026-12,15,31,2026-12-10,2026-12-15,78.58,15
+2026-12-18T15:00+00:00,8cd5a592-fb87-453b-8430-6ca25a2f86e9,Rideshare Apps,App,,Lyft,share,2026-12,15,31,2026-12-10,2026-12-15,33.98,15
+2026-12-18T15:00+00:00,6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Social Media and Communications Apps Daily Active Users,App,,Instagram,yoy,2026-12,15,31,2026-12-10,2026-12-15,92.58,15
+2026-12-18T15:00+00:00,6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Social Media and Communications Apps Daily Active Users,App,,Instagram,share,2026-12,15,31,2026-12-10,2026-12-15,26.16,15
+2026-12-18T15:00+00:00,6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Social Media and Communications Apps Daily Active Users,App,,Messenger,yoy,2026-12,15,31,2026-12-10,2026-12-15,93.06,15
+2026-12-18T15:00+00:00,6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Social Media and Communications Apps Daily Active Users,App,,Messenger,share,2026-12,15,31,2026-12-10,2026-12-15,20.02,15
+2026-12-18T15:00+00:00,6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Social Media and Communications Apps Daily Active Users,App,,WhatsApp Messenger,yoy,2026-12,15,31,2026-12-10,2026-12-15,103.9,15
+2026-12-18T15:00+00:00,6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Social Media and Communications Apps Daily Active Users,App,,WhatsApp Messenger,share,2026-12,15,31,2026-12-10,2026-12-15,15.13,15
+2026-12-18T15:00+00:00,6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Social Media and Communications Apps Daily Active Users,App,,Twitter,yoy,2026-12,15,31,2026-12-10,2026-12-15,101.98,15
+2026-12-18T15:00+00:00,6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Social Media and Communications Apps Daily Active Users,App,,Twitter,share,2026-12,15,31,2026-12-10,2026-12-15,6.57,15
+2026-12-18T15:00+00:00,6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Social Media and Communications Apps Daily Active Users,App,,Facebook,yoy,2026-12,15,31,2026-12-10,2026-12-15,100.02,15
+2026-12-18T15:00+00:00,6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Social Media and Communications Apps Daily Active Users,App,,Facebook,share,2026-12,15,31,2026-12-10,2026-12-15,32.13,15
+2026-12-18T15:00+00:00,574c82dc-180f-4a4b-af63-ff122ccc35fb,Streaming Apps,App,,Netflix,yoy,2026-12,15,31,2026-12-10,2026-12-15,56.21,15
+2026-12-18T15:00+00:00,574c82dc-180f-4a4b-af63-ff122ccc35fb,Streaming Apps,App,,Netflix,share,2026-12,15,31,2026-12-10,2026-12-15,26.69,15
+2026-12-18T15:00+00:00,574c82dc-180f-4a4b-af63-ff122ccc35fb,Streaming Apps,App,,Hulu: Stream shows & movies,yoy,2026-12,15,31,2026-12-10,2026-12-15,83.94,15
+2026-12-18T15:00+00:00,574c82dc-180f-4a4b-af63-ff122ccc35fb,Streaming Apps,App,,Hulu: Stream shows & movies,share,2026-12,15,31,2026-12-10,2026-12-15,6.06,15
+2026-12-18T15:00+00:00,574c82dc-180f-4a4b-af63-ff122ccc35fb,Streaming Apps,App,,Disney+,yoy,2026-12,15,31,2026-12-10,2026-12-15,107.49,15
+2026-12-18T15:00+00:00,574c82dc-180f-4a4b-af63-ff122ccc35fb,Streaming Apps,App,,Disney+,share,2026-12,15,31,2026-12-10,2026-12-15,24.15,15
+2026-12-18T15:00+00:00,574c82dc-180f-4a4b-af63-ff122ccc35fb,Streaming Apps,App,,Paramount+,yoy,2026-12,15,31,2026-12-10,2026-12-15,85.59,15
+2026-12-18T15:00+00:00,574c82dc-180f-4a4b-af63-ff122ccc35fb,Streaming Apps,App,,Paramount+,share,2026-12,15,31,2026-12-10,2026-12-15,10.61,15
+2026-12-18T15:00+00:00,574c82dc-180f-4a4b-af63-ff122ccc35fb,Streaming Apps,App,,Peacock TV: Stream TV & Movies,yoy,2026-12,15,31,2026-12-10,2026-12-15,80.7,15
+2026-12-18T15:00+00:00,574c82dc-180f-4a4b-af63-ff122ccc35fb,Streaming Apps,App,,Peacock TV: Stream TV & Movies,share,2026-12,15,31,2026-12-10,2026-12-15,11.78,15
+2026-12-18T15:00+00:00,574c82dc-180f-4a4b-af63-ff122ccc35fb,Streaming Apps,App,,"Max: Stream HBO, TV, & Movies",yoy,2026-12,15,31,2026-12-10,2026-12-15,41.67,15
+2026-12-18T15:00+00:00,574c82dc-180f-4a4b-af63-ff122ccc35fb,Streaming Apps,App,,"Max: Stream HBO, TV, & Movies",share,2026-12,15,31,2026-12-10,2026-12-15,14.7,15
+2026-12-18T15:00+00:00,574c82dc-180f-4a4b-af63-ff122ccc35fb,Streaming Apps,App,,ESPN: Live Sports & Scores,yoy,2026-12,15,31,2026-12-10,2026-12-15,78.92,15
+2026-12-18T15:00+00:00,574c82dc-180f-4a4b-af63-ff122ccc35fb,Streaming Apps,App,,ESPN: Live Sports & Scores,share,2026-12,15,31,2026-12-10,2026-12-15,6.0,15
+2026-12-18T15:00+00:00,ddd0e639-92ca-49c1-8133-86b33d61cccf,US Sportsbook Downloads,App,,DraftKings Sportsbook & Casino,yoy,2026-12,15,31,2026-12-10,2026-12-15,115.9,15
+2026-12-18T15:00+00:00,ddd0e639-92ca-49c1-8133-86b33d61cccf,US Sportsbook Downloads,App,,DraftKings Sportsbook & Casino,share,2026-12,15,31,2026-12-10,2026-12-15,72.38,15
+2026-12-18T15:00+00:00,ddd0e639-92ca-49c1-8133-86b33d61cccf,US Sportsbook Downloads,App,,FanDuel Sportsbook & Casino,yoy,2026-12,15,31,2026-12-10,2026-12-15,40.88,15
+2026-12-18T15:00+00:00,ddd0e639-92ca-49c1-8133-86b33d61cccf,US Sportsbook Downloads,App,,FanDuel Sportsbook & Casino,share,2026-12,15,31,2026-12-10,2026-12-15,27.62,15
+2026-12-18T15:00+00:00,a0ed5200-ef94-4de1-b06b-4ad51f4f87e5,Airline Credit Card Spend,Credit Card,,Delta Air Lines,yoy,2026-12,14,31,2026-12-12,2026-12-14,96.38,14
+2026-12-18T15:00+00:00,a0ed5200-ef94-4de1-b06b-4ad51f4f87e5,Airline Credit Card Spend,Credit Card,,Delta Air Lines,share,2026-12,14,31,2026-12-12,2026-12-14,25.68,14
+2026-12-18T15:00+00:00,a0ed5200-ef94-4de1-b06b-4ad51f4f87e5,Airline Credit Card Spend,Credit Card,,Southwest Airlines,yoy,2026-12,14,31,2026-12-12,2026-12-14,91.32,14
+2026-12-18T15:00+00:00,a0ed5200-ef94-4de1-b06b-4ad51f4f87e5,Airline Credit Card Spend,Credit Card,,Southwest Airlines,share,2026-12,14,31,2026-12-12,2026-12-14,19.15,14
+2026-12-18T15:00+00:00,a0ed5200-ef94-4de1-b06b-4ad51f4f87e5,Airline Credit Card Spend,Credit Card,,United Airlines,yoy,2026-12,14,31,2026-12-12,2026-12-14,96.73,14
+2026-12-18T15:00+00:00,a0ed5200-ef94-4de1-b06b-4ad51f4f87e5,Airline Credit Card Spend,Credit Card,,United Airlines,share,2026-12,14,31,2026-12-12,2026-12-14,27.08,14
+2026-12-18T15:00+00:00,a0ed5200-ef94-4de1-b06b-4ad51f4f87e5,Airline Credit Card Spend,Credit Card,,American Airlines,yoy,2026-12,14,31,2026-12-12,2026-12-14,93.11,14
+2026-12-18T15:00+00:00,a0ed5200-ef94-4de1-b06b-4ad51f4f87e5,Airline Credit Card Spend,Credit Card,,American Airlines,share,2026-12,14,31,2026-12-12,2026-12-14,28.09,14
+2026-12-18T15:00+00:00,f6462f20-d32f-478a-b324-12baa9893f98,Athletic Wear,Credit Card,,Academy Sports + Outdoors,yoy,2026-12,14,31,2026-12-12,2026-12-14,82.48,14
+2026-12-18T15:00+00:00,f6462f20-d32f-478a-b324-12baa9893f98,Athletic Wear,Credit Card,,Academy Sports + Outdoors,share,2026-12,14,31,2026-12-12,2026-12-14,19.54,14
+2026-12-18T15:00+00:00,f6462f20-d32f-478a-b324-12baa9893f98,Athletic Wear,Credit Card,,Foot Locker,yoy,2026-12,14,31,2026-12-12,2026-12-14,91.38,14
+2026-12-18T15:00+00:00,f6462f20-d32f-478a-b324-12baa9893f98,Athletic Wear,Credit Card,,Foot Locker,share,2026-12,14,31,2026-12-12,2026-12-14,4.21,14
+2026-12-18T15:00+00:00,f6462f20-d32f-478a-b324-12baa9893f98,Athletic Wear,Credit Card,,Dick's Sporting Goods,yoy,2026-12,14,31,2026-12-12,2026-12-14,82.22,14
+2026-12-18T15:00+00:00,f6462f20-d32f-478a-b324-12baa9893f98,Athletic Wear,Credit Card,,Dick's Sporting Goods,share,2026-12,14,31,2026-12-12,2026-12-14,57.18,14
+2026-12-18T15:00+00:00,f6462f20-d32f-478a-b324-12baa9893f98,Athletic Wear,Credit Card,,lululemon athletica Inc.,yoy,2026-12,14,31,2026-12-12,2026-12-14,62.93,14
+2026-12-18T15:00+00:00,f6462f20-d32f-478a-b324-12baa9893f98,Athletic Wear,Credit Card,,lululemon athletica Inc.,share,2026-12,14,31,2026-12-12,2026-12-14,19.07,14
+2026-12-18T15:00+00:00,17df2c8b-b0da-4b62-97e5-b58b6583263e,Beauty,Credit Card,,"Ulta Beauty, Inc.",yoy,2026-12,14,31,2026-12-12,2026-12-14,82.18,14
+2026-12-18T15:00+00:00,17df2c8b-b0da-4b62-97e5-b58b6583263e,Beauty,Credit Card,,"Ulta Beauty, Inc.",share,2026-12,14,31,2026-12-12,2026-12-14,56.75,14
+2026-12-18T15:00+00:00,17df2c8b-b0da-4b62-97e5-b58b6583263e,Beauty,Credit Card,,Sephora,yoy,2026-12,14,31,2026-12-12,2026-12-14,122.47,14
+2026-12-18T15:00+00:00,17df2c8b-b0da-4b62-97e5-b58b6583263e,Beauty,Credit Card,,Sephora,share,2026-12,14,31,2026-12-12,2026-12-14,43.25,14
+2026-12-18T15:00+00:00,fe65d643-559b-4fa8-abb2-b3a82980d2a5,Big Box,Credit Card,,Walmart Inc.,yoy,2026-12,14,31,2026-12-12,2026-12-14,90.6,14
+2026-12-18T15:00+00:00,fe65d643-559b-4fa8-abb2-b3a82980d2a5,Big Box,Credit Card,,Walmart Inc.,share,2026-12,14,31,2026-12-12,2026-12-14,67.57,14
+2026-12-18T15:00+00:00,fe65d643-559b-4fa8-abb2-b3a82980d2a5,Big Box,Credit Card,,Target,yoy,2026-12,14,31,2026-12-12,2026-12-14,95.94,14
+2026-12-18T15:00+00:00,fe65d643-559b-4fa8-abb2-b3a82980d2a5,Big Box,Credit Card,,Target,share,2026-12,14,31,2026-12-12,2026-12-14,11.26,14
+2026-12-18T15:00+00:00,fe65d643-559b-4fa8-abb2-b3a82980d2a5,Big Box,Credit Card,,Best Buy Co,yoy,2026-12,14,31,2026-12-12,2026-12-14,87.08,14
+2026-12-18T15:00+00:00,fe65d643-559b-4fa8-abb2-b3a82980d2a5,Big Box,Credit Card,,Best Buy Co,share,2026-12,14,31,2026-12-12,2026-12-14,3.26,14
+2026-12-18T15:00+00:00,fe65d643-559b-4fa8-abb2-b3a82980d2a5,Big Box,Credit Card,,Costco Wholesale Corporation,yoy,2026-12,14,31,2026-12-12,2026-12-14,92.38,14
+2026-12-18T15:00+00:00,fe65d643-559b-4fa8-abb2-b3a82980d2a5,Big Box,Credit Card,,Costco Wholesale Corporation,share,2026-12,14,31,2026-12-12,2026-12-14,17.91,14
+2026-12-18T15:00+00:00,b528a1d1-ebf5-4a46-bc1c-eaec177a21e9,"Buy now, pay later (BNPL)",Credit Card,,Affirm,yoy,2026-12,14,31,2026-12-12,2026-12-14,175.82,14
+2026-12-18T15:00+00:00,b528a1d1-ebf5-4a46-bc1c-eaec177a21e9,"Buy now, pay later (BNPL)",Credit Card,,Affirm,share,2026-12,14,31,2026-12-12,2026-12-14,50.83,14
+2026-12-18T15:00+00:00,b528a1d1-ebf5-4a46-bc1c-eaec177a21e9,"Buy now, pay later (BNPL)",Credit Card,,Afterpay,yoy,2026-12,14,31,2026-12-12,2026-12-14,76.57,14
+2026-12-18T15:00+00:00,b528a1d1-ebf5-4a46-bc1c-eaec177a21e9,"Buy now, pay later (BNPL)",Credit Card,,Afterpay,share,2026-12,14,31,2026-12-12,2026-12-14,17.86,14
+2026-12-18T15:00+00:00,b528a1d1-ebf5-4a46-bc1c-eaec177a21e9,"Buy now, pay later (BNPL)",Credit Card,,Klarna,yoy,2026-12,14,31,2026-12-12,2026-12-14,89.09,14
+2026-12-18T15:00+00:00,b528a1d1-ebf5-4a46-bc1c-eaec177a21e9,"Buy now, pay later (BNPL)",Credit Card,,Klarna,share,2026-12,14,31,2026-12-12,2026-12-14,31.3,14
+2026-12-18T15:00+00:00,89ca73f2-f761-43dd-934d-b52511e24b24,Casual Dining - Breakfast,Credit Card,,Denny's,yoy,2026-12,14,31,2026-12-12,2026-12-14,82.87,14
+2026-12-18T15:00+00:00,89ca73f2-f761-43dd-934d-b52511e24b24,Casual Dining - Breakfast,Credit Card,,Denny's,share,2026-12,14,31,2026-12-12,2026-12-14,13.4,14
+2026-12-18T15:00+00:00,89ca73f2-f761-43dd-934d-b52511e24b24,Casual Dining - Breakfast,Credit Card,,IHOP,yoy,2026-12,14,31,2026-12-12,2026-12-14,88.18,14
+2026-12-18T15:00+00:00,89ca73f2-f761-43dd-934d-b52511e24b24,Casual Dining - Breakfast,Credit Card,,IHOP,share,2026-12,14,31,2026-12-12,2026-12-14,20.11,14
+2026-12-18T15:00+00:00,89ca73f2-f761-43dd-934d-b52511e24b24,Casual Dining - Breakfast,Credit Card,,First Watch Restaurants,yoy,2026-12,14,31,2026-12-12,2026-12-14,106.21,14
+2026-12-18T15:00+00:00,89ca73f2-f761-43dd-934d-b52511e24b24,Casual Dining - Breakfast,Credit Card,,First Watch Restaurants,share,2026-12,14,31,2026-12-12,2026-12-14,18.58,14
+2026-12-18T15:00+00:00,89ca73f2-f761-43dd-934d-b52511e24b24,Casual Dining - Breakfast,Credit Card,,Cracker Barrel,yoy,2026-12,14,31,2026-12-12,2026-12-14,97.82,14
+2026-12-18T15:00+00:00,89ca73f2-f761-43dd-934d-b52511e24b24,Casual Dining - Breakfast,Credit Card,,Cracker Barrel,share,2026-12,14,31,2026-12-12,2026-12-14,47.92,14
+2026-12-18T15:00+00:00,eba8d413-345e-4cfb-be3a-bc987cb483e9,Casual Dining - Dinner,Credit Card,,Applebee's International,yoy,2026-12,14,31,2026-12-12,2026-12-14,90.2,14
+2026-12-18T15:00+00:00,eba8d413-345e-4cfb-be3a-bc987cb483e9,Casual Dining - Dinner,Credit Card,,Applebee's International,share,2026-12,14,31,2026-12-12,2026-12-14,19.57,14
+2026-12-18T15:00+00:00,eba8d413-345e-4cfb-be3a-bc987cb483e9,Casual Dining - Dinner,Credit Card,,Olive Garden,yoy,2026-12,14,31,2026-12-12,2026-12-14,95.85,14
+2026-12-18T15:00+00:00,eba8d413-345e-4cfb-be3a-bc987cb483e9,Casual Dining - Dinner,Credit Card,,Olive Garden,share,2026-12,14,31,2026-12-12,2026-12-14,33.86,14
+2026-12-18T15:00+00:00,eba8d413-345e-4cfb-be3a-bc987cb483e9,Casual Dining - Dinner,Credit Card,,Longhorn Steakhouse,yoy,2026-12,14,31,2026-12-12,2026-12-14,101.47,14
+2026-12-18T15:00+00:00,eba8d413-345e-4cfb-be3a-bc987cb483e9,Casual Dining - Dinner,Credit Card,,Longhorn Steakhouse,share,2026-12,14,31,2026-12-12,2026-12-14,18.36,14
+2026-12-18T15:00+00:00,eba8d413-345e-4cfb-be3a-bc987cb483e9,Casual Dining - Dinner,Credit Card,,Chili's Grill & Bar,yoy,2026-12,14,31,2026-12-12,2026-12-14,88.97,14
+2026-12-18T15:00+00:00,eba8d413-345e-4cfb-be3a-bc987cb483e9,Casual Dining - Dinner,Credit Card,,Chili's Grill & Bar,share,2026-12,14,31,2026-12-12,2026-12-14,28.22,14
+2026-12-18T15:00+00:00,d47a6fb6-c2e7-4880-b119-5c9dec24ee46,Credit card spend in largest US states,Credit Card,,California,yoy,2026-12,14,31,2026-12-12,2026-12-14,92.95,14
+2026-12-18T15:00+00:00,d47a6fb6-c2e7-4880-b119-5c9dec24ee46,Credit card spend in largest US states,Credit Card,,California,share,2026-12,14,31,2026-12-12,2026-12-14,27.28,14
+2026-12-18T15:00+00:00,d47a6fb6-c2e7-4880-b119-5c9dec24ee46,Credit card spend in largest US states,Credit Card,,New York,yoy,2026-12,14,31,2026-12-12,2026-12-14,78.91,14
+2026-12-18T15:00+00:00,d47a6fb6-c2e7-4880-b119-5c9dec24ee46,Credit card spend in largest US states,Credit Card,,New York,share,2026-12,14,31,2026-12-12,2026-12-14,7.71,14
+2026-12-18T15:00+00:00,d47a6fb6-c2e7-4880-b119-5c9dec24ee46,Credit card spend in largest US states,Credit Card,,Texas,yoy,2026-12,14,31,2026-12-12,2026-12-14,85.95,14
+2026-12-18T15:00+00:00,d47a6fb6-c2e7-4880-b119-5c9dec24ee46,Credit card spend in largest US states,Credit Card,,Texas,share,2026-12,14,31,2026-12-12,2026-12-14,29.17,14
+2026-12-18T15:00+00:00,d47a6fb6-c2e7-4880-b119-5c9dec24ee46,Credit card spend in largest US states,Credit Card,,Pennsylvania,yoy,2026-12,14,31,2026-12-12,2026-12-14,95.97,14
+2026-12-18T15:00+00:00,d47a6fb6-c2e7-4880-b119-5c9dec24ee46,Credit card spend in largest US states,Credit Card,,Pennsylvania,share,2026-12,14,31,2026-12-12,2026-12-14,14.01,14
+2026-12-18T15:00+00:00,d47a6fb6-c2e7-4880-b119-5c9dec24ee46,Credit card spend in largest US states,Credit Card,,Florida,yoy,2026-12,14,31,2026-12-12,2026-12-14,93.6,14
+2026-12-18T15:00+00:00,d47a6fb6-c2e7-4880-b119-5c9dec24ee46,Credit card spend in largest US states,Credit Card,,Florida,share,2026-12,14,31,2026-12-12,2026-12-14,21.83,14
+2026-12-18T15:00+00:00,58f8ea2b-bcdb-4d24-ab35-6fb4ea04ab54,Dollar Stores,Credit Card,,Dollar General,yoy,2026-12,14,31,2026-12-12,2026-12-14,87.88,14
+2026-12-18T15:00+00:00,58f8ea2b-bcdb-4d24-ab35-6fb4ea04ab54,Dollar Stores,Credit Card,,Dollar General,share,2026-12,14,31,2026-12-12,2026-12-14,50.9,14
+2026-12-18T15:00+00:00,58f8ea2b-bcdb-4d24-ab35-6fb4ea04ab54,Dollar Stores,Credit Card,,Dollar Tree,yoy,2026-12,14,31,2026-12-12,2026-12-14,92.52,14
+2026-12-18T15:00+00:00,58f8ea2b-bcdb-4d24-ab35-6fb4ea04ab54,Dollar Stores,Credit Card,,Dollar Tree,share,2026-12,14,31,2026-12-12,2026-12-14,35.68,14
+2026-12-18T15:00+00:00,58f8ea2b-bcdb-4d24-ab35-6fb4ea04ab54,Dollar Stores,Credit Card,,Five Below,yoy,2026-12,14,31,2026-12-12,2026-12-14,93.94,14
+2026-12-18T15:00+00:00,58f8ea2b-bcdb-4d24-ab35-6fb4ea04ab54,Dollar Stores,Credit Card,,Five Below,share,2026-12,14,31,2026-12-12,2026-12-14,13.41,14
+2026-12-18T15:00+00:00,c6fab018-241e-49db-b56c-9521e27f871f,E-commerce & Marketplaces,Credit Card,,Temu,yoy,2026-12,14,31,2026-12-12,2026-12-14,95.26,14
+2026-12-18T15:00+00:00,c6fab018-241e-49db-b56c-9521e27f871f,E-commerce & Marketplaces,Credit Card,,Temu,share,2026-12,14,31,2026-12-12,2026-12-14,4.17,14
+2026-12-18T15:00+00:00,c6fab018-241e-49db-b56c-9521e27f871f,E-commerce & Marketplaces,Credit Card,,Shein Group,yoy,2026-12,14,31,2026-12-12,2026-12-14,71.62,14
+2026-12-18T15:00+00:00,c6fab018-241e-49db-b56c-9521e27f871f,E-commerce & Marketplaces,Credit Card,,Shein Group,share,2026-12,14,31,2026-12-12,2026-12-14,1.65,14
+2026-12-18T15:00+00:00,c6fab018-241e-49db-b56c-9521e27f871f,E-commerce & Marketplaces,Credit Card,,Amazon,yoy,2026-12,14,31,2026-12-12,2026-12-14,98.82,14
+2026-12-18T15:00+00:00,c6fab018-241e-49db-b56c-9521e27f871f,E-commerce & Marketplaces,Credit Card,,Amazon,share,2026-12,14,31,2026-12-12,2026-12-14,94.19,14
+2026-12-18T15:00+00:00,ef951e7e-c180-40b1-a9b7-f9ad830f2182,Gas Station Spend,Credit Card,,ExxonMobil Corporation,yoy,2026-12,14,31,2026-12-12,2026-12-14,87.02,14
+2026-12-18T15:00+00:00,ef951e7e-c180-40b1-a9b7-f9ad830f2182,Gas Station Spend,Credit Card,,ExxonMobil Corporation,share,2026-12,14,31,2026-12-12,2026-12-14,16.83,14
+2026-12-18T15:00+00:00,ef951e7e-c180-40b1-a9b7-f9ad830f2182,Gas Station Spend,Credit Card,,BP (British Petroleum),yoy,2026-12,14,31,2026-12-12,2026-12-14,90.35,14
+2026-12-18T15:00+00:00,ef951e7e-c180-40b1-a9b7-f9ad830f2182,Gas Station Spend,Credit Card,,BP (British Petroleum),share,2026-12,14,31,2026-12-12,2026-12-14,27.02,14
+2026-12-18T15:00+00:00,ef951e7e-c180-40b1-a9b7-f9ad830f2182,Gas Station Spend,Credit Card,,Royal Dutch Shell,yoy,2026-12,14,31,2026-12-12,2026-12-14,88.27,14
+2026-12-18T15:00+00:00,ef951e7e-c180-40b1-a9b7-f9ad830f2182,Gas Station Spend,Credit Card,,Royal Dutch Shell,share,2026-12,14,31,2026-12-12,2026-12-14,43.07,14
+2026-12-18T15:00+00:00,ef951e7e-c180-40b1-a9b7-f9ad830f2182,Gas Station Spend,Credit Card,,Chevron,yoy,2026-12,14,31,2026-12-12,2026-12-14,91.82,14
+2026-12-18T15:00+00:00,ef951e7e-c180-40b1-a9b7-f9ad830f2182,Gas Station Spend,Credit Card,,Chevron,share,2026-12,14,31,2026-12-12,2026-12-14,13.08,14
+2026-12-18T15:00+00:00,ab2007d2-473d-4dba-a413-ec5d830a15cd,Gas Station Spend in Alaska,Credit Card,in Alaska,ExxonMobil Corporation,yoy,2026-12,14,31,2026-12-12,2026-12-14,164.57,14
+2026-12-18T15:00+00:00,ab2007d2-473d-4dba-a413-ec5d830a15cd,Gas Station Spend in Alaska,Credit Card,in Alaska,ExxonMobil Corporation,share,2026-12,14,31,2026-12-12,2026-12-14,3.26,14
+2026-12-18T15:00+00:00,ab2007d2-473d-4dba-a413-ec5d830a15cd,Gas Station Spend in Alaska,Credit Card,in Alaska,BP (British Petroleum),yoy,2026-12,14,31,2026-12-12,2026-12-14,62.26,14
+2026-12-18T15:00+00:00,ab2007d2-473d-4dba-a413-ec5d830a15cd,Gas Station Spend in Alaska,Credit Card,in Alaska,BP (British Petroleum),share,2026-12,14,31,2026-12-12,2026-12-14,1.48,14
+2026-12-18T15:00+00:00,ab2007d2-473d-4dba-a413-ec5d830a15cd,Gas Station Spend in Alaska,Credit Card,in Alaska,Royal Dutch Shell,yoy,2026-12,14,31,2026-12-12,2026-12-14,117.89,14
+2026-12-18T15:00+00:00,ab2007d2-473d-4dba-a413-ec5d830a15cd,Gas Station Spend in Alaska,Credit Card,in Alaska,Royal Dutch Shell,share,2026-12,14,31,2026-12-12,2026-12-14,63.55,14
+2026-12-18T15:00+00:00,ab2007d2-473d-4dba-a413-ec5d830a15cd,Gas Station Spend in Alaska,Credit Card,in Alaska,Chevron,yoy,2026-12,14,31,2026-12-12,2026-12-14,105.82,14
+2026-12-18T15:00+00:00,ab2007d2-473d-4dba-a413-ec5d830a15cd,Gas Station Spend in Alaska,Credit Card,in Alaska,Chevron,share,2026-12,14,31,2026-12-12,2026-12-14,31.71,14
+2026-12-18T15:00+00:00,776b60a3-298e-4823-9399-2045945a8515,Gas Station Spend in Maine,Credit Card,in Maine,ExxonMobil Corporation,yoy,2026-12,14,31,2026-12-12,2026-12-14,77.52,14
+2026-12-18T15:00+00:00,776b60a3-298e-4823-9399-2045945a8515,Gas Station Spend in Maine,Credit Card,in Maine,ExxonMobil Corporation,share,2026-12,14,31,2026-12-12,2026-12-14,24.73,14
+2026-12-18T15:00+00:00,776b60a3-298e-4823-9399-2045945a8515,Gas Station Spend in Maine,Credit Card,in Maine,BP (British Petroleum),yoy,2026-12,14,31,2026-12-12,2026-12-14,80.71,14
+2026-12-18T15:00+00:00,776b60a3-298e-4823-9399-2045945a8515,Gas Station Spend in Maine,Credit Card,in Maine,BP (British Petroleum),share,2026-12,14,31,2026-12-12,2026-12-14,1.28,14
+2026-12-18T15:00+00:00,776b60a3-298e-4823-9399-2045945a8515,Gas Station Spend in Maine,Credit Card,in Maine,Royal Dutch Shell,yoy,2026-12,14,31,2026-12-12,2026-12-14,92.74,14
+2026-12-18T15:00+00:00,776b60a3-298e-4823-9399-2045945a8515,Gas Station Spend in Maine,Credit Card,in Maine,Royal Dutch Shell,share,2026-12,14,31,2026-12-12,2026-12-14,72.69,14
+2026-12-18T15:00+00:00,776b60a3-298e-4823-9399-2045945a8515,Gas Station Spend in Maine,Credit Card,in Maine,Chevron,yoy,2026-12,14,31,2026-12-12,2026-12-14,84.34,14
+2026-12-18T15:00+00:00,776b60a3-298e-4823-9399-2045945a8515,Gas Station Spend in Maine,Credit Card,in Maine,Chevron,share,2026-12,14,31,2026-12-12,2026-12-14,1.29,14
+2026-12-18T15:00+00:00,fa081322-054f-4c6a-89d5-267134dd9f38,Gas Station Spend in Michigan,Credit Card,in Michigan,ExxonMobil Corporation,yoy,2026-12,14,31,2026-12-12,2026-12-14,89.82,14
+2026-12-18T15:00+00:00,fa081322-054f-4c6a-89d5-267134dd9f38,Gas Station Spend in Michigan,Credit Card,in Michigan,ExxonMobil Corporation,share,2026-12,14,31,2026-12-12,2026-12-14,19.21,14
+2026-12-18T15:00+00:00,fa081322-054f-4c6a-89d5-267134dd9f38,Gas Station Spend in Michigan,Credit Card,in Michigan,BP (British Petroleum),yoy,2026-12,14,31,2026-12-12,2026-12-14,99.39,14
+2026-12-18T15:00+00:00,fa081322-054f-4c6a-89d5-267134dd9f38,Gas Station Spend in Michigan,Credit Card,in Michigan,BP (British Petroleum),share,2026-12,14,31,2026-12-12,2026-12-14,42.08,14
+2026-12-18T15:00+00:00,fa081322-054f-4c6a-89d5-267134dd9f38,Gas Station Spend in Michigan,Credit Card,in Michigan,Royal Dutch Shell,yoy,2026-12,14,31,2026-12-12,2026-12-14,85.06,14
+2026-12-18T15:00+00:00,fa081322-054f-4c6a-89d5-267134dd9f38,Gas Station Spend in Michigan,Credit Card,in Michigan,Royal Dutch Shell,share,2026-12,14,31,2026-12-12,2026-12-14,38.42,14
+2026-12-18T15:00+00:00,fa081322-054f-4c6a-89d5-267134dd9f38,Gas Station Spend in Michigan,Credit Card,in Michigan,Chevron,yoy,2026-12,14,31,2026-12-12,2026-12-14,101.25,14
+2026-12-18T15:00+00:00,fa081322-054f-4c6a-89d5-267134dd9f38,Gas Station Spend in Michigan,Credit Card,in Michigan,Chevron,share,2026-12,14,31,2026-12-12,2026-12-14,0.28,14
+2026-12-18T15:00+00:00,8370cdc4-af4b-4cb0-a206-5c7dda7af262,Gas Station Spend in South Carolina,Credit Card,in South Carolina,ExxonMobil Corporation,yoy,2026-12,14,31,2026-12-12,2026-12-14,85.13,14
+2026-12-18T15:00+00:00,8370cdc4-af4b-4cb0-a206-5c7dda7af262,Gas Station Spend in South Carolina,Credit Card,in South Carolina,ExxonMobil Corporation,share,2026-12,14,31,2026-12-12,2026-12-14,13.5,14
+2026-12-18T15:00+00:00,8370cdc4-af4b-4cb0-a206-5c7dda7af262,Gas Station Spend in South Carolina,Credit Card,in South Carolina,BP (British Petroleum),yoy,2026-12,14,31,2026-12-12,2026-12-14,92.68,14
+2026-12-18T15:00+00:00,8370cdc4-af4b-4cb0-a206-5c7dda7af262,Gas Station Spend in South Carolina,Credit Card,in South Carolina,BP (British Petroleum),share,2026-12,14,31,2026-12-12,2026-12-14,34.48,14
+2026-12-18T15:00+00:00,8370cdc4-af4b-4cb0-a206-5c7dda7af262,Gas Station Spend in South Carolina,Credit Card,in South Carolina,Royal Dutch Shell,yoy,2026-12,14,31,2026-12-12,2026-12-14,96.72,14
+2026-12-18T15:00+00:00,8370cdc4-af4b-4cb0-a206-5c7dda7af262,Gas Station Spend in South Carolina,Credit Card,in South Carolina,Royal Dutch Shell,share,2026-12,14,31,2026-12-12,2026-12-14,50.7,14
+2026-12-18T15:00+00:00,8370cdc4-af4b-4cb0-a206-5c7dda7af262,Gas Station Spend in South Carolina,Credit Card,in South Carolina,Chevron,yoy,2026-12,14,31,2026-12-12,2026-12-14,82.44,14
+2026-12-18T15:00+00:00,8370cdc4-af4b-4cb0-a206-5c7dda7af262,Gas Station Spend in South Carolina,Credit Card,in South Carolina,Chevron,share,2026-12,14,31,2026-12-12,2026-12-14,1.32,14
+2026-12-18T15:00+00:00,cfe89008-c674-48ba-9b4c-0f024bf7c963,Gas Station Spend in Texas,Credit Card,in Texas,ExxonMobil Corporation,yoy,2026-12,14,31,2026-12-12,2026-12-14,83.35,14
+2026-12-18T15:00+00:00,cfe89008-c674-48ba-9b4c-0f024bf7c963,Gas Station Spend in Texas,Credit Card,in Texas,ExxonMobil Corporation,share,2026-12,14,31,2026-12-12,2026-12-14,27.05,14
+2026-12-18T15:00+00:00,cfe89008-c674-48ba-9b4c-0f024bf7c963,Gas Station Spend in Texas,Credit Card,in Texas,BP (British Petroleum),yoy,2026-12,14,31,2026-12-12,2026-12-14,87.43,14
+2026-12-18T15:00+00:00,cfe89008-c674-48ba-9b4c-0f024bf7c963,Gas Station Spend in Texas,Credit Card,in Texas,BP (British Petroleum),share,2026-12,14,31,2026-12-12,2026-12-14,0.65,14
+2026-12-18T15:00+00:00,cfe89008-c674-48ba-9b4c-0f024bf7c963,Gas Station Spend in Texas,Credit Card,in Texas,Royal Dutch Shell,yoy,2026-12,14,31,2026-12-12,2026-12-14,87.03,14
+2026-12-18T15:00+00:00,cfe89008-c674-48ba-9b4c-0f024bf7c963,Gas Station Spend in Texas,Credit Card,in Texas,Royal Dutch Shell,share,2026-12,14,31,2026-12-12,2026-12-14,52.06,14
+2026-12-18T15:00+00:00,cfe89008-c674-48ba-9b4c-0f024bf7c963,Gas Station Spend in Texas,Credit Card,in Texas,Chevron,yoy,2026-12,14,31,2026-12-12,2026-12-14,86.43,14
+2026-12-18T15:00+00:00,cfe89008-c674-48ba-9b4c-0f024bf7c963,Gas Station Spend in Texas,Credit Card,in Texas,Chevron,share,2026-12,14,31,2026-12-12,2026-12-14,20.24,14
+2026-12-18T15:00+00:00,6927dcf7-7540-438d-983a-485d02ec73c4,Grocery,Credit Card,,The Kroger Co,yoy,2026-12,14,31,2026-12-12,2026-12-14,88.37,14
+2026-12-18T15:00+00:00,6927dcf7-7540-438d-983a-485d02ec73c4,Grocery,Credit Card,,The Kroger Co,share,2026-12,14,31,2026-12-12,2026-12-14,59.3,14
+2026-12-18T15:00+00:00,6927dcf7-7540-438d-983a-485d02ec73c4,Grocery,Credit Card,,ALDI Grocers,yoy,2026-12,14,31,2026-12-12,2026-12-14,90.17,14
+2026-12-18T15:00+00:00,6927dcf7-7540-438d-983a-485d02ec73c4,Grocery,Credit Card,,ALDI Grocers,share,2026-12,14,31,2026-12-12,2026-12-14,18.62,14
+2026-12-18T15:00+00:00,6927dcf7-7540-438d-983a-485d02ec73c4,Grocery,Credit Card,,Publix Super Markets,yoy,2026-12,14,31,2026-12-12,2026-12-14,94.33,14
+2026-12-18T15:00+00:00,6927dcf7-7540-438d-983a-485d02ec73c4,Grocery,Credit Card,,Publix Super Markets,share,2026-12,14,31,2026-12-12,2026-12-14,22.08,14
+2026-12-18T15:00+00:00,b753816e-6aaf-425e-acbc-3eea9df2b3fe,Home Improvement,Credit Card,,Lowe's Companies,yoy,2026-12,14,31,2026-12-12,2026-12-14,97.64,14
+2026-12-18T15:00+00:00,b753816e-6aaf-425e-acbc-3eea9df2b3fe,Home Improvement,Credit Card,,Lowe's Companies,share,2026-12,14,31,2026-12-12,2026-12-14,51.05,14
+2026-12-18T15:00+00:00,b753816e-6aaf-425e-acbc-3eea9df2b3fe,Home Improvement,Credit Card,,The Home Depot,yoy,2026-12,14,31,2026-12-12,2026-12-14,90.71,14
+2026-12-18T15:00+00:00,b753816e-6aaf-425e-acbc-3eea9df2b3fe,Home Improvement,Credit Card,,The Home Depot,share,2026-12,14,31,2026-12-12,2026-12-14,48.95,14
+2026-12-18T15:00+00:00,f5642dfa-64a6-44ba-bfe1-4cf50b0176c2,Off-Price,Credit Card,,TJX Companies,yoy,2026-12,14,31,2026-12-12,2026-12-14,92.94,14
+2026-12-18T15:00+00:00,f5642dfa-64a6-44ba-bfe1-4cf50b0176c2,Off-Price,Credit Card,,TJX Companies,share,2026-12,14,31,2026-12-12,2026-12-14,70.34,14
+2026-12-18T15:00+00:00,f5642dfa-64a6-44ba-bfe1-4cf50b0176c2,Off-Price,Credit Card,,Ross Stores Inc,yoy,2026-12,14,31,2026-12-12,2026-12-14,88.52,14
+2026-12-18T15:00+00:00,f5642dfa-64a6-44ba-bfe1-4cf50b0176c2,Off-Price,Credit Card,,Ross Stores Inc,share,2026-12,14,31,2026-12-12,2026-12-14,11.63,14
+2026-12-18T15:00+00:00,f5642dfa-64a6-44ba-bfe1-4cf50b0176c2,Off-Price,Credit Card,,Burlington Stores Inc,yoy,2026-12,14,31,2026-12-12,2026-12-14,87.89,14
+2026-12-18T15:00+00:00,f5642dfa-64a6-44ba-bfe1-4cf50b0176c2,Off-Price,Credit Card,,Burlington Stores Inc,share,2026-12,14,31,2026-12-12,2026-12-14,4.18,14
+2026-12-18T15:00+00:00,f5642dfa-64a6-44ba-bfe1-4cf50b0176c2,Off-Price,Credit Card,,Kohl's Corporation,yoy,2026-12,14,31,2026-12-12,2026-12-14,89.08,14
+2026-12-18T15:00+00:00,f5642dfa-64a6-44ba-bfe1-4cf50b0176c2,Off-Price,Credit Card,,Kohl's Corporation,share,2026-12,14,31,2026-12-12,2026-12-14,13.86,14
+2026-12-18T15:00+00:00,e325fd6d-c298-45b6-8a8d-b2e4fd7ec8d8,Online Pharmacy Spend,Credit Card,,Hims & Hers Health,yoy,2026-12,14,31,2026-12-12,2026-12-14,98.36,14
+2026-12-18T15:00+00:00,e325fd6d-c298-45b6-8a8d-b2e4fd7ec8d8,Online Pharmacy Spend,Credit Card,,Hims & Hers Health,share,2026-12,14,31,2026-12-12,2026-12-14,27.31,14
+2026-12-18T15:00+00:00,e325fd6d-c298-45b6-8a8d-b2e4fd7ec8d8,Online Pharmacy Spend,Credit Card,,Ro,yoy,2026-12,14,31,2026-12-12,2026-12-14,217.59,14
+2026-12-18T15:00+00:00,e325fd6d-c298-45b6-8a8d-b2e4fd7ec8d8,Online Pharmacy Spend,Credit Card,,Ro,share,2026-12,14,31,2026-12-12,2026-12-14,24.99,14
+2026-12-18T15:00+00:00,e325fd6d-c298-45b6-8a8d-b2e4fd7ec8d8,Online Pharmacy Spend,Credit Card,,Eli Lilly And Company,yoy,2026-12,14,31,2026-12-12,2026-12-14,133.69,14
+2026-12-18T15:00+00:00,e325fd6d-c298-45b6-8a8d-b2e4fd7ec8d8,Online Pharmacy Spend,Credit Card,,Eli Lilly And Company,share,2026-12,14,31,2026-12-12,2026-12-14,47.69,14
+2026-12-18T15:00+00:00,ab96de95-6289-4d6f-89d4-bc5e05bb3a9a,Political Fundraising Platforms,Credit Card,,ActBlue,yoy,2026-12,14,31,2026-12-12,2026-12-14,58.0,14
+2026-12-18T15:00+00:00,ab96de95-6289-4d6f-89d4-bc5e05bb3a9a,Political Fundraising Platforms,Credit Card,,ActBlue,share,2026-12,14,31,2026-12-12,2026-12-14,77.89,14
+2026-12-18T15:00+00:00,ab96de95-6289-4d6f-89d4-bc5e05bb3a9a,Political Fundraising Platforms,Credit Card,,WinRed,yoy,2026-12,14,31,2026-12-12,2026-12-14,61.8,14
+2026-12-18T15:00+00:00,ab96de95-6289-4d6f-89d4-bc5e05bb3a9a,Political Fundraising Platforms,Credit Card,,WinRed,share,2026-12,14,31,2026-12-12,2026-12-14,22.11,14
+2026-12-18T15:00+00:00,6f61bebd-43a4-43db-be7a-bc95c0e6280f,Political Fundraising Platforms in Alaska,Credit Card,in Alaska,ActBlue,yoy,2026-12,14,31,2026-12-12,2026-12-14,99.38,13
+2026-12-18T15:00+00:00,6f61bebd-43a4-43db-be7a-bc95c0e6280f,Political Fundraising Platforms in Alaska,Credit Card,in Alaska,ActBlue,share,2026-12,14,31,2026-12-12,2026-12-14,51.14,13
+2026-12-18T15:00+00:00,6f61bebd-43a4-43db-be7a-bc95c0e6280f,Political Fundraising Platforms in Alaska,Credit Card,in Alaska,WinRed,yoy,2026-12,14,31,2026-12-12,2026-12-14,54.4,13
+2026-12-18T15:00+00:00,6f61bebd-43a4-43db-be7a-bc95c0e6280f,Political Fundraising Platforms in Alaska,Credit Card,in Alaska,WinRed,share,2026-12,14,31,2026-12-12,2026-12-14,48.86,13
+2026-12-18T15:00+00:00,6935ee69-f4d4-49ff-a35a-4a15f9812f27,Political Fundraising Platforms in Maine,Credit Card,in Maine,ActBlue,yoy,2026-12,14,31,2026-12-12,2026-12-14,47.06,14
+2026-12-18T15:00+00:00,6935ee69-f4d4-49ff-a35a-4a15f9812f27,Political Fundraising Platforms in Maine,Credit Card,in Maine,ActBlue,share,2026-12,14,31,2026-12-12,2026-12-14,86.68,14
+2026-12-18T15:00+00:00,6935ee69-f4d4-49ff-a35a-4a15f9812f27,Political Fundraising Platforms in Maine,Credit Card,in Maine,WinRed,yoy,2026-12,14,31,2026-12-12,2026-12-14,48.17,14
+2026-12-18T15:00+00:00,6935ee69-f4d4-49ff-a35a-4a15f9812f27,Political Fundraising Platforms in Maine,Credit Card,in Maine,WinRed,share,2026-12,14,31,2026-12-12,2026-12-14,13.32,14
+2026-12-18T15:00+00:00,31dbe48e-54ff-4af4-a94b-627e90717eeb,Political Fundraising Platforms in Michigan,Credit Card,in Michigan,ActBlue,yoy,2026-12,14,31,2026-12-12,2026-12-14,55.48,14
+2026-12-18T15:00+00:00,31dbe48e-54ff-4af4-a94b-627e90717eeb,Political Fundraising Platforms in Michigan,Credit Card,in Michigan,ActBlue,share,2026-12,14,31,2026-12-12,2026-12-14,72.81,14
+2026-12-18T15:00+00:00,31dbe48e-54ff-4af4-a94b-627e90717eeb,Political Fundraising Platforms in Michigan,Credit Card,in Michigan,WinRed,yoy,2026-12,14,31,2026-12-12,2026-12-14,91.54,14
+2026-12-18T15:00+00:00,31dbe48e-54ff-4af4-a94b-627e90717eeb,Political Fundraising Platforms in Michigan,Credit Card,in Michigan,WinRed,share,2026-12,14,31,2026-12-12,2026-12-14,27.19,14
+2026-12-18T15:00+00:00,5d3a81c4-18a9-4a70-a7ba-fe7d48f12523,Political Fundraising Platforms in South Carolina,Credit Card,in South Carolina,ActBlue,yoy,2026-12,14,31,2026-12-12,2026-12-14,42.8,14
+2026-12-18T15:00+00:00,5d3a81c4-18a9-4a70-a7ba-fe7d48f12523,Political Fundraising Platforms in South Carolina,Credit Card,in South Carolina,ActBlue,share,2026-12,14,31,2026-12-12,2026-12-14,61.61,14
+2026-12-18T15:00+00:00,5d3a81c4-18a9-4a70-a7ba-fe7d48f12523,Political Fundraising Platforms in South Carolina,Credit Card,in South Carolina,WinRed,yoy,2026-12,14,31,2026-12-12,2026-12-14,46.3,14
+2026-12-18T15:00+00:00,5d3a81c4-18a9-4a70-a7ba-fe7d48f12523,Political Fundraising Platforms in South Carolina,Credit Card,in South Carolina,WinRed,share,2026-12,14,31,2026-12-12,2026-12-14,38.39,14
+2026-12-18T15:00+00:00,a5bd41cd-aeae-4385-b751-f76cb15704c0,Political Fundraising Platforms in Texas,Credit Card,in Texas,ActBlue,yoy,2026-12,14,31,2026-12-12,2026-12-14,94.89,14
+2026-12-18T15:00+00:00,a5bd41cd-aeae-4385-b751-f76cb15704c0,Political Fundraising Platforms in Texas,Credit Card,in Texas,ActBlue,share,2026-12,14,31,2026-12-12,2026-12-14,70.89,14
+2026-12-18T15:00+00:00,a5bd41cd-aeae-4385-b751-f76cb15704c0,Political Fundraising Platforms in Texas,Credit Card,in Texas,WinRed,yoy,2026-12,14,31,2026-12-12,2026-12-14,97.68,14
+2026-12-18T15:00+00:00,a5bd41cd-aeae-4385-b751-f76cb15704c0,Political Fundraising Platforms in Texas,Credit Card,in Texas,WinRed,share,2026-12,14,31,2026-12-12,2026-12-14,29.11,14
+2026-12-18T15:00+00:00,c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Private Label - Furniture Retailers,Credit Card,,La-Z-Boy,yoy,2026-12,14,31,2026-12-12,2026-12-14,104.72,14
+2026-12-18T15:00+00:00,c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Private Label - Furniture Retailers,Credit Card,,La-Z-Boy,share,2026-12,14,31,2026-12-12,2026-12-14,19.73,14
+2026-12-18T15:00+00:00,c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Private Label - Furniture Retailers,Credit Card,,Havertys,yoy,2026-12,14,31,2026-12-12,2026-12-14,96.36,14
+2026-12-18T15:00+00:00,c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Private Label - Furniture Retailers,Credit Card,,Havertys,share,2026-12,14,31,2026-12-12,2026-12-14,22.26,14
+2026-12-18T15:00+00:00,c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Private Label - Furniture Retailers,Credit Card,,Furniture Row,yoy,2026-12,14,31,2026-12-12,2026-12-14,78.25,14
+2026-12-18T15:00+00:00,c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Private Label - Furniture Retailers,Credit Card,,Furniture Row,share,2026-12,14,31,2026-12-12,2026-12-14,9.86,14
+2026-12-18T15:00+00:00,c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Private Label - Furniture Retailers,Credit Card,,Living Spaces Furniture,yoy,2026-12,14,31,2026-12-12,2026-12-14,110.03,14
+2026-12-18T15:00+00:00,c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Private Label - Furniture Retailers,Credit Card,,Living Spaces Furniture,share,2026-12,14,31,2026-12-12,2026-12-14,48.16,14
+2026-12-18T15:00+00:00,64fef69e-d0aa-4703-80ac-0c4afc2c4433,QSR,Credit Card,,McDonald's Corporation,yoy,2026-12,14,31,2026-12-12,2026-12-14,90.08,14
+2026-12-18T15:00+00:00,64fef69e-d0aa-4703-80ac-0c4afc2c4433,QSR,Credit Card,,McDonald's Corporation,share,2026-12,14,31,2026-12-12,2026-12-14,37.71,14
+2026-12-18T15:00+00:00,64fef69e-d0aa-4703-80ac-0c4afc2c4433,QSR,Credit Card,,Starbucks Coffee Company,yoy,2026-12,14,31,2026-12-12,2026-12-14,95.52,14
+2026-12-18T15:00+00:00,64fef69e-d0aa-4703-80ac-0c4afc2c4433,QSR,Credit Card,,Starbucks Coffee Company,share,2026-12,14,31,2026-12-12,2026-12-14,21.71,14
+2026-12-18T15:00+00:00,64fef69e-d0aa-4703-80ac-0c4afc2c4433,QSR,Credit Card,,Chipotle Mexican Grill,yoy,2026-12,14,31,2026-12-12,2026-12-14,97.96,14
+2026-12-18T15:00+00:00,64fef69e-d0aa-4703-80ac-0c4afc2c4433,QSR,Credit Card,,Chipotle Mexican Grill,share,2026-12,14,31,2026-12-12,2026-12-14,9.58,14
+2026-12-18T15:00+00:00,64fef69e-d0aa-4703-80ac-0c4afc2c4433,QSR,Credit Card,,The Wendy's Company,yoy,2026-12,14,31,2026-12-12,2026-12-14,87.65,14
+2026-12-18T15:00+00:00,64fef69e-d0aa-4703-80ac-0c4afc2c4433,QSR,Credit Card,,The Wendy's Company,share,2026-12,14,31,2026-12-12,2026-12-14,7.91,14
+2026-12-18T15:00+00:00,64fef69e-d0aa-4703-80ac-0c4afc2c4433,QSR,Credit Card,,Chick-fil-A,yoy,2026-12,14,31,2026-12-12,2026-12-14,96.14,14
+2026-12-18T15:00+00:00,64fef69e-d0aa-4703-80ac-0c4afc2c4433,QSR,Credit Card,,Chick-fil-A,share,2026-12,14,31,2026-12-12,2026-12-14,23.09,14
+2026-12-18T15:00+00:00,336e69cc-9c8a-4275-b348-6865c26d6449,Teen Apparel,Credit Card,,Urban Outfitters,yoy,2026-12,14,31,2026-12-12,2026-12-14,89.99,14
+2026-12-18T15:00+00:00,336e69cc-9c8a-4275-b348-6865c26d6449,Teen Apparel,Credit Card,,Urban Outfitters,share,2026-12,14,31,2026-12-12,2026-12-14,11.15,14
+2026-12-18T15:00+00:00,336e69cc-9c8a-4275-b348-6865c26d6449,Teen Apparel,Credit Card,,American Eagle Outfitters,yoy,2026-12,14,31,2026-12-12,2026-12-14,96.5,14
+2026-12-18T15:00+00:00,336e69cc-9c8a-4275-b348-6865c26d6449,Teen Apparel,Credit Card,,American Eagle Outfitters,share,2026-12,14,31,2026-12-12,2026-12-14,61.95,14
+2026-12-18T15:00+00:00,336e69cc-9c8a-4275-b348-6865c26d6449,Teen Apparel,Credit Card,,Abercrombie & Fitch,yoy,2026-12,14,31,2026-12-12,2026-12-14,82.97,14
+2026-12-18T15:00+00:00,336e69cc-9c8a-4275-b348-6865c26d6449,Teen Apparel,Credit Card,,Abercrombie & Fitch,share,2026-12,14,31,2026-12-12,2026-12-14,26.9,14
+2026-12-18T15:00+00:00,3f8a3312-0927-47f0-957b-f6497195d887,Better Burger Brands,Foot Traffic,,Culver's,yoy,2026-12,13,31,2026-12-11,2026-12-13,114.12,13
+2026-12-18T15:00+00:00,3f8a3312-0927-47f0-957b-f6497195d887,Better Burger Brands,Foot Traffic,,Culver's,share,2026-12,13,31,2026-12-11,2026-12-13,37.36,13
+2026-12-18T15:00+00:00,3f8a3312-0927-47f0-957b-f6497195d887,Better Burger Brands,Foot Traffic,,Five Guys,yoy,2026-12,13,31,2026-12-11,2026-12-13,95.93,13
+2026-12-18T15:00+00:00,3f8a3312-0927-47f0-957b-f6497195d887,Better Burger Brands,Foot Traffic,,Five Guys,share,2026-12,13,31,2026-12-11,2026-12-13,30.38,13
+2026-12-18T15:00+00:00,3f8a3312-0927-47f0-957b-f6497195d887,Better Burger Brands,Foot Traffic,,In-N-Out Burger,yoy,2026-12,13,31,2026-12-11,2026-12-13,115.59,13
+2026-12-18T15:00+00:00,3f8a3312-0927-47f0-957b-f6497195d887,Better Burger Brands,Foot Traffic,,In-N-Out Burger,share,2026-12,13,31,2026-12-11,2026-12-13,20.83,13
+2026-12-18T15:00+00:00,3f8a3312-0927-47f0-957b-f6497195d887,Better Burger Brands,Foot Traffic,,Freddy's Frozen Custard & Steakburgers,yoy,2026-12,13,31,2026-12-11,2026-12-13,107.11,13
+2026-12-18T15:00+00:00,3f8a3312-0927-47f0-957b-f6497195d887,Better Burger Brands,Foot Traffic,,Freddy's Frozen Custard & Steakburgers,share,2026-12,13,31,2026-12-11,2026-12-13,6.03,13
+2026-12-18T15:00+00:00,3f8a3312-0927-47f0-957b-f6497195d887,Better Burger Brands,Foot Traffic,,The Habit Burger Grill,yoy,2026-12,13,31,2026-12-11,2026-12-13,104.66,13
+2026-12-18T15:00+00:00,3f8a3312-0927-47f0-957b-f6497195d887,Better Burger Brands,Foot Traffic,,The Habit Burger Grill,share,2026-12,13,31,2026-12-11,2026-12-13,5.4,13
+2026-12-18T15:00+00:00,173f2366-e516-4608-81af-8e6039456f5a,Big-Ticket Furniture,Foot Traffic,,IKEA,yoy,2026-12,13,31,2026-12-11,2026-12-13,110.47,13
+2026-12-18T15:00+00:00,173f2366-e516-4608-81af-8e6039456f5a,Big-Ticket Furniture,Foot Traffic,,IKEA,share,2026-12,13,31,2026-12-11,2026-12-13,69.31,13
+2026-12-18T15:00+00:00,173f2366-e516-4608-81af-8e6039456f5a,Big-Ticket Furniture,Foot Traffic,,Rooms To Go,yoy,2026-12,13,31,2026-12-11,2026-12-13,83.62,13
+2026-12-18T15:00+00:00,173f2366-e516-4608-81af-8e6039456f5a,Big-Ticket Furniture,Foot Traffic,,Rooms To Go,share,2026-12,13,31,2026-12-11,2026-12-13,10.34,13
+2026-12-18T15:00+00:00,173f2366-e516-4608-81af-8e6039456f5a,Big-Ticket Furniture,Foot Traffic,,La-Z-Boy,yoy,2026-12,13,31,2026-12-11,2026-12-13,103.16,13
+2026-12-18T15:00+00:00,173f2366-e516-4608-81af-8e6039456f5a,Big-Ticket Furniture,Foot Traffic,,La-Z-Boy,share,2026-12,13,31,2026-12-11,2026-12-13,20.35,13
+2026-12-18T15:00+00:00,3aeb9937-6397-47ec-971e-2cfe77140eea,Chicken QSR,Foot Traffic,,Chick-fil-A,yoy,2026-12,13,31,2026-12-11,2026-12-13,104.62,13
+2026-12-18T15:00+00:00,3aeb9937-6397-47ec-971e-2cfe77140eea,Chicken QSR,Foot Traffic,,Chick-fil-A,share,2026-12,13,31,2026-12-11,2026-12-13,38.43,13
+2026-12-18T15:00+00:00,3aeb9937-6397-47ec-971e-2cfe77140eea,Chicken QSR,Foot Traffic,,Raising Cane's,yoy,2026-12,13,31,2026-12-11,2026-12-13,105.33,13
+2026-12-18T15:00+00:00,3aeb9937-6397-47ec-971e-2cfe77140eea,Chicken QSR,Foot Traffic,,Raising Cane's,share,2026-12,13,31,2026-12-11,2026-12-13,7.09,13
+2026-12-18T15:00+00:00,3aeb9937-6397-47ec-971e-2cfe77140eea,Chicken QSR,Foot Traffic,,Popeyes Louisiana Kitchen,yoy,2026-12,13,31,2026-12-11,2026-12-13,97.84,13
+2026-12-18T15:00+00:00,3aeb9937-6397-47ec-971e-2cfe77140eea,Chicken QSR,Foot Traffic,,Popeyes Louisiana Kitchen,share,2026-12,13,31,2026-12-11,2026-12-13,25.56,13
+2026-12-18T15:00+00:00,3aeb9937-6397-47ec-971e-2cfe77140eea,Chicken QSR,Foot Traffic,,KFC,yoy,2026-12,13,31,2026-12-11,2026-12-13,98.71,13
+2026-12-18T15:00+00:00,3aeb9937-6397-47ec-971e-2cfe77140eea,Chicken QSR,Foot Traffic,,KFC,share,2026-12,13,31,2026-12-11,2026-12-13,28.92,13
+2026-12-18T15:00+00:00,ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Coffee Foot Traffic,Foot Traffic,,Dutch Bros. Coffee,yoy,2026-12,13,31,2026-12-11,2026-12-13,114.48,13
+2026-12-18T15:00+00:00,ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Coffee Foot Traffic,Foot Traffic,,Dutch Bros. Coffee,share,2026-12,13,31,2026-12-11,2026-12-13,9.48,13
+2026-12-18T15:00+00:00,ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Coffee Foot Traffic,Foot Traffic,,Starbucks,yoy,2026-12,13,31,2026-12-11,2026-12-13,100.24,13
+2026-12-18T15:00+00:00,ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Coffee Foot Traffic,Foot Traffic,,Starbucks,share,2026-12,13,31,2026-12-11,2026-12-13,90.52,13
+2026-12-18T15:00+00:00,99c7b45a-36cf-40c2-8b0e-da34e05c8051,Department Stores,Foot Traffic,,Macy's,yoy,2026-12,13,31,2026-12-11,2026-12-13,99.8,13
+2026-12-18T15:00+00:00,99c7b45a-36cf-40c2-8b0e-da34e05c8051,Department Stores,Foot Traffic,,Macy's,share,2026-12,13,31,2026-12-11,2026-12-13,57.16,13
+2026-12-18T15:00+00:00,99c7b45a-36cf-40c2-8b0e-da34e05c8051,Department Stores,Foot Traffic,,Nordstrom,yoy,2026-12,13,31,2026-12-11,2026-12-13,112.95,13
+2026-12-18T15:00+00:00,99c7b45a-36cf-40c2-8b0e-da34e05c8051,Department Stores,Foot Traffic,,Nordstrom,share,2026-12,13,31,2026-12-11,2026-12-13,15.55,13
+2026-12-18T15:00+00:00,99c7b45a-36cf-40c2-8b0e-da34e05c8051,Department Stores,Foot Traffic,,Dillard's,yoy,2026-12,13,31,2026-12-11,2026-12-13,91.76,13
+2026-12-18T15:00+00:00,99c7b45a-36cf-40c2-8b0e-da34e05c8051,Department Stores,Foot Traffic,,Dillard's,share,2026-12,13,31,2026-12-11,2026-12-13,27.28,13
+2026-12-18T15:00+00:00,60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar Stores,Foot Traffic,,Dollar General,yoy,2026-12,13,31,2026-12-11,2026-12-13,106.84,13
+2026-12-18T15:00+00:00,60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar Stores,Foot Traffic,,Dollar General,share,2026-12,13,31,2026-12-11,2026-12-13,36.71,13
+2026-12-18T15:00+00:00,60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar Stores,Foot Traffic,,Dollar Tree,yoy,2026-12,13,31,2026-12-11,2026-12-13,101.87,13
+2026-12-18T15:00+00:00,60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar Stores,Foot Traffic,,Dollar Tree,share,2026-12,13,31,2026-12-11,2026-12-13,53.31,13
+2026-12-18T15:00+00:00,60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar Stores,Foot Traffic,,Five Below,yoy,2026-12,13,31,2026-12-11,2026-12-13,106.53,13
+2026-12-18T15:00+00:00,60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar Stores,Foot Traffic,,Five Below,share,2026-12,13,31,2026-12-11,2026-12-13,9.98,13
+2026-12-18T15:00+00:00,a579edaa-b484-4844-b076-19db50c20e72,Fast Casual,Foot Traffic,,Taco Bell,yoy,2026-12,13,31,2026-12-11,2026-12-13,113.13,13
+2026-12-18T15:00+00:00,a579edaa-b484-4844-b076-19db50c20e72,Fast Casual,Foot Traffic,,Taco Bell,share,2026-12,13,31,2026-12-11,2026-12-13,75.0,13
+2026-12-18T15:00+00:00,a579edaa-b484-4844-b076-19db50c20e72,Fast Casual,Foot Traffic,,Chipotle Mexican Grill,yoy,2026-12,13,31,2026-12-11,2026-12-13,115.69,13
+2026-12-18T15:00+00:00,a579edaa-b484-4844-b076-19db50c20e72,Fast Casual,Foot Traffic,,Chipotle Mexican Grill,share,2026-12,13,31,2026-12-11,2026-12-13,19.76,13
+2026-12-18T15:00+00:00,a579edaa-b484-4844-b076-19db50c20e72,Fast Casual,Foot Traffic,,Cava,yoy,2026-12,13,31,2026-12-11,2026-12-13,110.25,13
+2026-12-18T15:00+00:00,a579edaa-b484-4844-b076-19db50c20e72,Fast Casual,Foot Traffic,,Cava,share,2026-12,13,31,2026-12-11,2026-12-13,1.95,13
+2026-12-18T15:00+00:00,a579edaa-b484-4844-b076-19db50c20e72,Fast Casual,Foot Traffic,,Sweetgreen,yoy,2026-12,13,31,2026-12-11,2026-12-13,98.34,13
+2026-12-18T15:00+00:00,a579edaa-b484-4844-b076-19db50c20e72,Fast Casual,Foot Traffic,,Sweetgreen,share,2026-12,13,31,2026-12-11,2026-12-13,1.22,13
+2026-12-18T15:00+00:00,a579edaa-b484-4844-b076-19db50c20e72,Fast Casual,Foot Traffic,,Shake Shack,yoy,2026-12,13,31,2026-12-11,2026-12-13,119.85,13
+2026-12-18T15:00+00:00,a579edaa-b484-4844-b076-19db50c20e72,Fast Casual,Foot Traffic,,Shake Shack,share,2026-12,13,31,2026-12-11,2026-12-13,2.07,13
+2026-12-18T15:00+00:00,67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Haircuts,Foot Traffic,,Great Clips,yoy,2026-12,13,31,2026-12-11,2026-12-13,95.86,13
+2026-12-18T15:00+00:00,67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Haircuts,Foot Traffic,,Great Clips,share,2026-12,13,31,2026-12-11,2026-12-13,61.22,13
+2026-12-18T15:00+00:00,67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Haircuts,Foot Traffic,,Supercuts,yoy,2026-12,13,31,2026-12-11,2026-12-13,95.97,13
+2026-12-18T15:00+00:00,67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Haircuts,Foot Traffic,,Supercuts,share,2026-12,13,31,2026-12-11,2026-12-13,25.64,13
+2026-12-18T15:00+00:00,67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Haircuts,Foot Traffic,,Sports Clips,yoy,2026-12,13,31,2026-12-11,2026-12-13,90.94,13
+2026-12-18T15:00+00:00,67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Haircuts,Foot Traffic,,Sports Clips,share,2026-12,13,31,2026-12-11,2026-12-13,6.98,13
+2026-12-18T15:00+00:00,67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Haircuts,Foot Traffic,,Hair Cuttery,yoy,2026-12,13,31,2026-12-11,2026-12-13,100.09,13
+2026-12-18T15:00+00:00,67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Haircuts,Foot Traffic,,Hair Cuttery,share,2026-12,13,31,2026-12-11,2026-12-13,6.15,13
+2026-12-18T15:00+00:00,13e1ba12-6825-4ea4-afcd-c00433c2deb6,Home Improvement,Foot Traffic,,The Home Depot,yoy,2026-12,13,31,2026-12-11,2026-12-13,97.58,13
+2026-12-18T15:00+00:00,13e1ba12-6825-4ea4-afcd-c00433c2deb6,Home Improvement,Foot Traffic,,The Home Depot,share,2026-12,13,31,2026-12-11,2026-12-13,53.12,13
+2026-12-18T15:00+00:00,13e1ba12-6825-4ea4-afcd-c00433c2deb6,Home Improvement,Foot Traffic,,Ace Hardware,yoy,2026-12,13,31,2026-12-11,2026-12-13,95.97,13
+2026-12-18T15:00+00:00,13e1ba12-6825-4ea4-afcd-c00433c2deb6,Home Improvement,Foot Traffic,,Ace Hardware,share,2026-12,13,31,2026-12-11,2026-12-13,23.69,13
+2026-12-18T15:00+00:00,13e1ba12-6825-4ea4-afcd-c00433c2deb6,Home Improvement,Foot Traffic,,Lowe's Companies,yoy,2026-12,13,31,2026-12-11,2026-12-13,103.06,13
+2026-12-18T15:00+00:00,13e1ba12-6825-4ea4-afcd-c00433c2deb6,Home Improvement,Foot Traffic,,Lowe's Companies,share,2026-12,13,31,2026-12-11,2026-12-13,23.19,13
+2026-12-18T15:00+00:00,9496b2c6-6741-4dfa-b847-83c260646ee5,Ice Cream Retailers,Foot Traffic,,Baskin Robbins,yoy,2026-12,13,31,2026-12-11,2026-12-13,98.42,13
+2026-12-18T15:00+00:00,9496b2c6-6741-4dfa-b847-83c260646ee5,Ice Cream Retailers,Foot Traffic,,Baskin Robbins,share,2026-12,13,31,2026-12-11,2026-12-13,48.5,13
+2026-12-18T15:00+00:00,9496b2c6-6741-4dfa-b847-83c260646ee5,Ice Cream Retailers,Foot Traffic,,Cold Stone Creamery,yoy,2026-12,13,31,2026-12-11,2026-12-13,106.27,13
+2026-12-18T15:00+00:00,9496b2c6-6741-4dfa-b847-83c260646ee5,Ice Cream Retailers,Foot Traffic,,Cold Stone Creamery,share,2026-12,13,31,2026-12-11,2026-12-13,29.65,13
+2026-12-18T15:00+00:00,9496b2c6-6741-4dfa-b847-83c260646ee5,Ice Cream Retailers,Foot Traffic,,Marble Slab Creamery,yoy,2026-12,13,31,2026-12-11,2026-12-13,103.21,13
+2026-12-18T15:00+00:00,9496b2c6-6741-4dfa-b847-83c260646ee5,Ice Cream Retailers,Foot Traffic,,Marble Slab Creamery,share,2026-12,13,31,2026-12-11,2026-12-13,6.69,13
+2026-12-18T15:00+00:00,9496b2c6-6741-4dfa-b847-83c260646ee5,Ice Cream Retailers,Foot Traffic,,Ben & Jerry's,yoy,2026-12,13,31,2026-12-11,2026-12-13,105.71,13
+2026-12-18T15:00+00:00,9496b2c6-6741-4dfa-b847-83c260646ee5,Ice Cream Retailers,Foot Traffic,,Ben & Jerry's,share,2026-12,13,31,2026-12-11,2026-12-13,10.36,13
+2026-12-18T15:00+00:00,9496b2c6-6741-4dfa-b847-83c260646ee5,Ice Cream Retailers,Foot Traffic,,Van Leeuwen Ice Cream,yoy,2026-12,13,31,2026-12-11,2026-12-13,109.85,13
+2026-12-18T15:00+00:00,9496b2c6-6741-4dfa-b847-83c260646ee5,Ice Cream Retailers,Foot Traffic,,Van Leeuwen Ice Cream,share,2026-12,13,31,2026-12-11,2026-12-13,4.8,13
+2026-12-18T15:00+00:00,f035f035-aba6-438a-be3e-5589d3c1abc1,Move theaters foot traffic,Foot Traffic,,AMC Entertainment,yoy,2026-12,13,31,2026-12-11,2026-12-13,104.5,13
+2026-12-18T15:00+00:00,f035f035-aba6-438a-be3e-5589d3c1abc1,Move theaters foot traffic,Foot Traffic,,AMC Entertainment,share,2026-12,13,31,2026-12-11,2026-12-13,60.93,13
+2026-12-18T15:00+00:00,f035f035-aba6-438a-be3e-5589d3c1abc1,Move theaters foot traffic,Foot Traffic,,Regal Entertainment Group,yoy,2026-12,13,31,2026-12-11,2026-12-13,99.46,13
+2026-12-18T15:00+00:00,f035f035-aba6-438a-be3e-5589d3c1abc1,Move theaters foot traffic,Foot Traffic,,Regal Entertainment Group,share,2026-12,13,31,2026-12-11,2026-12-13,39.07,13
+2026-12-18T15:00+00:00,375dd145-573e-4f0b-a2ef-1195cf721439,Off-Price Apparel and Footwear,Foot Traffic,,Marshalls,yoy,2026-12,13,31,2026-12-11,2026-12-13,113.5,13
+2026-12-18T15:00+00:00,375dd145-573e-4f0b-a2ef-1195cf721439,Off-Price Apparel and Footwear,Foot Traffic,,Marshalls,share,2026-12,13,31,2026-12-11,2026-12-13,30.59,13
+2026-12-18T15:00+00:00,375dd145-573e-4f0b-a2ef-1195cf721439,Off-Price Apparel and Footwear,Foot Traffic,,Burlington Stores Inc,yoy,2026-12,13,31,2026-12-11,2026-12-13,108.0,13
+2026-12-18T15:00+00:00,375dd145-573e-4f0b-a2ef-1195cf721439,Off-Price Apparel and Footwear,Foot Traffic,,Burlington Stores Inc,share,2026-12,13,31,2026-12-11,2026-12-13,23.77,13
+2026-12-18T15:00+00:00,375dd145-573e-4f0b-a2ef-1195cf721439,Off-Price Apparel and Footwear,Foot Traffic,,Designer Brands Inc.,yoy,2026-12,13,31,2026-12-11,2026-12-13,108.51,13
+2026-12-18T15:00+00:00,375dd145-573e-4f0b-a2ef-1195cf721439,Off-Price Apparel and Footwear,Foot Traffic,,Designer Brands Inc.,share,2026-12,13,31,2026-12-11,2026-12-13,2.92,13
+2026-12-18T15:00+00:00,375dd145-573e-4f0b-a2ef-1195cf721439,Off-Price Apparel and Footwear,Foot Traffic,,Ross Stores Inc,yoy,2026-12,13,31,2026-12-11,2026-12-13,102.3,13
+2026-12-18T15:00+00:00,375dd145-573e-4f0b-a2ef-1195cf721439,Off-Price Apparel and Footwear,Foot Traffic,,Ross Stores Inc,share,2026-12,13,31,2026-12-11,2026-12-13,42.72,13
+2026-12-18T15:00+00:00,6bfe0cec-56a1-4143-83c7-ac8d4e094939,Optical Retailers,Foot Traffic,,Warby Parker,yoy,2026-12,13,31,2026-12-11,2026-12-13,112.7,13
+2026-12-18T15:00+00:00,6bfe0cec-56a1-4143-83c7-ac8d4e094939,Optical Retailers,Foot Traffic,,Warby Parker,share,2026-12,13,31,2026-12-11,2026-12-13,38.93,13
+2026-12-18T15:00+00:00,6bfe0cec-56a1-4143-83c7-ac8d4e094939,Optical Retailers,Foot Traffic,,LensCrafters,yoy,2026-12,13,31,2026-12-11,2026-12-13,98.83,13
+2026-12-18T15:00+00:00,6bfe0cec-56a1-4143-83c7-ac8d4e094939,Optical Retailers,Foot Traffic,,LensCrafters,share,2026-12,13,31,2026-12-11,2026-12-13,25.87,13
+2026-12-18T15:00+00:00,6bfe0cec-56a1-4143-83c7-ac8d4e094939,Optical Retailers,Foot Traffic,,America's Best Contacts & Eyeglasses,yoy,2026-12,13,31,2026-12-11,2026-12-13,89.9,13
+2026-12-18T15:00+00:00,6bfe0cec-56a1-4143-83c7-ac8d4e094939,Optical Retailers,Foot Traffic,,America's Best Contacts & Eyeglasses,share,2026-12,13,31,2026-12-11,2026-12-13,18.28,13
+2026-12-18T15:00+00:00,6bfe0cec-56a1-4143-83c7-ac8d4e094939,Optical Retailers,Foot Traffic,,Visionworks,yoy,2026-12,13,31,2026-12-11,2026-12-13,93.27,13
+2026-12-18T15:00+00:00,6bfe0cec-56a1-4143-83c7-ac8d4e094939,Optical Retailers,Foot Traffic,,Visionworks,share,2026-12,13,31,2026-12-11,2026-12-13,16.91,13
+2026-12-18T15:00+00:00,0eada62f-877e-4aae-ae75-2b565868f15b,Outdoor Apparel Retailers,Foot Traffic,,Arc'Teryx,yoy,2026-12,13,31,2026-12-11,2026-12-13,153.2,13
+2026-12-18T15:00+00:00,0eada62f-877e-4aae-ae75-2b565868f15b,Outdoor Apparel Retailers,Foot Traffic,,Arc'Teryx,share,2026-12,13,31,2026-12-11,2026-12-13,4.98,13
+2026-12-18T15:00+00:00,0eada62f-877e-4aae-ae75-2b565868f15b,Outdoor Apparel Retailers,Foot Traffic,,Patagonia,yoy,2026-12,13,31,2026-12-11,2026-12-13,110.72,13
+2026-12-18T15:00+00:00,0eada62f-877e-4aae-ae75-2b565868f15b,Outdoor Apparel Retailers,Foot Traffic,,Patagonia,share,2026-12,13,31,2026-12-11,2026-12-13,6.05,13
+2026-12-18T15:00+00:00,0eada62f-877e-4aae-ae75-2b565868f15b,Outdoor Apparel Retailers,Foot Traffic,,Columbia Sportswear,yoy,2026-12,13,31,2026-12-11,2026-12-13,99.43,13
+2026-12-18T15:00+00:00,0eada62f-877e-4aae-ae75-2b565868f15b,Outdoor Apparel Retailers,Foot Traffic,,Columbia Sportswear,share,2026-12,13,31,2026-12-11,2026-12-13,56.46,13
+2026-12-18T15:00+00:00,0eada62f-877e-4aae-ae75-2b565868f15b,Outdoor Apparel Retailers,Foot Traffic,,L.L.Bean,yoy,2026-12,13,31,2026-12-11,2026-12-13,123.05,13
+2026-12-18T15:00+00:00,0eada62f-877e-4aae-ae75-2b565868f15b,Outdoor Apparel Retailers,Foot Traffic,,L.L.Bean,share,2026-12,13,31,2026-12-11,2026-12-13,32.5,13
+2026-12-18T15:00+00:00,fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Retail,Foot Traffic,,Petco,yoy,2026-12,13,31,2026-12-11,2026-12-13,101.92,13
+2026-12-18T15:00+00:00,fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Retail,Foot Traffic,,Petco,share,2026-12,13,31,2026-12-11,2026-12-13,32.71,13
+2026-12-18T15:00+00:00,fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Retail,Foot Traffic,,PetSmart,yoy,2026-12,13,31,2026-12-11,2026-12-13,101.4,13
+2026-12-18T15:00+00:00,fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Retail,Foot Traffic,,PetSmart,share,2026-12,13,31,2026-12-11,2026-12-13,53.07,13
+2026-12-18T15:00+00:00,fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Retail,Foot Traffic,,Pet Supplies Plus,yoy,2026-12,13,31,2026-12-11,2026-12-13,97.63,13
+2026-12-18T15:00+00:00,fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Retail,Foot Traffic,,Pet Supplies Plus,share,2026-12,13,31,2026-12-11,2026-12-13,14.23,13
+2026-12-18T15:00+00:00,9f3992b7-74c1-445f-a3b2-1028fc4b25b7,Pharmacies,Foot Traffic,,CVS,yoy,2026-12,13,31,2026-12-11,2026-12-13,97.67,13
+2026-12-18T15:00+00:00,9f3992b7-74c1-445f-a3b2-1028fc4b25b7,Pharmacies,Foot Traffic,,CVS,share,2026-12,13,31,2026-12-11,2026-12-13,51.91,13
+2026-12-18T15:00+00:00,9f3992b7-74c1-445f-a3b2-1028fc4b25b7,Pharmacies,Foot Traffic,,Walgreens,yoy,2026-12,13,31,2026-12-11,2026-12-13,99.6,13
+2026-12-18T15:00+00:00,9f3992b7-74c1-445f-a3b2-1028fc4b25b7,Pharmacies,Foot Traffic,,Walgreens,share,2026-12,13,31,2026-12-11,2026-12-13,48.09,13
+2026-12-18T15:00+00:00,5e26df21-253c-46f1-8e32-17ee36acf9e6,Premium Home Retailers,Foot Traffic,,Pottery Barn,yoy,2026-12,13,31,2026-12-11,2026-12-13,103.57,13
+2026-12-18T15:00+00:00,5e26df21-253c-46f1-8e32-17ee36acf9e6,Premium Home Retailers,Foot Traffic,,Pottery Barn,share,2026-12,13,31,2026-12-11,2026-12-13,51.9,13
+2026-12-18T15:00+00:00,5e26df21-253c-46f1-8e32-17ee36acf9e6,Premium Home Retailers,Foot Traffic,,Crate & Barrel,yoy,2026-12,13,31,2026-12-11,2026-12-13,98.99,13
+2026-12-18T15:00+00:00,5e26df21-253c-46f1-8e32-17ee36acf9e6,Premium Home Retailers,Foot Traffic,,Crate & Barrel,share,2026-12,13,31,2026-12-11,2026-12-13,28.47,13
+2026-12-18T15:00+00:00,5e26df21-253c-46f1-8e32-17ee36acf9e6,Premium Home Retailers,Foot Traffic,,West Elm,yoy,2026-12,13,31,2026-12-11,2026-12-13,110.47,13
+2026-12-18T15:00+00:00,5e26df21-253c-46f1-8e32-17ee36acf9e6,Premium Home Retailers,Foot Traffic,,West Elm,share,2026-12,13,31,2026-12-11,2026-12-13,14.0,13
+2026-12-18T15:00+00:00,5e26df21-253c-46f1-8e32-17ee36acf9e6,Premium Home Retailers,Foot Traffic,,Ethan Allen,yoy,2026-12,13,31,2026-12-11,2026-12-13,105.99,13
+2026-12-18T15:00+00:00,5e26df21-253c-46f1-8e32-17ee36acf9e6,Premium Home Retailers,Foot Traffic,,Ethan Allen,share,2026-12,13,31,2026-12-11,2026-12-13,5.63,13
+2026-12-18T15:00+00:00,adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,QSR Foot Traffic,Foot Traffic,,Domino's Pizza,yoy,2026-12,13,31,2026-12-11,2026-12-13,105.06,13
+2026-12-18T15:00+00:00,adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,QSR Foot Traffic,Foot Traffic,,Domino's Pizza,share,2026-12,13,31,2026-12-11,2026-12-13,5.06,13
+2026-12-18T15:00+00:00,adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,QSR Foot Traffic,Foot Traffic,,Pizza Hut,yoy,2026-12,13,31,2026-12-11,2026-12-13,104.57,13
+2026-12-18T15:00+00:00,adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,QSR Foot Traffic,Foot Traffic,,Pizza Hut,share,2026-12,13,31,2026-12-11,2026-12-13,5.84,13
+2026-12-18T15:00+00:00,adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,QSR Foot Traffic,Foot Traffic,,McDonald's,yoy,2026-12,13,31,2026-12-11,2026-12-13,109.89,13
+2026-12-18T15:00+00:00,adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,QSR Foot Traffic,Foot Traffic,,McDonald's,share,2026-12,13,31,2026-12-11,2026-12-13,61.6,13
+2026-12-18T15:00+00:00,adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,QSR Foot Traffic,Foot Traffic,,Burger King,yoy,2026-12,13,31,2026-12-11,2026-12-13,108.06,13
+2026-12-18T15:00+00:00,adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,QSR Foot Traffic,Foot Traffic,,Burger King,share,2026-12,13,31,2026-12-11,2026-12-13,27.51,13
+2026-12-18T15:00+00:00,0b0c3253-c8a8-4478-98ea-759c7c057212,Smoothie Retail,Foot Traffic,,Tropical Smoothie Cafe,yoy,2026-12,13,31,2026-12-11,2026-12-13,111.73,13
+2026-12-18T15:00+00:00,0b0c3253-c8a8-4478-98ea-759c7c057212,Smoothie Retail,Foot Traffic,,Tropical Smoothie Cafe,share,2026-12,13,31,2026-12-11,2026-12-13,76.63,13
+2026-12-18T15:00+00:00,0b0c3253-c8a8-4478-98ea-759c7c057212,Smoothie Retail,Foot Traffic,,Smoothie King,yoy,2026-12,13,31,2026-12-11,2026-12-13,108.07,13
+2026-12-18T15:00+00:00,0b0c3253-c8a8-4478-98ea-759c7c057212,Smoothie Retail,Foot Traffic,,Smoothie King,share,2026-12,13,31,2026-12-11,2026-12-13,17.21,13
+2026-12-18T15:00+00:00,0b0c3253-c8a8-4478-98ea-759c7c057212,Smoothie Retail,Foot Traffic,,Playa Bowls,yoy,2026-12,13,31,2026-12-11,2026-12-13,105.56,13
+2026-12-18T15:00+00:00,0b0c3253-c8a8-4478-98ea-759c7c057212,Smoothie Retail,Foot Traffic,,Playa Bowls,share,2026-12,13,31,2026-12-11,2026-12-13,6.17,13
+2026-12-18T15:00+00:00,3ea52010-82aa-4a4c-83f7-2201c69df64e,Western Wear,Foot Traffic,,Boot Barn,yoy,2026-12,13,31,2026-12-11,2026-12-13,117.88,13
+2026-12-18T15:00+00:00,3ea52010-82aa-4a4c-83f7-2201c69df64e,Western Wear,Foot Traffic,,Boot Barn,share,2026-12,13,31,2026-12-11,2026-12-13,64.09,13
+2026-12-18T15:00+00:00,3ea52010-82aa-4a4c-83f7-2201c69df64e,Western Wear,Foot Traffic,,Cavender's,yoy,2026-12,13,31,2026-12-11,2026-12-13,114.12,13
+2026-12-18T15:00+00:00,3ea52010-82aa-4a4c-83f7-2201c69df64e,Western Wear,Foot Traffic,,Cavender's,share,2026-12,13,31,2026-12-11,2026-12-13,27.26,13
+2026-12-18T15:00+00:00,3ea52010-82aa-4a4c-83f7-2201c69df64e,Western Wear,Foot Traffic,,Tecovas,yoy,2026-12,13,31,2026-12-11,2026-12-13,112.49,13
+2026-12-18T15:00+00:00,3ea52010-82aa-4a4c-83f7-2201c69df64e,Western Wear,Foot Traffic,,Tecovas,share,2026-12,13,31,2026-12-11,2026-12-13,8.65,13
+2026-12-18T15:00+00:00,718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Wholesale Foot Traffic,Foot Traffic,,Walmart,yoy,2026-12,13,31,2026-12-11,2026-12-13,112.42,13
+2026-12-18T15:00+00:00,718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Wholesale Foot Traffic,Foot Traffic,,Walmart,share,2026-12,13,31,2026-12-11,2026-12-13,70.53,13
+2026-12-18T15:00+00:00,718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Wholesale Foot Traffic,Foot Traffic,,Target,yoy,2026-12,13,31,2026-12-11,2026-12-13,109.7,13
+2026-12-18T15:00+00:00,718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Wholesale Foot Traffic,Foot Traffic,,Target,share,2026-12,13,31,2026-12-11,2026-12-13,16.65,13
+2026-12-18T15:00+00:00,718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Wholesale Foot Traffic,Foot Traffic,,BJ's Wholesale Club,yoy,2026-12,13,31,2026-12-11,2026-12-13,97.21,13
+2026-12-18T15:00+00:00,718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Wholesale Foot Traffic,Foot Traffic,,BJ's Wholesale Club,share,2026-12,13,31,2026-12-11,2026-12-13,1.27,13
+2026-12-18T15:00+00:00,718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Wholesale Foot Traffic,Foot Traffic,,Costco Wholesale,yoy,2026-12,13,31,2026-12-11,2026-12-13,106.84,13
+2026-12-18T15:00+00:00,718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Wholesale Foot Traffic,Foot Traffic,,Costco Wholesale,share,2026-12,13,31,2026-12-11,2026-12-13,11.56,13
+2026-12-18T15:00+00:00,c3430ab7-e864-4798-8646-61abb4c9d3b4,Wireless Carriers,Foot Traffic,,AT&T,yoy,2026-12,13,31,2026-12-11,2026-12-13,86.74,13
+2026-12-18T15:00+00:00,c3430ab7-e864-4798-8646-61abb4c9d3b4,Wireless Carriers,Foot Traffic,,AT&T,share,2026-12,13,31,2026-12-11,2026-12-13,21.28,13
+2026-12-18T15:00+00:00,c3430ab7-e864-4798-8646-61abb4c9d3b4,Wireless Carriers,Foot Traffic,,Verizon,yoy,2026-12,13,31,2026-12-11,2026-12-13,84.45,13
+2026-12-18T15:00+00:00,c3430ab7-e864-4798-8646-61abb4c9d3b4,Wireless Carriers,Foot Traffic,,Verizon,share,2026-12,13,31,2026-12-11,2026-12-13,42.82,13
+2026-12-18T15:00+00:00,c3430ab7-e864-4798-8646-61abb4c9d3b4,Wireless Carriers,Foot Traffic,,T-Mobile,yoy,2026-12,13,31,2026-12-11,2026-12-13,80.61,13
+2026-12-18T15:00+00:00,c3430ab7-e864-4798-8646-61abb4c9d3b4,Wireless Carriers,Foot Traffic,,T-Mobile,share,2026-12,13,31,2026-12-11,2026-12-13,35.9,13
+2026-12-18T15:00+00:00,7c353c22-5a90-47e0-9197-b26f2d850f9f,Dental vs. Vison Healthcare Card Spend,Healthcare Credit Card,,Primary Dental Care,yoy,2026-12,13,31,2026-12-10,2026-12-13,92.29,13
+2026-12-18T15:00+00:00,7c353c22-5a90-47e0-9197-b26f2d850f9f,Dental vs. Vison Healthcare Card Spend,Healthcare Credit Card,,Primary Dental Care,share,2026-12,13,31,2026-12-10,2026-12-13,92.58,13
+2026-12-18T15:00+00:00,7c353c22-5a90-47e0-9197-b26f2d850f9f,Dental vs. Vison Healthcare Card Spend,Healthcare Credit Card,,Primary Vision Care,yoy,2026-12,13,31,2026-12-10,2026-12-13,93.97,13
+2026-12-18T15:00+00:00,7c353c22-5a90-47e0-9197-b26f2d850f9f,Dental vs. Vison Healthcare Card Spend,Healthcare Credit Card,,Primary Vision Care,share,2026-12,13,31,2026-12-10,2026-12-13,7.42,13
+2026-12-18T15:00+00:00,5f16f698-0d84-42b5-b7e2-9e24ee644e63,Candy brands POS sales at convenience stores,Point of Sale,,Reese's,yoy,2026-12,18,31,2026-12-13,2026-12-18,86.68,18
+2026-12-18T15:00+00:00,5f16f698-0d84-42b5-b7e2-9e24ee644e63,Candy brands POS sales at convenience stores,Point of Sale,,Reese's,share,2026-12,18,31,2026-12-13,2026-12-18,44.84,18
+2026-12-18T15:00+00:00,5f16f698-0d84-42b5-b7e2-9e24ee644e63,Candy brands POS sales at convenience stores,Point of Sale,,Hersheys,yoy,2026-12,18,31,2026-12-13,2026-12-18,95.47,18
+2026-12-18T15:00+00:00,5f16f698-0d84-42b5-b7e2-9e24ee644e63,Candy brands POS sales at convenience stores,Point of Sale,,Hersheys,share,2026-12,18,31,2026-12-13,2026-12-18,16.93,18
+2026-12-18T15:00+00:00,5f16f698-0d84-42b5-b7e2-9e24ee644e63,Candy brands POS sales at convenience stores,Point of Sale,,Snickers,yoy,2026-12,18,31,2026-12-13,2026-12-18,92.76,18
+2026-12-18T15:00+00:00,5f16f698-0d84-42b5-b7e2-9e24ee644e63,Candy brands POS sales at convenience stores,Point of Sale,,Snickers,share,2026-12,18,31,2026-12-13,2026-12-18,20.99,18
+2026-12-18T15:00+00:00,5f16f698-0d84-42b5-b7e2-9e24ee644e63,Candy brands POS sales at convenience stores,Point of Sale,,Twix,yoy,2026-12,18,31,2026-12-13,2026-12-18,88.0,18
+2026-12-18T15:00+00:00,5f16f698-0d84-42b5-b7e2-9e24ee644e63,Candy brands POS sales at convenience stores,Point of Sale,,Twix,share,2026-12,18,31,2026-12-13,2026-12-18,9.34,18
+2026-12-18T15:00+00:00,5f16f698-0d84-42b5-b7e2-9e24ee644e63,Candy brands POS sales at convenience stores,Point of Sale,,Kit Kat,yoy,2026-12,18,31,2026-12-13,2026-12-18,93.19,18
+2026-12-18T15:00+00:00,5f16f698-0d84-42b5-b7e2-9e24ee644e63,Candy brands POS sales at convenience stores,Point of Sale,,Kit Kat,share,2026-12,18,31,2026-12-13,2026-12-18,7.9,18
+2026-12-18T15:00+00:00,f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Convenience Store Energy Drinks,Point of Sale,,Red Bull,yoy,2026-12,18,31,2026-12-13,2026-12-18,102.36,18
+2026-12-18T15:00+00:00,f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Convenience Store Energy Drinks,Point of Sale,,Red Bull,share,2026-12,18,31,2026-12-13,2026-12-18,41.41,18
+2026-12-18T15:00+00:00,f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Convenience Store Energy Drinks,Point of Sale,,Monster Energy Drinks,yoy,2026-12,18,31,2026-12-13,2026-12-18,101.53,18
+2026-12-18T15:00+00:00,f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Convenience Store Energy Drinks,Point of Sale,,Monster Energy Drinks,share,2026-12,18,31,2026-12-13,2026-12-18,36.72,18
+2026-12-18T15:00+00:00,f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Convenience Store Energy Drinks,Point of Sale,,Celsius,yoy,2026-12,18,31,2026-12-13,2026-12-18,83.79,18
+2026-12-18T15:00+00:00,f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Convenience Store Energy Drinks,Point of Sale,,Celsius,share,2026-12,18,31,2026-12-13,2026-12-18,6.42,18
+2026-12-18T15:00+00:00,f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Convenience Store Energy Drinks,Point of Sale,,Alani Nu,yoy,2026-12,18,31,2026-12-13,2026-12-18,150.69,18
+2026-12-18T15:00+00:00,f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Convenience Store Energy Drinks,Point of Sale,,Alani Nu,share,2026-12,18,31,2026-12-13,2026-12-18,8.3,18
+2026-12-18T15:00+00:00,f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Convenience Store Energy Drinks,Point of Sale,,C4 Energy,yoy,2026-12,18,31,2026-12-13,2026-12-18,128.53,18
+2026-12-18T15:00+00:00,f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Convenience Store Energy Drinks,Point of Sale,,C4 Energy,share,2026-12,18,31,2026-12-13,2026-12-18,4.59,18
+2026-12-18T15:00+00:00,f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Convenience Store Energy Drinks,Point of Sale,,Rockstar Energy,yoy,2026-12,18,31,2026-12-13,2026-12-18,86.43,18
+2026-12-18T15:00+00:00,f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Convenience Store Energy Drinks,Point of Sale,,Rockstar Energy,share,2026-12,18,31,2026-12-13,2026-12-18,2.56,18
+2026-12-18T15:00+00:00,5506e194-a5b0-4ee4-ae60-2fdef867ea58,Light Beer Spend at Convenience Stores,Point of Sale,,Miller Lite,yoy,2026-12,17,31,2026-12-13,2026-12-17,93.96,17
+2026-12-18T15:00+00:00,5506e194-a5b0-4ee4-ae60-2fdef867ea58,Light Beer Spend at Convenience Stores,Point of Sale,,Miller Lite,share,2026-12,17,31,2026-12-13,2026-12-17,25.83,17
+2026-12-18T15:00+00:00,5506e194-a5b0-4ee4-ae60-2fdef867ea58,Light Beer Spend at Convenience Stores,Point of Sale,,Bud Light,yoy,2026-12,17,31,2026-12-13,2026-12-17,90.36,17
+2026-12-18T15:00+00:00,5506e194-a5b0-4ee4-ae60-2fdef867ea58,Light Beer Spend at Convenience Stores,Point of Sale,,Bud Light,share,2026-12,17,31,2026-12-13,2026-12-17,46.65,17
+2026-12-18T15:00+00:00,5506e194-a5b0-4ee4-ae60-2fdef867ea58,Light Beer Spend at Convenience Stores,Point of Sale,,Coors Light,yoy,2026-12,17,31,2026-12-13,2026-12-17,93.5,17
+2026-12-18T15:00+00:00,5506e194-a5b0-4ee4-ae60-2fdef867ea58,Light Beer Spend at Convenience Stores,Point of Sale,,Coors Light,share,2026-12,17,31,2026-12-13,2026-12-17,27.51,17
+2026-12-18T15:00+00:00,d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Nicotine products point of sale spend,Point of Sale,,Zyn,yoy,2026-12,17,31,2026-12-13,2026-12-17,81.91,17
+2026-12-18T15:00+00:00,d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Nicotine products point of sale spend,Point of Sale,,Zyn,share,2026-12,17,31,2026-12-13,2026-12-17,54.93,17
+2026-12-18T15:00+00:00,d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Nicotine products point of sale spend,Point of Sale,,Velo,yoy,2026-12,17,31,2026-12-13,2026-12-17,217.3,17
+2026-12-18T15:00+00:00,d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Nicotine products point of sale spend,Point of Sale,,Velo,share,2026-12,17,31,2026-12-13,2026-12-17,28.76,17
+2026-12-18T15:00+00:00,d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Nicotine products point of sale spend,Point of Sale,,on!,yoy,2026-12,17,31,2026-12-13,2026-12-17,127.08,17
+2026-12-18T15:00+00:00,d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Nicotine products point of sale spend,Point of Sale,,on!,share,2026-12,17,31,2026-12-13,2026-12-17,12.05,17
+2026-12-18T15:00+00:00,d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Nicotine products point of sale spend,Point of Sale,,Rogue,yoy,2026-12,17,31,2026-12-13,2026-12-17,71.56,17
+2026-12-18T15:00+00:00,d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Nicotine products point of sale spend,Point of Sale,,Rogue,share,2026-12,17,31,2026-12-13,2026-12-17,4.26,17
+2026-12-18T15:00+00:00,cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Soda brands POS sales at convenience stores,Point of Sale,,Coca-Cola,yoy,2026-12,18,31,2026-12-13,2026-12-18,98.97,18
+2026-12-18T15:00+00:00,cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Soda brands POS sales at convenience stores,Point of Sale,,Coca-Cola,share,2026-12,18,31,2026-12-13,2026-12-18,32.9,18
+2026-12-18T15:00+00:00,cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Soda brands POS sales at convenience stores,Point of Sale,,Pepsi,yoy,2026-12,18,31,2026-12-13,2026-12-18,98.7,18
+2026-12-18T15:00+00:00,cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Soda brands POS sales at convenience stores,Point of Sale,,Pepsi,share,2026-12,18,31,2026-12-13,2026-12-18,16.06,18
+2026-12-18T15:00+00:00,cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Soda brands POS sales at convenience stores,Point of Sale,,Mountain Dew,yoy,2026-12,18,31,2026-12-13,2026-12-18,93.96,18
+2026-12-18T15:00+00:00,cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Soda brands POS sales at convenience stores,Point of Sale,,Mountain Dew,share,2026-12,18,31,2026-12-13,2026-12-18,24.03,18
+2026-12-18T15:00+00:00,cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Soda brands POS sales at convenience stores,Point of Sale,,Dr. Pepper,yoy,2026-12,18,31,2026-12-13,2026-12-18,95.16,18
+2026-12-18T15:00+00:00,cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Soda brands POS sales at convenience stores,Point of Sale,,Dr. Pepper,share,2026-12,18,31,2026-12-13,2026-12-18,17.0,18
+2026-12-18T15:00+00:00,cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Soda brands POS sales at convenience stores,Point of Sale,,Sprite,yoy,2026-12,18,31,2026-12-13,2026-12-18,95.52,18
+2026-12-18T15:00+00:00,cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Soda brands POS sales at convenience stores,Point of Sale,,Sprite,share,2026-12,18,31,2026-12-13,2026-12-18,10.0,18
+2026-12-18T15:00+00:00,531c117e-393f-46f7-8de5-aa80b4f678d4,House of the Dragon vs The Bear OTT Streams,Streaming,,House of the Dragon (2022 - TV),yoy,2026-12,11,31,2026-12-08,2026-12-11,220.16,11
+2026-12-18T15:00+00:00,531c117e-393f-46f7-8de5-aa80b4f678d4,House of the Dragon vs The Bear OTT Streams,Streaming,,House of the Dragon (2022 - TV),share,2026-12,11,31,2026-12-08,2026-12-11,68.98,11
+2026-12-18T15:00+00:00,531c117e-393f-46f7-8de5-aa80b4f678d4,House of the Dragon vs The Bear OTT Streams,Streaming,,The Bear (2022 - TV),yoy,2026-12,11,31,2026-12-08,2026-12-11,105.78,11
+2026-12-18T15:00+00:00,531c117e-393f-46f7-8de5-aa80b4f678d4,House of the Dragon vs The Bear OTT Streams,Streaming,,The Bear (2022 - TV),share,2026-12,11,31,2026-12-08,2026-12-11,31.02,11
+2026-12-18T15:00+00:00,79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man movies,Streaming,,Spider-Man (2002 - Movie),yoy,2026-12,11,31,2026-12-08,2026-12-11,132.48,11
+2026-12-18T15:00+00:00,79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man movies,Streaming,,Spider-Man (2002 - Movie),share,2026-12,11,31,2026-12-08,2026-12-11,8.62,11
+2026-12-18T15:00+00:00,79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man movies,Streaming,,Spider-Man 2 (2004 - Movie),yoy,2026-12,11,31,2026-12-08,2026-12-11,143.59,11
+2026-12-18T15:00+00:00,79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man movies,Streaming,,Spider-Man 2 (2004 - Movie),share,2026-12,11,31,2026-12-08,2026-12-11,7.03,11
+2026-12-18T15:00+00:00,79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man movies,Streaming,,Spider-Man 3 (2007 - Movie),yoy,2026-12,11,31,2026-12-08,2026-12-11,143.75,11
+2026-12-18T15:00+00:00,79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man movies,Streaming,,Spider-Man 3 (2007 - Movie),share,2026-12,11,31,2026-12-08,2026-12-11,9.05,11
+2026-12-18T15:00+00:00,79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man movies,Streaming,,The Amazing Spider-Man (2012 - Movie),yoy,2026-12,11,31,2026-12-08,2026-12-11,112.03,11
+2026-12-18T15:00+00:00,79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man movies,Streaming,,The Amazing Spider-Man (2012 - Movie),share,2026-12,11,31,2026-12-08,2026-12-11,7.93,11
+2026-12-18T15:00+00:00,79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man movies,Streaming,,The Amazing Spider-Man 2 (2014 - Movie),yoy,2026-12,11,31,2026-12-08,2026-12-11,131.1,11
+2026-12-18T15:00+00:00,79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man movies,Streaming,,The Amazing Spider-Man 2 (2014 - Movie),share,2026-12,11,31,2026-12-08,2026-12-11,7.73,11
+2026-12-18T15:00+00:00,79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man movies,Streaming,,Spider-Man: Homecoming (2017 - Movie),yoy,2026-12,11,31,2026-12-08,2026-12-11,179.47,11
+2026-12-18T15:00+00:00,79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man movies,Streaming,,Spider-Man: Homecoming (2017 - Movie),share,2026-12,11,31,2026-12-08,2026-12-11,13.29,11
+2026-12-18T15:00+00:00,79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man movies,Streaming,,Spider-Man: No Way Home (2021 - Movie),yoy,2026-12,11,31,2026-12-08,2026-12-11,110.55,11
+2026-12-18T15:00+00:00,79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man movies,Streaming,,Spider-Man: No Way Home (2021 - Movie),share,2026-12,11,31,2026-12-08,2026-12-11,28.04,11
+2026-12-18T15:00+00:00,79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man movies,Streaming,,Spider-Man: Far from Home (2019 - Movie),yoy,2026-12,11,31,2026-12-08,2026-12-11,134.99,11
+2026-12-18T15:00+00:00,79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man movies,Streaming,,Spider-Man: Far from Home (2019 - Movie),share,2026-12,11,31,2026-12-08,2026-12-11,18.32,11
+2026-12-18T15:00+00:00,9705ecb2-d711-4f67-b67e-de444ed2490f,Celebrity Beauty TikTok Shop Volume,TikTok Shop,,Fenty Beauty,yoy,2026-12,15,31,2026-12-12,2026-12-15,59.97,15
+2026-12-18T15:00+00:00,9705ecb2-d711-4f67-b67e-de444ed2490f,Celebrity Beauty TikTok Shop Volume,TikTok Shop,,Fenty Beauty,share,2026-12,15,31,2026-12-12,2026-12-15,29.48,15
+2026-12-18T15:00+00:00,9705ecb2-d711-4f67-b67e-de444ed2490f,Celebrity Beauty TikTok Shop Volume,TikTok Shop,,Rhode,yoy,2026-12,15,31,2026-12-12,2026-12-15,59.05,15
+2026-12-18T15:00+00:00,9705ecb2-d711-4f67-b67e-de444ed2490f,Celebrity Beauty TikTok Shop Volume,TikTok Shop,,Rhode,share,2026-12,15,31,2026-12-12,2026-12-15,10.4,15
+2026-12-18T15:00+00:00,9705ecb2-d711-4f67-b67e-de444ed2490f,Celebrity Beauty TikTok Shop Volume,TikTok Shop,,Haus Labs,yoy,2026-12,15,31,2026-12-12,2026-12-15,386.28,15
+2026-12-18T15:00+00:00,9705ecb2-d711-4f67-b67e-de444ed2490f,Celebrity Beauty TikTok Shop Volume,TikTok Shop,,Haus Labs,share,2026-12,15,31,2026-12-12,2026-12-15,37.18,15
+2026-12-18T15:00+00:00,9705ecb2-d711-4f67-b67e-de444ed2490f,Celebrity Beauty TikTok Shop Volume,TikTok Shop,,Rare Beauty,yoy,2026-12,15,31,2026-12-12,2026-12-15,204.61,15
+2026-12-18T15:00+00:00,9705ecb2-d711-4f67-b67e-de444ed2490f,Celebrity Beauty TikTok Shop Volume,TikTok Shop,,Rare Beauty,share,2026-12,15,31,2026-12-12,2026-12-15,15.29,15
+2026-12-18T15:00+00:00,9705ecb2-d711-4f67-b67e-de444ed2490f,Celebrity Beauty TikTok Shop Volume,TikTok Shop,,r.e.m. beauty,yoy,2026-12,15,31,2026-12-12,2026-12-15,196.81,15
+2026-12-18T15:00+00:00,9705ecb2-d711-4f67-b67e-de444ed2490f,Celebrity Beauty TikTok Shop Volume,TikTok Shop,,r.e.m. beauty,share,2026-12,15,31,2026-12-12,2026-12-15,7.65,15
+2026-12-18T15:00+00:00,5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,K-Beauty TikTok Shop,TikTok Shop,,Dr. Melaxin,yoy,2026-12,16,31,2026-12-12,2026-12-16,68.53,16
+2026-12-18T15:00+00:00,5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,K-Beauty TikTok Shop,TikTok Shop,,Dr. Melaxin,share,2026-12,16,31,2026-12-12,2026-12-16,28.22,16
+2026-12-18T15:00+00:00,5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,K-Beauty TikTok Shop,TikTok Shop,,Medicube,yoy,2026-12,16,31,2026-12-12,2026-12-16,159.86,16
+2026-12-18T15:00+00:00,5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,K-Beauty TikTok Shop,TikTok Shop,,Medicube,share,2026-12,16,31,2026-12-12,2026-12-16,61.68,16
+2026-12-18T15:00+00:00,5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,K-Beauty TikTok Shop,TikTok Shop,,Beauty of Joseon,yoy,2026-12,16,31,2026-12-12,2026-12-16,96.4,16
+2026-12-18T15:00+00:00,5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,K-Beauty TikTok Shop,TikTok Shop,,Beauty of Joseon,share,2026-12,16,31,2026-12-12,2026-12-16,3.96,16
+2026-12-18T15:00+00:00,5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,K-Beauty TikTok Shop,TikTok Shop,,Anua,yoy,2026-12,16,31,2026-12-12,2026-12-16,98.73,16
+2026-12-18T15:00+00:00,5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,K-Beauty TikTok Shop,TikTok Shop,,Anua,share,2026-12,16,31,2026-12-12,2026-12-16,6.14,16
+2026-12-18T15:00+00:00,09f90945-e871-41b0-8ab8-d05233e5a439,Supplement Brands,TikTok Shop,,Micro Ingredients,yoy,2026-12,15,31,2026-12-12,2026-12-15,98.23,15
+2026-12-18T15:00+00:00,09f90945-e871-41b0-8ab8-d05233e5a439,Supplement Brands,TikTok Shop,,Micro Ingredients,share,2026-12,15,31,2026-12-12,2026-12-15,45.93,15
+2026-12-18T15:00+00:00,09f90945-e871-41b0-8ab8-d05233e5a439,Supplement Brands,TikTok Shop,,Snap Supplements,yoy,2026-12,15,31,2026-12-12,2026-12-15,70.3,15
+2026-12-18T15:00+00:00,09f90945-e871-41b0-8ab8-d05233e5a439,Supplement Brands,TikTok Shop,,Snap Supplements,share,2026-12,15,31,2026-12-12,2026-12-15,7.13,15
+2026-12-18T15:00+00:00,09f90945-e871-41b0-8ab8-d05233e5a439,Supplement Brands,TikTok Shop,,Bella All Natural,yoy,2026-12,15,31,2026-12-12,2026-12-15,140.21,15
+2026-12-18T15:00+00:00,09f90945-e871-41b0-8ab8-d05233e5a439,Supplement Brands,TikTok Shop,,Bella All Natural,share,2026-12,15,31,2026-12-12,2026-12-15,20.92,15
+2026-12-18T15:00+00:00,09f90945-e871-41b0-8ab8-d05233e5a439,Supplement Brands,TikTok Shop,,Physician's Choice,yoy,2026-12,15,31,2026-12-12,2026-12-15,90.72,15
+2026-12-18T15:00+00:00,09f90945-e871-41b0-8ab8-d05233e5a439,Supplement Brands,TikTok Shop,,Physician's Choice,share,2026-12,15,31,2026-12-12,2026-12-15,16.96,15
+2026-12-18T15:00+00:00,09f90945-e871-41b0-8ab8-d05233e5a439,Supplement Brands,TikTok Shop,,Goli Nutrition,yoy,2026-12,15,31,2026-12-12,2026-12-15,26.85,15
+2026-12-18T15:00+00:00,09f90945-e871-41b0-8ab8-d05233e5a439,Supplement Brands,TikTok Shop,,Goli Nutrition,share,2026-12,15,31,2026-12-12,2026-12-15,9.06,15
+2026-12-18T15:00+00:00,3f8cbb74-a9d0-478d-9261-3137c46d91c8,Viral Single-Product Brands on TikTok Shop,TikTok Shop,,Dr. Squatch,yoy,2026-12,15,31,2026-12-12,2026-12-15,212.1,15
+2026-12-18T15:00+00:00,3f8cbb74-a9d0-478d-9261-3137c46d91c8,Viral Single-Product Brands on TikTok Shop,TikTok Shop,,Dr. Squatch,share,2026-12,15,31,2026-12-12,2026-12-15,47.52,15
+2026-12-18T15:00+00:00,3f8cbb74-a9d0-478d-9261-3137c46d91c8,Viral Single-Product Brands on TikTok Shop,TikTok Shop,,Brumate,yoy,2026-12,15,31,2026-12-12,2026-12-15,432.85,15
+2026-12-18T15:00+00:00,3f8cbb74-a9d0-478d-9261-3137c46d91c8,Viral Single-Product Brands on TikTok Shop,TikTok Shop,,Brumate,share,2026-12,15,31,2026-12-12,2026-12-15,42.42,15
+2026-12-18T15:00+00:00,3f8cbb74-a9d0-478d-9261-3137c46d91c8,Viral Single-Product Brands on TikTok Shop,TikTok Shop,,Scrub Daddy,yoy,2026-12,15,31,2026-12-12,2026-12-15,72.61,15
+2026-12-18T15:00+00:00,3f8cbb74-a9d0-478d-9261-3137c46d91c8,Viral Single-Product Brands on TikTok Shop,TikTok Shop,,Scrub Daddy,share,2026-12,15,31,2026-12-12,2026-12-15,3.05,15
+2026-12-18T15:00+00:00,3f8cbb74-a9d0-478d-9261-3137c46d91c8,Viral Single-Product Brands on TikTok Shop,TikTok Shop,,Loop Ear Plugs,yoy,2026-12,15,31,2026-12-12,2026-12-15,91.42,15
+2026-12-18T15:00+00:00,3f8cbb74-a9d0-478d-9261-3137c46d91c8,Viral Single-Product Brands on TikTok Shop,TikTok Shop,,Loop Ear Plugs,share,2026-12,15,31,2026-12-12,2026-12-15,7.01,15

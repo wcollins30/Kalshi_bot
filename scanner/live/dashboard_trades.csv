@@ -1417,32 +1417,32 @@ Favorite rule,Trump approval,2026-12-18T04:02,2026-12-18T18:02,KXTRUMPAPPROVE-26
 Polymarket favorite,Polymarket: sports v3,2026-12-18T04:02,2026-12-19T08:17,7570443,Southern Jaguars vs. Pacific Tigers,1,Pacific Tigers,0.92,10,9.24,24.0,settled,Pacific Tigers,1,0.76
 Polymarket favorite,Polymarket: sports v3,2026-12-18T04:02,2026-12-18T11:17,7612996,Spread: Sydney FC (-1.5),1,Perth Glory FC,0.71,14,10.14,4.6,settled,Perth Glory FC,1,3.86
 Polymarket favorite,Polymarket: sports v3,2026-12-18T04:02,2026-12-18T11:32,7613001,Spread: Sydney FC (-3.5),1,Perth Glory FC,0.96,10,9.62,4.6,settled,Perth Glory FC,1,0.38
-Favorite rule,Rain,2026-12-18T05:02,,KXRAIN-26DEC18-WPB,"Will it rain in West Palm Beach on Dec 18, 2026?",YES,Rain,0.93,10,9.35,24.0,open,,,
-Favorite rule,Rain,2026-12-18T05:02,,KXRAIN-26DEC18-TTN,"Will it rain in Trenton on Dec 18, 2026?",NO,No rain,0.98,10,9.82,24.0,open,,,
-Favorite rule,Rain,2026-12-18T05:02,,KXRAIN-26DEC18-TPA,"Will it rain in Tampa on Dec 18, 2026?",NO,No rain,0.87,11,9.66,24.0,open,,,
-Favorite rule,Rain,2026-12-18T05:02,,KXRAIN-26DEC18-PIT,"Will it rain in Pittsburgh on Dec 18, 2026?",YES,Rain,0.75,13,9.93,24.0,open,,,
-Favorite rule,Rain,2026-12-18T05:02,,KXRAIN-26DEC18-ORL,"Will it rain in Orlando on Dec 18, 2026?",NO,No rain,0.96,10,9.63,24.0,open,,,
-Favorite rule,Rain,2026-12-18T05:02,,KXRAIN-26DEC18-MIA,"Will it rain in Miami on Dec 18, 2026?",YES,Rain,0.9,11,9.97,24.0,open,,,
-Favorite rule,Rain,2026-12-18T05:02,,KXRAIN-26DEC18-LEX,"Will it rain in Lexington on Dec 18, 2026?",NO,No rain,0.97,10,9.73,24.0,open,,,
-Favorite rule,Rain,2026-12-18T05:02,,KXRAIN-26DEC18-DTW,"Will it rain in Detroit on Dec 18, 2026?",NO,No rain,0.86,11,9.56,24.0,open,,,
-Favorite rule,Rain,2026-12-18T05:02,,KXRAIN-26DEC18-CLE,"Will it rain in Cleveland on Dec 18, 2026?",YES,Rain,0.93,10,9.35,24.0,open,,,
-Rain storm filter,Rain,2026-12-18T05:02,,KXRAIN-26DEC18-TTN,Rain in TTN on 2026-12-18,NO,No rain,0.98,10,9.82,24.0,open,,,
-Rain storm filter,Rain,2026-12-18T05:02,,KXRAIN-26DEC18-TPA,Rain in TPA on 2026-12-18,NO,No rain,0.95,10,9.54,24.0,open,,,
-Rain storm filter,Rain,2026-12-18T05:02,,KXRAIN-26DEC18-ORL,Rain in ORL on 2026-12-18,NO,No rain,0.96,10,9.63,24.0,open,,,
-Rain storm filter,Rain,2026-12-18T05:02,,KXRAIN-26DEC18-LEX,Rain in LEX on 2026-12-18,NO,No rain,0.97,10,9.73,24.0,open,,,
+Favorite rule,Rain,2026-12-18T05:02,2026-12-19T13:17,KXRAIN-26DEC18-WPB,"Will it rain in West Palm Beach on Dec 18, 2026?",YES,Rain,0.93,10,9.35,24.0,settled,yes,1,0.65
+Favorite rule,Rain,2026-12-18T05:02,2026-12-19T13:17,KXRAIN-26DEC18-TTN,"Will it rain in Trenton on Dec 18, 2026?",NO,No rain,0.98,10,9.82,24.0,settled,no,1,0.18
+Favorite rule,Rain,2026-12-18T05:02,2026-12-19T13:17,KXRAIN-26DEC18-TPA,"Will it rain in Tampa on Dec 18, 2026?",NO,No rain,0.87,11,9.66,24.0,settled,no,1,1.34
+Favorite rule,Rain,2026-12-18T05:02,2026-12-19T13:17,KXRAIN-26DEC18-PIT,"Will it rain in Pittsburgh on Dec 18, 2026?",YES,Rain,0.75,13,9.93,24.0,settled,no,0,-9.93
+Favorite rule,Rain,2026-12-18T05:02,2026-12-19T13:17,KXRAIN-26DEC18-ORL,"Will it rain in Orlando on Dec 18, 2026?",NO,No rain,0.96,10,9.63,24.0,settled,no,1,0.37
+Favorite rule,Rain,2026-12-18T05:02,2026-12-19T13:17,KXRAIN-26DEC18-MIA,"Will it rain in Miami on Dec 18, 2026?",YES,Rain,0.9,11,9.97,24.0,settled,yes,1,1.03
+Favorite rule,Rain,2026-12-18T05:02,2026-12-19T13:17,KXRAIN-26DEC18-LEX,"Will it rain in Lexington on Dec 18, 2026?",NO,No rain,0.97,10,9.73,24.0,settled,no,1,0.27
+Favorite rule,Rain,2026-12-18T05:02,2026-12-19T13:17,KXRAIN-26DEC18-DTW,"Will it rain in Detroit on Dec 18, 2026?",NO,No rain,0.86,11,9.56,24.0,settled,no,1,1.44
+Favorite rule,Rain,2026-12-18T05:02,2026-12-19T13:17,KXRAIN-26DEC18-CLE,"Will it rain in Cleveland on Dec 18, 2026?",YES,Rain,0.93,10,9.35,24.0,settled,yes,1,0.65
+Rain storm filter,Rain,2026-12-18T05:02,2026-12-19T13:17,KXRAIN-26DEC18-TTN,Rain in TTN on 2026-12-18,NO,No rain,0.98,10,9.82,24.0,settled,no,1,0.18
+Rain storm filter,Rain,2026-12-18T05:02,2026-12-19T13:17,KXRAIN-26DEC18-TPA,Rain in TPA on 2026-12-18,NO,No rain,0.95,10,9.54,24.0,settled,no,1,0.46
+Rain storm filter,Rain,2026-12-18T05:02,2026-12-19T13:17,KXRAIN-26DEC18-ORL,Rain in ORL on 2026-12-18,NO,No rain,0.96,10,9.63,24.0,settled,no,1,0.37
+Rain storm filter,Rain,2026-12-18T05:02,2026-12-19T13:17,KXRAIN-26DEC18-LEX,Rain in LEX on 2026-12-18,NO,No rain,0.97,10,9.73,24.0,settled,no,1,0.27
 Polymarket favorite,Polymarket: culture,2026-12-18T05:09,,2772258,Will Spider-Man die in Avengers: Doomsday?,YES,Yes,0.71,14,9.98,23.8,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T05:09,2026-12-19T06:04,7570703,Portland State Vikings vs. Seattle Redhawks (W),1,Seattle Redhawks,0.79,12,9.61,20.8,settled,Seattle Redhawks,1,2.39
-Favorite rule,Rain,2026-12-18T05:17,,KXRAIN-26DEC18-PHIL,"Will it rain in Philadelphia on Dec 18, 2026?",NO,No rain,0.98,10,9.82,23.7,open,,,
-Favorite rule,Rain,2026-12-18T05:17,,KXRAIN-26DEC18-CMH,"Will it rain in Columbus on Dec 18, 2026?",NO,No rain,0.71,14,10.15,23.7,open,,,
-Rain storm filter,Rain,2026-12-18T05:17,,KXRAIN-26DEC18-PHIL,Rain in PHIL on 2026-12-18,NO,No rain,0.98,10,9.82,23.7,open,,,
-Rain storm filter,Rain,2026-12-18T05:47,,KXRAIN-26DEC18-DTW,Rain in DTW on 2026-12-18,NO,No rain,0.79,12,9.62,23.2,open,,,
+Favorite rule,Rain,2026-12-18T05:17,2026-12-19T13:17,KXRAIN-26DEC18-PHIL,"Will it rain in Philadelphia on Dec 18, 2026?",NO,No rain,0.98,10,9.82,23.7,settled,no,1,0.18
+Favorite rule,Rain,2026-12-18T05:17,2026-12-19T13:17,KXRAIN-26DEC18-CMH,"Will it rain in Columbus on Dec 18, 2026?",NO,No rain,0.71,14,10.15,23.7,settled,no,1,3.85
+Rain storm filter,Rain,2026-12-18T05:17,2026-12-19T13:17,KXRAIN-26DEC18-PHIL,Rain in PHIL on 2026-12-18,NO,No rain,0.98,10,9.82,23.7,settled,no,1,0.18
+Rain storm filter,Rain,2026-12-18T05:47,2026-12-19T13:17,KXRAIN-26DEC18-DTW,Rain in DTW on 2026-12-18,NO,No rain,0.79,12,9.62,23.2,settled,no,1,2.38
 Polymarket favorite,Polymarket: culture,2026-12-18T05:47,,2772255,Will Shang-Chi die in Avengers: Doomsday?,NO,No,0.975,10,9.75,23.2,open,,,
 Polymarket favorite,Polymarket: economics,2026-12-18T05:47,2026-12-18T12:47,4570988,Will the Bank of Russia announce no change at the December 2026 meeting?,YES,Yes,0.98,10,9.8,18.2,settled,Yes,1,0.2
 Favorite rule,Trump approval,2026-12-18T06:32,2026-12-18T18:02,KXTRUMPAPPROVE-26DEC18-U37.3,"Will Trump's RCP approval average be below 37.3 on Dec 18, 2026?",NO,NO,0.98,10,9.82,11.4,settled,no,1,0.18
-Favorite rule,Rain,2026-12-18T10:02,,KXRAIN-26DEC18-SGF,"Will it rain in Springfield on Dec 18, 2026?",NO,No rain,0.98,10,9.82,20.0,open,,,
-Rain storm filter,Rain,2026-12-18T10:02,,KXRAIN-26DEC18-SGF,Rain in SGF on 2026-12-18,NO,No rain,0.98,10,9.82,20.0,open,,,
-Favorite rule,Rain,2026-12-18T10:47,,KXRAIN-26DEC18-IND,"Will it rain in Indianapolis on Dec 18, 2026?",NO,No rain,0.98,10,9.82,18.2,open,,,
-Rain storm filter,Rain,2026-12-18T10:47,,KXRAIN-26DEC18-IND,Rain in IND on 2026-12-18,NO,No rain,0.98,10,9.82,18.2,open,,,
+Favorite rule,Rain,2026-12-18T10:02,2026-12-19T13:17,KXRAIN-26DEC18-SGF,"Will it rain in Springfield on Dec 18, 2026?",NO,No rain,0.98,10,9.82,20.0,settled,no,1,0.18
+Rain storm filter,Rain,2026-12-18T10:02,2026-12-19T13:17,KXRAIN-26DEC18-SGF,Rain in SGF on 2026-12-18,NO,No rain,0.98,10,9.82,20.0,settled,no,1,0.18
+Favorite rule,Rain,2026-12-18T10:47,2026-12-19T13:17,KXRAIN-26DEC18-IND,"Will it rain in Indianapolis on Dec 18, 2026?",NO,No rain,0.98,10,9.82,18.2,settled,no,1,0.18
+Rain storm filter,Rain,2026-12-18T10:47,2026-12-19T13:17,KXRAIN-26DEC18-IND,Rain in IND on 2026-12-18,NO,No rain,0.98,10,9.82,18.2,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-18T13:02,2026-12-19T01:32,7570727,Howard Bison vs. California Baptist Lancers (W),1,California Baptist Lancers,0.73,13,9.67,13.0,settled,California Baptist Lancers,1,3.33
 Polymarket favorite,Polymarket: culture,2026-12-18T13:17,,2772252,Will Loki die in Avengers: Doomsday?,YES,Yes,0.73,13,9.53,15.7,open,,,
 Favorite rule,Diesel,2026-12-18T13:32,,KXDIESELD-26DEC19-T5.065,"Will Diesel Price on December 19, 2026 be above $5.065?",YES,YES,0.96,10,9.63,15.4,open,,,

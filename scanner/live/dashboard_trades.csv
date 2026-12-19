@@ -1520,3 +1520,4 @@ Rain storm filter,Rain,2026-12-19T06:02,,KXRAIN-26DEC19-MKE,Rain in MKE on 2026-
 Rain storm filter,Rain,2026-12-19T06:02,,KXRAIN-26DEC19-MIN,Rain in MIN on 2026-12-19,NO,No rain,0.95,10,9.54,24.0,open,,,
 Favorite rule,Rain,2026-12-19T06:17,,KXRAIN-26DEC19-ORL,"Will it rain in Orlando on Dec 19, 2026?",NO,No rain,0.9,11,9.97,22.7,open,,,
 Rain storm filter,Rain,2026-12-19T06:17,,KXRAIN-26DEC19-ORL,Rain in ORL on 2026-12-19,NO,No rain,0.9,11,9.97,22.7,open,,,
+Favorite rule,Rain,2026-12-19T08:02,,KXRAIN-26DEC19-SEA,"Will it rain in Seattle on Dec 19, 2026?",YES,Rain,0.95,10,9.54,24.0,open,,,

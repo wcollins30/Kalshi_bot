@@ -1,18 +1,18 @@
 # Gas favorite strategy: live PAPER results
 
-Updated 2026-12-19 09:46 ET. Fake money, real live prices. $10 per trade.
+Updated 2026-12-19 10:01 ET. Fake money, real live prices. $10 per trade.
 
-- Settled: 54 trades, won 50 (92.6%), P&L $-4.78 (-0.9% of money risked)
+- Settled: 56 trades, won 52 (92.9%), P&L $-2.45 (-0.5% of money risked)
 - Backtest expectation: roughly +2% to +5% of money risked, win rate ~94-97%
-  - daily_evening: 26 trades, won 22, P&L $-20.00
+  - daily_evening: 28 trades, won 24, P&L $-17.67
   - state_change_12h: 24 trades, won 24, P&L $10.22
   - weekly_last24h: 4 trades, won 4, P&L $5.00
-- Open: 2 trades, $19.67 at risk
+- Open: 0 trades, $0.00 at risk
 
 | Opened (ET) | Strategy | Market | Side | Price | Contracts | Result | P&L |
 |---|---|---|---|---|---|---|---|
-| 12-18 18:16 | daily_evening | KXAAAGASD-26DEC19-3.3550 Above 3.3550 | NO | 98c | 10 | open |  |
-| 12-18 17:01 | daily_evening | KXAAAGASD-26DEC19-3.3500 Above 3.3500 | NO | 81c | 12 | open |  |
+| 12-18 18:16 | daily_evening | KXAAAGASD-26DEC19-3.3550 Above 3.3550 | NO | 98c | 10 | no | 0.18 |
+| 12-18 17:01 | daily_evening | KXAAAGASD-26DEC19-3.3500 Above 3.3500 | NO | 81c | 12 | no | 2.15 |
 | 12-17 20:31 | daily_evening | KXAAAGASD-26DEC18-3.3600 Above 3.3600 | NO | 94c | 10 | yes | -9.44 |
 | 12-17 17:01 | daily_evening | KXAAAGASD-26DEC18-3.3650 Above 3.3650 | NO | 98c | 10 | yes | -9.82 |
 | 12-16 17:01 | daily_evening | KXAAAGASD-26DEC17-3.3650 Above 3.3650 | NO | 78c | 12 | yes | -9.51 |

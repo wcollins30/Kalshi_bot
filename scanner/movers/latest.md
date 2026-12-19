@@ -1,86 +1,86 @@
-# Big movers in the last 24h (2026-12-19T16:34+00:00)
+# Big movers in the last 24h (2026-12-19T17:33+00:00)
 
-404 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
+328 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
 
 | Venue | Category | Event | Market | Day ago | Now | Move | Bid/Ask | 24h vol | Closes |
 |---|---|---|---|---|---|---|---|---|---|
-| Polymarket | politics | Will the highest temperature in Munich be 2°C or below on December 19? | 2°C or below | 9c | 96c | +87 | 93c/98c | $7,308 | 2026-12-19 |
-| Polymarket | politics | Burnley FC vs. Stoke City FC: O/U 4.5 | O/U 4.5 | 14c | 100c | +86 | 100c/100c | $3,130 | 2026-12-19 |
-| Polymarket | politics | Will the highest temperature in Tokyo be 11°C on December 20? | 11°C | 14c | 99c | +85 | 99c/100c | $8,172 | 2026-12-20 |
-| Polymarket | politics | 1. FSV Mainz 05 vs. 1. FC Köln: 1st Half O/U 2.5 | 1st Half O/U 2.5 | 16c | 100c | +84 | 100c/100c | $3,539 | 2026-12-19 |
-| Polymarket | politics | Southampton FC vs. Blackburn Rovers FC: O/U 4.5 | O/U 4.5 | 20c | 100c | +79 | 99c/100c | $7,662 | 2026-12-19 |
-| Polymarket | politics | Will Saint-Pryvé Saint-Hilaire FC vs. US Orléans Loiret end in a draw? | Draw (Saint-Pryvé Saint-Hilaire FC vs. US Orléans Loiret) | 21c | 100c | +79 | 100c/100c | $3,028 | 2026-12-19 |
-| Polymarket | politics | Will "Dr. Seuss' The Grinch" be the top US Netflix movie this week? | Dr. Seuss' The Grinch | 18c | 96c | +78 | 95c/97c | $5,118 | 2026-12-23 |
-| Polymarket | politics | Will Elon Musk post 115-139 tweets from December 17 to December 19, 2026? | 115-139 | 22c | 100c | +78 | 100c/100c | $68,588 | 2026-12-19 |
-| Polymarket | politics | Will SV 07 Elversberg vs. Hamburger SV end in a draw? | Draw (SV 07 Elversberg vs. Hamburger SV) | 22c | 100c | +77 | 100c/100c | $18,198 | 2026-12-19 |
-| Polymarket | politics | SV 07 Elversberg vs. Hamburger SV: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 77c | 0c | -77 | -/0c | $22,134 | 2026-12-19 |
-| Polymarket | politics | Will the highest temperature in Helsinki be 3°C on December 19? | 3°C | 24c | 100c | +75 | 99c/100c | $5,655 | 2026-12-19 |
-| Polymarket | politics | Will 1. FSV Mainz 05 vs. 1. FC Köln end in a draw? | Draw (1. FSV Mainz 05 vs. 1. FC Köln) | 26c | 100c | +74 | 100c/100c | $27,213 | 2026-12-19 |
-| Polymarket | politics | Will the highest temperature in Helsinki be 2°C on December 19? | 2°C | 73c | 0c | -73 | -/0c | $4,867 | 2026-12-19 |
-| Polymarket | politics | Will the price of Bitcoin be between $46,000 and $48,000 on December 19? | 46,000-48,000 | 28c | 99c | +72 | 99c/100c | $49,740 | 2026-12-19 |
-| Polymarket | politics | Middlesbrough FC vs. Portsmouth FC: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 72c | 0c | -72 | -/0c | $11,051 | 2026-12-19 |
-| Polymarket | politics | Will CoreWeave (CRWV) beat Q4 2026 quarterly earnings? |  | 9c | 81c | +72 | 79c/83c | $4,423 | 2027-02-26 |
-| Polymarket | politics | Spread: Bayer 04 Leverkusen (-2.5) | Bayer 04 Leverkusen (-2.5) | 28c | 100c | +72 | 100c/100c | $18,123 | 2026-12-19 |
-| Polymarket | politics | FC Augsburg vs. SC Paderborn 07: O/U 4.5 | O/U 4.5 | 30c | 100c | +70 | 100c/100c | $71,471 | 2026-12-19 |
-| Polymarket | politics | Will Carrarese Calcio vs. US Avellino 1912 end in a draw? | Draw (Carrarese Calcio vs. US Avellino 1912) | 30c | 100c | +70 | 100c/100c | $10,201 | 2026-12-19 |
-| Polymarket | politics | Will the highest temperature in Cape Town be 28°C on December 19? | 28°C | 30c | 100c | +70 | 100c/100c | $2,952 | 2026-12-19 |
-| Polymarket | politics | Leeds United FC vs. Fulham FC: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 68c | 0c | -68 | -/0c | $4,100 | 2026-12-19 |
-| Polymarket | politics | Will the price of Bitcoin be above $46,000 on December 19? | 46,000 | 32c | 100c | +68 | 100c/100c | $148,030 | 2026-12-19 |
-| Polymarket | politics | Will the highest temperature in Ankara be 5°C on December 19? | 5°C | 32c | 100c | +67 | 100c/100c | $2,886 | 2026-12-19 |
-| Polymarket | politics | Derby County FC vs. Lincoln City FC: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 67c | 0c | -67 | -/0c | $3,763 | 2026-12-19 |
-| Polymarket | politics | St Mirren FC vs. Falkirk FC: O/U 3.5 | O/U 3.5 | 33c | 100c | +67 | 100c/100c | $3,079 | 2026-12-19 |
-| Polymarket | politics | Norwich City FC vs. Wolverhampton Wanderers FC: 1st Half O/U 1.5 | 1st Half O/U 1.5 | 36c | 100c | +63 | 100c/100c | $5,317 | 2026-12-19 |
-| Polymarket | politics | Will the highest temperature in Taipei be 17°C on December 20? | 17°C | 35c | 98c | +63 | 97c/99c | $7,784 | 2026-12-20 |
-| Polymarket | politics | Will the highest temperature in Warsaw be 9°C on December 19? | 9°C | 38c | 99c | +62 | 99c/100c | $4,663 | 2026-12-19 |
-| Polymarket | politics | 1. FSV Mainz 05 vs. 1. FC Köln: O/U 3.5 | O/U 3.5 | 38c | 100c | +62 | 100c/100c | $58,164 | 2026-12-19 |
-| Polymarket | politics | Southampton FC vs. Blackburn Rovers FC: O/U 3.5 | O/U 3.5 | 39c | 100c | +61 | 100c/100c | $29,955 | 2026-12-19 |
+| Polymarket | politics | Exact Score: Manchester City FC 2 - 1 Hull City AFC? | Manchester City FC 2 - 1 Hull City AFC | 10c | 100c | +90 | 100c/100c | $7,493 | 2026-12-19 |
+| Polymarket | politics | Spread: Leeds United FC (-2.5) | Leeds United FC (-2.5) | 12c | 100c | +88 | 100c/100c | $3,163 | 2026-12-19 |
+| Polymarket | politics | Spread: Norwich City FC (-1.5) | Norwich City FC (-1.5) | 14c | 100c | +86 | 100c/100c | $4,688 | 2026-12-19 |
+| Polymarket | politics | Dundee United FC vs. Kilmarnock FC: O/U 1.5 | O/U 1.5 | 86c | 0c | -86 | -/0c | $2,471 | 2026-12-19 |
+| Polymarket | politics | Counter-Strike: WIMOK vs BALU TEAM (BO3) - United21 Group C | Match Winner | 84c | 0c | -84 | -/0c | $24,468 | 2026-12-19 |
+| Polymarket | politics | Will the highest temperature in Tokyo be 11°C on December 20? | 11°C | 16c | 98c | +82 | 97c/99c | $8,505 | 2026-12-20 |
+| Polymarket | politics | Wycombe Wanderers FC vs. Doncaster Rovers FC: O/U 1.5 | O/U 1.5 | 82c | 0c | -82 | -/0c | $2,426 | 2026-12-19 |
+| Polymarket | politics | Will the highest temperature in Munich be 2°C or below on December 19? | 2°C or below | 9c | 91c | +82 | 83c/98c | $7,254 | 2026-12-19 |
+| Polymarket | politics | Will the highest temperature in Helsinki be 3°C on December 19? | 3°C | 20c | 100c | +80 | 99c/100c | $5,660 | 2026-12-19 |
+| Polymarket | politics | Will Saint-Pryvé Saint-Hilaire FC vs. US Orléans Loiret end in a draw? | Draw (Saint-Pryvé Saint-Hilaire FC vs. US Orléans Loiret) | 21c | 100c | +79 | 100c/100c | $3,148 | 2026-12-19 |
+| Polymarket | politics | Will the highest temperature in Helsinki be 2°C on December 19? | 2°C | 76c | 0c | -76 | -/0c | $4,867 | 2026-12-19 |
+| Polymarket | politics | Will Elon Musk post 115-139 tweets from December 17 to December 19, 2026? | 115-139 | 24c | 100c | +76 | 100c/100c | $68,836 | 2026-12-19 |
+| Polymarket | politics | Will the highest temperature in Tel Aviv be 18°C on December 19? | 18°C | 24c | 100c | +75 | 100c/100c | $2,397 | 2026-12-19 |
+| Polymarket | politics | Will Paksi FC win on 2026-12-19? | Paksi FC | 26c | 100c | +74 | 100c/100c | $2,823 | 2026-12-19 |
+| Polymarket | politics | Will "Dr. Seuss' The Grinch" be the top US Netflix movie this week? | Dr. Seuss' The Grinch | 22c | 95c | +73 | 94c/96c | $5,083 | 2026-12-23 |
+| Polymarket | politics | Will Norwich City FC win on 2026-12-19? | Norwich City FC | 30c | 100c | +70 | 100c/100c | $51,154 | 2026-12-19 |
+| Polymarket | politics | Spread: AZ (-1.5) | AZ (-1.5) | 31c | 100c | +69 | 100c/100c | $3,630 | 2026-12-19 |
+| Polymarket | politics | Leeds United FC vs. Fulham FC: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 68c | 0c | -68 | -/0c | $4,105 | 2026-12-19 |
+| Polymarket | politics | Norwich City FC vs. Wolverhampton Wanderers FC: O/U 3.5 | O/U 3.5 | 32c | 100c | +68 | 100c/100c | $6,941 | 2026-12-19 |
+| Polymarket | politics | Will the highest temperature in Cape Town be 28°C on December 19? | 28°C | 32c | 100c | +67 | 100c/100c | $3,457 | 2026-12-19 |
+| Polymarket | politics | VVV Venlo vs. Jong FC Utrecht: O/U 4.5 | O/U 4.5 | 34c | 100c | +66 | 100c/100c | $7,750 | 2026-12-19 |
+| Polymarket | politics | Will the highest temperature in Ankara be 5°C on December 19? | 5°C | 34c | 100c | +65 | 100c/100c | $2,889 | 2026-12-19 |
+| Polymarket | politics | Will the highest temperature in Taipei be 17°C on December 20? | 17°C | 35c | 99c | +64 | 99c/100c | $8,560 | 2026-12-20 |
+| Polymarket | politics | Will CoreWeave (CRWV) beat Q4 2026 quarterly earnings? |  | 9c | 73c | +64 | 65c/81c | $4,423 | 2027-02-26 |
+| Polymarket | politics | Norwich City FC vs. Wolverhampton Wanderers FC: 1st Half O/U 1.5 | 1st Half O/U 1.5 | 36c | 100c | +64 | 100c/100c | $5,317 | 2026-12-19 |
+| Polymarket | politics | Will the highest temperature in Warsaw be 9°C on December 19? | 9°C | 36c | 99c | +63 | 99c/100c | $4,684 | 2026-12-19 |
+| Polymarket | economy | SV Meppen 1912 vs. FC Ingolstadt 04: O/U 2.5 | O/U 2.5 | 62c | 0c | -62 | -/0c | $2,325 | 2026-12-19 |
+| Polymarket | politics | Will FC Ingolstadt 04 win on 2026-12-19? | FC Ingolstadt 04 | 38c | 100c | +62 | 100c/100c | $2,840 | 2026-12-19 |
+| Polymarket | politics | SBV Excelsior vs. AZ: O/U 3.5 | O/U 3.5 | 39c | 100c | +61 | 100c/100c | $26,228 | 2026-12-19 |
 | Polymarket | politics | Will US Orléans Loiret win on 2026-12-19? | US Orléans Loiret | 60c | 0c | -60 | -/0c | $8,836 | 2026-12-19 |
 | Polymarket | politics | Will the highest temperature in Lucknow be 21°C on December 19? | 21°C | 40c | 100c | +60 | 100c/100c | $5,606 | 2026-12-19 |
-| Polymarket | politics | Will the price of Bitcoin be between $44,000 and $46,000 on December 19? | 44,000-46,000 | 60c | 0c | -60 | -/1c | $43,749 | 2026-12-19 |
-| Polymarket | politics | Bayer 04 Leverkusen vs. Eintracht Frankfurt: O/U 4.5 | O/U 4.5 | 40c | 100c | +60 | 100c/100c | $656,521 | 2026-12-19 |
+| Polymarket | politics | Wycombe Wanderers FC vs. Doncaster Rovers FC: O/U 2.5 | O/U 2.5 | 60c | 0c | -60 | -/0c | $4,677 | 2026-12-19 |
 | Polymarket | politics | Guanzate (Doubles): Hernandez/Wehnelt vs Duncan/Laaroussi |  | 60c | 0c | -60 | -/0c | $7,499 | 2026-12-26 |
-| Polymarket | politics | 1. FSV Mainz 05 vs. 1. FC Köln: 1st Half O/U 1.5 | 1st Half O/U 1.5 | 41c | 100c | +59 | 100c/100c | $30,110 | 2026-12-19 |
-| Polymarket | politics | Stockport County FC vs. Milton Keynes Dons FC: O/U 2.5 | O/U 2.5 | 60c | 2c | -58 | 2c/2c | $5,580 | 2026-12-19 |
-| Polymarket | politics | Will SV 07 Elversberg win on 2026-12-19? | SV 07 Elversberg | 57c | 0c | -57 | -/0c | $101,420 | 2026-12-19 |
-| Polymarket | politics | Will Wrexham AFC win on 2026-12-19? | Wrexham AFC | 40c | 97c | +57 | 97c/97c | $8,555 | 2026-12-19 |
-| Polymarket | politics | Will the highest temperature in London be 10°C on December 19? | 10°C | 42c | 98c | +56 | 96c/99c | $8,732 | 2026-12-19 |
-| Polymarket | politics | Spread: RCD Espanyol de Barcelona (-1.5) | RCD Espanyol de Barcelona (-1.5) | 10c | 66c | +56 | 65c/66c | $18,646 | 2026-12-19 |
-| Polymarket | politics | Bayer 04 Leverkusen vs. Eintracht Frankfurt: 1st Half O/U 1.5 | 1st Half O/U 1.5 | 55c | 0c | -55 | -/0c | $39,213 | 2026-12-19 |
-| Polymarket | politics | Leeds United FC vs. Fulham FC: O/U 1.5 | O/U 1.5 | 72c | 18c | -55 | 16c/20c | $34,743 | 2026-12-19 |
-| Polymarket | politics | Will the highest temperature in London be 11°C on December 19? | 11°C | 56c | 1c | -54 | 1c/1c | $6,441 | 2026-12-19 |
-| Polymarket | politics | Spread: Bayer 04 Leverkusen (-1.5) | Bayer 04 Leverkusen (-1.5) | 46c | 100c | +53 | 100c/100c | $53,263 | 2026-12-19 |
-| Polymarket | politics | AFC Bournemouth vs. Coventry City FC: O/U 10.5 Total Corners | Total Corners: O/U 10.5 | 46c | 99c | +53 | 98c/100c | $3,450 | 2026-12-19 |
-| Polymarket | politics | Will "Give Me Some Sugah" be the #2 global Netflix movie this week? | Give Me Some Sugah | 40c | 93c | +53 | 90c/95c | $3,015 | 2026-12-23 |
-| Polymarket | politics | Will the price of Ethereum be between $1,500 and $1,600 on December 19? | 1,500-1,600 | 46c | 98c | +52 | 96c/100c | $18,312 | 2026-12-19 |
-| Polymarket | politics | Ethereum Up or Down on December 19? |  | 48c | 100c | +52 | 99c/100c | $8,907 | 2026-12-19 |
+| Polymarket | politics | SBV Excelsior vs. AZ: 1st Half O/U 1.5 | 1st Half O/U 1.5 | 41c | 100c | +59 | 100c/100c | $2,795 | 2026-12-19 |
+| Polymarket | politics | Will the highest temperature in Miami be between 70°F and 71°F on December 19? | 70°F to 71°F | 27c | 85c | +58 | 82c/89c | $7,755 | 2026-12-19 |
+| Polymarket | politics | Will Hapoel Ironi Kiryat Shmona FC win on 2026-12-19? | Hapoel Ironi Kiryat Shmona FC | 40c | 98c | +58 | 97c/98c | $7,919 | 2026-12-19 |
+| Polymarket | politics | Will VVV Venlo win on 2026-12-19? | VVV Venlo | 57c | 0c | -57 | -/0c | $4,867 | 2026-12-19 |
+| Polymarket | politics | Spread: Manchester City FC (-1.5) | Manchester City FC (-1.5) | 56c | 0c | -56 | -/0c | $221,972 | 2026-12-19 |
+| Kalshi | Economics | US gas prices this week | Above 3.3400 | 83c | 27c | -56 | 27c/29c | $52,488 | 2026-12-21 |
+| Polymarket | politics | Leeds United FC vs. Fulham FC: Fulham FC O/U 3.5 Corners | Fulham FC Corners: O/U 3.5 | 56c | 0c | -55 | -/0c | $8,489 | 2026-12-19 |
+| Kalshi | Science and Technology | Where will Waymo operate in 2026? | Las Vegas, NV | 67c | 12c | -55 | 13c/15c | $7,624 | 2026-12-31 |
+| Polymarket | politics | Will the highest temperature in London be 10°C on December 19? | 10°C | 44c | 98c | +54 | 96c/99c | $8,728 | 2026-12-19 |
+| Polymarket | politics | Leeds United FC vs. Fulham FC: O/U 2.5 | O/U 2.5 | 46c | 100c | +53 | 100c/100c | $268,068 | 2026-12-19 |
+| Polymarket | politics | Manchester City FC vs. Hull City AFC: O/U 10.5 Total Corners | Total Corners: O/U 10.5 | 54c | 0c | -53 | -/0c | $12,687 | 2026-12-19 |
+| Polymarket | politics | Will SD Eibar win on 2026-12-19? | SD Eibar | 46c | 100c | +53 | 100c/100c | $8,936 | 2026-12-19 |
+| Polymarket | politics | Will Empoli FC win on 2026-12-19? | Empoli FC | 26c | 79c | +52 | 76c/82c | $3,282 | 2026-12-19 |
+| Polymarket | politics | AD Ceuta FC vs. SD Eibar: O/U 2.5 | O/U 2.5 | 52c | 0c | -52 | -/0c | $23,035 | 2026-12-19 |
+| Polymarket | politics | Will Walsall FC win on 2026-12-19? | Walsall FC | 52c | 0c | -51 | -/0c | $11,132 | 2026-12-19 |
+| Polymarket | politics | Will the highest temperature in London be 11°C on December 19? | 11°C | 52c | 1c | -51 | 1c/1c | $6,668 | 2026-12-19 |
 | Polymarket | politics | Will FC Annecy win on 2026-12-19? | FC Annecy | 52c | 0c | -51 | -/0c | $3,872 | 2026-12-19 |
-| Polymarket | politics | Will the price of Ethereum be above $1,500 on December 19? | 1,500 | 49c | 100c | +50 | 100c/100c | $56,929 | 2026-12-19 |
-| Polymarket | politics | Will Accrington Stanley FC win on 2026-12-19? | Accrington Stanley FC | 24c | 74c | +50 | 73c/74c | $5,624 | 2026-12-19 |
-| Polymarket | politics | Dundee United FC vs. Kilmarnock FC: O/U 2.5 | O/U 2.5 | 68c | 18c | -50 | 17c/19c | $5,595 | 2026-12-19 |
-| Polymarket | politics | Bitcoin Up or Down on December 19? |  | 50c | 100c | +50 | 100c/100c | $45,849 | 2026-12-19 |
-| Polymarket | politics | Will the highest temperature in Tokyo be 10°C on December 20? | 10°C | 50c | 0c | -49 | -/0c | $5,101 | 2026-12-20 |
-| Kalshi | Economics | US gas prices this week | Above 3.3400 | 72c | 23c | -49 | 23c/24c | $54,930 | 2026-12-21 |
-| Polymarket | politics | Will the price of Bitcoin be above $46,000 on December 20? | 46,000 | 36c | 86c | +49 | 85c/86c | $49,799 | 2026-12-20 |
-| Polymarket | politics | Exact Score: Motherwell FC 2 - 3 Dundee FC? | Motherwell FC 2 - 3 Dundee FC | 2c | 50c | +48 | -/100c | $3,528 | 2026-12-19 |
-| Kalshi | Science and Technology | Anthropic market share this week (OpenRouter) | Above 6.4% | 33c | 81c | +48 | 73c/75c | $4,900 | 2026-12-27 |
-| Polymarket | politics | Will Lincoln City FC win on 2026-12-19? | Lincoln City FC | 32c | 80c | +48 | 78c/81c | $9,792 | 2026-12-19 |
-| Polymarket | politics | Will the highest temperature in Amsterdam be 10°C on December 19? | 10°C | 73c | 25c | -48 | 21c/29c | $4,065 | 2026-12-19 |
-| Polymarket | politics | Will Elon Musk post 90-114 tweets from December 17 to December 19, 2026? | 90-114 | 48c | 0c | -48 | -/0c | $128,212 | 2026-12-19 |
-| Polymarket | politics | FC Augsburg vs. SC Paderborn 07: 1st Half O/U 1.5 | 1st Half O/U 1.5 | 48c | 0c | -48 | -/0c | $9,171 | 2026-12-19 |
-| Polymarket | politics | Will the price of Ethereum be between $1,400 and $1,500 on December 19? | 1,400-1,500 | 48c | 0c | -48 | -/0c | $13,553 | 2026-12-19 |
-| Polymarket | politics | Solana Up or Down on December 19? |  | 52c | 100c | +48 | 99c/100c | $5,773 | 2026-12-19 |
-| Polymarket | politics | AFC Bournemouth vs. Coventry City FC: O/U 2.5 | O/U 2.5 | 62c | 14c | -48 | 12c/16c | $213,501 | 2026-12-19 |
-| Polymarket | politics | Will Bitcoin reach $48,000 December 14-20? | ↑ 48,000 | 14c | 62c | +48 | 61c/62c | $97,692 | 2026-12-21 |
-| Polymarket | politics | Will 1. FSV Mainz 05 win on 2026-12-19? | 1. FSV Mainz 05 | 48c | 0c | -47 | -/0c | $96,893 | 2026-12-19 |
-| Polymarket | politics | Carrarese Calcio vs. US Avellino 1912: O/U 2.5 | O/U 2.5 | 48c | 0c | -47 | -/0c | $14,218 | 2026-12-19 |
-| Polymarket | politics | Bayer 04 Leverkusen leading at halftime? | Bayer 04 Leverkusen | 52c | 100c | +47 | 100c/100c | $2,929 | 2026-12-19 |
+| Polymarket | politics | Leeds United FC vs. Fulham FC: Leeds United FC O/U 1.5 | Leeds United FC O/U 1.5 | 48c | 100c | +51 | 100c/100c | $3,463 | 2026-12-19 |
+| Polymarket | politics | Denizli Basket vs. Bandirma Bordo |  | 48c | 100c | +51 | 100c/100c | $2,429 | 2026-12-26 |
+| Polymarket | politics | Leeds United FC vs. Fulham FC: Both Teams to Score | Both Teams to Score | 50c | 0c | -50 | -/0c | $43,222 | 2026-12-19 |
+| Polymarket | politics | Set Handicap: Ekaterina Alexandrova (-1.5) vs Shuai Zhang (+1.5) | Limoges: Ekaterina Alexandrova vs Shuai Zhang Set Handicap +/-1.5 | 50c | 100c | +50 | 100c/100c | $11,718 | 2026-12-26 |
+| Polymarket | politics | Will the highest temperature in Warsaw be 10°C or higher on December 19? | 10°C or higher | 50c | 0c | -50 | -/1c | $4,603 | 2026-12-19 |
+| Polymarket | politics | Bitcoin Up or Down - December 19, 12:30PM-12:35PM ET |  | 50c | 0c | -50 | -/0c | $57,437 | 2026-12-19 |
+| Polymarket | politics | Dota 2: Yellow Submarine vs Monaspa - Game 2 Winner | Game 2 Winner | 50c | 100c | +50 | 100c/100c | $55,051 | 2026-12-19 |
+| Polymarket | politics | Manchester City FC vs. Hull City AFC: Manchester City FC O/U 2.5 | Manchester City FC O/U 2.5 | 50c | 0c | -50 | -/0c | $21,751 | 2026-12-19 |
+| Polymarket | politics | Ethereum Up or Down - December 19, 12:30PM-12:35PM ET |  | 50c | 0c | -50 | -/0c | $4,909 | 2026-12-19 |
+| Polymarket | politics | Burnley FC vs. Stoke City FC: Stoke City FC O/U 4.5 | Stoke City FC O/U 4.5 | 50c | 0c | -50 | -/0c | $2,604 | 2026-12-19 |
+| Polymarket | politics | Will Elon Musk post 90-114 tweets from December 17 to December 19, 2026? | 90-114 | 50c | 0c | -49 | -/0c | $122,579 | 2026-12-19 |
+| Polymarket | politics | Leeds United FC vs. Fulham FC: Leeds United FC O/U 5.5 Corners | Leeds United FC Corners: O/U 5.5 | 50c | 0c | -49 | -/0c | $8,480 | 2026-12-19 |
+| Polymarket | politics | Ethereum Up or Down - December 19, 12:00PM-1:00PM ET |  | 50c | 1c | -49 | 0c/1c | $6,882 | 2026-12-19 |
+| Polymarket | politics | Will "Give Me Some Sugah" be the top US Netflix movie this week? | Give Me Some Sugah | 54c | 4c | -49 | 3c/6c | $2,539 | 2026-12-23 |
+| Polymarket | politics | Will the highest temperature in Miami be between 72°F and 73°F on December 19? | 72°F to 73°F | 62c | 14c | -49 | 11c/16c | $3,177 | 2026-12-19 |
+| Polymarket | politics | Alexandrova vs. Zhang: Match O/U 21.5 | Limoges: Ekaterina Alexandrova vs Shuai Zhang Match O/U 21.5 | 49c | 0c | -49 | 0c/0c | $2,963 | 2026-12-26 |
+| Polymarket | politics | Manchester City FC vs. Hull City AFC: Both Teams to Score | Both Teams to Score | 52c | 100c | +48 | 100c/100c | $48,536 | 2026-12-19 |
+| Polymarket | politics | Bitcoin Up or Down - December 19, 12:00PM-1:00PM ET |  | 50c | 2c | -48 | 1c/2c | $23,518 | 2026-12-19 |
+| Polymarket | politics | Fatih Karagumruk Istanbul vs. Bodrum FK: O/U 2.5 | O/U 2.5 | 52c | 100c | +48 | 100c/100c | $3,418 | 2026-12-19 |
+| Polymarket | politics | Will the highest temperature in Tokyo be 10°C on December 20? | 10°C | 48c | 0c | -47 | -/0c | $6,101 | 2026-12-20 |
 | Polymarket | politics | Farnham Town vs. Dagenham and Redbridge FC: O/U 7.5 | O/U 7.5 | 50c | 2c | -47 | 0c/4c | $2,863 | 2026-12-19 |
-| Polymarket | politics | Southampton FC vs. Blackburn Rovers FC: O/U 5.5 | O/U 5.5 | 10c | 57c | +47 | 54c/60c | $3,156 | 2026-12-19 |
-| Polymarket | politics | FC Augsburg leading at halftime? | FC Augsburg | 47c | 0c | -47 | -/0c | $4,929 | 2026-12-19 |
-| Polymarket | politics | Will the highest temperature in Miami be between 70°F and 71°F on December 19? | 70°F to 71°F | 24c | 71c | +47 | 67c/75c | $8,386 | 2026-12-19 |
-| Polymarket | politics | Will Mansfield Town FC win on 2026-12-19? | Mansfield Town FC | 30c | 76c | +46 | 76c/77c | $3,664 | 2026-12-19 |
-| Polymarket | politics | Norwich City FC vs. Wolverhampton Wanderers FC: O/U 2.5 | O/U 2.5 | 54c | 100c | +46 | 100c/100c | $3,865 | 2026-12-19 |
+| Kalshi | Science and Technology | OpenRouter token usage in Dec 14–20, 2026 | Above 327T tokens | 58c | 11c | -47 | 3c/11c | $628 | 2026-12-21 |
+| Polymarket | politics | Will Leeds United FC win on 2026-12-19? | Leeds United FC | 54c | 100c | +46 | 100c/100c | $664,002 | 2026-12-19 |
+| Polymarket | politics | Will AZ win on 2026-12-19? | AZ | 54c | 100c | +46 | 100c/100c | $51,458 | 2026-12-19 |
 | Polymarket | politics | Manchester City FC vs. Hull City AFC: 1st Half O/U 1.5 | 1st Half O/U 1.5 | 46c | 0c | -46 | -/0c | $24,706 | 2026-12-19 |
-| Polymarket | politics | Will the highest temperature in Warsaw be 10°C or higher on December 19? | 10°C or higher | 46c | 0c | -46 | -/0c | $4,849 | 2026-12-19 |
-| Polymarket | politics | Wycombe Wanderers FC vs. Doncaster Rovers FC: O/U 2.5 | O/U 2.5 | 60c | 15c | -46 | 14c/16c | $4,677 | 2026-12-19 |
-| Polymarket | politics | Will Chesterfield FC win on 2026-12-19? | Chesterfield FC | 50c | 4c | -45 | 4c/5c | $11,133 | 2026-12-19 |
+| Polymarket | politics | Manchester City FC vs. Hull City AFC: Hull City AFC O/U 0.5 | Hull City AFC O/U 0.5 | 54c | 100c | +46 | 100c/100c | $3,643 | 2026-12-19 |
+| Polymarket | politics | Will "Avengers: Doomsday" Opening Weekend Box Office be less than 355m? | <355m | 54c | 8c | -46 | 5c/10c | $6,502 | 2026-12-20 |
+| Polymarket | politics | Norwich City FC vs. Wolverhampton Wanderers FC: O/U 2.5 | O/U 2.5 | 54c | 100c | +46 | 100c/100c | $4,273 | 2026-12-19 |
+| Polymarket | politics | VVV Venlo vs. Jong FC Utrecht: O/U 3.5 | O/U 3.5 | 54c | 100c | +46 | 100c/100c | $3,728 | 2026-12-19 |
+| Polymarket | politics | Will Bodrum FK win on 2026-12-19? | Bodrum FK | 27c | 72c | +44 | 71c/72c | $8,597 | 2026-12-19 |

@@ -1,4 +1,4 @@
-# Polymarket idea scan — 2026-12-19 19:18 UTC
+# Polymarket idea scan — 2026-12-19 19:22 UTC
 
 1678 events, 6984 open markets (politics, elections, world). Candidates only: each needs research before it's a bet.
 
@@ -30,7 +30,7 @@
 | Will Elon Musk post 380-399 tweets from December 18 to December 25, 2026? | NO | 92c | 2c | 6 | $30,893 | $5,527 | +0c |
 | Will Elon Musk post 400-419 tweets from December 18 to December 25, 2026? | NO | 94c | 0c | 6 | $27,584 | $5,434 | +0c |
 | Will Elon Musk post 420-439 tweets from December 18 to December 25, 2026? | NO | 97c | 0c | 6 | $33,238 | $6,296 | +0c |
-| Israel x Iran ceasefire continues through December 25? | YES | 97c | 0c | 6 | $58,065 | $15,387 | +1c |
+| Israel x Iran ceasefire continues through December 25? | YES | 97c | 0c | 6 | $55,394 | $15,387 | +1c |
 | Will Santa deliver between 8,200,000,000 and 8,300,000,000 gifts for Christmas 2026? | YES | 97c | 1c | 6 | $49,471 | $11,397 | +2c |
 | Will Radomir Saičić receive between 60% and 65% of the vote in the first round of the 2026 | NO | 98c | 4c | 8 | $9,926 | $10 | +0c |
 | Will Radomir Saičić receive 65% or more of the vote in the first round of the 2026 Serbian | YES | 97c | 4c | 8 | $8,341 | $0 | +1c |
@@ -41,7 +41,7 @@
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 45-50%? | NO | 86c | 4c | 8 | $9,494 | $162 | +0c |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 50-55%? | NO | 90c | 3c | 8 | $11,256 | $87 | +0c |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 55% or m | NO | 96c | 2c | 8 | $11,445 | $87 | +0c |
-| Israel x Iran ceasefire continues through December 28? | YES | 95c | 1c | 9 | $40,881 | $8,839 | +1c |
+| Israel x Iran ceasefire continues through December 28? | YES | 95c | 1c | 9 | $48,419 | $8,839 | +1c |
 | Will Donald Trump post 20-39 Truth Social posts from December 22 to December 29, 2026? | NO | 94c | 4c | 10 | $2,528 | $380 | +0c |
 | Will Donald Trump post 40-59 Truth Social posts from December 22 to December 29, 2026? | NO | 83c | 4c | 10 | $2,024 | $713 | +0c |
 | Will Elon Musk post 220-239 tweets from December 22 to December 29, 2026? | NO | 97c | 1c | 10 | $2,526 | $389 | +0c |
@@ -57,15 +57,15 @@
 | Will Elon Musk post 420-439 tweets from December 22 to December 29, 2026? | NO | 96c | 1c | 10 | $3,233 | $260 | +0c |
 | Will Elon Musk post 440-459 tweets from December 22 to December 29, 2026? | NO | 97c | 0c | 10 | $2,541 | $275 | +0c |
 | Will the 10-year Treasury yield dip below 4.7% before 2027? | NO | 90c | 1c | 11 | $4,600 | $10 | -11c |
-| Will Viktor Orbán be the next Secretary-General of the United Nations? | NO | 97c | 1c | 11 | $22,625 | $50 | -0c |
-| Will Kassym-Jomart Tokayev be the next Secretary-General of the United Nations? | NO | 96c | 0c | 11 | $35,990 | $198 | -2c |
-| Will Alexandria Ocasio-Cortez announce a Presidential run before 2028? | NO | 96c | 2c | 11 | $42,366 | $0 | +0c |
-| Will Josh Shapiro announce a Presidential run before 2028? | YES | 87c | 4c | 11 | $13,855 | $0 | -2c |
-| Will Tim Walz announce a Presidential run before 2028? | NO | 95c | 1c | 11 | $12,186 | $2 | +1c |
+| Will Viktor Orbán be the next Secretary-General of the United Nations? | NO | 97c | 1c | 11 | $22,619 | $50 | -0c |
+| Will Kassym-Jomart Tokayev be the next Secretary-General of the United Nations? | NO | 96c | 0c | 11 | $35,984 | $198 | -2c |
+| Will Alexandria Ocasio-Cortez announce a Presidential run before 2028? | NO | 96c | 2c | 11 | $43,066 | $0 | +0c |
+| Will Josh Shapiro announce a Presidential run before 2028? | YES | 87c | 4c | 11 | $14,048 | $0 | -2c |
+| Will Tim Walz announce a Presidential run before 2028? | NO | 95c | 1c | 11 | $12,122 | $2 | +1c |
 | Will Donald Trump Jr. announce a presidential run before 2028? | NO | 93c | 4c | 11 | $9,098 | $0 | -5c |
-| Will Matt Gaetz announce a presidential run before 2028? | NO | 90c | 4c | 11 | $6,788 | $0 | -3c |
-| Will John Thune announce a presidential run before 2028? | NO | 95c | 3c | 11 | $7,142 | $16 | +0c |
-| Will Ivanka Trump announce a presidential run before 2028? | NO | 94c | 0c | 11 | $7,200 | $14 | -0c |
+| Will Matt Gaetz announce a presidential run before 2028? | NO | 90c | 4c | 11 | $6,781 | $0 | -3c |
+| Will John Thune announce a presidential run before 2028? | NO | 95c | 3c | 11 | $7,724 | $16 | +0c |
+| Will Ivanka Trump announce a presidential run before 2028? | NO | 94c | 0c | 11 | $7,218 | $14 | -0c |
 
 ## 2. Big recent moves (check the news behind them)
 
@@ -88,7 +88,7 @@
 | Will the Republicans win the Utah governor race in 2028? | 86c | +10c | +10c | $1,050 | 689.4 |
 | US x Iran effective ceasefire continues through December 22, 2026? | 86c | +4c | +22c | $29,032 | 3.4 |
 | FY2027 NDAA becomes law by December 31, 2026? | 11c | +2c | -25c | $2,229 | 12.4 |
-| Serbia blames Russia for arms factory explosion by June 30, 2027? | 34c | +14c | +0c | $11,466 | 193.4 |
+| Serbia blames Russia for arms factory explosion by June 30, 2027? | 34c | +14c | +0c | $11,566 | 193.4 |
 | Will Marine Le Pen win the most votes in the first round of the 2027 French presidential e | 86c | +13c | +0c | $3,697 | 120.4 |
 | Trump meets with Kim Jong Un by June 30, 2027? | 26c | -10c | +4c | $1,005 | 193.4 |
 | US x Iran effective ceasefire continues through December 18, 2026? | 99c | +2c | +21c | $43,875 | -0.6 |
@@ -111,7 +111,7 @@ Sum of Yes asks below $1 = buying every Yes costs less than the guaranteed $1 pa
 | B.C. Conservative Party Leadership Election Winner | 8 | 0.534 | 0.195 | $60,623 |
 | 2028 Utah Senate Democratic Primary Winner | 3 | 0.590 | 0.540 | $32,005 |
 | Next Chairman of the Council of Ministers of Bosnia and Herzegovina? | 18 | 0.641 | 0.080 | $162,547 |
-| Next Secretary-General of the United Nations | 12 | 0.654 | 0.441 | $252,677 |
+| Next Secretary-General of the United Nations | 12 | 0.654 | 0.441 | $253,269 |
 | Next Spanish Minister of Defence? | 7 | 0.797 | 0.387 | $32,043 |
 | Houston Mayoral Election | 3 | 0.880 | 0.750 | $52,528 |
 | Prime Minister of Australia after next election? | 6 | 0.905 | 0.697 | $66,450 |
@@ -139,7 +139,7 @@ Sum of Yes asks below $1 = buying every Yes costs less than the guaranteed $1 pa
 | Will Elon Musk post 380-399 tweets from December 15 to December 22, 2026? | 11c | 3 | $38,626 |
 | Will Elon Musk post 280-299 tweets from December 15 to December 22, 2026? | 5c | 3 | $38,444 |
 | Will Elon Musk post 400-419 tweets from December 15 to December 22, 2026? | 5c | 3 | $37,114 |
-| Will Kassym-Jomart Tokayev be the next Secretary-General of the United Nations? | 4c | 11 | $35,990 |
+| Will Kassym-Jomart Tokayev be the next Secretary-General of the United Nations? | 4c | 11 | $35,984 |
 | Will Elon Musk post 280-299 tweets from December 18 to December 25, 2026? | 8c | 6 | $35,592 |
 | Will Elon Musk post 260-279 tweets from December 18 to December 25, 2026? | 4c | 6 | $34,275 |
 | Will Elon Musk post 420-439 tweets from December 18 to December 25, 2026? | 3c | 6 | $33,238 |
@@ -147,7 +147,7 @@ Sum of Yes asks below $1 = buying every Yes costs less than the guaranteed $1 pa
 | Will Elon Musk post 380-399 tweets from December 18 to December 25, 2026? | 9c | 6 | $30,893 |
 | Will the Democratic Party win the popular vote in the 2026 U.S. House of Representatives m | 3c | -46 | $29,547 |
 | Will Elon Musk post 400-419 tweets from December 18 to December 25, 2026? | 6c | 6 | $27,584 |
-| Will Viktor Orbán be the next Secretary-General of the United Nations? | 4c | 11 | $22,625 |
+| Will Viktor Orbán be the next Secretary-General of the United Nations? | 4c | 11 | $22,619 |
 | Will Elon Musk post 40-64 tweets from December 19 to December 21, 2026? | 12c | 2 | $19,630 |
 | Will Elon Musk post 140-164 tweets from December 19 to December 21, 2026? | 4c | 2 | $14,509 |
 | Will the Party for Freedom (PVV) win the most seats in the 2027 Dutch provincial elections | 6c | 88 | $13,747 |

@@ -411,3 +411,4 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-19T18:02:09+00:00,demo,KXALBUMEQUIV-DIR26DEC17-5K,no,0.98,10,pb-7ef835a5f0f43943b45f4721,no_fill,,0.0,0.0,0.0,,01a28f77-e4e8-74d9-bfe5-67ded56dbd54
 2026-12-19T18:32:08+00:00,demo,KXALBUMEQUIV-GTA626DEC17-38K,yes,0.97,10,pb-8f7155f6081b69f16ff88b3b,error,"404 {""error"":{""code"":""not_found"",""message"":""not found""}}",0,,0,,
 2026-12-19T20:17:06+00:00,demo,KXTRUMPAPPROVE-26DEC20-E37.8,no,0.98,10,pb-74299e05c602f2e919203117,no_fill,,0.0,0.0,0.0,,01a28ff3-71d0-7497-8c00-153cf0b6a881
+2026-12-19T21:32:06+00:00,demo,KXTRUMPAPPROVE-26DEC20-E37.4,no,0.98,10,pb-bc37323a7068d1ac081a4f58,no_fill,,0.0,0.0,0.0,,01a29038-1fd8-7ea0-a2c4-1421a3968b82

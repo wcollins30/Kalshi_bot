@@ -1452,7 +1452,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-18T14:02,2026-12-19T06:04,7570
 Favorite rule,Diesel,2026-12-18T14:47,2026-12-19T15:02,KXDIESELD-26DEC19-T5.080,"Will Diesel Price on December 19, 2026 be above $5.080?",NO,NO,0.87,11,9.66,14.2,settled,no,1,1.34
 Favorite rule,Trump approval,2026-12-18T15:17,2026-12-18T18:02,KXTRUMPAPPROVE-26DEC18-A37.9,"Will Trump's RCP approval average be above 37.9 on Dec 18, 2026?",NO,NO,0.95,10,9.54,2.7,settled,no,1,0.46
 Favorite rule,KXTRUMPACTD,2026-12-18T17:02,2026-12-19T15:02,KXTRUMPACTD-26DEC18-YES,"Will Trump issue a presidential action on Dec 18, 2026?",NO,NO,0.74,13,9.8,22.0,settled,no,1,3.2
-Polymarket favorite,Polymarket: sports v3,2026-12-18T17:02,,7596404,Mercyhurst Lakers vs. St. Bonaventure Bonnies,1,St. Bonaventure Bonnies,0.93,10,9.34,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-18T17:02,2026-12-19T21:17,7596404,Mercyhurst Lakers vs. St. Bonaventure Bonnies,1,St. Bonaventure Bonnies,0.93,10,9.34,24.0,settled,Mercyhurst Lakers,0,-9.34
 Polymarket favorite,Polymarket: sports v3,2026-12-18T18:02,,7596403,Tennessee Tech Golden Eagles vs. The Citadel Bulldogs,0,Tennessee Tech Golden Eagles,0.86,11,9.54,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T18:02,,7596409,Stonehill Skyhawks vs. Massachusetts Minutemen,1,Massachusetts Minutemen,0.89,11,9.85,24.0,open,,,
 Favorite rule,Diesel,2026-12-18T18:17,2026-12-19T15:02,KXDIESELD-26DEC19-T5.075,"Will Diesel Price on December 19, 2026 be above $5.075?",YES,YES,0.74,13,9.8,10.7,settled,yes,1,3.2
@@ -1470,7 +1470,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-18T23:02,,7596429,West Virgini
 Polymarket favorite,Polymarket: sports v3,2026-12-18T23:02,,7596431,Butler Bulldogs vs. Georgia Tech Yellow Jackets,0,Butler Bulldogs,0.79,12,9.61,21.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T23:02,,7596432,Ohio State Buckeyes vs. Kansas Jayhawks,1,Kansas Jayhawks,0.73,13,9.67,18.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T23:02,,7596435,San Francisco Dons vs. George Washington Revolutionaries,1,George Washington Revolutionaries,0.73,13,9.67,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-18T23:02,,7596438,Chicago State Cougars vs. South Dakota Coyotes,1,South Dakota Coyotes,0.77,12,9.38,20.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-18T23:02,2026-12-19T21:17,7596438,Chicago State Cougars vs. South Dakota Coyotes,1,South Dakota Coyotes,0.77,12,9.38,20.0,settled,South Dakota Coyotes,1,2.62
 Polymarket favorite,Polymarket: sports v3,2026-12-18T23:02,,7596440,Sacramento State Hornets vs. Fresno State Bulldogs,1,Fresno State Bulldogs,0.74,13,9.79,22.5,open,,,
 Gas trader,Gas daily (national),2026-12-18T23:16,2026-12-19T15:01,KXAAAGASD-26DEC19-3.3550,Above 3.3550,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-18T23:32,,7596368,Bellarmine Knights vs. Austin Peay Governors,1,Austin Peay Governors,0.71,14,10.14,20.5,open,,,

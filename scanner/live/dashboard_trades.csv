@@ -1523,3 +1523,8 @@ Rain storm filter,Rain,2026-12-19T06:17,,KXRAIN-26DEC19-ORL,Rain in ORL on 2026-
 Favorite rule,Rain,2026-12-19T08:02,,KXRAIN-26DEC19-SEA,"Will it rain in Seattle on Dec 19, 2026?",YES,Rain,0.95,10,9.54,24.0,open,,,
 Favorite rule,Rain,2026-12-19T11:47,,KXRAIN-26DEC19-PHIL,"Will it rain in Philadelphia on Dec 19, 2026?",NO,No rain,0.98,10,9.82,17.2,open,,,
 Rain storm filter,Rain,2026-12-19T11:47,,KXRAIN-26DEC19-PHIL,Rain in PHIL on 2026-12-19,NO,No rain,0.98,10,9.82,17.2,open,,,
+Polymarket favorite,Polymarket: culture,2026-12-19T12:02,,6439061,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be between 300m and 340m?",NO,No,0.98,10,9.8,24.0,open,,,
+Polymarket favorite,Polymarket: culture,2026-12-19T12:02,,6439062,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be between 340m and 360m?",NO,No,0.848,11,9.34,24.0,open,,,
+Polymarket favorite,Polymarket: culture,2026-12-19T12:02,,6439064,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be at least 400m?",NO,No,0.953,10,9.53,24.0,open,,,
+Polymarket favorite,Polymarket: culture,2026-12-19T12:02,,7491736,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be less than 400m?",YES,Yes,0.942,10,9.43,24.0,open,,,
+Polymarket favorite,Polymarket: culture,2026-12-19T12:02,,7491737,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be between 400m and 415m?",NO,No,0.95,10,9.51,24.0,open,,,

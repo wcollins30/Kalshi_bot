@@ -1,16 +1,20 @@
 # Gas favorite strategy: live PAPER results
 
-Updated 2026-12-19 15:16 ET. Fake money, real live prices. $10 per trade.
+Updated 2026-12-19 15:31 ET. Fake money, real live prices. $10 per trade.
 
 - Settled: 56 trades, won 52 (92.9%), P&L $-2.45 (-0.5% of money risked)
 - Backtest expectation: roughly +2% to +5% of money risked, win rate ~94-97%
   - daily_evening: 28 trades, won 24, P&L $-17.67
   - state_change_12h: 24 trades, won 24, P&L $10.22
   - weekly_last24h: 4 trades, won 4, P&L $5.00
-- Open: 16 trades, $155.07 at risk
+- Open: 20 trades, $193.22 at risk
 
 | Opened (ET) | Strategy | Market | Side | Price | Contracts | Result | P&L |
 |---|---|---|---|---|---|---|---|
+| 12-19 15:31 | state_change_12h | KXAAAGASCDAR-26DEC20-LD :: $2.9135/gal or less | NO | 98c | 10 | open |  |
+| 12-19 15:31 | state_change_12h | KXAAAGASCDCT-26DEC20-SD :: Above $3.4926 through $3.5026/gal | YES | 91c | 10 | open |  |
+| 12-19 15:31 | state_change_12h | KXAAAGASCDPA-26DEC20-SD :: Above $3.6442 through $3.6542/gal | YES | 93c | 10 | open |  |
+| 12-19 15:31 | state_change_12h | KXAAAGASCDWV-26DEC20-MC :: Up or down less than 0.5¢/gal | NO | 98c | 10 | open |  |
 | 12-19 15:16 | state_change_12h | KXAAAGASCDIN-26DEC20-SI :: $3.4806 to below $3.4906/gal | NO | 95c | 10 | open |  |
 | 12-19 15:01 | state_change_12h | KXAAAGASCDGA-26DEC20-SD :: Above $2.8508 through $2.8608/gal | YES | 92c | 10 | open |  |
 | 12-19 15:01 | state_change_12h | KXAAAGASCDHI-26DEC20-SI :: $5.5179 to below $5.5279/gal | NO | 97c | 10 | open |  |
@@ -67,7 +71,3 @@ Updated 2026-12-19 15:16 ET. Fake money, real live prices. $10 per trade.
 | 12-06 15:01 | state_change_12h | KXAAAGASCDMD-26DEC07-LD :: Down 1.5¢/gal or more | NO | 95c | 10 | no | 0.46 |
 | 12-06 15:01 | state_change_12h | KXAAAGASCDMO-26DEC07-SI :: Up at least 0.5¢ but less than 1.5¢/gal | NO | 97c | 10 | no | 0.27 |
 | 12-06 15:01 | state_change_12h | KXAAAGASCDVA-26DEC07-SI :: Up at least 0.5¢ but less than 1.5¢/gal | NO | 97c | 10 | no | 0.27 |
-| 12-06 14:16 | state_change_12h | KXAAAGASCDMA-26DEC07-SI :: Up at least 0.5¢ but less than 1.5¢/gal | NO | 98c | 10 | no | 0.18 |
-| 12-06 14:01 | state_change_12h | KXAAAGASCDOR-26DEC07-LI :: Up 1.5¢/gal or more | NO | 91c | 10 | no | 0.84 |
-| 12-06 00:01 | weekly_last24h | KXAAAGASW-26DEC07-3.4700 Above 3.4700 | YES | 93c | 10 | yes | 0.65 |
-| 12-06 00:01 | weekly_last24h | KXAAAGASW-26DEC07-3.4800 Above 3.4800 | NO | 76c | 13 | no | 2.95 |

@@ -1445,22 +1445,22 @@ Favorite rule,Rain,2026-12-18T10:47,2026-12-19T13:17,KXRAIN-26DEC18-IND,"Will it
 Rain storm filter,Rain,2026-12-18T10:47,2026-12-19T13:17,KXRAIN-26DEC18-IND,Rain in IND on 2026-12-18,NO,No rain,0.98,10,9.82,18.2,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-18T13:02,2026-12-19T01:32,7570727,Howard Bison vs. California Baptist Lancers (W),1,California Baptist Lancers,0.73,13,9.67,13.0,settled,California Baptist Lancers,1,3.33
 Polymarket favorite,Polymarket: culture,2026-12-18T13:17,,2772252,Will Loki die in Avengers: Doomsday?,YES,Yes,0.73,13,9.53,15.7,open,,,
-Favorite rule,Diesel,2026-12-18T13:32,,KXDIESELD-26DEC19-T5.065,"Will Diesel Price on December 19, 2026 be above $5.065?",YES,YES,0.96,10,9.63,15.4,open,,,
-Favorite rule,Diesel,2026-12-18T13:32,,KXDIESELD-26DEC19-T5.070,"Will Diesel Price on December 19, 2026 be above $5.070?",YES,YES,0.91,10,9.16,15.4,open,,,
-Favorite rule,Diesel,2026-12-18T13:47,,KXDIESELD-26DEC19-T5.085,"Will Diesel Price on December 19, 2026 be above $5.085?",NO,NO,0.95,10,9.54,15.2,open,,,
+Favorite rule,Diesel,2026-12-18T13:32,2026-12-19T15:02,KXDIESELD-26DEC19-T5.065,"Will Diesel Price on December 19, 2026 be above $5.065?",YES,YES,0.96,10,9.63,15.4,settled,yes,1,0.37
+Favorite rule,Diesel,2026-12-18T13:32,2026-12-19T15:02,KXDIESELD-26DEC19-T5.070,"Will Diesel Price on December 19, 2026 be above $5.070?",YES,YES,0.91,10,9.16,15.4,settled,yes,1,0.84
+Favorite rule,Diesel,2026-12-18T13:47,2026-12-19T15:02,KXDIESELD-26DEC19-T5.085,"Will Diesel Price on December 19, 2026 be above $5.085?",NO,NO,0.95,10,9.54,15.2,settled,no,1,0.46
 Polymarket favorite,Polymarket: sports v3,2026-12-18T14:02,2026-12-19T06:04,7570772,Air Force Falcons vs. Pepperdine Waves (W),1,Pepperdine Waves,0.76,13,10.04,12.0,settled,Pepperdine Waves,1,2.96
-Favorite rule,Diesel,2026-12-18T14:47,,KXDIESELD-26DEC19-T5.080,"Will Diesel Price on December 19, 2026 be above $5.080?",NO,NO,0.87,11,9.66,14.2,open,,,
+Favorite rule,Diesel,2026-12-18T14:47,2026-12-19T15:02,KXDIESELD-26DEC19-T5.080,"Will Diesel Price on December 19, 2026 be above $5.080?",NO,NO,0.87,11,9.66,14.2,settled,no,1,1.34
 Favorite rule,Trump approval,2026-12-18T15:17,2026-12-18T18:02,KXTRUMPAPPROVE-26DEC18-A37.9,"Will Trump's RCP approval average be above 37.9 on Dec 18, 2026?",NO,NO,0.95,10,9.54,2.7,settled,no,1,0.46
-Favorite rule,KXTRUMPACTD,2026-12-18T17:02,,KXTRUMPACTD-26DEC18-YES,"Will Trump issue a presidential action on Dec 18, 2026?",NO,NO,0.74,13,9.8,22.0,open,,,
+Favorite rule,KXTRUMPACTD,2026-12-18T17:02,2026-12-19T15:02,KXTRUMPACTD-26DEC18-YES,"Will Trump issue a presidential action on Dec 18, 2026?",NO,NO,0.74,13,9.8,22.0,settled,no,1,3.2
 Polymarket favorite,Polymarket: sports v3,2026-12-18T17:02,,7596404,Mercyhurst Lakers vs. St. Bonaventure Bonnies,1,St. Bonaventure Bonnies,0.93,10,9.34,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T18:02,,7596403,Tennessee Tech Golden Eagles vs. The Citadel Bulldogs,0,Tennessee Tech Golden Eagles,0.86,11,9.54,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T18:02,,7596409,Stonehill Skyhawks vs. Massachusetts Minutemen,1,Massachusetts Minutemen,0.89,11,9.85,24.0,open,,,
-Favorite rule,Diesel,2026-12-18T18:17,,KXDIESELD-26DEC19-T5.075,"Will Diesel Price on December 19, 2026 be above $5.075?",YES,YES,0.74,13,9.8,10.7,open,,,
+Favorite rule,Diesel,2026-12-18T18:17,2026-12-19T15:02,KXDIESELD-26DEC19-T5.075,"Will Diesel Price on December 19, 2026 be above $5.075?",YES,YES,0.74,13,9.8,10.7,settled,yes,1,3.2
 Polymarket favorite,Polymarket: sports v3,2026-12-18T19:32,,7596371,Lafayette Leopards vs. Penn State Nittany Lions,1,Penn State Nittany Lions,0.93,10,9.34,24.0,open,,,
 Favorite rule,Trump approval,2026-12-18T20:32,,KXTRUMPAPPROVE-26DEC19-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 19, 2026?",NO,NO,0.97,10,9.73,21.4,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T20:32,,7596363,UNLV Runnin' Rebels vs. SMU Mustangs,1,SMU Mustangs,0.71,14,10.14,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T20:47,,7596362,Kennesaw State Owls vs. South Florida Bulls,1,South Florida Bulls,0.82,12,9.95,22.2,open,,,
-Gas trader,Gas daily (national),2026-12-18T22:01,,KXAAAGASD-26DEC19-3.3500,Above 3.3500,NO,NO,0.81,12,9.85,,open,,,
+Gas trader,Gas daily (national),2026-12-18T22:01,2026-12-19T15:01,KXAAAGASD-26DEC19-3.3500,Above 3.3500,NO,NO,0.81,12,9.85,,settled,no,1,2.15
 Polymarket favorite,Polymarket: sports v3,2026-12-18T22:02,,7596379,Wofford Terriers vs. Samford Bulldogs,1,Samford Bulldogs,0.7,14,10.01,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T22:32,,7596391,Western Carolina Catamounts vs. Furman Paladins,1,Furman Paladins,0.72,13,9.54,22.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T23:02,,7596415,Ball State Cardinals vs. Miami (OH) RedHawks,1,Miami (OH) RedHawks,0.86,11,9.54,19.0,open,,,
@@ -1472,7 +1472,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-18T23:02,,7596432,Ohio State B
 Polymarket favorite,Polymarket: sports v3,2026-12-18T23:02,,7596435,San Francisco Dons vs. George Washington Revolutionaries,1,George Washington Revolutionaries,0.73,13,9.67,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T23:02,,7596438,Chicago State Cougars vs. South Dakota Coyotes,1,South Dakota Coyotes,0.77,12,9.38,20.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T23:02,,7596440,Sacramento State Hornets vs. Fresno State Bulldogs,1,Fresno State Bulldogs,0.74,13,9.79,22.5,open,,,
-Gas trader,Gas daily (national),2026-12-18T23:16,,KXAAAGASD-26DEC19-3.3550,Above 3.3550,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas daily (national),2026-12-18T23:16,2026-12-19T15:01,KXAAAGASD-26DEC19-3.3550,Above 3.3550,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-18T23:32,,7596368,Bellarmine Knights vs. Austin Peay Governors,1,Austin Peay Governors,0.71,14,10.14,20.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T23:32,,7596428,Arkansas Razorbacks vs. Arizona Wildcats,1,Arizona Wildcats,0.75,13,9.91,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T23:32,,7596442,Coppin State Eagles vs. Saint Joseph's Hawks,1,Saint Joseph's Hawks,0.98,10,9.81,19.5,open,,,
@@ -1535,3 +1535,4 @@ Favorite rule,Diesel,2026-12-19T13:02,,KXDIESELD-26DEC20-T5.070,"Will Diesel Pri
 Favorite rule,Diesel,2026-12-19T13:02,,KXDIESELD-26DEC20-T5.055,"Will Diesel Price on December 20, 2026 be above $5.055?",YES,YES,0.95,10,9.54,15.9,open,,,
 Favorite rule,Diesel,2026-12-19T14:17,,KXDIESELD-26DEC20-T5.065,"Will Diesel Price on December 20, 2026 be above $5.065?",NO,NO,0.9,11,9.97,14.7,open,,,
 Favorite rule,TSA daily,2026-12-19T14:17,,KXTSAD-26DEC19-T2600000,"At least 2,600,000 passengers TSA passenger screenings on December 19, 2026?",YES,YES,0.71,14,10.15,21.7,open,,,
+Favorite rule,KXALBUMEQUIV,2026-12-19T15:02,,KXALBUMEQUIV-ETE26DEC17-20K,Will the eternal sunshine tour live by Ariana Grande have above 20000 Album Equivalent Units during ,YES,YES,0.97,10,9.73,24.0,open,,,

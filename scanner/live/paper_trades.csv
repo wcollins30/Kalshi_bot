@@ -499,3 +499,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-19T05:32:01+00:00,KXRAIN,KXRAIN-26DEC19,KXRAIN-26DEC19-WPB,"Will it rain in West Palm Beach on Dec 19, 2026?",YES,0.76,13,0.17,10.05,77.0,0.01,23.5,open,,,,37,0.4,12,53
 2026-12-19T06:02:00+00:00,KXRAIN,KXRAIN-26DEC19,KXRAIN-26DEC19-MKE,"Will it rain in Milwaukee on Dec 19, 2026?",NO,0.98,10,0.02,9.82,90.0,0.01,24.0,open,,,,6,0.0,11,11
 2026-12-19T06:02:00+00:00,KXRAIN,KXRAIN-26DEC19,KXRAIN-26DEC19-MIN,"Will it rain in Minneapolis on Dec 19, 2026?",NO,0.95,10,0.04,9.54,536.0,0.01,24.0,open,,,,5,0.0,16,16
+2026-12-19T06:17:00+00:00,KXRAIN,KXRAIN-26DEC19,KXRAIN-26DEC19-ORL,"Will it rain in Orlando on Dec 19, 2026?",NO,0.9,11,0.07,9.97,186.84,0.01,22.7,open,,,,19,1.5,19,19

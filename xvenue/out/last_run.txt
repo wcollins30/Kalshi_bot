@@ -1,3 +1,3 @@
-2026-12-19T10:50+00:00 polymarket=20861 kalshi=21445 pairs=33 locked_edge>0=2
+2026-12-19T13:37+00:00 polymarket=21301 kalshi=21387 pairs=65 locked_edge>0=4
 sample kalshi: Pittsburgh wins Pittsburgh || Carolina wins Carolina || Tampa Bay wins Tampa Bay || Atlanta wins Atlanta || Washington wins Washington
-sample polymarket: Jaden McDaniels: Rebounds O/U 1.5 Jaden McDaniels: Rebounds O/U 1.5 || Trae Young: Points O/U 9.5 Trae Young: Points O/U 9.5 || Derrick White: Rebounds O/U 1.5 Derrick White: Rebounds O/U 1.5 || Jaren Jackson Jr.: Points O/U 14.5 Jaren Jackson Jr.: Points O/U 14.5 || Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting? 
+sample polymarket: Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?  || Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? 2 || Will there be no change in Fed interest rates after the January 2027 meeting? No || Will the Fed increase interest rates by 25 bps after the January 2027 meeting? 2 || Will the Fed increase interest rates by 50+ bps after the January 2027 meeting? 

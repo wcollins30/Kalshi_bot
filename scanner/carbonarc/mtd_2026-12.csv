@@ -3758,6 +3758,7 @@ prism_id,entity,kind,date,value
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Dental Care,share,2026-12-11,93.06
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Dental Care,share,2026-12-12,92.61
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Dental Care,share,2026-12-13,92.58
+7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Dental Care,share,2026-12-14,92.73
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Dental Care,yoy,2026-12-01,114.03
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Dental Care,yoy,2026-12-02,109.72
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Dental Care,yoy,2026-12-03,108.37
@@ -3771,6 +3772,7 @@ prism_id,entity,kind,date,value
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Dental Care,yoy,2026-12-11,99.51
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Dental Care,yoy,2026-12-12,94.12
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Dental Care,yoy,2026-12-13,92.29
+7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Dental Care,yoy,2026-12-14,102.94
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,share,2026-12-01,5.57
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,share,2026-12-02,5.75
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,share,2026-12-03,5.9
@@ -3784,6 +3786,7 @@ prism_id,entity,kind,date,value
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,share,2026-12-11,6.94
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,share,2026-12-12,7.39
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,share,2026-12-13,7.42
+7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,share,2026-12-14,7.27
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,yoy,2026-12-01,107.07
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,yoy,2026-12-02,107.84
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,yoy,2026-12-03,106.51
@@ -3797,6 +3800,7 @@ prism_id,entity,kind,date,value
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,yoy,2026-12-11,104.31
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,yoy,2026-12-12,101.84
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,yoy,2026-12-13,93.97
+7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,yoy,2026-12-14,102.16
 8370cdc4-af4b-4cb0-a206-5c7dda7af262,BP (British Petroleum),share,2026-12-01,39.52
 8370cdc4-af4b-4cb0-a206-5c7dda7af262,BP (British Petroleum),share,2026-12-02,38.22
 8370cdc4-af4b-4cb0-a206-5c7dda7af262,BP (British Petroleum),share,2026-12-03,35.79

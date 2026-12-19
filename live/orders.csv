@@ -405,3 +405,4 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-19T14:17:06+00:00,demo,KXTSAD-26DEC19-T2600000,yes,0.71,14,pb-5dc0e458962a8773e2c5c062,error,"409 {""error"":{""code"":""market_inactive"",""message"":""market inactive""}}",0,,0,,
 2026-12-19T15:02:09+00:00,demo,KXALBUMEQUIV-ETE26DEC17-20K,yes,0.97,10,pb-01c271aa2c84ee8e14166545,no_fill,,0.0,0.0,0.0,,01a28ed3-1968-7950-a040-96f1a9d6ea52
 2026-12-19T15:17:06+00:00,demo,KXTSAD-26DEC19-T2300000,yes,0.93,10,pb-89a8f93d267d06570ad7a8b1,no_fill,,0.0,0.0,0.0,,01a28ee0-c950-710d-b0e6-98bd8f1e4ffc
+2026-12-19T16:17:06+00:00,demo,KXTSAD-26DEC19-T2500000,yes,0.79,12,pb-b64f409eb2b70a1b561cfd62,no_fill,,0.0,0.0,0.0,,01a28f17-b7d0-7f99-b9d7-210489124582

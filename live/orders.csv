@@ -404,3 +404,4 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-19T14:17:01+00:00,demo,KXDIESELD-26DEC20-T5.065,no,0.9,11,pb-60264c25247d10bc6ee2fd02,no_fill,,0.0,0.0,0.0,,01a28ea9-c748-7bbe-8c19-cc960ef419a9
 2026-12-19T14:17:06+00:00,demo,KXTSAD-26DEC19-T2600000,yes,0.71,14,pb-5dc0e458962a8773e2c5c062,error,"409 {""error"":{""code"":""market_inactive"",""message"":""market inactive""}}",0,,0,,
 2026-12-19T15:02:09+00:00,demo,KXALBUMEQUIV-ETE26DEC17-20K,yes,0.97,10,pb-01c271aa2c84ee8e14166545,no_fill,,0.0,0.0,0.0,,01a28ed3-1968-7950-a040-96f1a9d6ea52
+2026-12-19T15:17:06+00:00,demo,KXTSAD-26DEC19-T2300000,yes,0.93,10,pb-89a8f93d267d06570ad7a8b1,no_fill,,0.0,0.0,0.0,,01a28ee0-c950-710d-b0e6-98bd8f1e4ffc

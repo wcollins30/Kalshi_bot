@@ -1,3 +1,3 @@
-2026-12-19T16:28+00:00 polymarket=21129 kalshi=21094 pairs=65 locked_edge>0=4
+2026-12-19T16:31+00:00 polymarket=21225 kalshi=21083 pairs=64 locked_edge>0=3
 sample kalshi: Pittsburgh wins Pittsburgh || Carolina wins Carolina || Tampa Bay wins Tampa Bay || Atlanta wins Atlanta || Washington wins Washington
 sample polymarket: Will Manchester City FC win on 2026-12-19? Manchester City FC || Will Manchester City FC vs. Hull City AFC end in a draw? Draw (Manchester City F || Will Hull City AFC win on 2026-12-19? Hull City AFC || Spread: Bayer 04 Leverkusen (-1.5) Bayer 04 Leverkusen (-1.5) || Spread: Bayer 04 Leverkusen (-2.5) Bayer 04 Leverkusen (-2.5)

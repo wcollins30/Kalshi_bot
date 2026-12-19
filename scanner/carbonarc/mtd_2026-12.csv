@@ -1520,6 +1520,7 @@ prism_id,entity,kind,date,value
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Disney+,share,2026-12-13,24.08
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Disney+,share,2026-12-14,24.06
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Disney+,share,2026-12-15,24.15
+574c82dc-180f-4a4b-af63-ff122ccc35fb,Disney+,share,2026-12-16,24.34
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Disney+,yoy,2026-12-01,114.17
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Disney+,yoy,2026-12-02,113.84
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Disney+,yoy,2026-12-03,111.06
@@ -1535,6 +1536,7 @@ prism_id,entity,kind,date,value
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Disney+,yoy,2026-12-13,109.39
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Disney+,yoy,2026-12-14,108.6
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Disney+,yoy,2026-12-15,107.49
+574c82dc-180f-4a4b-af63-ff122ccc35fb,Disney+,yoy,2026-12-16,107.26
 574c82dc-180f-4a4b-af63-ff122ccc35fb,ESPN: Live Sports & Scores,share,2026-12-01,5.57
 574c82dc-180f-4a4b-af63-ff122ccc35fb,ESPN: Live Sports & Scores,share,2026-12-02,5.28
 574c82dc-180f-4a4b-af63-ff122ccc35fb,ESPN: Live Sports & Scores,share,2026-12-03,6.16
@@ -1550,6 +1552,7 @@ prism_id,entity,kind,date,value
 574c82dc-180f-4a4b-af63-ff122ccc35fb,ESPN: Live Sports & Scores,share,2026-12-13,5.89
 574c82dc-180f-4a4b-af63-ff122ccc35fb,ESPN: Live Sports & Scores,share,2026-12-14,6.0
 574c82dc-180f-4a4b-af63-ff122ccc35fb,ESPN: Live Sports & Scores,share,2026-12-15,6.0
+574c82dc-180f-4a4b-af63-ff122ccc35fb,ESPN: Live Sports & Scores,share,2026-12-16,5.97
 574c82dc-180f-4a4b-af63-ff122ccc35fb,ESPN: Live Sports & Scores,yoy,2026-12-01,49.27
 574c82dc-180f-4a4b-af63-ff122ccc35fb,ESPN: Live Sports & Scores,yoy,2026-12-02,55.71
 574c82dc-180f-4a4b-af63-ff122ccc35fb,ESPN: Live Sports & Scores,yoy,2026-12-03,69.71
@@ -1565,6 +1568,7 @@ prism_id,entity,kind,date,value
 574c82dc-180f-4a4b-af63-ff122ccc35fb,ESPN: Live Sports & Scores,yoy,2026-12-13,75.98
 574c82dc-180f-4a4b-af63-ff122ccc35fb,ESPN: Live Sports & Scores,yoy,2026-12-14,77.55
 574c82dc-180f-4a4b-af63-ff122ccc35fb,ESPN: Live Sports & Scores,yoy,2026-12-15,78.92
+574c82dc-180f-4a4b-af63-ff122ccc35fb,ESPN: Live Sports & Scores,yoy,2026-12-16,79.36
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Hulu: Stream shows & movies,share,2026-12-01,4.45
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Hulu: Stream shows & movies,share,2026-12-02,4.36
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Hulu: Stream shows & movies,share,2026-12-03,4.49
@@ -1580,6 +1584,7 @@ prism_id,entity,kind,date,value
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Hulu: Stream shows & movies,share,2026-12-13,6.02
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Hulu: Stream shows & movies,share,2026-12-14,6.0
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Hulu: Stream shows & movies,share,2026-12-15,6.06
+574c82dc-180f-4a4b-af63-ff122ccc35fb,Hulu: Stream shows & movies,share,2026-12-16,6.13
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Hulu: Stream shows & movies,yoy,2026-12-01,79.95
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Hulu: Stream shows & movies,yoy,2026-12-02,81.35
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Hulu: Stream shows & movies,yoy,2026-12-03,87.08
@@ -1595,6 +1600,7 @@ prism_id,entity,kind,date,value
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Hulu: Stream shows & movies,yoy,2026-12-13,84.83
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Hulu: Stream shows & movies,yoy,2026-12-14,83.64
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Hulu: Stream shows & movies,yoy,2026-12-15,83.94
+574c82dc-180f-4a4b-af63-ff122ccc35fb,Hulu: Stream shows & movies,yoy,2026-12-16,84.27
 574c82dc-180f-4a4b-af63-ff122ccc35fb,"Max: Stream HBO, TV, & Movies",share,2026-12-01,17.01
 574c82dc-180f-4a4b-af63-ff122ccc35fb,"Max: Stream HBO, TV, & Movies",share,2026-12-02,17.59
 574c82dc-180f-4a4b-af63-ff122ccc35fb,"Max: Stream HBO, TV, & Movies",share,2026-12-03,16.85
@@ -1610,6 +1616,7 @@ prism_id,entity,kind,date,value
 574c82dc-180f-4a4b-af63-ff122ccc35fb,"Max: Stream HBO, TV, & Movies",share,2026-12-13,14.95
 574c82dc-180f-4a4b-af63-ff122ccc35fb,"Max: Stream HBO, TV, & Movies",share,2026-12-14,14.83
 574c82dc-180f-4a4b-af63-ff122ccc35fb,"Max: Stream HBO, TV, & Movies",share,2026-12-15,14.7
+574c82dc-180f-4a4b-af63-ff122ccc35fb,"Max: Stream HBO, TV, & Movies",share,2026-12-16,14.67
 574c82dc-180f-4a4b-af63-ff122ccc35fb,"Max: Stream HBO, TV, & Movies",yoy,2026-12-01,49.74
 574c82dc-180f-4a4b-af63-ff122ccc35fb,"Max: Stream HBO, TV, & Movies",yoy,2026-12-02,44.66
 574c82dc-180f-4a4b-af63-ff122ccc35fb,"Max: Stream HBO, TV, & Movies",yoy,2026-12-03,40.07
@@ -1625,6 +1632,7 @@ prism_id,entity,kind,date,value
 574c82dc-180f-4a4b-af63-ff122ccc35fb,"Max: Stream HBO, TV, & Movies",yoy,2026-12-13,40.42
 574c82dc-180f-4a4b-af63-ff122ccc35fb,"Max: Stream HBO, TV, & Movies",yoy,2026-12-14,41.04
 574c82dc-180f-4a4b-af63-ff122ccc35fb,"Max: Stream HBO, TV, & Movies",yoy,2026-12-15,41.67
+574c82dc-180f-4a4b-af63-ff122ccc35fb,"Max: Stream HBO, TV, & Movies",yoy,2026-12-16,41.1
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Netflix,share,2026-12-01,26.93
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Netflix,share,2026-12-02,27.39
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Netflix,share,2026-12-03,27.65
@@ -1640,6 +1648,7 @@ prism_id,entity,kind,date,value
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Netflix,share,2026-12-13,27.14
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Netflix,share,2026-12-14,26.84
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Netflix,share,2026-12-15,26.69
+574c82dc-180f-4a4b-af63-ff122ccc35fb,Netflix,share,2026-12-16,26.76
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Netflix,yoy,2026-12-01,72.7
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Netflix,yoy,2026-12-02,69.51
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Netflix,yoy,2026-12-03,65.56
@@ -1655,6 +1664,7 @@ prism_id,entity,kind,date,value
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Netflix,yoy,2026-12-13,55.72
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Netflix,yoy,2026-12-14,55.92
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Netflix,yoy,2026-12-15,56.21
+574c82dc-180f-4a4b-af63-ff122ccc35fb,Netflix,yoy,2026-12-16,56.23
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Paramount+,share,2026-12-01,10.07
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Paramount+,share,2026-12-02,9.1
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Paramount+,share,2026-12-03,8.8
@@ -1670,6 +1680,7 @@ prism_id,entity,kind,date,value
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Paramount+,share,2026-12-13,10.05
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Paramount+,share,2026-12-14,10.52
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Paramount+,share,2026-12-15,10.61
+574c82dc-180f-4a4b-af63-ff122ccc35fb,Paramount+,share,2026-12-16,10.46
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Paramount+,yoy,2026-12-01,81.97
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Paramount+,yoy,2026-12-02,70.46
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Paramount+,yoy,2026-12-03,67.19
@@ -1685,6 +1696,7 @@ prism_id,entity,kind,date,value
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Paramount+,yoy,2026-12-13,81.87
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Paramount+,yoy,2026-12-14,86.49
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Paramount+,yoy,2026-12-15,85.59
+574c82dc-180f-4a4b-af63-ff122ccc35fb,Paramount+,yoy,2026-12-16,84.21
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Peacock TV: Stream TV & Movies,share,2026-12-01,12.63
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Peacock TV: Stream TV & Movies,share,2026-12-02,12.04
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Peacock TV: Stream TV & Movies,share,2026-12-03,12.19
@@ -1700,6 +1712,7 @@ prism_id,entity,kind,date,value
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Peacock TV: Stream TV & Movies,share,2026-12-13,11.87
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Peacock TV: Stream TV & Movies,share,2026-12-14,11.75
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Peacock TV: Stream TV & Movies,share,2026-12-15,11.78
+574c82dc-180f-4a4b-af63-ff122ccc35fb,Peacock TV: Stream TV & Movies,share,2026-12-16,11.67
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Peacock TV: Stream TV & Movies,yoy,2026-12-01,83.83
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Peacock TV: Stream TV & Movies,yoy,2026-12-02,83.87
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Peacock TV: Stream TV & Movies,yoy,2026-12-03,82.42
@@ -1715,6 +1728,7 @@ prism_id,entity,kind,date,value
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Peacock TV: Stream TV & Movies,yoy,2026-12-13,80.62
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Peacock TV: Stream TV & Movies,yoy,2026-12-14,80.51
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Peacock TV: Stream TV & Movies,yoy,2026-12-15,80.7
+574c82dc-180f-4a4b-af63-ff122ccc35fb,Peacock TV: Stream TV & Movies,yoy,2026-12-16,79.92
 58f8ea2b-bcdb-4d24-ab35-6fb4ea04ab54,Dollar General,share,2026-12-01,58.85
 58f8ea2b-bcdb-4d24-ab35-6fb4ea04ab54,Dollar General,share,2026-12-02,55.4
 58f8ea2b-bcdb-4d24-ab35-6fb4ea04ab54,Dollar General,share,2026-12-03,53.93
@@ -2872,6 +2886,7 @@ prism_id,entity,kind,date,value
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Facebook,share,2026-12-13,32.12
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Facebook,share,2026-12-14,32.12
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Facebook,share,2026-12-15,32.13
+6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Facebook,share,2026-12-16,32.12
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Facebook,yoy,2026-12-01,101.66
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Facebook,yoy,2026-12-02,101.31
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Facebook,yoy,2026-12-03,101.05
@@ -2887,6 +2902,7 @@ prism_id,entity,kind,date,value
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Facebook,yoy,2026-12-13,100.04
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Facebook,yoy,2026-12-14,100.03
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Facebook,yoy,2026-12-15,100.02
+6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Facebook,yoy,2026-12-16,99.96
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Instagram,share,2026-12-01,26.05
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Instagram,share,2026-12-02,26.15
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Instagram,share,2026-12-03,26.14
@@ -2902,6 +2918,7 @@ prism_id,entity,kind,date,value
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Instagram,share,2026-12-13,26.16
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Instagram,share,2026-12-14,26.16
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Instagram,share,2026-12-15,26.16
+6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Instagram,share,2026-12-16,26.16
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Instagram,yoy,2026-12-01,93.83
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Instagram,yoy,2026-12-02,94.02
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Instagram,yoy,2026-12-03,93.46
@@ -2917,6 +2934,7 @@ prism_id,entity,kind,date,value
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Instagram,yoy,2026-12-13,92.73
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Instagram,yoy,2026-12-14,92.65
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Instagram,yoy,2026-12-15,92.58
+6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Instagram,yoy,2026-12-16,92.59
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Messenger,share,2026-12-01,20.2
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Messenger,share,2026-12-02,20.14
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Messenger,share,2026-12-03,20.12
@@ -2932,6 +2950,7 @@ prism_id,entity,kind,date,value
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Messenger,share,2026-12-13,20.04
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Messenger,share,2026-12-14,20.03
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Messenger,share,2026-12-15,20.02
+6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Messenger,share,2026-12-16,20.02
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Messenger,yoy,2026-12-01,95.29
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Messenger,yoy,2026-12-02,94.5
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Messenger,yoy,2026-12-03,94.06
@@ -2947,6 +2966,7 @@ prism_id,entity,kind,date,value
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Messenger,yoy,2026-12-13,93.05
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Messenger,yoy,2026-12-14,93.08
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Messenger,yoy,2026-12-15,93.06
+6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Messenger,yoy,2026-12-16,93.02
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Twitter,share,2026-12-01,6.43
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Twitter,share,2026-12-02,6.43
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Twitter,share,2026-12-03,6.44
@@ -2962,6 +2982,7 @@ prism_id,entity,kind,date,value
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Twitter,share,2026-12-13,6.55
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Twitter,share,2026-12-14,6.56
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Twitter,share,2026-12-15,6.57
+6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Twitter,share,2026-12-16,6.57
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Twitter,yoy,2026-12-01,99.65
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Twitter,yoy,2026-12-02,99.82
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Twitter,yoy,2026-12-03,99.98
@@ -2977,6 +2998,7 @@ prism_id,entity,kind,date,value
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Twitter,yoy,2026-12-13,101.95
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Twitter,yoy,2026-12-14,102.05
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Twitter,yoy,2026-12-15,101.98
+6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,Twitter,yoy,2026-12-16,102.1
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,WhatsApp Messenger,share,2026-12-01,15.3
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,WhatsApp Messenger,share,2026-12-02,15.29
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,WhatsApp Messenger,share,2026-12-03,15.28
@@ -2992,6 +3014,7 @@ prism_id,entity,kind,date,value
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,WhatsApp Messenger,share,2026-12-13,15.14
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,WhatsApp Messenger,share,2026-12-14,15.13
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,WhatsApp Messenger,share,2026-12-15,15.13
+6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,WhatsApp Messenger,share,2026-12-16,15.12
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,WhatsApp Messenger,yoy,2026-12-01,106.04
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,WhatsApp Messenger,yoy,2026-12-02,105.85
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,WhatsApp Messenger,yoy,2026-12-03,105.38
@@ -3007,6 +3030,7 @@ prism_id,entity,kind,date,value
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,WhatsApp Messenger,yoy,2026-12-13,104.16
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,WhatsApp Messenger,yoy,2026-12-14,104.11
 6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,WhatsApp Messenger,yoy,2026-12-15,103.9
+6b6a9ebb-6bd8-42f2-a62e-8740dd0f6985,WhatsApp Messenger,yoy,2026-12-16,103.82
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,America's Best Contacts & Eyeglasses,share,2026-12-01,22.11
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,America's Best Contacts & Eyeglasses,share,2026-12-02,21.93
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,America's Best Contacts & Eyeglasses,share,2026-12-03,21.7
@@ -3874,6 +3898,7 @@ prism_id,entity,kind,date,value
 8cd5a592-fb87-453b-8430-6ca25a2f86e9,Lyft,share,2026-12-13,34.32
 8cd5a592-fb87-453b-8430-6ca25a2f86e9,Lyft,share,2026-12-14,34.17
 8cd5a592-fb87-453b-8430-6ca25a2f86e9,Lyft,share,2026-12-15,33.98
+8cd5a592-fb87-453b-8430-6ca25a2f86e9,Lyft,share,2026-12-16,33.49
 8cd5a592-fb87-453b-8430-6ca25a2f86e9,Lyft,yoy,2026-12-01,99.07
 8cd5a592-fb87-453b-8430-6ca25a2f86e9,Lyft,yoy,2026-12-02,90.57
 8cd5a592-fb87-453b-8430-6ca25a2f86e9,Lyft,yoy,2026-12-03,87.11
@@ -3889,6 +3914,7 @@ prism_id,entity,kind,date,value
 8cd5a592-fb87-453b-8430-6ca25a2f86e9,Lyft,yoy,2026-12-13,80.59
 8cd5a592-fb87-453b-8430-6ca25a2f86e9,Lyft,yoy,2026-12-14,79.77
 8cd5a592-fb87-453b-8430-6ca25a2f86e9,Lyft,yoy,2026-12-15,78.58
+8cd5a592-fb87-453b-8430-6ca25a2f86e9,Lyft,yoy,2026-12-16,76.58
 8cd5a592-fb87-453b-8430-6ca25a2f86e9,Uber - Request a ride,share,2026-12-01,59.76
 8cd5a592-fb87-453b-8430-6ca25a2f86e9,Uber - Request a ride,share,2026-12-02,61.66
 8cd5a592-fb87-453b-8430-6ca25a2f86e9,Uber - Request a ride,share,2026-12-03,62.0
@@ -3904,6 +3930,7 @@ prism_id,entity,kind,date,value
 8cd5a592-fb87-453b-8430-6ca25a2f86e9,Uber - Request a ride,share,2026-12-13,65.68
 8cd5a592-fb87-453b-8430-6ca25a2f86e9,Uber - Request a ride,share,2026-12-14,65.83
 8cd5a592-fb87-453b-8430-6ca25a2f86e9,Uber - Request a ride,share,2026-12-15,66.02
+8cd5a592-fb87-453b-8430-6ca25a2f86e9,Uber - Request a ride,share,2026-12-16,66.51
 8cd5a592-fb87-453b-8430-6ca25a2f86e9,Uber - Request a ride,yoy,2026-12-01,105.96
 8cd5a592-fb87-453b-8430-6ca25a2f86e9,Uber - Request a ride,yoy,2026-12-02,104.73
 8cd5a592-fb87-453b-8430-6ca25a2f86e9,Uber - Request a ride,yoy,2026-12-03,103.51
@@ -3919,6 +3946,7 @@ prism_id,entity,kind,date,value
 8cd5a592-fb87-453b-8430-6ca25a2f86e9,Uber - Request a ride,yoy,2026-12-13,102.41
 8cd5a592-fb87-453b-8430-6ca25a2f86e9,Uber - Request a ride,yoy,2026-12-14,102.27
 8cd5a592-fb87-453b-8430-6ca25a2f86e9,Uber - Request a ride,yoy,2026-12-15,102.05
+8cd5a592-fb87-453b-8430-6ca25a2f86e9,Uber - Request a ride,yoy,2026-12-16,101.82
 9496b2c6-6741-4dfa-b847-83c260646ee5,Baskin Robbins,share,2026-12-01,51.69
 9496b2c6-6741-4dfa-b847-83c260646ee5,Baskin Robbins,share,2026-12-02,51.61
 9496b2c6-6741-4dfa-b847-83c260646ee5,Baskin Robbins,share,2026-12-03,51.7
@@ -4948,6 +4976,7 @@ afc8cd25-4113-4c7d-8be3-fd501c188cf5,DoorDash - Food Delivery,share,2026-12-12,3
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,DoorDash - Food Delivery,share,2026-12-13,35.42
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,DoorDash - Food Delivery,share,2026-12-14,35.48
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,DoorDash - Food Delivery,share,2026-12-15,35.76
+afc8cd25-4113-4c7d-8be3-fd501c188cf5,DoorDash - Food Delivery,share,2026-12-16,35.93
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,DoorDash - Food Delivery,yoy,2026-12-01,110.79
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,DoorDash - Food Delivery,yoy,2026-12-02,105.07
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,DoorDash - Food Delivery,yoy,2026-12-03,105.22
@@ -4963,6 +4992,7 @@ afc8cd25-4113-4c7d-8be3-fd501c188cf5,DoorDash - Food Delivery,yoy,2026-12-12,112
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,DoorDash - Food Delivery,yoy,2026-12-13,113.17
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,DoorDash - Food Delivery,yoy,2026-12-14,113.91
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,DoorDash - Food Delivery,yoy,2026-12-15,114.16
+afc8cd25-4113-4c7d-8be3-fd501c188cf5,DoorDash - Food Delivery,yoy,2026-12-16,113.77
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Grubhub: Food Delivery,share,2026-12-01,2.83
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Grubhub: Food Delivery,share,2026-12-02,2.8
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Grubhub: Food Delivery,share,2026-12-03,2.71
@@ -4978,6 +5008,7 @@ afc8cd25-4113-4c7d-8be3-fd501c188cf5,Grubhub: Food Delivery,share,2026-12-12,2.7
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Grubhub: Food Delivery,share,2026-12-13,2.69
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Grubhub: Food Delivery,share,2026-12-14,2.67
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Grubhub: Food Delivery,share,2026-12-15,2.65
+afc8cd25-4113-4c7d-8be3-fd501c188cf5,Grubhub: Food Delivery,share,2026-12-16,2.64
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Grubhub: Food Delivery,yoy,2026-12-01,71.74
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Grubhub: Food Delivery,yoy,2026-12-02,72.93
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Grubhub: Food Delivery,yoy,2026-12-03,69.81
@@ -4993,6 +5024,7 @@ afc8cd25-4113-4c7d-8be3-fd501c188cf5,Grubhub: Food Delivery,yoy,2026-12-12,88.2
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Grubhub: Food Delivery,yoy,2026-12-13,87.43
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Grubhub: Food Delivery,yoy,2026-12-14,88.91
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Grubhub: Food Delivery,yoy,2026-12-15,88.37
+afc8cd25-4113-4c7d-8be3-fd501c188cf5,Grubhub: Food Delivery,yoy,2026-12-16,88.01
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Instacart: Grocery delivery,share,2026-12-01,13.98
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Instacart: Grocery delivery,share,2026-12-02,19.39
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Instacart: Grocery delivery,share,2026-12-03,21.22
@@ -5008,6 +5040,7 @@ afc8cd25-4113-4c7d-8be3-fd501c188cf5,Instacart: Grocery delivery,share,2026-12-1
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Instacart: Grocery delivery,share,2026-12-13,22.29
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Instacart: Grocery delivery,share,2026-12-14,22.42
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Instacart: Grocery delivery,share,2026-12-15,22.1
+afc8cd25-4113-4c7d-8be3-fd501c188cf5,Instacart: Grocery delivery,share,2026-12-16,22.16
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Instacart: Grocery delivery,yoy,2026-12-01,49.78
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Instacart: Grocery delivery,yoy,2026-12-02,68.11
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Instacart: Grocery delivery,yoy,2026-12-03,81.79
@@ -5023,6 +5056,7 @@ afc8cd25-4113-4c7d-8be3-fd501c188cf5,Instacart: Grocery delivery,yoy,2026-12-12,
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Instacart: Grocery delivery,yoy,2026-12-13,102.59
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Instacart: Grocery delivery,yoy,2026-12-14,106.95
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Instacart: Grocery delivery,yoy,2026-12-15,107.46
+afc8cd25-4113-4c7d-8be3-fd501c188cf5,Instacart: Grocery delivery,yoy,2026-12-16,107.54
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Uber Eats: Food Delivery,share,2026-12-01,45.03
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Uber Eats: Food Delivery,share,2026-12-02,41.19
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Uber Eats: Food Delivery,share,2026-12-03,40.43
@@ -5038,6 +5072,7 @@ afc8cd25-4113-4c7d-8be3-fd501c188cf5,Uber Eats: Food Delivery,share,2026-12-12,3
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Uber Eats: Food Delivery,share,2026-12-13,39.59
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Uber Eats: Food Delivery,share,2026-12-14,39.44
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Uber Eats: Food Delivery,share,2026-12-15,39.49
+afc8cd25-4113-4c7d-8be3-fd501c188cf5,Uber Eats: Food Delivery,share,2026-12-16,39.26
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Uber Eats: Food Delivery,yoy,2026-12-01,81.93
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Uber Eats: Food Delivery,yoy,2026-12-02,81.14
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Uber Eats: Food Delivery,yoy,2026-12-03,82.66
@@ -5053,6 +5088,7 @@ afc8cd25-4113-4c7d-8be3-fd501c188cf5,Uber Eats: Food Delivery,yoy,2026-12-12,102
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Uber Eats: Food Delivery,yoy,2026-12-13,102.94
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Uber Eats: Food Delivery,yoy,2026-12-14,104.99
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,Uber Eats: Food Delivery,yoy,2026-12-15,104.13
+afc8cd25-4113-4c7d-8be3-fd501c188cf5,Uber Eats: Food Delivery,yoy,2026-12-16,101.52
 b528a1d1-ebf5-4a46-bc1c-eaec177a21e9,Affirm,share,2026-12-01,56.12
 b528a1d1-ebf5-4a46-bc1c-eaec177a21e9,Affirm,share,2026-12-02,57.36
 b528a1d1-ebf5-4a46-bc1c-eaec177a21e9,Affirm,share,2026-12-03,56.99
@@ -6084,6 +6120,7 @@ ddd0e639-92ca-49c1-8133-86b33d61cccf,DraftKings Sportsbook & Casino,share,2026-1
 ddd0e639-92ca-49c1-8133-86b33d61cccf,DraftKings Sportsbook & Casino,share,2026-12-13,72.47
 ddd0e639-92ca-49c1-8133-86b33d61cccf,DraftKings Sportsbook & Casino,share,2026-12-14,72.63
 ddd0e639-92ca-49c1-8133-86b33d61cccf,DraftKings Sportsbook & Casino,share,2026-12-15,72.38
+ddd0e639-92ca-49c1-8133-86b33d61cccf,DraftKings Sportsbook & Casino,share,2026-12-16,72.53
 ddd0e639-92ca-49c1-8133-86b33d61cccf,DraftKings Sportsbook & Casino,yoy,2026-12-01,277.45
 ddd0e639-92ca-49c1-8133-86b33d61cccf,DraftKings Sportsbook & Casino,yoy,2026-12-02,167.23
 ddd0e639-92ca-49c1-8133-86b33d61cccf,DraftKings Sportsbook & Casino,yoy,2026-12-03,113.19
@@ -6099,6 +6136,7 @@ ddd0e639-92ca-49c1-8133-86b33d61cccf,DraftKings Sportsbook & Casino,yoy,2026-12-
 ddd0e639-92ca-49c1-8133-86b33d61cccf,DraftKings Sportsbook & Casino,yoy,2026-12-13,103.89
 ddd0e639-92ca-49c1-8133-86b33d61cccf,DraftKings Sportsbook & Casino,yoy,2026-12-14,113.46
 ddd0e639-92ca-49c1-8133-86b33d61cccf,DraftKings Sportsbook & Casino,yoy,2026-12-15,115.9
+ddd0e639-92ca-49c1-8133-86b33d61cccf,DraftKings Sportsbook & Casino,yoy,2026-12-16,120.02
 ddd0e639-92ca-49c1-8133-86b33d61cccf,FanDuel Sportsbook & Casino,share,2026-12-01,26.49
 ddd0e639-92ca-49c1-8133-86b33d61cccf,FanDuel Sportsbook & Casino,share,2026-12-02,30.35
 ddd0e639-92ca-49c1-8133-86b33d61cccf,FanDuel Sportsbook & Casino,share,2026-12-03,33.74
@@ -6114,6 +6152,7 @@ ddd0e639-92ca-49c1-8133-86b33d61cccf,FanDuel Sportsbook & Casino,share,2026-12-1
 ddd0e639-92ca-49c1-8133-86b33d61cccf,FanDuel Sportsbook & Casino,share,2026-12-13,27.53
 ddd0e639-92ca-49c1-8133-86b33d61cccf,FanDuel Sportsbook & Casino,share,2026-12-14,27.37
 ddd0e639-92ca-49c1-8133-86b33d61cccf,FanDuel Sportsbook & Casino,share,2026-12-15,27.62
+ddd0e639-92ca-49c1-8133-86b33d61cccf,FanDuel Sportsbook & Casino,share,2026-12-16,27.47
 ddd0e639-92ca-49c1-8133-86b33d61cccf,FanDuel Sportsbook & Casino,yoy,2026-12-01,58.32
 ddd0e639-92ca-49c1-8133-86b33d61cccf,FanDuel Sportsbook & Casino,yoy,2026-12-02,45.02
 ddd0e639-92ca-49c1-8133-86b33d61cccf,FanDuel Sportsbook & Casino,yoy,2026-12-03,39.02
@@ -6129,6 +6168,7 @@ ddd0e639-92ca-49c1-8133-86b33d61cccf,FanDuel Sportsbook & Casino,yoy,2026-12-12,
 ddd0e639-92ca-49c1-8133-86b33d61cccf,FanDuel Sportsbook & Casino,yoy,2026-12-13,37.94
 ddd0e639-92ca-49c1-8133-86b33d61cccf,FanDuel Sportsbook & Casino,yoy,2026-12-14,40.53
 ddd0e639-92ca-49c1-8133-86b33d61cccf,FanDuel Sportsbook & Casino,yoy,2026-12-15,40.88
+ddd0e639-92ca-49c1-8133-86b33d61cccf,FanDuel Sportsbook & Casino,yoy,2026-12-16,41.68
 e325fd6d-c298-45b6-8a8d-b2e4fd7ec8d8,Eli Lilly And Company,share,2026-12-01,58.05
 e325fd6d-c298-45b6-8a8d-b2e4fd7ec8d8,Eli Lilly And Company,share,2026-12-02,57.05
 e325fd6d-c298-45b6-8a8d-b2e4fd7ec8d8,Eli Lilly And Company,share,2026-12-03,54.76
@@ -7154,6 +7194,7 @@ fba7a204-cb75-490a-b49b-d8595b986eff,ChatGPT,share,2026-12-12,42.76
 fba7a204-cb75-490a-b49b-d8595b986eff,ChatGPT,share,2026-12-13,42.73
 fba7a204-cb75-490a-b49b-d8595b986eff,ChatGPT,share,2026-12-14,42.7
 fba7a204-cb75-490a-b49b-d8595b986eff,ChatGPT,share,2026-12-15,42.67
+fba7a204-cb75-490a-b49b-d8595b986eff,ChatGPT,share,2026-12-16,42.67
 fba7a204-cb75-490a-b49b-d8595b986eff,ChatGPT,yoy,2026-12-01,100.21
 fba7a204-cb75-490a-b49b-d8595b986eff,ChatGPT,yoy,2026-12-02,94.37
 fba7a204-cb75-490a-b49b-d8595b986eff,ChatGPT,yoy,2026-12-03,92.25
@@ -7169,6 +7210,7 @@ fba7a204-cb75-490a-b49b-d8595b986eff,ChatGPT,yoy,2026-12-12,87.6
 fba7a204-cb75-490a-b49b-d8595b986eff,ChatGPT,yoy,2026-12-13,87.22
 fba7a204-cb75-490a-b49b-d8595b986eff,ChatGPT,yoy,2026-12-14,87.29
 fba7a204-cb75-490a-b49b-d8595b986eff,ChatGPT,yoy,2026-12-15,87.66
+fba7a204-cb75-490a-b49b-d8595b986eff,ChatGPT,yoy,2026-12-16,87.13
 fba7a204-cb75-490a-b49b-d8595b986eff,Claude by Anthropic,share,2026-12-01,20.33
 fba7a204-cb75-490a-b49b-d8595b986eff,Claude by Anthropic,share,2026-12-02,22.12
 fba7a204-cb75-490a-b49b-d8595b986eff,Claude by Anthropic,share,2026-12-03,22.84
@@ -7184,6 +7226,7 @@ fba7a204-cb75-490a-b49b-d8595b986eff,Claude by Anthropic,share,2026-12-12,23.18
 fba7a204-cb75-490a-b49b-d8595b986eff,Claude by Anthropic,share,2026-12-13,23.04
 fba7a204-cb75-490a-b49b-d8595b986eff,Claude by Anthropic,share,2026-12-14,23.13
 fba7a204-cb75-490a-b49b-d8595b986eff,Claude by Anthropic,share,2026-12-15,23.08
+fba7a204-cb75-490a-b49b-d8595b986eff,Claude by Anthropic,share,2026-12-16,23.19
 fba7a204-cb75-490a-b49b-d8595b986eff,Claude by Anthropic,yoy,2026-12-01,1684.7
 fba7a204-cb75-490a-b49b-d8595b986eff,Claude by Anthropic,yoy,2026-12-02,1902.62
 fba7a204-cb75-490a-b49b-d8595b986eff,Claude by Anthropic,yoy,2026-12-03,2009.83
@@ -7199,6 +7242,7 @@ fba7a204-cb75-490a-b49b-d8595b986eff,Claude by Anthropic,yoy,2026-12-12,1958.06
 fba7a204-cb75-490a-b49b-d8595b986eff,Claude by Anthropic,yoy,2026-12-13,1943.74
 fba7a204-cb75-490a-b49b-d8595b986eff,Claude by Anthropic,yoy,2026-12-14,1957.65
 fba7a204-cb75-490a-b49b-d8595b986eff,Claude by Anthropic,yoy,2026-12-15,1944.41
+fba7a204-cb75-490a-b49b-d8595b986eff,Claude by Anthropic,yoy,2026-12-16,1947.08
 fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,share,2026-12-01,30.45
 fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,share,2026-12-02,28.32
 fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,share,2026-12-03,28.18
@@ -7214,6 +7258,7 @@ fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,share,2026-12-12,29.55
 fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,share,2026-12-13,29.75
 fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,share,2026-12-14,29.59
 fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,share,2026-12-15,29.69
+fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,share,2026-12-16,29.58
 fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,yoy,2026-12-01,56.73
 fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,yoy,2026-12-02,46.8
 fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,yoy,2026-12-03,46.76
@@ -7229,6 +7274,7 @@ fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,yoy,2026-12-12,41.64
 fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,yoy,2026-12-13,41.28
 fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,yoy,2026-12-14,40.32
 fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,yoy,2026-12-15,40.25
+fba7a204-cb75-490a-b49b-d8595b986eff,Google Gemini,yoy,2026-12-16,39.77
 fba7a204-cb75-490a-b49b-d8595b986eff,Grok: AI Assistant,share,2026-12-01,4.66
 fba7a204-cb75-490a-b49b-d8595b986eff,Grok: AI Assistant,share,2026-12-02,4.76
 fba7a204-cb75-490a-b49b-d8595b986eff,Grok: AI Assistant,share,2026-12-03,4.44
@@ -7244,6 +7290,7 @@ fba7a204-cb75-490a-b49b-d8595b986eff,Grok: AI Assistant,share,2026-12-12,4.51
 fba7a204-cb75-490a-b49b-d8595b986eff,Grok: AI Assistant,share,2026-12-13,4.49
 fba7a204-cb75-490a-b49b-d8595b986eff,Grok: AI Assistant,share,2026-12-14,4.59
 fba7a204-cb75-490a-b49b-d8595b986eff,Grok: AI Assistant,share,2026-12-15,4.56
+fba7a204-cb75-490a-b49b-d8595b986eff,Grok: AI Assistant,share,2026-12-16,4.56
 fba7a204-cb75-490a-b49b-d8595b986eff,Grok: AI Assistant,yoy,2026-12-01,34.1
 fba7a204-cb75-490a-b49b-d8595b986eff,Grok: AI Assistant,yoy,2026-12-02,31.4
 fba7a204-cb75-490a-b49b-d8595b986eff,Grok: AI Assistant,yoy,2026-12-03,28.53
@@ -7259,6 +7306,7 @@ fba7a204-cb75-490a-b49b-d8595b986eff,Grok: AI Assistant,yoy,2026-12-12,28.8
 fba7a204-cb75-490a-b49b-d8595b986eff,Grok: AI Assistant,yoy,2026-12-13,28.55
 fba7a204-cb75-490a-b49b-d8595b986eff,Grok: AI Assistant,yoy,2026-12-14,29.78
 fba7a204-cb75-490a-b49b-d8595b986eff,Grok: AI Assistant,yoy,2026-12-15,29.78
+fba7a204-cb75-490a-b49b-d8595b986eff,Grok: AI Assistant,yoy,2026-12-16,30.23
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Supplies Plus,share,2026-12-01,14.62
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Supplies Plus,share,2026-12-02,14.61
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Supplies Plus,share,2026-12-03,14.61

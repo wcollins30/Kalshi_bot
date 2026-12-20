@@ -449,3 +449,4 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-20T17:17:09+00:00,demo,KXRT-AVE-42,no,0.98,10,pb-781ba148b135cf2334257fcc,error,"404 {""error"":{""code"":""not_found"",""message"":""not found""}}",0,,0,,
 2026-12-20T17:32:09+00:00,demo,KXRT-AVE-40,yes,0.7,14,pb-0a8918263b7e05a2f192fefc,error,"404 {""error"":{""code"":""not_found"",""message"":""not found""}}",0,,0,,
 2026-12-20T17:47:03+00:00,demo,KXDIESELD-26DEC21-T5.025,no,0.91,10,pb-b13bb130dcc826b45aec2b1e,no_fill,,0.0,0.0,0.0,,01a29490-6dd8-7f5e-927b-a6682cf20b8e
+2026-12-20T18:02:06+00:00,demo,KXTRUMPAPPROVE-26DEC21-E37.8,no,0.98,10,pb-5e65e34c27febbc361a75741,no_fill,,0.0,0.0,0.0,,01a2949e-3918-760c-a727-54327abf7e51

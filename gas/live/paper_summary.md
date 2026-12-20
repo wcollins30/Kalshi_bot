@@ -1,13 +1,13 @@
 # Gas favorite strategy: live PAPER results
 
-Updated 2026-12-20 03:31 ET. Fake money, real live prices. $10 per trade.
+Updated 2026-12-20 03:46 ET. Fake money, real live prices. $10 per trade.
 
-- Settled: 56 trades, won 52 (92.9%), P&L $-2.45 (-0.5% of money risked)
+- Settled: 58 trades, won 54 (93.1%), P&L $-2.09 (-0.4% of money risked)
 - Backtest expectation: roughly +2% to +5% of money risked, win rate ~94-97%
   - daily_evening: 28 trades, won 24, P&L $-17.67
-  - state_change_12h: 24 trades, won 24, P&L $10.22
+  - state_change_12h: 26 trades, won 26, P&L $10.58
   - weekly_last24h: 4 trades, won 4, P&L $5.00
-- Open: 29 trades, $279.01 at risk
+- Open: 27 trades, $259.37 at risk
 
 | Opened (ET) | Strategy | Market | Side | Price | Contracts | Result | P&L |
 |---|---|---|---|---|---|---|---|
@@ -30,12 +30,12 @@ Updated 2026-12-20 03:31 ET. Fake money, real live prices. $10 per trade.
 | 12-19 15:01 | state_change_12h | KXAAAGASCDMI-26DEC20-MC :: Above $3.3668 and below $3.3768/gal | NO | 96c | 10 | open |  |
 | 12-19 15:01 | state_change_12h | KXAAAGASCDNC-26DEC20-LD :: $3.1561/gal or less | NO | 91c | 10 | open |  |
 | 12-19 15:01 | state_change_12h | KXAAAGASCDPA-26DEC20-LD :: $3.6442/gal or less | NO | 98c | 10 | open |  |
-| 12-19 15:01 | state_change_12h | KXAAAGASCDWA-26DEC20-LD :: $4.1132/gal or less | NO | 98c | 10 | open |  |
+| 12-19 15:01 | state_change_12h | KXAAAGASCDWA-26DEC20-LD :: $4.1132/gal or less | NO | 98c | 10 | no | 0.18 |
 | 12-19 14:46 | state_change_12h | KXAAAGASCDNC-26DEC20-MC :: Above $3.1661 and below $3.1761/gal | NO | 96c | 10 | open |  |
 | 12-19 14:01 | state_change_12h | KXAAAGASCDID-26DEC20-LD :: $3.1424/gal or less | NO | 90c | 11 | open |  |
 | 12-19 14:01 | state_change_12h | KXAAAGASCDND-26DEC20-LD :: $3.0236/gal or less | NO | 98c | 10 | open |  |
 | 12-19 14:01 | state_change_12h | KXAAAGASCDNH-26DEC20-LD :: $3.3629/gal or less | NO | 98c | 10 | open |  |
-| 12-19 14:01 | state_change_12h | KXAAAGASCDNY-26DEC20-LD :: $3.6173/gal or less | NO | 98c | 10 | open |  |
+| 12-19 14:01 | state_change_12h | KXAAAGASCDNY-26DEC20-LD :: $3.6173/gal or less | NO | 98c | 10 | no | 0.18 |
 | 12-19 14:01 | state_change_12h | KXAAAGASCDOK-26DEC20-MC :: Above $2.8030 and below $2.8130/gal | NO | 90c | 11 | open |  |
 | 12-19 14:01 | state_change_12h | KXAAAGASCDOR-26DEC20-LD :: $3.7478/gal or less | NO | 98c | 10 | open |  |
 | 12-19 14:01 | state_change_12h | KXAAAGASCDSC-26DEC20-LD :: $3.0478/gal or less | NO | 94c | 10 | open |  |

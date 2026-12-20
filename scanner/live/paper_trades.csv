@@ -520,3 +520,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-20T04:02:43+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC20,KXTRUMPAPPROVE-26DEC20-U37.3,"Will Trump's RCP approval average be below 37.3 on Dec 20, 2026?",NO,0.98,10,0.02,9.82,18.0,0.01,13.9,open,,,,,,,
 2026-12-20T04:02:43+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC20,KXTRUMPAPPROVE-26DEC20-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 20, 2026?",NO,0.98,10,0.02,9.82,46.7,0.01,13.9,open,,,,,,,
 2026-12-20T04:02:43+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC20,KXTRUMPAPPROVE-26DEC20-E37.6,"Will Trump's RCP approval average be exactly 37.6 on Dec 20, 2026?",YES,0.85,11,0.1,9.45,100.0,0.02,13.9,open,,,,,,,
+2026-12-20T04:32:00+00:00,KXRAIN,KXRAIN-26DEC19,KXRAIN-26DEC19-SATX,"Will it rain in San Antonio on Dec 19, 2026?",NO,0.96,10,0.03,9.63,381.93,0.01,1.5,open,,,,,,2,1

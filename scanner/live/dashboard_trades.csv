@@ -1487,7 +1487,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-19T01:02,2026-12-20T00:17,7596
 Polymarket favorite,Polymarket: sports v3,2026-12-19T01:02,2026-12-20T01:32,7596499,Queens (NC) Royals vs. North Alabama Lions,0,Queens (NC) Royals,0.71,14,10.14,20.0,settled,Queens (NC) Royals,1,3.86
 Polymarket favorite,Polymarket: sports v3,2026-12-19T01:02,2026-12-19T23:17,7596508,Radford Highlanders vs. UNCW Seahawks,1,UNCW Seahawks,0.85,11,9.43,18.0,settled,UNCW Seahawks,1,1.57
 Polymarket favorite,Polymarket: sports v3,2026-12-19T01:17,,7596436,Wyoming Cowboys vs. Portland Pilots,0,Wyoming Cowboys,0.81,12,9.83,23.7,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-19T01:32,,7596364,North Carolina State Wolfpack vs. Ole Miss Rebels,1,Ole Miss Rebels,0.7,14,10.01,22.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-19T01:32,2026-12-20T04:32,7596364,North Carolina State Wolfpack vs. Ole Miss Rebels,1,Ole Miss Rebels,0.7,14,10.01,22.5,settled,Ole Miss Rebels,1,3.99
 Polymarket favorite,Polymarket: sports v3,2026-12-19T01:32,2026-12-20T01:32,7596397,UNCG Spartans vs. East Tennessee State Buccaneers,1,East Tennessee State Buccaneers,0.83,12,10.06,19.5,settled,East Tennessee State Buccaneers,1,1.94
 Polymarket favorite,Polymarket: sports v3,2026-12-19T01:32,,7596474,DePaul Blue Demons vs. St. John's Red Storm,1,St. John's Red Storm,0.88,11,9.75,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-19T02:02,,7596366,Cincinnati Bearcats vs. Clemson Tigers,0,Cincinnati Bearcats,0.76,13,10.04,24.0,open,,,
@@ -1619,3 +1619,4 @@ Polymarket favorite,Polymarket: sports v3,2026-12-20T04:03,,7626196,Duquesne Duk
 Polymarket favorite,Polymarket: sports v3,2026-12-20T04:03,,7626210,Florida State Seminoles vs. Indiana Hoosiers (W),1,Indiana Hoosiers,0.79,12,9.61,13.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-20T04:03,,7626222,Cornell Big Red vs. Monmouth Hawks (W),1,Monmouth Hawks,0.92,10,9.24,13.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-20T04:03,,7626225,Cincinnati Bearcats vs. TCU Horned Frogs (W),1,TCU Horned Frogs,0.949,10,9.52,15.9,open,,,
+Favorite rule,Rain,2026-12-20T04:32,,KXRAIN-26DEC19-SATX,"Will it rain in San Antonio on Dec 19, 2026?",NO,No rain,0.96,10,9.63,1.5,open,,,

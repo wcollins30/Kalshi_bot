@@ -1503,7 +1503,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-19T03:02,,7596503,North Florid
 Polymarket favorite,Polymarket: sports v3,2026-12-19T04:02,2026-12-20T01:32,7596521,Albany Great Danes vs. Drexel Dragons,1,Drexel Dragons,0.81,12,9.83,17.0,settled,Drexel Dragons,1,2.17
 Polymarket favorite,Polymarket: sports v3,2026-12-19T04:02,2026-12-19T23:17,7596553,Maryland Eastern Shore Hawks vs. Hampton Pirates,1,Hampton Pirates,0.9,11,9.96,15.0,settled,Hampton Pirates,1,1.04
 Polymarket favorite,Polymarket: sports v3,2026-12-19T04:02,,7596559,Utah State Aggies vs. Tulsa Golden Hurricane,0,Utah State Aggies,0.88,11,9.75,21.5,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-19T04:02,,7596581,Morehead State Eagles vs. UNC Asheville Bulldogs,1,UNC Asheville Bulldogs,0.7,14,10.01,17.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-19T04:02,2026-12-20T02:02,7596581,Morehead State Eagles vs. UNC Asheville Bulldogs,1,UNC Asheville Bulldogs,0.7,14,10.01,17.5,settled,Morehead State Eagles,0,-10.01
 Polymarket favorite,Polymarket: sports v3,2026-12-19T04:02,2026-12-20T00:02,7596678,Marshall Thundering Herd vs. South Alabama Jaguars (W),0,Marshall Thundering Herd,0.95,10,9.53,16.0,settled,Marshall Thundering Herd,1,0.48
 Polymarket favorite,Polymarket: sports v3,2026-12-19T04:17,2026-12-19T23:47,7596569,Texas Southern Tigers vs. Texas State Bobcats,1,Texas State Bobcats,0.98,10,9.81,15.2,settled,Texas State Bobcats,1,0.19
 Favorite rule,Rain,2026-12-19T05:02,,KXRAIN-26DEC19-PIT,"Will it rain in Pittsburgh on Dec 19, 2026?",NO,No rain,0.94,10,9.44,24.0,open,,,
@@ -1511,7 +1511,7 @@ Favorite rule,Rain,2026-12-19T05:02,,KXRAIN-26DEC19-DTW,"Will it rain in Detroit
 Favorite rule,Rain,2026-12-19T05:02,,KXRAIN-26DEC19-CLE,"Will it rain in Cleveland on Dec 19, 2026?",NO,No rain,0.8,12,9.74,24.0,open,,,
 Rain storm filter,Rain,2026-12-19T05:02,,KXRAIN-26DEC19-DTW,Rain in DTW on 2026-12-19,NO,No rain,0.76,13,10.05,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-19T05:07,2026-12-20T01:02,7596443,Towson Tigers vs. George Mason Patriots,1,George Mason Patriots,0.7,14,10.01,15.4,settled,George Mason Patriots,1,3.99
-Polymarket favorite,Polymarket: sports v3,2026-12-19T05:07,,7596524,McNeese State Cowboys vs. Northwestern State Demons,0,McNeese State Cowboys,0.78,12,9.49,16.4,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-19T05:07,2026-12-20T02:02,7596524,McNeese State Cowboys vs. Northwestern State Demons,0,McNeese State Cowboys,0.78,12,9.49,16.4,settled,McNeese State Cowboys,1,2.51
 Polymarket favorite,Polymarket: sports v3,2026-12-19T05:07,2026-12-20T01:47,7596549,New Orleans Privateers vs. Houston Christian Huskies,1,Houston Christian Huskies,0.77,12,9.38,16.4,settled,Houston Christian Huskies,1,2.62
 Favorite rule,Rain,2026-12-19T05:32,,KXRAIN-26DEC19-WPB,"Will it rain in West Palm Beach on Dec 19, 2026?",YES,Rain,0.76,13,10.05,23.5,open,,,
 Favorite rule,Rain,2026-12-19T06:02,,KXRAIN-26DEC19-MKE,"Will it rain in Milwaukee on Dec 19, 2026?",NO,No rain,0.98,10,9.82,24.0,open,,,
@@ -1556,7 +1556,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-19T19:02,2026-12-20T01:17,7596
 Polymarket favorite,Polymarket: sports v3,2026-12-19T19:02,2026-12-20T01:02,7596922,New Mexico State Aggies vs. CSUN Matadors (W),0,New Mexico State Aggies,0.8,12,9.72,2.0,settled,New Mexico State Aggies,1,2.28
 Polymarket favorite,Polymarket: sports v3,2026-12-19T19:02,2026-12-20T01:17,7596932,Grand Canyon Antelopes vs. Northern Arizona Lumberjacks (W),0,Grand Canyon Antelopes,0.91,10,9.14,2.0,settled,Northern Arizona Lumberjacks,0,-9.14
 Polymarket favorite,Polymarket: sports v3,2026-12-19T19:32,2026-12-20T01:17,7596918,South Carolina State Bulldogs vs. Florida A&M Rattlers (W),1,Florida A&M Rattlers,0.81,12,9.83,1.5,settled,South Carolina State Bulldogs,0,-9.83
-Polymarket favorite,Polymarket: sports v3,2026-12-19T19:32,,7596950,Montana State Bobcats vs. Oregon Ducks (W),1,Oregon Ducks,0.77,12,9.38,2.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-19T19:32,2026-12-20T02:02,7596950,Montana State Bobcats vs. Oregon Ducks (W),1,Oregon Ducks,0.77,12,9.38,2.5,settled,Montana State Bobcats,0,-9.38
 Polymarket favorite,Polymarket: sports v3,2026-12-19T19:32,,7596970,Duke Blue Devils vs. Texas Longhorns (W),1,Texas Longhorns,0.78,12,9.49,3.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-19T19:32,,7596971,Siena Saints vs. Merrimack College Warriors (W),0,Siena Saints,0.87,11,9.64,3.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-19T19:32,,7596973,San Francisco Dons vs. Idaho State Bengals (W),0,San Francisco Dons,0.82,12,9.95,5.0,open,,,
@@ -1607,3 +1607,5 @@ Polymarket favorite,Polymarket: sports v3,2026-12-20T00:32,,7625969,Kent State G
 Polymarket favorite,Polymarket: sports v3,2026-12-20T01:02,,7625909,San Diego Toreros vs. Arizona State Sun Devils,1,Arizona State Sun Devils,0.87,11,9.64,23.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-20T01:17,,7626167,Fordham Rams vs. Penn State Nittany Lions (W),1,Penn State Nittany Lions,0.74,13,9.79,15.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-20T01:32,,7625914,Nevada Wolf Pack vs. Loyola Chicago Ramblers,0,Nevada Wolf Pack,0.73,13,9.67,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-20T02:02,,7625975,Howard Bison vs. UTEP Miners,1,UTEP Miners,0.74,13,9.79,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-20T02:02,,7626191,Wichita State Shockers vs. Sam Houston Bearkats (W),1,Sam Houston Bearkats,0.76,13,10.04,16.0,open,,,

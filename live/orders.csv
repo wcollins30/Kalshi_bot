@@ -450,3 +450,6 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-20T17:32:09+00:00,demo,KXRT-AVE-40,yes,0.7,14,pb-0a8918263b7e05a2f192fefc,error,"404 {""error"":{""code"":""not_found"",""message"":""not found""}}",0,,0,,
 2026-12-20T17:47:03+00:00,demo,KXDIESELD-26DEC21-T5.025,no,0.91,10,pb-b13bb130dcc826b45aec2b1e,no_fill,,0.0,0.0,0.0,,01a29490-6dd8-7f5e-927b-a6682cf20b8e
 2026-12-20T18:02:06+00:00,demo,KXTRUMPAPPROVE-26DEC21-E37.8,no,0.98,10,pb-5e65e34c27febbc361a75741,no_fill,,0.0,0.0,0.0,,01a2949e-3918-760c-a727-54327abf7e51
+2026-12-20T18:47:09+00:00,demo,KXTSAD-26DEC20-T2600000,yes,0.81,12,pb-91c8aa93bc1458c9ca2998e1,no_fill,,0.0,0.0,0.0,,01a294c7-73c8-7c6a-b6c2-4aad1053003b
+2026-12-20T18:47:09+00:00,demo,KXTSAD-26DEC20-T2500000,yes,0.89,11,pb-33c9d15f787f8a25c7a6e3d9,no_fill,,0.0,0.0,0.0,,01a294c7-77b0-7357-b679-6f7b9eb2da02
+2026-12-20T18:47:18+00:00,demo,KXBBSINGLE-26DEC26FEL-7T10,yes,0.96,10,pb-e9add0ea05d121c9f9e62b63,no_fill,,0.0,0.0,0.0,,01a294c7-96f0-709b-8e33-263db9af3b95

@@ -1520,7 +1520,7 @@ Rain storm filter,Rain,2026-12-19T06:02,2026-12-20T13:02,KXRAIN-26DEC19-MKE,Rain
 Rain storm filter,Rain,2026-12-19T06:02,2026-12-20T13:02,KXRAIN-26DEC19-MIN,Rain in MIN on 2026-12-19,NO,No rain,0.95,10,9.54,24.0,settled,no,1,0.46
 Favorite rule,Rain,2026-12-19T06:17,2026-12-20T13:02,KXRAIN-26DEC19-ORL,"Will it rain in Orlando on Dec 19, 2026?",NO,No rain,0.9,11,9.97,22.7,settled,no,1,1.03
 Rain storm filter,Rain,2026-12-19T06:17,2026-12-20T13:02,KXRAIN-26DEC19-ORL,Rain in ORL on 2026-12-19,NO,No rain,0.9,11,9.97,22.7,settled,no,1,1.03
-Favorite rule,Rain,2026-12-19T08:02,,KXRAIN-26DEC19-SEA,"Will it rain in Seattle on Dec 19, 2026?",YES,Rain,0.95,10,9.54,24.0,open,,,
+Favorite rule,Rain,2026-12-19T08:02,2026-12-20T15:02,KXRAIN-26DEC19-SEA,"Will it rain in Seattle on Dec 19, 2026?",YES,Rain,0.95,10,9.54,24.0,settled,yes,1,0.46
 Favorite rule,Rain,2026-12-19T11:47,2026-12-20T13:02,KXRAIN-26DEC19-PHIL,"Will it rain in Philadelphia on Dec 19, 2026?",NO,No rain,0.98,10,9.82,17.2,settled,no,1,0.18
 Rain storm filter,Rain,2026-12-19T11:47,2026-12-20T13:02,KXRAIN-26DEC19-PHIL,Rain in PHIL on 2026-12-19,NO,No rain,0.98,10,9.82,17.2,settled,no,1,0.18
 Polymarket favorite,Polymarket: culture,2026-12-19T12:02,,6439061,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be between 300m and 340m?",NO,No,0.98,10,9.8,24.0,open,,,
@@ -1591,7 +1591,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-19T21:02,,7625916,Houston Coug
 Polymarket favorite,Polymarket: sports v3,2026-12-19T21:02,,7625923,Northern Kentucky Norse vs. Harvard Crimson,1,Harvard Crimson,0.76,13,10.04,24.0,open,,,
 Favorite rule,Trump approval,2026-12-19T21:32,,KXTRUMPAPPROVE-26DEC20-E37.4,"Will Trump's RCP approval average be exactly 37.4 on Dec 20, 2026?",NO,NO,0.98,10,9.82,20.4,open,,,
 Favorite rule,Trump approval,2026-12-19T21:47,,KXTRUMPAPPROVE-26DEC20-E37.5,"Will Trump's RCP approval average be exactly 37.5 on Dec 20, 2026?",NO,NO,0.98,10,9.82,20.2,open,,,
-Gas trader,Gas daily (national),2026-12-19T22:01,,KXAAAGASD-26DEC20-3.3400,Above 3.3400,YES,YES,0.98,10,9.82,,open,,,
+Gas trader,Gas daily (national),2026-12-19T22:01,2026-12-20T15:01,KXAAAGASD-26DEC20-3.3400,Above 3.3400,YES,YES,0.98,10,9.82,,settled,yes,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-19T22:02,,7625930,Idaho State Bengals vs. North Dakota State Bison,1,North Dakota State Bison,0.72,13,9.54,21.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-19T22:02,,7625938,Niagara Purple Eagles vs. Duquesne Dukes,1,Duquesne Dukes,0.92,10,9.24,21.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-19T22:02,,7625944,Portland State Vikings vs. Oregon Ducks,1,Oregon Ducks,0.91,10,9.14,23.5,open,,,
@@ -1684,3 +1684,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-20T14:47,,5220488,Al Riyadh Sa
 Polymarket favorite,Polymarket: sports v3,2026-12-20T14:47,,5220493,Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Both Teams to Score in First Half,NO,No,0.88,11,9.75,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-20T14:47,,5220496,Al Riyadh Saudi Club vs. Al Hilal Saudi Club: 1st Half O/U 2.5,1,Under,0.77,12,9.38,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-20T14:47,,5220497,Al Riyadh Saudi Club vs. Al Hilal Saudi Club: 1st Half O/U 3.5,1,Under,0.92,10,9.24,24.0,open,,,
+Favorite rule,Rotten Tomatoes,2026-12-20T15:02,,KXRT-AVE-39,Avengers: Doomsday Rotten Tomatoes score? | Above 39,YES,YES,0.95,10,9.54,24.0,open,,,
+Favorite rule,Rotten Tomatoes,2026-12-20T15:02,,KXRT-AVE-41,Avengers: Doomsday Rotten Tomatoes score? | Above 41,NO,NO,0.91,10,9.16,24.0,open,,,
+Favorite rule,Rotten Tomatoes,2026-12-20T15:02,,KXRT-DUNE-77,Dune: Part Three Rotten Tomatoes score? | Above 77,NO,NO,0.94,10,9.44,24.0,open,,,
+Favorite rule,KXBBSINGLE,2026-12-20T15:02,,KXBBSINGLE-26DEC26BOS-21T30,"Will ""Boston"" rank No. 21–30 on Billboard Hot 100? | Between 21–30",YES,YES,0.98,10,9.82,24.0,open,,,

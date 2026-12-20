@@ -1473,7 +1473,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-18T23:02,,7596435,San Francisc
 Polymarket favorite,Polymarket: sports v3,2026-12-18T23:02,2026-12-19T21:17,7596438,Chicago State Cougars vs. South Dakota Coyotes,1,South Dakota Coyotes,0.77,12,9.38,20.0,settled,South Dakota Coyotes,1,2.62
 Polymarket favorite,Polymarket: sports v3,2026-12-18T23:02,,7596440,Sacramento State Hornets vs. Fresno State Bulldogs,1,Fresno State Bulldogs,0.74,13,9.79,22.5,open,,,
 Gas trader,Gas daily (national),2026-12-18T23:16,2026-12-19T15:01,KXAAAGASD-26DEC19-3.3550,Above 3.3550,NO,NO,0.98,10,9.82,,settled,no,1,0.18
-Polymarket favorite,Polymarket: sports v3,2026-12-18T23:32,,7596368,Bellarmine Knights vs. Austin Peay Governors,1,Austin Peay Governors,0.71,14,10.14,20.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-18T23:32,2026-12-20T00:17,7596368,Bellarmine Knights vs. Austin Peay Governors,1,Austin Peay Governors,0.71,14,10.14,20.5,settled,Bellarmine Knights,0,-10.14
 Polymarket favorite,Polymarket: sports v3,2026-12-18T23:32,,7596428,Arkansas Razorbacks vs. Arizona Wildcats,1,Arizona Wildcats,0.75,13,9.91,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-18T23:32,2026-12-19T23:17,7596442,Coppin State Eagles vs. Saint Joseph's Hawks,1,Saint Joseph's Hawks,0.98,10,9.81,19.5,settled,Saint Joseph's Hawks,1,0.19
 Polymarket favorite,Polymarket: sports v3,2026-12-18T23:32,2026-12-19T22:17,7596446,Monmouth Hawks vs. Penn Quakers,1,Penn Quakers,0.81,12,9.83,5.5,settled,Penn Quakers,1,2.17
@@ -1483,7 +1483,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-19T00:02,,7596456,Wisconsin Ba
 Polymarket favorite,Polymarket: sports v3,2026-12-19T00:02,,7596488,Alabama A&M Bulldogs vs. Tennessee State Tigers,1,Tennessee State Tigers,0.92,10,9.24,20.5,open,,,
 Favorite rule,Trump approval,2026-12-19T00:32,2026-12-19T18:02,KXTRUMPAPPROVE-26DEC19-E37.6,"Will Trump's RCP approval average be exactly 37.6 on Dec 19, 2026?",YES,YES,0.83,12,10.08,17.4,settled,yes,1,1.92
 Polymarket favorite,Polymarket: sports v3,2026-12-19T00:47,,7596463,Xavier Musketeers vs. Marquette Golden Eagles,1,Marquette Golden Eagles,0.75,13,9.91,22.7,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-19T01:02,,7596376,Georgia Southern Eagles vs. Arkansas State Red Wolves,1,Arkansas State Red Wolves,0.87,11,9.64,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-19T01:02,2026-12-20T00:17,7596376,Georgia Southern Eagles vs. Arkansas State Red Wolves,1,Arkansas State Red Wolves,0.87,11,9.64,24.0,settled,Arkansas State Red Wolves,1,1.36
 Polymarket favorite,Polymarket: sports v3,2026-12-19T01:02,,7596499,Queens (NC) Royals vs. North Alabama Lions,0,Queens (NC) Royals,0.71,14,10.14,20.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-19T01:02,2026-12-19T23:17,7596508,Radford Highlanders vs. UNCW Seahawks,1,UNCW Seahawks,0.85,11,9.43,18.0,settled,UNCW Seahawks,1,1.57
 Polymarket favorite,Polymarket: sports v3,2026-12-19T01:17,,7596436,Wyoming Cowboys vs. Portland Pilots,0,Wyoming Cowboys,0.81,12,9.83,23.7,open,,,
@@ -1492,7 +1492,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-19T01:32,,7596397,UNCG Spartan
 Polymarket favorite,Polymarket: sports v3,2026-12-19T01:32,,7596474,DePaul Blue Demons vs. St. John's Red Storm,1,St. John's Red Storm,0.88,11,9.75,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-19T02:02,,7596366,Cincinnati Bearcats vs. Clemson Tigers,0,Cincinnati Bearcats,0.76,13,10.04,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-19T02:02,,7596437,Bakersfield Roadrunners vs. Loyola Marymount Lions,1,Loyola Marymount Lions,0.75,13,9.91,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-19T02:02,,7596509,Morgan State Bears vs. Longwood Lancers,1,Longwood Lancers,0.9,11,9.96,18.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-19T02:02,2026-12-20T00:17,7596509,Morgan State Bears vs. Longwood Lancers,1,Longwood Lancers,0.9,11,9.96,18.0,settled,Longwood Lancers,1,1.04
 Polymarket favorite,Polymarket: sports v3,2026-12-19T02:02,2026-12-19T22:32,7596514,Murray State Racers vs. Indiana State Sycamores,0,Murray State Racers,0.92,10,9.24,16.0,settled,Murray State Racers,1,0.76
 Polymarket favorite,Polymarket: sports v3,2026-12-19T02:32,2026-12-19T23:02,7596365,Eastern Michigan Eagles vs. Louisville Cardinals,1,Louisville Cardinals,0.979,10,9.8,16.0,settled,Louisville Cardinals,1,0.2
 Polymarket favorite,Polymarket: sports v3,2026-12-19T02:32,2026-12-19T22:17,7596372,South Carolina Gamecocks vs. Maryland Terrapins,1,Maryland Terrapins,0.7,14,10.01,15.5,settled,South Carolina Gamecocks,0,-10.01
@@ -1543,7 +1543,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-19T17:32,2026-12-19T23:17,7596
 Favorite rule,KXALBUMEQUIV,2026-12-19T17:47,,KXALBUMEQUIV-GTA626DEC17-40K,Will Grand Theft Auto VI: Original Score by Justice & Grand Theft Auto VI have above 40000 Album Equ,YES,YES,0.97,10,9.73,21.2,open,,,
 Favorite rule,KXALBUMEQUIV,2026-12-19T18:02,,KXALBUMEQUIV-DIR26DEC17-5K,Will DIRTY BLONDE: CHEMICAL CUT by Bebe Rexha have above 5000 Album Equivalent Units during the Dece,NO,NO,0.98,10,9.82,21.0,open,,,
 Favorite rule,KXALBUMEQUIV,2026-12-19T18:32,,KXALBUMEQUIV-GTA626DEC17-38K,Will Grand Theft Auto VI: Original Score by Justice & Grand Theft Auto VI have above 38000 Album Equ,YES,YES,0.97,10,9.73,20.5,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-19T18:32,,7596688,James Madison Dukes vs. Louisiana-Monroe Warhawks (W),0,James Madison Dukes,0.97,10,9.71,1.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-19T18:32,2026-12-20T00:17,7596688,James Madison Dukes vs. Louisiana-Monroe Warhawks (W),0,James Madison Dukes,0.97,10,9.71,1.5,settled,James Madison Dukes,1,0.29
 Gas trader,Gas state change,2026-12-19T19:01,,KXAAAGASCDID-26DEC20-LD,:: $3.1424/gal or less,NO,NO,0.9,11,9.97,,open,,,
 Gas trader,Gas state change,2026-12-19T19:01,,KXAAAGASCDND-26DEC20-LD,:: $3.0236/gal or less,NO,NO,0.98,10,9.82,,open,,,
 Gas trader,Gas state change,2026-12-19T19:01,,KXAAAGASCDNH-26DEC20-LD,:: $3.3629/gal or less,NO,NO,0.98,10,9.82,,open,,,
@@ -1601,3 +1601,4 @@ Polymarket favorite,Polymarket: sports v3,2026-12-19T22:32,,7625917,New Haven Ch
 Polymarket favorite,Polymarket: sports v3,2026-12-19T22:32,,7625958,Lehigh Mountain Hawks vs. Florida International Golden Panthers,1,Florida International Golden Panthers,0.82,12,9.95,20.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-19T23:02,,7625957,North Dakota Fighting Hawks vs. Montana State Bobcats,1,Montana State Bobcats,0.84,11,9.33,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-19T23:32,,7626166,Loyola Chicago Ramblers vs. Southern Indiana Screaming Eagles (W),1,Southern Indiana Screaming Eagles,0.92,10,9.24,19.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-20T00:17,,7625924,Utah Tech Trailblazers vs. Cal State Fullerton Titans,1,Cal State Fullerton Titans,0.75,13,9.91,21.7,open,,,

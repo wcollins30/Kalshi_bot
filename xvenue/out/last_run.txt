@@ -1,3 +1,3 @@
-2026-12-20T01:00+00:00 polymarket=20610 kalshi=18540 pairs=102 locked_edge>0=8
+2026-12-20T01:03+00:00 polymarket=20299 kalshi=18554 pairs=105 locked_edge>0=6
 sample kalshi: Pittsburgh wins Pittsburgh || Carolina wins Carolina || Tampa Bay wins Tampa Bay || Atlanta wins Atlanta || Washington wins Washington
-sample polymarket: Seahawks vs. Eagles  || Spread: Seahawks (-1.5) Spread -1.5 || Spread: Seahawks (-2.5) Spread -2.5 || Spread: Seahawks (-3.5) Spread -3.5 || Spread: Seahawks (-4.5) Spread -4.5
+sample polymarket: Seahawks vs. Eagles  || Seahawks vs. Eagles: 2H Moneyline 2H Moneyline || Spread: Seahawks (-1.5) Spread -1.5 || Spread: Seahawks (-2.5) Spread -2.5 || Spread: Seahawks (-3.5) Spread -3.5

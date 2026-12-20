@@ -1688,3 +1688,6 @@ Favorite rule,Rotten Tomatoes,2026-12-20T15:02,,KXRT-AVE-39,Avengers: Doomsday R
 Favorite rule,Rotten Tomatoes,2026-12-20T15:02,,KXRT-AVE-41,Avengers: Doomsday Rotten Tomatoes score? | Above 41,NO,NO,0.91,10,9.16,24.0,open,,,
 Favorite rule,Rotten Tomatoes,2026-12-20T15:02,,KXRT-DUNE-77,Dune: Part Three Rotten Tomatoes score? | Above 77,NO,NO,0.94,10,9.44,24.0,open,,,
 Favorite rule,KXBBSINGLE,2026-12-20T15:02,,KXBBSINGLE-26DEC26BOS-21T30,"Will ""Boston"" rank No. 21–30 on Billboard Hot 100? | Between 21–30",YES,YES,0.98,10,9.82,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-20T15:33,,5215054,Al Riyadh Saudi Club vs. Al Hilal Saudi Club: O/U 7.5 Total Corners,0,Over,0.84,11,9.33,23.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-20T15:33,,5215072,Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Riyadh Saudi Club O/U 4.5 Corners,1,Under,0.83,12,10.06,23.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-20T15:33,,5215076,Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Hilal Saudi Club O/U 4.5 Corners,0,Over,0.88,11,9.75,23.2,open,,,

@@ -1559,7 +1559,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-19T19:32,2026-12-20T01:17,7596
 Polymarket favorite,Polymarket: sports v3,2026-12-19T19:32,2026-12-20T02:02,7596950,Montana State Bobcats vs. Oregon Ducks (W),1,Oregon Ducks,0.77,12,9.38,2.5,settled,Montana State Bobcats,0,-9.38
 Polymarket favorite,Polymarket: sports v3,2026-12-19T19:32,2026-12-20T03:32,7596970,Duke Blue Devils vs. Texas Longhorns (W),1,Texas Longhorns,0.78,12,9.49,3.5,settled,Texas Longhorns,1,2.51
 Polymarket favorite,Polymarket: sports v3,2026-12-19T19:32,2026-12-20T03:02,7596971,Siena Saints vs. Merrimack College Warriors (W),0,Siena Saints,0.87,11,9.64,3.5,settled,Siena Saints,1,1.36
-Polymarket favorite,Polymarket: sports v3,2026-12-19T19:32,,7596973,San Francisco Dons vs. Idaho State Bengals (W),0,San Francisco Dons,0.82,12,9.95,5.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-19T19:32,2026-12-20T14:17,7596973,San Francisco Dons vs. Idaho State Bengals (W),0,San Francisco Dons,0.82,12,9.95,5.0,settled,San Francisco Dons,1,2.05
 Polymarket favorite,Polymarket: sports v3,2026-12-19T19:32,2026-12-20T07:17,7596980,Oregon State Beavers vs. Ball State Cardinals (W),0,Oregon State Beavers,0.7,14,10.01,7.5,settled,Oregon State Beavers,1,3.99
 Gas trader,Gas state change,2026-12-19T19:46,2026-12-20T09:01,KXAAAGASCDNC-26DEC20-MC,:: Above $3.1661 and below $3.1761/gal,NO,NO,0.96,10,9.63,,settled,no,1,0.37
 Gas trader,Gas state change,2026-12-19T20:01,2026-12-20T09:01,KXAAAGASCDGA-26DEC20-SD,:: Above $2.8508 through $2.8608/gal,YES,YES,0.92,10,9.26,,settled,yes,1,0.74
@@ -1661,3 +1661,4 @@ Polymarket favorite,Polymarket: sports v3,2026-12-20T12:19,,7625912,Army Black K
 Favorite rule,TSA weekly,2026-12-20T12:32,,KXTSAW-26DEC20-A2.45,Will more than 2450000 people be **screened by the TSA** on average this week? | 2.45 million,NO,NO,0.84,11,9.35,16.4,open,,,
 Favorite rule,Diesel,2026-12-20T13:32,,KXDIESELD-26DEC21-T5.030,"Will Diesel Price on December 21, 2026 be above $5.030?",NO,NO,0.96,10,9.63,15.4,open,,,
 Favorite rule,Diesel,2026-12-20T13:32,,KXDIESELD-26DEC21-T5.020,"Will Diesel Price on December 21, 2026 be above $5.020?",YES,YES,0.92,10,9.26,15.4,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-20T14:17,,7625908,Southern Jaguars vs. California Golden Bears,1,California Golden Bears,0.979,10,9.8,5.7,open,,,

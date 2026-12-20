@@ -1506,23 +1506,23 @@ Polymarket favorite,Polymarket: sports v3,2026-12-19T04:02,2026-12-20T06:17,7596
 Polymarket favorite,Polymarket: sports v3,2026-12-19T04:02,2026-12-20T02:02,7596581,Morehead State Eagles vs. UNC Asheville Bulldogs,1,UNC Asheville Bulldogs,0.7,14,10.01,17.5,settled,Morehead State Eagles,0,-10.01
 Polymarket favorite,Polymarket: sports v3,2026-12-19T04:02,2026-12-20T00:02,7596678,Marshall Thundering Herd vs. South Alabama Jaguars (W),0,Marshall Thundering Herd,0.95,10,9.53,16.0,settled,Marshall Thundering Herd,1,0.48
 Polymarket favorite,Polymarket: sports v3,2026-12-19T04:17,2026-12-19T23:47,7596569,Texas Southern Tigers vs. Texas State Bobcats,1,Texas State Bobcats,0.98,10,9.81,15.2,settled,Texas State Bobcats,1,0.19
-Favorite rule,Rain,2026-12-19T05:02,,KXRAIN-26DEC19-PIT,"Will it rain in Pittsburgh on Dec 19, 2026?",NO,No rain,0.94,10,9.44,24.0,open,,,
-Favorite rule,Rain,2026-12-19T05:02,,KXRAIN-26DEC19-DTW,"Will it rain in Detroit on Dec 19, 2026?",NO,No rain,0.76,13,10.05,24.0,open,,,
-Favorite rule,Rain,2026-12-19T05:02,,KXRAIN-26DEC19-CLE,"Will it rain in Cleveland on Dec 19, 2026?",NO,No rain,0.8,12,9.74,24.0,open,,,
-Rain storm filter,Rain,2026-12-19T05:02,,KXRAIN-26DEC19-DTW,Rain in DTW on 2026-12-19,NO,No rain,0.76,13,10.05,24.0,open,,,
+Favorite rule,Rain,2026-12-19T05:02,2026-12-20T13:02,KXRAIN-26DEC19-PIT,"Will it rain in Pittsburgh on Dec 19, 2026?",NO,No rain,0.94,10,9.44,24.0,settled,no,1,0.56
+Favorite rule,Rain,2026-12-19T05:02,2026-12-20T13:02,KXRAIN-26DEC19-DTW,"Will it rain in Detroit on Dec 19, 2026?",NO,No rain,0.76,13,10.05,24.0,settled,no,1,2.95
+Favorite rule,Rain,2026-12-19T05:02,2026-12-20T13:02,KXRAIN-26DEC19-CLE,"Will it rain in Cleveland on Dec 19, 2026?",NO,No rain,0.8,12,9.74,24.0,settled,no,1,2.26
+Rain storm filter,Rain,2026-12-19T05:02,2026-12-20T13:02,KXRAIN-26DEC19-DTW,Rain in DTW on 2026-12-19,NO,No rain,0.76,13,10.05,24.0,settled,no,1,2.95
 Polymarket favorite,Polymarket: sports v3,2026-12-19T05:07,2026-12-20T01:02,7596443,Towson Tigers vs. George Mason Patriots,1,George Mason Patriots,0.7,14,10.01,15.4,settled,George Mason Patriots,1,3.99
 Polymarket favorite,Polymarket: sports v3,2026-12-19T05:07,2026-12-20T02:02,7596524,McNeese State Cowboys vs. Northwestern State Demons,0,McNeese State Cowboys,0.78,12,9.49,16.4,settled,McNeese State Cowboys,1,2.51
 Polymarket favorite,Polymarket: sports v3,2026-12-19T05:07,2026-12-20T01:47,7596549,New Orleans Privateers vs. Houston Christian Huskies,1,Houston Christian Huskies,0.77,12,9.38,16.4,settled,Houston Christian Huskies,1,2.62
-Favorite rule,Rain,2026-12-19T05:32,,KXRAIN-26DEC19-WPB,"Will it rain in West Palm Beach on Dec 19, 2026?",YES,Rain,0.76,13,10.05,23.5,open,,,
-Favorite rule,Rain,2026-12-19T06:02,,KXRAIN-26DEC19-MKE,"Will it rain in Milwaukee on Dec 19, 2026?",NO,No rain,0.98,10,9.82,24.0,open,,,
-Favorite rule,Rain,2026-12-19T06:02,,KXRAIN-26DEC19-MIN,"Will it rain in Minneapolis on Dec 19, 2026?",NO,No rain,0.95,10,9.54,24.0,open,,,
-Rain storm filter,Rain,2026-12-19T06:02,,KXRAIN-26DEC19-MKE,Rain in MKE on 2026-12-19,NO,No rain,0.98,10,9.82,24.0,open,,,
-Rain storm filter,Rain,2026-12-19T06:02,,KXRAIN-26DEC19-MIN,Rain in MIN on 2026-12-19,NO,No rain,0.95,10,9.54,24.0,open,,,
-Favorite rule,Rain,2026-12-19T06:17,,KXRAIN-26DEC19-ORL,"Will it rain in Orlando on Dec 19, 2026?",NO,No rain,0.9,11,9.97,22.7,open,,,
-Rain storm filter,Rain,2026-12-19T06:17,,KXRAIN-26DEC19-ORL,Rain in ORL on 2026-12-19,NO,No rain,0.9,11,9.97,22.7,open,,,
+Favorite rule,Rain,2026-12-19T05:32,2026-12-20T13:02,KXRAIN-26DEC19-WPB,"Will it rain in West Palm Beach on Dec 19, 2026?",YES,Rain,0.76,13,10.05,23.5,settled,yes,1,2.95
+Favorite rule,Rain,2026-12-19T06:02,2026-12-20T13:02,KXRAIN-26DEC19-MKE,"Will it rain in Milwaukee on Dec 19, 2026?",NO,No rain,0.98,10,9.82,24.0,settled,no,1,0.18
+Favorite rule,Rain,2026-12-19T06:02,2026-12-20T13:02,KXRAIN-26DEC19-MIN,"Will it rain in Minneapolis on Dec 19, 2026?",NO,No rain,0.95,10,9.54,24.0,settled,no,1,0.46
+Rain storm filter,Rain,2026-12-19T06:02,2026-12-20T13:02,KXRAIN-26DEC19-MKE,Rain in MKE on 2026-12-19,NO,No rain,0.98,10,9.82,24.0,settled,no,1,0.18
+Rain storm filter,Rain,2026-12-19T06:02,2026-12-20T13:02,KXRAIN-26DEC19-MIN,Rain in MIN on 2026-12-19,NO,No rain,0.95,10,9.54,24.0,settled,no,1,0.46
+Favorite rule,Rain,2026-12-19T06:17,2026-12-20T13:02,KXRAIN-26DEC19-ORL,"Will it rain in Orlando on Dec 19, 2026?",NO,No rain,0.9,11,9.97,22.7,settled,no,1,1.03
+Rain storm filter,Rain,2026-12-19T06:17,2026-12-20T13:02,KXRAIN-26DEC19-ORL,Rain in ORL on 2026-12-19,NO,No rain,0.9,11,9.97,22.7,settled,no,1,1.03
 Favorite rule,Rain,2026-12-19T08:02,,KXRAIN-26DEC19-SEA,"Will it rain in Seattle on Dec 19, 2026?",YES,Rain,0.95,10,9.54,24.0,open,,,
-Favorite rule,Rain,2026-12-19T11:47,,KXRAIN-26DEC19-PHIL,"Will it rain in Philadelphia on Dec 19, 2026?",NO,No rain,0.98,10,9.82,17.2,open,,,
-Rain storm filter,Rain,2026-12-19T11:47,,KXRAIN-26DEC19-PHIL,Rain in PHIL on 2026-12-19,NO,No rain,0.98,10,9.82,17.2,open,,,
+Favorite rule,Rain,2026-12-19T11:47,2026-12-20T13:02,KXRAIN-26DEC19-PHIL,"Will it rain in Philadelphia on Dec 19, 2026?",NO,No rain,0.98,10,9.82,17.2,settled,no,1,0.18
+Rain storm filter,Rain,2026-12-19T11:47,2026-12-20T13:02,KXRAIN-26DEC19-PHIL,Rain in PHIL on 2026-12-19,NO,No rain,0.98,10,9.82,17.2,settled,no,1,0.18
 Polymarket favorite,Polymarket: culture,2026-12-19T12:02,,6439061,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be between 300m and 340m?",NO,No,0.98,10,9.8,24.0,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-19T12:02,,6439062,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be between 340m and 360m?",NO,No,0.848,11,9.34,24.0,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-19T12:02,,6439064,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be at least 400m?",NO,No,0.953,10,9.53,24.0,open,,,
@@ -1619,7 +1619,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-20T04:03,,7626196,Duquesne Duk
 Polymarket favorite,Polymarket: sports v3,2026-12-20T04:03,,7626210,Florida State Seminoles vs. Indiana Hoosiers (W),1,Indiana Hoosiers,0.79,12,9.61,13.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-20T04:03,,7626222,Cornell Big Red vs. Monmouth Hawks (W),1,Monmouth Hawks,0.92,10,9.24,13.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-20T04:03,,7626225,Cincinnati Bearcats vs. TCU Horned Frogs (W),1,TCU Horned Frogs,0.949,10,9.52,15.9,open,,,
-Favorite rule,Rain,2026-12-20T04:32,,KXRAIN-26DEC19-SATX,"Will it rain in San Antonio on Dec 19, 2026?",NO,No rain,0.96,10,9.63,1.5,open,,,
+Favorite rule,Rain,2026-12-20T04:32,2026-12-20T13:02,KXRAIN-26DEC19-SATX,"Will it rain in San Antonio on Dec 19, 2026?",NO,No rain,0.96,10,9.63,1.5,settled,no,1,0.37
 Gas trader,Gas weekly,2026-12-20T05:01,,KXAAAGASW-26DEC21-3.3400,Above 3.3400,NO,NO,0.71,14,10.15,,open,,,
 Favorite rule,Rain,2026-12-20T05:02,,KXRAIN-26DEC20-WPB,"Will it rain in West Palm Beach on Dec 20, 2026?",NO,No rain,0.98,10,9.82,24.0,open,,,
 Favorite rule,Rain,2026-12-20T05:02,,KXRAIN-26DEC20-PVD,"Will it rain in Providence on Dec 20, 2026?",NO,No rain,0.97,10,9.73,24.0,open,,,

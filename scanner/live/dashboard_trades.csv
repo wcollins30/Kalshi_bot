@@ -1586,13 +1586,13 @@ Gas trader,Gas state change,2026-12-19T21:01,2026-12-20T09:01,KXAAAGASCDNH-26DEC
 Gas trader,Gas state change,2026-12-19T21:01,2026-12-20T14:46,KXAAAGASCDSD-26DEC20-MC,:: Up or down less than 0.5¢/gal,NO,NO,0.93,10,9.35,,settled,no,1,0.65
 Gas trader,Gas state change,2026-12-19T21:01,2026-12-20T09:01,KXAAAGASCDTN-26DEC20-LD,:: $3.0177/gal or less,NO,NO,0.95,10,9.54,,settled,no,1,0.46
 Polymarket favorite,Polymarket: sports v3,2026-12-19T21:02,2026-12-20T22:17,7625907,Northwestern Wildcats vs. Oklahoma State Cowboys,1,Oklahoma State Cowboys,0.93,10,9.34,21.0,settled,Oklahoma State Cowboys,1,0.66
-Polymarket favorite,Polymarket: sports v3,2026-12-19T21:02,,7625915,Central Connecticut State Blue Devils vs. Fordham Rams,1,Fordham Rams,0.94,10,9.43,22.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-19T21:02,2026-12-20T23:02,7625915,Central Connecticut State Blue Devils vs. Fordham Rams,1,Fordham Rams,0.94,10,9.43,22.0,settled,Fordham Rams,1,0.57
 Polymarket favorite,Polymarket: sports v3,2026-12-19T21:02,2026-12-20T22:32,7625916,Houston Cougars vs. Florida State Seminoles,0,Houston Cougars,0.88,11,9.75,21.0,settled,Houston Cougars,1,1.25
 Polymarket favorite,Polymarket: sports v3,2026-12-19T21:02,,7625923,Northern Kentucky Norse vs. Harvard Crimson,1,Harvard Crimson,0.76,13,10.04,24.0,open,,,
 Favorite rule,Trump approval,2026-12-19T21:32,2026-12-20T19:47,KXTRUMPAPPROVE-26DEC20-E37.4,"Will Trump's RCP approval average be exactly 37.4 on Dec 20, 2026?",NO,NO,0.98,10,9.82,20.4,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-19T21:47,2026-12-20T19:47,KXTRUMPAPPROVE-26DEC20-E37.5,"Will Trump's RCP approval average be exactly 37.5 on Dec 20, 2026?",NO,NO,0.98,10,9.82,20.2,settled,no,1,0.18
 Gas trader,Gas daily (national),2026-12-19T22:01,2026-12-20T15:01,KXAAAGASD-26DEC20-3.3400,Above 3.3400,YES,YES,0.98,10,9.82,,settled,yes,1,0.18
-Polymarket favorite,Polymarket: sports v3,2026-12-19T22:02,,7625930,Idaho State Bengals vs. North Dakota State Bison,1,North Dakota State Bison,0.72,13,9.54,21.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-19T22:02,2026-12-20T23:02,7625930,Idaho State Bengals vs. North Dakota State Bison,1,North Dakota State Bison,0.72,13,9.54,21.0,settled,North Dakota State Bison,1,3.46
 Polymarket favorite,Polymarket: sports v3,2026-12-19T22:02,,7625938,Niagara Purple Eagles vs. Duquesne Dukes,1,Duquesne Dukes,0.92,10,9.24,21.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-19T22:02,,7625944,Portland State Vikings vs. Oregon Ducks,1,Oregon Ducks,0.91,10,9.14,23.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-19T22:02,,7625951,Bethune-Cookman Wildcats vs. North Texas Mean Green,1,North Texas Mean Green,0.82,12,9.95,23.0,open,,,

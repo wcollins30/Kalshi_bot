@@ -548,3 +548,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-20T15:02:01+00:00,KXRT,KXRT-AVE,KXRT-AVE-41,Avengers: Doomsday Rotten Tomatoes score? | Above 41,NO,0.91,10,0.06,9.16,810.91,0.01,24.0,open,,,,,,,
 2026-12-20T15:02:01+00:00,KXRT,KXRT-DUNE,KXRT-DUNE-77,Dune: Part Three Rotten Tomatoes score? | Above 77,NO,0.94,10,0.04,9.44,11.0,0.01,24.0,open,,,,,,,
 2026-12-20T15:02:01+00:00,KXBBSINGLE,KXBBSINGLE-26DEC26BOS,KXBBSINGLE-26DEC26BOS-21T30,"Will ""Boston"" rank No. 21–30 on Billboard Hot 100? | Between 21–30",YES,0.98,10,0.02,9.82,12.99,0.01,24.0,open,,,,,,,
+2026-12-20T16:02:00+00:00,KXBBSINGLE,KXBBSINGLE-26DEC26FEL,KXBBSINGLE-26DEC26FEL-11T15,"Will ""Feliz Navidad"" rank No. 11–15 on Billboard Hot 100? | Between 11–15",NO,0.97,10,0.03,9.73,17.0,0.05,23.0,open,,,,,,,

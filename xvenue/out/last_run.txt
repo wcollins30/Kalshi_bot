@@ -1,3 +1,3 @@
-2026-12-20T15:13+00:00 polymarket=20136 kalshi=18522 pairs=187 locked_edge>0=7
+2026-12-20T15:16+00:00 polymarket=20265 kalshi=18512 pairs=201 locked_edge>0=7
 sample kalshi: Pittsburgh wins Pittsburgh || Carolina wins Carolina || Tampa Bay wins Tampa Bay || Atlanta wins Atlanta || Washington wins Washington
 sample polymarket: Will Sunderland AFC win on 2026-12-20? Sunderland AFC || Will Sunderland AFC vs. Crystal Palace FC end in a draw? Draw (Sunderland AFC vs || Will Crystal Palace FC win on 2026-12-20? Crystal Palace FC || Spread: Venezia FC (-1.5) Venezia FC (-1.5) || Spread: AC Monza (-1.5) AC Monza (-1.5)

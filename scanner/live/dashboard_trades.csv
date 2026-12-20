@@ -1557,7 +1557,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-19T19:02,2026-12-20T01:02,7596
 Polymarket favorite,Polymarket: sports v3,2026-12-19T19:02,2026-12-20T01:17,7596932,Grand Canyon Antelopes vs. Northern Arizona Lumberjacks (W),0,Grand Canyon Antelopes,0.91,10,9.14,2.0,settled,Northern Arizona Lumberjacks,0,-9.14
 Polymarket favorite,Polymarket: sports v3,2026-12-19T19:32,2026-12-20T01:17,7596918,South Carolina State Bulldogs vs. Florida A&M Rattlers (W),1,Florida A&M Rattlers,0.81,12,9.83,1.5,settled,South Carolina State Bulldogs,0,-9.83
 Polymarket favorite,Polymarket: sports v3,2026-12-19T19:32,2026-12-20T02:02,7596950,Montana State Bobcats vs. Oregon Ducks (W),1,Oregon Ducks,0.77,12,9.38,2.5,settled,Montana State Bobcats,0,-9.38
-Polymarket favorite,Polymarket: sports v3,2026-12-19T19:32,,7596970,Duke Blue Devils vs. Texas Longhorns (W),1,Texas Longhorns,0.78,12,9.49,3.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-19T19:32,2026-12-20T03:32,7596970,Duke Blue Devils vs. Texas Longhorns (W),1,Texas Longhorns,0.78,12,9.49,3.5,settled,Texas Longhorns,1,2.51
 Polymarket favorite,Polymarket: sports v3,2026-12-19T19:32,2026-12-20T03:02,7596971,Siena Saints vs. Merrimack College Warriors (W),0,Siena Saints,0.87,11,9.64,3.5,settled,Siena Saints,1,1.36
 Polymarket favorite,Polymarket: sports v3,2026-12-19T19:32,,7596973,San Francisco Dons vs. Idaho State Bengals (W),0,San Francisco Dons,0.82,12,9.95,5.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-19T19:32,,7596980,Oregon State Beavers vs. Ball State Cardinals (W),0,Oregon State Beavers,0.7,14,10.01,7.5,open,,,
@@ -1611,3 +1611,4 @@ Polymarket favorite,Polymarket: sports v3,2026-12-20T02:02,,7625975,Howard Bison
 Polymarket favorite,Polymarket: sports v3,2026-12-20T02:02,,7626191,Wichita State Shockers vs. Sam Houston Bearkats (W),1,Sam Houston Bearkats,0.76,13,10.04,16.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-20T02:47,,7626158,California Golden Bears vs. Nebraska Cornhuskers (W),1,Nebraska Cornhuskers,0.79,12,9.61,20.2,open,,,
 Favorite rule,KXALBUMEQUIV,2026-12-20T03:02,,KXALBUMEQUIV-GTA626DEC17-60K,Will Grand Theft Auto VI: Original Score by Justice & Grand Theft Auto VI have above 60000 Album Equ,NO,NO,0.98,10,9.82,12.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-20T03:32,,7626184,UC Davis Aggies vs. Harvard Crimson (W),1,Harvard Crimson,0.979,10,9.8,13.5,open,,,

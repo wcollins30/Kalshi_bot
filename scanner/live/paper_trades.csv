@@ -532,3 +532,8 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-20T05:02:00+00:00,KXTSAW,KXTSAW-26DEC20,KXTSAW-26DEC20-A2.40,Will more than 2400000 people be **screened by the TSA** on average this week? | 2.4 million,YES,0.86,11,0.1,9.56,241.0,0.03,23.9,open,,,,,,,
 2026-12-20T05:32:01+00:00,KXALBUMEQUIV,KXALBUMEQUIV-GTA626DEC17,KXALBUMEQUIV-GTA626DEC17-140K,Will Grand Theft Auto VI: Original Score by Justice & Grand Theft Auto VI have above 140000 Album Eq,NO,0.98,10,0.02,9.82,102.0,0.03,9.5,open,,,,,,,
 2026-12-20T05:47:01+00:00,KXALBUMEQUIV,KXALBUMEQUIV-ETE26DEC17,KXALBUMEQUIV-ETE26DEC17-40K,Will the eternal sunshine tour live by Ariana Grande have above 40000 Album Equivalent Units during ,NO,0.93,10,0.05,9.35,106.0,0.01,9.2,open,,,,,,,
+2026-12-20T06:02:00+00:00,KXRAIN,KXRAIN-26DEC20,KXRAIN-26DEC20-SATX,"Will it rain in San Antonio on Dec 20, 2026?",NO,0.81,12,0.13,9.85,96.12,0.02,24.0,open,,,,6,0.4,21,21
+2026-12-20T06:02:00+00:00,KXRAIN,KXRAIN-26DEC20,KXRAIN-26DEC20-MKE,"Will it rain in Milwaukee on Dec 20, 2026?",NO,0.74,13,0.18,9.8,42.0,0.03,24.0,open,,,,12,0.0,12,12
+2026-12-20T06:02:00+00:00,KXRAIN,KXRAIN-26DEC20,KXRAIN-26DEC20-MIN,"Will it rain in Minneapolis on Dec 20, 2026?",NO,0.79,12,0.14,9.62,105.0,0.02,24.0,open,,,,,,22,33
+2026-12-20T06:02:00+00:00,KXRAIN,KXRAIN-26DEC20,KXRAIN-26DEC20-HOU,"Will it rain in Houston on Dec 20, 2026?",YES,0.86,11,0.1,9.56,11.0,0.02,24.0,open,,,,,,50,50
+2026-12-20T06:02:00+00:00,KXRAIN,KXRAIN-26DEC20,KXRAIN-26DEC20-AUS,"Will it rain in Austin on Dec 20, 2026?",NO,0.84,11,0.11,9.35,20.0,0.03,24.0,open,,,,,,19,19

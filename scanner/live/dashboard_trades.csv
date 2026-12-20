@@ -1585,7 +1585,7 @@ Gas trader,Gas state change,2026-12-19T21:01,2026-12-20T09:01,KXAAAGASCDMN-26DEC
 Gas trader,Gas state change,2026-12-19T21:01,2026-12-20T09:01,KXAAAGASCDNH-26DEC20-SD,:: Above $3.3629 through $3.3729/gal,YES,YES,0.91,10,9.16,,settled,yes,1,0.84
 Gas trader,Gas state change,2026-12-19T21:01,2026-12-20T14:46,KXAAAGASCDSD-26DEC20-MC,:: Up or down less than 0.5¢/gal,NO,NO,0.93,10,9.35,,settled,no,1,0.65
 Gas trader,Gas state change,2026-12-19T21:01,2026-12-20T09:01,KXAAAGASCDTN-26DEC20-LD,:: $3.0177/gal or less,NO,NO,0.95,10,9.54,,settled,no,1,0.46
-Polymarket favorite,Polymarket: sports v3,2026-12-19T21:02,,7625907,Northwestern Wildcats vs. Oklahoma State Cowboys,1,Oklahoma State Cowboys,0.93,10,9.34,21.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-19T21:02,2026-12-20T22:17,7625907,Northwestern Wildcats vs. Oklahoma State Cowboys,1,Oklahoma State Cowboys,0.93,10,9.34,21.0,settled,Oklahoma State Cowboys,1,0.66
 Polymarket favorite,Polymarket: sports v3,2026-12-19T21:02,,7625915,Central Connecticut State Blue Devils vs. Fordham Rams,1,Fordham Rams,0.94,10,9.43,22.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-19T21:02,,7625916,Houston Cougars vs. Florida State Seminoles,0,Houston Cougars,0.88,11,9.75,21.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-19T21:02,,7625923,Northern Kentucky Norse vs. Harvard Crimson,1,Harvard Crimson,0.76,13,10.04,24.0,open,,,
@@ -1608,7 +1608,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-20T01:02,,7625909,San Diego To
 Polymarket favorite,Polymarket: sports v3,2026-12-20T01:17,2026-12-20T21:18,7626167,Fordham Rams vs. Penn State Nittany Lions (W),1,Penn State Nittany Lions,0.74,13,9.79,15.7,settled,Penn State Nittany Lions,1,3.21
 Polymarket favorite,Polymarket: sports v3,2026-12-20T01:32,,7625914,Nevada Wolf Pack vs. Loyola Chicago Ramblers,0,Nevada Wolf Pack,0.73,13,9.67,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-20T02:02,,7625975,Howard Bison vs. UTEP Miners,1,UTEP Miners,0.74,13,9.79,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-20T02:02,,7626191,Wichita State Shockers vs. Sam Houston Bearkats (W),1,Sam Houston Bearkats,0.76,13,10.04,16.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-20T02:02,2026-12-20T22:17,7626191,Wichita State Shockers vs. Sam Houston Bearkats (W),1,Sam Houston Bearkats,0.76,13,10.04,16.0,settled,Sam Houston Bearkats,1,2.96
 Polymarket favorite,Polymarket: sports v3,2026-12-20T02:47,,7626158,California Golden Bears vs. Nebraska Cornhuskers (W),1,Nebraska Cornhuskers,0.79,12,9.61,20.2,open,,,
 Favorite rule,KXALBUMEQUIV,2026-12-20T03:02,2026-12-20T17:02,KXALBUMEQUIV-GTA626DEC17-60K,Will Grand Theft Auto VI: Original Score by Justice & Grand Theft Auto VI have above 60000 Album Equ,NO,NO,0.98,10,9.82,12.0,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-20T03:32,2026-12-20T21:18,7626184,UC Davis Aggies vs. Harvard Crimson (W),1,Harvard Crimson,0.979,10,9.8,13.5,settled,Harvard Crimson,1,0.2
@@ -1616,8 +1616,8 @@ Favorite rule,Trump approval,2026-12-20T04:02,2026-12-20T19:47,KXTRUMPAPPROVE-26
 Favorite rule,Trump approval,2026-12-20T04:02,2026-12-20T19:47,KXTRUMPAPPROVE-26DEC20-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 20, 2026?",NO,NO,0.98,10,9.82,13.9,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-20T04:02,2026-12-20T19:47,KXTRUMPAPPROVE-26DEC20-E37.6,"Will Trump's RCP approval average be exactly 37.6 on Dec 20, 2026?",YES,YES,0.85,11,9.45,13.9,settled,yes,1,1.55
 Polymarket favorite,Polymarket: sports v3,2026-12-20T04:03,2026-12-20T21:18,7626196,Duquesne Dukes vs. Pittsburgh Panthers (W),1,Pittsburgh Panthers,0.85,11,9.43,12.9,settled,Pittsburgh Panthers,1,1.57
-Polymarket favorite,Polymarket: sports v3,2026-12-20T04:03,,7626210,Florida State Seminoles vs. Indiana Hoosiers (W),1,Indiana Hoosiers,0.79,12,9.61,13.9,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-20T04:03,,7626222,Cornell Big Red vs. Monmouth Hawks (W),1,Monmouth Hawks,0.92,10,9.24,13.9,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-20T04:03,2026-12-20T22:17,7626210,Florida State Seminoles vs. Indiana Hoosiers (W),1,Indiana Hoosiers,0.79,12,9.61,13.9,settled,Indiana Hoosiers,1,2.39
+Polymarket favorite,Polymarket: sports v3,2026-12-20T04:03,2026-12-20T22:17,7626222,Cornell Big Red vs. Monmouth Hawks (W),1,Monmouth Hawks,0.92,10,9.24,13.9,settled,Monmouth Hawks,1,0.76
 Polymarket favorite,Polymarket: sports v3,2026-12-20T04:03,,7626225,Cincinnati Bearcats vs. TCU Horned Frogs (W),1,TCU Horned Frogs,0.949,10,9.52,15.9,open,,,
 Favorite rule,Rain,2026-12-20T04:32,2026-12-20T13:02,KXRAIN-26DEC19-SATX,"Will it rain in San Antonio on Dec 19, 2026?",NO,No rain,0.96,10,9.63,1.5,settled,no,1,0.37
 Gas trader,Gas weekly,2026-12-20T05:01,,KXAAAGASW-26DEC21-3.3400,Above 3.3400,NO,NO,0.71,14,10.15,,open,,,

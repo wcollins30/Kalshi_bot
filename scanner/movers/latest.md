@@ -1,86 +1,86 @@
-# Big movers in the last 24h (2026-12-20T17:33+00:00)
+# Big movers in the last 24h (2026-12-20T18:34+00:00)
 
-325 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
+348 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
 
 | Venue | Category | Event | Market | Day ago | Now | Move | Bid/Ask | 24h vol | Closes |
 |---|---|---|---|---|---|---|---|---|---|
-| Polymarket | politics | SC Verl vs. TSV Havelse: O/U 6.5 | O/U 6.5 | 6c | 100c | +94 | 100c/100c | $5,847 | 2026-12-20 |
+| Polymarket | politics | Exact Score: Arsenal FC 3 - 2 Manchester United FC? | Arsenal FC 3 - 2 Manchester United FC | 4c | 100c | +96 | 100c/100c | $11,265 | 2026-12-20 |
 | Polymarket | politics | Will the highest temperature in Lucknow be 19°C on December 20? | 19°C | 6c | 100c | +94 | 100c/100c | $4,887 | 2026-12-20 |
 | Polymarket | politics | Exact Score: FC Basel 1893 0 - 0 FC Zurich? | FC Basel 1893 0 - 0 FC Zurich | 4c | 98c | +94 | 97c/99c | $14,024 | 2026-12-19 |
-| Polymarket | politics | CD Tenerife vs. Real Oviedo: O/U 0.5 | O/U 0.5 | 89c | 0c | -89 | -/0c | $10,937 | 2026-12-20 |
-| Polymarket | politics | FC Thun vs. FC Sion: O/U 1.5 | O/U 1.5 | 88c | 0c | -88 | -/0c | $12,901 | 2026-12-20 |
-| Polymarket | politics | Will the highest temperature in Ankara be 10°C on December 20? | 10°C | 12c | 100c | +88 | 100c/100c | $2,814 | 2026-12-20 |
-| Kalshi | Science and Technology | OpenRouter token usage in Dec 14–20, 2026 | Above 312T tokens | 98c | 10c | -88 | 1c/16c | $2,118 | 2026-12-21 |
-| Polymarket | politics | SC Verl vs. TSV Havelse: O/U 5.5 | O/U 5.5 | 14c | 100c | +86 | 100c/100c | $4,694 | 2026-12-20 |
-| Polymarket | politics | Will MrBeast Gaming's next video get between 17 and 19 million views on day 1? | 17–19M | 16c | 100c | +84 | 100c/100c | $4,414 | 2026-12-23 |
-| Polymarket | politics | Go Ahead Eagles vs. AFC Ajax: O/U 1.5 | O/U 1.5 | 88c | 6c | -82 | 0c/11c | $25,773 | 2026-12-20 |
-| Polymarket | politics | Arsenal FC vs. Manchester United FC: 1st Half O/U 2.5 | 1st Half O/U 2.5 | 19c | 100c | +81 | 100c/100c | $47,256 | 2026-12-20 |
+| Polymarket | politics | Spread: TSG 1899 Hoffenheim (-3.5) | TSG 1899 Hoffenheim (-3.5) | 6c | 100c | +93 | 100c/100c | $21,343 | 2026-12-20 |
+| Polymarket | politics | Will the highest temperature in Ankara be 10°C on December 20? | 10°C | 12c | 100c | +88 | 100c/100c | $2,790 | 2026-12-20 |
+| Polymarket | politics | Will MrBeast Gaming's next video get between 17 and 19 million views on day 1? | 17–19M | 14c | 100c | +86 | 100c/100c | $4,414 | 2026-12-23 |
+| Polymarket | politics | Spread: TSG 1899 Hoffenheim (-2.5) | TSG 1899 Hoffenheim (-2.5) | 16c | 100c | +84 | 100c/100c | $18,807 | 2026-12-20 |
+| Polymarket | politics | Palermo FC vs. Virtus Entella: O/U 4.5 | O/U 4.5 | 16c | 100c | +84 | 100c/100c | $5,176 | 2026-12-20 |
 | Polymarket | politics | 1. FC Union Berlin vs. TSG 1899 Hoffenheim: 1st Half O/U 2.5 | 1st Half O/U 2.5 | 19c | 100c | +81 | 100c/100c | $3,067 | 2026-12-20 |
-| Polymarket | politics | Go Ahead Eagles vs. AFC Ajax: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 80c | 0c | -80 | -/0c | $6,962 | 2026-12-20 |
-| Polymarket | politics | FC Thun vs. FC Sion: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 80c | 0c | -80 | -/0c | $2,473 | 2026-12-20 |
-| Polymarket | politics | Go Ahead Eagles vs. AFC Ajax: O/U 0.5 | O/U 0.5 | 97c | 19c | -79 | 18c/19c | $68,373 | 2026-12-20 |
-| Polymarket | politics | Will the highest temperature in Sao Paulo be 32°C or higher on December 20? | 32°C or higher | 24c | 100c | +76 | 100c/100c | $2,826 | 2026-12-20 |
-| Polymarket | politics | Teyonah Parris as Monica Rambeau? | Teyonah Parris as Monica Rambeau | 24c | 100c | +75 | 100c/100c | $244,623 | 2027-07-01 |
-| Polymarket | politics | Will the highest temperature in Tel Aviv be 21°C on December 20? | 21°C | 25c | 100c | +75 | 100c/100c | $2,884 | 2026-12-20 |
-| Polymarket | politics | Will FC Basel 1893 vs. FC Zurich end in a draw? | Draw (FC Basel 1893 vs. FC Zurich) | 26c | 99c | +74 | 99c/99c | $183,579 | 2026-12-19 |
-| Polymarket | politics | M15 Bali: Niklas Grunewald vs Stefan Storch |  | 26c | 100c | +73 | 99c/100c | $27,383 | 2026-12-27 |
-| Polymarket | politics | SC Verl vs. TSV Havelse: O/U 4.5 | O/U 4.5 | 27c | 100c | +73 | 100c/100c | $2,563 | 2026-12-20 |
-| Polymarket | politics | OFI Crete vs. PAE PS Kalamata: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 72c | 0c | -72 | -/0c | $3,374 | 2026-12-20 |
-| Polymarket | politics | Gladiators Trier vs. Rostock Seawolves |  | 72c | 0c | -72 | -/0c | $2,657 | 2026-12-27 |
-| Polymarket | politics | FC Thun vs. FC Sion: O/U 2.5 | O/U 2.5 | 72c | 0c | -72 | -/0c | $6,732 | 2026-12-20 |
+| Polymarket | politics | Puskas Akademia FC Felcsut vs. Zalaegerszeg TE: O/U 1.5 | O/U 1.5 | 80c | 0c | -80 | -/0c | $6,313 | 2026-12-20 |
+| Polymarket | politics | OFI Crete vs. PAE PS Kalamata: O/U 1.5 | O/U 1.5 | 77c | 0c | -77 | -/0c | $5,270 | 2026-12-20 |
+| Polymarket | politics | Will the highest temperature in Sao Paulo be 32°C or higher on December 20? | 32°C or higher | 24c | 100c | +76 | 100c/100c | $3,367 | 2026-12-20 |
+| Polymarket | politics | Will the highest temperature in Tel Aviv be 21°C on December 20? | 21°C | 24c | 100c | +76 | 100c/100c | $2,861 | 2026-12-20 |
+| Polymarket | politics | Arsenal FC vs. Manchester United FC: O/U 4.5 | O/U 4.5 | 24c | 100c | +75 | 100c/100c | $110,016 | 2026-12-20 |
+| Polymarket | politics | 1. FC Union Berlin vs. TSG 1899 Hoffenheim: O/U 4.5 | O/U 4.5 | 25c | 100c | +75 | 100c/100c | $36,204 | 2026-12-20 |
+| Polymarket | politics | Arsenal FC vs. Manchester United FC: Manchester United FC O/U 1.5 | Manchester United FC O/U 1.5 | 26c | 100c | +74 | 100c/100c | $11,574 | 2026-12-20 |
+| Polymarket | politics | Will FC Basel 1893 vs. FC Zurich end in a draw? | Draw (FC Basel 1893 vs. FC Zurich) | 26c | 99c | +74 | 99c/100c | $183,817 | 2026-12-19 |
+| Polymarket | politics | OFI Crete vs. PAE PS Kalamata: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 72c | 0c | -72 | -/0c | $3,278 | 2026-12-20 |
 | Polymarket | politics | ELH: Litvínov vs. Dynamo Pardubice |  | 28c | 100c | +72 | 100c/100c | $2,610 | 2026-12-20 |
-| Polymarket | politics | Go Ahead Eagles vs. AFC Ajax: O/U 2.5 | O/U 2.5 | 70c | 0c | -70 | -/1c | $32,978 | 2026-12-20 |
-| Polymarket | politics | FC Thun vs. FC Sion: Both Teams to Score | Both Teams to Score | 70c | 0c | -70 | -/0c | $3,326 | 2026-12-20 |
-| Polymarket | politics | Will CD Tenerife vs. Real Oviedo end in a draw? | Draw (CD Tenerife vs. Real Oviedo) | 32c | 100c | +67 | 100c/100c | $9,267 | 2026-12-20 |
-| Polymarket | politics | Will CD Nacional vs. Moreirense FC end in a draw? | Draw (CD Nacional vs. Moreirense FC) | 32c | 100c | +67 | 100c/100c | $5,611 | 2026-12-20 |
-| Polymarket | politics | CD Tenerife vs. Real Oviedo: O/U 1.5 | O/U 1.5 | 67c | 0c | -67 | -/0c | $5,461 | 2026-12-20 |
-| Kalshi | Science and Technology | Anthropic market share this week (OpenRouter) | Above 6.4% | 69c | 3c | -66 | 1c/3c | $12,049 | 2026-12-27 |
-| Polymarket | politics | CD Tenerife vs. Real Oviedo: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 65c | 0c | -65 | -/0c | $2,851 | 2026-12-20 |
-| Polymarket | politics | Will the highest temperature in Munich be 5°C on December 20? | 5°C | 33c | 98c | +65 | 96c/100c | $3,412 | 2026-12-20 |
-| Polymarket | politics | Will the highest temperature in Amsterdam be 10°C on December 20? | 10°C | 36c | 100c | +63 | 100c/100c | $4,796 | 2026-12-20 |
-| Polymarket | politics | PDC World Championship: Jack Drayton vs Jeffrey de Graaf |  | 37c | 100c | +63 | 100c/100c | $4,803 | 2026-12-27 |
-| Polymarket | politics | Will "Jingle Bell Rock - Bobby Helms" be the Billboard Hot 100 #2 song for the week of December 26? | Jingle Bell Rock - Bobby Helms | 34c | 97c | +62 | 96c/98c | $2,440 | 2026-12-22 |
-| Polymarket | politics | Spread: Beşiktaş JK (-2.5) | Beşiktaş JK (-2.5) | 28c | 90c | +62 | 89c/91c | $2,693 | 2026-12-20 |
-| Polymarket | politics | Will Go Ahead Eagles vs. AFC Ajax end in a draw? | Draw (Go Ahead Eagles vs. AFC Ajax) | 20c | 82c | +61 | 81c/82c | $21,123 | 2026-12-20 |
+| Polymarket | politics | Deportivo Alavés vs. Elche CF: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 70c | 0c | -70 | -/0c | $15,489 | 2026-12-20 |
+| Polymarket | politics | Will Zalaegerszeg TE win on 2026-12-20? | Zalaegerszeg TE | 30c | 100c | +70 | 100c/100c | $5,116 | 2026-12-20 |
+| Kalshi | Science and Technology | Anthropic market share this week (OpenRouter) | Above 6.4% | 71c | 2c | -69 | 1c/3c | $10,037 | 2026-12-27 |
+| Polymarket | politics | Teyonah Parris as Monica Rambeau? | Teyonah Parris as Monica Rambeau | 31c | 100c | +69 | 100c/100c | $244,571 | 2027-07-01 |
+| Polymarket | politics | Will AC Renate win on 2026-12-20? | AC Renate | 31c | 100c | +69 | 100c/100c | $4,150 | 2026-12-20 |
+| Polymarket | politics | Spread: TSG 1899 Hoffenheim (-1.5) | TSG 1899 Hoffenheim (-1.5) | 32c | 100c | +68 | 100c/100c | $11,679 | 2026-12-20 |
+| Polymarket | politics | Palermo FC vs. Virtus Entella: O/U 3.5 | O/U 3.5 | 32c | 100c | +68 | 100c/100c | $6,470 | 2026-12-20 |
+| Polymarket | politics | Spread: Udinese Calcio (-1.5) | Udinese Calcio (-1.5) | 10c | 77c | +68 | 77c/78c | $7,757 | 2026-12-20 |
+| Polymarket | politics | Will US Concarneau win on 2026-12-20? | US Concarneau | 35c | 100c | +65 | 100c/100c | $17,808 | 2026-12-20 |
+| Polymarket | politics | Getafe CF vs. Levante UD: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 64c | 0c | -64 | -/0c | $53,883 | 2026-12-20 |
+| Polymarket | politics | Valorant: Trigon Titans vs Pcific Esports (BO3) - Spike Series Convergence EMEA - Türkiye Playoffs | Match Winner | 64c | 0c | -63 | -/0c | $5,975 | 2026-12-20 |
+| Polymarket | politics | Will the highest temperature in Munich be 5°C on December 20? | 5°C | 34c | 97c | +63 | 94c/100c | $3,370 | 2026-12-20 |
 | Polymarket | politics | Will the highest temperature in Hong Kong be 14°C on December 20? | 14°C | 40c | 100c | +60 | 100c/100c | $6,784 | 2026-12-20 |
-| Polymarket | politics | Will the highest temperature in Amsterdam be 9°C on December 20? | 9°C | 60c | 0c | -60 | -/0c | $3,907 | 2026-12-20 |
-| Polymarket | politics | Will the price of Solana be above $60 on December 20? | 60 | 40c | 100c | +60 | 100c/100c | $5,503 | 2026-12-20 |
-| Polymarket | politics | Spread: TSG 1899 Hoffenheim (-2.5) | TSG 1899 Hoffenheim (-2.5) | 16c | 76c | +60 | 75c/76c | $14,459 | 2026-12-20 |
-| Polymarket | politics | Spread: TSG 1899 Hoffenheim (-1.5) | TSG 1899 Hoffenheim (-1.5) | 32c | 92c | +60 | 91c/92c | $8,778 | 2026-12-20 |
-| Polymarket | politics | Reyer Venezia vs. Olimpia Milano |  | 40c | 100c | +60 | 100c/100c | $12,474 | 2026-12-27 |
-| Polymarket | politics | Games Total: O/U 2.5 | O/U 2.5 Games | 40c | 100c | +60 | 100c/100c | $2,821 | 2026-12-20 |
-| Polymarket | politics | Go Ahead Eagles vs. AFC Ajax: Both Teams to Score | Both Teams to Score | 66c | 7c | -59 | -/13c | $8,795 | 2026-12-20 |
-| Polymarket | politics | Will "Avengers: Doomsday" score at least 41 on the Rotten Tomatoes Tomatometer? | 41+ | 11c | 68c | +57 | 66c/71c | $9,996 | 2026-12-21 |
-| Polymarket | politics | Panathinaikos Athens vs. POT Iraklis: O/U 3.5 | O/U 3.5 | 42c | 100c | +57 | 100c/100c | $9,089 | 2026-12-20 |
-| Polymarket | politics | AI labs announce 2 Millennium solutions in 2026? | 2 | 15c | 72c | +57 | 70c/74c | $20,253 | 2027-01-01 |
-| Polymarket | politics | Arsenal FC vs. Manchester United FC: 1st Half O/U 1.5 | 1st Half O/U 1.5 | 44c | 100c | +56 | 100c/100c | $44,527 | 2026-12-20 |
-| Polymarket | politics | 1. FC Union Berlin vs. TSG 1899 Hoffenheim: 1st Half O/U 1.5 | 1st Half O/U 1.5 | 44c | 100c | +56 | 100c/100c | $2,264 | 2026-12-20 |
-| Kalshi | Science and Technology | OpenAI market share this week (OpenRouter) | Above 17.2% | 44c | 99c | +55 | 99c/100c | $16,572 | 2026-12-27 |
-| Polymarket | politics | Will AFC Ajax win on 2026-12-20? | AFC Ajax | 60c | 4c | -55 | 4c/5c | $107,957 | 2026-12-20 |
-| Polymarket | politics | Exact Score: Go Ahead Eagles 0 - 0 AFC Ajax? | Go Ahead Eagles 0 - 0 AFC Ajax | 3c | 55c | +52 | 24c/86c | $3,535 | 2026-12-20 |
-| Polymarket | politics | Arsenal FC vs. Manchester United FC: 1st Half O/U 4.5 Total Corners | 1st Half Total Corners: O/U 4.5 | 52c | 0c | -52 | -/1c | $3,778 | 2026-12-20 |
-| Polymarket | politics | Spread: Beşiktaş JK (-1.5) | Beşiktaş JK (-1.5) | 48c | 99c | +51 | 99c/100c | $27,704 | 2026-12-20 |
-| Kalshi | Science and Technology | Anthropic market share this week (OpenRouter) | Above 6.5% | 53c | 2c | -51 | 1c/2c | $6,341 | 2026-12-27 |
-| Polymarket | politics | FC Thun vs. FC Sion: O/U 3.5 | O/U 3.5 | 50c | 0c | -50 | -/0c | $24,951 | 2026-12-20 |
-| Polymarket | politics | Will FC Sion win on 2026-12-20? | FC Sion | 50c | 100c | +50 | 100c/100c | $67,208 | 2026-12-20 |
-| Polymarket | politics | Go Ahead Eagles vs. AFC Ajax: O/U 3.5 | O/U 3.5 | 50c | 0c | -50 | -/0c | $26,944 | 2026-12-20 |
-| Polymarket | politics | Will the lowest temperature in Hong Kong be 10°C on December 20? | 10°C | 50c | 0c | -50 | -/0c | $5,136 | 2026-12-20 |
-| Polymarket | politics | Valorant: Trigon Titans vs Pcific Esports - Map 1 Winner | Map 1 Winner | 50c | 100c | +50 | 100c/100c | $4,083 | 2026-12-20 |
-| Polymarket | politics | Will Export-control chip security become law this year? | Export-control chip security | 8c | 57c | +50 | 56c/58c | $12,116 | 2027-01-01 |
-| Polymarket | politics | ASVEL Lyon-Villeurbanne vs. Nanterre |  | 50c | 100c | +49 | 100c/100c | $12,593 | 2026-12-27 |
-| Polymarket | politics | KHL: Severstal Cherepovets vs. SKA St. Petersburg |  | 50c | 100c | +49 | 100c/100c | $2,963 | 2026-12-20 |
-| Polymarket | politics | Will AI-chip export licensing become law this year? | AI-chip export licensing | 3c | 52c | +49 | 50c/54c | $8,635 | 2027-01-01 |
-| Polymarket | politics | FC Basel 1893 vs. FC Zurich: O/U 8.5 | O/U 8.5 | 1c | 50c | +49 | 49c/50c | $32,935 | 2026-12-19 |
-| Polymarket | politics | Arsenal FC leading at halftime? | Arsenal FC | 52c | 100c | +48 | 100c/100c | $29,886 | 2026-12-20 |
-| Polymarket | politics | Go Ahead Eagles vs. AFC Ajax: 1st Half O/U 1.5 | 1st Half O/U 1.5 | 48c | 0c | -48 | -/0c | $3,901 | 2026-12-20 |
-| Polymarket | politics | Spread: Palermo FC (-1.5) | Palermo FC (-1.5) | 41c | 89c | +48 | 82c/96c | $2,258 | 2026-12-20 |
-| Polymarket | politics | M15 Bali: Denis Vishenchuk Vishenko vs Dmitrii Shirokii |  | 52c | 99c | +48 | 98c/100c | $22,279 | 2026-12-27 |
-| Polymarket | politics | Will the price of XRP be above $0.90 on December 26? | 0.90 | 50c | 4c | -46 | 3c/4c | $6,254 | 2026-12-26 |
+| Polymarket | politics | Siena Saints vs. Colgate Raiders |  | 60c | 0c | -60 | -/0c | $139,259 | 2026-12-20 |
+| Polymarket | politics | Will Racing Besançon win on 2026-12-20? | Racing Besançon | 40c | 100c | +60 | 100c/100c | $34,563 | 2026-12-20 |
+| Polymarket | politics | Reyer Venezia vs. Olimpia Milano |  | 40c | 100c | +60 | 100c/100c | $12,901 | 2026-12-27 |
+| Polymarket | politics | Will "Jingle Bell Rock - Bobby Helms" be the Billboard Hot 100 #2 song for the week of December 26? | Jingle Bell Rock - Bobby Helms | 38c | 97c | +60 | 96c/98c | $2,440 | 2026-12-22 |
+| Polymarket | politics | AI labs announce 2 Millennium solutions in 2026? | 2 | 13c | 70c | +58 | 69c/72c | $20,170 | 2027-01-01 |
+| Polymarket | politics | Arsenal FC vs. Manchester United FC: Arsenal FC O/U 2.5 | Arsenal FC O/U 2.5 | 43c | 100c | +57 | 100c/100c | $11,151 | 2026-12-20 |
+| Polymarket | politics | Arsenal FC vs. Manchester United FC: O/U 3.5 | O/U 3.5 | 44c | 100c | +56 | 100c/100c | $235,141 | 2026-12-20 |
+| Polymarket | politics | 1. FC Union Berlin vs. TSG 1899 Hoffenheim: O/U 3.5 | O/U 3.5 | 44c | 100c | +55 | 100c/100c | $96,853 | 2026-12-20 |
+| Polymarket | politics | Bilbao Basket vs. Barcelona |  | 44c | 100c | +55 | 100c/100c | $18,820 | 2026-12-27 |
+| Polymarket | politics | Arsenal FC vs. Manchester United FC: Manchester United FC O/U 3.5 Corners | Manchester United FC Corners: O/U 3.5 | 46c | 100c | +53 | 100c/100c | $7,691 | 2026-12-20 |
+| Polymarket | politics | OFI Crete vs. PAE PS Kalamata: O/U 2.5 | O/U 2.5 | 52c | 0c | -52 | -/0c | $2,895 | 2026-12-20 |
+| Kalshi | Science and Technology | OpenAI market share this week (OpenRouter) | Above 17.2% | 47c | 99c | +52 | 99c/100c | $16,352 | 2026-12-27 |
+| Polymarket | politics | Arsenal FC vs. Manchester United FC: 1st Half O/U 4.5 Total Corners | 1st Half Total Corners: O/U 4.5 | 52c | 0c | -52 | -/0c | $3,778 | 2026-12-20 |
+| Polymarket | politics | Will the highest temperature in Amsterdam be 10°C on December 20? | 10°C | 48c | 100c | +52 | 100c/100c | $4,498 | 2026-12-20 |
+| Polymarket | politics | Will the highest temperature in Amsterdam be 9°C on December 20? | 9°C | 51c | 0c | -51 | -/0c | $3,654 | 2026-12-20 |
+| Polymarket | politics | Spread: Barcelona (-2.5) | Barcelona (-2.5) | 50c | 0c | -50 | -/0c | $2,612 | 2026-12-20 |
+| Polymarket | politics | Valorant: Gentle Mates vs Eintracht Frankfurt - Map 3 Winner | Map 3 Winner | 50c | 100c | +50 | 100c/100c | $28,479 | 2026-12-20 |
+| Polymarket | politics | Map Handicap: M8 (-2.5) vs Eintracht Frankfurt (+2.5) | Map Handicap: M8 (-2.5) vs Eintracht Frankfurt (+2.5) | 50c | 0c | -50 | -/0c | $3,471 | 2026-12-20 |
+| Polymarket | politics | Will the highest temperature in Lucknow be 21°C on December 20? | 21°C | 50c | 0c | -50 | -/0c | $2,962 | 2026-12-20 |
+| Polymarket | politics | ASVEL Lyon-Villeurbanne vs. Nanterre |  | 50c | 100c | +49 | 100c/100c | $12,613 | 2026-12-27 |
+| Polymarket | politics | Will the lowest temperature in Hong Kong be 10°C on December 20? | 10°C | 50c | 0c | -49 | -/0c | $5,136 | 2026-12-20 |
+| Polymarket | politics | Valorant: Gentle Mates vs Eintracht Frankfurt - Map 2 Winner | Map 2 Winner | 49c | 0c | -49 | -/0c | $33,813 | 2026-12-20 |
+| Polymarket | politics | FC Basel 1893 vs. FC Zurich: O/U 8.5 | O/U 8.5 | 1c | 50c | +49 | 49c/50c | $32,955 | 2026-12-19 |
+| Polymarket | politics | Will AI-chip export licensing become law this year? | AI-chip export licensing | 3c | 51c | +48 | 49c/54c | $9,542 | 2027-01-01 |
+| Polymarket | politics | Will "Give Me Some Sugah" be the #2 US Netflix movie this week? | Give Me Some Sugah | 47c | 95c | +48 | 93c/97c | $2,850 | 2026-12-23 |
+| Polymarket | politics | Arsenal FC leading at halftime? | Arsenal FC | 52c | 100c | +48 | 100c/100c | $30,582 | 2026-12-20 |
+| Polymarket | politics | Spread: Arsenal FC (-1.5) | Arsenal FC (-1.5) | 48c | 0c | -47 | -/0c | $227,735 | 2026-12-20 |
+| Polymarket | politics | International League T20: Abu Dhabi Knight Riders vs Gulf Giants |  | 52c | 100c | +47 | 100c/100c | $112,604 | 2026-12-27 |
+| Polymarket | politics | UNCG Spartans vs. Elon Phoenix (W) |  | 8c | 55c | +47 | 53c/56c | $14,931 | 2026-12-20 |
+| Polymarket | politics | Will OFI Crete win on 2026-12-20? | OFI Crete | 54c | 100c | +46 | 100c/100c | $9,771 | 2026-12-20 |
+| Polymarket | politics | Will the price of XRP be above $0.90 on December 26? | 0.90 | 50c | 3c | -46 | 3c/4c | $6,254 | 2026-12-26 |
+| Polymarket | politics | Will Export-control chip security become law this year? | Export-control chip security | 8c | 54c | +46 | 53c/55c | $13,209 | 2027-01-01 |
 | Polymarket | politics | Palermo FC vs. Virtus Entella: O/U 2.5 | O/U 2.5 | 54c | 100c | +46 | 100c/100c | $3,937 | 2026-12-20 |
-| Polymarket | politics | Will "Dune: Part Three" Opening Weekend Box Office be between 75m and 80m? | 75m-80m | 44c | 90c | +46 | 85c/94c | $4,963 | 2026-12-20 |
-| Polymarket | politics | Will Young Boys Bern win on 2026-12-20? | Young Boys Bern | 55c | 100c | +46 | 100c/100c | $46,312 | 2026-12-20 |
-| Kalshi | Science and Technology | Google market share this week (OpenRouter) | Above 12.2% | 47c | 92c | +45 | 94c/99c | $13,054 | 2026-12-27 |
-| Polymarket | politics | PDC World Championship: Joe Cullen vs Scott Williams |  | 45c | 0c | -45 | -/0c | $8,608 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Miami be between 70°F and 71°F on December 20? | 70°F to 71°F | 1c | 47c | +46 | 40c/53c | $4,588 | 2026-12-20 |
+| Polymarket | politics | PDC World Championship: Joe Cullen vs Scott Williams |  | 46c | 0c | -46 | -/0c | $8,608 | 2026-12-27 |
+| Polymarket | politics | Arsenal FC vs. Manchester United FC: O/U 10.5 Total Corners | Total Corners: O/U 10.5 | 45c | 0c | -45 | -/0c | $13,797 | 2026-12-20 |
+| Polymarket | politics | Will Puskas Akademia FC Felcsut win on 2026-12-20? | Puskas Akademia FC Felcsut | 45c | 0c | -45 | -/0c | $4,154 | 2026-12-20 |
 | Polymarket | politics | FC Basel 1893 vs. FC Zurich: O/U 6.5 | O/U 6.5 | 4c | 50c | +45 | 49c/50c | $3,866 | 2026-12-19 |
-| Polymarket | politics | Muglaspor vs. Ankara Keciorengucu: O/U 2.5 | O/U 2.5 | 55c | 100c | +45 | 100c/100c | $3,164 | 2026-12-20 |
-| Polymarket | politics | Will "Give Me Some Sugah" be the #2 US Netflix movie this week? | Give Me Some Sugah | 52c | 96c | +45 | 95c/97c | $2,850 | 2026-12-23 |
+| Polymarket | politics | Will "Avengers: Doomsday" score at least 41 on the Rotten Tomatoes Tomatometer? | 41+ | 14c | 58c | +44 | 56c/60c | $10,283 | 2026-12-21 |
+| Polymarket | politics | Will Real Sporting de Gijón win on 2026-12-20? | Real Sporting de Gijón | 48c | 92c | +44 | 92c/93c | $30,962 | 2026-12-20 |
+| Polymarket | politics | 1. FC Union Berlin vs. TSG 1899 Hoffenheim: O/U 10.5 Total Corners | Total Corners: O/U 10.5 | 44c | 0c | -44 | -/0c | $2,640 | 2026-12-20 |
+| Polymarket | politics | Will "Avengers: Doomsday" score at least 40 on the Rotten Tomatoes Tomatometer? | 40+ | 55c | 98c | +44 | 98c/98c | $20,178 | 2026-12-21 |
+| Polymarket | politics | Arsenal FC vs. Manchester United FC: Both Teams to Score | Both Teams to Score | 56c | 100c | +43 | 100c/100c | $49,435 | 2026-12-20 |
+| Polymarket | politics | Birch and Swinnerton-Dyer solved by end of 2027? | Birch and Swinnerton-Dyer | 52c | 95c | +43 | 95c/96c | $10,244 | 2028-01-01 |
+| Polymarket | politics | Spread: FC Zurich (-5.5) | FC Zurich (-5.5) | 6c | 49c | +43 | 49c/49c | $133,482 | 2026-12-19 |
+| Kalshi | Science and Technology | Google market share this week (OpenRouter) | Above 12.2% | 49c | 92c | +43 | 98c/99c | $12,423 | 2026-12-27 |
+| Kalshi | Science and Technology | Anthropic market share this week (OpenRouter) | Above 6.5% | 45c | 2c | -43 | 1c/2c | $5,691 | 2026-12-27 |
+| Polymarket | politics | Arsenal FC vs. Manchester United FC: O/U 9.5 Total Corners | Total Corners: O/U 9.5 | 57c | 100c | +43 | 100c/100c | $47,811 | 2026-12-20 |

@@ -1,3 +1,3 @@
-2026-12-19T22:12+00:00 polymarket=20523 kalshi=19841 pairs=103 locked_edge>0=10
+2026-12-20T01:00+00:00 polymarket=20610 kalshi=18540 pairs=102 locked_edge>0=8
 sample kalshi: Pittsburgh wins Pittsburgh || Carolina wins Carolina || Tampa Bay wins Tampa Bay || Atlanta wins Atlanta || Washington wins Washington
-sample polymarket: Iowa vs. Tennessee  || Spread: Iowa (-0.5) Spread -0.5 || Iowa vs. Tennessee: O/U 16.5 O/U 16.5 || Iowa vs. Tennessee: O/U 18.5 O/U 18.5 || Iowa vs. Tennessee: O/U 20.5 O/U 20.5
+sample polymarket: Seahawks vs. Eagles  || Spread: Seahawks (-1.5) Spread -1.5 || Spread: Seahawks (-2.5) Spread -2.5 || Spread: Seahawks (-3.5) Spread -3.5 || Spread: Seahawks (-4.5) Spread -4.5

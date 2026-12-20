@@ -1,4 +1,4 @@
-# Polymarket idea scan — 2026-12-20 12:22 UTC
+# Polymarket idea scan — 2026-12-20 12:25 UTC
 
 1678 events, 6975 open markets (politics, elections, world). Candidates only: each needs research before it's a bet.
 
@@ -71,10 +71,10 @@
 
 | Market | Yes price | 1-day | 1-week | 24h vol | Days left |
 |---|---|---|---|---|---|
-| Will Marine Le Pen win the most votes in the first round of the 2027 French presidential e | 90c | +40c | +0c | $1,133 | 119.7 |
+| Will Marine Le Pen win the most votes in the first round of the 2027 French presidential e | 90c | +40c | +0c | $1,133 | 119.6 |
 | Will Yoshinori Yamaguchi win the 2026 Saga gubernatorial election? | 98c | +26c | +26c | $4,033 | 0.7 |
-| Will Marine Le Pen win the most votes in the first round of the 2027 French presidential e | 86c | +34c | +0c | $1,384 | 119.7 |
-| Will Ra'am join the new Israeli government within 60 days of its formation? | 24c | -16c | -34c | $2,089 | 161.7 |
+| Will Marine Le Pen win the most votes in the first round of the 2027 French presidential e | 86c | +34c | +0c | $1,384 | 119.6 |
+| Will Ra'am join the new Israeli government within 60 days of its formation? | 24c | -16c | -34c | $2,089 | 161.6 |
 | US x Iran effective ceasefire continues through December 31, 2026? | 77c | +12c | +30c | $14,297 | 11.7 |
 | US x Iran effective ceasefire continues through December 22, 2026? | 94c | +10c | +32c | $38,131 | 2.7 |
 | US x Iran effective ceasefire continues through December 25, 2026? | 88c | +13c | +26c | $17,223 | 5.7 |
@@ -83,24 +83,24 @@
 | US x Iran effective ceasefire continues through January 8, 2027? | 60c | +12c | +23c | $17,563 | 19.7 |
 | Will no next Israel Police Commissioner take office by December 31, 2027? | 8c | -22c | +0c | $1,001 | 376.7 |
 | Will 18+ ships transit the Strait of Hormuz week of December 14? | 92c | -1c | +34c | $1,081 | 0.7 |
-| Will Alice Huang be federally charged by March 31, 2027? | 50c | -2c | +30c | $4,793 | 101.7 |
-| Serbia blames Russia for arms factory explosion by June 30, 2027? | 36c | +16c | +0c | $18,509 | 192.7 |
-| Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French president | 82c | +16c | +0c | $1,954 | 119.7 |
+| Will Alice Huang be federally charged by March 31, 2027? | 50c | -2c | +30c | $4,793 | 101.6 |
+| Serbia blames Russia for arms factory explosion by June 30, 2027? | 36c | +16c | +0c | $18,509 | 192.6 |
+| Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French president | 82c | +16c | +0c | $1,954 | 119.6 |
 | Will Marco Rubio leave the Trump administration before 2028? | 54c | -10c | -12c | $1,624 | 376.7 |
-| Will Marine Le Pen win the most votes in the first round of the 2027 French presidential e | 30c | +16c | +0c | $3,393 | 119.7 |
+| Will Marine Le Pen win the most votes in the first round of the 2027 French presidential e | 30c | +16c | +0c | $3,393 | 119.6 |
 | Will Elon Musk post 300-319 tweets from December 15 to December 22, 2026? | 20c | +10c | +10c | $24,009 | 2.2 |
-| Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French president | 68c | -14c | +0c | $1,307 | 119.7 |
+| Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French president | 68c | -14c | +0c | $1,307 | 119.6 |
 | Will Elon Musk post 65-89 tweets from December 19 to December 21, 2026? | 48c | +14c | +0c | $13,642 | 1.2 |
 | Iran full airspace closure by December 31? | 6c | +2c | -23c | $8,825 | 11.7 |
-| Will Esteban González Pons be the next Spanish Minister of Defence? | 4c | -10c | -7c | $4,799 | 101.7 |
-| Will Jon Ossoff announce a presidential run by March 31, 2027? | 24c | +10c | -5c | $1,867 | 101.7 |
-| Will Dejan Šoškić be the next Prime Minister of Serbia? | 63c | -2c | +22c | $13,814 | 558.7 |
+| Will Esteban González Pons be the next Spanish Minister of Defence? | 4c | -10c | -7c | $4,799 | 101.6 |
+| Will Jon Ossoff announce a presidential run by March 31, 2027? | 24c | +10c | -5c | $1,867 | 101.6 |
+| Will Dejan Šoškić be the next Prime Minister of Serbia? | 63c | -2c | +22c | $13,814 | 558.6 |
 | Will Russia capture all of Chasiv Yar by December 31? | 10c | -10c | -5c | $1,111 | 11.7 |
-| Will Marine Le Pen win the most votes in the first round of the 2027 French presidential e | 94c | +12c | +0c | $2,587 | 119.7 |
+| Will Marine Le Pen win the most votes in the first round of the 2027 French presidential e | 94c | +12c | +0c | $2,587 | 119.6 |
 | Iran full airspace closure by January 31, 2027? | 14c | +0c | -24c | $4,221 | 42.7 |
-| Will Marine Le Pen win the most votes in the first round of the 2027 French presidential e | 89c | +12c | +0c | $1,480 | 119.7 |
+| Will Marine Le Pen win the most votes in the first round of the 2027 French presidential e | 89c | +12c | +0c | $1,480 | 119.6 |
 | Will Borja Sanjuán be the next Secretary-General of the PSOE? | 13c | -10c | +0c | $1,780 | 376.7 |
-| Will Marine Le Pen win the most votes in the first round of the 2027 French presidential e | 90c | +0c | +20c | $4,454 | 119.7 |
+| Will Marine Le Pen win the most votes in the first round of the 2027 French presidential e | 90c | +0c | +20c | $4,454 | 119.6 |
 
 ## 3. Multi-candidate markets whose prices don't add to $1
 

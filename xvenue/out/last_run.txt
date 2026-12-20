@@ -1,3 +1,3 @@
-2026-12-20T12:22+00:00 polymarket=19764 kalshi=18706 pairs=294 locked_edge>0=5
+2026-12-20T12:25+00:00 polymarket=19817 kalshi=18704 pairs=301 locked_edge>0=6
 sample kalshi: Pittsburgh wins Pittsburgh || Carolina wins Carolina || Tampa Bay wins Tampa Bay || Atlanta wins Atlanta || Washington wins Washington
 sample polymarket: Will Arsenal win the 2026-27 English Premier League (EPL) Championship? Arsenal || Will Aston Villa win the 2026-27 English Premier League (EPL) Championship? Asto || Will Brentford win the 2026-27 English Premier League (EPL) Championship? Brentf || Will Brighton win the 2026-27 English Premier League (EPL) Championship? Brighto || Will Chelsea win the 2026-27 English Premier League (EPL) Championship? Chelsea

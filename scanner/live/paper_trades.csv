@@ -516,3 +516,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-19T20:17:00+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC20,KXTRUMPAPPROVE-26DEC20-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Dec 20, 2026?",NO,0.98,10,0.02,9.82,20.0,0.04,21.7,open,,,,,,,
 2026-12-19T21:32:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC20,KXTRUMPAPPROVE-26DEC20-E37.4,"Will Trump's RCP approval average be exactly 37.4 on Dec 20, 2026?",NO,0.98,10,0.02,9.82,15.0,0.04,20.4,open,,,,,,,
 2026-12-19T21:47:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC20,KXTRUMPAPPROVE-26DEC20-E37.5,"Will Trump's RCP approval average be exactly 37.5 on Dec 20, 2026?",NO,0.98,10,0.02,9.82,19.0,0.01,20.2,open,,,,,,,
+2026-12-20T03:02:00+00:00,KXALBUMEQUIV,KXALBUMEQUIV-GTA626DEC17,KXALBUMEQUIV-GTA626DEC17-60K,Will Grand Theft Auto VI: Original Score by Justice & Grand Theft Auto VI have above 60000 Album Equ,NO,0.98,10,0.02,9.82,28.0,0.02,12.0,open,,,,,,,

@@ -1436,7 +1436,7 @@ Favorite rule,Rain,2026-12-18T05:17,2026-12-19T13:17,KXRAIN-26DEC18-PHIL,"Will i
 Favorite rule,Rain,2026-12-18T05:17,2026-12-19T13:17,KXRAIN-26DEC18-CMH,"Will it rain in Columbus on Dec 18, 2026?",NO,No rain,0.71,14,10.15,23.7,settled,no,1,3.85
 Rain storm filter,Rain,2026-12-18T05:17,2026-12-19T13:17,KXRAIN-26DEC18-PHIL,Rain in PHIL on 2026-12-18,NO,No rain,0.98,10,9.82,23.7,settled,no,1,0.18
 Rain storm filter,Rain,2026-12-18T05:47,2026-12-19T13:17,KXRAIN-26DEC18-DTW,Rain in DTW on 2026-12-18,NO,No rain,0.79,12,9.62,23.2,settled,no,1,2.38
-Polymarket favorite,Polymarket: culture,2026-12-18T05:47,,2772255,Will Shang-Chi die in Avengers: Doomsday?,NO,No,0.975,10,9.75,23.2,open,,,
+Polymarket favorite,Polymarket: culture,2026-12-18T05:47,2026-12-20T07:48,2772255,Will Shang-Chi die in Avengers: Doomsday?,NO,No,0.975,10,9.75,23.2,settled,No,1,0.25
 Polymarket favorite,Polymarket: economics,2026-12-18T05:47,2026-12-18T12:47,4570988,Will the Bank of Russia announce no change at the December 2026 meeting?,YES,Yes,0.98,10,9.8,18.2,settled,Yes,1,0.2
 Favorite rule,Trump approval,2026-12-18T06:32,2026-12-18T18:02,KXTRUMPAPPROVE-26DEC18-U37.3,"Will Trump's RCP approval average be below 37.3 on Dec 18, 2026?",NO,NO,0.98,10,9.82,11.4,settled,no,1,0.18
 Favorite rule,Rain,2026-12-18T10:02,2026-12-19T13:17,KXRAIN-26DEC18-SGF,"Will it rain in Springfield on Dec 18, 2026?",NO,No rain,0.98,10,9.82,20.0,settled,no,1,0.18
@@ -1651,3 +1651,4 @@ Rain storm filter,Rain,2026-12-20T06:03,,KXRAIN-26DEC20-MIN,Rain in MIN on 2026-
 Rain storm filter,Rain,2026-12-20T06:03,,KXRAIN-26DEC20-CLL,Rain in CLL on 2026-12-20,NO,No rain,0.85,11,9.45,23.9,open,,,
 Favorite rule,Rain,2026-12-20T06:17,,KXRAIN-26DEC20-CLL,"Will it rain in College Station on Dec 20, 2026?",NO,No rain,0.88,11,9.77,23.7,open,,,
 Favorite rule,Rain,2026-12-20T07:32,,KXRAIN-26DEC20-DTW,"Will it rain in Detroit on Dec 20, 2026?",NO,No rain,0.71,14,10.15,21.5,open,,,
+Polymarket favorite,Polymarket: culture,2026-12-20T07:48,,7511043,"Will ""Dune: Part Three"" + ""Avengers: Doomsday"" Combined Opening Weekend Box Office be between 400m and 450m?",YES,Yes,0.952,10,9.52,4.2,open,,,

@@ -1652,3 +1652,6 @@ Rain storm filter,Rain,2026-12-20T06:03,,KXRAIN-26DEC20-CLL,Rain in CLL on 2026-
 Favorite rule,Rain,2026-12-20T06:17,,KXRAIN-26DEC20-CLL,"Will it rain in College Station on Dec 20, 2026?",NO,No rain,0.88,11,9.77,23.7,open,,,
 Favorite rule,Rain,2026-12-20T07:32,,KXRAIN-26DEC20-DTW,"Will it rain in Detroit on Dec 20, 2026?",NO,No rain,0.71,14,10.15,21.5,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-20T07:48,,7511043,"Will ""Dune: Part Three"" + ""Avengers: Doomsday"" Combined Opening Weekend Box Office be between 400m and 450m?",YES,Yes,0.952,10,9.52,4.2,open,,,
+Favorite rule,Rain,2026-12-20T08:02,,KXRAIN-26DEC20-SAN,"Will it rain in San Diego on Dec 20, 2026?",NO,No rain,0.92,10,9.26,24.0,open,,,
+Favorite rule,Rain,2026-12-20T08:02,,KXRAIN-26DEC20-LAX,"Will it rain in Los Angeles on Dec 20, 2026?",NO,No rain,0.85,11,9.45,24.0,open,,,
+Rain storm filter,Rain,2026-12-20T08:02,,KXRAIN-26DEC20-LAX,Rain in LAX on 2026-12-20,NO,No rain,0.85,11,9.45,24.0,open,,,

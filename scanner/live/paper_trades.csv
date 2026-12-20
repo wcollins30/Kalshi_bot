@@ -542,3 +542,5 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-20T08:02:01+00:00,KXRAIN,KXRAIN-26DEC20,KXRAIN-26DEC20-SAN,"Will it rain in San Diego on Dec 20, 2026?",NO,0.92,10,0.06,9.26,56.46,0.01,24.0,open,,,,12,0.8,86,22
 2026-12-20T08:02:01+00:00,KXRAIN,KXRAIN-26DEC20,KXRAIN-26DEC20-LAX,"Will it rain in Los Angeles on Dec 20, 2026?",NO,0.85,11,0.1,9.45,267.0,0.01,24.0,open,,,,13,0.4,73,73
 2026-12-20T12:32:03+00:00,KXTSAW,KXTSAW-26DEC20,KXTSAW-26DEC20-A2.45,Will more than 2450000 people be **screened by the TSA** on average this week? | 2.45 million,NO,0.84,11,0.11,9.35,100.0,0.04,16.4,open,,,,,,,
+2026-12-20T13:32:00+00:00,KXDIESELD,KXDIESELD-26DEC21,KXDIESELD-26DEC21-T5.030,"Will Diesel Price on December 21, 2026 be above $5.030?",NO,0.96,10,0.03,9.63,1000.0,0.02,15.4,open,,,,,,,
+2026-12-20T13:32:00+00:00,KXDIESELD,KXDIESELD-26DEC21,KXDIESELD-26DEC21-T5.020,"Will Diesel Price on December 21, 2026 be above $5.020?",YES,0.92,10,0.06,9.26,1000.99,0.01,15.4,open,,,,,,,

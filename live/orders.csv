@@ -453,3 +453,4 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-20T18:47:09+00:00,demo,KXTSAD-26DEC20-T2600000,yes,0.81,12,pb-91c8aa93bc1458c9ca2998e1,no_fill,,0.0,0.0,0.0,,01a294c7-73c8-7c6a-b6c2-4aad1053003b
 2026-12-20T18:47:09+00:00,demo,KXTSAD-26DEC20-T2500000,yes,0.89,11,pb-33c9d15f787f8a25c7a6e3d9,no_fill,,0.0,0.0,0.0,,01a294c7-77b0-7357-b679-6f7b9eb2da02
 2026-12-20T18:47:18+00:00,demo,KXBBSINGLE-26DEC26FEL-7T10,yes,0.96,10,pb-e9add0ea05d121c9f9e62b63,no_fill,,0.0,0.0,0.0,,01a294c7-96f0-709b-8e33-263db9af3b95
+2026-12-20T20:02:09+00:00,demo,KXTRUMPAPPROVE-26DEC21-E37.9,no,0.98,10,pb-b8df9c5e74c90f97df8ba78e,no_fill,,0.0,0.0,0.0,,01a2950c-21d0-73c1-bcfd-b8db92fc84bf

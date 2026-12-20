@@ -556,3 +556,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-20T18:47:00+00:00,KXTSAD,KXTSAD-26DEC20,KXTSAD-26DEC20-T2600000,"At least 2,600,000 passengers TSA passenger screenings on December 20, 2026?",YES,0.81,12,0.13,9.85,152.0,0.04,17.2,open,,,,,,,
 2026-12-20T18:47:00+00:00,KXTSAD,KXTSAD-26DEC20,KXTSAD-26DEC20-T2500000,"At least 2,500,000 passengers TSA passenger screenings on December 20, 2026?",YES,0.89,11,0.08,9.87,22.0,0.04,17.2,open,,,,,,,
 2026-12-20T18:47:00+00:00,KXBBSINGLE,KXBBSINGLE-26DEC26FEL,KXBBSINGLE-26DEC26FEL-7T10,"Will ""Feliz Navidad"" rank No. 7–10 on Billboard Hot 100? | Between 7–10",YES,0.96,10,0.03,9.63,17.0,0.05,20.2,open,,,,,,,
+2026-12-20T20:02:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC21,KXTRUMPAPPROVE-26DEC21-E37.9,"Will Trump's RCP approval average be exactly 37.9 on Dec 21, 2026?",NO,0.98,10,0.02,9.82,20.0,0.03,21.9,open,,,,,,,

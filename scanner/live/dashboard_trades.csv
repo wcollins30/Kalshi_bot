@@ -1444,7 +1444,7 @@ Rain storm filter,Rain,2026-12-18T10:02,2026-12-19T13:17,KXRAIN-26DEC18-SGF,Rain
 Favorite rule,Rain,2026-12-18T10:47,2026-12-19T13:17,KXRAIN-26DEC18-IND,"Will it rain in Indianapolis on Dec 18, 2026?",NO,No rain,0.98,10,9.82,18.2,settled,no,1,0.18
 Rain storm filter,Rain,2026-12-18T10:47,2026-12-19T13:17,KXRAIN-26DEC18-IND,Rain in IND on 2026-12-18,NO,No rain,0.98,10,9.82,18.2,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-18T13:02,2026-12-19T01:32,7570727,Howard Bison vs. California Baptist Lancers (W),1,California Baptist Lancers,0.73,13,9.67,13.0,settled,California Baptist Lancers,1,3.33
-Polymarket favorite,Polymarket: culture,2026-12-18T13:17,,2772252,Will Loki die in Avengers: Doomsday?,YES,Yes,0.73,13,9.53,15.7,open,,,
+Polymarket favorite,Polymarket: culture,2026-12-18T13:17,2026-12-21T00:32,2772252,Will Loki die in Avengers: Doomsday?,YES,Yes,0.73,13,9.53,15.7,settled,Yes,1,3.47
 Favorite rule,Diesel,2026-12-18T13:32,2026-12-19T15:02,KXDIESELD-26DEC19-T5.065,"Will Diesel Price on December 19, 2026 be above $5.065?",YES,YES,0.96,10,9.63,15.4,settled,yes,1,0.37
 Favorite rule,Diesel,2026-12-18T13:32,2026-12-19T15:02,KXDIESELD-26DEC19-T5.070,"Will Diesel Price on December 19, 2026 be above $5.070?",YES,YES,0.91,10,9.16,15.4,settled,yes,1,0.84
 Favorite rule,Diesel,2026-12-18T13:47,2026-12-19T15:02,KXDIESELD-26DEC19-T5.085,"Will Diesel Price on December 19, 2026 be above $5.085?",NO,NO,0.95,10,9.54,15.2,settled,no,1,0.46
@@ -1618,7 +1618,7 @@ Favorite rule,Trump approval,2026-12-20T04:02,2026-12-20T19:47,KXTRUMPAPPROVE-26
 Polymarket favorite,Polymarket: sports v3,2026-12-20T04:03,2026-12-20T21:18,7626196,Duquesne Dukes vs. Pittsburgh Panthers (W),1,Pittsburgh Panthers,0.85,11,9.43,12.9,settled,Pittsburgh Panthers,1,1.57
 Polymarket favorite,Polymarket: sports v3,2026-12-20T04:03,2026-12-20T22:17,7626210,Florida State Seminoles vs. Indiana Hoosiers (W),1,Indiana Hoosiers,0.79,12,9.61,13.9,settled,Indiana Hoosiers,1,2.39
 Polymarket favorite,Polymarket: sports v3,2026-12-20T04:03,2026-12-20T22:17,7626222,Cornell Big Red vs. Monmouth Hawks (W),1,Monmouth Hawks,0.92,10,9.24,13.9,settled,Monmouth Hawks,1,0.76
-Polymarket favorite,Polymarket: sports v3,2026-12-20T04:03,,7626225,Cincinnati Bearcats vs. TCU Horned Frogs (W),1,TCU Horned Frogs,0.949,10,9.52,15.9,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-20T04:03,2026-12-21T00:32,7626225,Cincinnati Bearcats vs. TCU Horned Frogs (W),1,TCU Horned Frogs,0.949,10,9.52,15.9,settled,TCU Horned Frogs,1,0.48
 Favorite rule,Rain,2026-12-20T04:32,2026-12-20T13:02,KXRAIN-26DEC19-SATX,"Will it rain in San Antonio on Dec 19, 2026?",NO,No rain,0.96,10,9.63,1.5,settled,no,1,0.37
 Gas trader,Gas weekly,2026-12-20T05:01,,KXAAAGASW-26DEC21-3.3400,Above 3.3400,NO,NO,0.71,14,10.15,,open,,,
 Favorite rule,Rain,2026-12-20T05:02,,KXRAIN-26DEC20-WPB,"Will it rain in West Palm Beach on Dec 20, 2026?",NO,No rain,0.98,10,9.82,24.0,open,,,
@@ -1661,7 +1661,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-20T12:19,2026-12-20T21:18,7625
 Favorite rule,TSA weekly,2026-12-20T12:32,,KXTSAW-26DEC20-A2.45,Will more than 2450000 people be **screened by the TSA** on average this week? | 2.45 million,NO,NO,0.84,11,9.35,16.4,open,,,
 Favorite rule,Diesel,2026-12-20T13:32,,KXDIESELD-26DEC21-T5.030,"Will Diesel Price on December 21, 2026 be above $5.030?",NO,NO,0.96,10,9.63,15.4,open,,,
 Favorite rule,Diesel,2026-12-20T13:32,,KXDIESELD-26DEC21-T5.020,"Will Diesel Price on December 21, 2026 be above $5.020?",YES,YES,0.92,10,9.26,15.4,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-20T14:17,,7625908,Southern Jaguars vs. California Golden Bears,1,California Golden Bears,0.979,10,9.8,5.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-20T14:17,2026-12-21T00:32,7625908,Southern Jaguars vs. California Golden Bears,1,California Golden Bears,0.979,10,9.8,5.7,settled,California Golden Bears,1,0.2
 Polymarket favorite,Polymarket: sports v3,2026-12-20T14:47,,5214735,Will Al Riyadh Saudi Club win on 2026-10-16?,NO,No,0.973,10,9.74,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-20T14:47,,5214736,Will Al Riyadh Saudi Club vs. Al Hilal Saudi Club end in a draw?,NO,No,0.94,10,9.43,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-20T14:47,,5214737,Will Al Hilal Saudi Club win on 2026-10-16?,YES,Yes,0.89,11,9.85,24.0,open,,,

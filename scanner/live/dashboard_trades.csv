@@ -1684,9 +1684,9 @@ Polymarket favorite,Polymarket: sports v3,2026-12-20T14:47,,5220488,Al Riyadh Sa
 Polymarket favorite,Polymarket: sports v3,2026-12-20T14:47,,5220493,Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Both Teams to Score in First Half,NO,No,0.88,11,9.75,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-20T14:47,,5220496,Al Riyadh Saudi Club vs. Al Hilal Saudi Club: 1st Half O/U 2.5,1,Under,0.77,12,9.38,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-20T14:47,,5220497,Al Riyadh Saudi Club vs. Al Hilal Saudi Club: 1st Half O/U 3.5,1,Under,0.92,10,9.24,24.0,open,,,
-Favorite rule,Rotten Tomatoes,2026-12-20T15:02,,KXRT-AVE-39,Avengers: Doomsday Rotten Tomatoes score? | Above 39,YES,YES,0.95,10,9.54,24.0,open,,,
-Favorite rule,Rotten Tomatoes,2026-12-20T15:02,,KXRT-AVE-41,Avengers: Doomsday Rotten Tomatoes score? | Above 41,NO,NO,0.91,10,9.16,24.0,open,,,
-Favorite rule,Rotten Tomatoes,2026-12-20T15:02,,KXRT-DUNE-77,Dune: Part Three Rotten Tomatoes score? | Above 77,NO,NO,0.94,10,9.44,24.0,open,,,
+Favorite rule,Rotten Tomatoes,2026-12-20T15:02,2026-12-21T15:32,KXRT-AVE-39,Avengers: Doomsday Rotten Tomatoes score? | Above 39,YES,YES,0.95,10,9.54,24.0,settled,yes,1,0.46
+Favorite rule,Rotten Tomatoes,2026-12-20T15:02,2026-12-21T15:32,KXRT-AVE-41,Avengers: Doomsday Rotten Tomatoes score? | Above 41,NO,NO,0.91,10,9.16,24.0,settled,no,1,0.84
+Favorite rule,Rotten Tomatoes,2026-12-20T15:02,2026-12-21T15:32,KXRT-DUNE-77,Dune: Part Three Rotten Tomatoes score? | Above 77,NO,NO,0.94,10,9.44,24.0,settled,no,1,0.56
 Favorite rule,KXBBSINGLE,2026-12-20T15:02,,KXBBSINGLE-26DEC26BOS-21T30,"Will ""Boston"" rank No. 21–30 on Billboard Hot 100? | Between 21–30",YES,YES,0.98,10,9.82,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-20T15:33,,5215054,Al Riyadh Saudi Club vs. Al Hilal Saudi Club: O/U 7.5 Total Corners,0,Over,0.84,11,9.33,23.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-20T15:33,,5215072,Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Riyadh Saudi Club O/U 4.5 Corners,1,Under,0.83,12,10.06,23.2,open,,,
@@ -1701,8 +1701,8 @@ Polymarket favorite,Polymarket: sports v3,2026-12-20T17:02,,5214903,Exact Score:
 Polymarket favorite,Polymarket: sports v3,2026-12-20T17:02,,5214906,Exact Score: Al Ittihad Saudi Club 1 - 2 Al Shabab Saudi Club?,NO,No,0.971,10,9.72,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-20T17:02,,5214907,Exact Score: Al Ittihad Saudi Club 2 - 1 Al Shabab Saudi Club?,NO,No,0.95,10,9.53,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-20T17:02,,5214911,Exact Score: Al Ittihad Saudi Club 2 - 2 Al Shabab Saudi Club?,NO,No,0.973,10,9.74,24.0,open,,,
-Favorite rule,Rotten Tomatoes,2026-12-20T17:17,,KXRT-AVE-42,Avengers: Doomsday Rotten Tomatoes score? | Above 42,NO,NO,0.98,10,9.82,21.7,open,,,
-Favorite rule,Rotten Tomatoes,2026-12-20T17:32,,KXRT-AVE-40,Avengers: Doomsday Rotten Tomatoes score? | Above 40,YES,YES,0.7,14,10.01,21.5,open,,,
+Favorite rule,Rotten Tomatoes,2026-12-20T17:17,2026-12-21T15:32,KXRT-AVE-42,Avengers: Doomsday Rotten Tomatoes score? | Above 42,NO,NO,0.98,10,9.82,21.7,settled,no,1,0.18
+Favorite rule,Rotten Tomatoes,2026-12-20T17:32,2026-12-21T15:32,KXRT-AVE-40,Avengers: Doomsday Rotten Tomatoes score? | Above 40,YES,YES,0.7,14,10.01,21.5,settled,no,0,-10.01
 Favorite rule,Diesel,2026-12-20T17:47,2026-12-21T14:02,KXDIESELD-26DEC21-T5.025,"Will Diesel Price on December 21, 2026 be above $5.025?",NO,NO,0.91,10,9.16,11.2,settled,no,1,0.84
 Favorite rule,Trump approval,2026-12-20T18:02,,KXTRUMPAPPROVE-26DEC21-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Dec 21, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-20T18:02,,5214887,Al Riyadh Saudi Club to score first vs. Al Hilal Saudi Club?,NO,No,0.83,12,10.06,20.7,open,,,
@@ -1781,3 +1781,5 @@ Polymarket favorite,Polymarket: sports v3,2026-12-21T14:17,,5220377,Spread: Al I
 Favorite rule,Diesel,2026-12-21T14:47,,KXDIESELD-26DEC22-T5.015,"Will Diesel Price on December 22, 2026 be above $5.015?",NO,NO,0.98,10,9.82,14.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T14:47,,5215031,Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 7.5 Total Corners,0,Over,0.83,12,10.06,2.2,open,,,
 Favorite rule,Diesel,2026-12-21T15:02,,KXDIESELD-26DEC22-T5.005,"Will Diesel Price on December 22, 2026 be above $5.005?",YES,YES,0.84,11,9.35,13.9,open,,,
+Favorite rule,Trump approval,2026-12-21T15:32,,KXTRUMPAPPROVE-26DEC21-E37.6,"Will Trump's RCP approval average be exactly 37.6 on Dec 21, 2026?",YES,YES,0.89,11,9.87,2.4,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-21T15:32,,5214922,Exact Score: Al Ittihad Saudi Club 3 - 3 Al Shabab Saudi Club?,NO,No,0.98,10,9.81,1.5,open,,,

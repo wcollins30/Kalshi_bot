@@ -575,3 +575,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-21T08:02:00+00:00,KXRAIN,KXRAIN-26DEC21,KXRAIN-26DEC21-LV,"Will it rain in Las Vegas on Dec 21, 2026?",NO,0.98,10,0.02,9.82,130.0,0.01,24.0,open,,,,5,0.0,5,5
 2026-12-21T08:02:00+00:00,KXRAIN,KXRAIN-26DEC21,KXRAIN-26DEC21-LAX,"Will it rain in Los Angeles on Dec 21, 2026?",YES,0.76,13,0.17,10.05,651.0,0.01,24.0,open,,,,27,0.0,40,73
 2026-12-21T08:17:01+00:00,KXRAIN,KXRAIN-26DEC21,KXRAIN-26DEC21-SATX,"Will it rain in San Antonio on Dec 21, 2026?",NO,0.71,14,0.21,10.15,27.4,0.04,21.7,open,,,,8,0.4,13,13
+2026-12-21T08:47:42+00:00,KXRAIN,KXRAIN-26DEC21,KXRAIN-26DEC21-HOU,"Will it rain in Houston on Dec 21, 2026?",NO,0.74,13,0.18,9.8,86.89,0.03,21.2,open,,,,9,0.0,30,30

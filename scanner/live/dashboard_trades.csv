@@ -1725,7 +1725,7 @@ Gas trader,Gas state change,2026-12-20T21:01,,KXAAAGASCDNM-26DEC21-MC,:: Above $
 Gas trader,Gas state change,2026-12-20T21:01,,KXAAAGASCDTN-26DEC21-LD,:: $3.0102/gal or less,NO,NO,0.96,10,9.63,,open,,,
 Gas trader,Gas state change,2026-12-20T21:01,,KXAAAGASCDTX-26DEC21-LD,:: $2.9047/gal or less,NO,NO,0.96,10,9.63,,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-20T21:02,,5214898,Al Shabab Saudi Club to win the second half?,NO,No,0.74,13,9.79,20.0,open,,,
-Gas trader,Gas state change,2026-12-20T21:16,,KXAAAGASCDIL-26DEC21-MC,:: Above $3.5669 and below $3.5769/gal,NO,NO,0.91,10,9.16,,open,,,
+Gas trader,Gas state change,2026-12-20T21:16,2026-12-21T09:16,KXAAAGASCDIL-26DEC21-MC,:: Above $3.5669 and below $3.5769/gal,NO,NO,0.91,10,9.16,,settled,no,1,0.84
 Favorite rule,TSA daily,2026-12-20T21:32,,KXTSAD-26DEC20-T2700000,"At least 2,700,000 passengers TSA passenger screenings on December 20, 2026?",NO,NO,0.71,14,10.15,14.4,open,,,
 Favorite rule,KXBBSINGLE,2026-12-21T03:02,,KXBBSINGLE-26DEC26STU-31T40,"Will ""stupid song"" rank No. 31–40 on Billboard Hot 100? | Between 31–40",NO,NO,0.82,12,9.97,12.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T04:02,,5214897,Al Ittihad Saudi Club vs. Al Shabab Saudi Club: Second half draw?,NO,No,0.7,14,10.01,13.0,open,,,
@@ -1750,3 +1750,4 @@ Favorite rule,Rain,2026-12-21T08:17,,KXRAIN-26DEC21-SATX,"Will it rain in San An
 Rain storm filter,Rain,2026-12-21T08:32,,KXRAIN-26DEC21-HOU,Rain in HOU on 2026-12-21,NO,No rain,0.73,13,9.67,21.5,open,,,
 Favorite rule,Rain,2026-12-21T08:47,,KXRAIN-26DEC21-HOU,"Will it rain in Houston on Dec 21, 2026?",NO,No rain,0.74,13,9.8,21.2,open,,,
 Favorite rule,Rain,2026-12-21T09:02,,KXRAIN-26DEC21-TPA,"Will it rain in Tampa on Dec 21, 2026?",YES,Rain,0.73,13,9.67,20.0,open,,,
+Favorite rule,Rain,2026-12-21T09:17,,KXRAIN-26DEC21-WPB,"Will it rain in West Palm Beach on Dec 21, 2026?",YES,Rain,0.71,14,10.15,19.7,open,,,

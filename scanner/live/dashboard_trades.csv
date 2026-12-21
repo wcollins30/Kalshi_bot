@@ -1749,3 +1749,4 @@ Rain storm filter,Rain,2026-12-21T08:02,,KXRAIN-26DEC21-LV,Rain in LV on 2026-12
 Favorite rule,Rain,2026-12-21T08:17,,KXRAIN-26DEC21-SATX,"Will it rain in San Antonio on Dec 21, 2026?",NO,No rain,0.71,14,10.15,21.7,open,,,
 Rain storm filter,Rain,2026-12-21T08:32,,KXRAIN-26DEC21-HOU,Rain in HOU on 2026-12-21,NO,No rain,0.73,13,9.67,21.5,open,,,
 Favorite rule,Rain,2026-12-21T08:47,,KXRAIN-26DEC21-HOU,"Will it rain in Houston on Dec 21, 2026?",NO,No rain,0.74,13,9.8,21.2,open,,,
+Favorite rule,Rain,2026-12-21T09:02,,KXRAIN-26DEC21-TPA,"Will it rain in Tampa on Dec 21, 2026?",YES,Rain,0.73,13,9.67,20.0,open,,,

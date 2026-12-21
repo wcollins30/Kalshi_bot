@@ -1645,7 +1645,7 @@ Favorite rule,Rain,2026-12-20T06:02,2026-12-21T13:02,KXRAIN-26DEC20-SATX,"Will i
 Favorite rule,Rain,2026-12-20T06:02,2026-12-21T13:02,KXRAIN-26DEC20-MKE,"Will it rain in Milwaukee on Dec 20, 2026?",NO,No rain,0.74,13,9.8,24.0,settled,no,1,3.2
 Favorite rule,Rain,2026-12-20T06:02,2026-12-21T13:02,KXRAIN-26DEC20-MIN,"Will it rain in Minneapolis on Dec 20, 2026?",NO,No rain,0.79,12,9.62,24.0,settled,no,1,2.38
 Favorite rule,Rain,2026-12-20T06:02,2026-12-21T13:02,KXRAIN-26DEC20-HOU,"Will it rain in Houston on Dec 20, 2026?",YES,Rain,0.86,11,9.56,24.0,settled,yes,1,1.44
-Favorite rule,Rain,2026-12-20T06:02,,KXRAIN-26DEC20-AUS,"Will it rain in Austin on Dec 20, 2026?",NO,No rain,0.84,11,9.35,24.0,open,,,
+Favorite rule,Rain,2026-12-20T06:02,2026-12-21T13:17,KXRAIN-26DEC20-AUS,"Will it rain in Austin on Dec 20, 2026?",NO,No rain,0.84,11,9.35,24.0,settled,yes,0,-9.35
 Rain storm filter,Rain,2026-12-20T06:03,2026-12-21T13:02,KXRAIN-26DEC20-MKE,Rain in MKE on 2026-12-20,NO,No rain,0.74,13,9.8,23.9,settled,no,1,3.2
 Rain storm filter,Rain,2026-12-20T06:03,2026-12-21T13:02,KXRAIN-26DEC20-MIN,Rain in MIN on 2026-12-20,NO,No rain,0.79,12,9.62,23.9,settled,no,1,2.38
 Rain storm filter,Rain,2026-12-20T06:03,2026-12-21T13:02,KXRAIN-26DEC20-CLL,Rain in CLL on 2026-12-20,NO,No rain,0.85,11,9.45,23.9,settled,no,1,1.55
@@ -1754,3 +1754,5 @@ Favorite rule,Rain,2026-12-21T09:17,,KXRAIN-26DEC21-WPB,"Will it rain in West Pa
 Polymarket favorite,Polymarket: sports v3,2026-12-21T09:47,,5214899,Exact Score: Al Ittihad Saudi Club 0 - 0 Al Shabab Saudi Club?,NO,No,0.968,10,9.7,7.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T12:02,,5214831,Exact Score: Al Riyadh Saudi Club 0 - 0 Al Hilal Saudi Club?,NO,No,0.979,10,9.8,2.7,open,,,
 Favorite rule,Diesel,2026-12-21T13:02,,KXDIESELD-26DEC22-T4.990,"Will Diesel Price on December 22, 2026 be above $4.990?",YES,YES,0.91,10,9.16,15.9,open,,,
+Favorite rule,Diesel,2026-12-21T13:17,,KXDIESELD-26DEC22-T5.010,"Will Diesel Price on December 22, 2026 be above $5.010?",NO,NO,0.92,10,9.26,15.7,open,,,
+Favorite rule,Diesel,2026-12-21T13:17,,KXDIESELD-26DEC22-T4.995,"Will Diesel Price on December 22, 2026 be above $4.995?",YES,YES,0.92,10,9.26,15.7,open,,,

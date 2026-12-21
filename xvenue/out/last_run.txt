@@ -1,3 +1,3 @@
-2026-12-21T05:41+00:00 polymarket=15859 kalshi=10446 pairs=31 locked_edge>0=2
+2026-12-21T08:30+00:00 polymarket=15937 kalshi=11465 pairs=32 locked_edge>0=4
 sample kalshi: Pittsburgh wins Pittsburgh || Carolina wins Carolina || Tampa Bay wins Tampa Bay || Atlanta wins Atlanta || Washington wins Washington
-sample polymarket: Pacers vs. Clippers  || Spread: Pacers (-2.5) Spread -2.5 || Spread: Pacers (-3.5) Spread -3.5 || Spread: Pacers (-1.5) Spread -1.5 || Spread: Pacers (-4.5) Spread -4.5
+sample polymarket: Will Satoshi move any Bitcoin in 2026? December 31, 2026 || Will Satoshi move any Bitcoin by December 31, 2027? December 31, 2027 || Will Satoshi move any Bitcoin by June 30, 2027? June 30, 2027 || Will Bitcoin reach $95,000 by December 31, 2026? ↑ 95,000 || Will Bitcoin reach $150,000 by December 31, 2026? ↑ 150,000

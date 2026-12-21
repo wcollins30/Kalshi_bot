@@ -1729,3 +1729,7 @@ Gas trader,Gas state change,2026-12-20T21:16,,KXAAAGASCDIL-26DEC21-MC,:: Above $
 Favorite rule,TSA daily,2026-12-20T21:32,,KXTSAD-26DEC20-T2700000,"At least 2,700,000 passengers TSA passenger screenings on December 20, 2026?",NO,NO,0.71,14,10.15,14.4,open,,,
 Favorite rule,KXBBSINGLE,2026-12-21T03:02,,KXBBSINGLE-26DEC26STU-31T40,"Will ""stupid song"" rank No. 31–40 on Billboard Hot 100? | Between 31–40",NO,NO,0.82,12,9.97,12.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T04:02,,5214897,Al Ittihad Saudi Club vs. Al Shabab Saudi Club: Second half draw?,NO,No,0.7,14,10.01,13.0,open,,,
+Favorite rule,Rain,2026-12-21T05:02,,KXRAIN-26DEC21-NYC,"Will it rain in New York City on Dec 21, 2026?",NO,No rain,0.98,10,9.82,24.0,open,,,
+Favorite rule,Rain,2026-12-21T05:02,,KXRAIN-26DEC21-BOS,"Will it rain in Boston on Dec 21, 2026?",YES,Rain,0.88,11,9.77,24.0,open,,,
+Favorite rule,Trump approval,2026-12-21T05:02,,KXTRUMPAPPROVE-26DEC21-E37.5,"Will Trump's RCP approval average be exactly 37.5 on Dec 21, 2026?",NO,NO,0.92,10,9.26,12.9,open,,,
+Rain storm filter,Rain,2026-12-21T05:02,,KXRAIN-26DEC21-NYC,Rain in NYC on 2026-12-21,NO,No rain,0.98,10,9.82,24.0,open,,,

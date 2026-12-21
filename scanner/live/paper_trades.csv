@@ -560,3 +560,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-20T20:32:00+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC21,KXTRUMPAPPROVE-26DEC21-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 21, 2026?",NO,0.83,12,0.12,10.08,51.9,0.04,21.4,open,,,,,,,
 2026-12-20T20:32:00+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC21,KXTRUMPAPPROVE-26DEC21-E37.4,"Will Trump's RCP approval average be exactly 37.4 on Dec 21, 2026?",NO,0.98,10,0.02,9.82,36.1,0.05,21.4,open,,,,,,,
 2026-12-20T21:32:01+00:00,KXTSAD,KXTSAD-26DEC20,KXTSAD-26DEC20-T2700000,"At least 2,700,000 passengers TSA passenger screenings on December 20, 2026?",NO,0.71,14,0.21,10.15,100.0,0.02,14.4,open,,,,,,,
+2026-12-21T03:02:44+00:00,KXBBSINGLE,KXBBSINGLE-26DEC26STU,KXBBSINGLE-26DEC26STU-31T40,"Will ""stupid song"" rank No. 31–40 on Billboard Hot 100? | Between 31–40",NO,0.82,12,0.13,9.97,20.0,0.04,12.0,open,,,,,,,

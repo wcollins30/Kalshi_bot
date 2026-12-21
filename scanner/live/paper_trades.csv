@@ -529,7 +529,7 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-20T05:02:00+00:00,KXRAIN,KXRAIN-26DEC20,KXRAIN-26DEC20-CMH,"Will it rain in Columbus on Dec 20, 2026?",NO,0.98,10,0.02,9.82,600.0,0.01,24.0,settled,no,0.18,2026-12-21T13:02:01+00:00,4,0.0,6,6
 2026-12-20T05:02:00+00:00,KXRAIN,KXRAIN-26DEC20,KXRAIN-26DEC20-CLE,"Will it rain in Cleveland on Dec 20, 2026?",NO,0.84,11,0.11,9.35,165.09,0.03,24.0,settled,no,1.65,2026-12-21T13:02:01+00:00,14,0.0,6,6
 2026-12-20T05:02:00+00:00,KXRAIN,KXRAIN-26DEC20,KXRAIN-26DEC20-BOS,"Will it rain in Boston on Dec 20, 2026?",NO,0.98,10,0.02,9.82,316.0,0.01,24.0,settled,no,0.18,2026-12-21T13:02:01+00:00,,,32,14
-2026-12-20T05:02:00+00:00,KXTSAW,KXTSAW-26DEC20,KXTSAW-26DEC20-A2.40,Will more than 2400000 people be **screened by the TSA** on average this week? | 2.4 million,YES,0.86,11,0.1,9.56,241.0,0.03,23.9,open,,,,,,,
+2026-12-20T05:02:00+00:00,KXTSAW,KXTSAW-26DEC20,KXTSAW-26DEC20-A2.40,Will more than 2400000 people be **screened by the TSA** on average this week? | 2.4 million,YES,0.86,11,0.1,9.56,241.0,0.03,23.9,settled,yes,1.44,2026-12-21T14:02:00+00:00,,,,
 2026-12-20T05:32:01+00:00,KXALBUMEQUIV,KXALBUMEQUIV-GTA626DEC17,KXALBUMEQUIV-GTA626DEC17-140K,Will Grand Theft Auto VI: Original Score by Justice & Grand Theft Auto VI have above 140000 Album Eq,NO,0.98,10,0.02,9.82,102.0,0.03,9.5,settled,no,0.18,2026-12-20T17:02:00+00:00,,,,
 2026-12-20T05:47:01+00:00,KXALBUMEQUIV,KXALBUMEQUIV-ETE26DEC17,KXALBUMEQUIV-ETE26DEC17-40K,Will the eternal sunshine tour live by Ariana Grande have above 40000 Album Equivalent Units during ,NO,0.93,10,0.05,9.35,106.0,0.01,9.2,open,,,,,,,
 2026-12-20T06:02:00+00:00,KXRAIN,KXRAIN-26DEC20,KXRAIN-26DEC20-SATX,"Will it rain in San Antonio on Dec 20, 2026?",NO,0.81,12,0.13,9.85,96.12,0.02,24.0,settled,yes,-9.85,2026-12-21T13:02:01+00:00,6,0.4,21,21
@@ -541,9 +541,9 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-20T07:32:00+00:00,KXRAIN,KXRAIN-26DEC20,KXRAIN-26DEC20-DTW,"Will it rain in Detroit on Dec 20, 2026?",NO,0.71,14,0.21,10.15,18.0,0.01,21.5,settled,no,3.85,2026-12-21T13:02:01+00:00,16,0.0,16,16
 2026-12-20T08:02:01+00:00,KXRAIN,KXRAIN-26DEC20,KXRAIN-26DEC20-SAN,"Will it rain in San Diego on Dec 20, 2026?",NO,0.92,10,0.06,9.26,56.46,0.01,24.0,open,,,,12,0.8,86,22
 2026-12-20T08:02:01+00:00,KXRAIN,KXRAIN-26DEC20,KXRAIN-26DEC20-LAX,"Will it rain in Los Angeles on Dec 20, 2026?",NO,0.85,11,0.1,9.45,267.0,0.01,24.0,open,,,,13,0.4,73,73
-2026-12-20T12:32:03+00:00,KXTSAW,KXTSAW-26DEC20,KXTSAW-26DEC20-A2.45,Will more than 2450000 people be **screened by the TSA** on average this week? | 2.45 million,NO,0.84,11,0.11,9.35,100.0,0.04,16.4,open,,,,,,,
-2026-12-20T13:32:00+00:00,KXDIESELD,KXDIESELD-26DEC21,KXDIESELD-26DEC21-T5.030,"Will Diesel Price on December 21, 2026 be above $5.030?",NO,0.96,10,0.03,9.63,1000.0,0.02,15.4,open,,,,,,,
-2026-12-20T13:32:00+00:00,KXDIESELD,KXDIESELD-26DEC21,KXDIESELD-26DEC21-T5.020,"Will Diesel Price on December 21, 2026 be above $5.020?",YES,0.92,10,0.06,9.26,1000.99,0.01,15.4,open,,,,,,,
+2026-12-20T12:32:03+00:00,KXTSAW,KXTSAW-26DEC20,KXTSAW-26DEC20-A2.45,Will more than 2450000 people be **screened by the TSA** on average this week? | 2.45 million,NO,0.84,11,0.11,9.35,100.0,0.04,16.4,settled,no,1.65,2026-12-21T14:02:00+00:00,,,,
+2026-12-20T13:32:00+00:00,KXDIESELD,KXDIESELD-26DEC21,KXDIESELD-26DEC21-T5.030,"Will Diesel Price on December 21, 2026 be above $5.030?",NO,0.96,10,0.03,9.63,1000.0,0.02,15.4,settled,no,0.37,2026-12-21T14:02:00+00:00,,,,
+2026-12-20T13:32:00+00:00,KXDIESELD,KXDIESELD-26DEC21,KXDIESELD-26DEC21-T5.020,"Will Diesel Price on December 21, 2026 be above $5.020?",YES,0.92,10,0.06,9.26,1000.99,0.01,15.4,settled,yes,0.74,2026-12-21T14:02:00+00:00,,,,
 2026-12-20T15:02:01+00:00,KXRT,KXRT-AVE,KXRT-AVE-39,Avengers: Doomsday Rotten Tomatoes score? | Above 39,YES,0.95,10,0.04,9.54,2424.38,0.01,24.0,open,,,,,,,
 2026-12-20T15:02:01+00:00,KXRT,KXRT-AVE,KXRT-AVE-41,Avengers: Doomsday Rotten Tomatoes score? | Above 41,NO,0.91,10,0.06,9.16,810.91,0.01,24.0,open,,,,,,,
 2026-12-20T15:02:01+00:00,KXRT,KXRT-DUNE,KXRT-DUNE-77,Dune: Part Three Rotten Tomatoes score? | Above 77,NO,0.94,10,0.04,9.44,11.0,0.01,24.0,open,,,,,,,
@@ -551,7 +551,7 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-20T16:02:00+00:00,KXBBSINGLE,KXBBSINGLE-26DEC26FEL,KXBBSINGLE-26DEC26FEL-11T15,"Will ""Feliz Navidad"" rank No. 11–15 on Billboard Hot 100? | Between 11–15",NO,0.97,10,0.03,9.73,17.0,0.05,23.0,open,,,,,,,
 2026-12-20T17:17:00+00:00,KXRT,KXRT-AVE,KXRT-AVE-42,Avengers: Doomsday Rotten Tomatoes score? | Above 42,NO,0.98,10,0.02,9.82,196.0,0.01,21.7,open,,,,,,,
 2026-12-20T17:32:00+00:00,KXRT,KXRT-AVE,KXRT-AVE-40,Avengers: Doomsday Rotten Tomatoes score? | Above 40,YES,0.7,14,0.21,10.01,221.0,0.02,21.5,open,,,,,,,
-2026-12-20T17:47:01+00:00,KXDIESELD,KXDIESELD-26DEC21,KXDIESELD-26DEC21-T5.025,"Will Diesel Price on December 21, 2026 be above $5.025?",NO,0.91,10,0.06,9.16,3025.0,0.02,11.2,open,,,,,,,
+2026-12-20T17:47:01+00:00,KXDIESELD,KXDIESELD-26DEC21,KXDIESELD-26DEC21-T5.025,"Will Diesel Price on December 21, 2026 be above $5.025?",NO,0.91,10,0.06,9.16,3025.0,0.02,11.2,settled,no,0.84,2026-12-21T14:02:00+00:00,,,,
 2026-12-20T18:02:00+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC21,KXTRUMPAPPROVE-26DEC21-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Dec 21, 2026?",NO,0.98,10,0.02,9.82,69.0,0.05,23.9,open,,,,,,,
 2026-12-20T18:47:00+00:00,KXTSAD,KXTSAD-26DEC20,KXTSAD-26DEC20-T2600000,"At least 2,600,000 passengers TSA passenger screenings on December 20, 2026?",YES,0.81,12,0.13,9.85,152.0,0.04,17.2,open,,,,,,,
 2026-12-20T18:47:00+00:00,KXTSAD,KXTSAD-26DEC20,KXTSAD-26DEC20-T2500000,"At least 2,500,000 passengers TSA passenger screenings on December 20, 2026?",YES,0.89,11,0.08,9.87,22.0,0.04,17.2,open,,,,,,,

@@ -1800,15 +1800,15 @@ Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651377,Brown Bears 
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651383,Winthrop Eagles vs. East Carolina Pirates (W),1,East Carolina Pirates,0.76,13,10.04,2.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,2026-12-21T21:47,7651390,Le Moyne Dolphins vs. St. Bonaventure Bonnies (W),1,St. Bonaventure Bonnies,0.91,10,9.14,2.0,settled,St. Bonaventure Bonnies,1,0.85
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651405,Albany Great Danes vs. Massachusetts Minutemen (W),1,Massachusetts Minutemen,0.92,10,9.24,2.5,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651406,Maine Black Bears vs. George Washington Revolutionaries (W),1,George Washington Revolutionaries,0.9,11,9.96,2.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651407,West Georgia Wolves vs. Georgia Tech Yellow Jackets (W),1,Georgia Tech Yellow Jackets,0.964,10,9.66,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,2026-12-21T22:02,7651406,Maine Black Bears vs. George Washington Revolutionaries (W),1,George Washington Revolutionaries,0.9,11,9.96,2.0,settled,George Washington Revolutionaries,1,1.04
+Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,2026-12-21T22:02,7651407,West Georgia Wolves vs. Georgia Tech Yellow Jackets (W),1,Georgia Tech Yellow Jackets,0.964,10,9.66,2.0,settled,Georgia Tech Yellow Jackets,1,0.34
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651415,Middle Tennessee Blue Raiders vs. South Florida Bulls (W),1,South Florida Bulls,0.81,12,9.83,7.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651430,Utah Utes vs. Arizona State Sun Devils (W),1,Arizona State Sun Devils,0.74,13,9.79,4.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651435,Baylor Bears vs. Houston Cougars (W),0,Baylor Bears,0.95,10,9.53,9.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651436,Seattle Redhawks vs. Idaho Vandals (W),1,Idaho Vandals,0.94,10,9.43,6.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651468,Buffalo Bulls vs. Drexel Dragons (W),1,Drexel Dragons,0.92,10,9.24,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,2026-12-21T22:02,7651468,Buffalo Bulls vs. Drexel Dragons (W),1,Drexel Dragons,0.92,10,9.24,2.0,settled,Drexel Dragons,1,0.76
 Polymarket favorite,Polymarket: sports v3,2026-12-21T17:02,,7651471,Ole Miss Rebels vs. South Dakota State Jackrabbits (W),0,Ole Miss Rebels,0.82,12,9.95,1.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-21T17:02,,7651486,Florida Gulf Coast Eagles vs. Abilene Christian Wildcats (W),1,Abilene Christian Wildcats,0.82,12,9.95,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-21T17:02,2026-12-21T22:02,7651486,Florida Gulf Coast Eagles vs. Abilene Christian Wildcats (W),1,Abilene Christian Wildcats,0.82,12,9.95,2.0,settled,Abilene Christian Wildcats,1,2.05
 Polymarket favorite,Polymarket: sports v3,2026-12-21T17:02,,7651501,San Jose State Spartans vs. San Diego Toreros (W),1,San Diego Toreros,0.83,12,10.06,4.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T17:02,,7651510,Niagara Purple Eagles vs. Rider Broncs (W),1,Rider Broncs,0.91,10,9.14,4.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T17:02,,7651515,Auburn Tigers vs. Tulsa Golden Hurricane (W),0,Auburn Tigers,0.74,13,9.79,4.0,open,,,
@@ -1892,4 +1892,9 @@ Gas trader,Gas state change,2026-12-21T21:16,,KXAAAGASCDTX-26DEC22-MC,:: Above $
 Gas trader,Gas state change,2026-12-21T21:31,,KXAAAGASCDHI-26DEC22-LI,:: $5.5213/gal or more,NO,NO,0.98,10,9.82,,open,,,
 Gas trader,Gas state change,2026-12-21T21:31,,KXAAAGASCDRI-26DEC22-SI,:: $3.3505 to below $3.3605/gal,NO,NO,0.94,10,9.44,,open,,,
 Gas trader,Gas state change,2026-12-21T21:31,,KXAAAGASCDRI-26DEC22-LI,:: $3.3605/gal or more,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-21T21:46,,KXAAAGASCDKY-26DEC22-LI,:: $2.9508/gal or more,YES,YES,0.96,10,9.63,,open,,,
+Gas trader,Gas state change,2026-12-21T21:46,,KXAAAGASCDNM-26DEC22-MC,:: Above $3.1166 and below $3.1266/gal,NO,NO,0.96,10,9.63,,open,,,
+Gas trader,Gas state change,2026-12-21T21:46,,KXAAAGASCDNM-26DEC22-LI,:: $3.1366/gal or more,YES,YES,0.96,10,9.63,,open,,,
+Gas trader,Gas state change,2026-12-21T21:46,,KXAAAGASCDNV-26DEC22-SI,:: $4.2405 to below $4.2505/gal,NO,NO,0.93,10,9.35,,open,,,
 Favorite rule,Trump approval,2026-12-21T21:47,,KXTRUMPAPPROVE-26DEC22-E37.9,"Will Trump's RCP approval average be exactly 37.9 on Dec 22, 2026?",NO,NO,0.97,10,9.73,20.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-21T22:02,,4519391,Mansfield Town FC vs. Leyton Orient FC: Both Teams to Score in First Half,NO,No,0.78,12,9.49,21.7,open,,,

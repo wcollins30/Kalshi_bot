@@ -1733,3 +1733,4 @@ Favorite rule,Rain,2026-12-21T05:02,,KXRAIN-26DEC21-NYC,"Will it rain in New Yor
 Favorite rule,Rain,2026-12-21T05:02,,KXRAIN-26DEC21-BOS,"Will it rain in Boston on Dec 21, 2026?",YES,Rain,0.88,11,9.77,24.0,open,,,
 Favorite rule,Trump approval,2026-12-21T05:02,,KXTRUMPAPPROVE-26DEC21-E37.5,"Will Trump's RCP approval average be exactly 37.5 on Dec 21, 2026?",NO,NO,0.92,10,9.26,12.9,open,,,
 Rain storm filter,Rain,2026-12-21T05:02,,KXRAIN-26DEC21-NYC,Rain in NYC on 2026-12-21,NO,No rain,0.98,10,9.82,24.0,open,,,
+Favorite rule,Rain,2026-12-21T05:32,,KXRAIN-26DEC21-ORL,"Will it rain in Orlando on Dec 21, 2026?",YES,Rain,0.7,14,10.01,23.5,open,,,

@@ -564,3 +564,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-21T05:02:01+00:00,KXRAIN,KXRAIN-26DEC21,KXRAIN-26DEC21-NYC,"Will it rain in New York City on Dec 21, 2026?",NO,0.98,10,0.02,9.82,1000.77,0.01,24.0,open,,,,10,0.0,6,13
 2026-12-21T05:02:01+00:00,KXRAIN,KXRAIN-26DEC21,KXRAIN-26DEC21-BOS,"Will it rain in Boston on Dec 21, 2026?",YES,0.88,11,0.09,9.77,388.89,0.01,24.0,open,,,,86,0.4,60,74
 2026-12-21T05:02:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC21,KXTRUMPAPPROVE-26DEC21-E37.5,"Will Trump's RCP approval average be exactly 37.5 on Dec 21, 2026?",NO,0.92,10,0.06,9.26,164.6,0.03,12.9,open,,,,,,,
+2026-12-21T05:32:01+00:00,KXRAIN,KXRAIN-26DEC21,KXRAIN-26DEC21-ORL,"Will it rain in Orlando on Dec 21, 2026?",YES,0.7,14,0.21,10.01,120.97,0.01,23.5,open,,,,20,1.9,58,43

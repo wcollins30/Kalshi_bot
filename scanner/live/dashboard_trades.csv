@@ -1621,36 +1621,36 @@ Polymarket favorite,Polymarket: sports v3,2026-12-20T04:03,2026-12-20T22:17,7626
 Polymarket favorite,Polymarket: sports v3,2026-12-20T04:03,2026-12-21T00:32,7626225,Cincinnati Bearcats vs. TCU Horned Frogs (W),1,TCU Horned Frogs,0.949,10,9.52,15.9,settled,TCU Horned Frogs,1,0.48
 Favorite rule,Rain,2026-12-20T04:32,2026-12-20T13:02,KXRAIN-26DEC19-SATX,"Will it rain in San Antonio on Dec 19, 2026?",NO,No rain,0.96,10,9.63,1.5,settled,no,1,0.37
 Gas trader,Gas weekly,2026-12-20T05:01,,KXAAAGASW-26DEC21-3.3400,Above 3.3400,NO,NO,0.71,14,10.15,,open,,,
-Favorite rule,Rain,2026-12-20T05:02,,KXRAIN-26DEC20-WPB,"Will it rain in West Palm Beach on Dec 20, 2026?",NO,No rain,0.98,10,9.82,24.0,open,,,
-Favorite rule,Rain,2026-12-20T05:02,,KXRAIN-26DEC20-PVD,"Will it rain in Providence on Dec 20, 2026?",NO,No rain,0.97,10,9.73,24.0,open,,,
-Favorite rule,Rain,2026-12-20T05:02,,KXRAIN-26DEC20-PIT,"Will it rain in Pittsburgh on Dec 20, 2026?",NO,No rain,0.97,10,9.73,24.0,open,,,
-Favorite rule,Rain,2026-12-20T05:02,,KXRAIN-26DEC20-NYC,"Will it rain in New York City on Dec 20, 2026?",NO,No rain,0.93,10,9.35,24.0,open,,,
-Favorite rule,Rain,2026-12-20T05:02,,KXRAIN-26DEC20-EWR,"Will it rain in Newark on Dec 20, 2026?",NO,No rain,0.93,10,9.35,24.0,open,,,
-Favorite rule,Rain,2026-12-20T05:02,,KXRAIN-26DEC20-CMH,"Will it rain in Columbus on Dec 20, 2026?",NO,No rain,0.98,10,9.82,24.0,open,,,
-Favorite rule,Rain,2026-12-20T05:02,,KXRAIN-26DEC20-CLE,"Will it rain in Cleveland on Dec 20, 2026?",NO,No rain,0.84,11,9.35,24.0,open,,,
-Favorite rule,Rain,2026-12-20T05:02,,KXRAIN-26DEC20-BOS,"Will it rain in Boston on Dec 20, 2026?",NO,No rain,0.98,10,9.82,24.0,open,,,
+Favorite rule,Rain,2026-12-20T05:02,2026-12-21T13:02,KXRAIN-26DEC20-WPB,"Will it rain in West Palm Beach on Dec 20, 2026?",NO,No rain,0.98,10,9.82,24.0,settled,no,1,0.18
+Favorite rule,Rain,2026-12-20T05:02,2026-12-21T13:02,KXRAIN-26DEC20-PVD,"Will it rain in Providence on Dec 20, 2026?",NO,No rain,0.97,10,9.73,24.0,settled,no,1,0.27
+Favorite rule,Rain,2026-12-20T05:02,2026-12-21T13:02,KXRAIN-26DEC20-PIT,"Will it rain in Pittsburgh on Dec 20, 2026?",NO,No rain,0.97,10,9.73,24.0,settled,no,1,0.27
+Favorite rule,Rain,2026-12-20T05:02,2026-12-21T13:02,KXRAIN-26DEC20-NYC,"Will it rain in New York City on Dec 20, 2026?",NO,No rain,0.93,10,9.35,24.0,settled,no,1,0.65
+Favorite rule,Rain,2026-12-20T05:02,2026-12-21T13:02,KXRAIN-26DEC20-EWR,"Will it rain in Newark on Dec 20, 2026?",NO,No rain,0.93,10,9.35,24.0,settled,no,1,0.65
+Favorite rule,Rain,2026-12-20T05:02,2026-12-21T13:02,KXRAIN-26DEC20-CMH,"Will it rain in Columbus on Dec 20, 2026?",NO,No rain,0.98,10,9.82,24.0,settled,no,1,0.18
+Favorite rule,Rain,2026-12-20T05:02,2026-12-21T13:02,KXRAIN-26DEC20-CLE,"Will it rain in Cleveland on Dec 20, 2026?",NO,No rain,0.84,11,9.35,24.0,settled,no,1,1.65
+Favorite rule,Rain,2026-12-20T05:02,2026-12-21T13:02,KXRAIN-26DEC20-BOS,"Will it rain in Boston on Dec 20, 2026?",NO,No rain,0.98,10,9.82,24.0,settled,no,1,0.18
 Favorite rule,TSA weekly,2026-12-20T05:02,,KXTSAW-26DEC20-A2.40,Will more than 2400000 people be **screened by the TSA** on average this week? | 2.4 million,YES,YES,0.86,11,9.56,23.9,open,,,
-Rain storm filter,Rain,2026-12-20T05:03,,KXRAIN-26DEC20-WPB,Rain in WPB on 2026-12-20,NO,No rain,0.98,10,9.82,23.9,open,,,
-Rain storm filter,Rain,2026-12-20T05:03,,KXRAIN-26DEC20-PVD,Rain in PVD on 2026-12-20,NO,No rain,0.97,10,9.73,23.9,open,,,
-Rain storm filter,Rain,2026-12-20T05:03,,KXRAIN-26DEC20-PIT,Rain in PIT on 2026-12-20,NO,No rain,0.97,10,9.73,23.9,open,,,
-Rain storm filter,Rain,2026-12-20T05:03,,KXRAIN-26DEC20-NYC,Rain in NYC on 2026-12-20,NO,No rain,0.93,10,9.35,23.9,open,,,
-Rain storm filter,Rain,2026-12-20T05:03,,KXRAIN-26DEC20-EWR,Rain in EWR on 2026-12-20,NO,No rain,0.93,10,9.35,23.9,open,,,
-Rain storm filter,Rain,2026-12-20T05:03,,KXRAIN-26DEC20-CMH,Rain in CMH on 2026-12-20,NO,No rain,0.98,10,9.82,23.9,open,,,
-Rain storm filter,Rain,2026-12-20T05:03,,KXRAIN-26DEC20-CLE,Rain in CLE on 2026-12-20,NO,No rain,0.84,11,9.35,23.9,open,,,
-Rain storm filter,Rain,2026-12-20T05:03,,KXRAIN-26DEC20-BOS,Rain in BOS on 2026-12-20,NO,No rain,0.98,10,9.82,23.9,open,,,
+Rain storm filter,Rain,2026-12-20T05:03,2026-12-21T13:02,KXRAIN-26DEC20-WPB,Rain in WPB on 2026-12-20,NO,No rain,0.98,10,9.82,23.9,settled,no,1,0.18
+Rain storm filter,Rain,2026-12-20T05:03,2026-12-21T13:02,KXRAIN-26DEC20-PVD,Rain in PVD on 2026-12-20,NO,No rain,0.97,10,9.73,23.9,settled,no,1,0.27
+Rain storm filter,Rain,2026-12-20T05:03,2026-12-21T13:02,KXRAIN-26DEC20-PIT,Rain in PIT on 2026-12-20,NO,No rain,0.97,10,9.73,23.9,settled,no,1,0.27
+Rain storm filter,Rain,2026-12-20T05:03,2026-12-21T13:02,KXRAIN-26DEC20-NYC,Rain in NYC on 2026-12-20,NO,No rain,0.93,10,9.35,23.9,settled,no,1,0.65
+Rain storm filter,Rain,2026-12-20T05:03,2026-12-21T13:02,KXRAIN-26DEC20-EWR,Rain in EWR on 2026-12-20,NO,No rain,0.93,10,9.35,23.9,settled,no,1,0.65
+Rain storm filter,Rain,2026-12-20T05:03,2026-12-21T13:02,KXRAIN-26DEC20-CMH,Rain in CMH on 2026-12-20,NO,No rain,0.98,10,9.82,23.9,settled,no,1,0.18
+Rain storm filter,Rain,2026-12-20T05:03,2026-12-21T13:02,KXRAIN-26DEC20-CLE,Rain in CLE on 2026-12-20,NO,No rain,0.84,11,9.35,23.9,settled,no,1,1.65
+Rain storm filter,Rain,2026-12-20T05:03,2026-12-21T13:02,KXRAIN-26DEC20-BOS,Rain in BOS on 2026-12-20,NO,No rain,0.98,10,9.82,23.9,settled,no,1,0.18
 Polymarket favorite,Polymarket: culture,2026-12-20T05:14,2026-12-21T02:17,7157599,Will Xhoni Jesku win Festivali i Këngës 65?,NO,No,0.97,10,9.7,23.7,settled,No,1,0.3
 Favorite rule,KXALBUMEQUIV,2026-12-20T05:32,2026-12-20T17:02,KXALBUMEQUIV-GTA626DEC17-140K,Will Grand Theft Auto VI: Original Score by Justice & Grand Theft Auto VI have above 140000 Album Eq,NO,NO,0.98,10,9.82,9.5,settled,no,1,0.18
 Favorite rule,KXALBUMEQUIV,2026-12-20T05:47,,KXALBUMEQUIV-ETE26DEC17-40K,Will the eternal sunshine tour live by Ariana Grande have above 40000 Album Equivalent Units during ,NO,NO,0.93,10,9.35,9.2,open,,,
-Favorite rule,Rain,2026-12-20T06:02,,KXRAIN-26DEC20-SATX,"Will it rain in San Antonio on Dec 20, 2026?",NO,No rain,0.81,12,9.85,24.0,open,,,
-Favorite rule,Rain,2026-12-20T06:02,,KXRAIN-26DEC20-MKE,"Will it rain in Milwaukee on Dec 20, 2026?",NO,No rain,0.74,13,9.8,24.0,open,,,
-Favorite rule,Rain,2026-12-20T06:02,,KXRAIN-26DEC20-MIN,"Will it rain in Minneapolis on Dec 20, 2026?",NO,No rain,0.79,12,9.62,24.0,open,,,
-Favorite rule,Rain,2026-12-20T06:02,,KXRAIN-26DEC20-HOU,"Will it rain in Houston on Dec 20, 2026?",YES,Rain,0.86,11,9.56,24.0,open,,,
+Favorite rule,Rain,2026-12-20T06:02,2026-12-21T13:02,KXRAIN-26DEC20-SATX,"Will it rain in San Antonio on Dec 20, 2026?",NO,No rain,0.81,12,9.85,24.0,settled,yes,0,-9.85
+Favorite rule,Rain,2026-12-20T06:02,2026-12-21T13:02,KXRAIN-26DEC20-MKE,"Will it rain in Milwaukee on Dec 20, 2026?",NO,No rain,0.74,13,9.8,24.0,settled,no,1,3.2
+Favorite rule,Rain,2026-12-20T06:02,2026-12-21T13:02,KXRAIN-26DEC20-MIN,"Will it rain in Minneapolis on Dec 20, 2026?",NO,No rain,0.79,12,9.62,24.0,settled,no,1,2.38
+Favorite rule,Rain,2026-12-20T06:02,2026-12-21T13:02,KXRAIN-26DEC20-HOU,"Will it rain in Houston on Dec 20, 2026?",YES,Rain,0.86,11,9.56,24.0,settled,yes,1,1.44
 Favorite rule,Rain,2026-12-20T06:02,,KXRAIN-26DEC20-AUS,"Will it rain in Austin on Dec 20, 2026?",NO,No rain,0.84,11,9.35,24.0,open,,,
-Rain storm filter,Rain,2026-12-20T06:03,,KXRAIN-26DEC20-MKE,Rain in MKE on 2026-12-20,NO,No rain,0.74,13,9.8,23.9,open,,,
-Rain storm filter,Rain,2026-12-20T06:03,,KXRAIN-26DEC20-MIN,Rain in MIN on 2026-12-20,NO,No rain,0.79,12,9.62,23.9,open,,,
-Rain storm filter,Rain,2026-12-20T06:03,,KXRAIN-26DEC20-CLL,Rain in CLL on 2026-12-20,NO,No rain,0.85,11,9.45,23.9,open,,,
-Favorite rule,Rain,2026-12-20T06:17,,KXRAIN-26DEC20-CLL,"Will it rain in College Station on Dec 20, 2026?",NO,No rain,0.88,11,9.77,23.7,open,,,
-Favorite rule,Rain,2026-12-20T07:32,,KXRAIN-26DEC20-DTW,"Will it rain in Detroit on Dec 20, 2026?",NO,No rain,0.71,14,10.15,21.5,open,,,
+Rain storm filter,Rain,2026-12-20T06:03,2026-12-21T13:02,KXRAIN-26DEC20-MKE,Rain in MKE on 2026-12-20,NO,No rain,0.74,13,9.8,23.9,settled,no,1,3.2
+Rain storm filter,Rain,2026-12-20T06:03,2026-12-21T13:02,KXRAIN-26DEC20-MIN,Rain in MIN on 2026-12-20,NO,No rain,0.79,12,9.62,23.9,settled,no,1,2.38
+Rain storm filter,Rain,2026-12-20T06:03,2026-12-21T13:02,KXRAIN-26DEC20-CLL,Rain in CLL on 2026-12-20,NO,No rain,0.85,11,9.45,23.9,settled,no,1,1.55
+Favorite rule,Rain,2026-12-20T06:17,2026-12-21T13:02,KXRAIN-26DEC20-CLL,"Will it rain in College Station on Dec 20, 2026?",NO,No rain,0.88,11,9.77,23.7,settled,no,1,1.23
+Favorite rule,Rain,2026-12-20T07:32,2026-12-21T13:02,KXRAIN-26DEC20-DTW,"Will it rain in Detroit on Dec 20, 2026?",NO,No rain,0.71,14,10.15,21.5,settled,no,1,3.85
 Polymarket favorite,Polymarket: culture,2026-12-20T07:48,,7511043,"Will ""Dune: Part Three"" + ""Avengers: Doomsday"" Combined Opening Weekend Box Office be between 400m and 450m?",YES,Yes,0.952,10,9.52,4.2,open,,,
 Favorite rule,Rain,2026-12-20T08:02,,KXRAIN-26DEC20-SAN,"Will it rain in San Diego on Dec 20, 2026?",NO,No rain,0.92,10,9.26,24.0,open,,,
 Favorite rule,Rain,2026-12-20T08:02,,KXRAIN-26DEC20-LAX,"Will it rain in Los Angeles on Dec 20, 2026?",NO,No rain,0.85,11,9.45,24.0,open,,,
@@ -1753,3 +1753,4 @@ Favorite rule,Rain,2026-12-21T09:02,,KXRAIN-26DEC21-TPA,"Will it rain in Tampa o
 Favorite rule,Rain,2026-12-21T09:17,,KXRAIN-26DEC21-WPB,"Will it rain in West Palm Beach on Dec 21, 2026?",YES,Rain,0.71,14,10.15,19.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T09:47,,5214899,Exact Score: Al Ittihad Saudi Club 0 - 0 Al Shabab Saudi Club?,NO,No,0.968,10,9.7,7.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T12:02,,5214831,Exact Score: Al Riyadh Saudi Club 0 - 0 Al Hilal Saudi Club?,NO,No,0.979,10,9.8,2.7,open,,,
+Favorite rule,Diesel,2026-12-21T13:02,,KXDIESELD-26DEC22-T4.990,"Will Diesel Price on December 22, 2026 be above $4.990?",YES,YES,0.91,10,9.16,15.9,open,,,

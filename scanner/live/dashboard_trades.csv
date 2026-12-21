@@ -1797,7 +1797,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651176,Bucknell Bis
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651177,Quinnipiac Bobcats vs. Pepperdine Waves,1,Pepperdine Waves,0.92,10,9.24,8.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651184,UIC Flames vs. Missouri State Bears,0,UIC Flames,0.79,12,9.61,4.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651377,Brown Bears vs. Bryant Bulldogs (W),1,Bryant Bulldogs,0.71,14,10.14,7.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651383,Winthrop Eagles vs. East Carolina Pirates (W),1,East Carolina Pirates,0.76,13,10.04,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,2026-12-21T22:17,7651383,Winthrop Eagles vs. East Carolina Pirates (W),1,East Carolina Pirates,0.76,13,10.04,2.0,settled,East Carolina Pirates,1,2.96
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,2026-12-21T21:47,7651390,Le Moyne Dolphins vs. St. Bonaventure Bonnies (W),1,St. Bonaventure Bonnies,0.91,10,9.14,2.0,settled,St. Bonaventure Bonnies,1,0.85
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651405,Albany Great Danes vs. Massachusetts Minutemen (W),1,Massachusetts Minutemen,0.92,10,9.24,2.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,2026-12-21T22:02,7651406,Maine Black Bears vs. George Washington Revolutionaries (W),1,George Washington Revolutionaries,0.9,11,9.96,2.0,settled,George Washington Revolutionaries,1,1.04
@@ -1897,4 +1897,8 @@ Gas trader,Gas state change,2026-12-21T21:46,,KXAAAGASCDNM-26DEC22-MC,:: Above $
 Gas trader,Gas state change,2026-12-21T21:46,,KXAAAGASCDNM-26DEC22-LI,:: $3.1366/gal or more,YES,YES,0.96,10,9.63,,open,,,
 Gas trader,Gas state change,2026-12-21T21:46,,KXAAAGASCDNV-26DEC22-SI,:: $4.2405 to below $4.2505/gal,NO,NO,0.93,10,9.35,,open,,,
 Favorite rule,Trump approval,2026-12-21T21:47,,KXTRUMPAPPROVE-26DEC22-E37.9,"Will Trump's RCP approval average be exactly 37.9 on Dec 22, 2026?",NO,NO,0.97,10,9.73,20.2,open,,,
+Gas trader,Gas daily (national),2026-12-21T22:01,,KXAAAGASD-26DEC22-3.3550,Above 3.3550,NO,NO,0.94,10,9.44,,open,,,
+Gas trader,Gas daily (national),2026-12-21T22:01,,KXAAAGASD-26DEC22-3.3500,Above 3.3500,YES,YES,0.72,13,9.55,,open,,,
+Gas trader,Gas daily (national),2026-12-21T22:01,,KXAAAGASD-26DEC22-3.3450,Above 3.3450,YES,YES,0.98,10,9.82,,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T22:02,,4519391,Mansfield Town FC vs. Leyton Orient FC: Both Teams to Score in First Half,NO,No,0.78,12,9.49,21.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-21T22:17,,4518334,Exact Score: Mansfield Town FC 2 - 3 Leyton Orient FC?,NO,No,0.98,10,9.81,21.5,open,,,

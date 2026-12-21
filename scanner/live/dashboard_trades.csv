@@ -1737,3 +1737,4 @@ Favorite rule,Rain,2026-12-21T05:32,,KXRAIN-26DEC21-ORL,"Will it rain in Orlando
 Favorite rule,Rain,2026-12-21T06:02,,KXRAIN-26DEC21-DAL,"Will it rain in Dallas on Dec 21, 2026?",NO,No rain,0.98,10,9.82,24.0,open,,,
 Favorite rule,Rain,2026-12-21T06:02,,KXRAIN-26DEC21-CLL,"Will it rain in College Station on Dec 21, 2026?",NO,No rain,0.77,12,9.39,24.0,open,,,
 Rain storm filter,Rain,2026-12-21T06:03,,KXRAIN-26DEC21-DAL,Rain in DAL on 2026-12-21,NO,No rain,0.98,10,9.82,23.9,open,,,
+Favorite rule,Rain,2026-12-21T06:47,,KXRAIN-26DEC21-AUS,"Will it rain in Austin on Dec 21, 2026?",YES,Rain,0.72,13,9.55,23.2,open,,,

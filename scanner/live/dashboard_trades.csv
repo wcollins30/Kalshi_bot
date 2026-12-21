@@ -1711,19 +1711,19 @@ Favorite rule,TSA daily,2026-12-20T18:47,,KXTSAD-26DEC20-T2600000,"At least 2,60
 Favorite rule,TSA daily,2026-12-20T18:47,,KXTSAD-26DEC20-T2500000,"At least 2,500,000 passengers TSA passenger screenings on December 20, 2026?",YES,YES,0.89,11,9.87,17.2,open,,,
 Favorite rule,KXBBSINGLE,2026-12-20T18:47,,KXBBSINGLE-26DEC26FEL-7T10,"Will ""Feliz Navidad"" rank No. 7–10 on Billboard Hot 100? | Between 7–10",YES,YES,0.96,10,9.63,20.2,open,,,
 Gas trader,Gas state change,2026-12-20T19:01,,KXAAAGASCDOR-26DEC21-LD,:: $3.7416/gal or less,NO,NO,0.98,10,9.82,,open,,,
-Gas trader,Gas state change,2026-12-20T19:01,,KXAAAGASCDSC-26DEC21-MC,:: Above $3.0461 and below $3.0561/gal,NO,NO,0.92,10,9.26,,open,,,
-Gas trader,Gas state change,2026-12-20T19:01,,KXAAAGASCDWI-26DEC21-MC,:: Above $2.9784 and below $2.9884/gal,NO,NO,0.91,10,9.16,,open,,,
-Gas trader,Gas state change,2026-12-20T19:01,,KXAAAGASCDWI-26DEC21-LD,:: $2.9684/gal or less,NO,NO,0.98,10,9.82,,open,,,
-Gas trader,Gas state change,2026-12-20T19:16,,KXAAAGASCDAZ-26DEC21-LD,:: $3.4878/gal or less,NO,NO,0.97,10,9.73,,open,,,
-Gas trader,Gas state change,2026-12-20T19:31,,KXAAAGASCDID-26DEC21-MC,:: Above $3.1256 and below $3.1356/gal,NO,NO,0.92,10,9.26,,open,,,
+Gas trader,Gas state change,2026-12-20T19:01,2026-12-21T09:31,KXAAAGASCDSC-26DEC21-MC,:: Above $3.0461 and below $3.0561/gal,NO,NO,0.92,10,9.26,,settled,no,1,0.74
+Gas trader,Gas state change,2026-12-20T19:01,2026-12-21T09:31,KXAAAGASCDWI-26DEC21-MC,:: Above $2.9784 and below $2.9884/gal,NO,NO,0.91,10,9.16,,settled,no,1,0.84
+Gas trader,Gas state change,2026-12-20T19:01,2026-12-21T09:31,KXAAAGASCDWI-26DEC21-LD,:: $2.9684/gal or less,NO,NO,0.98,10,9.82,,settled,no,1,0.18
+Gas trader,Gas state change,2026-12-20T19:16,2026-12-21T09:31,KXAAAGASCDAZ-26DEC21-LD,:: $3.4878/gal or less,NO,NO,0.97,10,9.73,,settled,no,1,0.27
+Gas trader,Gas state change,2026-12-20T19:31,2026-12-21T09:31,KXAAAGASCDID-26DEC21-MC,:: Above $3.1256 and below $3.1356/gal,NO,NO,0.92,10,9.26,,settled,no,1,0.74
 Favorite rule,Trump approval,2026-12-20T20:02,,KXTRUMPAPPROVE-26DEC21-E37.9,"Will Trump's RCP approval average be exactly 37.9 on Dec 21, 2026?",NO,NO,0.98,10,9.82,21.9,open,,,
-Gas trader,Gas state change,2026-12-20T20:31,,KXAAAGASCDMN-26DEC21-LD,:: $2.9969/gal or less,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-20T20:31,2026-12-21T09:31,KXAAAGASCDMN-26DEC21-LD,:: $2.9969/gal or less,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-20T20:31,,KXAAAGASCDNV-26DEC21-LD,:: Down 1.5¢/gal or more,NO,NO,0.98,10,9.82,,open,,,
 Favorite rule,Trump approval,2026-12-20T20:32,,KXTRUMPAPPROVE-26DEC21-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 21, 2026?",NO,NO,0.83,12,10.08,21.4,open,,,
 Favorite rule,Trump approval,2026-12-20T20:32,,KXTRUMPAPPROVE-26DEC21-E37.4,"Will Trump's RCP approval average be exactly 37.4 on Dec 21, 2026?",NO,NO,0.98,10,9.82,21.4,open,,,
 Gas trader,Gas state change,2026-12-20T21:01,,KXAAAGASCDNM-26DEC21-MC,:: Above $3.0902 and below $3.1002/gal,NO,NO,0.96,10,9.63,,open,,,
-Gas trader,Gas state change,2026-12-20T21:01,,KXAAAGASCDTN-26DEC21-LD,:: $3.0102/gal or less,NO,NO,0.96,10,9.63,,open,,,
-Gas trader,Gas state change,2026-12-20T21:01,,KXAAAGASCDTX-26DEC21-LD,:: $2.9047/gal or less,NO,NO,0.96,10,9.63,,open,,,
+Gas trader,Gas state change,2026-12-20T21:01,2026-12-21T09:31,KXAAAGASCDTN-26DEC21-LD,:: $3.0102/gal or less,NO,NO,0.96,10,9.63,,settled,no,1,0.37
+Gas trader,Gas state change,2026-12-20T21:01,2026-12-21T09:31,KXAAAGASCDTX-26DEC21-LD,:: $2.9047/gal or less,NO,NO,0.96,10,9.63,,settled,no,1,0.37
 Polymarket favorite,Polymarket: sports v3,2026-12-20T21:02,,5214898,Al Shabab Saudi Club to win the second half?,NO,No,0.74,13,9.79,20.0,open,,,
 Gas trader,Gas state change,2026-12-20T21:16,2026-12-21T09:16,KXAAAGASCDIL-26DEC21-MC,:: Above $3.5669 and below $3.5769/gal,NO,NO,0.91,10,9.16,,settled,no,1,0.84
 Favorite rule,TSA daily,2026-12-20T21:32,,KXTSAD-26DEC20-T2700000,"At least 2,700,000 passengers TSA passenger screenings on December 20, 2026?",NO,NO,0.71,14,10.15,14.4,open,,,

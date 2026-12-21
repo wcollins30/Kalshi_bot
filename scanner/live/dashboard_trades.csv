@@ -1704,7 +1704,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-20T17:02,,5214911,Exact Score:
 Favorite rule,Rotten Tomatoes,2026-12-20T17:17,2026-12-21T15:32,KXRT-AVE-42,Avengers: Doomsday Rotten Tomatoes score? | Above 42,NO,NO,0.98,10,9.82,21.7,settled,no,1,0.18
 Favorite rule,Rotten Tomatoes,2026-12-20T17:32,2026-12-21T15:32,KXRT-AVE-40,Avengers: Doomsday Rotten Tomatoes score? | Above 40,YES,YES,0.7,14,10.01,21.5,settled,no,0,-10.01
 Favorite rule,Diesel,2026-12-20T17:47,2026-12-21T14:02,KXDIESELD-26DEC21-T5.025,"Will Diesel Price on December 21, 2026 be above $5.025?",NO,NO,0.91,10,9.16,11.2,settled,no,1,0.84
-Favorite rule,Trump approval,2026-12-20T18:02,,KXTRUMPAPPROVE-26DEC21-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Dec 21, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
+Favorite rule,Trump approval,2026-12-20T18:02,2026-12-21T18:02,KXTRUMPAPPROVE-26DEC21-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Dec 21, 2026?",NO,NO,0.98,10,9.82,23.9,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-20T18:02,,5214887,Al Riyadh Saudi Club to score first vs. Al Hilal Saudi Club?,NO,No,0.83,12,10.06,20.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-20T18:02,,5214888,Al Hilal Saudi Club to score first vs. Al Riyadh Saudi Club?,YES,Yes,0.83,12,10.06,20.7,open,,,
 Favorite rule,TSA daily,2026-12-20T18:47,2026-12-21T14:17,KXTSAD-26DEC20-T2600000,"At least 2,600,000 passengers TSA passenger screenings on December 20, 2026?",YES,YES,0.81,12,9.85,17.2,settled,yes,1,2.15
@@ -1716,11 +1716,11 @@ Gas trader,Gas state change,2026-12-20T19:01,2026-12-21T09:31,KXAAAGASCDWI-26DEC
 Gas trader,Gas state change,2026-12-20T19:01,2026-12-21T09:31,KXAAAGASCDWI-26DEC21-LD,:: $2.9684/gal or less,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-20T19:16,2026-12-21T09:31,KXAAAGASCDAZ-26DEC21-LD,:: $3.4878/gal or less,NO,NO,0.97,10,9.73,,settled,no,1,0.27
 Gas trader,Gas state change,2026-12-20T19:31,2026-12-21T09:31,KXAAAGASCDID-26DEC21-MC,:: Above $3.1256 and below $3.1356/gal,NO,NO,0.92,10,9.26,,settled,no,1,0.74
-Favorite rule,Trump approval,2026-12-20T20:02,,KXTRUMPAPPROVE-26DEC21-E37.9,"Will Trump's RCP approval average be exactly 37.9 on Dec 21, 2026?",NO,NO,0.98,10,9.82,21.9,open,,,
+Favorite rule,Trump approval,2026-12-20T20:02,2026-12-21T18:02,KXTRUMPAPPROVE-26DEC21-E37.9,"Will Trump's RCP approval average be exactly 37.9 on Dec 21, 2026?",NO,NO,0.98,10,9.82,21.9,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-20T20:31,2026-12-21T09:31,KXAAAGASCDMN-26DEC21-LD,:: $2.9969/gal or less,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-20T20:31,2026-12-21T14:16,KXAAAGASCDNV-26DEC21-LD,:: Down 1.5¢/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
-Favorite rule,Trump approval,2026-12-20T20:32,,KXTRUMPAPPROVE-26DEC21-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 21, 2026?",NO,NO,0.83,12,10.08,21.4,open,,,
-Favorite rule,Trump approval,2026-12-20T20:32,,KXTRUMPAPPROVE-26DEC21-E37.4,"Will Trump's RCP approval average be exactly 37.4 on Dec 21, 2026?",NO,NO,0.98,10,9.82,21.4,open,,,
+Favorite rule,Trump approval,2026-12-20T20:32,2026-12-21T18:02,KXTRUMPAPPROVE-26DEC21-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 21, 2026?",NO,NO,0.83,12,10.08,21.4,settled,no,1,1.92
+Favorite rule,Trump approval,2026-12-20T20:32,2026-12-21T18:02,KXTRUMPAPPROVE-26DEC21-E37.4,"Will Trump's RCP approval average be exactly 37.4 on Dec 21, 2026?",NO,NO,0.98,10,9.82,21.4,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-20T21:01,2026-12-21T14:01,KXAAAGASCDNM-26DEC21-MC,:: Above $3.0902 and below $3.1002/gal,NO,NO,0.96,10,9.63,,settled,no,1,0.37
 Gas trader,Gas state change,2026-12-20T21:01,2026-12-21T09:31,KXAAAGASCDTN-26DEC21-LD,:: $3.0102/gal or less,NO,NO,0.96,10,9.63,,settled,no,1,0.37
 Gas trader,Gas state change,2026-12-20T21:01,2026-12-21T09:31,KXAAAGASCDTX-26DEC21-LD,:: $2.9047/gal or less,NO,NO,0.96,10,9.63,,settled,no,1,0.37
@@ -1731,7 +1731,7 @@ Favorite rule,KXBBSINGLE,2026-12-21T03:02,,KXBBSINGLE-26DEC26STU-31T40,"Will ""s
 Polymarket favorite,Polymarket: sports v3,2026-12-21T04:02,,5214897,Al Ittihad Saudi Club vs. Al Shabab Saudi Club: Second half draw?,NO,No,0.7,14,10.01,13.0,open,,,
 Favorite rule,Rain,2026-12-21T05:02,,KXRAIN-26DEC21-NYC,"Will it rain in New York City on Dec 21, 2026?",NO,No rain,0.98,10,9.82,24.0,open,,,
 Favorite rule,Rain,2026-12-21T05:02,,KXRAIN-26DEC21-BOS,"Will it rain in Boston on Dec 21, 2026?",YES,Rain,0.88,11,9.77,24.0,open,,,
-Favorite rule,Trump approval,2026-12-21T05:02,,KXTRUMPAPPROVE-26DEC21-E37.5,"Will Trump's RCP approval average be exactly 37.5 on Dec 21, 2026?",NO,NO,0.92,10,9.26,12.9,open,,,
+Favorite rule,Trump approval,2026-12-21T05:02,2026-12-21T18:02,KXTRUMPAPPROVE-26DEC21-E37.5,"Will Trump's RCP approval average be exactly 37.5 on Dec 21, 2026?",NO,NO,0.92,10,9.26,12.9,settled,no,1,0.74
 Rain storm filter,Rain,2026-12-21T05:02,,KXRAIN-26DEC21-NYC,Rain in NYC on 2026-12-21,NO,No rain,0.98,10,9.82,24.0,open,,,
 Favorite rule,Rain,2026-12-21T05:32,,KXRAIN-26DEC21-ORL,"Will it rain in Orlando on Dec 21, 2026?",YES,Rain,0.7,14,10.01,23.5,open,,,
 Favorite rule,Rain,2026-12-21T06:02,,KXRAIN-26DEC21-DAL,"Will it rain in Dallas on Dec 21, 2026?",NO,No rain,0.98,10,9.82,24.0,open,,,
@@ -1781,7 +1781,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-21T14:17,,5220377,Spread: Al I
 Favorite rule,Diesel,2026-12-21T14:47,,KXDIESELD-26DEC22-T5.015,"Will Diesel Price on December 22, 2026 be above $5.015?",NO,NO,0.98,10,9.82,14.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T14:47,,5215031,Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 7.5 Total Corners,0,Over,0.83,12,10.06,2.2,open,,,
 Favorite rule,Diesel,2026-12-21T15:02,,KXDIESELD-26DEC22-T5.005,"Will Diesel Price on December 22, 2026 be above $5.005?",YES,YES,0.84,11,9.35,13.9,open,,,
-Favorite rule,Trump approval,2026-12-21T15:32,,KXTRUMPAPPROVE-26DEC21-E37.6,"Will Trump's RCP approval average be exactly 37.6 on Dec 21, 2026?",YES,YES,0.89,11,9.87,2.4,open,,,
+Favorite rule,Trump approval,2026-12-21T15:32,2026-12-21T18:02,KXTRUMPAPPROVE-26DEC21-E37.6,"Will Trump's RCP approval average be exactly 37.6 on Dec 21, 2026?",YES,YES,0.89,11,9.87,2.4,settled,yes,1,1.13
 Polymarket favorite,Polymarket: sports v3,2026-12-21T15:32,,5214922,Exact Score: Al Ittihad Saudi Club 3 - 3 Al Shabab Saudi Club?,NO,No,0.98,10,9.81,1.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651096,Jacksonville State Gamecocks vs. Wichita State Shockers,1,Wichita State Shockers,0.93,10,9.34,8.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651097,UNC Asheville Bulldogs vs. UAB Blazers,1,UAB Blazers,0.86,11,9.54,4.0,open,,,
@@ -1820,3 +1820,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-21T17:17,,7651713,Bulls vs. He
 Polymarket favorite,Polymarket: sports v3,2026-12-21T17:32,,7651488,Portland Pilots vs. New Mexico Lobos (W),0,Portland Pilots,0.73,13,9.67,1.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T17:32,,7651717,Suns vs. Timberwolves,1,Timberwolves,0.75,13,9.91,7.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T17:47,,7651546,Northern Arizona Lumberjacks vs. Long Beach State Beach (W),0,Northern Arizona Lumberjacks,0.75,13,9.91,8.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-21T18:02,,7651726,Bucks vs. Spurs,1,Spurs,0.76,13,10.04,7.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-21T18:02,,7651731,Pacers vs. Lakers,1,Lakers,0.79,12,9.61,9.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-21T18:02,,7651732,Nuggets vs. Clippers,0,Nuggets,0.78,12,9.49,9.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-21T18:02,,7651786,Patriots vs. Chiefs,1,Chiefs,0.84,11,9.33,7.2,open,,,

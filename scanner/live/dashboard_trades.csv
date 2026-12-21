@@ -1885,3 +1885,7 @@ Gas trader,Gas state change,2026-12-21T21:01,,KXAAAGASCDWV-26DEC22-SI,:: $3.2962
 Gas trader,Gas state change,2026-12-21T21:01,,KXAAAGASCDWV-26DEC22-MC,:: Above $3.2862 and below $3.2962/gal,NO,NO,0.98,10,9.82,,open,,,
 Gas trader,Gas state change,2026-12-21T21:01,,KXAAAGASCDWY-26DEC22-MC,:: Above $3.1880 and below $3.1980/gal,NO,NO,0.92,10,9.26,,open,,,
 Favorite rule,KXTRUMPACTD,2026-12-21T21:02,,KXTRUMPACTD-26DEC21-YES,"Will Trump issue a presidential action on Dec 21, 2026?",NO,NO,0.8,12,9.74,18.0,open,,,
+Gas trader,Gas state change,2026-12-21T21:16,,KXAAAGASCDIA-26DEC22-LI,:: $2.8706/gal or more,NO,NO,0.91,10,9.16,,open,,,
+Gas trader,Gas state change,2026-12-21T21:16,,KXAAAGASCDIL-26DEC22-MC,:: Above $3.5578 and below $3.5678/gal,NO,NO,0.93,10,9.35,,open,,,
+Gas trader,Gas state change,2026-12-21T21:16,,KXAAAGASCDIL-26DEC22-LI,:: $3.5778/gal or more,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-21T21:16,,KXAAAGASCDTX-26DEC22-MC,:: Above $2.9146 and below $2.9246/gal,NO,NO,0.96,10,9.63,,open,,,

@@ -1927,3 +1927,7 @@ Favorite rule,Rain,2026-12-22T05:17,,KXRAIN-26DEC22-IND,"Will it rain in Indiana
 Rain storm filter,Rain,2026-12-22T05:17,,KXRAIN-26DEC22-IND,Rain in IND on 2026-12-22,NO,No rain,0.8,12,9.74,23.7,open,,,
 Favorite rule,Rain,2026-12-22T05:32,,KXRAIN-26DEC22-TPA,"Will it rain in Tampa on Dec 22, 2026?",YES,Rain,0.88,11,9.77,23.5,open,,,
 Favorite rule,Rain,2026-12-22T05:32,,KXRAIN-26DEC22-ORL,"Will it rain in Orlando on Dec 22, 2026?",YES,Rain,0.7,14,10.01,23.5,open,,,
+Favorite rule,Rain,2026-12-22T06:02,,KXRAIN-26DEC22-OKC,"Will it rain in Oklahoma City on Dec 22, 2026?",YES,Rain,0.96,10,9.63,24.0,open,,,
+Favorite rule,Rain,2026-12-22T06:02,,KXRAIN-26DEC22-NOLA,"Will it rain in New Orleans on Dec 22, 2026?",YES,Rain,0.98,10,9.82,24.0,open,,,
+Favorite rule,Rain,2026-12-22T06:02,,KXRAIN-26DEC22-HOU,"Will it rain in Houston on Dec 22, 2026?",YES,Rain,0.94,10,9.44,24.0,open,,,
+Favorite rule,Rain,2026-12-22T06:02,,KXRAIN-26DEC22-CLL,"Will it rain in College Station on Dec 22, 2026?",YES,Rain,0.78,12,9.51,24.0,open,,,

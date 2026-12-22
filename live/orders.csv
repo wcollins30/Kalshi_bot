@@ -519,3 +519,4 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-22T14:17:04+00:00,demo,KXDIESELD-26DEC23-T5.005,no,0.79,12,pb-a11337c2e6f06ca4b6933cb2,no_fill,,0.0,0.0,0.0,,01a29e1c-eae8-7d1b-89dc-dc5a67fddd73
 2026-12-22T14:17:10+00:00,demo,KXTRUMPAPPROVE-26DEC22-U37.3,no,0.97,10,pb-00034e6cc945c44ef384d5d0,error,"403 {""error"":{""code"":""Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions."",""message"":""Trading is not currently allowed in",0,,0,,
 2026-12-22T15:02:10+00:00,demo,KXTSAD-26DEC22-T2400000,yes,0.88,11,pb-6c70b7cd5197e435b73b644e,no_fill,,0.0,0.0,0.0,,01a29e46-3150-7007-b87a-4f5ff0d4d471
+2026-12-22T16:47:04+00:00,demo,KXDIESELD-26DEC23-T4.990,yes,0.98,10,pb-fd6e373ff5f2d0480b1bd698,filled,,10.0,0.98,9.81,0.0,01a29ea6-3b40-7f24-9d4d-b6c2c72e6d66

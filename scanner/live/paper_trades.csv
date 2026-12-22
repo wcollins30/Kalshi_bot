@@ -622,3 +622,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-22T14:17:01+00:00,KXDIESELD,KXDIESELD-26DEC23,KXDIESELD-26DEC23-T5.005,"Will Diesel Price on December 23, 2026 be above $5.005?",NO,0.79,12,0.14,9.62,2000.0,0.04,14.7,open,,,,,,,
 2026-12-22T14:17:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC22,KXTRUMPAPPROVE-26DEC22-U37.3,"Will Trump's RCP approval average be below 37.3 on Dec 22, 2026?",NO,0.97,10,0.03,9.73,78.29,0.04,3.7,open,,,,,,,
 2026-12-22T15:02:01+00:00,KXTSAD,KXTSAD-26DEC22,KXTSAD-26DEC22-T2400000,"At least 2,400,000 passengers TSA passenger screenings on December 22, 2026?",YES,0.88,11,0.09,9.77,32.0,0.04,20.9,open,,,,,,,
+2026-12-22T16:47:01+00:00,KXDIESELD,KXDIESELD-26DEC23,KXDIESELD-26DEC23-T4.990,"Will Diesel Price on December 23, 2026 be above $4.990?",YES,0.98,10,0.02,9.82,1000.0,0.01,12.2,open,,,,,,,

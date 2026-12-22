@@ -1,3 +1,3 @@
-2026-12-22T22:10+00:00 polymarket=20263 kalshi=14937 pairs=27 locked_edge>0=13
+2026-12-22T22:15+00:00 polymarket=20328 kalshi=15126 pairs=25 locked_edge>0=13
 sample kalshi: Houston wins Houston || Green Bay wins Green Bay || San Francisco wins San Francisco || Philadelphia wins Philadelphia || Detroit wins Detroit
 sample polymarket: Inter Milano vs. Lazio Rome: O/U 0.5 O/U 0.5 || Inter Milano vs. Lazio Rome: O/U 1.5 O/U 1.5 || Inter Milano vs. Lazio Rome: O/U 2.5 O/U 2.5 || Inter Milano vs. Lazio Rome: Both Teams to Score Both Teams to Score || Inter Milano vs. Lazio Rome: 1st Half O/U 0.5 1st Half O/U 0.5

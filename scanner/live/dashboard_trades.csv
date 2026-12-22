@@ -1925,3 +1925,5 @@ Polymarket favorite,Polymarket: sports v3,2026-12-22T05:02,,4518342,Mansfield To
 Polymarket favorite,Polymarket: sports v3,2026-12-22T05:02,,4519398,Mansfield Town FC vs. Leyton Orient FC: Leyton Orient FC O/U 0.5,0,Over,0.74,13,9.79,14.7,open,,,
 Favorite rule,Rain,2026-12-22T05:17,,KXRAIN-26DEC22-IND,"Will it rain in Indianapolis on Dec 22, 2026?",NO,No rain,0.8,12,9.74,23.7,open,,,
 Rain storm filter,Rain,2026-12-22T05:17,,KXRAIN-26DEC22-IND,Rain in IND on 2026-12-22,NO,No rain,0.8,12,9.74,23.7,open,,,
+Favorite rule,Rain,2026-12-22T05:32,,KXRAIN-26DEC22-TPA,"Will it rain in Tampa on Dec 22, 2026?",YES,Rain,0.88,11,9.77,23.5,open,,,
+Favorite rule,Rain,2026-12-22T05:32,,KXRAIN-26DEC22-ORL,"Will it rain in Orlando on Dec 22, 2026?",YES,Rain,0.7,14,10.01,23.5,open,,,

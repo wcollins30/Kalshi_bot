@@ -1805,7 +1805,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,2026-12-21T22:02,7651
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651415,Middle Tennessee Blue Raiders vs. South Florida Bulls (W),1,South Florida Bulls,0.81,12,9.83,7.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,2026-12-22T00:02,7651430,Utah Utes vs. Arizona State Sun Devils (W),1,Arizona State Sun Devils,0.74,13,9.79,4.0,settled,Arizona State Sun Devils,1,3.21
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651435,Baylor Bears vs. Houston Cougars (W),0,Baylor Bears,0.95,10,9.53,9.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651436,Seattle Redhawks vs. Idaho Vandals (W),1,Idaho Vandals,0.94,10,9.43,6.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,2026-12-22T02:03,7651436,Seattle Redhawks vs. Idaho Vandals (W),1,Idaho Vandals,0.94,10,9.43,6.0,settled,Idaho Vandals,1,0.57
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,2026-12-21T22:02,7651468,Buffalo Bulls vs. Drexel Dragons (W),1,Drexel Dragons,0.92,10,9.24,2.0,settled,Drexel Dragons,1,0.76
 Polymarket favorite,Polymarket: sports v3,2026-12-21T17:02,2026-12-21T22:32,7651471,Ole Miss Rebels vs. South Dakota State Jackrabbits (W),0,Ole Miss Rebels,0.82,12,9.95,1.2,settled,South Dakota State Jackrabbits,0,-9.95
 Polymarket favorite,Polymarket: sports v3,2026-12-21T17:02,2026-12-21T22:02,7651486,Florida Gulf Coast Eagles vs. Abilene Christian Wildcats (W),1,Abilene Christian Wildcats,0.82,12,9.95,2.0,settled,Abilene Christian Wildcats,1,2.05
@@ -1907,3 +1907,4 @@ Polymarket favorite,Polymarket: sports v3,2026-12-21T23:02,,4676707,Mansfield To
 Favorite rule,Diesel,2026-12-21T23:47,,KXDIESELD-26DEC22-T5.020,"Will Diesel Price on December 22, 2026 be above $5.020?",NO,NO,0.98,10,9.82,5.2,open,,,
 Favorite rule,Trump approval,2026-12-21T23:47,,KXTRUMPAPPROVE-26DEC22-E37.6,"Will Trump's RCP approval average be exactly 37.6 on Dec 22, 2026?",NO,NO,0.79,12,9.62,18.2,open,,,
 Favorite rule,TSA daily,2026-12-22T00:17,,KXTSAD-26DEC21-T2700000,"At least 2,700,000 passengers TSA passenger screenings on December 21, 2026?",NO,NO,0.77,12,9.39,11.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-22T02:03,,4518337,Exact Score: Any Other Score?,NO,No,0.89,11,9.85,17.7,open,,,

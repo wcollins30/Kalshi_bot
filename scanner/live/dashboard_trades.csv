@@ -1535,7 +1535,7 @@ Favorite rule,Diesel,2026-12-19T13:02,2026-12-20T14:47,KXDIESELD-26DEC20-T5.070,
 Favorite rule,Diesel,2026-12-19T13:02,2026-12-20T14:47,KXDIESELD-26DEC20-T5.055,"Will Diesel Price on December 20, 2026 be above $5.055?",YES,YES,0.95,10,9.54,15.9,settled,yes,1,0.46
 Favorite rule,Diesel,2026-12-19T14:17,2026-12-20T14:47,KXDIESELD-26DEC20-T5.065,"Will Diesel Price on December 20, 2026 be above $5.065?",NO,NO,0.9,11,9.97,14.7,settled,no,1,1.03
 Favorite rule,TSA daily,2026-12-19T14:17,2026-12-21T14:17,KXTSAD-26DEC19-T2600000,"At least 2,600,000 passengers TSA passenger screenings on December 19, 2026?",YES,YES,0.71,14,10.15,21.7,settled,yes,1,3.85
-Favorite rule,KXALBUMEQUIV,2026-12-19T15:02,,KXALBUMEQUIV-ETE26DEC17-20K,Will the eternal sunshine tour live by Ariana Grande have above 20000 Album Equivalent Units during ,YES,YES,0.97,10,9.73,24.0,open,,,
+Favorite rule,KXALBUMEQUIV,2026-12-19T15:02,2026-12-22T04:17,KXALBUMEQUIV-ETE26DEC17-20K,Will the eternal sunshine tour live by Ariana Grande have above 20000 Album Equivalent Units during ,YES,YES,0.97,10,9.73,24.0,settled,yes,1,0.27
 Favorite rule,TSA daily,2026-12-19T15:17,2026-12-21T14:17,KXTSAD-26DEC19-T2300000,"At least 2,300,000 passengers TSA passenger screenings on December 19, 2026?",YES,YES,0.93,10,9.35,20.7,settled,yes,1,0.65
 Favorite rule,TSA daily,2026-12-19T16:17,2026-12-21T14:17,KXTSAD-26DEC19-T2500000,"At least 2,500,000 passengers TSA passenger screenings on December 19, 2026?",YES,YES,0.79,12,9.62,19.7,settled,yes,1,2.38
 Favorite rule,Diesel,2026-12-19T16:32,2026-12-20T14:47,KXDIESELD-26DEC20-T5.060,"Will Diesel Price on December 20, 2026 be above $5.060?",NO,NO,0.86,11,9.56,12.4,settled,no,1,1.44
@@ -1640,7 +1640,7 @@ Rain storm filter,Rain,2026-12-20T05:03,2026-12-21T13:02,KXRAIN-26DEC20-CLE,Rain
 Rain storm filter,Rain,2026-12-20T05:03,2026-12-21T13:02,KXRAIN-26DEC20-BOS,Rain in BOS on 2026-12-20,NO,No rain,0.98,10,9.82,23.9,settled,no,1,0.18
 Polymarket favorite,Polymarket: culture,2026-12-20T05:14,2026-12-21T02:17,7157599,Will Xhoni Jesku win Festivali i Këngës 65?,NO,No,0.97,10,9.7,23.7,settled,No,1,0.3
 Favorite rule,KXALBUMEQUIV,2026-12-20T05:32,2026-12-20T17:02,KXALBUMEQUIV-GTA626DEC17-140K,Will Grand Theft Auto VI: Original Score by Justice & Grand Theft Auto VI have above 140000 Album Eq,NO,NO,0.98,10,9.82,9.5,settled,no,1,0.18
-Favorite rule,KXALBUMEQUIV,2026-12-20T05:47,,KXALBUMEQUIV-ETE26DEC17-40K,Will the eternal sunshine tour live by Ariana Grande have above 40000 Album Equivalent Units during ,NO,NO,0.93,10,9.35,9.2,open,,,
+Favorite rule,KXALBUMEQUIV,2026-12-20T05:47,2026-12-22T04:17,KXALBUMEQUIV-ETE26DEC17-40K,Will the eternal sunshine tour live by Ariana Grande have above 40000 Album Equivalent Units during ,NO,NO,0.93,10,9.35,9.2,settled,no,1,0.65
 Favorite rule,Rain,2026-12-20T06:02,2026-12-21T13:02,KXRAIN-26DEC20-SATX,"Will it rain in San Antonio on Dec 20, 2026?",NO,No rain,0.81,12,9.85,24.0,settled,yes,0,-9.85
 Favorite rule,Rain,2026-12-20T06:02,2026-12-21T13:02,KXRAIN-26DEC20-MKE,"Will it rain in Milwaukee on Dec 20, 2026?",NO,No rain,0.74,13,9.8,24.0,settled,no,1,3.2
 Favorite rule,Rain,2026-12-20T06:02,2026-12-21T13:02,KXRAIN-26DEC20-MIN,"Will it rain in Minneapolis on Dec 20, 2026?",NO,No rain,0.79,12,9.62,24.0,settled,no,1,2.38
@@ -1783,18 +1783,18 @@ Polymarket favorite,Polymarket: sports v3,2026-12-21T14:47,2026-12-21T21:02,5215
 Favorite rule,Diesel,2026-12-21T15:02,,KXDIESELD-26DEC22-T5.005,"Will Diesel Price on December 22, 2026 be above $5.005?",YES,YES,0.84,11,9.35,13.9,open,,,
 Favorite rule,Trump approval,2026-12-21T15:32,2026-12-21T18:02,KXTRUMPAPPROVE-26DEC21-E37.6,"Will Trump's RCP approval average be exactly 37.6 on Dec 21, 2026?",YES,YES,0.89,11,9.87,2.4,settled,yes,1,1.13
 Polymarket favorite,Polymarket: sports v3,2026-12-21T15:32,2026-12-21T21:02,5214922,Exact Score: Al Ittihad Saudi Club 3 - 3 Al Shabab Saudi Club?,NO,No,0.98,10,9.81,1.5,settled,No,1,0.19
-Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651096,Jacksonville State Gamecocks vs. Wichita State Shockers,1,Wichita State Shockers,0.93,10,9.34,8.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,2026-12-22T04:17,7651096,Jacksonville State Gamecocks vs. Wichita State Shockers,1,Wichita State Shockers,0.93,10,9.34,8.0,settled,Jacksonville State Gamecocks,0,-9.34
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,2026-12-22T00:02,7651097,UNC Asheville Bulldogs vs. UAB Blazers,1,UAB Blazers,0.86,11,9.54,4.0,settled,UAB Blazers,1,1.46
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,2026-12-22T04:02,7651102,Lafayette Leopards vs. Richmond Spiders,1,Richmond Spiders,0.9,11,9.96,8.0,settled,Richmond Spiders,1,1.04
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651104,Lindenwood Lions vs. Kansas State Wildcats,1,Kansas State Wildcats,0.95,10,9.53,9.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,2026-12-22T00:32,7651112,Eastern Kentucky Colonels vs. Air Force Falcons,1,Air Force Falcons,0.7,14,10.01,4.0,settled,Air Force Falcons,1,3.99
-Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651115,Queens (NC) Royals vs. West Georgia Wolves,0,Queens (NC) Royals,0.7,14,10.01,8.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,2026-12-22T04:17,7651115,Queens (NC) Royals vs. West Georgia Wolves,0,Queens (NC) Royals,0.7,14,10.01,8.0,settled,West Georgia Wolves,0,-10.01
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,2026-12-22T03:47,7651116,Utah State Aggies vs. George Washington Revolutionaries,0,Utah State Aggies,0.81,12,9.83,7.5,settled,George Washington Revolutionaries,0,-9.83
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651124,McNeese State Cowboys vs. East Texas A&M Lions,0,McNeese State Cowboys,0.84,11,9.33,8.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651172,Belmont Bruins vs. Illinois State Redbirds,1,Illinois State Redbirds,0.77,12,9.38,10.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,2026-12-21T23:17,7651173,Merrimack College Warriors vs. Maine Black Bears,0,Merrimack College Warriors,0.72,13,9.54,3.0,settled,Merrimack College Warriors,1,3.46
-Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651176,Bucknell Bison vs. Hofstra Pride,1,Hofstra Pride,0.72,13,9.54,8.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651177,Quinnipiac Bobcats vs. Pepperdine Waves,1,Pepperdine Waves,0.92,10,9.24,8.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,2026-12-22T04:17,7651176,Bucknell Bison vs. Hofstra Pride,1,Hofstra Pride,0.72,13,9.54,8.0,settled,Bucknell Bison,0,-9.54
+Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,2026-12-22T04:17,7651177,Quinnipiac Bobcats vs. Pepperdine Waves,1,Pepperdine Waves,0.92,10,9.24,8.0,settled,Pepperdine Waves,1,0.76
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,2026-12-22T00:17,7651184,UIC Flames vs. Missouri State Bears,0,UIC Flames,0.79,12,9.61,4.0,settled,UIC Flames,1,2.39
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,2026-12-22T03:02,7651377,Brown Bears vs. Bryant Bulldogs (W),1,Bryant Bulldogs,0.71,14,10.14,7.0,settled,Brown Bears,0,-10.14
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,2026-12-21T22:17,7651383,Winthrop Eagles vs. East Carolina Pirates (W),1,East Carolina Pirates,0.76,13,10.04,2.0,settled,East Carolina Pirates,1,2.96
@@ -1912,3 +1912,4 @@ Favorite rule,Trump approval,2026-12-22T04:02,,KXTRUMPAPPROVE-26DEC22-E37.8,"Wil
 Favorite rule,Trump approval,2026-12-22T04:02,,KXTRUMPAPPROVE-26DEC22-E37.5,"Will Trump's RCP approval average be exactly 37.5 on Dec 22, 2026?",NO,NO,0.89,11,9.87,13.9,open,,,
 Favorite rule,Trump approval,2026-12-22T04:02,,KXTRUMPAPPROVE-26DEC22-E37.4,"Will Trump's RCP approval average be exactly 37.4 on Dec 22, 2026?",NO,NO,0.96,10,9.63,13.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-22T04:02,,4519395,Mansfield Town FC vs. Leyton Orient FC: Mansfield Town FC O/U 0.5,0,Over,0.84,11,9.33,15.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-22T04:17,,4519392,Mansfield Town FC vs. Leyton Orient FC: 1st Half O/U 0.5,0,Over,0.76,13,10.04,15.5,open,,,

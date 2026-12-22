@@ -1932,3 +1932,6 @@ Favorite rule,Rain,2026-12-22T06:02,,KXRAIN-26DEC22-NOLA,"Will it rain in New Or
 Favorite rule,Rain,2026-12-22T06:02,,KXRAIN-26DEC22-HOU,"Will it rain in Houston on Dec 22, 2026?",YES,Rain,0.94,10,9.44,24.0,open,,,
 Favorite rule,Rain,2026-12-22T06:02,,KXRAIN-26DEC22-CLL,"Will it rain in College Station on Dec 22, 2026?",YES,Rain,0.78,12,9.51,24.0,open,,,
 Favorite rule,Rain,2026-12-22T06:32,,KXRAIN-26DEC22-STL,"Will it rain in St. Louis on Dec 22, 2026?",NO,No rain,0.72,13,9.55,23.5,open,,,
+Favorite rule,Rain,2026-12-22T07:02,,KXRAIN-26DEC22-PHX,"Will it rain in Phoenix on Dec 22, 2026?",NO,No rain,0.91,10,9.16,24.0,open,,,
+Favorite rule,Rain,2026-12-22T07:02,,KXRAIN-26DEC22-ABQ,"Will it rain in Albuquerque on Dec 22, 2026?",YES,Rain,0.79,12,9.62,24.0,open,,,
+Rain storm filter,Rain,2026-12-22T07:03,,KXRAIN-26DEC22-PHX,Rain in PHX on 2026-12-22,NO,No rain,0.92,10,9.26,23.9,open,,,

@@ -598,3 +598,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-22T05:02:01+00:00,KXRAIN,KXRAIN-26DEC22,KXRAIN-26DEC22-LEX,"Will it rain in Lexington on Dec 22, 2026?",NO,0.86,11,0.1,9.56,31.0,0.02,24.0,open,,,,12,0.4,100,15
 2026-12-22T05:02:01+00:00,KXRAIN,KXRAIN-26DEC22,KXRAIN-26DEC22-DTW,"Will it rain in Detroit on Dec 22, 2026?",NO,0.8,12,0.14,9.74,42.0,0.01,24.0,open,,,,7,0.0,39,8
 2026-12-22T05:02:01+00:00,KXRAIN,KXRAIN-26DEC22,KXRAIN-26DEC22-ATL,"Will it rain in Atlanta on Dec 22, 2026?",YES,0.81,12,0.13,9.85,49.94,0.02,24.0,open,,,,35,5.8,88,50
+2026-12-22T05:17:00+00:00,KXRAIN,KXRAIN-26DEC22,KXRAIN-26DEC22-IND,"Will it rain in Indianapolis on Dec 22, 2026?",NO,0.8,12,0.14,9.74,52.0,0.02,23.7,open,,,,10,0.0,100,28

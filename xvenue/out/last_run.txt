@@ -1,3 +1,3 @@
-2026-12-22T07:40+00:00 polymarket=17718 kalshi=12638 pairs=21 locked_edge>0=2
+2026-12-22T07:45+00:00 polymarket=17320 kalshi=12629 pairs=21 locked_edge>0=2
 sample kalshi: Houston wins Houston || Green Bay wins Green Bay || San Francisco wins San Francisco || Philadelphia wins Philadelphia || Detroit wins Detroit
 sample polymarket: Will OpenAI default before 2028? OpenAI || Will Anthropic default before 2028? Anthropic || Will CoreWeave default before 2028? CoreWeave || Will Nebius default before 2028? Nebius || Will Lambda default before 2028? Lambda

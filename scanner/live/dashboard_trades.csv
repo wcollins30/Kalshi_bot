@@ -1906,7 +1906,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-21T22:47,,4518331,Exact Score:
 Polymarket favorite,Polymarket: sports v3,2026-12-21T23:02,,4676707,Mansfield Town FC vs. Leyton Orient FC: 1st Half O/U 3.5,1,Under,0.96,10,9.62,20.7,open,,,
 Favorite rule,Diesel,2026-12-21T23:47,2026-12-22T13:47,KXDIESELD-26DEC22-T5.020,"Will Diesel Price on December 22, 2026 be above $5.020?",NO,NO,0.98,10,9.82,5.2,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-21T23:47,,KXTRUMPAPPROVE-26DEC22-E37.6,"Will Trump's RCP approval average be exactly 37.6 on Dec 22, 2026?",NO,NO,0.79,12,9.62,18.2,open,,,
-Favorite rule,TSA daily,2026-12-22T00:17,,KXTSAD-26DEC21-T2700000,"At least 2,700,000 passengers TSA passenger screenings on December 21, 2026?",NO,NO,0.77,12,9.39,11.7,open,,,
+Favorite rule,TSA daily,2026-12-22T00:17,2026-12-22T14:17,KXTSAD-26DEC21-T2700000,"At least 2,700,000 passengers TSA passenger screenings on December 21, 2026?",NO,NO,0.77,12,9.39,11.7,settled,no,1,2.61
 Polymarket favorite,Polymarket: sports v3,2026-12-22T02:03,,4518337,Exact Score: Any Other Score?,NO,No,0.89,11,9.85,17.7,open,,,
 Favorite rule,Trump approval,2026-12-22T04:02,,KXTRUMPAPPROVE-26DEC22-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Dec 22, 2026?",NO,NO,0.92,10,9.26,13.9,open,,,
 Favorite rule,Trump approval,2026-12-22T04:02,,KXTRUMPAPPROVE-26DEC22-E37.5,"Will Trump's RCP approval average be exactly 37.5 on Dec 22, 2026?",NO,NO,0.89,11,9.87,13.9,open,,,
@@ -1952,3 +1952,5 @@ Favorite rule,Diesel,2026-12-22T13:17,,KXDIESELD-26DEC23-T5.025,"Will Diesel Pri
 Favorite rule,Diesel,2026-12-22T13:17,,KXDIESELD-26DEC23-T5.020,"Will Diesel Price on December 23, 2026 be above $5.020?",NO,NO,0.91,10,9.16,15.7,open,,,
 Favorite rule,Diesel,2026-12-22T13:17,,KXDIESELD-26DEC23-T5.015,"Will Diesel Price on December 23, 2026 be above $5.015?",NO,NO,0.8,12,9.74,15.7,open,,,
 Favorite rule,Diesel,2026-12-22T13:47,,KXDIESELD-26DEC23-T5.010,"Will Diesel Price on December 23, 2026 be above $5.010?",NO,NO,0.9,11,9.97,15.2,open,,,
+Favorite rule,Diesel,2026-12-22T14:17,,KXDIESELD-26DEC23-T5.005,"Will Diesel Price on December 23, 2026 be above $5.005?",NO,NO,0.79,12,9.62,14.7,open,,,
+Favorite rule,Trump approval,2026-12-22T14:17,,KXTRUMPAPPROVE-26DEC22-U37.3,"Will Trump's RCP approval average be below 37.3 on Dec 22, 2026?",NO,NO,0.97,10,9.73,3.7,open,,,

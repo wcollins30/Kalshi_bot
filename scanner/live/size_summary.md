@@ -1,8 +1,8 @@
 # Bet size test: what if the paper bets were bigger? (PAPER, data only)
 
-Updated 2026-12-22T00:02+00:00. Each paper bet is re-priced at $25/$50/$100 from the live order book.
+Updated 2026-12-22T00:17+00:00. Each paper bet is re-priced at $25/$50/$100 from the live order book.
 - **One-shot**: buy it all at once, walking up the book. **Split**: take at most half the best-price depth per 15-min check, only within 1c of the signal price, for up to ~2 hours.
-- Bets logged: 599 (40 open, 559 settled).
+- Bets logged: 600 (41 open, 559 settled).
 
 ## Fills (all logged bets)
 
@@ -16,7 +16,7 @@ Updated 2026-12-22T00:02+00:00. Each paper bet is re-priced at $25/$50/$100 from
 | KXRT | 9 | $738 | +0.6c / 98% | 99% | +0.6c / 99% | 99% | +0.7c / 99% | 99% |
 | KXTRUMPACTD | 3 | $74 | +2.2c / 98% | 99% | +3.9c / 99% | 99% | +6.1c / 95% | 88% |
 | KXTRUMPAPPROVE | 108 | $60 | +0.6c / 98% | 97% | +0.8c / 99% | 95% | +1.2c / 99% | 88% |
-| KXTSAD | 25 | $37 | +1.1c / 98% | 97% | +1.5c / 99% | 91% | +2.0c / 99% | 80% |
+| KXTSAD | 26 | $37 | +1.2c / 98% | 96% | +1.6c / 99% | 89% | +2.2c / 99% | 78% |
 | KXTSAW | 5 | $143 | +0.7c / 98% | 98% | +0.7c / 99% | 99% | +0.8c / 100% | 100% |
 | KXYTVIEWSW | 3 | $98 | +0.2c / 97% | 97% | +0.2c / 98% | 98% | +0.4c / 99% | 99% |
 

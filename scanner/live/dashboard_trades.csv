@@ -1528,8 +1528,8 @@ Polymarket favorite,Polymarket: culture,2026-12-19T12:02,2026-12-22T00:02,643906
 Polymarket favorite,Polymarket: culture,2026-12-19T12:02,2026-12-22T00:02,6439064,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be at least 400m?",NO,No,0.953,10,9.53,24.0,settled,No,1,0.47
 Polymarket favorite,Polymarket: culture,2026-12-19T12:02,,7491736,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be less than 400m?",YES,Yes,0.942,10,9.43,24.0,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-19T12:02,,7491737,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be between 400m and 415m?",NO,No,0.95,10,9.51,24.0,open,,,
-Polymarket favorite,Polymarket: culture,2026-12-19T12:17,,6439046,"Will ""Dune: Part Three"" Opening Weekend Box Office be between 70m and 90m?",YES,Yes,0.88,11,9.69,23.7,open,,,
-Polymarket favorite,Polymarket: culture,2026-12-19T12:17,,6439047,"Will ""Dune: Part Three"" Opening Weekend Box Office be between 90m and 110m?",NO,No,0.91,10,9.11,23.7,open,,,
+Polymarket favorite,Polymarket: culture,2026-12-19T12:17,2026-12-22T00:17,6439046,"Will ""Dune: Part Three"" Opening Weekend Box Office be between 70m and 90m?",YES,Yes,0.88,11,9.69,23.7,settled,Yes,1,1.31
+Polymarket favorite,Polymarket: culture,2026-12-19T12:17,2026-12-22T00:17,6439047,"Will ""Dune: Part Three"" Opening Weekend Box Office be between 90m and 110m?",NO,No,0.91,10,9.11,23.7,settled,No,1,0.89
 Polymarket favorite,Polymarket: culture,2026-12-19T12:17,2026-12-22T00:02,6439063,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be between 360m and 400m?",YES,Yes,0.75,13,9.78,23.7,settled,Yes,1,3.22
 Favorite rule,Diesel,2026-12-19T13:02,2026-12-20T14:47,KXDIESELD-26DEC20-T5.070,"Will Diesel Price on December 20, 2026 be above $5.070?",NO,NO,0.95,10,9.54,15.9,settled,no,1,0.46
 Favorite rule,Diesel,2026-12-19T13:02,2026-12-20T14:47,KXDIESELD-26DEC20-T5.055,"Will Diesel Price on December 20, 2026 be above $5.055?",YES,YES,0.95,10,9.54,15.9,settled,yes,1,0.46
@@ -1795,7 +1795,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651172,Belmont Brui
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,2026-12-21T23:17,7651173,Merrimack College Warriors vs. Maine Black Bears,0,Merrimack College Warriors,0.72,13,9.54,3.0,settled,Merrimack College Warriors,1,3.46
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651176,Bucknell Bison vs. Hofstra Pride,1,Hofstra Pride,0.72,13,9.54,8.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651177,Quinnipiac Bobcats vs. Pepperdine Waves,1,Pepperdine Waves,0.92,10,9.24,8.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651184,UIC Flames vs. Missouri State Bears,0,UIC Flames,0.79,12,9.61,4.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,2026-12-22T00:17,7651184,UIC Flames vs. Missouri State Bears,0,UIC Flames,0.79,12,9.61,4.0,settled,UIC Flames,1,2.39
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,,7651377,Brown Bears vs. Bryant Bulldogs (W),1,Bryant Bulldogs,0.71,14,10.14,7.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,2026-12-21T22:17,7651383,Winthrop Eagles vs. East Carolina Pirates (W),1,East Carolina Pirates,0.76,13,10.04,2.0,settled,East Carolina Pirates,1,2.96
 Polymarket favorite,Polymarket: sports v3,2026-12-21T16:02,2026-12-21T21:47,7651390,Le Moyne Dolphins vs. St. Bonaventure Bonnies (W),1,St. Bonaventure Bonnies,0.91,10,9.14,2.0,settled,St. Bonaventure Bonnies,1,0.85
@@ -1906,3 +1906,4 @@ Polymarket favorite,Polymarket: sports v3,2026-12-21T22:47,,4518331,Exact Score:
 Polymarket favorite,Polymarket: sports v3,2026-12-21T23:02,,4676707,Mansfield Town FC vs. Leyton Orient FC: 1st Half O/U 3.5,1,Under,0.96,10,9.62,20.7,open,,,
 Favorite rule,Diesel,2026-12-21T23:47,,KXDIESELD-26DEC22-T5.020,"Will Diesel Price on December 22, 2026 be above $5.020?",NO,NO,0.98,10,9.82,5.2,open,,,
 Favorite rule,Trump approval,2026-12-21T23:47,,KXTRUMPAPPROVE-26DEC22-E37.6,"Will Trump's RCP approval average be exactly 37.6 on Dec 22, 2026?",NO,NO,0.79,12,9.62,18.2,open,,,
+Favorite rule,TSA daily,2026-12-22T00:17,,KXTSAD-26DEC21-T2700000,"At least 2,700,000 passengers TSA passenger screenings on December 21, 2026?",NO,NO,0.77,12,9.39,11.7,open,,,

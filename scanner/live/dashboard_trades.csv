@@ -1829,9 +1829,9 @@ Polymarket favorite,Polymarket: sports v3,2026-12-21T18:17,2026-12-22T00:47,7651
 Gas trader,Gas state change,2026-12-21T19:01,,KXAAAGASCDCO-26DEC22-SD,:: Above $2.9588 through $2.9688/gal,NO,NO,0.95,10,9.54,,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T19:02,,7673555,Western Kentucky Hilltoppers vs. Tulane Green Wave,0,Western Kentucky Hilltoppers,0.81,12,9.83,22.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T19:02,,7673560,Colgate Raiders vs. Clemson Tigers,1,Clemson Tigers,0.92,10,9.24,24.0,open,,,
-Gas trader,Gas state change,2026-12-21T19:16,,KXAAAGASCDNY-26DEC22-MC,:: Above $3.6126 and below $3.6226/gal,NO,NO,0.97,10,9.73,,open,,,
+Gas trader,Gas state change,2026-12-21T19:16,2026-12-22T09:16,KXAAAGASCDNY-26DEC22-MC,:: Above $3.6126 and below $3.6226/gal,NO,NO,0.97,10,9.73,,settled,no,1,0.27
 Polymarket favorite,Polymarket: tech,2026-12-21T19:17,2026-12-21T21:47,7404141,"Will the next Claude Opus model (5.6+) be released on December 21, 2026?",YES,Yes,0.896,11,9.91,9.7,settled,Yes,1,1.09
-Gas trader,Gas state change,2026-12-21T19:31,,KXAAAGASCDUT-26DEC22-LD,:: $3.0538/gal or less,NO,NO,0.9,11,9.97,,open,,,
+Gas trader,Gas state change,2026-12-21T19:31,2026-12-22T09:16,KXAAAGASCDUT-26DEC22-LD,:: $3.0538/gal or less,NO,NO,0.9,11,9.97,,settled,no,1,1.03
 Polymarket favorite,Polymarket: sports v3,2026-12-21T19:47,,4518103,Will Mansfield Town FC vs. Leyton Orient FC end in a draw?,NO,No,0.75,13,9.91,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T19:47,,4518105,Will Leyton Orient FC win on 2026-09-26?,NO,No,0.73,13,9.67,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-21T19:47,,4518314,Leyton Orient FC to win the second half?,NO,No,0.76,13,10.04,24.0,open,,,
@@ -1875,11 +1875,11 @@ Gas trader,Gas state change,2026-12-21T21:01,2026-12-22T09:01,KXAAAGASCDKY-26DEC
 Gas trader,Gas state change,2026-12-21T21:01,2026-12-22T09:01,KXAAAGASCDMI-26DEC22-LD,:: $3.3389/gal or less,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-21T21:01,,KXAAAGASCDMS-26DEC22-LI,:: $3.0737/gal or more,NO,NO,0.98,10,9.82,,open,,,
 Gas trader,Gas state change,2026-12-21T21:01,2026-12-22T09:01,KXAAAGASCDNH-26DEC22-MC,:: Above $3.3527 and below $3.3627/gal,NO,NO,0.92,10,9.26,,settled,no,1,0.74
-Gas trader,Gas state change,2026-12-21T21:01,,KXAAAGASCDNM-26DEC22-SD,:: Above $3.1066 through $3.1166/gal,NO,NO,0.98,10,9.82,,open,,,
-Gas trader,Gas state change,2026-12-21T21:01,,KXAAAGASCDTN-26DEC22-SI,:: $3.0218 to below $3.0318/gal,NO,NO,0.98,10,9.82,,open,,,
-Gas trader,Gas state change,2026-12-21T21:01,,KXAAAGASCDTN-26DEC22-LI,:: $3.0318/gal or more,NO,NO,0.98,10,9.82,,open,,,
-Gas trader,Gas state change,2026-12-21T21:01,,KXAAAGASCDUT-26DEC22-LI,:: $3.0838/gal or more,YES,YES,0.92,10,9.26,,open,,,
-Gas trader,Gas state change,2026-12-21T21:01,,KXAAAGASCDVA-26DEC22-SI,:: $3.2971 to below $3.3071/gal,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-21T21:01,2026-12-22T09:16,KXAAAGASCDNM-26DEC22-SD,:: Above $3.1066 through $3.1166/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
+Gas trader,Gas state change,2026-12-21T21:01,2026-12-22T09:16,KXAAAGASCDTN-26DEC22-SI,:: $3.0218 to below $3.0318/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
+Gas trader,Gas state change,2026-12-21T21:01,2026-12-22T09:16,KXAAAGASCDTN-26DEC22-LI,:: $3.0318/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
+Gas trader,Gas state change,2026-12-21T21:01,2026-12-22T09:16,KXAAAGASCDUT-26DEC22-LI,:: $3.0838/gal or more,YES,YES,0.92,10,9.26,,settled,yes,1,0.74
+Gas trader,Gas state change,2026-12-21T21:01,2026-12-22T09:16,KXAAAGASCDVA-26DEC22-SI,:: $3.2971 to below $3.3071/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-21T21:01,,KXAAAGASCDVT-26DEC22-LI,:: $3.5822/gal or more,NO,NO,0.98,10,9.82,,open,,,
 Gas trader,Gas state change,2026-12-21T21:01,,KXAAAGASCDWV-26DEC22-SI,:: $3.2962 to below $3.3062/gal,NO,NO,0.98,10,9.82,,open,,,
 Gas trader,Gas state change,2026-12-21T21:01,,KXAAAGASCDWV-26DEC22-MC,:: Above $3.2862 and below $3.2962/gal,NO,NO,0.98,10,9.82,,open,,,
@@ -1888,13 +1888,13 @@ Favorite rule,KXTRUMPACTD,2026-12-21T21:02,,KXTRUMPACTD-26DEC21-YES,"Will Trump 
 Gas trader,Gas state change,2026-12-21T21:16,,KXAAAGASCDIA-26DEC22-LI,:: $2.8706/gal or more,NO,NO,0.91,10,9.16,,open,,,
 Gas trader,Gas state change,2026-12-21T21:16,,KXAAAGASCDIL-26DEC22-MC,:: Above $3.5578 and below $3.5678/gal,NO,NO,0.93,10,9.35,,open,,,
 Gas trader,Gas state change,2026-12-21T21:16,,KXAAAGASCDIL-26DEC22-LI,:: $3.5778/gal or more,NO,NO,0.98,10,9.82,,open,,,
-Gas trader,Gas state change,2026-12-21T21:16,,KXAAAGASCDTX-26DEC22-MC,:: Above $2.9146 and below $2.9246/gal,NO,NO,0.96,10,9.63,,open,,,
+Gas trader,Gas state change,2026-12-21T21:16,2026-12-22T09:16,KXAAAGASCDTX-26DEC22-MC,:: Above $2.9146 and below $2.9246/gal,NO,NO,0.96,10,9.63,,settled,no,1,0.37
 Gas trader,Gas state change,2026-12-21T21:31,,KXAAAGASCDHI-26DEC22-LI,:: $5.5213/gal or more,NO,NO,0.98,10,9.82,,open,,,
 Gas trader,Gas state change,2026-12-21T21:31,,KXAAAGASCDRI-26DEC22-SI,:: $3.3505 to below $3.3605/gal,NO,NO,0.94,10,9.44,,open,,,
 Gas trader,Gas state change,2026-12-21T21:31,,KXAAAGASCDRI-26DEC22-LI,:: $3.3605/gal or more,NO,NO,0.98,10,9.82,,open,,,
 Gas trader,Gas state change,2026-12-21T21:46,2026-12-22T09:01,KXAAAGASCDKY-26DEC22-LI,:: $2.9508/gal or more,YES,YES,0.96,10,9.63,,settled,yes,1,0.37
-Gas trader,Gas state change,2026-12-21T21:46,,KXAAAGASCDNM-26DEC22-MC,:: Above $3.1166 and below $3.1266/gal,NO,NO,0.96,10,9.63,,open,,,
-Gas trader,Gas state change,2026-12-21T21:46,,KXAAAGASCDNM-26DEC22-LI,:: $3.1366/gal or more,YES,YES,0.96,10,9.63,,open,,,
+Gas trader,Gas state change,2026-12-21T21:46,2026-12-22T09:16,KXAAAGASCDNM-26DEC22-MC,:: Above $3.1166 and below $3.1266/gal,NO,NO,0.96,10,9.63,,settled,no,1,0.37
+Gas trader,Gas state change,2026-12-21T21:46,2026-12-22T09:16,KXAAAGASCDNM-26DEC22-LI,:: $3.1366/gal or more,YES,YES,0.96,10,9.63,,settled,yes,1,0.37
 Gas trader,Gas state change,2026-12-21T21:46,,KXAAAGASCDNV-26DEC22-SI,:: $4.2405 to below $4.2505/gal,NO,NO,0.93,10,9.35,,open,,,
 Favorite rule,Trump approval,2026-12-21T21:47,,KXTRUMPAPPROVE-26DEC22-E37.9,"Will Trump's RCP approval average be exactly 37.9 on Dec 22, 2026?",NO,NO,0.97,10,9.73,20.2,open,,,
 Gas trader,Gas daily (national),2026-12-21T22:01,,KXAAAGASD-26DEC22-3.3550,Above 3.3550,NO,NO,0.94,10,9.44,,open,,,
@@ -1939,3 +1939,4 @@ Favorite rule,Rain,2026-12-22T07:17,,KXRAIN-26DEC22-SGF,"Will it rain in Springf
 Favorite rule,Rain,2026-12-22T08:02,,KXRAIN-26DEC22-SEA,"Will it rain in Seattle on Dec 22, 2026?",NO,No rain,0.89,11,9.87,24.0,open,,,
 Favorite rule,Rain,2026-12-22T08:02,,KXRAIN-26DEC22-SATX,"Will it rain in San Antonio on Dec 22, 2026?",NO,No rain,0.7,14,10.01,22.0,open,,,
 Rain storm filter,Rain,2026-12-22T08:02,,KXRAIN-26DEC22-SEA,Rain in SEA on 2026-12-22,NO,No rain,0.89,11,9.87,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-22T09:17,,4519402,Mansfield Town FC vs. Leyton Orient FC: Mansfield Town FC 1st Half O/U 1.5,1,Under,0.84,11,9.33,10.5,open,,,

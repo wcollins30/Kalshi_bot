@@ -2001,6 +2001,8 @@ Gas trader,Gas state change,2026-12-22T19:31,,KXAAAGASCDTN-26DEC23-SI,:: $3.0030
 Gas trader,Gas state change,2026-12-22T19:46,,KXAAAGASCDME-26DEC23-LI,:: $3.3741/gal or more,NO,NO,0.95,10,9.54,,open,,,
 Gas trader,Gas state change,2026-12-22T19:46,,KXAAAGASCDTN-26DEC23-LI,:: $3.0130/gal or more,NO,NO,0.98,10,9.82,,open,,,
 Gas trader,Gas state change,2026-12-22T19:46,,KXAAAGASCDUT-26DEC23-LD,:: $3.1267/gal or less,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-22T20:01,,KXAAAGASCDFL-26DEC23-SD,:: Above $3.2357 through $3.2457/gal,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-22T20:01,,KXAAAGASCDVA-26DEC23-SI,:: $3.2920 to below $3.3020/gal,NO,NO,0.91,10,9.16,,open,,,
 Favorite rule,Trump approval,2026-12-22T20:02,,KXTRUMPAPPROVE-26DEC23-E37.9,"Will Trump's RCP approval average be exactly 37.9 on Dec 23, 2026?",NO,NO,0.92,10,9.26,21.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-22T20:02,,7673918,Texas A&M-Corpus Christi Islanders vs. Pacific Tigers (W),1,Pacific Tigers,0.94,10,9.43,2.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-22T20:02,,7673981,Loyola Marymount Lions vs. Nevada Wolf Pack (W),0,Loyola Marymount Lions,0.82,12,9.95,2.0,open,,,

@@ -397,6 +397,7 @@ prism_id,entity,kind,date,value
 0b0c3253-c8a8-4478-98ea-759c7c057212,Playa Bowls,share,2026-12-14,6.16
 0b0c3253-c8a8-4478-98ea-759c7c057212,Playa Bowls,share,2026-12-15,6.06
 0b0c3253-c8a8-4478-98ea-759c7c057212,Playa Bowls,share,2026-12-16,6.0
+0b0c3253-c8a8-4478-98ea-759c7c057212,Playa Bowls,share,2026-12-17,5.99
 0b0c3253-c8a8-4478-98ea-759c7c057212,Playa Bowls,yoy,2026-12-01,97.36
 0b0c3253-c8a8-4478-98ea-759c7c057212,Playa Bowls,yoy,2026-12-02,126.39
 0b0c3253-c8a8-4478-98ea-759c7c057212,Playa Bowls,yoy,2026-12-03,107.92
@@ -413,6 +414,7 @@ prism_id,entity,kind,date,value
 0b0c3253-c8a8-4478-98ea-759c7c057212,Playa Bowls,yoy,2026-12-14,108.72
 0b0c3253-c8a8-4478-98ea-759c7c057212,Playa Bowls,yoy,2026-12-15,109.1
 0b0c3253-c8a8-4478-98ea-759c7c057212,Playa Bowls,yoy,2026-12-16,109.47
+0b0c3253-c8a8-4478-98ea-759c7c057212,Playa Bowls,yoy,2026-12-17,109.67
 0b0c3253-c8a8-4478-98ea-759c7c057212,Smoothie King,share,2026-12-01,21.66
 0b0c3253-c8a8-4478-98ea-759c7c057212,Smoothie King,share,2026-12-02,19.63
 0b0c3253-c8a8-4478-98ea-759c7c057212,Smoothie King,share,2026-12-03,19.03
@@ -429,6 +431,7 @@ prism_id,entity,kind,date,value
 0b0c3253-c8a8-4478-98ea-759c7c057212,Smoothie King,share,2026-12-14,17.07
 0b0c3253-c8a8-4478-98ea-759c7c057212,Smoothie King,share,2026-12-15,17.11
 0b0c3253-c8a8-4478-98ea-759c7c057212,Smoothie King,share,2026-12-16,16.87
+0b0c3253-c8a8-4478-98ea-759c7c057212,Smoothie King,share,2026-12-17,16.86
 0b0c3253-c8a8-4478-98ea-759c7c057212,Smoothie King,yoy,2026-12-01,154.12
 0b0c3253-c8a8-4478-98ea-759c7c057212,Smoothie King,yoy,2026-12-02,142.91
 0b0c3253-c8a8-4478-98ea-759c7c057212,Smoothie King,yoy,2026-12-03,135.05
@@ -445,6 +448,7 @@ prism_id,entity,kind,date,value
 0b0c3253-c8a8-4478-98ea-759c7c057212,Smoothie King,yoy,2026-12-14,109.49
 0b0c3253-c8a8-4478-98ea-759c7c057212,Smoothie King,yoy,2026-12-15,113.22
 0b0c3253-c8a8-4478-98ea-759c7c057212,Smoothie King,yoy,2026-12-16,110.83
+0b0c3253-c8a8-4478-98ea-759c7c057212,Smoothie King,yoy,2026-12-17,111.3
 0b0c3253-c8a8-4478-98ea-759c7c057212,Tropical Smoothie Cafe,share,2026-12-01,72.8
 0b0c3253-c8a8-4478-98ea-759c7c057212,Tropical Smoothie Cafe,share,2026-12-02,73.97
 0b0c3253-c8a8-4478-98ea-759c7c057212,Tropical Smoothie Cafe,share,2026-12-03,74.81
@@ -461,6 +465,7 @@ prism_id,entity,kind,date,value
 0b0c3253-c8a8-4478-98ea-759c7c057212,Tropical Smoothie Cafe,share,2026-12-14,76.77
 0b0c3253-c8a8-4478-98ea-759c7c057212,Tropical Smoothie Cafe,share,2026-12-15,76.83
 0b0c3253-c8a8-4478-98ea-759c7c057212,Tropical Smoothie Cafe,share,2026-12-16,77.13
+0b0c3253-c8a8-4478-98ea-759c7c057212,Tropical Smoothie Cafe,share,2026-12-17,77.15
 0b0c3253-c8a8-4478-98ea-759c7c057212,Tropical Smoothie Cafe,yoy,2026-12-01,104.99
 0b0c3253-c8a8-4478-98ea-759c7c057212,Tropical Smoothie Cafe,yoy,2026-12-02,115.29
 0b0c3253-c8a8-4478-98ea-759c7c057212,Tropical Smoothie Cafe,yoy,2026-12-03,114.56
@@ -477,6 +482,7 @@ prism_id,entity,kind,date,value
 0b0c3253-c8a8-4478-98ea-759c7c057212,Tropical Smoothie Cafe,yoy,2026-12-14,114.23
 0b0c3253-c8a8-4478-98ea-759c7c057212,Tropical Smoothie Cafe,yoy,2026-12-15,115.92
 0b0c3253-c8a8-4478-98ea-759c7c057212,Tropical Smoothie Cafe,yoy,2026-12-16,116.06
+0b0c3253-c8a8-4478-98ea-759c7c057212,Tropical Smoothie Cafe,yoy,2026-12-17,116.66
 0eada62f-877e-4aae-ae75-2b565868f15b,Arc'Teryx,share,2026-12-01,4.6
 0eada62f-877e-4aae-ae75-2b565868f15b,Arc'Teryx,share,2026-12-02,5.11
 0eada62f-877e-4aae-ae75-2b565868f15b,Arc'Teryx,share,2026-12-03,5.32
@@ -493,6 +499,7 @@ prism_id,entity,kind,date,value
 0eada62f-877e-4aae-ae75-2b565868f15b,Arc'Teryx,share,2026-12-14,5.28
 0eada62f-877e-4aae-ae75-2b565868f15b,Arc'Teryx,share,2026-12-15,5.56
 0eada62f-877e-4aae-ae75-2b565868f15b,Arc'Teryx,share,2026-12-16,5.81
+0eada62f-877e-4aae-ae75-2b565868f15b,Arc'Teryx,share,2026-12-17,6.08
 0eada62f-877e-4aae-ae75-2b565868f15b,Arc'Teryx,yoy,2026-12-01,99.98
 0eada62f-877e-4aae-ae75-2b565868f15b,Arc'Teryx,yoy,2026-12-02,126.23
 0eada62f-877e-4aae-ae75-2b565868f15b,Arc'Teryx,yoy,2026-12-03,135.25
@@ -509,6 +516,7 @@ prism_id,entity,kind,date,value
 0eada62f-877e-4aae-ae75-2b565868f15b,Arc'Teryx,yoy,2026-12-14,157.59
 0eada62f-877e-4aae-ae75-2b565868f15b,Arc'Teryx,yoy,2026-12-15,164.8
 0eada62f-877e-4aae-ae75-2b565868f15b,Arc'Teryx,yoy,2026-12-16,171.52
+0eada62f-877e-4aae-ae75-2b565868f15b,Arc'Teryx,yoy,2026-12-17,179.35
 0eada62f-877e-4aae-ae75-2b565868f15b,Columbia Sportswear,share,2026-12-01,52.01
 0eada62f-877e-4aae-ae75-2b565868f15b,Columbia Sportswear,share,2026-12-02,52.4
 0eada62f-877e-4aae-ae75-2b565868f15b,Columbia Sportswear,share,2026-12-03,52.34
@@ -525,6 +533,7 @@ prism_id,entity,kind,date,value
 0eada62f-877e-4aae-ae75-2b565868f15b,Columbia Sportswear,share,2026-12-14,56.4
 0eada62f-877e-4aae-ae75-2b565868f15b,Columbia Sportswear,share,2026-12-15,56.28
 0eada62f-877e-4aae-ae75-2b565868f15b,Columbia Sportswear,share,2026-12-16,56.23
+0eada62f-877e-4aae-ae75-2b565868f15b,Columbia Sportswear,share,2026-12-17,56.09
 0eada62f-877e-4aae-ae75-2b565868f15b,Columbia Sportswear,yoy,2026-12-01,68.92
 0eada62f-877e-4aae-ae75-2b565868f15b,Columbia Sportswear,yoy,2026-12-02,82.15
 0eada62f-877e-4aae-ae75-2b565868f15b,Columbia Sportswear,yoy,2026-12-03,86.55
@@ -541,6 +550,7 @@ prism_id,entity,kind,date,value
 0eada62f-877e-4aae-ae75-2b565868f15b,Columbia Sportswear,yoy,2026-12-14,93.33
 0eada62f-877e-4aae-ae75-2b565868f15b,Columbia Sportswear,yoy,2026-12-15,92.95
 0eada62f-877e-4aae-ae75-2b565868f15b,Columbia Sportswear,yoy,2026-12-16,93.42
+0eada62f-877e-4aae-ae75-2b565868f15b,Columbia Sportswear,yoy,2026-12-17,93.87
 0eada62f-877e-4aae-ae75-2b565868f15b,L.L.Bean,share,2026-12-01,36.03
 0eada62f-877e-4aae-ae75-2b565868f15b,L.L.Bean,share,2026-12-02,35.2
 0eada62f-877e-4aae-ae75-2b565868f15b,L.L.Bean,share,2026-12-03,35.17
@@ -557,6 +567,7 @@ prism_id,entity,kind,date,value
 0eada62f-877e-4aae-ae75-2b565868f15b,L.L.Bean,share,2026-12-14,32.31
 0eada62f-877e-4aae-ae75-2b565868f15b,L.L.Bean,share,2026-12-15,32.19
 0eada62f-877e-4aae-ae75-2b565868f15b,L.L.Bean,share,2026-12-16,32.04
+0eada62f-877e-4aae-ae75-2b565868f15b,L.L.Bean,share,2026-12-17,31.94
 0eada62f-877e-4aae-ae75-2b565868f15b,L.L.Bean,yoy,2026-12-01,106.8
 0eada62f-877e-4aae-ae75-2b565868f15b,L.L.Bean,yoy,2026-12-02,137.56
 0eada62f-877e-4aae-ae75-2b565868f15b,L.L.Bean,yoy,2026-12-03,137.24
@@ -573,6 +584,7 @@ prism_id,entity,kind,date,value
 0eada62f-877e-4aae-ae75-2b565868f15b,L.L.Bean,yoy,2026-12-14,119.07
 0eada62f-877e-4aae-ae75-2b565868f15b,L.L.Bean,yoy,2026-12-15,118.13
 0eada62f-877e-4aae-ae75-2b565868f15b,L.L.Bean,yoy,2026-12-16,117.43
+0eada62f-877e-4aae-ae75-2b565868f15b,L.L.Bean,yoy,2026-12-17,117.28
 0eada62f-877e-4aae-ae75-2b565868f15b,Patagonia,share,2026-12-01,7.36
 0eada62f-877e-4aae-ae75-2b565868f15b,Patagonia,share,2026-12-02,7.29
 0eada62f-877e-4aae-ae75-2b565868f15b,Patagonia,share,2026-12-03,7.17
@@ -589,6 +601,7 @@ prism_id,entity,kind,date,value
 0eada62f-877e-4aae-ae75-2b565868f15b,Patagonia,share,2026-12-14,6.0
 0eada62f-877e-4aae-ae75-2b565868f15b,Patagonia,share,2026-12-15,5.97
 0eada62f-877e-4aae-ae75-2b565868f15b,Patagonia,share,2026-12-16,5.92
+0eada62f-877e-4aae-ae75-2b565868f15b,Patagonia,share,2026-12-17,5.89
 0eada62f-877e-4aae-ae75-2b565868f15b,Patagonia,yoy,2026-12-01,106.56
 0eada62f-877e-4aae-ae75-2b565868f15b,Patagonia,yoy,2026-12-02,114.93
 0eada62f-877e-4aae-ae75-2b565868f15b,Patagonia,yoy,2026-12-03,116.41
@@ -605,6 +618,7 @@ prism_id,entity,kind,date,value
 0eada62f-877e-4aae-ae75-2b565868f15b,Patagonia,yoy,2026-12-14,105.82
 0eada62f-877e-4aae-ae75-2b565868f15b,Patagonia,yoy,2026-12-15,105.15
 0eada62f-877e-4aae-ae75-2b565868f15b,Patagonia,yoy,2026-12-16,104.25
+0eada62f-877e-4aae-ae75-2b565868f15b,Patagonia,yoy,2026-12-17,104.12
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Ace Hardware,share,2026-12-01,24.4
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Ace Hardware,share,2026-12-02,23.83
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Ace Hardware,share,2026-12-03,24.41
@@ -621,6 +635,7 @@ prism_id,entity,kind,date,value
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Ace Hardware,share,2026-12-14,23.77
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Ace Hardware,share,2026-12-15,23.88
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Ace Hardware,share,2026-12-16,23.85
+13e1ba12-6825-4ea4-afcd-c00433c2deb6,Ace Hardware,share,2026-12-17,23.94
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Ace Hardware,yoy,2026-12-01,92.44
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Ace Hardware,yoy,2026-12-02,94.92
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Ace Hardware,yoy,2026-12-03,95.17
@@ -637,6 +652,7 @@ prism_id,entity,kind,date,value
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Ace Hardware,yoy,2026-12-14,98.73
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Ace Hardware,yoy,2026-12-15,98.71
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Ace Hardware,yoy,2026-12-16,98.84
+13e1ba12-6825-4ea4-afcd-c00433c2deb6,Ace Hardware,yoy,2026-12-17,98.86
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Lowe's Companies,share,2026-12-01,22.93
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Lowe's Companies,share,2026-12-02,22.25
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Lowe's Companies,share,2026-12-03,22.82
@@ -653,6 +669,7 @@ prism_id,entity,kind,date,value
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Lowe's Companies,share,2026-12-14,23.19
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Lowe's Companies,share,2026-12-15,23.26
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Lowe's Companies,share,2026-12-16,23.25
+13e1ba12-6825-4ea4-afcd-c00433c2deb6,Lowe's Companies,share,2026-12-17,23.3
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Lowe's Companies,yoy,2026-12-01,94.99
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Lowe's Companies,yoy,2026-12-02,97.69
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Lowe's Companies,yoy,2026-12-03,98.11
@@ -669,6 +686,7 @@ prism_id,entity,kind,date,value
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Lowe's Companies,yoy,2026-12-14,104.77
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Lowe's Companies,yoy,2026-12-15,104.91
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,Lowe's Companies,yoy,2026-12-16,105.34
+13e1ba12-6825-4ea4-afcd-c00433c2deb6,Lowe's Companies,yoy,2026-12-17,105.43
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,The Home Depot,share,2026-12-01,52.67
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,The Home Depot,share,2026-12-02,53.92
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,The Home Depot,share,2026-12-03,52.77
@@ -685,6 +703,7 @@ prism_id,entity,kind,date,value
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,The Home Depot,share,2026-12-14,53.04
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,The Home Depot,share,2026-12-15,52.86
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,The Home Depot,share,2026-12-16,52.9
+13e1ba12-6825-4ea4-afcd-c00433c2deb6,The Home Depot,share,2026-12-17,52.77
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,The Home Depot,yoy,2026-12-01,101.3
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,The Home Depot,yoy,2026-12-02,106.47
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,The Home Depot,yoy,2026-12-03,96.85
@@ -701,6 +720,7 @@ prism_id,entity,kind,date,value
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,The Home Depot,yoy,2026-12-14,99.17
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,The Home Depot,yoy,2026-12-15,99.11
 13e1ba12-6825-4ea4-afcd-c00433c2deb6,The Home Depot,yoy,2026-12-16,100.25
+13e1ba12-6825-4ea4-afcd-c00433c2deb6,The Home Depot,yoy,2026-12-17,99.2
 173f2366-e516-4608-81af-8e6039456f5a,IKEA,share,2026-12-01,66.86
 173f2366-e516-4608-81af-8e6039456f5a,IKEA,share,2026-12-02,67.66
 173f2366-e516-4608-81af-8e6039456f5a,IKEA,share,2026-12-03,68.11
@@ -717,6 +737,7 @@ prism_id,entity,kind,date,value
 173f2366-e516-4608-81af-8e6039456f5a,IKEA,share,2026-12-14,69.23
 173f2366-e516-4608-81af-8e6039456f5a,IKEA,share,2026-12-15,69.4
 173f2366-e516-4608-81af-8e6039456f5a,IKEA,share,2026-12-16,69.42
+173f2366-e516-4608-81af-8e6039456f5a,IKEA,share,2026-12-17,69.58
 173f2366-e516-4608-81af-8e6039456f5a,IKEA,yoy,2026-12-01,91.27
 173f2366-e516-4608-81af-8e6039456f5a,IKEA,yoy,2026-12-02,97.97
 173f2366-e516-4608-81af-8e6039456f5a,IKEA,yoy,2026-12-03,102.0
@@ -733,6 +754,7 @@ prism_id,entity,kind,date,value
 173f2366-e516-4608-81af-8e6039456f5a,IKEA,yoy,2026-12-14,105.72
 173f2366-e516-4608-81af-8e6039456f5a,IKEA,yoy,2026-12-15,105.66
 173f2366-e516-4608-81af-8e6039456f5a,IKEA,yoy,2026-12-16,105.26
+173f2366-e516-4608-81af-8e6039456f5a,IKEA,yoy,2026-12-17,105.98
 173f2366-e516-4608-81af-8e6039456f5a,La-Z-Boy,share,2026-12-01,22.73
 173f2366-e516-4608-81af-8e6039456f5a,La-Z-Boy,share,2026-12-02,22.03
 173f2366-e516-4608-81af-8e6039456f5a,La-Z-Boy,share,2026-12-03,21.56
@@ -749,6 +771,7 @@ prism_id,entity,kind,date,value
 173f2366-e516-4608-81af-8e6039456f5a,La-Z-Boy,share,2026-12-14,20.44
 173f2366-e516-4608-81af-8e6039456f5a,La-Z-Boy,share,2026-12-15,20.35
 173f2366-e516-4608-81af-8e6039456f5a,La-Z-Boy,share,2026-12-16,20.37
+173f2366-e516-4608-81af-8e6039456f5a,La-Z-Boy,share,2026-12-17,20.28
 173f2366-e516-4608-81af-8e6039456f5a,La-Z-Boy,yoy,2026-12-01,86.9
 173f2366-e516-4608-81af-8e6039456f5a,La-Z-Boy,yoy,2026-12-02,96.2
 173f2366-e516-4608-81af-8e6039456f5a,La-Z-Boy,yoy,2026-12-03,96.37
@@ -765,6 +788,7 @@ prism_id,entity,kind,date,value
 173f2366-e516-4608-81af-8e6039456f5a,La-Z-Boy,yoy,2026-12-14,101.73
 173f2366-e516-4608-81af-8e6039456f5a,La-Z-Boy,yoy,2026-12-15,101.19
 173f2366-e516-4608-81af-8e6039456f5a,La-Z-Boy,yoy,2026-12-16,101.66
+173f2366-e516-4608-81af-8e6039456f5a,La-Z-Boy,yoy,2026-12-17,101.49
 173f2366-e516-4608-81af-8e6039456f5a,Rooms To Go,share,2026-12-01,10.41
 173f2366-e516-4608-81af-8e6039456f5a,Rooms To Go,share,2026-12-02,10.32
 173f2366-e516-4608-81af-8e6039456f5a,Rooms To Go,share,2026-12-03,10.34
@@ -781,6 +805,7 @@ prism_id,entity,kind,date,value
 173f2366-e516-4608-81af-8e6039456f5a,Rooms To Go,share,2026-12-14,10.34
 173f2366-e516-4608-81af-8e6039456f5a,Rooms To Go,share,2026-12-15,10.25
 173f2366-e516-4608-81af-8e6039456f5a,Rooms To Go,share,2026-12-16,10.21
+173f2366-e516-4608-81af-8e6039456f5a,Rooms To Go,share,2026-12-17,10.15
 173f2366-e516-4608-81af-8e6039456f5a,Rooms To Go,yoy,2026-12-01,65.22
 173f2366-e516-4608-81af-8e6039456f5a,Rooms To Go,yoy,2026-12-02,71.09
 173f2366-e516-4608-81af-8e6039456f5a,Rooms To Go,yoy,2026-12-03,73.16
@@ -797,6 +822,7 @@ prism_id,entity,kind,date,value
 173f2366-e516-4608-81af-8e6039456f5a,Rooms To Go,yoy,2026-12-14,80.63
 173f2366-e516-4608-81af-8e6039456f5a,Rooms To Go,yoy,2026-12-15,80.33
 173f2366-e516-4608-81af-8e6039456f5a,Rooms To Go,yoy,2026-12-16,80.61
+173f2366-e516-4608-81af-8e6039456f5a,Rooms To Go,yoy,2026-12-17,80.85
 17df2c8b-b0da-4b62-97e5-b58b6583263e,Sephora,share,2026-12-01,32.13
 17df2c8b-b0da-4b62-97e5-b58b6583263e,Sephora,share,2026-12-02,34.13
 17df2c8b-b0da-4b62-97e5-b58b6583263e,Sephora,share,2026-12-03,34.76
@@ -1065,6 +1091,7 @@ prism_id,entity,kind,date,value
 375dd145-573e-4f0b-a2ef-1195cf721439,Burlington Stores Inc,share,2026-12-14,23.73
 375dd145-573e-4f0b-a2ef-1195cf721439,Burlington Stores Inc,share,2026-12-15,23.77
 375dd145-573e-4f0b-a2ef-1195cf721439,Burlington Stores Inc,share,2026-12-16,23.83
+375dd145-573e-4f0b-a2ef-1195cf721439,Burlington Stores Inc,share,2026-12-17,23.84
 375dd145-573e-4f0b-a2ef-1195cf721439,Burlington Stores Inc,yoy,2026-12-01,106.93
 375dd145-573e-4f0b-a2ef-1195cf721439,Burlington Stores Inc,yoy,2026-12-02,110.58
 375dd145-573e-4f0b-a2ef-1195cf721439,Burlington Stores Inc,yoy,2026-12-03,111.18
@@ -1081,6 +1108,7 @@ prism_id,entity,kind,date,value
 375dd145-573e-4f0b-a2ef-1195cf721439,Burlington Stores Inc,yoy,2026-12-14,104.74
 375dd145-573e-4f0b-a2ef-1195cf721439,Burlington Stores Inc,yoy,2026-12-15,105.46
 375dd145-573e-4f0b-a2ef-1195cf721439,Burlington Stores Inc,yoy,2026-12-16,105.7
+375dd145-573e-4f0b-a2ef-1195cf721439,Burlington Stores Inc,yoy,2026-12-17,105.59
 375dd145-573e-4f0b-a2ef-1195cf721439,Designer Brands Inc.,share,2026-12-01,3.02
 375dd145-573e-4f0b-a2ef-1195cf721439,Designer Brands Inc.,share,2026-12-02,2.96
 375dd145-573e-4f0b-a2ef-1195cf721439,Designer Brands Inc.,share,2026-12-03,2.91
@@ -1097,6 +1125,7 @@ prism_id,entity,kind,date,value
 375dd145-573e-4f0b-a2ef-1195cf721439,Designer Brands Inc.,share,2026-12-14,2.9
 375dd145-573e-4f0b-a2ef-1195cf721439,Designer Brands Inc.,share,2026-12-15,2.87
 375dd145-573e-4f0b-a2ef-1195cf721439,Designer Brands Inc.,share,2026-12-16,2.85
+375dd145-573e-4f0b-a2ef-1195cf721439,Designer Brands Inc.,share,2026-12-17,2.83
 375dd145-573e-4f0b-a2ef-1195cf721439,Designer Brands Inc.,yoy,2026-12-01,99.37
 375dd145-573e-4f0b-a2ef-1195cf721439,Designer Brands Inc.,yoy,2026-12-02,109.17
 375dd145-573e-4f0b-a2ef-1195cf721439,Designer Brands Inc.,yoy,2026-12-03,111.13
@@ -1113,6 +1142,7 @@ prism_id,entity,kind,date,value
 375dd145-573e-4f0b-a2ef-1195cf721439,Designer Brands Inc.,yoy,2026-12-14,106.4
 375dd145-573e-4f0b-a2ef-1195cf721439,Designer Brands Inc.,yoy,2026-12-15,105.94
 375dd145-573e-4f0b-a2ef-1195cf721439,Designer Brands Inc.,yoy,2026-12-16,106.02
+375dd145-573e-4f0b-a2ef-1195cf721439,Designer Brands Inc.,yoy,2026-12-17,106.33
 375dd145-573e-4f0b-a2ef-1195cf721439,Marshalls,share,2026-12-01,31.62
 375dd145-573e-4f0b-a2ef-1195cf721439,Marshalls,share,2026-12-02,30.46
 375dd145-573e-4f0b-a2ef-1195cf721439,Marshalls,share,2026-12-03,30.55
@@ -1129,6 +1159,7 @@ prism_id,entity,kind,date,value
 375dd145-573e-4f0b-a2ef-1195cf721439,Marshalls,share,2026-12-14,30.55
 375dd145-573e-4f0b-a2ef-1195cf721439,Marshalls,share,2026-12-15,30.55
 375dd145-573e-4f0b-a2ef-1195cf721439,Marshalls,share,2026-12-16,30.52
+375dd145-573e-4f0b-a2ef-1195cf721439,Marshalls,share,2026-12-17,30.54
 375dd145-573e-4f0b-a2ef-1195cf721439,Marshalls,yoy,2026-12-01,107.81
 375dd145-573e-4f0b-a2ef-1195cf721439,Marshalls,yoy,2026-12-02,114.9
 375dd145-573e-4f0b-a2ef-1195cf721439,Marshalls,yoy,2026-12-03,118.19
@@ -1145,6 +1176,7 @@ prism_id,entity,kind,date,value
 375dd145-573e-4f0b-a2ef-1195cf721439,Marshalls,yoy,2026-12-14,110.29
 375dd145-573e-4f0b-a2ef-1195cf721439,Marshalls,yoy,2026-12-15,110.37
 375dd145-573e-4f0b-a2ef-1195cf721439,Marshalls,yoy,2026-12-16,110.14
+375dd145-573e-4f0b-a2ef-1195cf721439,Marshalls,yoy,2026-12-17,110.23
 375dd145-573e-4f0b-a2ef-1195cf721439,Ross Stores Inc,share,2026-12-01,41.35
 375dd145-573e-4f0b-a2ef-1195cf721439,Ross Stores Inc,share,2026-12-02,42.73
 375dd145-573e-4f0b-a2ef-1195cf721439,Ross Stores Inc,share,2026-12-03,42.66
@@ -1161,6 +1193,7 @@ prism_id,entity,kind,date,value
 375dd145-573e-4f0b-a2ef-1195cf721439,Ross Stores Inc,share,2026-12-14,42.82
 375dd145-573e-4f0b-a2ef-1195cf721439,Ross Stores Inc,share,2026-12-15,42.8
 375dd145-573e-4f0b-a2ef-1195cf721439,Ross Stores Inc,share,2026-12-16,42.8
+375dd145-573e-4f0b-a2ef-1195cf721439,Ross Stores Inc,share,2026-12-17,42.79
 375dd145-573e-4f0b-a2ef-1195cf721439,Ross Stores Inc,yoy,2026-12-01,90.9
 375dd145-573e-4f0b-a2ef-1195cf721439,Ross Stores Inc,yoy,2026-12-02,97.02
 375dd145-573e-4f0b-a2ef-1195cf721439,Ross Stores Inc,yoy,2026-12-03,99.58
@@ -1177,6 +1210,7 @@ prism_id,entity,kind,date,value
 375dd145-573e-4f0b-a2ef-1195cf721439,Ross Stores Inc,yoy,2026-12-14,100.29
 375dd145-573e-4f0b-a2ef-1195cf721439,Ross Stores Inc,yoy,2026-12-15,100.78
 375dd145-573e-4f0b-a2ef-1195cf721439,Ross Stores Inc,yoy,2026-12-16,101.07
+375dd145-573e-4f0b-a2ef-1195cf721439,Ross Stores Inc,yoy,2026-12-17,101.45
 3aeb9937-6397-47ec-971e-2cfe77140eea,Chick-fil-A,share,2026-12-01,41.92
 3aeb9937-6397-47ec-971e-2cfe77140eea,Chick-fil-A,share,2026-12-02,43.1
 3aeb9937-6397-47ec-971e-2cfe77140eea,Chick-fil-A,share,2026-12-03,42.45
@@ -1193,6 +1227,7 @@ prism_id,entity,kind,date,value
 3aeb9937-6397-47ec-971e-2cfe77140eea,Chick-fil-A,share,2026-12-14,38.98
 3aeb9937-6397-47ec-971e-2cfe77140eea,Chick-fil-A,share,2026-12-15,39.23
 3aeb9937-6397-47ec-971e-2cfe77140eea,Chick-fil-A,share,2026-12-16,39.53
+3aeb9937-6397-47ec-971e-2cfe77140eea,Chick-fil-A,share,2026-12-17,39.77
 3aeb9937-6397-47ec-971e-2cfe77140eea,Chick-fil-A,yoy,2026-12-01,121.34
 3aeb9937-6397-47ec-971e-2cfe77140eea,Chick-fil-A,yoy,2026-12-02,130.19
 3aeb9937-6397-47ec-971e-2cfe77140eea,Chick-fil-A,yoy,2026-12-03,120.12
@@ -1209,6 +1244,7 @@ prism_id,entity,kind,date,value
 3aeb9937-6397-47ec-971e-2cfe77140eea,Chick-fil-A,yoy,2026-12-14,113.98
 3aeb9937-6397-47ec-971e-2cfe77140eea,Chick-fil-A,yoy,2026-12-15,113.79
 3aeb9937-6397-47ec-971e-2cfe77140eea,Chick-fil-A,yoy,2026-12-16,113.82
+3aeb9937-6397-47ec-971e-2cfe77140eea,Chick-fil-A,yoy,2026-12-17,113.97
 3aeb9937-6397-47ec-971e-2cfe77140eea,KFC,share,2026-12-01,28.27
 3aeb9937-6397-47ec-971e-2cfe77140eea,KFC,share,2026-12-02,27.46
 3aeb9937-6397-47ec-971e-2cfe77140eea,KFC,share,2026-12-03,27.33
@@ -1225,6 +1261,7 @@ prism_id,entity,kind,date,value
 3aeb9937-6397-47ec-971e-2cfe77140eea,KFC,share,2026-12-14,28.66
 3aeb9937-6397-47ec-971e-2cfe77140eea,KFC,share,2026-12-15,28.7
 3aeb9937-6397-47ec-971e-2cfe77140eea,KFC,share,2026-12-16,28.62
+3aeb9937-6397-47ec-971e-2cfe77140eea,KFC,share,2026-12-17,28.54
 3aeb9937-6397-47ec-971e-2cfe77140eea,KFC,yoy,2026-12-01,116.77
 3aeb9937-6397-47ec-971e-2cfe77140eea,KFC,yoy,2026-12-02,105.83
 3aeb9937-6397-47ec-971e-2cfe77140eea,KFC,yoy,2026-12-03,102.08
@@ -1241,6 +1278,7 @@ prism_id,entity,kind,date,value
 3aeb9937-6397-47ec-971e-2cfe77140eea,KFC,yoy,2026-12-14,98.24
 3aeb9937-6397-47ec-971e-2cfe77140eea,KFC,yoy,2026-12-15,99.92
 3aeb9937-6397-47ec-971e-2cfe77140eea,KFC,yoy,2026-12-16,99.37
+3aeb9937-6397-47ec-971e-2cfe77140eea,KFC,yoy,2026-12-17,99.48
 3aeb9937-6397-47ec-971e-2cfe77140eea,Popeyes Louisiana Kitchen,share,2026-12-01,24.97
 3aeb9937-6397-47ec-971e-2cfe77140eea,Popeyes Louisiana Kitchen,share,2026-12-02,24.49
 3aeb9937-6397-47ec-971e-2cfe77140eea,Popeyes Louisiana Kitchen,share,2026-12-03,24.86
@@ -1257,6 +1295,7 @@ prism_id,entity,kind,date,value
 3aeb9937-6397-47ec-971e-2cfe77140eea,Popeyes Louisiana Kitchen,share,2026-12-14,25.32
 3aeb9937-6397-47ec-971e-2cfe77140eea,Popeyes Louisiana Kitchen,share,2026-12-15,25.1
 3aeb9937-6397-47ec-971e-2cfe77140eea,Popeyes Louisiana Kitchen,share,2026-12-16,24.93
+3aeb9937-6397-47ec-971e-2cfe77140eea,Popeyes Louisiana Kitchen,share,2026-12-17,24.77
 3aeb9937-6397-47ec-971e-2cfe77140eea,Popeyes Louisiana Kitchen,yoy,2026-12-01,117.47
 3aeb9937-6397-47ec-971e-2cfe77140eea,Popeyes Louisiana Kitchen,yoy,2026-12-02,109.27
 3aeb9937-6397-47ec-971e-2cfe77140eea,Popeyes Louisiana Kitchen,yoy,2026-12-03,106.91
@@ -1273,6 +1312,7 @@ prism_id,entity,kind,date,value
 3aeb9937-6397-47ec-971e-2cfe77140eea,Popeyes Louisiana Kitchen,yoy,2026-12-14,97.06
 3aeb9937-6397-47ec-971e-2cfe77140eea,Popeyes Louisiana Kitchen,yoy,2026-12-15,97.71
 3aeb9937-6397-47ec-971e-2cfe77140eea,Popeyes Louisiana Kitchen,yoy,2026-12-16,97.62
+3aeb9937-6397-47ec-971e-2cfe77140eea,Popeyes Louisiana Kitchen,yoy,2026-12-17,97.58
 3aeb9937-6397-47ec-971e-2cfe77140eea,Raising Cane's,share,2026-12-01,4.85
 3aeb9937-6397-47ec-971e-2cfe77140eea,Raising Cane's,share,2026-12-02,4.95
 3aeb9937-6397-47ec-971e-2cfe77140eea,Raising Cane's,share,2026-12-03,5.36
@@ -1289,6 +1329,7 @@ prism_id,entity,kind,date,value
 3aeb9937-6397-47ec-971e-2cfe77140eea,Raising Cane's,share,2026-12-14,7.04
 3aeb9937-6397-47ec-971e-2cfe77140eea,Raising Cane's,share,2026-12-15,6.97
 3aeb9937-6397-47ec-971e-2cfe77140eea,Raising Cane's,share,2026-12-16,6.92
+3aeb9937-6397-47ec-971e-2cfe77140eea,Raising Cane's,share,2026-12-17,6.91
 3aeb9937-6397-47ec-971e-2cfe77140eea,Raising Cane's,yoy,2026-12-01,103.56
 3aeb9937-6397-47ec-971e-2cfe77140eea,Raising Cane's,yoy,2026-12-02,104.41
 3aeb9937-6397-47ec-971e-2cfe77140eea,Raising Cane's,yoy,2026-12-03,109.73
@@ -1305,6 +1346,7 @@ prism_id,entity,kind,date,value
 3aeb9937-6397-47ec-971e-2cfe77140eea,Raising Cane's,yoy,2026-12-14,103.33
 3aeb9937-6397-47ec-971e-2cfe77140eea,Raising Cane's,yoy,2026-12-15,104.15
 3aeb9937-6397-47ec-971e-2cfe77140eea,Raising Cane's,yoy,2026-12-16,104.3
+3aeb9937-6397-47ec-971e-2cfe77140eea,Raising Cane's,yoy,2026-12-17,105.31
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Boot Barn,share,2026-12-01,59.27
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Boot Barn,share,2026-12-02,60.23
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Boot Barn,share,2026-12-03,61.46
@@ -1321,6 +1363,7 @@ prism_id,entity,kind,date,value
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Boot Barn,share,2026-12-14,64.14
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Boot Barn,share,2026-12-15,63.98
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Boot Barn,share,2026-12-16,64.06
+3ea52010-82aa-4a4c-83f7-2201c69df64e,Boot Barn,share,2026-12-17,64.2
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Boot Barn,yoy,2026-12-01,103.12
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Boot Barn,yoy,2026-12-02,108.24
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Boot Barn,yoy,2026-12-03,113.82
@@ -1337,6 +1380,7 @@ prism_id,entity,kind,date,value
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Boot Barn,yoy,2026-12-14,113.69
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Boot Barn,yoy,2026-12-15,113.15
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Boot Barn,yoy,2026-12-16,113.76
+3ea52010-82aa-4a4c-83f7-2201c69df64e,Boot Barn,yoy,2026-12-17,114.98
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Cavender's,share,2026-12-01,32.4
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Cavender's,share,2026-12-02,31.74
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Cavender's,share,2026-12-03,30.71
@@ -1353,6 +1397,7 @@ prism_id,entity,kind,date,value
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Cavender's,share,2026-12-14,27.26
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Cavender's,share,2026-12-15,27.44
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Cavender's,share,2026-12-16,27.38
+3ea52010-82aa-4a4c-83f7-2201c69df64e,Cavender's,share,2026-12-17,27.32
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Cavender's,yoy,2026-12-01,127.03
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Cavender's,yoy,2026-12-02,126.16
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Cavender's,yoy,2026-12-03,127.37
@@ -1369,6 +1414,7 @@ prism_id,entity,kind,date,value
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Cavender's,yoy,2026-12-14,109.11
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Cavender's,yoy,2026-12-15,109.75
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Cavender's,yoy,2026-12-16,109.55
+3ea52010-82aa-4a4c-83f7-2201c69df64e,Cavender's,yoy,2026-12-17,108.54
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Tecovas,share,2026-12-01,8.33
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Tecovas,share,2026-12-02,8.04
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Tecovas,share,2026-12-03,7.83
@@ -1385,6 +1431,7 @@ prism_id,entity,kind,date,value
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Tecovas,share,2026-12-14,8.6
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Tecovas,share,2026-12-15,8.58
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Tecovas,share,2026-12-16,8.56
+3ea52010-82aa-4a4c-83f7-2201c69df64e,Tecovas,share,2026-12-17,8.48
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Tecovas,yoy,2026-12-01,100.62
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Tecovas,yoy,2026-12-02,105.77
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Tecovas,yoy,2026-12-03,109.11
@@ -1401,6 +1448,7 @@ prism_id,entity,kind,date,value
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Tecovas,yoy,2026-12-14,107.7
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Tecovas,yoy,2026-12-15,108.31
 3ea52010-82aa-4a4c-83f7-2201c69df64e,Tecovas,yoy,2026-12-16,108.55
+3ea52010-82aa-4a4c-83f7-2201c69df64e,Tecovas,yoy,2026-12-17,108.84
 3f8a3312-0927-47f0-957b-f6497195d887,Culver's,share,2026-12-01,40.08
 3f8a3312-0927-47f0-957b-f6497195d887,Culver's,share,2026-12-02,38.93
 3f8a3312-0927-47f0-957b-f6497195d887,Culver's,share,2026-12-03,39.31
@@ -1417,6 +1465,7 @@ prism_id,entity,kind,date,value
 3f8a3312-0927-47f0-957b-f6497195d887,Culver's,share,2026-12-14,37.27
 3f8a3312-0927-47f0-957b-f6497195d887,Culver's,share,2026-12-15,37.27
 3f8a3312-0927-47f0-957b-f6497195d887,Culver's,share,2026-12-16,37.4
+3f8a3312-0927-47f0-957b-f6497195d887,Culver's,share,2026-12-17,37.38
 3f8a3312-0927-47f0-957b-f6497195d887,Culver's,yoy,2026-12-01,115.77
 3f8a3312-0927-47f0-957b-f6497195d887,Culver's,yoy,2026-12-02,121.23
 3f8a3312-0927-47f0-957b-f6497195d887,Culver's,yoy,2026-12-03,126.15
@@ -1433,6 +1482,7 @@ prism_id,entity,kind,date,value
 3f8a3312-0927-47f0-957b-f6497195d887,Culver's,yoy,2026-12-14,112.42
 3f8a3312-0927-47f0-957b-f6497195d887,Culver's,yoy,2026-12-15,112.89
 3f8a3312-0927-47f0-957b-f6497195d887,Culver's,yoy,2026-12-16,114.13
+3f8a3312-0927-47f0-957b-f6497195d887,Culver's,yoy,2026-12-17,114.71
 3f8a3312-0927-47f0-957b-f6497195d887,Five Guys,share,2026-12-01,29.41
 3f8a3312-0927-47f0-957b-f6497195d887,Five Guys,share,2026-12-02,29.74
 3f8a3312-0927-47f0-957b-f6497195d887,Five Guys,share,2026-12-03,29.65
@@ -1449,6 +1499,7 @@ prism_id,entity,kind,date,value
 3f8a3312-0927-47f0-957b-f6497195d887,Five Guys,share,2026-12-14,30.61
 3f8a3312-0927-47f0-957b-f6497195d887,Five Guys,share,2026-12-15,30.64
 3f8a3312-0927-47f0-957b-f6497195d887,Five Guys,share,2026-12-16,30.61
+3f8a3312-0927-47f0-957b-f6497195d887,Five Guys,share,2026-12-17,30.55
 3f8a3312-0927-47f0-957b-f6497195d887,Five Guys,yoy,2026-12-01,81.49
 3f8a3312-0927-47f0-957b-f6497195d887,Five Guys,yoy,2026-12-02,93.7
 3f8a3312-0927-47f0-957b-f6497195d887,Five Guys,yoy,2026-12-03,95.59
@@ -1465,6 +1516,7 @@ prism_id,entity,kind,date,value
 3f8a3312-0927-47f0-957b-f6497195d887,Five Guys,yoy,2026-12-14,96.51
 3f8a3312-0927-47f0-957b-f6497195d887,Five Guys,yoy,2026-12-15,96.38
 3f8a3312-0927-47f0-957b-f6497195d887,Five Guys,yoy,2026-12-16,96.89
+3f8a3312-0927-47f0-957b-f6497195d887,Five Guys,yoy,2026-12-17,97.35
 3f8a3312-0927-47f0-957b-f6497195d887,Freddy's Frozen Custard & Steakburgers,share,2026-12-01,5.82
 3f8a3312-0927-47f0-957b-f6497195d887,Freddy's Frozen Custard & Steakburgers,share,2026-12-02,5.46
 3f8a3312-0927-47f0-957b-f6497195d887,Freddy's Frozen Custard & Steakburgers,share,2026-12-03,5.48
@@ -1481,6 +1533,7 @@ prism_id,entity,kind,date,value
 3f8a3312-0927-47f0-957b-f6497195d887,Freddy's Frozen Custard & Steakburgers,share,2026-12-14,5.97
 3f8a3312-0927-47f0-957b-f6497195d887,Freddy's Frozen Custard & Steakburgers,share,2026-12-15,5.95
 3f8a3312-0927-47f0-957b-f6497195d887,Freddy's Frozen Custard & Steakburgers,share,2026-12-16,5.91
+3f8a3312-0927-47f0-957b-f6497195d887,Freddy's Frozen Custard & Steakburgers,share,2026-12-17,5.9
 3f8a3312-0927-47f0-957b-f6497195d887,Freddy's Frozen Custard & Steakburgers,yoy,2026-12-01,115.94
 3f8a3312-0927-47f0-957b-f6497195d887,Freddy's Frozen Custard & Steakburgers,yoy,2026-12-02,114.97
 3f8a3312-0927-47f0-957b-f6497195d887,Freddy's Frozen Custard & Steakburgers,yoy,2026-12-03,118.53
@@ -1497,6 +1550,7 @@ prism_id,entity,kind,date,value
 3f8a3312-0927-47f0-957b-f6497195d887,Freddy's Frozen Custard & Steakburgers,yoy,2026-12-14,104.26
 3f8a3312-0927-47f0-957b-f6497195d887,Freddy's Frozen Custard & Steakburgers,yoy,2026-12-15,105.02
 3f8a3312-0927-47f0-957b-f6497195d887,Freddy's Frozen Custard & Steakburgers,yoy,2026-12-16,106.01
+3f8a3312-0927-47f0-957b-f6497195d887,Freddy's Frozen Custard & Steakburgers,yoy,2026-12-17,107.31
 3f8a3312-0927-47f0-957b-f6497195d887,In-N-Out Burger,share,2026-12-01,19.27
 3f8a3312-0927-47f0-957b-f6497195d887,In-N-Out Burger,share,2026-12-02,20.06
 3f8a3312-0927-47f0-957b-f6497195d887,In-N-Out Burger,share,2026-12-03,19.84
@@ -1513,6 +1567,7 @@ prism_id,entity,kind,date,value
 3f8a3312-0927-47f0-957b-f6497195d887,In-N-Out Burger,share,2026-12-14,20.76
 3f8a3312-0927-47f0-957b-f6497195d887,In-N-Out Burger,share,2026-12-15,20.75
 3f8a3312-0927-47f0-957b-f6497195d887,In-N-Out Burger,share,2026-12-16,20.7
+3f8a3312-0927-47f0-957b-f6497195d887,In-N-Out Burger,share,2026-12-17,20.79
 3f8a3312-0927-47f0-957b-f6497195d887,In-N-Out Burger,yoy,2026-12-01,98.8
 3f8a3312-0927-47f0-957b-f6497195d887,In-N-Out Burger,yoy,2026-12-02,110.5
 3f8a3312-0927-47f0-957b-f6497195d887,In-N-Out Burger,yoy,2026-12-03,117.26
@@ -1529,6 +1584,7 @@ prism_id,entity,kind,date,value
 3f8a3312-0927-47f0-957b-f6497195d887,In-N-Out Burger,yoy,2026-12-14,112.51
 3f8a3312-0927-47f0-957b-f6497195d887,In-N-Out Burger,yoy,2026-12-15,112.93
 3f8a3312-0927-47f0-957b-f6497195d887,In-N-Out Burger,yoy,2026-12-16,113.55
+3f8a3312-0927-47f0-957b-f6497195d887,In-N-Out Burger,yoy,2026-12-17,115.03
 3f8a3312-0927-47f0-957b-f6497195d887,The Habit Burger Grill,share,2026-12-01,5.44
 3f8a3312-0927-47f0-957b-f6497195d887,The Habit Burger Grill,share,2026-12-02,5.8
 3f8a3312-0927-47f0-957b-f6497195d887,The Habit Burger Grill,share,2026-12-03,5.72
@@ -1545,6 +1601,7 @@ prism_id,entity,kind,date,value
 3f8a3312-0927-47f0-957b-f6497195d887,The Habit Burger Grill,share,2026-12-14,5.38
 3f8a3312-0927-47f0-957b-f6497195d887,The Habit Burger Grill,share,2026-12-15,5.39
 3f8a3312-0927-47f0-957b-f6497195d887,The Habit Burger Grill,share,2026-12-16,5.39
+3f8a3312-0927-47f0-957b-f6497195d887,The Habit Burger Grill,share,2026-12-17,5.37
 3f8a3312-0927-47f0-957b-f6497195d887,The Habit Burger Grill,yoy,2026-12-01,93.68
 3f8a3312-0927-47f0-957b-f6497195d887,The Habit Burger Grill,yoy,2026-12-02,107.98
 3f8a3312-0927-47f0-957b-f6497195d887,The Habit Burger Grill,yoy,2026-12-03,108.2
@@ -1561,6 +1618,7 @@ prism_id,entity,kind,date,value
 3f8a3312-0927-47f0-957b-f6497195d887,The Habit Burger Grill,yoy,2026-12-14,103.07
 3f8a3312-0927-47f0-957b-f6497195d887,The Habit Burger Grill,yoy,2026-12-15,103.58
 3f8a3312-0927-47f0-957b-f6497195d887,The Habit Burger Grill,yoy,2026-12-16,104.06
+3f8a3312-0927-47f0-957b-f6497195d887,The Habit Burger Grill,yoy,2026-12-17,104.22
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Brumate,share,2026-12-01,40.19
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Brumate,share,2026-12-02,33.4
 3f8cbb74-a9d0-478d-9261-3137c46d91c8,Brumate,share,2026-12-03,30.23
@@ -1789,8 +1847,8 @@ prism_id,entity,kind,date,value
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,share,2026-12-02,47.97
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,share,2026-12-03,47.69
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,share,2026-12-04,46.71
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,share,2026-12-05,46.52
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,share,2026-12-06,46.76
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,share,2026-12-05,46.51
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,share,2026-12-06,46.75
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,share,2026-12-07,46.89
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,share,2026-12-08,46.98
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,share,2026-12-09,47.0
@@ -1805,30 +1863,34 @@ prism_id,entity,kind,date,value
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,share,2026-12-18,46.49
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,share,2026-12-19,46.36
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,share,2026-12-20,46.42
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-01,92.24
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,share,2026-12-21,46.45
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,share,2026-12-22,46.45
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-01,92.25
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-02,96.36
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-03,97.78
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-04,103.58
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-05,101.57
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-06,93.79
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-07,93.09
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-08,93.16
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-09,93.22
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-10,93.36
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-11,95.01
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-12,93.83
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-07,93.1
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-08,93.17
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-09,93.23
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-10,93.37
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-11,95.02
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-12,93.84
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-13,90.68
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-14,90.7
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-15,90.8
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-16,90.83
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-17,90.79
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-18,91.64
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-19,90.81
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-20,88.67
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-14,90.71
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-15,90.82
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-16,90.86
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-17,90.83
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-18,91.71
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-19,90.9
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-20,88.95
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-21,88.56
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,yoy,2026-12-22,84.63
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,share,2026-12-01,26.76
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,share,2026-12-02,26.75
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,share,2026-12-03,26.89
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,share,2026-12-04,27.47
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,share,2026-12-04,27.48
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,share,2026-12-05,27.62
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,share,2026-12-06,27.51
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,share,2026-12-07,27.43
@@ -1844,27 +1906,31 @@ prism_id,entity,kind,date,value
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,share,2026-12-17,27.52
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,share,2026-12-18,27.6
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,share,2026-12-19,27.68
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,share,2026-12-20,27.63
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-01,95.59
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-02,99.74
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-03,101.58
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-04,110.41
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-05,105.56
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-06,95.26
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,share,2026-12-20,27.65
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,share,2026-12-21,27.62
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,share,2026-12-22,27.62
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-01,95.6
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-02,99.76
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-03,101.59
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-04,110.43
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-05,105.57
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-06,95.27
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-07,95.0
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-08,95.47
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-09,95.63
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-10,96.36
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-11,99.15
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-12,97.47
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-13,93.39
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-14,93.54
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-15,93.74
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-16,93.83
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-17,93.98
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-18,95.38
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-19,94.4
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-20,91.63
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-10,96.37
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-11,99.16
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-12,97.49
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-13,93.41
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-14,93.56
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-15,93.77
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-16,93.87
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-17,94.03
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-18,95.47
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-19,94.51
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-20,91.97
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-21,91.65
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Coors Light,yoy,2026-12-22,87.59
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,share,2026-12-01,25.03
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,share,2026-12-02,25.28
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,share,2026-12-03,25.41
@@ -1883,28 +1949,32 @@ prism_id,entity,kind,date,value
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,share,2026-12-16,25.8
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,share,2026-12-17,25.83
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,share,2026-12-18,25.91
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,share,2026-12-19,25.97
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,share,2026-12-20,25.94
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,share,2026-12-19,25.96
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,share,2026-12-20,25.93
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,share,2026-12-21,25.93
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,share,2026-12-22,25.93
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-01,94.56
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-02,99.41
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-03,101.82
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-04,110.34
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-05,105.74
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-06,95.46
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-07,95.29
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-08,95.72
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-09,95.78
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-10,96.39
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-11,99.4
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-12,97.63
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-13,93.65
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-14,93.83
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-15,94.07
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-16,94.25
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-17,94.41
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-18,95.85
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-19,94.74
-5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-20,91.96
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-02,99.42
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-03,101.83
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-04,110.35
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-05,105.75
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-06,95.47
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-07,95.3
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-08,95.73
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-09,95.79
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-10,96.4
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-11,99.41
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-12,97.64
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-13,93.66
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-14,93.85
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-15,94.1
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-16,94.28
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-17,94.45
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-18,95.91
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-19,94.84
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-20,92.22
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-21,92.01
+5506e194-a5b0-4ee4-ae60-2fdef867ea58,Miller Lite,yoy,2026-12-22,87.93
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Disney+,share,2026-12-01,23.35
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Disney+,share,2026-12-02,24.22
 574c82dc-180f-4a4b-af63-ff122ccc35fb,Disney+,share,2026-12-03,23.87
@@ -2513,6 +2583,7 @@ prism_id,entity,kind,date,value
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Crate & Barrel,share,2026-12-14,28.5
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Crate & Barrel,share,2026-12-15,28.47
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Crate & Barrel,share,2026-12-16,28.45
+5e26df21-253c-46f1-8e32-17ee36acf9e6,Crate & Barrel,share,2026-12-17,28.43
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Crate & Barrel,yoy,2026-12-01,80.45
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Crate & Barrel,yoy,2026-12-02,92.95
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Crate & Barrel,yoy,2026-12-03,94.79
@@ -2529,6 +2600,7 @@ prism_id,entity,kind,date,value
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Crate & Barrel,yoy,2026-12-14,95.82
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Crate & Barrel,yoy,2026-12-15,95.62
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Crate & Barrel,yoy,2026-12-16,95.45
+5e26df21-253c-46f1-8e32-17ee36acf9e6,Crate & Barrel,yoy,2026-12-17,95.22
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Ethan Allen,share,2026-12-01,7.33
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Ethan Allen,share,2026-12-02,6.9
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Ethan Allen,share,2026-12-03,6.76
@@ -2545,6 +2617,7 @@ prism_id,entity,kind,date,value
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Ethan Allen,share,2026-12-14,5.58
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Ethan Allen,share,2026-12-15,5.53
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Ethan Allen,share,2026-12-16,5.5
+5e26df21-253c-46f1-8e32-17ee36acf9e6,Ethan Allen,share,2026-12-17,5.45
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Ethan Allen,yoy,2026-12-01,87.59
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Ethan Allen,yoy,2026-12-02,96.55
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Ethan Allen,yoy,2026-12-03,98.06
@@ -2561,6 +2634,7 @@ prism_id,entity,kind,date,value
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Ethan Allen,yoy,2026-12-14,103.8
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Ethan Allen,yoy,2026-12-15,103.99
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Ethan Allen,yoy,2026-12-16,104.43
+5e26df21-253c-46f1-8e32-17ee36acf9e6,Ethan Allen,yoy,2026-12-17,104.87
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Pottery Barn,share,2026-12-01,48.0
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Pottery Barn,share,2026-12-02,49.26
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Pottery Barn,share,2026-12-03,49.98
@@ -2577,6 +2651,7 @@ prism_id,entity,kind,date,value
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Pottery Barn,share,2026-12-14,51.98
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Pottery Barn,share,2026-12-15,52.11
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Pottery Barn,share,2026-12-16,52.26
+5e26df21-253c-46f1-8e32-17ee36acf9e6,Pottery Barn,share,2026-12-17,52.41
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Pottery Barn,yoy,2026-12-01,82.37
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Pottery Barn,yoy,2026-12-02,96.11
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Pottery Barn,yoy,2026-12-03,99.38
@@ -2593,6 +2668,7 @@ prism_id,entity,kind,date,value
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Pottery Barn,yoy,2026-12-14,100.74
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Pottery Barn,yoy,2026-12-15,100.62
 5e26df21-253c-46f1-8e32-17ee36acf9e6,Pottery Barn,yoy,2026-12-16,100.89
+5e26df21-253c-46f1-8e32-17ee36acf9e6,Pottery Barn,yoy,2026-12-17,101.18
 5e26df21-253c-46f1-8e32-17ee36acf9e6,West Elm,share,2026-12-01,16.59
 5e26df21-253c-46f1-8e32-17ee36acf9e6,West Elm,share,2026-12-02,15.47
 5e26df21-253c-46f1-8e32-17ee36acf9e6,West Elm,share,2026-12-03,15.03
@@ -2609,6 +2685,7 @@ prism_id,entity,kind,date,value
 5e26df21-253c-46f1-8e32-17ee36acf9e6,West Elm,share,2026-12-14,13.94
 5e26df21-253c-46f1-8e32-17ee36acf9e6,West Elm,share,2026-12-15,13.88
 5e26df21-253c-46f1-8e32-17ee36acf9e6,West Elm,share,2026-12-16,13.8
+5e26df21-253c-46f1-8e32-17ee36acf9e6,West Elm,share,2026-12-17,13.71
 5e26df21-253c-46f1-8e32-17ee36acf9e6,West Elm,yoy,2026-12-01,98.63
 5e26df21-253c-46f1-8e32-17ee36acf9e6,West Elm,yoy,2026-12-02,106.3
 5e26df21-253c-46f1-8e32-17ee36acf9e6,West Elm,yoy,2026-12-03,107.15
@@ -2625,6 +2702,7 @@ prism_id,entity,kind,date,value
 5e26df21-253c-46f1-8e32-17ee36acf9e6,West Elm,yoy,2026-12-14,106.87
 5e26df21-253c-46f1-8e32-17ee36acf9e6,West Elm,yoy,2026-12-15,106.66
 5e26df21-253c-46f1-8e32-17ee36acf9e6,West Elm,yoy,2026-12-16,106.48
+5e26df21-253c-46f1-8e32-17ee36acf9e6,West Elm,yoy,2026-12-17,106.62
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Anua,share,2026-12-01,7.14
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Anua,share,2026-12-02,6.82
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Anua,share,2026-12-03,6.64
@@ -2786,7 +2864,7 @@ prism_id,entity,kind,date,value
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Medicube,yoy,2026-12-19,172.26
 5e5ea60d-bac0-4d92-9bbf-bbb074ac73ae,Medicube,yoy,2026-12-20,163.09
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,share,2026-12-01,16.36
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,share,2026-12-02,16.38
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,share,2026-12-02,16.37
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,share,2026-12-03,16.41
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,share,2026-12-04,16.54
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,share,2026-12-05,16.72
@@ -2796,7 +2874,7 @@ prism_id,entity,kind,date,value
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,share,2026-12-09,16.84
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,share,2026-12-10,16.81
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,share,2026-12-11,16.84
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,share,2026-12-12,16.91
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,share,2026-12-12,16.92
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,share,2026-12-13,16.98
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,share,2026-12-14,16.97
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,share,2026-12-15,16.96
@@ -2805,28 +2883,30 @@ prism_id,entity,kind,date,value
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,share,2026-12-18,16.93
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,share,2026-12-19,16.97
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,share,2026-12-20,17.02
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,share,2026-12-21,17.02
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-01,98.43
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-02,102.7
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-03,104.3
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-04,106.65
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-05,104.16
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-06,101.87
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-07,102.22
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-08,102.57
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-09,102.96
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-10,103.24
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-11,104.21
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-12,103.11
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-13,101.58
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-14,101.71
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-15,101.77
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-16,101.71
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-17,101.54
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-18,101.91
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-19,101.26
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-20,100.08
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-21,95.79
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,share,2026-12-21,17.01
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,share,2026-12-22,17.01
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-01,98.45
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-02,102.72
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-03,104.31
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-04,106.67
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-05,104.18
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-06,101.88
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-07,102.24
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-08,102.6
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-09,102.98
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-10,103.27
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-11,104.24
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-12,103.14
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-13,101.61
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-14,101.75
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-15,101.82
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-16,101.77
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-17,101.61
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-18,102.0
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-19,101.37
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-20,100.54
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-21,100.14
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Hersheys,yoy,2026-12-22,95.83
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,share,2026-12-01,7.68
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,share,2026-12-02,7.63
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,share,2026-12-03,7.63
@@ -2843,32 +2923,34 @@ prism_id,entity,kind,date,value
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,share,2026-12-14,7.9
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,share,2026-12-15,7.89
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,share,2026-12-16,7.89
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,share,2026-12-17,7.9
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,share,2026-12-18,7.92
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,share,2026-12-17,7.91
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,share,2026-12-18,7.93
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,share,2026-12-19,7.95
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,share,2026-12-20,7.96
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,share,2026-12-21,7.96
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-01,98.7
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-02,101.38
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-03,101.92
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-04,104.24
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-05,101.27
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-06,98.39
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-07,99.07
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-08,99.63
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-09,100.07
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-10,100.49
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-11,101.29
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-12,100.01
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-13,98.63
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-14,99.07
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-15,99.0
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-16,99.14
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-17,99.33
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-18,99.79
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-19,99.05
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-20,97.97
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-21,93.77
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,share,2026-12-20,7.97
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,share,2026-12-21,7.97
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,share,2026-12-22,7.97
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-01,98.72
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-02,101.4
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-03,101.97
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-04,104.28
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-05,101.3
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-06,98.42
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-07,99.1
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-08,99.67
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-09,100.11
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-10,100.52
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-11,101.32
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-12,100.04
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-13,98.67
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-14,99.11
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-15,99.05
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-16,99.2
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-17,99.41
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-18,99.9
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-19,99.19
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-20,98.45
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-21,98.11
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Kit Kat,yoy,2026-12-22,93.86
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,share,2026-12-01,45.43
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,share,2026-12-02,45.3
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,share,2026-12-03,45.34
@@ -2880,37 +2962,39 @@ prism_id,entity,kind,date,value
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,share,2026-12-09,44.95
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,share,2026-12-10,44.93
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,share,2026-12-11,44.94
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,share,2026-12-12,44.88
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,share,2026-12-12,44.87
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,share,2026-12-13,44.84
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,share,2026-12-14,44.82
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,share,2026-12-15,44.83
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,share,2026-12-16,44.84
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,share,2026-12-16,44.83
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,share,2026-12-17,44.84
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,share,2026-12-18,44.85
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,share,2026-12-19,44.82
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,share,2026-12-20,44.79
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,share,2026-12-21,44.79
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-01,92.88
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-02,95.91
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-03,96.55
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-04,97.62
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-05,93.92
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-06,91.34
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-07,92.58
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-08,93.03
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-09,93.48
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-10,93.76
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-11,94.29
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-12,92.86
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-13,91.59
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-14,92.19
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-15,92.27
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-16,92.37
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-17,92.27
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-18,92.58
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-19,91.73
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-20,90.71
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-21,87.11
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,share,2026-12-19,44.81
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,share,2026-12-20,44.78
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,share,2026-12-21,44.8
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,share,2026-12-22,44.8
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-01,92.9
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-02,95.93
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-03,96.57
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-04,97.63
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-05,93.94
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-06,91.36
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-07,92.6
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-08,93.05
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-09,93.5
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-10,93.77
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-11,94.31
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-12,92.88
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-13,91.61
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-14,92.22
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-15,92.29
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-16,92.41
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-17,92.32
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-18,92.65
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-19,91.82
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-20,91.07
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-21,91.11
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Reese's,yoy,2026-12-22,87.16
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,share,2026-12-01,21.22
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,share,2026-12-02,21.38
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,share,2026-12-03,21.29
@@ -2930,37 +3014,39 @@ prism_id,entity,kind,date,value
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,share,2026-12-17,20.99
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,share,2026-12-18,20.97
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,share,2026-12-19,20.94
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,share,2026-12-20,20.89
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,share,2026-12-21,20.89
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-01,100.28
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-02,103.81
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-03,104.3
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-04,105.47
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-05,101.61
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-06,98.64
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-07,100.15
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-08,100.41
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-09,100.69
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-10,101.02
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-11,101.25
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-12,99.67
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-13,98.11
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-14,99.12
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-15,99.04
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-16,98.99
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-17,98.82
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-18,98.94
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-19,98.0
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-20,96.73
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-21,92.87
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,share,2026-12-20,20.9
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,share,2026-12-21,20.9
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,share,2026-12-22,20.9
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-01,100.3
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-02,103.82
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-03,104.32
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-04,105.49
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-05,101.63
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-06,98.65
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-07,100.17
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-08,100.44
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-09,100.71
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-10,101.04
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-11,101.27
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-12,99.69
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-13,98.13
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-14,99.15
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-15,99.08
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-16,99.04
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-17,98.89
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-18,99.02
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-19,98.12
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-20,97.14
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-21,97.15
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Snickers,yoy,2026-12-22,92.82
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,share,2026-12-01,9.32
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,share,2026-12-02,9.31
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,share,2026-12-02,9.32
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,share,2026-12-03,9.33
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,share,2026-12-04,9.35
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,share,2026-12-05,9.37
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,share,2026-12-05,9.38
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,share,2026-12-06,9.42
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,share,2026-12-07,9.41
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,share,2026-12-08,9.38
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,share,2026-12-08,9.39
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,share,2026-12-09,9.37
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,share,2026-12-10,9.37
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,share,2026-12-11,9.35
@@ -2972,29 +3058,31 @@ prism_id,entity,kind,date,value
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,share,2026-12-17,9.34
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,share,2026-12-18,9.33
 5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,share,2026-12-19,9.33
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,share,2026-12-20,9.33
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,share,2026-12-21,9.33
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-01,94.49
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-02,97.7
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-03,98.92
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-04,100.47
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-05,97.03
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-06,94.67
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-07,95.35
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-08,95.57
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-09,95.79
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-10,96.09
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-11,96.34
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-12,95.06
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-13,93.8
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-14,94.16
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-15,94.16
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-16,94.0
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-17,93.73
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-18,93.87
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-19,93.15
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-20,92.03
-5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-21,88.15
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,share,2026-12-20,9.34
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,share,2026-12-21,9.32
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,share,2026-12-22,9.32
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-01,94.52
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-02,97.73
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-03,98.94
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-04,100.5
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-05,97.06
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-06,94.7
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-07,95.37
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-08,95.6
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-09,95.82
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-10,96.12
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-11,96.38
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-12,95.1
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-13,93.84
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-14,94.2
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-15,94.21
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-16,94.05
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-17,93.79
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-18,93.94
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-19,93.26
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-20,92.46
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-21,92.08
+5f16f698-0d84-42b5-b7e2-9e24ee644e63,Twix,yoy,2026-12-22,88.09
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar General,share,2026-12-01,37.89
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar General,share,2026-12-02,37.38
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar General,share,2026-12-03,37.1
@@ -3011,6 +3099,7 @@ prism_id,entity,kind,date,value
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar General,share,2026-12-14,37.2
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar General,share,2026-12-15,37.66
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar General,share,2026-12-16,38.07
+60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar General,share,2026-12-17,38.36
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar General,yoy,2026-12-01,109.03
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar General,yoy,2026-12-02,109.94
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar General,yoy,2026-12-03,109.78
@@ -3027,6 +3116,7 @@ prism_id,entity,kind,date,value
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar General,yoy,2026-12-14,105.49
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar General,yoy,2026-12-15,105.47
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar General,yoy,2026-12-16,105.15
+60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar General,yoy,2026-12-17,104.67
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar Tree,share,2026-12-01,54.43
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar Tree,share,2026-12-02,54.36
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar Tree,share,2026-12-03,54.48
@@ -3043,6 +3133,7 @@ prism_id,entity,kind,date,value
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar Tree,share,2026-12-14,52.76
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar Tree,share,2026-12-15,52.21
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar Tree,share,2026-12-16,51.72
+60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar Tree,share,2026-12-17,51.38
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar Tree,yoy,2026-12-01,101.76
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar Tree,yoy,2026-12-02,104.19
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar Tree,yoy,2026-12-03,106.18
@@ -3059,6 +3150,7 @@ prism_id,entity,kind,date,value
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar Tree,yoy,2026-12-14,98.48
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar Tree,yoy,2026-12-15,96.05
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar Tree,yoy,2026-12-16,93.68
+60914a8c-08a2-4a09-889b-8cab8d2cc603,Dollar Tree,yoy,2026-12-17,91.03
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Five Below,share,2026-12-01,7.68
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Five Below,share,2026-12-02,8.26
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Five Below,share,2026-12-03,8.42
@@ -3075,6 +3167,7 @@ prism_id,entity,kind,date,value
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Five Below,share,2026-12-14,10.04
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Five Below,share,2026-12-15,10.13
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Five Below,share,2026-12-16,10.21
+60914a8c-08a2-4a09-889b-8cab8d2cc603,Five Below,share,2026-12-17,10.26
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Five Below,yoy,2026-12-01,93.56
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Five Below,yoy,2026-12-02,105.57
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Five Below,yoy,2026-12-03,107.06
@@ -3091,6 +3184,7 @@ prism_id,entity,kind,date,value
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Five Below,yoy,2026-12-14,103.78
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Five Below,yoy,2026-12-15,103.07
 60914a8c-08a2-4a09-889b-8cab8d2cc603,Five Below,yoy,2026-12-16,102.01
+60914a8c-08a2-4a09-889b-8cab8d2cc603,Five Below,yoy,2026-12-17,100.42
 64fef69e-d0aa-4703-80ac-0c4afc2c4433,Chick-fil-A,share,2026-12-01,23.4
 64fef69e-d0aa-4703-80ac-0c4afc2c4433,Chick-fil-A,share,2026-12-02,23.51
 64fef69e-d0aa-4703-80ac-0c4afc2c4433,Chick-fil-A,share,2026-12-03,23.84
@@ -3287,6 +3381,7 @@ prism_id,entity,kind,date,value
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Great Clips,share,2026-12-14,61.27
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Great Clips,share,2026-12-15,61.33
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Great Clips,share,2026-12-16,61.32
+67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Great Clips,share,2026-12-17,61.24
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Great Clips,yoy,2026-12-01,88.93
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Great Clips,yoy,2026-12-02,93.76
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Great Clips,yoy,2026-12-03,95.93
@@ -3303,6 +3398,7 @@ prism_id,entity,kind,date,value
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Great Clips,yoy,2026-12-14,97.69
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Great Clips,yoy,2026-12-15,97.77
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Great Clips,yoy,2026-12-16,97.4
+67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Great Clips,yoy,2026-12-17,97.28
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Hair Cuttery,share,2026-12-01,5.89
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Hair Cuttery,share,2026-12-02,5.95
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Hair Cuttery,share,2026-12-03,5.97
@@ -3319,6 +3415,7 @@ prism_id,entity,kind,date,value
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Hair Cuttery,share,2026-12-14,6.13
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Hair Cuttery,share,2026-12-15,6.13
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Hair Cuttery,share,2026-12-16,6.16
+67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Hair Cuttery,share,2026-12-17,6.15
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Hair Cuttery,yoy,2026-12-01,88.17
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Hair Cuttery,yoy,2026-12-02,94.54
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Hair Cuttery,yoy,2026-12-03,95.7
@@ -3335,6 +3432,7 @@ prism_id,entity,kind,date,value
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Hair Cuttery,yoy,2026-12-14,101.23
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Hair Cuttery,yoy,2026-12-15,101.47
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Hair Cuttery,yoy,2026-12-16,101.75
+67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Hair Cuttery,yoy,2026-12-17,101.92
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Sports Clips,share,2026-12-01,7.16
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Sports Clips,share,2026-12-02,7.22
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Sports Clips,share,2026-12-03,7.24
@@ -3351,6 +3449,7 @@ prism_id,entity,kind,date,value
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Sports Clips,share,2026-12-14,6.99
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Sports Clips,share,2026-12-15,6.98
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Sports Clips,share,2026-12-16,7.01
+67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Sports Clips,share,2026-12-17,7.04
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Sports Clips,yoy,2026-12-01,85.91
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Sports Clips,yoy,2026-12-02,90.23
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Sports Clips,yoy,2026-12-03,91.18
@@ -3367,6 +3466,7 @@ prism_id,entity,kind,date,value
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Sports Clips,yoy,2026-12-14,92.69
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Sports Clips,yoy,2026-12-15,92.54
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Sports Clips,yoy,2026-12-16,92.71
+67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Sports Clips,yoy,2026-12-17,92.91
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Supercuts,share,2026-12-01,25.83
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Supercuts,share,2026-12-02,25.9
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Supercuts,share,2026-12-03,25.79
@@ -3383,6 +3483,7 @@ prism_id,entity,kind,date,value
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Supercuts,share,2026-12-14,25.61
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Supercuts,share,2026-12-15,25.55
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Supercuts,share,2026-12-16,25.51
+67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Supercuts,share,2026-12-17,25.56
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Supercuts,yoy,2026-12-01,90.21
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Supercuts,yoy,2026-12-02,96.59
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Supercuts,yoy,2026-12-03,97.61
@@ -3399,6 +3500,7 @@ prism_id,entity,kind,date,value
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Supercuts,yoy,2026-12-14,97.28
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Supercuts,yoy,2026-12-15,97.31
 67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Supercuts,yoy,2026-12-16,96.88
+67b1fc8a-ead0-4ce1-b177-bf7f44555caa,Supercuts,yoy,2026-12-17,97.04
 6927dcf7-7540-438d-983a-485d02ec73c4,ALDI Grocers,share,2026-12-01,19.84
 6927dcf7-7540-438d-983a-485d02ec73c4,ALDI Grocers,share,2026-12-02,20.27
 6927dcf7-7540-438d-983a-485d02ec73c4,ALDI Grocers,share,2026-12-03,19.8
@@ -3775,6 +3877,7 @@ prism_id,entity,kind,date,value
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,America's Best Contacts & Eyeglasses,share,2026-12-14,18.44
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,America's Best Contacts & Eyeglasses,share,2026-12-15,18.5
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,America's Best Contacts & Eyeglasses,share,2026-12-16,18.52
+6bfe0cec-56a1-4143-83c7-ac8d4e094939,America's Best Contacts & Eyeglasses,share,2026-12-17,18.48
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,America's Best Contacts & Eyeglasses,yoy,2026-12-01,93.45
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,America's Best Contacts & Eyeglasses,yoy,2026-12-02,96.89
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,America's Best Contacts & Eyeglasses,yoy,2026-12-03,97.66
@@ -3791,6 +3894,7 @@ prism_id,entity,kind,date,value
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,America's Best Contacts & Eyeglasses,yoy,2026-12-14,97.47
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,America's Best Contacts & Eyeglasses,yoy,2026-12-15,96.88
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,America's Best Contacts & Eyeglasses,yoy,2026-12-16,96.7
+6bfe0cec-56a1-4143-83c7-ac8d4e094939,America's Best Contacts & Eyeglasses,yoy,2026-12-17,96.64
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,LensCrafters,share,2026-12-01,24.71
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,LensCrafters,share,2026-12-02,25.43
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,LensCrafters,share,2026-12-03,25.08
@@ -3807,6 +3911,7 @@ prism_id,entity,kind,date,value
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,LensCrafters,share,2026-12-14,25.89
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,LensCrafters,share,2026-12-15,25.84
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,LensCrafters,share,2026-12-16,25.88
+6bfe0cec-56a1-4143-83c7-ac8d4e094939,LensCrafters,share,2026-12-17,25.84
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,LensCrafters,yoy,2026-12-01,89.54
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,LensCrafters,yoy,2026-12-02,99.02
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,LensCrafters,yoy,2026-12-03,98.69
@@ -3823,6 +3928,7 @@ prism_id,entity,kind,date,value
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,LensCrafters,yoy,2026-12-14,100.28
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,LensCrafters,yoy,2026-12-15,99.84
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,LensCrafters,yoy,2026-12-16,99.91
+6bfe0cec-56a1-4143-83c7-ac8d4e094939,LensCrafters,yoy,2026-12-17,99.87
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Visionworks,share,2026-12-01,20.41
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Visionworks,share,2026-12-02,19.92
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Visionworks,share,2026-12-03,19.63
@@ -3839,6 +3945,7 @@ prism_id,entity,kind,date,value
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Visionworks,share,2026-12-14,17.08
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Visionworks,share,2026-12-15,17.2
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Visionworks,share,2026-12-16,17.27
+6bfe0cec-56a1-4143-83c7-ac8d4e094939,Visionworks,share,2026-12-17,17.26
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Visionworks,yoy,2026-12-01,94.63
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Visionworks,yoy,2026-12-02,101.04
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Visionworks,yoy,2026-12-03,100.73
@@ -3855,6 +3962,7 @@ prism_id,entity,kind,date,value
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Visionworks,yoy,2026-12-14,101.13
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Visionworks,yoy,2026-12-15,100.59
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Visionworks,yoy,2026-12-16,100.08
+6bfe0cec-56a1-4143-83c7-ac8d4e094939,Visionworks,yoy,2026-12-17,99.93
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Warby Parker,share,2026-12-01,32.77
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Warby Parker,share,2026-12-02,32.72
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Warby Parker,share,2026-12-03,33.59
@@ -3871,6 +3979,7 @@ prism_id,entity,kind,date,value
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Warby Parker,share,2026-12-14,38.59
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Warby Parker,share,2026-12-15,38.46
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Warby Parker,share,2026-12-16,38.33
+6bfe0cec-56a1-4143-83c7-ac8d4e094939,Warby Parker,share,2026-12-17,38.42
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Warby Parker,yoy,2026-12-01,100.64
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Warby Parker,yoy,2026-12-02,109.21
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Warby Parker,yoy,2026-12-03,112.65
@@ -3887,6 +3996,7 @@ prism_id,entity,kind,date,value
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Warby Parker,yoy,2026-12-14,110.8
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Warby Parker,yoy,2026-12-15,110.9
 6bfe0cec-56a1-4143-83c7-ac8d4e094939,Warby Parker,yoy,2026-12-16,110.72
+6bfe0cec-56a1-4143-83c7-ac8d4e094939,Warby Parker,yoy,2026-12-17,111.47
 6f61bebd-43a4-43db-be7a-bc95c0e6280f,ActBlue,share,2026-12-01,0.0
 6f61bebd-43a4-43db-be7a-bc95c0e6280f,ActBlue,share,2026-12-02,0.0
 6f61bebd-43a4-43db-be7a-bc95c0e6280f,ActBlue,share,2026-12-03,23.7
@@ -3971,6 +4081,7 @@ prism_id,entity,kind,date,value
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,BJ's Wholesale Club,share,2026-12-14,1.27
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,BJ's Wholesale Club,share,2026-12-15,1.26
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,BJ's Wholesale Club,share,2026-12-16,1.26
+718a9642-34a5-49bd-9f60-3d5a4bceaa7a,BJ's Wholesale Club,share,2026-12-17,1.26
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,BJ's Wholesale Club,yoy,2026-12-01,80.95
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,BJ's Wholesale Club,yoy,2026-12-02,92.83
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,BJ's Wholesale Club,yoy,2026-12-03,93.26
@@ -3987,6 +4098,7 @@ prism_id,entity,kind,date,value
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,BJ's Wholesale Club,yoy,2026-12-14,96.05
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,BJ's Wholesale Club,yoy,2026-12-15,95.92
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,BJ's Wholesale Club,yoy,2026-12-16,95.82
+718a9642-34a5-49bd-9f60-3d5a4bceaa7a,BJ's Wholesale Club,yoy,2026-12-17,95.62
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Costco Wholesale,share,2026-12-01,11.55
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Costco Wholesale,share,2026-12-02,11.38
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Costco Wholesale,share,2026-12-03,11.51
@@ -4003,6 +4115,7 @@ prism_id,entity,kind,date,value
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Costco Wholesale,share,2026-12-14,11.61
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Costco Wholesale,share,2026-12-15,11.6
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Costco Wholesale,share,2026-12-16,11.61
+718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Costco Wholesale,share,2026-12-17,11.68
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Costco Wholesale,yoy,2026-12-01,92.77
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Costco Wholesale,yoy,2026-12-02,99.47
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Costco Wholesale,yoy,2026-12-03,103.3
@@ -4019,6 +4132,7 @@ prism_id,entity,kind,date,value
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Costco Wholesale,yoy,2026-12-14,105.43
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Costco Wholesale,yoy,2026-12-15,104.99
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Costco Wholesale,yoy,2026-12-16,104.72
+718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Costco Wholesale,yoy,2026-12-17,104.73
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Target,share,2026-12-01,16.51
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Target,share,2026-12-02,16.17
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Target,share,2026-12-03,15.9
@@ -4035,6 +4149,7 @@ prism_id,entity,kind,date,value
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Target,share,2026-12-14,16.75
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Target,share,2026-12-15,16.85
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Target,share,2026-12-16,16.89
+718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Target,share,2026-12-17,16.96
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Target,yoy,2026-12-01,97.93
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Target,yoy,2026-12-02,107.63
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Target,yoy,2026-12-03,107.99
@@ -4051,6 +4166,7 @@ prism_id,entity,kind,date,value
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Target,yoy,2026-12-14,107.73
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Target,yoy,2026-12-15,108.25
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Target,yoy,2026-12-16,108.19
+718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Target,yoy,2026-12-17,107.7
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Walmart,share,2026-12-01,70.71
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Walmart,share,2026-12-02,71.24
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Walmart,share,2026-12-03,71.38
@@ -4067,6 +4183,7 @@ prism_id,entity,kind,date,value
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Walmart,share,2026-12-14,70.37
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Walmart,share,2026-12-15,70.28
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Walmart,share,2026-12-16,70.24
+718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Walmart,share,2026-12-17,70.1
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Walmart,yoy,2026-12-01,105.16
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Walmart,yoy,2026-12-02,112.9
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Walmart,yoy,2026-12-03,112.82
@@ -4083,6 +4200,7 @@ prism_id,entity,kind,date,value
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Walmart,yoy,2026-12-14,109.56
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Walmart,yoy,2026-12-15,109.28
 718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Walmart,yoy,2026-12-16,108.72
+718a9642-34a5-49bd-9f60-3d5a4bceaa7a,Walmart,yoy,2026-12-17,108.01
 776b60a3-298e-4823-9399-2045945a8515,BP (British Petroleum),share,2026-12-01,0.0
 776b60a3-298e-4823-9399-2045945a8515,BP (British Petroleum),share,2026-12-02,0.29
 776b60a3-298e-4823-9399-2045945a8515,BP (British Petroleum),share,2026-12-03,0.43
@@ -4955,6 +5073,7 @@ prism_id,entity,kind,date,value
 9496b2c6-6741-4dfa-b847-83c260646ee5,Baskin Robbins,share,2026-12-14,48.41
 9496b2c6-6741-4dfa-b847-83c260646ee5,Baskin Robbins,share,2026-12-15,48.27
 9496b2c6-6741-4dfa-b847-83c260646ee5,Baskin Robbins,share,2026-12-16,48.25
+9496b2c6-6741-4dfa-b847-83c260646ee5,Baskin Robbins,share,2026-12-17,48.2
 9496b2c6-6741-4dfa-b847-83c260646ee5,Baskin Robbins,yoy,2026-12-01,91.33
 9496b2c6-6741-4dfa-b847-83c260646ee5,Baskin Robbins,yoy,2026-12-02,101.94
 9496b2c6-6741-4dfa-b847-83c260646ee5,Baskin Robbins,yoy,2026-12-03,103.19
@@ -4971,6 +5090,7 @@ prism_id,entity,kind,date,value
 9496b2c6-6741-4dfa-b847-83c260646ee5,Baskin Robbins,yoy,2026-12-14,96.39
 9496b2c6-6741-4dfa-b847-83c260646ee5,Baskin Robbins,yoy,2026-12-15,96.24
 9496b2c6-6741-4dfa-b847-83c260646ee5,Baskin Robbins,yoy,2026-12-16,97.08
+9496b2c6-6741-4dfa-b847-83c260646ee5,Baskin Robbins,yoy,2026-12-17,97.43
 9496b2c6-6741-4dfa-b847-83c260646ee5,Ben & Jerry's,share,2026-12-01,8.38
 9496b2c6-6741-4dfa-b847-83c260646ee5,Ben & Jerry's,share,2026-12-02,8.88
 9496b2c6-6741-4dfa-b847-83c260646ee5,Ben & Jerry's,share,2026-12-03,9.08
@@ -4987,6 +5107,7 @@ prism_id,entity,kind,date,value
 9496b2c6-6741-4dfa-b847-83c260646ee5,Ben & Jerry's,share,2026-12-14,10.34
 9496b2c6-6741-4dfa-b847-83c260646ee5,Ben & Jerry's,share,2026-12-15,10.35
 9496b2c6-6741-4dfa-b847-83c260646ee5,Ben & Jerry's,share,2026-12-16,10.37
+9496b2c6-6741-4dfa-b847-83c260646ee5,Ben & Jerry's,share,2026-12-17,10.42
 9496b2c6-6741-4dfa-b847-83c260646ee5,Ben & Jerry's,yoy,2026-12-01,90.53
 9496b2c6-6741-4dfa-b847-83c260646ee5,Ben & Jerry's,yoy,2026-12-02,113.13
 9496b2c6-6741-4dfa-b847-83c260646ee5,Ben & Jerry's,yoy,2026-12-03,112.47
@@ -5003,6 +5124,7 @@ prism_id,entity,kind,date,value
 9496b2c6-6741-4dfa-b847-83c260646ee5,Ben & Jerry's,yoy,2026-12-14,103.11
 9496b2c6-6741-4dfa-b847-83c260646ee5,Ben & Jerry's,yoy,2026-12-15,103.42
 9496b2c6-6741-4dfa-b847-83c260646ee5,Ben & Jerry's,yoy,2026-12-16,104.7
+9496b2c6-6741-4dfa-b847-83c260646ee5,Ben & Jerry's,yoy,2026-12-17,105.58
 9496b2c6-6741-4dfa-b847-83c260646ee5,Cold Stone Creamery,share,2026-12-01,28.71
 9496b2c6-6741-4dfa-b847-83c260646ee5,Cold Stone Creamery,share,2026-12-02,28.17
 9496b2c6-6741-4dfa-b847-83c260646ee5,Cold Stone Creamery,share,2026-12-03,28.04
@@ -5019,6 +5141,7 @@ prism_id,entity,kind,date,value
 9496b2c6-6741-4dfa-b847-83c260646ee5,Cold Stone Creamery,share,2026-12-14,29.74
 9496b2c6-6741-4dfa-b847-83c260646ee5,Cold Stone Creamery,share,2026-12-15,29.75
 9496b2c6-6741-4dfa-b847-83c260646ee5,Cold Stone Creamery,share,2026-12-16,29.77
+9496b2c6-6741-4dfa-b847-83c260646ee5,Cold Stone Creamery,share,2026-12-17,29.67
 9496b2c6-6741-4dfa-b847-83c260646ee5,Cold Stone Creamery,yoy,2026-12-01,97.42
 9496b2c6-6741-4dfa-b847-83c260646ee5,Cold Stone Creamery,yoy,2026-12-02,108.74
 9496b2c6-6741-4dfa-b847-83c260646ee5,Cold Stone Creamery,yoy,2026-12-03,112.57
@@ -5035,6 +5158,7 @@ prism_id,entity,kind,date,value
 9496b2c6-6741-4dfa-b847-83c260646ee5,Cold Stone Creamery,yoy,2026-12-14,104.59
 9496b2c6-6741-4dfa-b847-83c260646ee5,Cold Stone Creamery,yoy,2026-12-15,103.85
 9496b2c6-6741-4dfa-b847-83c260646ee5,Cold Stone Creamery,yoy,2026-12-16,104.22
+9496b2c6-6741-4dfa-b847-83c260646ee5,Cold Stone Creamery,yoy,2026-12-17,104.32
 9496b2c6-6741-4dfa-b847-83c260646ee5,Marble Slab Creamery,share,2026-12-01,6.59
 9496b2c6-6741-4dfa-b847-83c260646ee5,Marble Slab Creamery,share,2026-12-02,6.21
 9496b2c6-6741-4dfa-b847-83c260646ee5,Marble Slab Creamery,share,2026-12-03,6.12
@@ -5051,6 +5175,7 @@ prism_id,entity,kind,date,value
 9496b2c6-6741-4dfa-b847-83c260646ee5,Marble Slab Creamery,share,2026-12-14,6.72
 9496b2c6-6741-4dfa-b847-83c260646ee5,Marble Slab Creamery,share,2026-12-15,6.84
 9496b2c6-6741-4dfa-b847-83c260646ee5,Marble Slab Creamery,share,2026-12-16,6.81
+9496b2c6-6741-4dfa-b847-83c260646ee5,Marble Slab Creamery,share,2026-12-17,6.9
 9496b2c6-6741-4dfa-b847-83c260646ee5,Marble Slab Creamery,yoy,2026-12-01,111.7
 9496b2c6-6741-4dfa-b847-83c260646ee5,Marble Slab Creamery,yoy,2026-12-02,116.05
 9496b2c6-6741-4dfa-b847-83c260646ee5,Marble Slab Creamery,yoy,2026-12-03,118.09
@@ -5067,6 +5192,7 @@ prism_id,entity,kind,date,value
 9496b2c6-6741-4dfa-b847-83c260646ee5,Marble Slab Creamery,yoy,2026-12-14,102.86
 9496b2c6-6741-4dfa-b847-83c260646ee5,Marble Slab Creamery,yoy,2026-12-15,105.26
 9496b2c6-6741-4dfa-b847-83c260646ee5,Marble Slab Creamery,yoy,2026-12-16,104.22
+9496b2c6-6741-4dfa-b847-83c260646ee5,Marble Slab Creamery,yoy,2026-12-17,106.11
 9496b2c6-6741-4dfa-b847-83c260646ee5,Van Leeuwen Ice Cream,share,2026-12-01,4.63
 9496b2c6-6741-4dfa-b847-83c260646ee5,Van Leeuwen Ice Cream,share,2026-12-02,5.14
 9496b2c6-6741-4dfa-b847-83c260646ee5,Van Leeuwen Ice Cream,share,2026-12-03,5.06
@@ -5083,6 +5209,7 @@ prism_id,entity,kind,date,value
 9496b2c6-6741-4dfa-b847-83c260646ee5,Van Leeuwen Ice Cream,share,2026-12-14,4.79
 9496b2c6-6741-4dfa-b847-83c260646ee5,Van Leeuwen Ice Cream,share,2026-12-15,4.8
 9496b2c6-6741-4dfa-b847-83c260646ee5,Van Leeuwen Ice Cream,share,2026-12-16,4.8
+9496b2c6-6741-4dfa-b847-83c260646ee5,Van Leeuwen Ice Cream,share,2026-12-17,4.81
 9496b2c6-6741-4dfa-b847-83c260646ee5,Van Leeuwen Ice Cream,yoy,2026-12-01,103.01
 9496b2c6-6741-4dfa-b847-83c260646ee5,Van Leeuwen Ice Cream,yoy,2026-12-02,127.35
 9496b2c6-6741-4dfa-b847-83c260646ee5,Van Leeuwen Ice Cream,yoy,2026-12-03,118.52
@@ -5099,6 +5226,7 @@ prism_id,entity,kind,date,value
 9496b2c6-6741-4dfa-b847-83c260646ee5,Van Leeuwen Ice Cream,yoy,2026-12-14,107.93
 9496b2c6-6741-4dfa-b847-83c260646ee5,Van Leeuwen Ice Cream,yoy,2026-12-15,108.07
 9496b2c6-6741-4dfa-b847-83c260646ee5,Van Leeuwen Ice Cream,yoy,2026-12-16,108.39
+9496b2c6-6741-4dfa-b847-83c260646ee5,Van Leeuwen Ice Cream,yoy,2026-12-17,108.48
 9705ecb2-d711-4f67-b67e-de444ed2490f,Fenty Beauty,share,2026-12-01,18.41
 9705ecb2-d711-4f67-b67e-de444ed2490f,Fenty Beauty,share,2026-12-02,20.73
 9705ecb2-d711-4f67-b67e-de444ed2490f,Fenty Beauty,share,2026-12-03,21.28
@@ -5305,6 +5433,7 @@ prism_id,entity,kind,date,value
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Dillard's,share,2026-12-14,27.01
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Dillard's,share,2026-12-15,26.86
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Dillard's,share,2026-12-16,26.73
+99c7b45a-36cf-40c2-8b0e-da34e05c8051,Dillard's,share,2026-12-17,26.57
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Dillard's,yoy,2026-12-01,96.35
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Dillard's,yoy,2026-12-02,98.59
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Dillard's,yoy,2026-12-03,98.23
@@ -5321,6 +5450,7 @@ prism_id,entity,kind,date,value
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Dillard's,yoy,2026-12-14,86.64
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Dillard's,yoy,2026-12-15,86.36
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Dillard's,yoy,2026-12-16,86.07
+99c7b45a-36cf-40c2-8b0e-da34e05c8051,Dillard's,yoy,2026-12-17,86.16
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Macy's,share,2026-12-01,57.79
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Macy's,share,2026-12-02,57.01
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Macy's,share,2026-12-03,56.98
@@ -5337,6 +5467,7 @@ prism_id,entity,kind,date,value
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Macy's,share,2026-12-14,57.37
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Macy's,share,2026-12-15,57.5
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Macy's,share,2026-12-16,57.65
+99c7b45a-36cf-40c2-8b0e-da34e05c8051,Macy's,share,2026-12-17,57.88
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Macy's,yoy,2026-12-01,85.84
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Macy's,yoy,2026-12-02,96.84
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Macy's,yoy,2026-12-03,99.67
@@ -5353,6 +5484,7 @@ prism_id,entity,kind,date,value
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Macy's,yoy,2026-12-14,95.5
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Macy's,yoy,2026-12-15,95.09
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Macy's,yoy,2026-12-16,95.13
+99c7b45a-36cf-40c2-8b0e-da34e05c8051,Macy's,yoy,2026-12-17,95.42
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Nordstrom,share,2026-12-01,15.17
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Nordstrom,share,2026-12-02,15.31
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Nordstrom,share,2026-12-03,15.4
@@ -5369,6 +5501,7 @@ prism_id,entity,kind,date,value
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Nordstrom,share,2026-12-14,15.62
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Nordstrom,share,2026-12-15,15.64
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Nordstrom,share,2026-12-16,15.62
+99c7b45a-36cf-40c2-8b0e-da34e05c8051,Nordstrom,share,2026-12-17,15.55
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Nordstrom,yoy,2026-12-01,104.61
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Nordstrom,yoy,2026-12-02,119.92
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Nordstrom,yoy,2026-12-03,123.01
@@ -5385,6 +5518,7 @@ prism_id,entity,kind,date,value
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Nordstrom,yoy,2026-12-14,107.95
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Nordstrom,yoy,2026-12-15,107.84
 99c7b45a-36cf-40c2-8b0e-da34e05c8051,Nordstrom,yoy,2026-12-16,108.08
+99c7b45a-36cf-40c2-8b0e-da34e05c8051,Nordstrom,yoy,2026-12-17,108.65
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,CVS,share,2026-12-01,55.52
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,CVS,share,2026-12-02,55.79
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,CVS,share,2026-12-03,56.0
@@ -5401,6 +5535,7 @@ prism_id,entity,kind,date,value
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,CVS,share,2026-12-14,51.88
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,CVS,share,2026-12-15,51.93
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,CVS,share,2026-12-16,51.96
+9f3992b7-74c1-445f-a3b2-1028fc4b25b7,CVS,share,2026-12-17,51.93
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,CVS,yoy,2026-12-01,103.04
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,CVS,yoy,2026-12-02,106.52
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,CVS,yoy,2026-12-03,102.85
@@ -5417,6 +5552,7 @@ prism_id,entity,kind,date,value
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,CVS,yoy,2026-12-14,99.05
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,CVS,yoy,2026-12-15,99.59
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,CVS,yoy,2026-12-16,99.37
+9f3992b7-74c1-445f-a3b2-1028fc4b25b7,CVS,yoy,2026-12-17,99.3
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,Walgreens,share,2026-12-01,44.48
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,Walgreens,share,2026-12-02,44.21
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,Walgreens,share,2026-12-03,44.0
@@ -5433,6 +5569,7 @@ prism_id,entity,kind,date,value
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,Walgreens,share,2026-12-14,48.12
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,Walgreens,share,2026-12-15,48.07
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,Walgreens,share,2026-12-16,48.04
+9f3992b7-74c1-445f-a3b2-1028fc4b25b7,Walgreens,share,2026-12-17,48.07
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,Walgreens,yoy,2026-12-01,100.23
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,Walgreens,yoy,2026-12-02,104.55
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,Walgreens,yoy,2026-12-03,96.39
@@ -5449,6 +5586,7 @@ prism_id,entity,kind,date,value
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,Walgreens,yoy,2026-12-14,101.41
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,Walgreens,yoy,2026-12-15,101.94
 9f3992b7-74c1-445f-a3b2-1028fc4b25b7,Walgreens,yoy,2026-12-16,101.86
+9f3992b7-74c1-445f-a3b2-1028fc4b25b7,Walgreens,yoy,2026-12-17,101.74
 a0ed5200-ef94-4de1-b06b-4ad51f4f87e5,American Airlines,share,2026-12-01,27.76
 a0ed5200-ef94-4de1-b06b-4ad51f4f87e5,American Airlines,share,2026-12-02,27.53
 a0ed5200-ef94-4de1-b06b-4ad51f4f87e5,American Airlines,share,2026-12-03,28.12
@@ -5609,6 +5747,7 @@ a579edaa-b484-4844-b076-19db50c20e72,Cava,share,2026-12-13,1.95
 a579edaa-b484-4844-b076-19db50c20e72,Cava,share,2026-12-14,1.98
 a579edaa-b484-4844-b076-19db50c20e72,Cava,share,2026-12-15,1.99
 a579edaa-b484-4844-b076-19db50c20e72,Cava,share,2026-12-16,2.0
+a579edaa-b484-4844-b076-19db50c20e72,Cava,share,2026-12-17,2.0
 a579edaa-b484-4844-b076-19db50c20e72,Cava,yoy,2026-12-01,98.16
 a579edaa-b484-4844-b076-19db50c20e72,Cava,yoy,2026-12-02,112.25
 a579edaa-b484-4844-b076-19db50c20e72,Cava,yoy,2026-12-03,113.29
@@ -5625,6 +5764,7 @@ a579edaa-b484-4844-b076-19db50c20e72,Cava,yoy,2026-12-13,110.25
 a579edaa-b484-4844-b076-19db50c20e72,Cava,yoy,2026-12-14,111.03
 a579edaa-b484-4844-b076-19db50c20e72,Cava,yoy,2026-12-15,111.54
 a579edaa-b484-4844-b076-19db50c20e72,Cava,yoy,2026-12-16,112.42
+a579edaa-b484-4844-b076-19db50c20e72,Cava,yoy,2026-12-17,112.67
 a579edaa-b484-4844-b076-19db50c20e72,Chipotle Mexican Grill,share,2026-12-01,20.56
 a579edaa-b484-4844-b076-19db50c20e72,Chipotle Mexican Grill,share,2026-12-02,20.65
 a579edaa-b484-4844-b076-19db50c20e72,Chipotle Mexican Grill,share,2026-12-03,20.2
@@ -5641,6 +5781,7 @@ a579edaa-b484-4844-b076-19db50c20e72,Chipotle Mexican Grill,share,2026-12-13,19.
 a579edaa-b484-4844-b076-19db50c20e72,Chipotle Mexican Grill,share,2026-12-14,19.91
 a579edaa-b484-4844-b076-19db50c20e72,Chipotle Mexican Grill,share,2026-12-15,20.04
 a579edaa-b484-4844-b076-19db50c20e72,Chipotle Mexican Grill,share,2026-12-16,20.14
+a579edaa-b484-4844-b076-19db50c20e72,Chipotle Mexican Grill,share,2026-12-17,19.95
 a579edaa-b484-4844-b076-19db50c20e72,Chipotle Mexican Grill,yoy,2026-12-01,110.32
 a579edaa-b484-4844-b076-19db50c20e72,Chipotle Mexican Grill,yoy,2026-12-02,118.33
 a579edaa-b484-4844-b076-19db50c20e72,Chipotle Mexican Grill,yoy,2026-12-03,118.34
@@ -5657,6 +5798,7 @@ a579edaa-b484-4844-b076-19db50c20e72,Chipotle Mexican Grill,yoy,2026-12-13,115.6
 a579edaa-b484-4844-b076-19db50c20e72,Chipotle Mexican Grill,yoy,2026-12-14,116.46
 a579edaa-b484-4844-b076-19db50c20e72,Chipotle Mexican Grill,yoy,2026-12-15,117.25
 a579edaa-b484-4844-b076-19db50c20e72,Chipotle Mexican Grill,yoy,2026-12-16,117.51
+a579edaa-b484-4844-b076-19db50c20e72,Chipotle Mexican Grill,yoy,2026-12-17,116.81
 a579edaa-b484-4844-b076-19db50c20e72,Shake Shack,share,2026-12-01,1.52
 a579edaa-b484-4844-b076-19db50c20e72,Shake Shack,share,2026-12-02,1.59
 a579edaa-b484-4844-b076-19db50c20e72,Shake Shack,share,2026-12-03,1.59
@@ -5673,6 +5815,7 @@ a579edaa-b484-4844-b076-19db50c20e72,Shake Shack,share,2026-12-13,2.07
 a579edaa-b484-4844-b076-19db50c20e72,Shake Shack,share,2026-12-14,2.08
 a579edaa-b484-4844-b076-19db50c20e72,Shake Shack,share,2026-12-15,2.09
 a579edaa-b484-4844-b076-19db50c20e72,Shake Shack,share,2026-12-16,2.09
+a579edaa-b484-4844-b076-19db50c20e72,Shake Shack,share,2026-12-17,2.08
 a579edaa-b484-4844-b076-19db50c20e72,Shake Shack,yoy,2026-12-01,99.35
 a579edaa-b484-4844-b076-19db50c20e72,Shake Shack,yoy,2026-12-02,118.19
 a579edaa-b484-4844-b076-19db50c20e72,Shake Shack,yoy,2026-12-03,119.37
@@ -5689,6 +5832,7 @@ a579edaa-b484-4844-b076-19db50c20e72,Shake Shack,yoy,2026-12-13,119.85
 a579edaa-b484-4844-b076-19db50c20e72,Shake Shack,yoy,2026-12-14,117.94
 a579edaa-b484-4844-b076-19db50c20e72,Shake Shack,yoy,2026-12-15,118.29
 a579edaa-b484-4844-b076-19db50c20e72,Shake Shack,yoy,2026-12-16,118.61
+a579edaa-b484-4844-b076-19db50c20e72,Shake Shack,yoy,2026-12-17,118.69
 a579edaa-b484-4844-b076-19db50c20e72,Sweetgreen,share,2026-12-01,1.45
 a579edaa-b484-4844-b076-19db50c20e72,Sweetgreen,share,2026-12-02,1.43
 a579edaa-b484-4844-b076-19db50c20e72,Sweetgreen,share,2026-12-03,1.58
@@ -5705,6 +5849,7 @@ a579edaa-b484-4844-b076-19db50c20e72,Sweetgreen,share,2026-12-13,1.22
 a579edaa-b484-4844-b076-19db50c20e72,Sweetgreen,share,2026-12-14,1.24
 a579edaa-b484-4844-b076-19db50c20e72,Sweetgreen,share,2026-12-15,1.24
 a579edaa-b484-4844-b076-19db50c20e72,Sweetgreen,share,2026-12-16,1.24
+a579edaa-b484-4844-b076-19db50c20e72,Sweetgreen,share,2026-12-17,1.21
 a579edaa-b484-4844-b076-19db50c20e72,Sweetgreen,yoy,2026-12-01,118.64
 a579edaa-b484-4844-b076-19db50c20e72,Sweetgreen,yoy,2026-12-02,105.51
 a579edaa-b484-4844-b076-19db50c20e72,Sweetgreen,yoy,2026-12-03,120.28
@@ -5721,6 +5866,7 @@ a579edaa-b484-4844-b076-19db50c20e72,Sweetgreen,yoy,2026-12-13,98.34
 a579edaa-b484-4844-b076-19db50c20e72,Sweetgreen,yoy,2026-12-14,101.64
 a579edaa-b484-4844-b076-19db50c20e72,Sweetgreen,yoy,2026-12-15,101.8
 a579edaa-b484-4844-b076-19db50c20e72,Sweetgreen,yoy,2026-12-16,101.87
+a579edaa-b484-4844-b076-19db50c20e72,Sweetgreen,yoy,2026-12-17,101.98
 a579edaa-b484-4844-b076-19db50c20e72,Taco Bell,share,2026-12-01,74.7
 a579edaa-b484-4844-b076-19db50c20e72,Taco Bell,share,2026-12-02,74.42
 a579edaa-b484-4844-b076-19db50c20e72,Taco Bell,share,2026-12-03,74.7
@@ -5737,6 +5883,7 @@ a579edaa-b484-4844-b076-19db50c20e72,Taco Bell,share,2026-12-13,75.0
 a579edaa-b484-4844-b076-19db50c20e72,Taco Bell,share,2026-12-14,74.8
 a579edaa-b484-4844-b076-19db50c20e72,Taco Bell,share,2026-12-15,74.64
 a579edaa-b484-4844-b076-19db50c20e72,Taco Bell,share,2026-12-16,74.53
+a579edaa-b484-4844-b076-19db50c20e72,Taco Bell,share,2026-12-17,74.76
 a579edaa-b484-4844-b076-19db50c20e72,Taco Bell,yoy,2026-12-01,114.02
 a579edaa-b484-4844-b076-19db50c20e72,Taco Bell,yoy,2026-12-02,116.23
 a579edaa-b484-4844-b076-19db50c20e72,Taco Bell,yoy,2026-12-03,117.11
@@ -5753,6 +5900,7 @@ a579edaa-b484-4844-b076-19db50c20e72,Taco Bell,yoy,2026-12-13,113.13
 a579edaa-b484-4844-b076-19db50c20e72,Taco Bell,yoy,2026-12-14,111.85
 a579edaa-b484-4844-b076-19db50c20e72,Taco Bell,yoy,2026-12-15,112.27
 a579edaa-b484-4844-b076-19db50c20e72,Taco Bell,yoy,2026-12-16,112.34
+a579edaa-b484-4844-b076-19db50c20e72,Taco Bell,yoy,2026-12-17,113.68
 a5bd41cd-aeae-4385-b751-f76cb15704c0,ActBlue,share,2026-12-01,56.38
 a5bd41cd-aeae-4385-b751-f76cb15704c0,ActBlue,share,2026-12-02,59.42
 a5bd41cd-aeae-4385-b751-f76cb15704c0,ActBlue,share,2026-12-03,59.14
@@ -6057,6 +6205,7 @@ adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Burger King,share,2026-12-13,27.51
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Burger King,share,2026-12-14,27.56
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Burger King,share,2026-12-15,27.58
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Burger King,share,2026-12-16,27.69
+adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Burger King,share,2026-12-17,27.74
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Burger King,yoy,2026-12-01,110.74
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Burger King,yoy,2026-12-02,136.29
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Burger King,yoy,2026-12-03,121.46
@@ -6073,6 +6222,7 @@ adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Burger King,yoy,2026-12-13,108.06
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Burger King,yoy,2026-12-14,107.99
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Burger King,yoy,2026-12-15,107.76
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Burger King,yoy,2026-12-16,108.43
+adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Burger King,yoy,2026-12-17,107.79
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Domino's Pizza,share,2026-12-01,5.04
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Domino's Pizza,share,2026-12-02,4.51
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Domino's Pizza,share,2026-12-03,4.49
@@ -6089,6 +6239,7 @@ adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Domino's Pizza,share,2026-12-13,5.06
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Domino's Pizza,share,2026-12-14,5.1
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Domino's Pizza,share,2026-12-15,5.16
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Domino's Pizza,share,2026-12-16,5.24
+adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Domino's Pizza,share,2026-12-17,5.3
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Domino's Pizza,yoy,2026-12-01,103.66
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Domino's Pizza,yoy,2026-12-02,115.48
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Domino's Pizza,yoy,2026-12-03,112.05
@@ -6105,6 +6256,7 @@ adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Domino's Pizza,yoy,2026-12-13,105.06
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Domino's Pizza,yoy,2026-12-14,105.23
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Domino's Pizza,yoy,2026-12-15,105.71
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Domino's Pizza,yoy,2026-12-16,107.35
+adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Domino's Pizza,yoy,2026-12-17,107.91
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,McDonald's,share,2026-12-01,63.72
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,McDonald's,share,2026-12-02,64.27
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,McDonald's,share,2026-12-03,63.75
@@ -6121,6 +6273,7 @@ adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,McDonald's,share,2026-12-13,61.6
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,McDonald's,share,2026-12-14,61.45
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,McDonald's,share,2026-12-15,61.32
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,McDonald's,share,2026-12-16,61.09
+adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,McDonald's,share,2026-12-17,60.86
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,McDonald's,yoy,2026-12-01,129.64
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,McDonald's,yoy,2026-12-02,146.49
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,McDonald's,yoy,2026-12-03,128.44
@@ -6137,6 +6290,7 @@ adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,McDonald's,yoy,2026-12-13,109.89
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,McDonald's,yoy,2026-12-14,108.89
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,McDonald's,yoy,2026-12-15,109.25
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,McDonald's,yoy,2026-12-16,109.97
+adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,McDonald's,yoy,2026-12-17,109.82
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Pizza Hut,share,2026-12-01,5.39
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Pizza Hut,share,2026-12-02,4.49
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Pizza Hut,share,2026-12-03,4.53
@@ -6153,6 +6307,7 @@ adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Pizza Hut,share,2026-12-13,5.84
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Pizza Hut,share,2026-12-14,5.89
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Pizza Hut,share,2026-12-15,5.95
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Pizza Hut,share,2026-12-16,5.98
+adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Pizza Hut,share,2026-12-17,6.1
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Pizza Hut,yoy,2026-12-01,99.95
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Pizza Hut,yoy,2026-12-02,101.45
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Pizza Hut,yoy,2026-12-03,103.48
@@ -6169,6 +6324,7 @@ adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Pizza Hut,yoy,2026-12-13,104.57
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Pizza Hut,yoy,2026-12-14,103.02
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Pizza Hut,yoy,2026-12-15,103.3
 adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Pizza Hut,yoy,2026-12-16,103.42
+adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c,Pizza Hut,yoy,2026-12-17,104.75
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,DoorDash - Food Delivery,share,2026-12-01,38.17
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,DoorDash - Food Delivery,share,2026-12-02,36.63
 afc8cd25-4113-4c7d-8be3-fd501c188cf5,DoorDash - Food Delivery,share,2026-12-03,35.65
@@ -6509,6 +6665,7 @@ c3430ab7-e864-4798-8646-61abb4c9d3b4,AT&T,share,2026-12-13,21.28
 c3430ab7-e864-4798-8646-61abb4c9d3b4,AT&T,share,2026-12-14,21.3
 c3430ab7-e864-4798-8646-61abb4c9d3b4,AT&T,share,2026-12-15,21.88
 c3430ab7-e864-4798-8646-61abb4c9d3b4,AT&T,share,2026-12-16,21.87
+c3430ab7-e864-4798-8646-61abb4c9d3b4,AT&T,share,2026-12-17,21.84
 c3430ab7-e864-4798-8646-61abb4c9d3b4,AT&T,yoy,2026-12-01,89.91
 c3430ab7-e864-4798-8646-61abb4c9d3b4,AT&T,yoy,2026-12-02,96.82
 c3430ab7-e864-4798-8646-61abb4c9d3b4,AT&T,yoy,2026-12-03,98.03
@@ -6525,6 +6682,7 @@ c3430ab7-e864-4798-8646-61abb4c9d3b4,AT&T,yoy,2026-12-13,86.74
 c3430ab7-e864-4798-8646-61abb4c9d3b4,AT&T,yoy,2026-12-14,88.87
 c3430ab7-e864-4798-8646-61abb4c9d3b4,AT&T,yoy,2026-12-15,93.58
 c3430ab7-e864-4798-8646-61abb4c9d3b4,AT&T,yoy,2026-12-16,93.72
+c3430ab7-e864-4798-8646-61abb4c9d3b4,AT&T,yoy,2026-12-17,93.91
 c3430ab7-e864-4798-8646-61abb4c9d3b4,T-Mobile,share,2026-12-01,37.64
 c3430ab7-e864-4798-8646-61abb4c9d3b4,T-Mobile,share,2026-12-02,36.78
 c3430ab7-e864-4798-8646-61abb4c9d3b4,T-Mobile,share,2026-12-03,36.78
@@ -6541,6 +6699,7 @@ c3430ab7-e864-4798-8646-61abb4c9d3b4,T-Mobile,share,2026-12-13,35.9
 c3430ab7-e864-4798-8646-61abb4c9d3b4,T-Mobile,share,2026-12-14,35.81
 c3430ab7-e864-4798-8646-61abb4c9d3b4,T-Mobile,share,2026-12-15,36.0
 c3430ab7-e864-4798-8646-61abb4c9d3b4,T-Mobile,share,2026-12-16,35.89
+c3430ab7-e864-4798-8646-61abb4c9d3b4,T-Mobile,share,2026-12-17,35.81
 c3430ab7-e864-4798-8646-61abb4c9d3b4,T-Mobile,yoy,2026-12-01,85.69
 c3430ab7-e864-4798-8646-61abb4c9d3b4,T-Mobile,yoy,2026-12-02,88.33
 c3430ab7-e864-4798-8646-61abb4c9d3b4,T-Mobile,yoy,2026-12-03,88.32
@@ -6557,6 +6716,7 @@ c3430ab7-e864-4798-8646-61abb4c9d3b4,T-Mobile,yoy,2026-12-13,80.61
 c3430ab7-e864-4798-8646-61abb4c9d3b4,T-Mobile,yoy,2026-12-14,82.38
 c3430ab7-e864-4798-8646-61abb4c9d3b4,T-Mobile,yoy,2026-12-15,84.84
 c3430ab7-e864-4798-8646-61abb4c9d3b4,T-Mobile,yoy,2026-12-16,84.72
+c3430ab7-e864-4798-8646-61abb4c9d3b4,T-Mobile,yoy,2026-12-17,84.88
 c3430ab7-e864-4798-8646-61abb4c9d3b4,Verizon,share,2026-12-01,42.29
 c3430ab7-e864-4798-8646-61abb4c9d3b4,Verizon,share,2026-12-02,42.61
 c3430ab7-e864-4798-8646-61abb4c9d3b4,Verizon,share,2026-12-03,42.57
@@ -6573,6 +6733,7 @@ c3430ab7-e864-4798-8646-61abb4c9d3b4,Verizon,share,2026-12-13,42.82
 c3430ab7-e864-4798-8646-61abb4c9d3b4,Verizon,share,2026-12-14,42.88
 c3430ab7-e864-4798-8646-61abb4c9d3b4,Verizon,share,2026-12-15,42.12
 c3430ab7-e864-4798-8646-61abb4c9d3b4,Verizon,share,2026-12-16,42.24
+c3430ab7-e864-4798-8646-61abb4c9d3b4,Verizon,share,2026-12-17,42.35
 c3430ab7-e864-4798-8646-61abb4c9d3b4,Verizon,yoy,2026-12-01,76.02
 c3430ab7-e864-4798-8646-61abb4c9d3b4,Verizon,yoy,2026-12-02,83.65
 c3430ab7-e864-4798-8646-61abb4c9d3b4,Verizon,yoy,2026-12-03,85.8
@@ -6589,6 +6750,7 @@ c3430ab7-e864-4798-8646-61abb4c9d3b4,Verizon,yoy,2026-12-13,84.45
 c3430ab7-e864-4798-8646-61abb4c9d3b4,Verizon,yoy,2026-12-14,86.02
 c3430ab7-e864-4798-8646-61abb4c9d3b4,Verizon,yoy,2026-12-15,85.6
 c3430ab7-e864-4798-8646-61abb4c9d3b4,Verizon,yoy,2026-12-16,85.54
+c3430ab7-e864-4798-8646-61abb4c9d3b4,Verizon,yoy,2026-12-17,85.62
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Furniture Row,share,2026-12-01,5.86
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Furniture Row,share,2026-12-02,4.98
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Furniture Row,share,2026-12-03,5.17
@@ -6839,42 +7001,44 @@ cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,share,2026-12-03,32.62
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,share,2026-12-04,32.69
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,share,2026-12-05,32.86
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,share,2026-12-06,32.92
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,share,2026-12-07,32.87
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,share,2026-12-07,32.88
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,share,2026-12-08,32.88
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,share,2026-12-09,32.88
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,share,2026-12-10,32.89
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,share,2026-12-11,32.9
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,share,2026-12-12,32.94
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,share,2026-12-13,32.95
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,share,2026-12-14,32.92
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,share,2026-12-15,32.91
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,share,2026-12-14,32.93
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,share,2026-12-15,32.92
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,share,2026-12-16,32.91
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,share,2026-12-17,32.91
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,share,2026-12-18,32.92
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,share,2026-12-19,32.94
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,share,2026-12-20,32.94
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,share,2026-12-21,32.94
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-01,107.35
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-02,112.94
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-03,113.35
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-04,115.83
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-05,113.31
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-06,108.15
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-07,109.89
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-08,109.84
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-09,109.71
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-10,109.53
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-11,109.84
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-12,108.1
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-13,105.61
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-14,106.49
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-15,106.37
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-16,106.11
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-17,105.69
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-18,105.83
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-19,104.72
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-20,102.87
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-21,98.5
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,share,2026-12-19,32.95
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,share,2026-12-20,32.95
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,share,2026-12-21,32.95
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,share,2026-12-22,32.95
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-01,107.36
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-02,112.95
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-03,113.36
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-04,115.84
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-05,113.33
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-06,108.16
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-07,109.91
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-08,109.86
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-09,109.73
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-10,109.55
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-11,109.86
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-12,108.12
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-13,105.63
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-14,106.51
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-15,106.41
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-16,106.16
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-17,105.76
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-18,105.92
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-19,104.84
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-20,103.25
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-21,103.43
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Coca-Cola,yoy,2026-12-22,98.44
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,share,2026-12-01,16.78
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,share,2026-12-02,16.74
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,share,2026-12-03,16.69
@@ -6891,38 +7055,40 @@ cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,share,2026-12-13,16.96
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,share,2026-12-14,16.96
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,share,2026-12-15,16.97
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,share,2026-12-16,16.98
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,share,2026-12-17,17.01
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,share,2026-12-17,17.0
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,share,2026-12-18,17.02
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,share,2026-12-19,17.05
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,share,2026-12-20,17.07
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,share,2026-12-21,17.07
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-01,103.64
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-02,107.85
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-03,108.0
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-04,110.56
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-05,108.02
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-06,103.44
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-07,104.96
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-08,104.83
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-09,104.78
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-10,104.76
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-11,105.14
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-12,103.46
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-13,101.28
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-14,102.13
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-15,102.0
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-16,101.83
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-17,101.65
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-18,101.84
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-19,100.78
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-20,99.17
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-21,94.87
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,share,2026-12-21,17.05
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,share,2026-12-22,17.05
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-01,103.65
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-02,107.87
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-03,108.02
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-04,110.58
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-05,108.03
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-06,103.45
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-07,104.97
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-08,104.84
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-09,104.79
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-10,104.77
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-11,105.15
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-12,103.47
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-13,101.3
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-14,102.14
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-15,102.03
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-16,101.86
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-17,101.69
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-18,101.91
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-19,100.87
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-20,99.52
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-21,99.53
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Dr. Pepper,yoy,2026-12-22,94.79
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,share,2026-12-01,24.69
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,share,2026-12-02,24.6
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,share,2026-12-03,24.65
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,share,2026-12-04,24.45
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,share,2026-12-04,24.46
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,share,2026-12-05,24.1
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,share,2026-12-06,23.9
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,share,2026-12-06,23.91
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,share,2026-12-07,24.01
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,share,2026-12-08,24.06
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,share,2026-12-09,24.11
@@ -6936,29 +7102,31 @@ cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,share,2026-12-16,24.01
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,share,2026-12-17,24.01
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,share,2026-12-18,24.0
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,share,2026-12-19,23.92
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,share,2026-12-20,23.88
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,share,2026-12-21,23.88
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-01,98.94
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-02,104.73
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-03,106.32
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-04,107.64
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-05,104.13
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-06,100.19
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-07,103.4
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-08,103.24
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-09,103.18
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-10,103.16
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-11,103.38
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-12,101.43
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-13,99.63
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-14,101.17
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-15,101.01
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-16,100.75
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-17,100.29
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-18,100.33
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-19,98.99
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-20,97.52
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-21,93.65
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,share,2026-12-20,23.86
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,share,2026-12-21,23.9
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,share,2026-12-22,23.9
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-01,98.96
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-02,104.75
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-03,106.33
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-04,107.66
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-05,104.14
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-06,100.2
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-07,103.41
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-08,103.25
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-09,103.19
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-10,103.17
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-11,103.39
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-12,101.44
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-13,99.64
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-14,101.19
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-15,101.03
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-16,100.77
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-17,100.33
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-18,100.39
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-19,99.06
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-20,97.77
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-21,98.41
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Mountain Dew,yoy,2026-12-22,93.6
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,share,2026-12-01,16.38
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,share,2026-12-02,16.38
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,share,2026-12-03,16.39
@@ -6980,27 +7148,29 @@ cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,share,2026-12-18,16.03
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,share,2026-12-19,15.99
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,share,2026-12-20,15.98
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,share,2026-12-21,15.98
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-01,104.21
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-02,110.99
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-03,111.78
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-04,113.48
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-05,110.76
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-06,106.54
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-07,109.13
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-08,109.04
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-09,108.95
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-10,108.8
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-11,108.95
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-12,107.29
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-13,105.35
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-14,106.54
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-15,106.29
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-16,105.93
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-17,105.36
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-18,105.29
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-19,104.06
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-20,102.52
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-21,98.34
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,share,2026-12-22,15.98
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-01,104.22
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-02,111.0
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-03,111.79
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-04,113.49
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-05,110.77
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-06,106.55
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-07,109.15
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-08,109.06
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-09,108.96
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-10,108.81
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-11,108.96
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-12,107.31
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-13,105.37
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-14,106.56
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-15,106.32
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-16,105.97
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-17,105.4
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-18,105.36
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-19,104.15
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-20,102.83
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-21,103.23
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Pepsi,yoy,2026-12-22,98.2
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,share,2026-12-01,9.62
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,share,2026-12-02,9.64
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,share,2026-12-03,9.65
@@ -7020,29 +7190,31 @@ cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,share,2026-12-16,10.02
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,share,2026-12-17,10.01
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,share,2026-12-18,10.03
 cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,share,2026-12-19,10.09
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,share,2026-12-20,10.13
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,share,2026-12-21,10.13
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-01,103.2
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-02,109.06
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-03,110.1
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-04,113.69
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-05,112.54
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-06,106.46
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-07,106.62
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-08,106.37
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-09,106.08
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-10,105.97
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-11,106.69
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-12,105.56
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-13,102.87
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-14,103.09
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-15,102.86
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-16,102.47
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-17,102.07
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-18,102.33
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-19,101.56
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-20,99.53
-cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-21,94.78
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,share,2026-12-20,10.14
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,share,2026-12-21,10.12
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,share,2026-12-22,10.12
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-01,103.21
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-02,109.07
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-03,110.12
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-04,113.7
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-05,112.55
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-06,106.47
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-07,106.63
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-08,106.38
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-09,106.1
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-10,105.99
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-11,106.71
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-12,105.57
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-13,102.89
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-14,103.11
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-15,102.9
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-16,102.51
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-17,102.12
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-18,102.41
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-19,101.67
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-20,99.92
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-21,99.43
+cea0ede4-b194-4b6c-a96d-02a2c90ad3db,Sprite,yoy,2026-12-22,94.67
 cfe89008-c674-48ba-9b4c-0f024bf7c963,BP (British Petroleum),share,2026-12-01,0.52
 cfe89008-c674-48ba-9b4c-0f024bf7c963,BP (British Petroleum),share,2026-12-02,0.7
 cfe89008-c674-48ba-9b4c-0f024bf7c963,BP (British Petroleum),share,2026-12-03,0.69
@@ -7198,7 +7370,7 @@ d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,share,2026-12-08,4.28
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,share,2026-12-09,4.27
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,share,2026-12-10,4.27
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,share,2026-12-11,4.29
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,share,2026-12-12,4.28
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,share,2026-12-12,4.27
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,share,2026-12-13,4.27
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,share,2026-12-14,4.27
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,share,2026-12-15,4.26
@@ -7207,6 +7379,7 @@ d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,share,2026-12-17,4.26
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,share,2026-12-18,4.26
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,share,2026-12-19,4.25
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,share,2026-12-20,4.24
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,share,2026-12-21,4.24
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,yoy,2026-12-01,63.99
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,yoy,2026-12-02,69.11
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,yoy,2026-12-03,72.41
@@ -7220,16 +7393,17 @@ d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,yoy,2026-12-10,72.14
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,yoy,2026-12-11,72.97
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,yoy,2026-12-12,71.2
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,yoy,2026-12-13,70.33
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,yoy,2026-12-14,71.82
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,yoy,2026-12-15,71.63
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,yoy,2026-12-16,71.69
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,yoy,2026-12-17,71.84
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,yoy,2026-12-18,72.14
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,yoy,2026-12-19,70.94
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,yoy,2026-12-20,70.27
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,yoy,2026-12-14,71.84
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,yoy,2026-12-15,71.65
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,yoy,2026-12-16,71.72
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,yoy,2026-12-17,71.88
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,yoy,2026-12-18,72.21
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,yoy,2026-12-19,71.02
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,yoy,2026-12-20,70.48
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Rogue,yoy,2026-12-21,71.19
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,share,2026-12-01,28.53
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,share,2026-12-02,28.45
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,share,2026-12-03,28.49
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,share,2026-12-03,28.5
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,share,2026-12-04,28.58
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,share,2026-12-05,28.7
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,share,2026-12-06,28.72
@@ -7239,35 +7413,37 @@ d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,share,2026-12-09,28.69
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,share,2026-12-10,28.68
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,share,2026-12-11,28.71
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,share,2026-12-12,28.77
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,share,2026-12-13,28.78
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,share,2026-12-14,28.77
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,share,2026-12-13,28.79
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,share,2026-12-14,28.78
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,share,2026-12-15,28.77
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,share,2026-12-16,28.75
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,share,2026-12-16,28.76
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,share,2026-12-17,28.76
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,share,2026-12-18,28.76
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,share,2026-12-19,28.78
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,share,2026-12-20,28.8
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-01,206.18
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-02,218.39
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-03,223.09
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-04,230.0
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-05,220.43
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-06,215.15
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-07,223.35
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-08,221.41
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-09,221.5
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-10,221.2
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-11,222.77
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-12,218.41
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-13,215.48
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-14,219.23
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-15,218.3
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-16,218.2
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-17,218.2
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-18,218.84
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-19,215.18
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-20,212.58
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,share,2026-12-01,54.84
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,share,2026-12-21,28.79
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-01,206.26
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-02,218.48
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-03,223.17
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-04,230.07
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-05,220.5
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-06,215.22
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-07,223.42
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-08,221.48
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-09,221.57
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-10,221.27
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-11,222.85
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-12,218.48
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-13,215.55
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-14,219.31
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-15,218.4
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-16,218.33
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-17,218.33
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-18,219.02
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-19,215.39
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-20,213.18
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Velo,yoy,2026-12-21,214.71
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,share,2026-12-01,54.83
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,share,2026-12-02,55.07
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,share,2026-12-03,55.01
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,share,2026-12-04,54.95
@@ -7278,7 +7454,7 @@ d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,share,2026-12-08,54.98
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,share,2026-12-09,54.96
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,share,2026-12-10,54.97
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,share,2026-12-11,54.95
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,share,2026-12-12,54.93
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,share,2026-12-12,54.92
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,share,2026-12-13,54.93
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,share,2026-12-14,54.92
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,share,2026-12-15,54.93
@@ -7286,27 +7462,29 @@ d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,share,2026-12-16,54.95
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,share,2026-12-17,54.94
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,share,2026-12-18,54.95
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,share,2026-12-19,54.96
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,share,2026-12-20,54.96
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-01,79.59
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-02,84.08
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-03,85.47
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-04,87.65
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-05,83.35
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-06,81.47
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-07,84.6
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-08,83.84
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-09,83.72
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-10,83.71
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-11,84.14
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-12,82.17
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-13,81.12
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-14,82.61
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-15,82.23
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-16,82.26
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-17,82.26
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-18,82.54
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-19,81.18
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-20,80.22
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,share,2026-12-20,54.97
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,share,2026-12-21,54.97
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-01,79.6
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-02,84.09
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-03,85.48
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-04,87.67
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-05,83.37
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-06,81.48
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-07,84.62
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-08,83.86
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-09,83.74
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-10,83.73
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-11,84.16
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-12,82.19
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-13,81.14
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-14,82.63
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-15,82.26
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-16,82.3
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-17,82.31
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-18,82.62
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-19,81.27
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-20,80.46
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,Zyn,yoy,2026-12-21,81.14
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,share,2026-12-01,12.34
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,share,2026-12-02,12.19
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,share,2026-12-03,12.14
@@ -7324,29 +7502,31 @@ d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,share,2026-12-14,12.04
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,share,2026-12-15,12.04
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,share,2026-12-16,12.04
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,share,2026-12-17,12.04
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,share,2026-12-18,12.04
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,share,2026-12-18,12.03
 d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,share,2026-12-19,12.01
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,share,2026-12-20,12.0
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-01,117.14
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-02,123.96
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-03,126.03
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-04,129.9
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-05,123.32
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-06,121.68
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-07,127.66
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-08,126.7
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-09,127.39
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-10,128.0
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-11,128.74
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-12,126.07
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-13,124.71
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-14,127.76
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-15,127.36
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-16,127.44
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-17,127.53
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-18,128.19
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-19,126.17
-d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-20,124.83
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,share,2026-12-20,11.99
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,share,2026-12-21,12.0
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-01,117.17
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-02,124.0
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-03,126.07
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-04,129.93
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-05,123.35
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-06,121.71
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-07,127.68
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-08,126.73
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-09,127.41
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-10,128.02
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-11,128.77
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-12,126.1
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-13,124.74
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-14,127.8
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-15,127.4
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-16,127.49
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-17,127.6
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-18,128.29
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-19,126.29
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-20,125.13
+d1516ed1-5f29-4dc2-bc3d-8b237485bdd7,on!,yoy,2026-12-21,126.61
 d47a6fb6-c2e7-4880-b119-5c9dec24ee46,California,share,2026-12-01,27.26
 d47a6fb6-c2e7-4880-b119-5c9dec24ee46,California,share,2026-12-02,27.28
 d47a6fb6-c2e7-4880-b119-5c9dec24ee46,California,share,2026-12-03,27.34
@@ -7867,6 +8047,7 @@ ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Dutch Bros. Coffee,share,2026-12-13,9.48
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Dutch Bros. Coffee,share,2026-12-14,9.39
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Dutch Bros. Coffee,share,2026-12-15,9.29
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Dutch Bros. Coffee,share,2026-12-16,9.24
+ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Dutch Bros. Coffee,share,2026-12-17,9.13
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Dutch Bros. Coffee,yoy,2026-12-01,123.55
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Dutch Bros. Coffee,yoy,2026-12-02,126.87
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Dutch Bros. Coffee,yoy,2026-12-03,115.48
@@ -7883,6 +8064,7 @@ ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Dutch Bros. Coffee,yoy,2026-12-13,114.48
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Dutch Bros. Coffee,yoy,2026-12-14,110.49
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Dutch Bros. Coffee,yoy,2026-12-15,110.34
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Dutch Bros. Coffee,yoy,2026-12-16,111.59
+ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Dutch Bros. Coffee,yoy,2026-12-17,110.71
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Starbucks,share,2026-12-01,91.22
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Starbucks,share,2026-12-02,91.13
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Starbucks,share,2026-12-03,91.36
@@ -7899,6 +8081,7 @@ ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Starbucks,share,2026-12-13,90.52
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Starbucks,share,2026-12-14,90.61
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Starbucks,share,2026-12-15,90.71
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Starbucks,share,2026-12-16,90.76
+ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Starbucks,share,2026-12-17,90.87
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Starbucks,yoy,2026-12-01,99.42
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Starbucks,yoy,2026-12-02,108.05
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Starbucks,yoy,2026-12-03,110.3
@@ -7915,6 +8098,7 @@ ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Starbucks,yoy,2026-12-13,100.24
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Starbucks,yoy,2026-12-14,99.31
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Starbucks,yoy,2026-12-15,100.0
 ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Starbucks,yoy,2026-12-16,101.16
+ec1ac3ec-b66e-48f7-9a2e-0a4da319a124,Starbucks,yoy,2026-12-17,101.8
 ef951e7e-c180-40b1-a9b7-f9ad830f2182,BP (British Petroleum),share,2026-12-01,25.72
 ef951e7e-c180-40b1-a9b7-f9ad830f2182,BP (British Petroleum),share,2026-12-02,26.97
 ef951e7e-c180-40b1-a9b7-f9ad830f2182,BP (British Petroleum),share,2026-12-03,27.0
@@ -8075,6 +8259,7 @@ f035f035-aba6-438a-be3e-5589d3c1abc1,AMC Entertainment,share,2026-12-13,60.93
 f035f035-aba6-438a-be3e-5589d3c1abc1,AMC Entertainment,share,2026-12-14,60.74
 f035f035-aba6-438a-be3e-5589d3c1abc1,AMC Entertainment,share,2026-12-15,60.7
 f035f035-aba6-438a-be3e-5589d3c1abc1,AMC Entertainment,share,2026-12-16,60.63
+f035f035-aba6-438a-be3e-5589d3c1abc1,AMC Entertainment,share,2026-12-17,60.65
 f035f035-aba6-438a-be3e-5589d3c1abc1,AMC Entertainment,yoy,2026-12-01,125.88
 f035f035-aba6-438a-be3e-5589d3c1abc1,AMC Entertainment,yoy,2026-12-02,110.3
 f035f035-aba6-438a-be3e-5589d3c1abc1,AMC Entertainment,yoy,2026-12-03,111.09
@@ -8091,6 +8276,7 @@ f035f035-aba6-438a-be3e-5589d3c1abc1,AMC Entertainment,yoy,2026-12-13,104.5
 f035f035-aba6-438a-be3e-5589d3c1abc1,AMC Entertainment,yoy,2026-12-14,100.53
 f035f035-aba6-438a-be3e-5589d3c1abc1,AMC Entertainment,yoy,2026-12-15,102.65
 f035f035-aba6-438a-be3e-5589d3c1abc1,AMC Entertainment,yoy,2026-12-16,101.9
+f035f035-aba6-438a-be3e-5589d3c1abc1,AMC Entertainment,yoy,2026-12-17,102.74
 f035f035-aba6-438a-be3e-5589d3c1abc1,Regal Entertainment Group,share,2026-12-01,38.49
 f035f035-aba6-438a-be3e-5589d3c1abc1,Regal Entertainment Group,share,2026-12-02,38.93
 f035f035-aba6-438a-be3e-5589d3c1abc1,Regal Entertainment Group,share,2026-12-03,39.6
@@ -8107,6 +8293,7 @@ f035f035-aba6-438a-be3e-5589d3c1abc1,Regal Entertainment Group,share,2026-12-13,
 f035f035-aba6-438a-be3e-5589d3c1abc1,Regal Entertainment Group,share,2026-12-14,39.26
 f035f035-aba6-438a-be3e-5589d3c1abc1,Regal Entertainment Group,share,2026-12-15,39.3
 f035f035-aba6-438a-be3e-5589d3c1abc1,Regal Entertainment Group,share,2026-12-16,39.37
+f035f035-aba6-438a-be3e-5589d3c1abc1,Regal Entertainment Group,share,2026-12-17,39.35
 f035f035-aba6-438a-be3e-5589d3c1abc1,Regal Entertainment Group,yoy,2026-12-01,114.71
 f035f035-aba6-438a-be3e-5589d3c1abc1,Regal Entertainment Group,yoy,2026-12-02,103.49
 f035f035-aba6-438a-be3e-5589d3c1abc1,Regal Entertainment Group,yoy,2026-12-03,108.39
@@ -8123,6 +8310,7 @@ f035f035-aba6-438a-be3e-5589d3c1abc1,Regal Entertainment Group,yoy,2026-12-13,99
 f035f035-aba6-438a-be3e-5589d3c1abc1,Regal Entertainment Group,yoy,2026-12-14,96.22
 f035f035-aba6-438a-be3e-5589d3c1abc1,Regal Entertainment Group,yoy,2026-12-15,97.91
 f035f035-aba6-438a-be3e-5589d3c1abc1,Regal Entertainment Group,yoy,2026-12-16,97.33
+f035f035-aba6-438a-be3e-5589d3c1abc1,Regal Entertainment Group,yoy,2026-12-17,97.93
 f5642dfa-64a6-44ba-bfe1-4cf50b0176c2,Burlington Stores Inc,share,2026-12-01,3.66
 f5642dfa-64a6-44ba-bfe1-4cf50b0176c2,Burlington Stores Inc,share,2026-12-02,3.68
 f5642dfa-64a6-44ba-bfe1-4cf50b0176c2,Burlington Stores Inc,share,2026-12-03,3.8
@@ -8431,32 +8619,34 @@ f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,share,2026-12-17,8.29
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,share,2026-12-18,8.28
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,share,2026-12-19,8.29
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,share,2026-12-20,8.32
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,share,2026-12-21,8.32
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-01,179.52
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-02,188.78
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-03,188.0
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-04,188.87
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-05,180.52
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-06,171.46
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-07,175.11
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-08,174.59
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-09,173.73
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-10,173.15
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-11,172.14
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-12,167.79
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-13,163.73
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-14,165.14
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-15,164.35
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-16,163.18
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-17,161.92
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-18,160.96
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-19,158.12
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-20,154.92
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-21,147.76
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,share,2026-12-01,4.61
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,share,2026-12-21,8.3
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,share,2026-12-22,8.3
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-01,179.58
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-02,188.83
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-03,188.04
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-04,188.92
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-05,180.57
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-06,171.51
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-07,175.16
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-08,174.63
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-09,173.77
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-10,173.19
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-11,172.18
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-12,167.84
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-13,163.77
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-14,165.18
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-15,164.41
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-16,163.25
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-17,162.01
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-18,161.09
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-19,158.29
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-20,155.34
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-21,154.82
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Alani Nu,yoy,2026-12-22,147.2
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,share,2026-12-01,4.62
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,share,2026-12-02,4.62
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,share,2026-12-03,4.59
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,share,2026-12-04,4.54
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,share,2026-12-04,4.55
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,share,2026-12-05,4.51
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,share,2026-12-06,4.52
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,share,2026-12-07,4.54
@@ -8474,27 +8664,29 @@ f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,share,2026-12-18,4.59
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,share,2026-12-19,4.58
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,share,2026-12-20,4.58
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,share,2026-12-21,4.58
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-01,135.77
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-02,141.41
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-03,142.78
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-04,143.76
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-05,138.18
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-06,133.85
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-07,139.89
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-08,139.61
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-09,139.69
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-10,139.96
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-11,140.19
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-12,137.25
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-13,135.18
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-14,138.1
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-15,138.01
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-16,137.81
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-17,137.56
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-18,137.42
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-19,135.45
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-20,133.74
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-21,128.64
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,share,2026-12-22,4.58
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-01,135.82
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-02,141.47
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-03,142.82
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-04,143.82
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-05,138.23
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-06,133.9
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-07,139.94
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-08,139.66
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-09,139.74
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-10,140.02
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-11,140.24
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-12,137.3
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-13,135.23
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-14,138.16
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-15,138.08
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-16,137.9
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-17,137.66
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-18,137.57
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-19,135.61
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-20,134.12
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-21,135.25
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,C4 Energy,yoy,2026-12-22,128.55
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,share,2026-12-01,6.55
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,share,2026-12-02,6.57
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,share,2026-12-03,6.54
@@ -8513,72 +8705,76 @@ f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,share,2026-12-15,6.43
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,share,2026-12-16,6.43
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,share,2026-12-17,6.42
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,share,2026-12-18,6.41
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,share,2026-12-19,6.39
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,share,2026-12-19,6.4
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,share,2026-12-20,6.39
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,share,2026-12-21,6.39
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-01,89.48
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-02,94.37
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-03,94.78
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-04,95.76
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-05,92.31
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-06,88.32
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-07,91.82
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-08,91.7
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-09,91.9
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-10,91.99
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-11,91.98
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-12,90.03
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-13,88.32
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-14,90.02
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-15,89.95
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-16,89.76
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-17,89.48
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-18,89.46
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-19,88.18
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-20,86.73
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-21,83.32
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,share,2026-12-22,6.39
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-01,89.49
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-02,94.39
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-03,94.8
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-04,95.78
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-05,92.33
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-06,88.34
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-07,91.84
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-08,91.72
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-09,91.93
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-10,92.02
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-11,92.01
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-12,90.06
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-13,88.35
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-14,90.06
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-15,90.0
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-16,89.81
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-17,89.54
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-18,89.55
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-19,88.29
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-20,87.0
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-21,87.55
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Celsius,yoy,2026-12-22,83.25
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-01,37.34
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-02,37.24
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-02,37.23
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-03,37.17
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-04,36.98
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-05,36.7
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-06,36.59
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-06,36.58
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-07,36.68
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-08,36.71
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-09,36.77
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-10,36.78
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-11,36.76
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-11,36.75
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-12,36.64
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-13,36.59
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-13,36.58
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-14,36.64
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-15,36.67
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-16,36.71
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-16,36.7
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-17,36.72
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-18,36.71
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-19,36.64
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-20,36.6
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-21,36.6
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-01,108.16
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-02,113.94
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-03,114.95
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-04,116.37
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-05,111.26
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-06,106.59
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-07,111.11
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-08,110.75
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-09,111.0
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-10,111.23
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-11,111.5
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-12,108.95
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-13,106.81
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-14,109.04
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-15,108.93
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-16,108.77
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-17,108.55
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-18,108.61
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-19,106.89
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-20,105.26
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-21,101.27
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-19,36.63
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-20,36.59
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-21,36.63
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,share,2026-12-22,36.63
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-01,108.17
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-02,113.95
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-03,114.96
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-04,116.38
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-05,111.28
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-06,106.61
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-07,111.13
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-08,110.76
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-09,111.01
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-10,111.25
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-11,111.51
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-12,108.97
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-13,106.83
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-14,109.06
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-15,108.96
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-16,108.81
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-17,108.61
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-18,108.69
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-19,106.99
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-20,105.53
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-21,106.46
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Monster Energy Drinks,yoy,2026-12-22,101.27
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,share,2026-12-01,40.81
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,share,2026-12-02,40.87
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,share,2026-12-03,40.98
@@ -8598,29 +8794,31 @@ f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,share,2026-12-16,41.41
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,share,2026-12-17,41.41
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,share,2026-12-18,41.47
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,share,2026-12-19,41.56
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,share,2026-12-20,41.57
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,share,2026-12-21,41.57
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-01,108.35
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-02,114.12
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-03,115.41
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-04,117.93
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-05,113.31
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-06,107.62
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-07,111.35
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-08,111.35
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-09,111.57
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-10,111.96
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-11,112.62
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-12,110.41
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-13,107.78
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-14,109.53
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-15,109.56
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-16,109.45
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-17,109.39
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-18,109.7
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-19,108.26
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-20,106.36
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-21,102.21
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,share,2026-12-20,41.58
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,share,2026-12-21,41.55
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,share,2026-12-22,41.55
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-01,108.36
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-02,114.13
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-03,115.43
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-04,117.95
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-05,113.33
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-06,107.64
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-07,111.37
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-08,111.37
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-09,111.59
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-10,111.99
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-11,112.64
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-12,110.43
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-13,107.81
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-14,109.57
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-15,109.6
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-16,109.5
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-17,109.46
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-18,109.8
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-19,108.39
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-20,106.68
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-21,107.33
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Red Bull,yoy,2026-12-22,102.27
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,share,2026-12-01,2.62
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,share,2026-12-02,2.63
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,share,2026-12-03,2.6
@@ -8642,27 +8840,29 @@ f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,share,2026-12-18,2.55
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,share,2026-12-19,2.54
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,share,2026-12-20,2.54
 f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,share,2026-12-21,2.54
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-01,90.74
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-02,95.28
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-03,96.25
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-04,97.35
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-05,93.04
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-06,90.56
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-07,94.68
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-08,94.49
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-09,94.64
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-10,94.91
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-11,94.71
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-12,92.47
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-13,91.13
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-14,93.11
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-15,92.69
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-16,92.52
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-17,92.31
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-18,92.24
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-19,90.87
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-20,89.78
-f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-21,86.43
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,share,2026-12-22,2.54
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-01,90.75
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-02,95.29
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-03,96.26
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-04,97.36
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-05,93.06
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-06,90.57
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-07,94.7
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-08,94.51
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-09,94.65
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-10,94.92
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-11,94.73
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-12,92.49
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-13,91.15
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-14,93.15
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-15,92.74
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-16,92.59
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-17,92.4
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-18,92.36
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-19,91.01
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-20,90.09
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-21,90.89
+f7fdd0ad-b7a5-4000-9df7-5ab9f8079ec0,Rockstar Energy,yoy,2026-12-22,86.35
 fa081322-054f-4c6a-89d5-267134dd9f38,BP (British Petroleum),share,2026-12-01,41.24
 fa081322-054f-4c6a-89d5-267134dd9f38,BP (British Petroleum),share,2026-12-02,41.99
 fa081322-054f-4c6a-89d5-267134dd9f38,BP (British Petroleum),share,2026-12-03,42.16
@@ -8967,6 +9167,7 @@ fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Supplies Plus,share,2026-12-13,14.23
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Supplies Plus,share,2026-12-14,14.2
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Supplies Plus,share,2026-12-15,14.2
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Supplies Plus,share,2026-12-16,14.21
+fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Supplies Plus,share,2026-12-17,14.21
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Supplies Plus,yoy,2026-12-01,93.35
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Supplies Plus,yoy,2026-12-02,97.03
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Supplies Plus,yoy,2026-12-03,97.66
@@ -8983,6 +9184,7 @@ fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Supplies Plus,yoy,2026-12-13,97.63
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Supplies Plus,yoy,2026-12-14,97.41
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Supplies Plus,yoy,2026-12-15,97.43
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Supplies Plus,yoy,2026-12-16,96.92
+fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Pet Supplies Plus,yoy,2026-12-17,96.65
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,PetSmart,share,2026-12-01,52.94
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,PetSmart,share,2026-12-02,52.44
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,PetSmart,share,2026-12-03,52.33
@@ -8999,6 +9201,7 @@ fc5db8f2-19e0-4e26-bf2c-77a935aba77a,PetSmart,share,2026-12-13,53.07
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,PetSmart,share,2026-12-14,53.06
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,PetSmart,share,2026-12-15,53.03
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,PetSmart,share,2026-12-16,52.97
+fc5db8f2-19e0-4e26-bf2c-77a935aba77a,PetSmart,share,2026-12-17,52.93
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,PetSmart,yoy,2026-12-01,94.37
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,PetSmart,yoy,2026-12-02,96.99
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,PetSmart,yoy,2026-12-03,98.68
@@ -9015,6 +9218,7 @@ fc5db8f2-19e0-4e26-bf2c-77a935aba77a,PetSmart,yoy,2026-12-13,101.4
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,PetSmart,yoy,2026-12-14,99.57
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,PetSmart,yoy,2026-12-15,99.24
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,PetSmart,yoy,2026-12-16,98.89
+fc5db8f2-19e0-4e26-bf2c-77a935aba77a,PetSmart,yoy,2026-12-17,98.93
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Petco,share,2026-12-01,32.44
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Petco,share,2026-12-02,32.95
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Petco,share,2026-12-03,33.05
@@ -9031,6 +9235,7 @@ fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Petco,share,2026-12-13,32.71
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Petco,share,2026-12-14,32.74
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Petco,share,2026-12-15,32.77
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Petco,share,2026-12-16,32.81
+fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Petco,share,2026-12-17,32.86
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Petco,yoy,2026-12-01,94.74
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Petco,yoy,2026-12-02,98.2
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Petco,yoy,2026-12-03,99.88
@@ -9047,6 +9252,7 @@ fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Petco,yoy,2026-12-13,101.92
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Petco,yoy,2026-12-14,100.65
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Petco,yoy,2026-12-15,100.66
 fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Petco,yoy,2026-12-16,100.36
+fc5db8f2-19e0-4e26-bf2c-77a935aba77a,Petco,yoy,2026-12-17,100.45
 fe65d643-559b-4fa8-abb2-b3a82980d2a5,Best Buy Co,share,2026-12-01,4.96
 fe65d643-559b-4fa8-abb2-b3a82980d2a5,Best Buy Co,share,2026-12-02,4.08
 fe65d643-559b-4fa8-abb2-b3a82980d2a5,Best Buy Co,share,2026-12-03,3.67

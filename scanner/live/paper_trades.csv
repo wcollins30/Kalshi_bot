@@ -608,3 +608,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-22T06:32:01+00:00,KXRAIN,KXRAIN-26DEC22,KXRAIN-26DEC22-STL,"Will it rain in St. Louis on Dec 22, 2026?",NO,0.72,13,0.19,9.55,52.0,0.03,23.5,open,,,,15,0.0,76,41
 2026-12-22T07:02:01+00:00,KXRAIN,KXRAIN-26DEC22,KXRAIN-26DEC22-PHX,"Will it rain in Phoenix on Dec 22, 2026?",NO,0.91,10,0.06,9.16,11.0,0.01,24.0,open,,,,8,0.0,4,6
 2026-12-22T07:02:01+00:00,KXRAIN,KXRAIN-26DEC22,KXRAIN-26DEC22-ABQ,"Will it rain in Albuquerque on Dec 22, 2026?",YES,0.79,12,0.14,9.62,540.0,0.01,24.0,open,,,,43,0.7,,
+2026-12-22T07:17:01+00:00,KXRAIN,KXRAIN-26DEC22,KXRAIN-26DEC22-SGF,"Will it rain in Springfield on Dec 22, 2026?",YES,0.72,13,0.19,9.55,300.0,0.01,22.7,open,,,,39,0.0,99,61

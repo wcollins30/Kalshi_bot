@@ -1828,7 +1828,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-21T18:17,2026-12-21T22:32,7651
 Polymarket favorite,Polymarket: sports v3,2026-12-21T18:17,2026-12-22T00:47,7651500,San Diego State Aztecs vs. Saint Louis Billikens (W),0,San Diego State Aztecs,0.79,12,9.61,2.2,settled,San Diego State Aztecs,1,2.39
 Gas trader,Gas state change,2026-12-21T19:01,2026-12-22T13:46,KXAAAGASCDCO-26DEC22-SD,:: Above $2.9588 through $2.9688/gal,NO,NO,0.95,10,9.54,,settled,no,1,0.46
 Polymarket favorite,Polymarket: sports v3,2026-12-21T19:02,2026-12-22T21:32,7673555,Western Kentucky Hilltoppers vs. Tulane Green Wave,0,Western Kentucky Hilltoppers,0.81,12,9.83,22.0,settled,Western Kentucky Hilltoppers,1,2.17
-Polymarket favorite,Polymarket: sports v3,2026-12-21T19:02,,7673560,Colgate Raiders vs. Clemson Tigers,1,Clemson Tigers,0.92,10,9.24,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-21T19:02,2026-12-22T23:17,7673560,Colgate Raiders vs. Clemson Tigers,1,Clemson Tigers,0.92,10,9.24,24.0,settled,Clemson Tigers,1,0.76
 Gas trader,Gas state change,2026-12-21T19:16,2026-12-22T09:16,KXAAAGASCDNY-26DEC22-MC,:: Above $3.6126 and below $3.6226/gal,NO,NO,0.97,10,9.73,,settled,no,1,0.27
 Polymarket favorite,Polymarket: tech,2026-12-21T19:17,2026-12-21T21:47,7404141,"Will the next Claude Opus model (5.6+) be released on December 21, 2026?",YES,Yes,0.896,11,9.91,9.7,settled,Yes,1,1.09
 Gas trader,Gas state change,2026-12-21T19:31,2026-12-22T09:16,KXAAAGASCDUT-26DEC22-LD,:: $3.0538/gal or less,NO,NO,0.9,11,9.97,,settled,no,1,1.03

@@ -1936,3 +1936,6 @@ Favorite rule,Rain,2026-12-22T07:02,,KXRAIN-26DEC22-PHX,"Will it rain in Phoenix
 Favorite rule,Rain,2026-12-22T07:02,,KXRAIN-26DEC22-ABQ,"Will it rain in Albuquerque on Dec 22, 2026?",YES,Rain,0.79,12,9.62,24.0,open,,,
 Rain storm filter,Rain,2026-12-22T07:03,,KXRAIN-26DEC22-PHX,Rain in PHX on 2026-12-22,NO,No rain,0.92,10,9.26,23.9,open,,,
 Favorite rule,Rain,2026-12-22T07:17,,KXRAIN-26DEC22-SGF,"Will it rain in Springfield on Dec 22, 2026?",YES,Rain,0.72,13,9.55,22.7,open,,,
+Favorite rule,Rain,2026-12-22T08:02,,KXRAIN-26DEC22-SEA,"Will it rain in Seattle on Dec 22, 2026?",NO,No rain,0.89,11,9.87,24.0,open,,,
+Favorite rule,Rain,2026-12-22T08:02,,KXRAIN-26DEC22-SATX,"Will it rain in San Antonio on Dec 22, 2026?",NO,No rain,0.7,14,10.01,22.0,open,,,
+Rain storm filter,Rain,2026-12-22T08:02,,KXRAIN-26DEC22-SEA,Rain in SEA on 2026-12-22,NO,No rain,0.89,11,9.87,24.0,open,,,

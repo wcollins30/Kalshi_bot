@@ -1867,13 +1867,13 @@ Polymarket favorite,Polymarket: sports v3,2026-12-21T20:18,,4518306,Leyton Orien
 Gas trader,Gas state change,2026-12-21T21:01,,KXAAAGASCDCO-26DEC22-SI,:: $2.9788 to below $2.9888/gal,NO,NO,0.91,10,9.16,,open,,,
 Gas trader,Gas state change,2026-12-21T21:01,,KXAAAGASCDCO-26DEC22-LI,:: $2.9888/gal or more,YES,YES,0.95,10,9.54,,open,,,
 Gas trader,Gas state change,2026-12-21T21:01,,KXAAAGASCDGA-26DEC22-LI,:: $2.8641/gal or more,NO,NO,0.98,10,9.82,,open,,,
-Gas trader,Gas state change,2026-12-21T21:01,,KXAAAGASCDIA-26DEC22-SI,:: $2.8606 to below $2.8706/gal,NO,NO,0.98,10,9.82,,open,,,
-Gas trader,Gas state change,2026-12-21T21:01,,KXAAAGASCDIA-26DEC22-MC,:: Above $2.8506 and below $2.8606/gal,NO,NO,0.94,10,9.44,,open,,,
+Gas trader,Gas state change,2026-12-21T21:01,2026-12-22T09:46,KXAAAGASCDIA-26DEC22-SI,:: $2.8606 to below $2.8706/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
+Gas trader,Gas state change,2026-12-21T21:01,2026-12-22T09:46,KXAAAGASCDIA-26DEC22-MC,:: Above $2.8506 and below $2.8606/gal,NO,NO,0.94,10,9.44,,settled,no,1,0.56
 Gas trader,Gas state change,2026-12-21T21:01,2026-12-22T09:01,KXAAAGASCDIN-26DEC22-MC,:: Above $3.4556 and below $3.4656/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-21T21:01,2026-12-22T09:01,KXAAAGASCDKY-26DEC22-SD,:: Above $2.9208 through $2.9308/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-21T21:01,2026-12-22T09:01,KXAAAGASCDKY-26DEC22-LD,:: $2.9208/gal or less,NO,NO,0.95,10,9.54,,settled,no,1,0.46
 Gas trader,Gas state change,2026-12-21T21:01,2026-12-22T09:01,KXAAAGASCDMI-26DEC22-LD,:: $3.3389/gal or less,NO,NO,0.98,10,9.82,,settled,no,1,0.18
-Gas trader,Gas state change,2026-12-21T21:01,,KXAAAGASCDMS-26DEC22-LI,:: $3.0737/gal or more,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-21T21:01,2026-12-22T09:46,KXAAAGASCDMS-26DEC22-LI,:: $3.0737/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-21T21:01,2026-12-22T09:01,KXAAAGASCDNH-26DEC22-MC,:: Above $3.3527 and below $3.3627/gal,NO,NO,0.92,10,9.26,,settled,no,1,0.74
 Gas trader,Gas state change,2026-12-21T21:01,2026-12-22T09:16,KXAAAGASCDNM-26DEC22-SD,:: Above $3.1066 through $3.1166/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-21T21:01,2026-12-22T09:16,KXAAAGASCDTN-26DEC22-SI,:: $3.0218 to below $3.0318/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
@@ -1885,11 +1885,11 @@ Gas trader,Gas state change,2026-12-21T21:01,,KXAAAGASCDWV-26DEC22-SI,:: $3.2962
 Gas trader,Gas state change,2026-12-21T21:01,,KXAAAGASCDWV-26DEC22-MC,:: Above $3.2862 and below $3.2962/gal,NO,NO,0.98,10,9.82,,open,,,
 Gas trader,Gas state change,2026-12-21T21:01,,KXAAAGASCDWY-26DEC22-MC,:: Above $3.1880 and below $3.1980/gal,NO,NO,0.92,10,9.26,,open,,,
 Favorite rule,KXTRUMPACTD,2026-12-21T21:02,,KXTRUMPACTD-26DEC21-YES,"Will Trump issue a presidential action on Dec 21, 2026?",NO,NO,0.8,12,9.74,18.0,open,,,
-Gas trader,Gas state change,2026-12-21T21:16,,KXAAAGASCDIA-26DEC22-LI,:: $2.8706/gal or more,NO,NO,0.91,10,9.16,,open,,,
+Gas trader,Gas state change,2026-12-21T21:16,2026-12-22T09:46,KXAAAGASCDIA-26DEC22-LI,:: $2.8706/gal or more,NO,NO,0.91,10,9.16,,settled,no,1,0.84
 Gas trader,Gas state change,2026-12-21T21:16,,KXAAAGASCDIL-26DEC22-MC,:: Above $3.5578 and below $3.5678/gal,NO,NO,0.93,10,9.35,,open,,,
 Gas trader,Gas state change,2026-12-21T21:16,,KXAAAGASCDIL-26DEC22-LI,:: $3.5778/gal or more,NO,NO,0.98,10,9.82,,open,,,
 Gas trader,Gas state change,2026-12-21T21:16,2026-12-22T09:16,KXAAAGASCDTX-26DEC22-MC,:: Above $2.9146 and below $2.9246/gal,NO,NO,0.96,10,9.63,,settled,no,1,0.37
-Gas trader,Gas state change,2026-12-21T21:31,,KXAAAGASCDHI-26DEC22-LI,:: $5.5213/gal or more,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-21T21:31,2026-12-22T09:46,KXAAAGASCDHI-26DEC22-LI,:: $5.5213/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-21T21:31,,KXAAAGASCDRI-26DEC22-SI,:: $3.3505 to below $3.3605/gal,NO,NO,0.94,10,9.44,,open,,,
 Gas trader,Gas state change,2026-12-21T21:31,,KXAAAGASCDRI-26DEC22-LI,:: $3.3605/gal or more,NO,NO,0.98,10,9.82,,open,,,
 Gas trader,Gas state change,2026-12-21T21:46,2026-12-22T09:01,KXAAAGASCDKY-26DEC22-LI,:: $2.9508/gal or more,YES,YES,0.96,10,9.63,,settled,yes,1,0.37

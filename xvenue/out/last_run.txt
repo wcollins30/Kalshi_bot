@@ -1,3 +1,3 @@
-2026-12-22T01:57+00:00 polymarket=17686 kalshi=12809 pairs=24 locked_edge>0=1
+2026-12-22T04:46+00:00 polymarket=17413 kalshi=11607 pairs=23 locked_edge>0=4
 sample kalshi: Pittsburgh wins Pittsburgh || Carolina wins Carolina || Tampa Bay wins Tampa Bay || Atlanta wins Atlanta || Washington wins Washington
-sample polymarket: Patriots vs. Chiefs  || Exact Margin: Patriots by 1-6 Exact Margin: Patriots by 1-6 || Exact Margin: Chiefs by 1-6 Exact Margin: Chiefs by 1-6 || Spread: Patriots (-1.5) Spread -1.5 || Spread: Patriots (-2.5) Spread -2.5
+sample polymarket: Exact Margin: Patriots by 1-6 Exact Margin: Patriots by 1-6 || Patriots Total Touchdowns: O/U 1.5 Patriots Total Touchdowns: O/U 1.5 || Pacers vs. Lakers  || Spread: Lakers (-9.5) Spread -9.5 || Pacers vs. Lakers: O/U 227.5 O/U 227.5

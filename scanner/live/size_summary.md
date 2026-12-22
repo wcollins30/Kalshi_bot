@@ -1,8 +1,8 @@
 # Bet size test: what if the paper bets were bigger? (PAPER, data only)
 
-Updated 2026-12-22T18:02+00:00. Each paper bet is re-priced at $25/$50/$100 from the live order book.
+Updated 2026-12-22T18:17+00:00. Each paper bet is re-priced at $25/$50/$100 from the live order book.
 - **One-shot**: buy it all at once, walking up the book. **Split**: take at most half the best-price depth per 15-min check, only within 1c of the signal price, for up to ~2 hours.
-- Bets logged: 641 (43 open, 598 settled).
+- Bets logged: 641 (37 open, 604 settled).
 
 ## Fills (all logged bets)
 
@@ -26,7 +26,7 @@ Updated 2026-12-22T18:02+00:00. Each paper bet is re-priced at $25/$50/$100 from
 |---|---|---|---|---|---|---|---|---|
 | KXRAIN | 247 | $+84.67 (+3.5%) | $+221.30 (+3.7%) | $+223.34 (+3.7%) | $+439.30 (+3.6%) | $+442.88 (+3.8%) | $+782.53 (+3.2%) | $+718.00 (+3.3%) |
 | KXTSAD | 26 | $-4.15 (-1.6%) | $-11.15 (-1.7%) | $-1.76 (-0.3%) | $-29.17 (-2.3%) | $-8.07 (-0.7%) | $-82.40 (-3.2%) | $-8.61 (-0.4%) |
-| KXTRUMPAPPROVE | 106 | $-13.41 (-1.3%) | $-33.33 (-1.3%) | $-30.42 (-1.2%) | $-81.13 (-1.6%) | $-21.87 (-0.4%) | $-202.04 (-1.9%) | $+16.85 (+0.2%) |
+| KXTRUMPAPPROVE | 112 | $-18.25 (-1.7%) | $-47.14 (-1.7%) | $-44.19 (-1.6%) | $-109.85 (-2.0%) | $-49.17 (-0.9%) | $-264.11 (-2.4%) | $-37.53 (-0.4%) |
 | KXDIESELD | 72 | $-7.44 (-1.1%) | $-14.91 (-0.8%) | $-14.61 (-0.8%) | $-30.00 (-0.8%) | $-38.41 (-1.1%) | $-63.16 (-0.9%) | $-89.41 (-1.3%) |
 | KXTSAW | 5 | $-6.70 (-13.8%) | $-15.68 (-12.8%) | $-15.68 (-12.8%) | $-31.91 (-12.9%) | $-31.92 (-12.9%) | $-63.96 (-12.8%) | $-63.51 (-12.8%) |
 | KXRAIN (storm filter) | 108 | $+29.36 (+2.8%) | $+76.16 (+2.9%) | $+71.13 (+2.7%) | $+152.47 (+2.9%) | $+144.65 (+2.8%) | $+288.65 (+2.7%) | $+283.62 (+2.9%) |
@@ -35,27 +35,27 @@ Updated 2026-12-22T18:02+00:00. Each paper bet is re-priced at $25/$50/$100 from
 | KXTRUMPACTD | 3 | $-5.41 (-18.4%) | $-13.62 (-18.5%) | $-14.09 (-19.0%) | $-27.37 (-18.4%) | $-28.08 (-18.8%) | $-65.99 (-23.2%) | $-21.46 (-8.1%) |
 | KXALBUMEQUIV | 14 | $+5.13 (+3.8%) | $+13.11 (+3.8%) | $+13.34 (+3.9%) | $+25.66 (+3.8%) | $+26.65 (+4.0%) | $+49.03 (+3.9%) | $+52.57 (+4.0%) |
 | KXYTVIEWSW | 3 | $-19.08 (-65.6%) | $-47.68 (-65.6%) | $-47.68 (-65.6%) | $-97.27 (-66.0%) | $-97.27 (-66.0%) | $-196.96 (-66.1%) | $-196.46 (-66.0%) |
-| **All** | 598 | $+61.03 (+1.1%) | $+169.74 (+1.2%) | $+179.61 (+1.2%) | $+309.95 (+1.1%) | $+380.62 (+1.3%) | $+421.93 (+0.7%) | $+661.92 (+1.2%) |
+| **All** | 604 | $+56.19 (+1.0%) | $+155.93 (+1.1%) | $+165.84 (+1.1%) | $+281.23 (+0.9%) | $+353.32 (+1.2%) | $+359.86 (+0.6%) | $+607.54 (+1.1%) |
 
 ## Entry timing (same bets, $10, entered closer to the close)
 
 | Entered | Bets placed | Won | P&L | Return |
 |---|---|---|---|---|
-| As now (first chance, up to 24h) | 595 | 538 | $+80.11 | +1.4% |
-| 12h before close | 319 | 287 | $+5.40 | +0.2% |
-| 6h before close | 216 | 193 | $-59.65 | -2.9% |
-| 2h before close | 114 | 103 | $-23.98 | -2.2% |
+| As now (first chance, up to 24h) | 601 | 543 | $+75.27 | +1.3% |
+| 12h before close | 324 | 291 | $-3.14 | -0.1% |
+| 6h before close | 221 | 197 | $-68.38 | -3.2% |
+| 2h before close | 118 | 106 | $-31.74 | -2.8% |
 
-Only bets logged after Dec 5 with all three checkpoints (595 so far). 'late' entries keep their real price.
+Only bets logged after Dec 5 with all three checkpoints (601 so far). 'late' entries keep their real price.
 
 ## Rule variants (favorite rule, settled bets, $10 each)
 
 | Rule | Bets | Won | P&L | Return |
 |---|---|---|---|---|
-| Current rule (ex Truth Social) | 577 | 522 | $+105.16 | +1.9% |
-| Price 80-95c only | 249 | 230 | $+75.33 | +3.2% |
-| Rain: 'no rain' only | 458 | 414 | $+51.79 | +1.2% |
-| One bet per event on clustered markets | 473 | 426 | $+115.34 | +2.5% |
+| Current rule (ex Truth Social) | 583 | 527 | $+100.32 | +1.8% |
+| Price 80-95c only | 251 | 231 | $+67.20 | +2.8% |
+| Rain: 'no rain' only | 464 | 419 | $+46.95 | +1.0% |
+| One bet per event on clustered markets | 474 | 427 | $+115.61 | +2.5% |
 | All three filters | 153 | 138 | $+17.41 | +1.2% |
 
 Slip = average price paid above the signal price, in cents (the edge is only ~3-4c, so 1-2c of slip is a lot).

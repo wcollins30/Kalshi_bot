@@ -1947,3 +1947,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-22T10:47,,4519397,Mansfield To
 Favorite rule,Rain,2026-12-22T12:17,,KXRAIN-26DEC22-MIN,"Will it rain in Minneapolis on Dec 22, 2026?",NO,No rain,0.74,13,9.8,17.7,open,,,
 Rain storm filter,Rain,2026-12-22T12:32,,KXRAIN-26DEC22-STL,Rain in STL on 2026-12-22,NO,No rain,0.79,12,9.62,17.5,open,,,
 Favorite rule,Diesel,2026-12-22T13:02,,KXDIESELD-26DEC23-T4.995,"Will Diesel Price on December 23, 2026 be above $4.995?",YES,YES,0.97,10,9.73,15.9,open,,,
+Favorite rule,Diesel,2026-12-22T13:17,,KXDIESELD-26DEC23-T5.030,"Will Diesel Price on December 23, 2026 be above $5.030?",NO,NO,0.97,10,9.73,15.7,open,,,
+Favorite rule,Diesel,2026-12-22T13:17,,KXDIESELD-26DEC23-T5.025,"Will Diesel Price on December 23, 2026 be above $5.025?",NO,NO,0.95,10,9.54,15.7,open,,,
+Favorite rule,Diesel,2026-12-22T13:17,,KXDIESELD-26DEC23-T5.020,"Will Diesel Price on December 23, 2026 be above $5.020?",NO,NO,0.91,10,9.16,15.7,open,,,
+Favorite rule,Diesel,2026-12-22T13:17,,KXDIESELD-26DEC23-T5.015,"Will Diesel Price on December 23, 2026 be above $5.015?",NO,NO,0.8,12,9.74,15.7,open,,,

@@ -1651,7 +1651,7 @@ Rain storm filter,Rain,2026-12-20T06:03,2026-12-21T13:02,KXRAIN-26DEC20-MIN,Rain
 Rain storm filter,Rain,2026-12-20T06:03,2026-12-21T13:02,KXRAIN-26DEC20-CLL,Rain in CLL on 2026-12-20,NO,No rain,0.85,11,9.45,23.9,settled,no,1,1.55
 Favorite rule,Rain,2026-12-20T06:17,2026-12-21T13:02,KXRAIN-26DEC20-CLL,"Will it rain in College Station on Dec 20, 2026?",NO,No rain,0.88,11,9.77,23.7,settled,no,1,1.23
 Favorite rule,Rain,2026-12-20T07:32,2026-12-21T13:02,KXRAIN-26DEC20-DTW,"Will it rain in Detroit on Dec 20, 2026?",NO,No rain,0.71,14,10.15,21.5,settled,no,1,3.85
-Polymarket favorite,Polymarket: culture,2026-12-20T07:48,,7511043,"Will ""Dune: Part Three"" + ""Avengers: Doomsday"" Combined Opening Weekend Box Office be between 400m and 450m?",YES,Yes,0.952,10,9.52,4.2,open,,,
+Polymarket favorite,Polymarket: culture,2026-12-20T07:48,2026-12-23T19:32,7511043,"Will ""Dune: Part Three"" + ""Avengers: Doomsday"" Combined Opening Weekend Box Office be between 400m and 450m?",YES,Yes,0.952,10,9.52,4.2,settled,Yes,1,0.48
 Favorite rule,Rain,2026-12-20T08:02,2026-12-21T15:17,KXRAIN-26DEC20-SAN,"Will it rain in San Diego on Dec 20, 2026?",NO,No rain,0.92,10,9.26,24.0,settled,no,1,0.74
 Favorite rule,Rain,2026-12-20T08:02,2026-12-21T15:17,KXRAIN-26DEC20-LAX,"Will it rain in Los Angeles on Dec 20, 2026?",NO,No rain,0.85,11,9.45,24.0,settled,no,1,1.55
 Rain storm filter,Rain,2026-12-20T08:02,2026-12-21T15:17,KXRAIN-26DEC20-LAX,Rain in LAX on 2026-12-20,NO,No rain,0.85,11,9.45,24.0,settled,no,1,1.55
@@ -2126,3 +2126,4 @@ Favorite rule,Trump approval,2026-12-23T18:17,,KXTRUMPAPPROVE-26DEC24-E38.0,"Wil
 Polymarket favorite,Polymarket: sports v3,2026-12-23T18:32,,7712831,Spread: UTSA (-0.5),1,Air Force,0.77,12,9.38,4.0,open,,,
 Favorite rule,Trump approval,2026-12-23T19:02,,KXTRUMPAPPROVE-26DEC24-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 24, 2026?",NO,NO,0.83,12,10.08,22.9,open,,,
 Favorite rule,Trump approval,2026-12-23T19:02,,KXTRUMPAPPROVE-26DEC24-E37.5,"Will Trump's RCP approval average be exactly 37.5 on Dec 24, 2026?",NO,NO,0.98,10,9.82,22.9,open,,,
+Gas trader,Gas state change,2026-12-23T19:16,,KXAAAGASCDWA-26DEC24-LI,:: $4.1240/gal or more,NO,NO,0.98,10,9.82,,open,,,

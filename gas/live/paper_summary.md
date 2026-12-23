@@ -1,16 +1,22 @@
 # Gas favorite strategy: live PAPER results
 
-Updated 2026-12-23 15:46 ET. Fake money, real live prices. $10 per trade.
+Updated 2026-12-23 16:01 ET. Fake money, real live prices. $10 per trade.
 
 - Settled: 162 trades, won 154 (95.1%), P&L $1.69 (+0.1% of money risked)
 - Backtest expectation: roughly +2% to +5% of money risked, win rate ~94-97%
   - daily_evening: 35 trades, won 31, P&L $-11.92
   - state_change_12h: 122 trades, won 119, P&L $18.76
   - weekly_last24h: 5 trades, won 4, P&L $-5.15
-- Open: 3 trades, $28.71 at risk
+- Open: 9 trades, $86.22 at risk
 
 | Opened (ET) | Strategy | Market | Side | Price | Contracts | Result | P&L |
 |---|---|---|---|---|---|---|---|
+| 12-23 16:01 | state_change_12h | KXAAAGASCDAK-26DEC24-SI :: $3.8725 to below $3.8825/gal | NO | 95c | 10 | open |  |
+| 12-23 16:01 | state_change_12h | KXAAAGASCDAK-26DEC24-LI :: $3.8825/gal or more | NO | 96c | 10 | open |  |
+| 12-23 16:01 | state_change_12h | KXAAAGASCDND-26DEC24-LD :: $3.0331/gal or less | NO | 96c | 10 | open |  |
+| 12-23 16:01 | state_change_12h | KXAAAGASCDNM-26DEC24-LD :: $3.2553/gal or less | NO | 93c | 10 | open |  |
+| 12-23 16:01 | state_change_12h | KXAAAGASCDOK-26DEC24-SD :: Above $2.8555 through $2.8655/gal | NO | 95c | 10 | open |  |
+| 12-23 16:01 | state_change_12h | KXAAAGASCDOK-26DEC24-LD :: $2.8555/gal or less | NO | 98c | 10 | open |  |
 | 12-23 14:46 | state_change_12h | KXAAAGASCDHI-26DEC24-LI :: $5.5035/gal or more | NO | 93c | 10 | open |  |
 | 12-23 14:46 | state_change_12h | KXAAAGASCDHI-26DEC24-LD :: $5.4735/gal or less | NO | 95c | 10 | open |  |
 | 12-23 14:16 | state_change_12h | KXAAAGASCDWA-26DEC24-LI :: $4.1240/gal or more | NO | 98c | 10 | open |  |
@@ -65,9 +71,3 @@ Updated 2026-12-23 15:46 ET. Fake money, real live prices. $10 per trade.
 | 12-21 16:01 | state_change_12h | KXAAAGASCDMI-26DEC22-LD :: $3.3389/gal or less | NO | 98c | 10 | no | 0.18 |
 | 12-21 16:01 | state_change_12h | KXAAAGASCDMS-26DEC22-LI :: $3.0737/gal or more | NO | 98c | 10 | no | 0.18 |
 | 12-21 16:01 | state_change_12h | KXAAAGASCDNH-26DEC22-MC :: Above $3.3527 and below $3.3627/gal | NO | 92c | 10 | no | 0.74 |
-| 12-21 16:01 | state_change_12h | KXAAAGASCDNM-26DEC22-SD :: Above $3.1066 through $3.1166/gal | NO | 98c | 10 | no | 0.18 |
-| 12-21 16:01 | state_change_12h | KXAAAGASCDTN-26DEC22-SI :: $3.0218 to below $3.0318/gal | NO | 98c | 10 | no | 0.18 |
-| 12-21 16:01 | state_change_12h | KXAAAGASCDTN-26DEC22-LI :: $3.0318/gal or more | NO | 98c | 10 | no | 0.18 |
-| 12-21 16:01 | state_change_12h | KXAAAGASCDUT-26DEC22-LI :: $3.0838/gal or more | YES | 92c | 10 | yes | 0.74 |
-| 12-21 16:01 | state_change_12h | KXAAAGASCDVA-26DEC22-SI :: $3.2971 to below $3.3071/gal | NO | 98c | 10 | no | 0.18 |
-| 12-21 16:01 | state_change_12h | KXAAAGASCDVT-26DEC22-LI :: $3.5822/gal or more | NO | 98c | 10 | no | 0.18 |

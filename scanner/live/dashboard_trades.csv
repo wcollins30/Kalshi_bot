@@ -2130,3 +2130,4 @@ Gas trader,Gas state change,2026-12-23T19:16,,KXAAAGASCDWA-26DEC24-LI,:: $4.1240
 Gas trader,Gas state change,2026-12-23T19:46,,KXAAAGASCDHI-26DEC24-LI,:: $5.5035/gal or more,NO,NO,0.93,10,9.35,,open,,,
 Gas trader,Gas state change,2026-12-23T19:46,,KXAAAGASCDHI-26DEC24-LD,:: $5.4735/gal or less,NO,NO,0.95,10,9.54,,open,,,
 Favorite rule,Trump approval,2026-12-23T20:02,,KXTRUMPAPPROVE-26DEC24-E37.9,"Will Trump's RCP approval average be exactly 37.9 on Dec 24, 2026?",NO,NO,0.94,10,9.44,21.9,open,,,
+Favorite rule,Trump approval,2026-12-23T20:47,,KXTRUMPAPPROVE-26DEC24-E37.6,"Will Trump's RCP approval average be exactly 37.6 on Dec 24, 2026?",NO,NO,0.96,10,9.63,21.2,open,,,

@@ -2084,3 +2084,8 @@ Rain storm filter,Rain,2026-12-23T05:02,,KXRAIN-26DEC23-PVD,Rain in PVD on 2026-
 Rain storm filter,Rain,2026-12-23T05:02,,KXRAIN-26DEC23-BOS,Rain in BOS on 2026-12-23,NO,No rain,0.97,10,9.73,24.0,open,,,
 Favorite rule,Rain,2026-12-23T05:17,,KXRAIN-26DEC23-BOS,"Will it rain in Boston on Dec 23, 2026?",NO,No rain,0.97,10,9.73,23.7,open,,,
 Favorite rule,Rain,2026-12-23T05:32,,KXRAIN-26DEC23-WPB,"Will it rain in West Palm Beach on Dec 23, 2026?",NO,No rain,0.72,13,9.55,23.5,open,,,
+Favorite rule,Rain,2026-12-23T06:02,,KXRAIN-26DEC23-SATX,"Will it rain in San Antonio on Dec 23, 2026?",YES,Rain,0.73,13,9.67,24.0,open,,,
+Favorite rule,Rain,2026-12-23T06:02,,KXRAIN-26DEC23-HOU,"Will it rain in Houston on Dec 23, 2026?",YES,Rain,0.98,10,9.82,24.0,open,,,
+Favorite rule,Rain,2026-12-23T06:02,,KXRAIN-26DEC23-DAL,"Will it rain in Dallas on Dec 23, 2026?",NO,No rain,0.96,10,9.63,24.0,open,,,
+Favorite rule,Rain,2026-12-23T06:02,,KXRAIN-26DEC23-CLL,"Will it rain in College Station on Dec 23, 2026?",YES,Rain,0.97,10,9.73,24.0,open,,,
+Rain storm filter,Rain,2026-12-23T06:02,,KXRAIN-26DEC23-DAL,Rain in DAL on 2026-12-23,NO,No rain,0.96,10,9.63,24.0,open,,,

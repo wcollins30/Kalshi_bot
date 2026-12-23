@@ -1959,7 +1959,7 @@ Favorite rule,Diesel,2026-12-22T16:47,,KXDIESELD-26DEC23-T4.990,"Will Diesel Pri
 Favorite rule,Rain,2026-12-22T17:02,,KXRAIN-26DEC22-MKE,"Will it rain in Milwaukee on Dec 22, 2026?",NO,No rain,0.72,13,9.55,13.0,open,,,
 Favorite rule,Rain,2026-12-22T17:17,,KXRAIN-26DEC22-AUS,"Will it rain in Austin on Dec 22, 2026?",NO,No rain,0.71,14,10.15,12.7,open,,,
 Polymarket favorite,Polymarket: no fee,2026-12-22T18:47,,7503886,"US x Iran effective ceasefire continues through December 22, 2026?",YES,Yes,0.928,10,9.28,10.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,,7673557,Little Rock Trojans vs. Memphis Tigers,1,Memphis Tigers,0.936,10,9.39,6.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,2026-12-23T05:17,7673557,Little Rock Trojans vs. Memphis Tigers,1,Memphis Tigers,0.936,10,9.39,6.2,settled,Memphis Tigers,1,0.61
 Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,2026-12-23T03:17,7673561,Northeastern Huskies vs. California Golden Bears,1,California Golden Bears,0.95,10,9.53,4.2,settled,California Golden Bears,1,0.48
 Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,,7673563,Harvard Crimson vs. Saint Mary's Gaels,1,Saint Mary's Gaels,0.953,10,9.55,7.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,2026-12-23T01:32,7673564,Bakersfield Roadrunners vs. San Diego Toreros,1,San Diego Toreros,0.8,12,9.72,2.2,settled,San Diego Toreros,1,2.28
@@ -2026,7 +2026,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,,7712697,Arizona Stat
 Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,,7712699,Spread: Arizona State (-13.5),1,Washington,0.97,10,9.71,3.5,open,,,
 Gas trader,Gas daily (national),2026-12-22T22:16,,KXAAAGASD-26DEC23-3.3650,Above 3.3650,NO,NO,0.95,10,9.54,,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-22T22:32,,7712700,Spread: Arizona State (-12.5),1,Washington,0.98,10,9.81,3.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-22T22:47,,7673554,Houston Christian Huskies vs. TCU Horned Frogs,1,TCU Horned Frogs,0.979,10,9.8,2.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-22T22:47,2026-12-23T05:17,7673554,Houston Christian Huskies vs. TCU Horned Frogs,1,TCU Horned Frogs,0.979,10,9.8,2.2,settled,TCU Horned Frogs,1,0.2
 Favorite rule,Rain,2026-12-22T23:02,,KXRAIN-26DEC22-CHI,"Will it rain in Chicago on Dec 22, 2026?",NO,No rain,0.7,14,10.01,7.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-22T23:02,,7697219,Marquette Golden Eagles vs. Butler Bulldogs,0,Marquette Golden Eagles,0.74,13,9.79,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-22T23:02,,7712701,Spread: Arizona State (-10.5),1,Washington,0.95,10,9.53,2.5,open,,,
@@ -2082,3 +2082,4 @@ Favorite rule,Rain,2026-12-23T05:02,,KXRAIN-26DEC23-MIA,"Will it rain in Miami o
 Favorite rule,Rain,2026-12-23T05:02,,KXRAIN-26DEC23-EWR,"Will it rain in Newark on Dec 23, 2026?",YES,Rain,0.74,13,9.8,24.0,open,,,
 Rain storm filter,Rain,2026-12-23T05:02,,KXRAIN-26DEC23-PVD,Rain in PVD on 2026-12-23,NO,No rain,0.94,10,9.44,24.0,open,,,
 Rain storm filter,Rain,2026-12-23T05:02,,KXRAIN-26DEC23-BOS,Rain in BOS on 2026-12-23,NO,No rain,0.97,10,9.73,24.0,open,,,
+Favorite rule,Rain,2026-12-23T05:17,,KXRAIN-26DEC23-BOS,"Will it rain in Boston on Dec 23, 2026?",NO,No rain,0.97,10,9.73,23.7,open,,,

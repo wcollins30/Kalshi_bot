@@ -660,3 +660,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-23T13:47:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC23,KXTRUMPAPPROVE-26DEC23-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Dec 23, 2026?",YES,0.83,12,0.12,10.08,14.5,0.04,4.2,open,,,,,,,
 2026-12-23T14:32:01+00:00,KXTSAD,KXTSAD-26DEC23,KXTSAD-26DEC23-T2900000,"At least 2,900,000 passengers TSA passenger screenings on December 23, 2026?",NO,0.86,11,0.1,9.56,99.0,0.04,21.4,open,,,,,,,
 2026-12-23T16:17:00+00:00,KXDIESELD,KXDIESELD-26DEC24,KXDIESELD-26DEC24-T4.985,"Will Diesel Price on December 24, 2026 be above $4.985?",NO,0.74,13,0.18,9.8,2000.0,0.04,12.7,open,,,,,,,
+2026-12-23T16:47:00+00:00,KXRAIN,KXRAIN-26DEC23,KXRAIN-26DEC23-ORL,"Will it rain in Orlando on Dec 23, 2026?",NO,0.76,13,0.17,10.05,15.0,0.01,12.2,open,,,,38,0.0,40,40

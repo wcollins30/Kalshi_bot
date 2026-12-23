@@ -2007,7 +2007,7 @@ Favorite rule,Trump approval,2026-12-22T20:02,,KXTRUMPAPPROVE-26DEC23-E37.9,"Wil
 Polymarket favorite,Polymarket: sports v3,2026-12-22T20:02,2026-12-23T02:02,7673918,Texas A&M-Corpus Christi Islanders vs. Pacific Tigers (W),1,Pacific Tigers,0.94,10,9.43,2.0,settled,Pacific Tigers,1,0.57
 Polymarket favorite,Polymarket: sports v3,2026-12-22T20:02,2026-12-23T02:17,7673981,Loyola Marymount Lions vs. Nevada Wolf Pack (W),0,Loyola Marymount Lions,0.82,12,9.95,2.0,settled,Nevada Wolf Pack,0,-9.95
 Polymarket favorite,Polymarket: sports v3,2026-12-22T20:02,,7673987,Southern Illinois Salukis vs. Northern Iowa Panthers (W),1,Northern Iowa Panthers,0.79,12,9.61,4.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-22T20:02,,7673996,Green Bay Phoenix vs. St. Thomas (MN) Tommies (W),0,Green Bay Phoenix,0.86,11,9.54,4.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-22T20:02,2026-12-23T04:02,7673996,Green Bay Phoenix vs. St. Thomas (MN) Tommies (W),0,Green Bay Phoenix,0.86,11,9.54,4.0,settled,Green Bay Phoenix,1,1.46
 Gas trader,Gas state change,2026-12-22T20:31,,KXAAAGASCDMA-26DEC23-LI,:: $3.4084/gal or more,NO,NO,0.98,10,9.82,,open,,,
 Gas trader,Gas state change,2026-12-22T21:01,,KXAAAGASCDAL-26DEC23-SD,:: Above $3.0107 through $3.0207/gal,NO,NO,0.96,10,9.63,,open,,,
 Gas trader,Gas state change,2026-12-22T21:01,,KXAAAGASCDNC-26DEC23-LD,:: $3.1396/gal or less,NO,NO,0.97,10,9.73,,open,,,
@@ -2072,3 +2072,4 @@ Polymarket favorite,Polymarket: sports v3,2026-12-23T01:17,,7712778,Spread: Loui
 Polymarket favorite,Polymarket: sports v3,2026-12-23T01:47,,7712774,Spread: Louisiana (-15.5),1,Jacksonville State,0.84,11,9.33,17.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-23T01:47,,7712777,Spread: Louisiana (-11.5),1,Jacksonville State,0.77,12,9.38,17.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-23T02:02,,7712804,Louisiana vs. Jacksonville State: O/U 33.5,0,Over,0.86,11,9.54,17.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-23T04:02,,7712807,Louisiana vs. Jacksonville State: O/U 39.5,0,Over,0.74,13,9.79,15.0,open,,,

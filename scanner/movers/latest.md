@@ -1,86 +1,86 @@
-# Big movers in the last 24h (2026-12-23T20:19+00:00)
+# Big movers in the last 24h (2026-12-23T21:19+00:00)
 
-327 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
+305 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
 
 | Venue | Category | Event | Market | Day ago | Now | Move | Bid/Ask | 24h vol | Closes |
 |---|---|---|---|---|---|---|---|---|---|
-| Polymarket | politics | Will the highest temperature in Milan be 5°C on December 23? | 5°C | 6c | 100c | +94 | 100c/100c | $4,806 | 2026-12-23 |
-| Polymarket | politics | Will someone else be the #1 searched actor on Google this year? | Other | 0c | 92c | +92 | 91c/94c | $2,542 | 2026-12-10 |
-| Polymarket | politics | Smouha SC vs. Pyramids FC: O/U 0.5 | O/U 0.5 | 90c | 0c | -89 | -/0c | $45,057 | 2026-12-23 |
-| Polymarket | politics | Norfolk State Spartans vs. High Point Panthers (W) |  | 12c | 100c | +88 | 100c/100c | $27,287 | 2026-12-23 |
-| Polymarket | politics | Will the highest temperature in Austin be between 64°F and 65°F on December 23? | 64°F to 65°F | 16c | 100c | +84 | 100c/100c | $6,410 | 2026-12-23 |
+| Polymarket | politics | Will the highest temperature in Milan be 5°C on December 23? | 5°C | 7c | 100c | +93 | 100c/100c | $4,216 | 2026-12-23 |
+| Polymarket | politics | Will the highest temperature in Austin be between 64°F and 65°F on December 23? | 64°F to 65°F | 14c | 100c | +86 | 100c/100c | $6,410 | 2026-12-23 |
 | Polymarket | politics | Colorado State Rams vs. Loyola Chicago Ramblers (W) |  | 82c | 0c | -82 | -/0c | $8,749 | 2026-12-23 |
-| Polymarket | politics | Will Quinho FC win on 2026-12-23? | Quinho FC | 19c | 100c | +81 | 100c/100c | $4,594 | 2026-12-23 |
-| Polymarket | politics | Shipping targeted in Hormuz on December 19, 2026? | December 19 | 22c | 100c | +78 | 100c/100c | $16,159 | 2026-12-20 |
-| Polymarket | politics | Will the highest temperature in Dallas be between 62°F and 63°F on December 23? | 62°F to 63°F | 22c | 100c | +77 | 100c/100c | $7,854 | 2026-12-23 |
-| Polymarket | politics | Will the highest temperature in Buenos Aires be 31°C on December 23? | 31°C | 22c | 100c | +77 | 99c/100c | $3,007 | 2026-12-23 |
-| Polymarket | politics | Xavier Musketeers vs. Seton Hall Pirates (W) |  | 23c | 100c | +77 | 100c/100c | $52,224 | 2026-12-23 |
-| Polymarket | politics | Will Smouha SC vs. Pyramids FC end in a draw? | Draw (Smouha SC vs. Pyramids FC) | 26c | 100c | +74 | 100c/100c | $8,707 | 2026-12-23 |
-| Polymarket | politics | USA500 ETF closes above $730 on December 23? | $730 | 24c | 98c | +74 | 95c/100c | $5,594 | 2026-12-23 |
-| Polymarket | politics | Will the highest temperature in Ankara be 8°C on December 23? | 8°C | 26c | 100c | +74 | 100c/100c | $2,444 | 2026-12-23 |
-| Polymarket | politics | Will the highest temperature in Hong Kong be 22°C on December 23? | 22°C | 27c | 100c | +73 | 100c/100c | $7,279 | 2026-12-23 |
-| Polymarket | politics | Maghreb AS de Fès vs. Moghreb Athletic Tétouan: O/U 1.5 | O/U 1.5 | 71c | 0c | -71 | -/0c | $4,218 | 2026-12-23 |
-| Polymarket | politics | Portimonense SAD vs. Lusitania FC Lourosa: O/U 1.5 | O/U 1.5 | 70c | 0c | -70 | -/0c | $33,077 | 2026-12-23 |
-| Polymarket | politics | BC Siauliai vs. Turk Telekom |  | 30c | 100c | +70 | 100c/100c | $33,934 | 2026-12-30 |
-| Polymarket | politics | Will the highest temperature in Munich be 6°C on December 23? | 6°C | 30c | 100c | +69 | 100c/100c | $6,767 | 2026-12-23 |
-| Polymarket | politics | Bnei Herzliya vs. Joventut |  | 32c | 100c | +68 | 100c/100c | $11,410 | 2026-12-30 |
-| Polymarket | politics | Zamalek SC vs. Tala'ea El Gaish SC: O/U 1.5 | O/U 1.5 | 66c | 0c | -66 | -/0c | $40,535 | 2026-12-23 |
-| Polymarket | politics | Smouha SC vs. Pyramids FC: O/U 1.5 | O/U 1.5 | 66c | 0c | -66 | -/0c | $23,026 | 2026-12-23 |
-| Polymarket | politics | Will Mexico’s 2026 Annual Inflation be between 4.50% and 4.99%? | 4.50% to 4.99% | 8c | 74c | +66 | 72c/76c | $4,973 | 2027-01-09 |
-| Polymarket | politics | Dota 2: Recrent Club vs Rostikfacekid Club (BO3) - Winline Star Series Group A | Match Winner | 34c | 100c | +65 | 100c/100c | $117,541 | 2026-12-23 |
-| Polymarket | politics | Will the highest temperature in Madrid be 12°C on December 23? | 12°C | 35c | 100c | +65 | 100c/100c | $4,917 | 2026-12-23 |
-| Polymarket | politics | Will the highest temperature in Munich be 5°C on December 23? | 5°C | 64c | 0c | -64 | -/0c | $4,279 | 2026-12-23 |
-| Polymarket | politics | Smouha SC vs. Pyramids FC: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 64c | 0c | -63 | -/0c | $6,202 | 2026-12-23 |
-| Polymarket | politics | Will Pyramids FC win on 2026-12-23? | Pyramids FC | 62c | 0c | -62 | -/0c | $114,198 | 2026-12-23 |
-| Polymarket | politics | Legia Warszawa vs. Strasbourg |  | 38c | 100c | +62 | 100c/100c | $2,829 | 2026-12-30 |
-| Polymarket | politics | Will the highest temperature in Tel Aviv be 25°C on December 23? | 25°C | 40c | 100c | +60 | 100c/100c | $3,183 | 2026-12-23 |
-| Polymarket | politics | Will Portimonense SAD win on 2026-12-23? | Portimonense SAD | 40c | 100c | +60 | 100c/100c | $28,068 | 2026-12-23 |
-| Polymarket | politics | Will the highest temperature in Jeddah be 34°C on December 23? | 34°C | 42c | 100c | +58 | 100c/100c | $3,802 | 2026-12-23 |
-| Polymarket | politics | Spread: Tofas SK Bursa (-3.5) | Tofas SK Bursa (-3.5) | 42c | 100c | +58 | 100c/100c | $2,343 | 2026-12-23 |
-| Polymarket | politics | KHL: Severstal Cherepovets vs. Avangard Omsk |  | 42c | 100c | +57 | 100c/100c | $3,138 | 2026-12-23 |
-| Kalshi | Economics | US gas prices this week | Above 3.3600 | 69c | 12c | -57 | 12c/13c | $32,727 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Hong Kong be 23°C on December 23? | 23°C | 57c | 0c | -57 | -/0c | $4,080 | 2026-12-23 |
-| Polymarket | politics | Will Mexico’s 2026 Annual Inflation be between 4.00% and 4.49%? | 4.00% to 4.49% | 72c | 15c | -56 | 12c/18c | $9,043 | 2027-01-09 |
-| Polymarket | politics | Will the highest temperature in Buenos Aires be 32°C or higher on December 23? | 32°C or higher | 56c | 0c | -56 | 0c/1c | $4,180 | 2026-12-23 |
-| Polymarket | politics | Will the highest temperature in Moscow be 2°C on December 23? | 2°C | 52c | 0c | -52 | -/0c | $4,509 | 2026-12-23 |
-| Polymarket | politics | Will the highest temperature in Amsterdam be 12°C on December 23? | 12°C | 29c | 81c | +52 | 73c/89c | $4,592 | 2026-12-23 |
-| Polymarket | politics | Will Olympiacos Piraeus win on 2026-12-23? | Olympiacos Piraeus | 52c | 0c | -51 | -/0c | $197,801 | 2026-12-23 |
-| Polymarket | politics | Will Zamalek SC win on 2026-12-23? | Zamalek SC | 48c | 100c | +51 | 100c/100c | $141,028 | 2026-12-23 |
-| Polymarket | politics | Cholet vs. Hapoel Holon |  | 72c | 21c | -51 | 19c/22c | $2,357 | 2026-12-30 |
-| Kalshi | Politics | Traffic through the Bab el-Mandeb Strait? (12/21 - 12/27) | Above 210 | 6c | 57c | +51 | 59c/67c | $7,807 | 2026-12-29 |
-| Polymarket | politics | M15 Monastir: OLUWASEUN PETER OGUNSAKIN vs Mahmoud chetouane |  | 66c | 16c | -51 | 15c/16c | $46,387 | 2026-12-30 |
-| Polymarket | politics | Dota 2: Cooman Club vs Rostik999 Club - Game 1 Winner | Game 1 Winner | 62c | 12c | -51 | 7c/16c | $28,871 | 2026-12-24 |
-| Polymarket | politics | Will the highest temperature in Amsterdam be 11°C on December 23? | 11°C | 67c | 16c | -51 | 3c/28c | $3,573 | 2026-12-23 |
-| Polymarket | politics | Zalgiris Kaunas vs. Valencia |  | 51c | 0c | -51 | -/0c | $1,131,217 | 2026-12-23 |
-| Polymarket | politics | Will the highest temperature in Seoul (Incheon) be 5°C on December 24? | 5°C | 34c | 84c | +50 | 82c/86c | $13,354 | 2026-12-24 |
-| Polymarket | politics | Olympiacos Piraeus vs. AEK Athens: O/U 2.5 | O/U 2.5 | 50c | 0c | -50 | -/0c | $73,462 | 2026-12-23 |
-| Polymarket | politics | USA500 ETF Opens Up or Down on December 23? |  | 50c | 100c | +50 | 100c/100c | $13,063 | 2026-12-23 |
-| Polymarket | politics | Smouha SC vs. Pyramids FC: Pyramids FC O/U 1.5 | Pyramids FC O/U 1.5 | 50c | 0c | -50 | -/0c | $5,032 | 2026-12-23 |
-| Polymarket | politics | XRP Up or Down - December 23, 12:00PM-4:00PM ET |  | 50c | 100c | +50 | 100c/100c | $2,895 | 2026-12-23 |
-| Polymarket | politics | Ethereum Up or Down - December 23, 12:00PM-4:00PM ET |  | 50c | 100c | +50 | 99c/100c | $8,602 | 2026-12-23 |
-| Polymarket | politics | Porto vs. Telekom Baskets Bonn |  | 50c | 0c | -49 | -/0c | $30,806 | 2026-12-30 |
-| Polymarket | politics | Will the highest temperature in Houston be between 72°F and 73°F on December 23? | 72°F to 73°F | 50c | 100c | +49 | 100c/100c | $4,554 | 2026-12-23 |
-| Polymarket | politics | Solana Up or Down - December 23, 12:00PM-4:00PM ET |  | 50c | 99c | +49 | 98c/100c | $10,107 | 2026-12-23 |
-| Polymarket | politics | USA500 ETF closes above $715 on December 23? | $715 | 50c | 99c | +49 | 98c/100c | $3,040 | 2026-12-23 |
-| Polymarket | politics | USA 500 Up or Down on December 23? |  | 50c | 99c | +49 | 98c/99c | $18,507 | 2026-12-23 |
-| Polymarket | politics | Bitcoin Up or Down - December 23, 12:00PM-4:00PM ET |  | 50c | 99c | +49 | 98c/99c | $14,572 | 2026-12-23 |
-| Kalshi | Politics | Traffic through the Bab el-Mandeb Strait? (12/21 - 12/27) | Above 205 | 18c | 66c | +48 | 74c/75c | $7,462 | 2026-12-29 |
-| Polymarket | politics | Spread: Zalgiris Kaunas (-1.5) | Zalgiris Kaunas (-1.5) | 48c | 0c | -48 | -/0c | $7,091 | 2026-12-23 |
-| Polymarket | politics | Smouha SC vs. Pyramids FC: Smouha SC O/U 0.5 | Smouha SC O/U 0.5 | 48c | 0c | -48 | -/0c | $4,098 | 2026-12-23 |
-| Polymarket | politics | NVIDIA (NVDA) Up or Down on December 23? |  | 50c | 98c | +48 | 96c/100c | $2,458 | 2026-12-23 |
-| Polymarket | politics | Tofas SK Bursa vs. Napoli Basket |  | 52c | 100c | +47 | 100c/100c | $25,319 | 2026-12-30 |
-| Polymarket | politics | Will the highest temperature in Madrid be 13°C on December 23? | 13°C | 48c | 0c | -47 | -/0c | $4,434 | 2026-12-23 |
-| Polymarket | politics | Will Trump veto the chip export bill? |  | 18c | 64c | +47 | 61c/68c | $26,340 | 2027-04-01 |
-| Polymarket | politics | Will Microsoft Corporation (MSFT) hit (LOW) $450 Week of December 21 2026? | ↓ $450 | 57c | 10c | -47 | 7c/13c | $3,333 | 2026-12-25 |
-| Polymarket | politics | Olympiacos Piraeus vs. AEK Athens: Both Teams to Score | Both Teams to Score | 53c | 100c | +47 | 100c/100c | $17,844 | 2026-12-23 |
-| Polymarket | politics | Energa Czarni Slupsk vs. MKS Start Lublin |  | 47c | 0c | -47 | -/0c | $7,269 | 2026-12-30 |
-| Polymarket | politics | Spread: Maghreb AS de Fès (-1.5) | Maghreb AS de Fès (-1.5) | 46c | 0c | -46 | -/0c | $7,629 | 2026-12-23 |
-| Polymarket | politics | Zamalek SC vs. Tala'ea El Gaish SC: Both Teams to Score | Both Teams to Score | 44c | 0c | -44 | -/0c | $8,434 | 2026-12-23 |
-| Polymarket | politics | Maghreb AS de Fès vs. Moghreb Athletic Tétouan: O/U 2.5 | O/U 2.5 | 44c | 0c | -44 | -/0c | $6,245 | 2026-12-23 |
-| Polymarket | politics | Will the highest temperature in Warsaw be 5°C on December 24? | 5°C | 26c | 70c | +44 | 69c/72c | $2,504 | 2026-12-24 |
-| Kalshi | Economics | US gas prices this week | Above 3.3400 | 87c | 43c | -44 | 45c/47c | $20,787 | 2026-12-28 |
-| Polymarket | politics | Portimonense SAD vs. Lusitania FC Lourosa: O/U 2.5 | O/U 2.5 | 44c | 0c | -44 | -/0c | $17,597 | 2026-12-23 |
-| Kalshi | Politics | Traffic through the Bab el-Mandeb Strait? (12/21 - 12/27) | Above 200 | 31c | 74c | +43 | 73c/78c | $3,684 | 2026-12-29 |
-| Polymarket | politics | Will the highest temperature in Warsaw be 6°C on December 24? | 6°C | 64c | 21c | -43 | 19c/23c | $3,968 | 2026-12-24 |
-| Polymarket | politics | Next Muse Spark (1.4+) released by December 31, 2026? | December 31 | 57c | 14c | -42 | 13c/16c | $26,220 | 2027-01-01 |
-| Polymarket | politics | W15 Monastir: Capucine DOURNES vs Eva Zabolotnaia |  | 48c | 90c | +42 | 90c/91c | $6,397 | 2026-12-30 |
+| Polymarket | politics | Will the highest temperature in Dallas be between 62°F and 63°F on December 23? | 62°F to 63°F | 22c | 100c | +77 | 100c/100c | $7,839 | 2026-12-23 |
+| Polymarket | politics | NL: ZSC Lions vs. Biel |  | 78c | 0c | -77 | -/0c | $2,794 | 2026-12-23 |
+| Polymarket | politics | Will the highest temperature in Buenos Aires be 31°C on December 23? | 31°C | 24c | 100c | +76 | 99c/100c | $3,102 | 2026-12-23 |
+| Polymarket | politics | PDC World Championship: Ryan Searle vs Cameron Crabtree |  | 76c | 0c | -75 | -/0c | $11,041 | 2026-12-28 |
+| Polymarket | politics | Will Mexico’s 2026 Annual Inflation be between 4.50% and 4.99%? | 4.50% to 4.99% | 8c | 81c | +73 | 77c/85c | $5,122 | 2027-01-09 |
+| Polymarket | politics | Cholet vs. Hapoel Holon |  | 72c | 0c | -72 | -/0c | $4,122 | 2026-12-30 |
+| Polymarket | politics | Will the highest temperature in Ankara be 8°C on December 23? | 8°C | 28c | 100c | +72 | 100c/100c | $2,252 | 2026-12-23 |
+| Polymarket | politics | Will the highest temperature in Chicago be between 58°F and 59°F on December 23? | 58°F to 59°F | 27c | 97c | +70 | 96c/99c | $4,043 | 2026-12-23 |
+| Polymarket | politics | Will the highest temperature in Hong Kong be 22°C on December 23? | 22°C | 31c | 100c | +69 | 100c/100c | $7,149 | 2026-12-23 |
+| Polymarket | politics | Will the highest temperature in Madrid be 12°C on December 23? | 12°C | 32c | 100c | +68 | 100c/100c | $4,815 | 2026-12-23 |
+| Polymarket | politics | Will the highest temperature in Munich be 6°C on December 23? | 6°C | 33c | 100c | +67 | 100c/100c | $6,824 | 2026-12-23 |
+| Polymarket | politics | Spread: Louisiana (-11.5) | Spread -11.5 | 25c | 91c | +66 | 90c/92c | $29,228 | 2026-12-23 |
+| Polymarket | politics | Will the highest temperature in Munich be 5°C on December 23? | 5°C | 63c | 0c | -63 | -/0c | $4,264 | 2026-12-23 |
+| Polymarket | politics | Dota 2: Cooman Club vs Rostik999 Club - Game 1 Winner | Game 1 Winner | 62c | 0c | -62 | -/0c | $38,434 | 2026-12-24 |
+| Kalshi | Politics | Traffic through the Bab el-Mandeb Strait? (12/21 - 12/27) | Above 210 | 6c | 66c | +60 | 65c/66c | $7,829 | 2026-12-29 |
+| Polymarket | politics | Will the highest temperature in Tel Aviv be 25°C on December 23? | 25°C | 40c | 100c | +60 | 100c/100c | $3,162 | 2026-12-23 |
+| Polymarket | politics | Will Mexico’s 2026 Annual Inflation be between 4.00% and 4.49%? | 4.00% to 4.49% | 72c | 12c | -60 | 10c/14c | $9,449 | 2027-01-09 |
+| Polymarket | politics | Spread: Louisiana (-14.5) | Spread -14.5 | 18c | 78c | +59 | 77c/78c | $32,339 | 2026-12-23 |
+| Polymarket | politics | Will the highest temperature in Buenos Aires be 32°C or higher on December 23? | 32°C or higher | 58c | 0c | -58 | 0c/0c | $4,379 | 2026-12-23 |
+| Kalshi | Economics | US gas prices this week | Above 3.3600 | 69c | 11c | -58 | 9c/10c | $35,834 | 2026-12-28 |
+| Polymarket | politics | Spread: Louisiana (-6.5) | Spread -6.5 | 40c | 98c | +58 | 97c/98c | $33,266 | 2026-12-23 |
+| Polymarket | politics | Will Microsoft Corporation (MSFT) hit (LOW) $450 Week of December 21 2026? | ↓ $450 | 62c | 5c | -57 | 1c/9c | $3,333 | 2026-12-25 |
+| Polymarket | politics | Spread: Tofas SK Bursa (-3.5) | Tofas SK Bursa (-3.5) | 42c | 100c | +57 | 100c/100c | $2,343 | 2026-12-23 |
+| Kalshi | Politics | Traffic through the Bab el-Mandeb Strait? (12/21 - 12/27) | Above 205 | 16c | 73c | +57 | 67c/72c | $7,562 | 2026-12-29 |
+| Polymarket | politics | Spread: Louisiana (-5.5) | Spread -5.5 | 41c | 98c | +57 | 97c/98c | $4,152 | 2026-12-23 |
+| Polymarket | politics | Will the highest temperature in Chicago be between 56°F and 57°F on December 23? | 56°F to 57°F | 56c | 0c | -56 | -/0c | $4,444 | 2026-12-23 |
+| Polymarket | politics | Unicaja vs. Juventus |  | 90c | 33c | -56 | 28c/38c | $11,699 | 2026-12-30 |
+| Polymarket | politics | KK Crvena Zvezda vs. Kosner Baskonia: O/U 172.5 | O/U 172.5 | 56c | 0c | -56 | -/0c | $6,323 | 2026-12-23 |
+| Polymarket | politics | Will the highest temperature in Hong Kong be 23°C on December 23? | 23°C | 56c | 0c | -56 | -/0c | $4,029 | 2026-12-23 |
+| Polymarket | politics | Spread: Louisiana (-4.5) | Spread -4.5 | 43c | 99c | +56 | 98c/100c | $5,544 | 2026-12-23 |
+| Polymarket | politics | Maccabi Tel Aviv vs. Anadolu Efes |  | 44c | 100c | +55 | 100c/100c | $136,646 | 2026-12-23 |
+| Polymarket | politics | Spread: Louisiana (-3.5) | Spread -3.5 | 46c | 99c | +53 | 98c/99c | $8,223 | 2026-12-23 |
+| Polymarket | politics | Will the highest temperature in Houston be between 72°F and 73°F on December 23? | 72°F to 73°F | 48c | 100c | +52 | 100c/100c | $4,534 | 2026-12-23 |
+| Polymarket | politics | Spread: KK Crvena Zvezda (-8.5) | KK Crvena Zvezda (-8.5) | 48c | 100c | +52 | 100c/100c | $3,938 | 2026-12-23 |
+| Polymarket | politics | Will the highest temperature in Sao Paulo be 35°C on December 23? | 35°C | 48c | 100c | +52 | 100c/100c | $2,150 | 2026-12-23 |
+| Polymarket | politics | Zalgiris Kaunas vs. Valencia |  | 51c | 0c | -51 | -/0c | $1,132,136 | 2026-12-23 |
+| Polymarket | politics | Dota 2: Rostikfacekid Club vs Stray Club - Game 1 Winner | Game 1 Winner | 50c | 0c | -50 | -/0c | $43,633 | 2026-12-24 |
+| Polymarket | politics | Porto vs. Telekom Baskets Bonn |  | 50c | 0c | -49 | -/0c | $31,106 | 2026-12-30 |
+| Polymarket | politics | Will the highest temperature in Madrid be 13°C on December 23? | 13°C | 50c | 0c | -49 | -/0c | $4,355 | 2026-12-23 |
+| Polymarket | politics | M15 Monastir: OLUWASEUN PETER OGUNSAKIN vs Mahmoud chetouane |  | 64c | 14c | -49 | 14c/15c | $45,376 | 2026-12-30 |
+| Polymarket | politics | Will Trump veto the chip export bill? |  | 19c | 68c | +49 | 66c/70c | $28,143 | 2027-04-01 |
+| Polymarket | politics | Will the highest temperature in Seoul (Incheon) be 5°C on December 24? | 5°C | 33c | 82c | +48 | 80c/83c | $13,386 | 2026-12-24 |
+| Polymarket | politics | W15 Monastir: Capucine DOURNES vs Eva Zabolotnaia |  | 42c | 90c | +48 | 89c/91c | $6,421 | 2026-12-30 |
+| Polymarket | politics | Olimpia Milano vs. Paris Basketball: O/U 174.5 | O/U 174.5 | 47c | 95c | +48 | 92c/98c | $12,051 | 2026-12-23 |
+| Polymarket | politics | Spread: Zalgiris Kaunas (-1.5) | Zalgiris Kaunas (-1.5) | 48c | 0c | -48 | -/0c | $7,445 | 2026-12-23 |
+| Polymarket | world | Bitcoin Up or Down - December 23, 4:20PM-4:25PM ET |  | 50c | 2c | -48 | 2c/3c | $28,977 | 2026-12-23 |
+| Polymarket | politics | Tofas SK Bursa vs. Napoli Basket |  | 52c | 100c | +47 | 100c/100c | $25,461 | 2026-12-30 |
+| Polymarket | politics | Spread: Le Mans Sarthe Basket (-5.5) | Le Mans Sarthe Basket (-5.5) | 52c | 100c | +47 | 100c/100c | $4,630 | 2026-12-23 |
+| Kalshi | Economics | US gas prices this week | Above 3.3400 | 87c | 40c | -47 | 40c/41c | $20,838 | 2026-12-28 |
+| Polymarket | politics | Exact Score: Bolton Wanderers FC 0 - 4 Burnley FC? | Bolton Wanderers FC 0 - 4 Burnley FC | 47c | 1c | -46 | 1c/2c | $4,330 | 2026-12-26 |
+| Polymarket | politics | Exact Score: Bolton Wanderers FC 2 - 4 Burnley FC? | Bolton Wanderers FC 2 - 4 Burnley FC | 47c | 1c | -46 | 1c/2c | $6,420 | 2026-12-26 |
+| Polymarket | politics | Will the highest temperature in Warsaw be 5°C on December 24? | 5°C | 26c | 72c | +46 | 70c/73c | $2,529 | 2026-12-24 |
+| Polymarket | politics | Will the highest temperature in Warsaw be 6°C on December 24? | 6°C | 64c | 19c | -45 | 17c/21c | $3,979 | 2026-12-24 |
+| Polymarket | politics | Spread: Louisiana (-2.5) | Spread -2.5 | 54c | 99c | +45 | 98c/100c | $8,866 | 2026-12-23 |
+| Kalshi | Politics | Traffic through the Bab el-Mandeb Strait? (12/21 - 12/27) | Above 200 | 31c | 75c | +44 | 76c/78c | $3,693 | 2026-12-29 |
+| Polymarket | politics | Dijon vs. Roanne |  | 56c | 100c | +43 | 100c/100c | $2,615 | 2026-12-30 |
+| Polymarket | politics | Will Robinhood Markets, Inc. (HOOD) hit (HIGH) $77.50 Week of December 21 2026? | ↑ $77.50 | 76c | 32c | -43 | 25c/40c | $2,524 | 2026-12-25 |
+| Polymarket | politics | NJIT Highlanders vs. Wagner Seahawks |  | 43c | 0c | -43 | -/0c | $28,884 | 2026-12-23 |
+| Polymarket | politics | Will someone else be the #1 searched actor on Google this year? | Other | 50c | 93c | +43 | 92c/94c | $2,542 | 2026-12-10 |
+| Polymarket | politics | Will the highest temperature in Houston be between 70°F and 71°F on December 23? | 70°F to 71°F | 42c | 0c | -42 | -/0c | $5,925 | 2026-12-23 |
+| Polymarket | politics | DEL: Bremerhaven vs. ERC Ingolstadt |  | 57c | 100c | +42 | 100c/100c | $2,134 | 2026-12-23 |
+| Polymarket | politics | Ethereum Up or Down - December 23, 4:00PM-5:00PM ET |  | 50c | 8c | -42 | 8c/9c | $2,616 | 2026-12-23 |
+| Polymarket | politics | Zalgiris Kaunas vs. Valencia: O/U 179.5 | O/U 179.5 | 58c | 100c | +41 | 100c/100c | $10,068 | 2026-12-23 |
+| Polymarket | politics | Bitcoin Up or Down - December 23, 4:00PM-5:00PM ET |  | 50c | 10c | -40 | 9c/10c | $20,061 | 2026-12-23 |
+| Polymarket | politics | Louisiana vs. Jacksonville State |  | 59c | 99c | +40 | 99c/100c | $754,794 | 2026-12-23 |
+| Polymarket | politics | Will the highest temperature in Dallas be between 48°F and 49°F on December 24? | 48°F to 49°F | 47c | 8c | -40 | 7c/8c | $2,364 | 2026-12-24 |
+| Polymarket | politics | Reyer Venezia vs. Maxima Roma |  | 62c | 100c | +38 | 100c/100c | $6,430 | 2026-12-30 |
+| Polymarket | politics | Will the highest temperature in New York City be between 62°F and 63°F on December 23? | 62°F to 63°F | 57c | 95c | +38 | 94c/97c | $3,516 | 2026-12-23 |
+| Polymarket | politics | Silver (XAGUSD) Up or Down on December 23? |  | 54c | 92c | +38 | 84c/99c | $2,937 | 2026-12-23 |
+| Polymarket | politics | Will the highest temperature in New York City be between 60°F and 61°F on December 23? | 60°F to 61°F | 38c | 0c | -37 | -/0c | $4,305 | 2026-12-23 |
+| Polymarket | politics | Exact Score: Bolton Wanderers FC 5 - 1 Burnley FC? | Bolton Wanderers FC 5 - 1 Burnley FC | 38c | 1c | -37 | 0c/2c | $4,212 | 2026-12-26 |
+| Polymarket | politics | Will the highest temperature in Austin be between 62°F and 63°F on December 23? | 62°F to 63°F | 37c | 0c | -37 | -/0c | $6,433 | 2026-12-23 |
+| Polymarket | politics | Next Muse Spark (1.4+) released by December 31, 2026? | December 31 | 54c | 18c | -35 | 17c/20c | $25,769 | 2027-01-01 |
+| Polymarket | politics | DOJ criminally charges NVIDIA by December 31, 2027? | December 31, 2027 | 50c | 16c | -34 | 14c/17c | $8,409 | 2028-01-01 |
+| Polymarket | politics | Will the highest temperature in Dallas be between 60°F and 61°F on December 23? | 60°F to 61°F | 34c | 0c | -34 | -/0c | $6,525 | 2026-12-23 |
+| Polymarket | politics | Olimpia Milano vs. Paris Basketball |  | 63c | 97c | +34 | 96c/98c | $120,241 | 2026-12-23 |
+| Polymarket | politics | Cloudflare warning revealed as an elliptic-curve weakness by March 31? | Elliptic-curve weakness | 67c | 100c | +33 | 100c/100c | $743,308 | 2027-04-01 |

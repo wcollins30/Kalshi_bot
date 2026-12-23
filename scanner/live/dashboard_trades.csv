@@ -2019,9 +2019,9 @@ Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,,7697217,Georgetown H
 Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,,7697222,Ohio Bobcats vs. Robert Morris Colonials,0,Ohio Bobcats,0.72,13,9.54,21.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,,7697488,Colorado State Rams vs. Loyola Chicago Ramblers (W),0,Colorado State Rams,0.84,11,9.33,20.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,,7697493,Incarnate Word Cardinals vs. SMU Mustangs (W),1,SMU Mustangs,0.91,10,9.14,20.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,,7697503,Norfolk State Spartans vs. High Point Panthers (W),1,High Point Panthers,0.89,11,9.85,19.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,2026-12-23T21:17,7697503,Norfolk State Spartans vs. High Point Panthers (W),1,High Point Panthers,0.89,11,9.85,19.0,settled,Norfolk State Spartans,0,-9.85
 Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,,7697512,Xavier Musketeers vs. Seton Hall Pirates (W),1,Seton Hall Pirates,0.78,12,9.49,19.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,,7697522,Providence Friars vs. Georgetown Hoyas (W),1,Georgetown Hoyas,0.83,12,10.06,19.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,2026-12-23T21:17,7697522,Providence Friars vs. Georgetown Hoyas (W),1,Georgetown Hoyas,0.83,12,10.06,19.0,settled,Georgetown Hoyas,1,1.94
 Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,2026-12-23T07:17,7712697,Arizona State vs. Washington,1,Washington,0.77,12,9.38,3.5,settled,Washington,1,2.62
 Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,2026-12-23T07:17,7712699,Spread: Arizona State (-13.5),1,Washington,0.97,10,9.71,3.5,settled,Washington,1,0.29
 Gas trader,Gas daily (national),2026-12-22T22:16,2026-12-23T14:16,KXAAAGASD-26DEC23-3.3650,Above 3.3650,NO,NO,0.95,10,9.54,,settled,no,1,0.46
@@ -2131,3 +2131,9 @@ Gas trader,Gas state change,2026-12-23T19:46,,KXAAAGASCDHI-26DEC24-LI,:: $5.5035
 Gas trader,Gas state change,2026-12-23T19:46,,KXAAAGASCDHI-26DEC24-LD,:: $5.4735/gal or less,NO,NO,0.95,10,9.54,,open,,,
 Favorite rule,Trump approval,2026-12-23T20:02,,KXTRUMPAPPROVE-26DEC24-E37.9,"Will Trump's RCP approval average be exactly 37.9 on Dec 24, 2026?",NO,NO,0.94,10,9.44,21.9,open,,,
 Favorite rule,Trump approval,2026-12-23T20:47,,KXTRUMPAPPROVE-26DEC24-E37.6,"Will Trump's RCP approval average be exactly 37.6 on Dec 24, 2026?",NO,NO,0.96,10,9.63,21.2,open,,,
+Gas trader,Gas state change,2026-12-23T21:01,,KXAAAGASCDAK-26DEC24-SI,:: $3.8725 to below $3.8825/gal,NO,NO,0.95,10,9.54,,open,,,
+Gas trader,Gas state change,2026-12-23T21:01,,KXAAAGASCDAK-26DEC24-LI,:: $3.8825/gal or more,NO,NO,0.96,10,9.63,,open,,,
+Gas trader,Gas state change,2026-12-23T21:01,,KXAAAGASCDND-26DEC24-LD,:: $3.0331/gal or less,NO,NO,0.96,10,9.63,,open,,,
+Gas trader,Gas state change,2026-12-23T21:01,,KXAAAGASCDNM-26DEC24-LD,:: $3.2553/gal or less,NO,NO,0.93,10,9.35,,open,,,
+Gas trader,Gas state change,2026-12-23T21:01,,KXAAAGASCDOK-26DEC24-SD,:: Above $2.8555 through $2.8655/gal,NO,NO,0.95,10,9.54,,open,,,
+Gas trader,Gas state change,2026-12-23T21:01,,KXAAAGASCDOK-26DEC24-LD,:: $2.8555/gal or less,NO,NO,0.98,10,9.82,,open,,,

@@ -1,0 +1,27 @@
+# series group   (all Kalshi 15-minute up/down markets with real volume; BTC was already tested in crypto/)
+KXETH15M coins
+KXSOL15M coins
+KXXRP15M coins
+KXDOGE15M coins
+KXBNB15M coins
+KXHYPE15M coins
+KXNEAR15M coins
+KXZEC15M coins
+KXGOLD15M commodities
+KXSILVER15M commodities
+KXCOPPER15M commodities
+KXPLATINUM15M commodities
+KXPALLADIUM15M commodities
+KXWTI15M commodities
+KXBRENT15M commodities
+KXNATGAS15M commodities
+KXEURUSD15M currencies
+KXGBPUSD15M currencies
+KXUSDJPY15M currencies
+KXAUDUSD15M currencies
+KXUSDCAD15M currencies
+KXINX15M stocks_rates
+KX2YRRATE15M stocks_rates
+KX5YRRATE15M stocks_rates
+KX10YRRATE15M stocks_rates
+KX30YRRATE15M stocks_rates

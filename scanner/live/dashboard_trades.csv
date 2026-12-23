@@ -1526,8 +1526,8 @@ Rain storm filter,Rain,2026-12-19T11:47,2026-12-20T13:02,KXRAIN-26DEC19-PHIL,Rai
 Polymarket favorite,Polymarket: culture,2026-12-19T12:02,2026-12-22T00:02,6439061,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be between 300m and 340m?",NO,No,0.98,10,9.8,24.0,settled,No,1,0.2
 Polymarket favorite,Polymarket: culture,2026-12-19T12:02,2026-12-22T00:02,6439062,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be between 340m and 360m?",NO,No,0.848,11,9.34,24.0,settled,No,1,1.66
 Polymarket favorite,Polymarket: culture,2026-12-19T12:02,2026-12-22T00:02,6439064,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be at least 400m?",NO,No,0.953,10,9.53,24.0,settled,No,1,0.47
-Polymarket favorite,Polymarket: culture,2026-12-19T12:02,,7491736,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be less than 400m?",YES,Yes,0.942,10,9.43,24.0,open,,,
-Polymarket favorite,Polymarket: culture,2026-12-19T12:02,,7491737,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be between 400m and 415m?",NO,No,0.95,10,9.51,24.0,open,,,
+Polymarket favorite,Polymarket: culture,2026-12-19T12:02,2026-12-23T02:17,7491736,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be less than 400m?",YES,Yes,0.942,10,9.43,24.0,settled,Yes,1,0.57
+Polymarket favorite,Polymarket: culture,2026-12-19T12:02,2026-12-23T02:17,7491737,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be between 400m and 415m?",NO,No,0.95,10,9.51,24.0,settled,No,1,0.5
 Polymarket favorite,Polymarket: culture,2026-12-19T12:17,2026-12-22T00:17,6439046,"Will ""Dune: Part Three"" Opening Weekend Box Office be between 70m and 90m?",YES,Yes,0.88,11,9.69,23.7,settled,Yes,1,1.31
 Polymarket favorite,Polymarket: culture,2026-12-19T12:17,2026-12-22T00:17,6439047,"Will ""Dune: Part Three"" Opening Weekend Box Office be between 90m and 110m?",NO,No,0.91,10,9.11,23.7,settled,No,1,0.89
 Polymarket favorite,Polymarket: culture,2026-12-19T12:17,2026-12-22T00:02,6439063,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be between 360m and 400m?",YES,Yes,0.75,13,9.78,23.7,settled,Yes,1,3.22
@@ -2005,7 +2005,7 @@ Gas trader,Gas state change,2026-12-22T20:01,,KXAAAGASCDFL-26DEC23-SD,:: Above $
 Gas trader,Gas state change,2026-12-22T20:01,,KXAAAGASCDVA-26DEC23-SI,:: $3.2920 to below $3.3020/gal,NO,NO,0.91,10,9.16,,open,,,
 Favorite rule,Trump approval,2026-12-22T20:02,,KXTRUMPAPPROVE-26DEC23-E37.9,"Will Trump's RCP approval average be exactly 37.9 on Dec 23, 2026?",NO,NO,0.92,10,9.26,21.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-22T20:02,2026-12-23T02:02,7673918,Texas A&M-Corpus Christi Islanders vs. Pacific Tigers (W),1,Pacific Tigers,0.94,10,9.43,2.0,settled,Pacific Tigers,1,0.57
-Polymarket favorite,Polymarket: sports v3,2026-12-22T20:02,,7673981,Loyola Marymount Lions vs. Nevada Wolf Pack (W),0,Loyola Marymount Lions,0.82,12,9.95,2.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-22T20:02,2026-12-23T02:17,7673981,Loyola Marymount Lions vs. Nevada Wolf Pack (W),0,Loyola Marymount Lions,0.82,12,9.95,2.0,settled,Nevada Wolf Pack,0,-9.95
 Polymarket favorite,Polymarket: sports v3,2026-12-22T20:02,,7673987,Southern Illinois Salukis vs. Northern Iowa Panthers (W),1,Northern Iowa Panthers,0.79,12,9.61,4.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-22T20:02,,7673996,Green Bay Phoenix vs. St. Thomas (MN) Tommies (W),0,Green Bay Phoenix,0.86,11,9.54,4.0,open,,,
 Gas trader,Gas state change,2026-12-22T20:31,,KXAAAGASCDMA-26DEC23-LI,:: $3.4084/gal or more,NO,NO,0.98,10,9.82,,open,,,

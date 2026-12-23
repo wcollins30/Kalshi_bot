@@ -1966,10 +1966,10 @@ Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,2026-12-23T01:32,7673
 Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,,7673571,Mercer Bears vs. Tennessee Tech Golden Eagles,1,Tennessee Tech Golden Eagles,0.9,11,9.96,5.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,,7673573,UC Davis Aggies vs. Seattle Redhawks,1,Seattle Redhawks,0.94,10,9.43,8.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,,7673574,California-San Diego Tritons vs. San Jose State Spartans,1,San Jose State Spartans,0.77,12,9.38,5.7,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,,7673578,Buffalo Bulls vs. Rhode Island Rams,1,Rhode Island Rams,0.73,13,9.67,4.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,2026-12-23T03:32,7673578,Buffalo Bulls vs. Rhode Island Rams,1,Rhode Island Rams,0.73,13,9.67,4.2,settled,Rhode Island Rams,1,3.33
 Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,2026-12-23T00:02,7673581,North Dakota Fighting Hawks vs. Colorado Buffaloes,1,Colorado Buffaloes,0.959,10,9.61,1.2,settled,Colorado Buffaloes,1,0.39
 Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,2026-12-23T01:32,7673586,Presbyterian Blue Hose vs. Wake Forest Demon Deacons,1,Wake Forest Demon Deacons,0.956,10,9.58,2.2,settled,Wake Forest Demon Deacons,1,0.42
-Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,,7673599,Bethune-Cookman Wildcats vs. Florida State Seminoles,1,Florida State Seminoles,0.969,10,9.71,4.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,2026-12-23T03:32,7673599,Bethune-Cookman Wildcats vs. Florida State Seminoles,1,Florida State Seminoles,0.969,10,9.71,4.2,settled,Florida State Seminoles,1,0.29
 Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,2026-12-23T01:32,7673611,Stony Brook Seawolves vs. Brown Bears,0,Stony Brook Seawolves,0.7,14,10.01,2.2,settled,Brown Bears,0,-10.01
 Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,2026-12-23T03:17,7673627,Wyoming Cowboys vs. Loyola Marymount Lions,0,Wyoming Cowboys,0.7,14,10.01,4.2,settled,Loyola Marymount Lions,0,-10.01
 Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,,7673630,Longwood Lancers vs. Georgia Tech Yellow Jackets,1,Georgia Tech Yellow Jackets,0.83,12,10.06,5.2,open,,,
@@ -1981,7 +1981,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,2026-12-23T00:17,7673
 Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,,7673639,St. Thomas (MN) Tommies vs. Stanford Cardinal,1,Stanford Cardinal,0.83,12,10.06,6.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,,7673656,Southern Utah Thunderbirds vs. Utah Utes,1,Utah Utes,0.93,10,9.34,7.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,,7673661,Evansville Purple Aces vs. Valparaiso Beacons,1,Valparaiso Beacons,0.83,12,10.06,7.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,,7673688,Norfolk State Spartans vs. Drexel Dragons,1,Drexel Dragons,0.75,13,9.91,4.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,2026-12-23T03:32,7673688,Norfolk State Spartans vs. Drexel Dragons,1,Drexel Dragons,0.75,13,9.91,4.2,settled,Drexel Dragons,1,3.09
 Gas trader,Gas state change,2026-12-22T19:01,,KXAAAGASCDFL-26DEC23-LD,:: $3.2357/gal or less,NO,NO,0.97,10,9.73,,open,,,
 Gas trader,Gas state change,2026-12-22T19:01,,KXAAAGASCDID-26DEC23-LD,:: $3.1530/gal or less,NO,NO,0.98,10,9.82,,open,,,
 Gas trader,Gas state change,2026-12-22T19:01,,KXAAAGASCDME-26DEC23-SI,:: $3.3641 to below $3.3741/gal,NO,NO,0.96,10,9.63,,open,,,

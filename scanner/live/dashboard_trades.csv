@@ -2017,8 +2017,8 @@ Gas trader,Gas state change,2026-12-22T21:46,2026-12-23T09:16,KXAAAGASCDNV-26DEC
 Favorite rule,Trump approval,2026-12-22T21:47,2026-12-23T18:02,KXTRUMPAPPROVE-26DEC23-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 23, 2026?",NO,NO,0.82,12,9.97,20.2,settled,no,1,2.03
 Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,,7697217,Georgetown Hoyas vs. Connecticut Huskies,1,Connecticut Huskies,0.91,10,9.14,22.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,,7697222,Ohio Bobcats vs. Robert Morris Colonials,0,Ohio Bobcats,0.72,13,9.54,21.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,,7697488,Colorado State Rams vs. Loyola Chicago Ramblers (W),0,Colorado State Rams,0.84,11,9.33,20.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,,7697493,Incarnate Word Cardinals vs. SMU Mustangs (W),1,SMU Mustangs,0.91,10,9.14,20.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,2026-12-23T22:17,7697488,Colorado State Rams vs. Loyola Chicago Ramblers (W),0,Colorado State Rams,0.84,11,9.33,20.0,settled,Loyola Chicago Ramblers,0,-9.33
+Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,2026-12-23T22:17,7697493,Incarnate Word Cardinals vs. SMU Mustangs (W),1,SMU Mustangs,0.91,10,9.14,20.0,settled,SMU Mustangs,1,0.85
 Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,2026-12-23T21:17,7697503,Norfolk State Spartans vs. High Point Panthers (W),1,High Point Panthers,0.89,11,9.85,19.0,settled,Norfolk State Spartans,0,-9.85
 Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,2026-12-23T21:32,7697512,Xavier Musketeers vs. Seton Hall Pirates (W),1,Seton Hall Pirates,0.78,12,9.49,19.0,settled,Xavier Musketeers,0,-9.49
 Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,2026-12-23T21:17,7697522,Providence Friars vs. Georgetown Hoyas (W),1,Georgetown Hoyas,0.83,12,10.06,19.0,settled,Georgetown Hoyas,1,1.94
@@ -2147,4 +2147,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-23T21:32,,7736196,Spread: Oreg
 Polymarket favorite,Polymarket: sports v3,2026-12-23T21:32,,7736197,Spread: Oregon State (-16.5),1,Stanford,0.85,11,9.43,3.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-23T21:32,,7736201,Stanford vs. Oregon State: O/U 45.5,0,Over,0.91,10,9.14,3.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-23T21:47,,7736195,Spread: Oregon State (-12.5),1,Stanford,0.8,12,9.72,2.7,open,,,
+Gas trader,Gas daily (national),2026-12-23T22:01,,KXAAAGASD-26DEC24-3.3550,Above 3.3550,NO,NO,0.91,10,9.16,,open,,,
+Gas trader,Gas daily (national),2026-12-23T22:01,,KXAAAGASD-26DEC24-3.3500,Above 3.3500,YES,YES,0.97,10,9.73,,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-23T22:02,,7736204,Stanford vs. Oregon State: O/U 51.5,0,Over,0.82,12,9.95,2.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-23T22:17,,7736177,Spread: Stanford (-6.5),1,Oregon State,0.7,14,10.01,2.2,open,,,

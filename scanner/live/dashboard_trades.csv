@@ -2016,7 +2016,7 @@ Gas trader,Gas state change,2026-12-22T21:16,2026-12-23T08:46,KXAAAGASCDNC-26DEC
 Gas trader,Gas state change,2026-12-22T21:46,2026-12-23T09:16,KXAAAGASCDNV-26DEC23-SI,:: $4.2469 to below $4.2569/gal,NO,NO,0.95,10,9.54,,settled,no,1,0.46
 Favorite rule,Trump approval,2026-12-22T21:47,2026-12-23T18:02,KXTRUMPAPPROVE-26DEC23-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 23, 2026?",NO,NO,0.82,12,9.97,20.2,settled,no,1,2.03
 Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,,7697217,Georgetown Hoyas vs. Connecticut Huskies,1,Connecticut Huskies,0.91,10,9.14,22.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,,7697222,Ohio Bobcats vs. Robert Morris Colonials,0,Ohio Bobcats,0.72,13,9.54,21.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,2026-12-23T23:17,7697222,Ohio Bobcats vs. Robert Morris Colonials,0,Ohio Bobcats,0.72,13,9.54,21.0,settled,Ohio Bobcats,1,3.46
 Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,2026-12-23T22:17,7697488,Colorado State Rams vs. Loyola Chicago Ramblers (W),0,Colorado State Rams,0.84,11,9.33,20.0,settled,Loyola Chicago Ramblers,0,-9.33
 Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,2026-12-23T22:17,7697493,Incarnate Word Cardinals vs. SMU Mustangs (W),1,SMU Mustangs,0.91,10,9.14,20.0,settled,SMU Mustangs,1,0.85
 Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,2026-12-23T21:17,7697503,Norfolk State Spartans vs. High Point Panthers (W),1,High Point Panthers,0.89,11,9.85,19.0,settled,Norfolk State Spartans,0,-9.85

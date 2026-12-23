@@ -1,3 +1,3 @@
-2026-12-23T01:03+00:00 polymarket=19375 kalshi=15294 pairs=18 locked_edge>0=5
+2026-12-23T01:08+00:00 polymarket=19546 kalshi=15248 pairs=19 locked_edge>0=5
 sample kalshi: Houston wins Houston || Green Bay wins Green Bay || San Francisco wins San Francisco || Philadelphia wins Philadelphia || Detroit wins Detroit
 sample polymarket: Toledo vs. Georgia Southern  || Spread: Toledo (-9.5) Spread -9.5 || Spread: Toledo (-6.5) Spread -6.5 || Spread: Toledo (-5.5) Spread -5.5 || Spread: Toledo (-2.5) Spread -2.5

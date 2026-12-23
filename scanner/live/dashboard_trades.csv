@@ -1990,7 +1990,7 @@ Gas trader,Gas state change,2026-12-22T19:01,2026-12-23T08:46,KXAAAGASCDRI-26DEC
 Gas trader,Gas state change,2026-12-22T19:01,,KXAAAGASCDVA-26DEC23-LI,:: $3.3020/gal or more,NO,NO,0.98,10,9.82,,open,,,
 Favorite rule,Diesel,2026-12-22T19:02,,KXDIESELD-26DEC23-T5.000,"Will Diesel Price on December 23, 2026 be above $5.000?",YES,YES,0.78,12,9.51,9.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-22T19:02,2026-12-23T07:47,7673709,Western Michigan Broncos vs. USC Trojans,1,USC Trojans,0.98,10,9.81,8.0,settled,USC Trojans,1,0.19
-Gas trader,Gas state change,2026-12-22T19:16,,KXAAAGASCDCA-26DEC23-LI,:: $5.1598/gal or more,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-22T19:16,2026-12-23T09:01,KXAAAGASCDCA-26DEC23-LI,:: $5.1598/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-22T19:16,2026-12-23T08:46,KXAAAGASCDCT-26DEC23-SI,:: $3.4952 to below $3.5052/gal,NO,NO,0.96,10,9.63,,settled,no,1,0.37
 Gas trader,Gas state change,2026-12-22T19:16,,KXAAAGASCDNV-26DEC23-LI,:: $4.2569/gal or more,NO,NO,0.98,10,9.82,,open,,,
 Gas trader,Gas state change,2026-12-22T19:16,2026-12-23T08:46,KXAAAGASCDVT-26DEC23-LI,:: $3.5839/gal or more,NO,NO,0.97,10,9.73,,settled,no,1,0.27

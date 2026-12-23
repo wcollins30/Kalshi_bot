@@ -1577,7 +1577,7 @@ Gas trader,Gas state change,2026-12-19T20:31,2026-12-20T09:01,KXAAAGASCDAR-26DEC
 Gas trader,Gas state change,2026-12-19T20:31,2026-12-20T09:01,KXAAAGASCDCT-26DEC20-SD,:: Above $3.4926 through $3.5026/gal,YES,YES,0.91,10,9.16,,settled,yes,1,0.84
 Gas trader,Gas state change,2026-12-19T20:31,2026-12-20T09:01,KXAAAGASCDPA-26DEC20-SD,:: Above $3.6442 through $3.6542/gal,YES,YES,0.93,10,9.35,,settled,yes,1,0.65
 Gas trader,Gas state change,2026-12-19T20:31,2026-12-20T14:46,KXAAAGASCDWV-26DEC20-MC,:: Up or down less than 0.5¢/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
-Polymarket favorite,Polymarket: culture,2026-12-19T20:32,,7511045,"Will ""Dune: Part Three"" + ""Avengers: Doomsday"" Combined Opening Weekend Box Office be between 500m and 550m?",NO,No,0.97,10,9.7,15.5,open,,,
+Polymarket favorite,Polymarket: culture,2026-12-19T20:32,2026-12-23T19:17,7511045,"Will ""Dune: Part Three"" + ""Avengers: Doomsday"" Combined Opening Weekend Box Office be between 500m and 550m?",NO,No,0.97,10,9.7,15.5,settled,No,1,0.3
 Gas trader,Gas state change,2026-12-19T20:46,2026-12-20T09:01,KXAAAGASCDSC-26DEC20-SD,:: Above $3.0478 through $3.0578/gal,YES,YES,0.91,10,9.16,,settled,yes,1,0.84
 Gas trader,Gas state change,2026-12-19T21:01,2026-12-20T09:01,KXAAAGASCDAL-26DEC20-MC,:: Above $3.0415 and below $3.0515/gal,NO,NO,0.91,10,9.16,,settled,no,1,0.84
 Gas trader,Gas state change,2026-12-19T21:01,2026-12-20T09:01,KXAAAGASCDME-26DEC20-LD,:: $3.3739/gal or less,NO,NO,0.96,10,9.63,,settled,no,1,0.37

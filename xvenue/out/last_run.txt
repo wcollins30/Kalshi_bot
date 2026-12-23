@@ -1,3 +1,3 @@
-2026-12-23T06:56+00:00 polymarket=18323 kalshi=16088 pairs=17 locked_edge>0=5
+2026-12-23T09:45+00:00 polymarket=18537 kalshi=16441 pairs=17 locked_edge>0=4
 sample kalshi: New England wins New England || Denver wins Denver || Tampa Bay wins Tampa Bay || Los Angeles R wins Los Angeles R || Los Angeles C wins Los Angeles C
-sample polymarket: Spread: Washington (-0.5) Spread -0.5 || Spread: Washington (-1.5) Spread -1.5 || Spread: Washington (-2.5) Spread -2.5 || Spread: Washington (-3.5) Spread -3.5 || Spread: Washington (-4.5) Spread -4.5
+sample polymarket: Will Bitcoin reach $95,000 by December 31, 2026? ↑ 95,000 || Will Bitcoin reach $140,000 by December 31, 2026? ↑ 140,000 || Will Bitcoin reach $130,000 by December 31, 2026? ↑ 130,000 || Will Bitcoin reach $120,000 by December 31, 2026? ↑ 120,000 || Will Bitcoin reach $110,000 by December 31, 2026? ↑ 110,000

@@ -649,3 +649,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-23T06:17:00+00:00,KXRAIN,KXRAIN-26DEC23,KXRAIN-26DEC23-TPA,"Will it rain in Tampa on Dec 23, 2026?",NO,0.7,14,0.21,10.01,38.0,0.02,22.7,open,,,,18,0.0,79,33
 2026-12-23T06:17:00+00:00,KXRAIN,KXRAIN-26DEC23,KXRAIN-26DEC23-OKC,"Will it rain in Oklahoma City on Dec 23, 2026?",NO,0.85,11,0.1,9.45,91.0,0.01,23.7,open,,,,7,0.0,9,9
 2026-12-23T06:17:00+00:00,KXRAIN,KXRAIN-26DEC23,KXRAIN-26DEC23-AUS,"Will it rain in Austin on Dec 23, 2026?",YES,0.88,11,0.09,9.77,52.0,0.01,23.7,open,,,,53,0.4,0,43
+2026-12-23T07:02:01+00:00,KXRAIN,KXRAIN-26DEC23,KXRAIN-26DEC23-DEN,"Will it rain in Denver on Dec 23, 2026?",NO,0.94,10,0.04,9.44,10.0,0.01,24.0,open,,,,5,0.0,5,17

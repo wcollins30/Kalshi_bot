@@ -1135,7 +1135,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-23T00:32:22+00:00,7712792,Louisiana vs. Jacksonville State,Spread: Jacksonville State (-6.5),sports v3,sports_fees_v3,1,Louisiana,0.75,13,0.1625,9.91,1007.56,0.02,18.5,0,open,,,
 2026-12-23T00:32:22+00:00,7712793,Louisiana vs. Jacksonville State,Spread: Jacksonville State (-7.5),sports v3,sports_fees_v3,1,Louisiana,0.8,12,0.12,9.72,1005.0,0.02,18.5,0,open,,,
 2026-12-23T00:32:22+00:00,7712799,Louisiana vs. Jacksonville State,Spread: Jacksonville State (-16.5),sports v3,sports_fees_v3,1,Louisiana,0.93,10,0.035,9.34,1139.23,0.03,18.5,0,open,,,
-2026-12-23T00:47:21+00:00,7359668,Core PCE YoY - November 2026,Will Core PCE YoY be 3.2% in November?,economics,economics_fees,NO,No,0.975,10,0.0025,9.75,20.1,0.004,12.7,241,open,,,
+2026-12-23T00:47:21+00:00,7359668,Core PCE YoY - November 2026,Will Core PCE YoY be 3.2% in November?,economics,economics_fees,NO,No,0.975,10,0.0025,9.75,20.1,0.004,12.7,241,settled,No,0.25,2026-12-23T15:47:26+00:00
 2026-12-23T00:47:21+00:00,7712795,Louisiana vs. Jacksonville State,Spread: Jacksonville State (-9.5),sports v3,sports_fees_v3,1,Louisiana,0.84,11,0.088,9.33,38.64,0.02,18.2,0,open,,,
 2026-12-23T00:47:21+00:00,7712796,Louisiana vs. Jacksonville State,Spread: Jacksonville State (-10.5),sports v3,sports_fees_v3,1,Louisiana,0.86,11,0.077,9.54,89.0,0.03,18.2,0,open,,,
 2026-12-23T01:03:15+00:00,7673697,Alabama State Hornets vs. Hawaii Rainbow Warriors,Alabama State Hornets vs. Hawaii Rainbow Warriors,sports v3,sports_fees_v3,1,Hawaii Rainbow Warriors,0.975,10,0.0125,9.76,98.0,0.001,3.9,1140,settled,Hawaii Rainbow Warriors,0.24,2026-12-23T09:17:27+00:00

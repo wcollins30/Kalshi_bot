@@ -1982,17 +1982,17 @@ Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,2026-12-23T05:07,7673
 Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,2026-12-23T06:17,7673656,Southern Utah Thunderbirds vs. Utah Utes,1,Utah Utes,0.93,10,9.34,7.2,settled,Utah Utes,1,0.66
 Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,2026-12-23T06:32,7673661,Evansville Purple Aces vs. Valparaiso Beacons,1,Valparaiso Beacons,0.83,12,10.06,7.2,settled,Valparaiso Beacons,1,1.94
 Polymarket favorite,Polymarket: sports v3,2026-12-22T18:47,2026-12-23T03:32,7673688,Norfolk State Spartans vs. Drexel Dragons,1,Drexel Dragons,0.75,13,9.91,4.2,settled,Drexel Dragons,1,3.09
-Gas trader,Gas state change,2026-12-22T19:01,,KXAAAGASCDFL-26DEC23-LD,:: $3.2357/gal or less,NO,NO,0.97,10,9.73,,open,,,
+Gas trader,Gas state change,2026-12-22T19:01,2026-12-23T09:16,KXAAAGASCDFL-26DEC23-LD,:: $3.2357/gal or less,NO,NO,0.97,10,9.73,,settled,no,1,0.27
 Gas trader,Gas state change,2026-12-22T19:01,2026-12-23T08:46,KXAAAGASCDID-26DEC23-LD,:: $3.1530/gal or less,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-22T19:01,2026-12-23T08:46,KXAAAGASCDME-26DEC23-SI,:: $3.3641 to below $3.3741/gal,NO,NO,0.96,10,9.63,,settled,no,1,0.37
-Gas trader,Gas state change,2026-12-22T19:01,,KXAAAGASCDNE-26DEC23-SI,:: $3.1090 to below $3.1190/gal,NO,NO,0.92,10,9.26,,open,,,
+Gas trader,Gas state change,2026-12-22T19:01,2026-12-23T09:16,KXAAAGASCDNE-26DEC23-SI,:: $3.1090 to below $3.1190/gal,NO,NO,0.92,10,9.26,,settled,no,1,0.74
 Gas trader,Gas state change,2026-12-22T19:01,2026-12-23T08:46,KXAAAGASCDRI-26DEC23-LI,:: $3.3500/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
-Gas trader,Gas state change,2026-12-22T19:01,,KXAAAGASCDVA-26DEC23-LI,:: $3.3020/gal or more,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-22T19:01,2026-12-23T09:16,KXAAAGASCDVA-26DEC23-LI,:: $3.3020/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Favorite rule,Diesel,2026-12-22T19:02,,KXDIESELD-26DEC23-T5.000,"Will Diesel Price on December 23, 2026 be above $5.000?",YES,YES,0.78,12,9.51,9.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-22T19:02,2026-12-23T07:47,7673709,Western Michigan Broncos vs. USC Trojans,1,USC Trojans,0.98,10,9.81,8.0,settled,USC Trojans,1,0.19
 Gas trader,Gas state change,2026-12-22T19:16,2026-12-23T09:01,KXAAAGASCDCA-26DEC23-LI,:: $5.1598/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-22T19:16,2026-12-23T08:46,KXAAAGASCDCT-26DEC23-SI,:: $3.4952 to below $3.5052/gal,NO,NO,0.96,10,9.63,,settled,no,1,0.37
-Gas trader,Gas state change,2026-12-22T19:16,,KXAAAGASCDNV-26DEC23-LI,:: $4.2569/gal or more,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-22T19:16,2026-12-23T09:16,KXAAAGASCDNV-26DEC23-LI,:: $4.2569/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-22T19:16,2026-12-23T08:46,KXAAAGASCDVT-26DEC23-LI,:: $3.5839/gal or more,NO,NO,0.97,10,9.73,,settled,no,1,0.27
 Favorite rule,Trump approval,2026-12-22T19:18,,KXTRUMPAPPROVE-26DEC23-E37.4,"Will Trump's RCP approval average be exactly 37.4 on Dec 23, 2026?",NO,NO,0.98,10,9.82,22.7,open,,,
 Favorite rule,Trump approval,2026-12-22T19:18,,KXTRUMPAPPROVE-26DEC23-E37.3,"Will Trump's RCP approval average be exactly 37.3 on Dec 23, 2026?",NO,NO,0.98,10,9.82,22.7,open,,,
@@ -2001,19 +2001,19 @@ Gas trader,Gas state change,2026-12-22T19:31,2026-12-23T08:46,KXAAAGASCDTN-26DEC
 Gas trader,Gas state change,2026-12-22T19:46,2026-12-23T08:46,KXAAAGASCDME-26DEC23-LI,:: $3.3741/gal or more,NO,NO,0.95,10,9.54,,settled,no,1,0.46
 Gas trader,Gas state change,2026-12-22T19:46,2026-12-23T08:46,KXAAAGASCDTN-26DEC23-LI,:: $3.0130/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-22T19:46,2026-12-23T08:46,KXAAAGASCDUT-26DEC23-LD,:: $3.1267/gal or less,NO,NO,0.98,10,9.82,,settled,no,1,0.18
-Gas trader,Gas state change,2026-12-22T20:01,,KXAAAGASCDFL-26DEC23-SD,:: Above $3.2357 through $3.2457/gal,NO,NO,0.98,10,9.82,,open,,,
-Gas trader,Gas state change,2026-12-22T20:01,,KXAAAGASCDVA-26DEC23-SI,:: $3.2920 to below $3.3020/gal,NO,NO,0.91,10,9.16,,open,,,
+Gas trader,Gas state change,2026-12-22T20:01,2026-12-23T09:16,KXAAAGASCDFL-26DEC23-SD,:: Above $3.2357 through $3.2457/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
+Gas trader,Gas state change,2026-12-22T20:01,2026-12-23T09:16,KXAAAGASCDVA-26DEC23-SI,:: $3.2920 to below $3.3020/gal,NO,NO,0.91,10,9.16,,settled,no,1,0.84
 Favorite rule,Trump approval,2026-12-22T20:02,,KXTRUMPAPPROVE-26DEC23-E37.9,"Will Trump's RCP approval average be exactly 37.9 on Dec 23, 2026?",NO,NO,0.92,10,9.26,21.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-22T20:02,2026-12-23T02:02,7673918,Texas A&M-Corpus Christi Islanders vs. Pacific Tigers (W),1,Pacific Tigers,0.94,10,9.43,2.0,settled,Pacific Tigers,1,0.57
 Polymarket favorite,Polymarket: sports v3,2026-12-22T20:02,2026-12-23T02:17,7673981,Loyola Marymount Lions vs. Nevada Wolf Pack (W),0,Loyola Marymount Lions,0.82,12,9.95,2.0,settled,Nevada Wolf Pack,0,-9.95
 Polymarket favorite,Polymarket: sports v3,2026-12-22T20:02,2026-12-23T04:32,7673987,Southern Illinois Salukis vs. Northern Iowa Panthers (W),1,Northern Iowa Panthers,0.79,12,9.61,4.0,settled,Northern Iowa Panthers,1,2.39
 Polymarket favorite,Polymarket: sports v3,2026-12-22T20:02,2026-12-23T04:02,7673996,Green Bay Phoenix vs. St. Thomas (MN) Tommies (W),0,Green Bay Phoenix,0.86,11,9.54,4.0,settled,Green Bay Phoenix,1,1.46
-Gas trader,Gas state change,2026-12-22T20:31,,KXAAAGASCDMA-26DEC23-LI,:: $3.4084/gal or more,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-22T20:31,2026-12-23T09:16,KXAAAGASCDMA-26DEC23-LI,:: $3.4084/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-22T21:01,2026-12-23T08:46,KXAAAGASCDAL-26DEC23-SD,:: Above $3.0107 through $3.0207/gal,NO,NO,0.96,10,9.63,,settled,no,1,0.37
 Gas trader,Gas state change,2026-12-22T21:01,2026-12-23T08:46,KXAAAGASCDNC-26DEC23-LD,:: $3.1396/gal or less,NO,NO,0.97,10,9.73,,settled,no,1,0.27
 Gas trader,Gas state change,2026-12-22T21:01,2026-12-23T08:46,KXAAAGASCDND-26DEC23-LD,:: $3.0224/gal or less,NO,NO,0.92,10,9.26,,settled,no,1,0.74
 Gas trader,Gas state change,2026-12-22T21:16,2026-12-23T08:46,KXAAAGASCDNC-26DEC23-SD,:: Above $3.1396 through $3.1496/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
-Gas trader,Gas state change,2026-12-22T21:46,,KXAAAGASCDNV-26DEC23-SI,:: $4.2469 to below $4.2569/gal,NO,NO,0.95,10,9.54,,open,,,
+Gas trader,Gas state change,2026-12-22T21:46,2026-12-23T09:16,KXAAAGASCDNV-26DEC23-SI,:: $4.2469 to below $4.2569/gal,NO,NO,0.95,10,9.54,,settled,no,1,0.46
 Favorite rule,Trump approval,2026-12-22T21:47,,KXTRUMPAPPROVE-26DEC23-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 23, 2026?",NO,NO,0.82,12,9.97,20.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,,7697217,Georgetown Hoyas vs. Connecticut Huskies,1,Connecticut Huskies,0.91,10,9.14,22.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-22T22:02,,7697222,Ohio Bobcats vs. Robert Morris Colonials,0,Ohio Bobcats,0.72,13,9.54,21.0,open,,,
@@ -2062,7 +2062,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-23T00:47,,7712795,Spread: Jack
 Polymarket favorite,Polymarket: sports v3,2026-12-23T00:47,,7712796,Spread: Jacksonville State (-10.5),1,Louisiana,0.86,11,9.54,18.2,open,,,
 Gas trader,Gas daily (national),2026-12-23T01:01,,KXAAAGASD-26DEC23-3.3600,Above 3.3600,NO,NO,0.92,10,9.26,,open,,,
 Favorite rule,Rain,2026-12-23T01:02,,KXRAIN-26DEC22-DAL,"Will it rain in Dallas on Dec 22, 2026?",NO,No rain,0.74,13,9.8,5.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,,7673697,Alabama State Hornets vs. Hawaii Rainbow Warriors,1,Hawaii Rainbow Warriors,0.975,10,9.76,3.9,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,2026-12-23T09:17,7673697,Alabama State Hornets vs. Hawaii Rainbow Warriors,1,Hawaii Rainbow Warriors,0.975,10,9.76,3.9,settled,Hawaii Rainbow Warriors,1,0.24
 Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,,7697218,St. John's Red Storm vs. Seton Hall Pirates,0,St. John's Red Storm,0.74,13,9.79,23.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,,7697220,Idaho Vandals vs. Arizona State Sun Devils,1,Arizona State Sun Devils,0.98,10,9.81,23.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,,7697927,Raptors vs. Grizzlies,1,Grizzlies,0.72,13,9.54,23.9,open,,,

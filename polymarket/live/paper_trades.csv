@@ -1110,7 +1110,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-22T22:02:22+00:00,7712699,Arizona State vs. Washington,Spread: Arizona State (-13.5),sports v3,sports_fees_v3,1,Washington,0.97,10,0.015,9.71,43447.87,0.03,3.5,0,settled,Washington,0.29,2026-12-23T07:17:25+00:00
 2026-12-22T22:32:23+00:00,7712700,Arizona State vs. Washington,Spread: Arizona State (-12.5),sports v3,sports_fees_v3,1,Washington,0.98,10,0.01,9.81,5144.56,0.05,3.0,0,settled,Washington,0.19,2026-12-23T07:32:27+00:00
 2026-12-22T22:47:35+00:00,7673554,Houston Christian Huskies vs. TCU Horned Frogs,Houston Christian Huskies vs. TCU Horned Frogs,sports v3,sports_fees_v3,1,TCU Horned Frogs,0.979,10,0.0105,9.8,453.314,0.005,2.2,261,settled,TCU Horned Frogs,0.2,2026-12-23T05:17:27+00:00
-2026-12-22T23:02:31+00:00,7697219,Marquette Golden Eagles vs. Butler Bulldogs,Marquette Golden Eagles vs. Butler Bulldogs,sports v3,sports_fees_v3,0,Marquette Golden Eagles,0.74,13,0.169,9.79,100.0,0.01,24.0,0,open,,,
+2026-12-22T23:02:31+00:00,7697219,Marquette Golden Eagles vs. Butler Bulldogs,Marquette Golden Eagles vs. Butler Bulldogs,sports v3,sports_fees_v3,0,Marquette Golden Eagles,0.74,13,0.169,9.79,100.0,0.01,24.0,0,settled,Marquette Golden Eagles,3.21,2026-12-24T03:32:19+00:00
 2026-12-22T23:02:31+00:00,7712701,Arizona State vs. Washington,Spread: Arizona State (-10.5),sports v3,sports_fees_v3,1,Washington,0.95,10,0.025,9.53,32997.11,0.03,2.5,0,settled,Washington,0.48,2026-12-23T07:32:27+00:00
 2026-12-22T23:02:31+00:00,7712702,Arizona State vs. Washington,Spread: Arizona State (-9.5),sports v3,sports_fees_v3,1,Washington,0.94,10,0.03,9.43,31972.6,0.03,2.5,0,settled,Washington,0.57,2026-12-23T07:17:25+00:00
 2026-12-22T23:02:31+00:00,7712703,Arizona State vs. Washington,Spread: Arizona State (-6.5),sports v3,sports_fees_v3,1,Washington,0.89,11,0.0605,9.85,5011.53,0.03,2.5,0,settled,Washington,1.15,2026-12-23T07:17:25+00:00
@@ -1126,8 +1126,8 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-23T00:02:22+00:00,7712725,Arizona State vs. Washington,Spread: Washington (-20.5),sports v3,sports_fees_v3,1,Arizona State,0.75,13,0.1625,9.91,1662.56,0.02,1.5,0,settled,Arizona State,3.09,2026-12-23T07:17:25+00:00
 2026-12-23T00:02:22+00:00,7712726,Arizona State vs. Washington,Spread: Washington (-21.5),sports v3,sports_fees_v3,1,Arizona State,0.78,12,0.132,9.49,1582.56,0.02,1.5,0,settled,Arizona State,2.51,2026-12-23T07:17:25+00:00
 2026-12-23T00:32:22+00:00,7697904,Trail Blazers vs. Celtics,Trail Blazers vs. Celtics,sports v3,sports_fees_v3,1,Celtics,0.8,12,0.12,9.72,3245.255,0.01,24.0,2252,open,,,
-2026-12-23T00:32:22+00:00,7697910,Spurs vs. Nets,Spurs vs. Nets,sports v3,sports_fees_v3,0,Spurs,0.82,12,0.108,9.95,352.0,0.01,24.0,14823,open,,,
-2026-12-23T00:32:22+00:00,7697913,Bulls vs. Heat,Bulls vs. Heat,sports v3,sports_fees_v3,1,Heat,0.73,13,0.1755,9.67,2933.284108,0.01,24.0,6456,open,,,
+2026-12-23T00:32:22+00:00,7697910,Spurs vs. Nets,Spurs vs. Nets,sports v3,sports_fees_v3,0,Spurs,0.82,12,0.108,9.95,352.0,0.01,24.0,14823,settled,Spurs,2.05,2026-12-24T03:32:19+00:00
+2026-12-23T00:32:22+00:00,7697913,Bulls vs. Heat,Bulls vs. Heat,sports v3,sports_fees_v3,1,Heat,0.73,13,0.1755,9.67,2933.284108,0.01,24.0,6456,settled,Bulls,-9.67,2026-12-24T03:32:19+00:00
 2026-12-23T00:32:22+00:00,7712775,Louisiana vs. Jacksonville State,Spread: Louisiana (-14.5),sports v3,sports_fees_v3,1,Jacksonville State,0.83,12,0.102,10.06,1017.56,0.03,18.5,0,settled,Jacksonville State,1.94,2026-12-24T00:32:21+00:00
 2026-12-23T00:32:22+00:00,7712789,Louisiana vs. Jacksonville State,Spread: Jacksonville State (-3.5),sports v3,sports_fees_v3,1,Louisiana,0.7,14,0.21,10.01,1005.05,0.03,18.5,0,settled,Louisiana,3.99,2026-12-24T00:32:21+00:00
 2026-12-23T00:32:22+00:00,7712790,Louisiana vs. Jacksonville State,Spread: Jacksonville State (-4.5),sports v3,sports_fees_v3,1,Louisiana,0.72,13,0.182,9.54,50.0,0.03,18.5,0,settled,Louisiana,3.46,2026-12-24T00:32:21+00:00
@@ -1143,7 +1143,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-23T01:03:15+00:00,7697220,Idaho Vandals vs. Arizona State Sun Devils,Idaho Vandals vs. Arizona State Sun Devils,sports v3,sports_fees_v3,1,Arizona State Sun Devils,0.98,10,0.01,9.81,350.0,0.019,23.9,0,open,,,
 2026-12-23T01:03:15+00:00,7697927,Raptors vs. Grizzlies,Raptors vs. Grizzlies,sports v3,sports_fees_v3,1,Grizzlies,0.72,13,0.182,9.54,979.694444,0.01,23.9,3279,open,,,
 2026-12-23T01:03:15+00:00,7697928,Timberwolves vs. Bucks,Timberwolves vs. Bucks,sports v3,sports_fees_v3,0,Timberwolves,0.81,12,0.114,9.83,2294.891116,0.01,23.9,4330,open,,,
-2026-12-23T01:17:26+00:00,7697915,Jazz vs. Knicks,Jazz vs. Knicks,sports v3,sports_fees_v3,1,Knicks,0.71,14,0.203,10.14,2287.53,0.01,23.2,9093,open,,,
+2026-12-23T01:17:26+00:00,7697915,Jazz vs. Knicks,Jazz vs. Knicks,sports v3,sports_fees_v3,1,Knicks,0.71,14,0.203,10.14,2287.53,0.01,23.2,9093,settled,Jazz,-10.14,2026-12-24T03:32:19+00:00
 2026-12-23T01:17:26+00:00,7712778,Louisiana vs. Jacksonville State,Spread: Louisiana (-8.5),sports v3,sports_fees_v3,1,Jacksonville State,0.7,14,0.21,10.01,50.0,0.03,17.7,0,settled,Jacksonville State,3.99,2026-12-24T00:32:21+00:00
 2026-12-23T01:47:25+00:00,7712774,Louisiana vs. Jacksonville State,Spread: Louisiana (-15.5),sports v3,sports_fees_v3,1,Jacksonville State,0.84,11,0.088,9.33,115.56,0.05,17.2,0,settled,Jacksonville State,1.67,2026-12-24T00:32:21+00:00
 2026-12-23T01:47:25+00:00,7712777,Louisiana vs. Jacksonville State,Spread: Louisiana (-11.5),sports v3,sports_fees_v3,1,Jacksonville State,0.77,12,0.138,9.38,1005.0,0.04,17.2,0,settled,Jacksonville State,2.62,2026-12-24T00:32:21+00:00

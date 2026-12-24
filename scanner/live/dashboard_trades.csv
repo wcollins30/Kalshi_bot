@@ -2028,7 +2028,7 @@ Gas trader,Gas daily (national),2026-12-22T22:16,2026-12-23T14:16,KXAAAGASD-26DE
 Polymarket favorite,Polymarket: sports v3,2026-12-22T22:32,2026-12-23T07:32,7712700,Spread: Arizona State (-12.5),1,Washington,0.98,10,9.81,3.0,settled,Washington,1,0.19
 Polymarket favorite,Polymarket: sports v3,2026-12-22T22:47,2026-12-23T05:17,7673554,Houston Christian Huskies vs. TCU Horned Frogs,1,TCU Horned Frogs,0.979,10,9.8,2.2,settled,TCU Horned Frogs,1,0.2
 Favorite rule,Rain,2026-12-22T23:02,2026-12-23T13:32,KXRAIN-26DEC22-CHI,"Will it rain in Chicago on Dec 22, 2026?",NO,No rain,0.7,14,10.01,7.0,settled,no,1,3.99
-Polymarket favorite,Polymarket: sports v3,2026-12-22T23:02,,7697219,Marquette Golden Eagles vs. Butler Bulldogs,0,Marquette Golden Eagles,0.74,13,9.79,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-22T23:02,2026-12-24T03:32,7697219,Marquette Golden Eagles vs. Butler Bulldogs,0,Marquette Golden Eagles,0.74,13,9.79,24.0,settled,Marquette Golden Eagles,1,3.21
 Polymarket favorite,Polymarket: sports v3,2026-12-22T23:02,2026-12-23T07:32,7712701,Spread: Arizona State (-10.5),1,Washington,0.95,10,9.53,2.5,settled,Washington,1,0.48
 Polymarket favorite,Polymarket: sports v3,2026-12-22T23:02,2026-12-23T07:17,7712702,Spread: Arizona State (-9.5),1,Washington,0.94,10,9.43,2.5,settled,Washington,1,0.57
 Polymarket favorite,Polymarket: sports v3,2026-12-22T23:02,2026-12-23T07:17,7712703,Spread: Arizona State (-6.5),1,Washington,0.89,11,9.85,2.5,settled,Washington,1,1.15
@@ -2048,8 +2048,8 @@ Favorite rule,Trump approval,2026-12-23T00:17,2026-12-23T18:02,KXTRUMPAPPROVE-26
 Gas trader,Gas daily (national),2026-12-23T00:31,2026-12-23T14:16,KXAAAGASD-26DEC23-3.3550,Above 3.3550,YES,YES,0.98,10,9.82,,settled,yes,1,0.18
 Favorite rule,Trump approval,2026-12-23T00:32,2026-12-23T18:02,KXTRUMPAPPROVE-26DEC23-E37.5,"Will Trump's RCP approval average be exactly 37.5 on Dec 23, 2026?",NO,NO,0.98,10,9.82,17.4,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-23T00:32,,7697904,Trail Blazers vs. Celtics,1,Celtics,0.8,12,9.72,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-23T00:32,,7697910,Spurs vs. Nets,0,Spurs,0.82,12,9.95,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-23T00:32,,7697913,Bulls vs. Heat,1,Heat,0.73,13,9.67,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-23T00:32,2026-12-24T03:32,7697910,Spurs vs. Nets,0,Spurs,0.82,12,9.95,24.0,settled,Spurs,1,2.05
+Polymarket favorite,Polymarket: sports v3,2026-12-23T00:32,2026-12-24T03:32,7697913,Bulls vs. Heat,1,Heat,0.73,13,9.67,24.0,settled,Bulls,0,-9.67
 Polymarket favorite,Polymarket: sports v3,2026-12-23T00:32,2026-12-24T00:32,7712775,Spread: Louisiana (-14.5),1,Jacksonville State,0.83,12,10.06,18.5,settled,Jacksonville State,1,1.94
 Polymarket favorite,Polymarket: sports v3,2026-12-23T00:32,2026-12-24T00:32,7712789,Spread: Jacksonville State (-3.5),1,Louisiana,0.7,14,10.01,18.5,settled,Louisiana,1,3.99
 Polymarket favorite,Polymarket: sports v3,2026-12-23T00:32,2026-12-24T00:32,7712790,Spread: Jacksonville State (-4.5),1,Louisiana,0.72,13,9.54,18.5,settled,Louisiana,1,3.46
@@ -2067,7 +2067,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,,7697218,St. John's R
 Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,,7697220,Idaho Vandals vs. Arizona State Sun Devils,1,Arizona State Sun Devils,0.98,10,9.81,23.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,,7697927,Raptors vs. Grizzlies,1,Grizzlies,0.72,13,9.54,23.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,,7697928,Timberwolves vs. Bucks,0,Timberwolves,0.81,12,9.83,23.9,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-23T01:17,,7697915,Jazz vs. Knicks,1,Knicks,0.71,14,10.14,23.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-23T01:17,2026-12-24T03:32,7697915,Jazz vs. Knicks,1,Knicks,0.71,14,10.14,23.2,settled,Jazz,0,-10.14
 Polymarket favorite,Polymarket: sports v3,2026-12-23T01:17,2026-12-24T00:32,7712778,Spread: Louisiana (-8.5),1,Jacksonville State,0.7,14,10.01,17.7,settled,Jacksonville State,1,3.99
 Polymarket favorite,Polymarket: sports v3,2026-12-23T01:47,2026-12-24T00:32,7712774,Spread: Louisiana (-15.5),1,Jacksonville State,0.84,11,9.33,17.2,settled,Jacksonville State,1,1.67
 Polymarket favorite,Polymarket: sports v3,2026-12-23T01:47,2026-12-24T00:32,7712777,Spread: Louisiana (-11.5),1,Jacksonville State,0.77,12,9.38,17.2,settled,Jacksonville State,1,2.62

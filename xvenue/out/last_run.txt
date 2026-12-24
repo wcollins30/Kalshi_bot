@@ -1,3 +1,3 @@
-2026-12-24T17:43+00:00 polymarket=18152 kalshi=14791 pairs=50 locked_edge>0=6
+2026-12-24T20:32+00:00 polymarket=18470 kalshi=15551 pairs=48 locked_edge>0=7
 sample kalshi: New England wins New England || Denver wins Denver || Tampa Bay wins Tampa Bay || Los Angeles R wins Los Angeles R || Los Angeles C wins Los Angeles C
 sample polymarket: Boxing: Jake Paul vs. Cédric Doumbé  || Will Paul win by KO/TKO/DQ? Paul by KO/TKO/DQ || Will Doumbe win by KO/TKO/DQ? Doumbe by KO/TKO/DQ || Will Jake Paul win by decision? Paul by decision || Will Cedric Doumbe win by decision? Doumbe by decision

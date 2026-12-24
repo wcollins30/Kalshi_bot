@@ -1193,9 +1193,9 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-23T23:32:19+00:00,7736251,Liberty vs. New Mexico,Spread: New Mexico (-13.5),sports v3,sports_fees_v3,1,Liberty,0.89,11,0.0605,9.85,1732.56,0.03,2.5,0,open,,,
 2026-12-23T23:32:19+00:00,7736252,Liberty vs. New Mexico,Spread: New Mexico (-16.5),sports v3,sports_fees_v3,1,Liberty,0.93,10,0.035,9.34,22116.56,0.03,2.5,0,open,,,
 2026-12-23T23:32:19+00:00,7736254,Liberty vs. New Mexico,Liberty vs. New Mexico: O/U 24.5,sports v3,sports_fees_v3,0,Over,0.95,10,0.025,9.53,1532.37,0.03,2.5,0,settled,Over,0.48,2026-12-24T07:02:27+00:00
-2026-12-23T23:32:19+00:00,7736257,Liberty vs. New Mexico,Liberty vs. New Mexico: O/U 30.5,sports v3,sports_fees_v3,0,Over,0.87,11,0.0715,9.64,1645.88,0.03,2.5,6,open,,,
-2026-12-23T23:32:19+00:00,7736260,Liberty vs. New Mexico,Liberty vs. New Mexico: O/U 36.5,sports v3,sports_fees_v3,0,Over,0.75,13,0.1625,9.91,1015.85,0.02,2.5,233,open,,,
-2026-12-23T23:32:19+00:00,7736261,Liberty vs. New Mexico,Liberty vs. New Mexico: O/U 38.5,sports v3,sports_fees_v3,0,Over,0.7,14,0.21,10.01,128.57,0.03,2.5,3,open,,,
+2026-12-23T23:32:19+00:00,7736257,Liberty vs. New Mexico,Liberty vs. New Mexico: O/U 30.5,sports v3,sports_fees_v3,0,Over,0.87,11,0.0715,9.64,1645.88,0.03,2.5,6,settled,Over,1.36,2026-12-24T07:32:28+00:00
+2026-12-23T23:32:19+00:00,7736260,Liberty vs. New Mexico,Liberty vs. New Mexico: O/U 36.5,sports v3,sports_fees_v3,0,Over,0.75,13,0.1625,9.91,1015.85,0.02,2.5,233,settled,Over,3.09,2026-12-24T07:32:28+00:00
+2026-12-23T23:32:19+00:00,7736261,Liberty vs. New Mexico,Liberty vs. New Mexico: O/U 38.5,sports v3,sports_fees_v3,0,Over,0.7,14,0.21,10.01,128.57,0.03,2.5,3,settled,Over,3.99,2026-12-24T07:32:28+00:00
 2026-12-23T23:47:19+00:00,7736249,Liberty vs. New Mexico,Spread: New Mexico (-10.5),sports v3,sports_fees_v3,1,Liberty,0.85,11,0.0825,9.43,1101.77,0.02,2.2,0,open,,,
 2026-12-24T00:03:08+00:00,7736231,Liberty vs. New Mexico,Spread: Liberty (-10.5),sports v3,sports_fees_v3,1,New Mexico,0.74,13,0.169,9.79,1052.56,0.02,1.9,0,open,,,
 2026-12-24T00:03:08+00:00,7736268,Liberty vs. New Mexico,Liberty vs. New Mexico: O/U 52.5,sports v3,sports_fees_v3,1,Under,0.7,14,0.21,10.01,119.0,0.04,1.9,0,open,,,

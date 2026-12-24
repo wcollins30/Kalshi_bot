@@ -1,3 +1,3 @@
-2026-12-24T03:14+00:00 polymarket=18712 kalshi=15677 pairs=34 locked_edge>0=6
+2026-12-24T06:03+00:00 polymarket=17496 kalshi=14818 pairs=32 locked_edge>0=5
 sample kalshi: New England wins New England || Denver wins Denver || Tampa Bay wins Tampa Bay || Los Angeles R wins Los Angeles R || Los Angeles C wins Los Angeles C
-sample polymarket: Jazz vs. Knicks  || Ace Bailey: Points O/U 19.5 Ace Bailey: Points O/U 19.5 || Jaxson Hayes: Points O/U 7.5 Jaxson Hayes: Points O/U 7.5 || Jaxson Hayes: Rebounds O/U 5.5 Jaxson Hayes: Rebounds O/U 5.5 || Josh Hart: Points O/U 9.5 Josh Hart: Points O/U 9.5
+sample polymarket: Warriors vs. Clippers  || Spread: Warriors (-4.5) Spread -4.5 || Warriors vs. Clippers: O/U 225.5 O/U 225.5 || Warriors vs. Clippers: O/U 223.5 O/U 223.5 || Spread: Warriors (-3.5) Spread -3.5

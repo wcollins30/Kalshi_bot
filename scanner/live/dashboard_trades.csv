@@ -2064,7 +2064,7 @@ Gas trader,Gas daily (national),2026-12-23T01:01,2026-12-23T14:16,KXAAAGASD-26DE
 Favorite rule,Rain,2026-12-23T01:02,2026-12-23T13:32,KXRAIN-26DEC22-DAL,"Will it rain in Dallas on Dec 22, 2026?",NO,No rain,0.74,13,9.8,5.0,settled,yes,0,-9.8
 Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,2026-12-23T09:17,7673697,Alabama State Hornets vs. Hawaii Rainbow Warriors,1,Hawaii Rainbow Warriors,0.975,10,9.76,3.9,settled,Hawaii Rainbow Warriors,1,0.24
 Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,,7697218,St. John's Red Storm vs. Seton Hall Pirates,0,St. John's Red Storm,0.74,13,9.79,23.9,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,,7697220,Idaho Vandals vs. Arizona State Sun Devils,1,Arizona State Sun Devils,0.98,10,9.81,23.9,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,2026-12-24T05:17,7697220,Idaho Vandals vs. Arizona State Sun Devils,1,Arizona State Sun Devils,0.98,10,9.81,23.9,settled,Arizona State Sun Devils,1,0.19
 Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,2026-12-24T04:02,7697927,Raptors vs. Grizzlies,1,Grizzlies,0.72,13,9.54,23.9,settled,Grizzlies,1,3.46
 Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,2026-12-24T04:02,7697928,Timberwolves vs. Bucks,0,Timberwolves,0.81,12,9.83,23.9,settled,Timberwolves,1,2.17
 Polymarket favorite,Polymarket: sports v3,2026-12-23T01:17,2026-12-24T03:32,7697915,Jazz vs. Knicks,1,Knicks,0.71,14,10.14,23.2,settled,Jazz,0,-10.14
@@ -2217,3 +2217,4 @@ Rain storm filter,Rain,2026-12-24T05:03,,KXRAIN-26DEC24-SDF,Rain in SDF on 2026-
 Polymarket favorite,Polymarket: economics,2026-12-24T05:05,,7330443,Will the Fear & Greed Index be between 56 and 65 on December 24?,NO,No,0.938,10,9.39,23.9,open,,,
 Polymarket favorite,Polymarket: no fee,2026-12-24T05:05,,7519908,"Will Russia target Kyiv on December 24, 2026?",NO,No,0.92,10,9.2,23.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-24T05:05,,7547086,Boxing: Jake Paul vs. Cédric Doumbé,0,Paul,0.72,13,9.54,23.9,open,,,
+Favorite rule,Rain,2026-12-24T05:17,,KXRAIN-26DEC24-IND,"Will it rain in Indianapolis on Dec 24, 2026?",NO,No rain,0.79,12,9.62,23.7,open,,,

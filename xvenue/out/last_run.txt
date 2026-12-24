@@ -1,3 +1,3 @@
-2026-12-24T06:08+00:00 polymarket=17380 kalshi=14778 pairs=29 locked_edge>0=5
+2026-12-24T08:57+00:00 polymarket=16999 kalshi=14625 pairs=12 locked_edge>0=3
 sample kalshi: New England wins New England || Denver wins Denver || Tampa Bay wins Tampa Bay || Los Angeles R wins Los Angeles R || Los Angeles C wins Los Angeles C
-sample polymarket: Warriors vs. Clippers  || Spread: Warriors (-4.5) Spread -4.5 || Warriors vs. Clippers: O/U 225.5 O/U 225.5 || Spread: Warriors (-5.5) Spread -5.5 || Warriors vs. Clippers: O/U 223.5 O/U 223.5
+sample polymarket: Hornets Team Total: O/U 92.5 Hornets O/U 92.5 || Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?  || Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? 2 || Will there be no change in Fed interest rates after the January 2027 meeting? No || Will the Fed increase interest rates by 25 bps after the January 2027 meeting? 2

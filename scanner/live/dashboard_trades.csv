@@ -2230,7 +2230,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-24T06:17,,7736310,Wyoming vs. 
 Favorite rule,Rain,2026-12-24T06:47,,KXRAIN-26DEC24-NOLA,"Will it rain in New Orleans on Dec 24, 2026?",NO,No rain,0.97,10,9.73,23.2,open,,,
 Rain storm filter,Rain,2026-12-24T06:47,,KXRAIN-26DEC24-NOLA,Rain in NOLA on 2026-12-24,NO,No rain,0.97,10,9.73,23.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-24T06:47,,7718520,Exact Margin: Texans by 1-6,NO,No,0.81,12,9.83,18.5,open,,,
-Polymarket favorite,Polymarket: no fee,2026-12-24T08:02,,7492166,Israel military action against Lebanon on December 24?,YES,Yes,0.98,10,9.8,20.9,open,,,
+Polymarket favorite,Polymarket: no fee,2026-12-24T08:02,2026-12-24T10:32,7492166,Israel military action against Lebanon on December 24?,YES,Yes,0.98,10,9.8,20.9,settled,Yes,1,0.2
 Polymarket favorite,Polymarket: sports v3,2026-12-24T09:47,,7755948,Spread: San Diego State (-18.5),1,UNLV,0.95,10,9.53,14.2,open,,,
 Favorite rule,Rain,2026-12-24T10:02,,KXRAIN-26DEC24-SFO,"Will it rain in San Francisco on Dec 24, 2026?",YES,Rain,0.97,10,9.73,22.0,open,,,
 Favorite rule,Rain,2026-12-24T10:02,,KXRAIN-26DEC24-ORL,"Will it rain in Orlando on Dec 24, 2026?",YES,Rain,0.98,10,9.82,19.0,open,,,

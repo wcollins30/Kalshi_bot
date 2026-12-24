@@ -1,3 +1,3 @@
-2026-12-24T14:49+00:00 polymarket=18151 kalshi=14666 pairs=48 locked_edge>0=4
+2026-12-24T17:38+00:00 polymarket=18119 kalshi=14791 pairs=49 locked_edge>0=6
 sample kalshi: New England wins New England || Denver wins Denver || Tampa Bay wins Tampa Bay || Los Angeles R wins Los Angeles R || Los Angeles C wins Los Angeles C
-sample polymarket: Hornets Team Total: O/U 92.5 Hornets O/U 92.5 || Boxing: Jake Paul vs. Cédric Doumbé  || Will Paul win by KO/TKO/DQ? Paul by KO/TKO/DQ || Will Doumbe win by KO/TKO/DQ? Doumbe by KO/TKO/DQ || Will Jake Paul win by decision? Paul by decision
+sample polymarket: Boxing: Jake Paul vs. Cédric Doumbé  || Will Paul win by KO/TKO/DQ? Paul by KO/TKO/DQ || Will Doumbe win by KO/TKO/DQ? Doumbe by KO/TKO/DQ || Will Jake Paul win by decision? Paul by decision || Will Cedric Doumbe win by decision? Doumbe by decision

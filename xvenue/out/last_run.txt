@@ -1,3 +1,3 @@
-2026-12-24T23:27+00:00 polymarket=18696 kalshi=15967 pairs=52 locked_edge>0=7
+2026-12-24T23:32+00:00 polymarket=18699 kalshi=15965 pairs=52 locked_edge>0=7
 sample kalshi: New England wins New England || Denver wins Denver || Tampa Bay wins Tampa Bay || Los Angeles R wins Los Angeles R || Los Angeles C wins Los Angeles C
 sample polymarket: Will Doumbe win by KO/TKO/DQ? Doumbe by KO/TKO/DQ || O/U 5.5 Rounds O/U 5.5 Rounds || Wyoming vs. Tulane  || Spread: Wyoming (-7.5) Spread -7.5 || Spread: Wyoming (-6.5) Spread -6.5

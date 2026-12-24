@@ -2063,7 +2063,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-23T00:47,2026-12-24T00:32,7712
 Gas trader,Gas daily (national),2026-12-23T01:01,2026-12-23T14:16,KXAAAGASD-26DEC23-3.3600,Above 3.3600,NO,NO,0.92,10,9.26,,settled,no,1,0.74
 Favorite rule,Rain,2026-12-23T01:02,2026-12-23T13:32,KXRAIN-26DEC22-DAL,"Will it rain in Dallas on Dec 22, 2026?",NO,No rain,0.74,13,9.8,5.0,settled,yes,0,-9.8
 Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,2026-12-23T09:17,7673697,Alabama State Hornets vs. Hawaii Rainbow Warriors,1,Hawaii Rainbow Warriors,0.975,10,9.76,3.9,settled,Hawaii Rainbow Warriors,1,0.24
-Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,,7697218,St. John's Red Storm vs. Seton Hall Pirates,0,St. John's Red Storm,0.74,13,9.79,23.9,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,2026-12-24T05:48,7697218,St. John's Red Storm vs. Seton Hall Pirates,0,St. John's Red Storm,0.74,13,9.79,23.9,settled,St. John's Red Storm,1,3.21
 Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,2026-12-24T05:17,7697220,Idaho Vandals vs. Arizona State Sun Devils,1,Arizona State Sun Devils,0.98,10,9.81,23.9,settled,Arizona State Sun Devils,1,0.19
 Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,2026-12-24T04:02,7697927,Raptors vs. Grizzlies,1,Grizzlies,0.72,13,9.54,23.9,settled,Grizzlies,1,3.46
 Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,2026-12-24T04:02,7697928,Timberwolves vs. Bucks,0,Timberwolves,0.81,12,9.83,23.9,settled,Timberwolves,1,2.17
@@ -2145,11 +2145,11 @@ Polymarket favorite,Polymarket: sports v3,2026-12-23T21:32,,7736193,Spread: Oreg
 Polymarket favorite,Polymarket: sports v3,2026-12-23T21:32,,7736194,Spread: Oregon State (-10.5),1,Stanford,0.76,13,10.04,3.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-23T21:32,,7736196,Spread: Oregon State (-15.5),1,Stanford,0.86,11,9.54,3.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-23T21:32,,7736197,Spread: Oregon State (-16.5),1,Stanford,0.85,11,9.43,3.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-23T21:32,,7736201,Stanford vs. Oregon State: O/U 45.5,0,Over,0.91,10,9.14,3.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-23T21:32,2026-12-24T05:48,7736201,Stanford vs. Oregon State: O/U 45.5,0,Over,0.91,10,9.14,3.0,settled,Over,1,0.85
 Polymarket favorite,Polymarket: sports v3,2026-12-23T21:47,,7736195,Spread: Oregon State (-12.5),1,Stanford,0.8,12,9.72,2.7,open,,,
 Gas trader,Gas daily (national),2026-12-23T22:01,,KXAAAGASD-26DEC24-3.3550,Above 3.3550,NO,NO,0.91,10,9.16,,open,,,
 Gas trader,Gas daily (national),2026-12-23T22:01,,KXAAAGASD-26DEC24-3.3500,Above 3.3500,YES,YES,0.97,10,9.73,,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-23T22:02,,7736204,Stanford vs. Oregon State: O/U 51.5,0,Over,0.82,12,9.95,2.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-23T22:02,2026-12-24T05:48,7736204,Stanford vs. Oregon State: O/U 51.5,0,Over,0.82,12,9.95,2.5,settled,Over,1,2.05
 Polymarket favorite,Polymarket: sports v3,2026-12-23T22:17,,7736177,Spread: Stanford (-6.5),1,Oregon State,0.7,14,10.01,2.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-23T23:02,,7736207,Stanford vs. Oregon State: O/U 57.5,0,Over,0.7,14,10.01,1.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-23T23:32,,7736225,Spread: Liberty (-20.5),1,New Mexico,0.88,11,9.75,2.5,open,,,

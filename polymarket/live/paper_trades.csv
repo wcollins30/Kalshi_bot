@@ -1170,14 +1170,14 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-23T18:32:21+00:00,7712831,UTSA vs. Air Force,Spread: UTSA (-0.5),sports v3,sports_fees_v3,1,Air Force,0.77,12,0.138,9.38,222.39,0.04,4.0,0,settled,Air Force,2.62,2026-12-24T03:47:20+00:00
 2026-12-23T21:32:21+00:00,7736173,Stanford vs. Oregon State,Spread: Stanford (-14.5),sports v3,sports_fees_v3,1,Oregon State,0.86,11,0.077,9.54,1558.56,0.02,3.0,53,settled,Stanford,-9.54,2026-12-24T06:17:31+00:00
 2026-12-23T21:32:21+00:00,7736175,Stanford vs. Oregon State,Spread: Stanford (-11.5),sports v3,sports_fees_v3,1,Oregon State,0.83,12,0.102,10.06,1065.0,0.03,3.0,35,settled,Stanford,-10.06,2026-12-24T06:17:31+00:00
-2026-12-23T21:32:21+00:00,7736191,Stanford vs. Oregon State,Spread: Oregon State (-7.5),sports v3,sports_fees_v3,1,Stanford,0.71,14,0.203,10.14,1652.56,0.01,3.0,1929,open,,,
-2026-12-23T21:32:21+00:00,7736192,Stanford vs. Oregon State,Spread: Oregon State (-8.5),sports v3,sports_fees_v3,1,Stanford,0.74,13,0.169,9.79,2946.120005,0.03,3.0,71,open,,,
-2026-12-23T21:32:21+00:00,7736193,Stanford vs. Oregon State,Spread: Oregon State (-9.5),sports v3,sports_fees_v3,1,Stanford,0.74,13,0.169,9.79,2898.56,0.01,3.0,5,open,,,
-2026-12-23T21:32:21+00:00,7736194,Stanford vs. Oregon State,Spread: Oregon State (-10.5),sports v3,sports_fees_v3,1,Stanford,0.76,13,0.156,10.04,1505.699491,0.02,3.0,1390,open,,,
-2026-12-23T21:32:21+00:00,7736196,Stanford vs. Oregon State,Spread: Oregon State (-15.5),sports v3,sports_fees_v3,1,Stanford,0.86,11,0.077,9.54,271.56,0.03,3.0,0,open,,,
-2026-12-23T21:32:21+00:00,7736197,Stanford vs. Oregon State,Spread: Oregon State (-16.5),sports v3,sports_fees_v3,1,Stanford,0.85,11,0.0825,9.43,1744.7,0.01,3.0,684,open,,,
+2026-12-23T21:32:21+00:00,7736191,Stanford vs. Oregon State,Spread: Oregon State (-7.5),sports v3,sports_fees_v3,1,Stanford,0.71,14,0.203,10.14,1652.56,0.01,3.0,1929,settled,Stanford,3.86,2026-12-24T06:32:28+00:00
+2026-12-23T21:32:21+00:00,7736192,Stanford vs. Oregon State,Spread: Oregon State (-8.5),sports v3,sports_fees_v3,1,Stanford,0.74,13,0.169,9.79,2946.120005,0.03,3.0,71,settled,Stanford,3.21,2026-12-24T06:32:28+00:00
+2026-12-23T21:32:21+00:00,7736193,Stanford vs. Oregon State,Spread: Oregon State (-9.5),sports v3,sports_fees_v3,1,Stanford,0.74,13,0.169,9.79,2898.56,0.01,3.0,5,settled,Stanford,3.21,2026-12-24T06:32:28+00:00
+2026-12-23T21:32:21+00:00,7736194,Stanford vs. Oregon State,Spread: Oregon State (-10.5),sports v3,sports_fees_v3,1,Stanford,0.76,13,0.156,10.04,1505.699491,0.02,3.0,1390,settled,Stanford,2.96,2026-12-24T06:32:28+00:00
+2026-12-23T21:32:21+00:00,7736196,Stanford vs. Oregon State,Spread: Oregon State (-15.5),sports v3,sports_fees_v3,1,Stanford,0.86,11,0.077,9.54,271.56,0.03,3.0,0,settled,Stanford,1.46,2026-12-24T06:32:28+00:00
+2026-12-23T21:32:21+00:00,7736197,Stanford vs. Oregon State,Spread: Oregon State (-16.5),sports v3,sports_fees_v3,1,Stanford,0.85,11,0.0825,9.43,1744.7,0.01,3.0,684,settled,Stanford,1.57,2026-12-24T06:32:28+00:00
 2026-12-23T21:32:21+00:00,7736201,Stanford vs. Oregon State,Stanford vs. Oregon State: O/U 45.5,sports v3,sports_fees_v3,0,Over,0.91,10,0.045,9.14,6271.56,0.02,3.0,3,settled,Over,0.85,2026-12-24T05:48:14+00:00
-2026-12-23T21:47:21+00:00,7736195,Stanford vs. Oregon State,Spread: Oregon State (-12.5),sports v3,sports_fees_v3,1,Stanford,0.8,12,0.12,9.72,2462.7725,0.05,2.7,50,open,,,
+2026-12-23T21:47:21+00:00,7736195,Stanford vs. Oregon State,Spread: Oregon State (-12.5),sports v3,sports_fees_v3,1,Stanford,0.8,12,0.12,9.72,2462.7725,0.05,2.7,50,settled,Stanford,2.28,2026-12-24T06:32:28+00:00
 2026-12-23T22:02:20+00:00,7736204,Stanford vs. Oregon State,Stanford vs. Oregon State: O/U 51.5,sports v3,sports_fees_v3,0,Over,0.82,12,0.108,9.95,3478.56,0.03,2.5,0,settled,Over,2.05,2026-12-24T05:48:14+00:00
 2026-12-23T22:17:20+00:00,7736177,Stanford vs. Oregon State,Spread: Stanford (-6.5),sports v3,sports_fees_v3,1,Oregon State,0.7,14,0.21,10.01,1746.56,0.03,2.2,0,settled,Stanford,-10.01,2026-12-24T06:17:31+00:00
 2026-12-23T23:02:21+00:00,7736207,Stanford vs. Oregon State,Stanford vs. Oregon State: O/U 57.5,sports v3,sports_fees_v3,0,Over,0.7,14,0.21,10.01,82.0,0.02,1.5,32,settled,Over,3.99,2026-12-24T06:07:06+00:00

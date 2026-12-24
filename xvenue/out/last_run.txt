@@ -1,3 +1,3 @@
-2026-12-24T00:15+00:00 polymarket=21648 kalshi=17612 pairs=15 locked_edge>0=5
+2026-12-24T00:20+00:00 polymarket=22051 kalshi=17590 pairs=13 locked_edge>0=5
 sample kalshi: New England wins New England || Denver wins Denver || Tampa Bay wins Tampa Bay || Los Angeles R wins Los Angeles R || Los Angeles C wins Los Angeles C
 sample polymarket: Louisiana vs. Jacksonville State  || Spread: Louisiana (-5.5) Spread -5.5 || Spread: Louisiana (-4.5) Spread -4.5 || Spread: Louisiana (-3.5) Spread -3.5 || Spread: Louisiana (-2.5) Spread -2.5

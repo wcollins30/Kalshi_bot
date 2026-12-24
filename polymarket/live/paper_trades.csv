@@ -1121,7 +1121,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-22T23:02:31+00:00,7712710,Arizona State vs. Washington,Spread: Washington (-1.5),sports v3,sports_fees_v3,0,Washington,0.76,13,0.156,10.04,1052.56,0.02,2.5,49,settled,Washington,2.96,2026-12-23T07:17:25+00:00
 2026-12-22T23:02:31+00:00,7712711,Arizona State vs. Washington,Spread: Washington (-2.5),sports v3,sports_fees_v3,0,Washington,0.74,13,0.169,9.79,1045.0,0.02,2.5,344,settled,Washington,3.21,2026-12-23T07:17:25+00:00
 2026-12-23T00:02:22+00:00,7697213,Southeastern Louisiana Lions vs. Dayton Flyers,Southeastern Louisiana Lions vs. Dayton Flyers,sports v3,sports_fees_v3,1,Dayton Flyers,0.92,10,0.04,9.24,770.1,0.02,24.0,0,open,,,
-2026-12-23T00:02:22+00:00,7697899,Cavaliers vs. Wizards,Cavaliers vs. Wizards,sports v3,sports_fees_v3,0,Cavaliers,0.7,14,0.21,10.01,274.36,0.01,24.0,1755,open,,,
+2026-12-23T00:02:22+00:00,7697899,Cavaliers vs. Wizards,Cavaliers vs. Wizards,sports v3,sports_fees_v3,0,Cavaliers,0.7,14,0.21,10.01,274.36,0.01,24.0,1755,settled,Cavaliers,3.99,2026-12-24T03:02:20+00:00
 2026-12-23T00:02:22+00:00,7712724,Arizona State vs. Washington,Spread: Washington (-18.5),sports v3,sports_fees_v3,1,Arizona State,0.74,13,0.169,9.79,563.1,0.05,1.5,0,settled,Arizona State,3.21,2026-12-23T07:17:25+00:00
 2026-12-23T00:02:22+00:00,7712725,Arizona State vs. Washington,Spread: Washington (-20.5),sports v3,sports_fees_v3,1,Arizona State,0.75,13,0.1625,9.91,1662.56,0.02,1.5,0,settled,Arizona State,3.09,2026-12-23T07:17:25+00:00
 2026-12-23T00:02:22+00:00,7712726,Arizona State vs. Washington,Spread: Washington (-21.5),sports v3,sports_fees_v3,1,Arizona State,0.78,12,0.132,9.49,1582.56,0.02,1.5,0,settled,Arizona State,2.51,2026-12-23T07:17:25+00:00

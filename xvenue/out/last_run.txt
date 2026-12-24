@@ -1,3 +1,3 @@
-2026-12-24T11:55+00:00 polymarket=17462 kalshi=14684 pairs=46 locked_edge>0=3
+2026-12-24T14:44+00:00 polymarket=18241 kalshi=14670 pairs=47 locked_edge>0=4
 sample kalshi: New England wins New England || Denver wins Denver || Tampa Bay wins Tampa Bay || Los Angeles R wins Los Angeles R || Los Angeles C wins Los Angeles C
-sample polymarket: Hornets Team Total: O/U 92.5 Hornets O/U 92.5 || Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?  || Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? 2 || Will there be no change in Fed interest rates after the January 2027 meeting? No || Will the Fed increase interest rates by 25 bps after the January 2027 meeting? 2
+sample polymarket: Hornets Team Total: O/U 92.5 Hornets O/U 92.5 || Boxing: Jake Paul vs. Cédric Doumbé  || Will Paul win by KO/TKO/DQ? Paul by KO/TKO/DQ || Will Doumbe win by KO/TKO/DQ? Doumbe by KO/TKO/DQ || Will Jake Paul win by decision? Paul by decision

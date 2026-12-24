@@ -1120,7 +1120,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-22T23:02:31+00:00,7712707,Arizona State vs. Washington,Spread: Arizona State (-1.5),sports v3,sports_fees_v3,1,Washington,0.8,12,0.12,9.72,1652.56,0.02,2.5,0,settled,Washington,2.28,2026-12-23T07:32:27+00:00
 2026-12-22T23:02:31+00:00,7712710,Arizona State vs. Washington,Spread: Washington (-1.5),sports v3,sports_fees_v3,0,Washington,0.76,13,0.156,10.04,1052.56,0.02,2.5,49,settled,Washington,2.96,2026-12-23T07:17:25+00:00
 2026-12-22T23:02:31+00:00,7712711,Arizona State vs. Washington,Spread: Washington (-2.5),sports v3,sports_fees_v3,0,Washington,0.74,13,0.169,9.79,1045.0,0.02,2.5,344,settled,Washington,3.21,2026-12-23T07:17:25+00:00
-2026-12-23T00:02:22+00:00,7697213,Southeastern Louisiana Lions vs. Dayton Flyers,Southeastern Louisiana Lions vs. Dayton Flyers,sports v3,sports_fees_v3,1,Dayton Flyers,0.92,10,0.04,9.24,770.1,0.02,24.0,0,open,,,
+2026-12-23T00:02:22+00:00,7697213,Southeastern Louisiana Lions vs. Dayton Flyers,Southeastern Louisiana Lions vs. Dayton Flyers,sports v3,sports_fees_v3,1,Dayton Flyers,0.92,10,0.04,9.24,770.1,0.02,24.0,0,settled,Dayton Flyers,0.76,2026-12-24T04:02:19+00:00
 2026-12-23T00:02:22+00:00,7697899,Cavaliers vs. Wizards,Cavaliers vs. Wizards,sports v3,sports_fees_v3,0,Cavaliers,0.7,14,0.21,10.01,274.36,0.01,24.0,1755,settled,Cavaliers,3.99,2026-12-24T03:02:20+00:00
 2026-12-23T00:02:22+00:00,7712724,Arizona State vs. Washington,Spread: Washington (-18.5),sports v3,sports_fees_v3,1,Arizona State,0.74,13,0.169,9.79,563.1,0.05,1.5,0,settled,Arizona State,3.21,2026-12-23T07:17:25+00:00
 2026-12-23T00:02:22+00:00,7712725,Arizona State vs. Washington,Spread: Washington (-20.5),sports v3,sports_fees_v3,1,Arizona State,0.75,13,0.1625,9.91,1662.56,0.02,1.5,0,settled,Arizona State,3.09,2026-12-23T07:17:25+00:00
@@ -1141,8 +1141,8 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-23T01:03:15+00:00,7673697,Alabama State Hornets vs. Hawaii Rainbow Warriors,Alabama State Hornets vs. Hawaii Rainbow Warriors,sports v3,sports_fees_v3,1,Hawaii Rainbow Warriors,0.975,10,0.0125,9.76,98.0,0.001,3.9,1140,settled,Hawaii Rainbow Warriors,0.24,2026-12-23T09:17:27+00:00
 2026-12-23T01:03:15+00:00,7697218,St. John's Red Storm vs. Seton Hall Pirates,St. John's Red Storm vs. Seton Hall Pirates,sports v3,sports_fees_v3,0,St. John's Red Storm,0.74,13,0.169,9.79,689.19,0.02,23.9,548,open,,,
 2026-12-23T01:03:15+00:00,7697220,Idaho Vandals vs. Arizona State Sun Devils,Idaho Vandals vs. Arizona State Sun Devils,sports v3,sports_fees_v3,1,Arizona State Sun Devils,0.98,10,0.01,9.81,350.0,0.019,23.9,0,open,,,
-2026-12-23T01:03:15+00:00,7697927,Raptors vs. Grizzlies,Raptors vs. Grizzlies,sports v3,sports_fees_v3,1,Grizzlies,0.72,13,0.182,9.54,979.694444,0.01,23.9,3279,open,,,
-2026-12-23T01:03:15+00:00,7697928,Timberwolves vs. Bucks,Timberwolves vs. Bucks,sports v3,sports_fees_v3,0,Timberwolves,0.81,12,0.114,9.83,2294.891116,0.01,23.9,4330,open,,,
+2026-12-23T01:03:15+00:00,7697927,Raptors vs. Grizzlies,Raptors vs. Grizzlies,sports v3,sports_fees_v3,1,Grizzlies,0.72,13,0.182,9.54,979.694444,0.01,23.9,3279,settled,Grizzlies,3.46,2026-12-24T04:02:19+00:00
+2026-12-23T01:03:15+00:00,7697928,Timberwolves vs. Bucks,Timberwolves vs. Bucks,sports v3,sports_fees_v3,0,Timberwolves,0.81,12,0.114,9.83,2294.891116,0.01,23.9,4330,settled,Timberwolves,2.17,2026-12-24T04:02:19+00:00
 2026-12-23T01:17:26+00:00,7697915,Jazz vs. Knicks,Jazz vs. Knicks,sports v3,sports_fees_v3,1,Knicks,0.71,14,0.203,10.14,2287.53,0.01,23.2,9093,settled,Jazz,-10.14,2026-12-24T03:32:19+00:00
 2026-12-23T01:17:26+00:00,7712778,Louisiana vs. Jacksonville State,Spread: Louisiana (-8.5),sports v3,sports_fees_v3,1,Jacksonville State,0.7,14,0.21,10.01,50.0,0.03,17.7,0,settled,Jacksonville State,3.99,2026-12-24T00:32:21+00:00
 2026-12-23T01:47:25+00:00,7712774,Louisiana vs. Jacksonville State,Spread: Louisiana (-15.5),sports v3,sports_fees_v3,1,Jacksonville State,0.84,11,0.088,9.33,115.56,0.05,17.2,0,settled,Jacksonville State,1.67,2026-12-24T00:32:21+00:00
@@ -1220,3 +1220,15 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-24T02:32:18+00:00,7736312,Wyoming vs. Tulane,Wyoming vs. Tulane: O/U 39.5,sports v3,sports_fees_v3,0,Over,0.71,14,0.203,10.14,131.0,0.03,17.0,0,open,,,
 2026-12-24T03:17:21+00:00,7736303,Wyoming vs. Tulane,Spread: Tulane (-15.5),sports v3,sports_fees_v3,1,Wyoming,0.91,10,0.045,9.14,50.0,0.05,16.2,0,open,,,
 2026-12-24T03:17:21+00:00,7736311,Wyoming vs. Tulane,Wyoming vs. Tulane: O/U 37.5,sports v3,sports_fees_v3,0,Over,0.74,13,0.169,9.79,2060.15,0.04,16.2,0,open,,,
+2026-12-24T04:02:19+00:00,7736323,Wyoming vs. Tulane,Wyoming vs. Tulane: O/U 61.5,sports v3,sports_fees_v3,1,Under,0.84,11,0.088,9.33,15.15,0.02,15.5,0,open,,,
+2026-12-24T04:02:19+00:00,7755950,San Diego State vs. UNLV,Spread: San Diego State (-15.5),sports v3,sports_fees_v3,1,UNLV,0.92,10,0.04,9.24,305.74,0.05,20.0,0,open,,,
+2026-12-24T04:02:19+00:00,7755952,San Diego State vs. UNLV,Spread: San Diego State (-14.5),sports v3,sports_fees_v3,1,UNLV,0.9,11,0.055,9.96,1151.56,0.02,20.0,0,open,,,
+2026-12-24T04:02:19+00:00,7755956,San Diego State vs. UNLV,Spread: San Diego State (-11.5),sports v3,sports_fees_v3,1,UNLV,0.86,11,0.077,9.54,1017.56,0.02,20.0,0,open,,,
+2026-12-24T04:02:19+00:00,7755962,San Diego State vs. UNLV,Spread: San Diego State (-6.5),sports v3,sports_fees_v3,1,UNLV,0.76,13,0.156,10.04,1017.56,0.02,20.0,0,open,,,
+2026-12-24T04:02:19+00:00,7755966,San Diego State vs. UNLV,Spread: San Diego State (-5.5),sports v3,sports_fees_v3,1,UNLV,0.74,13,0.169,9.79,1017.56,0.02,20.0,0,open,,,
+2026-12-24T04:02:19+00:00,7755969,San Diego State vs. UNLV,Spread: San Diego State (-4.5),sports v3,sports_fees_v3,1,UNLV,0.73,13,0.1755,9.67,1007.56,0.02,20.0,0,open,,,
+2026-12-24T04:02:19+00:00,7755973,San Diego State vs. UNLV,Spread: San Diego State (-3.5),sports v3,sports_fees_v3,1,UNLV,0.7,14,0.21,10.01,1017.56,0.03,20.0,0,open,,,
+2026-12-24T04:02:19+00:00,7756026,San Diego State vs. UNLV,Spread: UNLV (-9.5),sports v3,sports_fees_v3,1,San Diego State,0.71,14,0.203,10.14,1731.56,0.03,20.0,50,open,,,
+2026-12-24T04:02:19+00:00,7756029,San Diego State vs. UNLV,Spread: UNLV (-10.5),sports v3,sports_fees_v3,1,San Diego State,0.74,13,0.169,9.79,1017.56,0.03,20.0,0,open,,,
+2026-12-24T04:02:19+00:00,7756038,San Diego State vs. UNLV,Spread: UNLV (-16.5),sports v3,sports_fees_v3,1,San Diego State,0.83,12,0.102,10.06,1161.56,0.03,20.0,0,open,,,
+2026-12-24T04:02:19+00:00,7756048,San Diego State vs. UNLV,San Diego State vs. UNLV: O/U 31.5,sports v3,sports_fees_v3,0,Over,0.92,10,0.04,9.24,2175.0,0.03,20.0,0,open,,,

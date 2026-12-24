@@ -2039,7 +2039,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-22T23:02,2026-12-23T07:32,7712
 Polymarket favorite,Polymarket: sports v3,2026-12-22T23:02,2026-12-23T07:17,7712710,Spread: Washington (-1.5),0,Washington,0.76,13,10.04,2.5,settled,Washington,1,2.96
 Polymarket favorite,Polymarket: sports v3,2026-12-22T23:02,2026-12-23T07:17,7712711,Spread: Washington (-2.5),0,Washington,0.74,13,9.79,2.5,settled,Washington,1,3.21
 Favorite rule,Trump approval,2026-12-22T23:32,2026-12-23T18:02,KXTRUMPAPPROVE-26DEC23-A37.9,"Will Trump's RCP approval average be above 37.9 on Dec 23, 2026?",NO,NO,0.95,10,9.54,18.4,settled,no,1,0.46
-Polymarket favorite,Polymarket: sports v3,2026-12-23T00:02,,7697213,Southeastern Louisiana Lions vs. Dayton Flyers,1,Dayton Flyers,0.92,10,9.24,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-23T00:02,2026-12-24T04:02,7697213,Southeastern Louisiana Lions vs. Dayton Flyers,1,Dayton Flyers,0.92,10,9.24,24.0,settled,Dayton Flyers,1,0.76
 Polymarket favorite,Polymarket: sports v3,2026-12-23T00:02,2026-12-24T03:02,7697899,Cavaliers vs. Wizards,0,Cavaliers,0.7,14,10.01,24.0,settled,Cavaliers,1,3.99
 Polymarket favorite,Polymarket: sports v3,2026-12-23T00:02,2026-12-23T07:17,7712724,Spread: Washington (-18.5),1,Arizona State,0.74,13,9.79,1.5,settled,Arizona State,1,3.21
 Polymarket favorite,Polymarket: sports v3,2026-12-23T00:02,2026-12-23T07:17,7712725,Spread: Washington (-20.5),1,Arizona State,0.75,13,9.91,1.5,settled,Arizona State,1,3.09
@@ -2065,8 +2065,8 @@ Favorite rule,Rain,2026-12-23T01:02,2026-12-23T13:32,KXRAIN-26DEC22-DAL,"Will it
 Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,2026-12-23T09:17,7673697,Alabama State Hornets vs. Hawaii Rainbow Warriors,1,Hawaii Rainbow Warriors,0.975,10,9.76,3.9,settled,Hawaii Rainbow Warriors,1,0.24
 Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,,7697218,St. John's Red Storm vs. Seton Hall Pirates,0,St. John's Red Storm,0.74,13,9.79,23.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,,7697220,Idaho Vandals vs. Arizona State Sun Devils,1,Arizona State Sun Devils,0.98,10,9.81,23.9,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,,7697927,Raptors vs. Grizzlies,1,Grizzlies,0.72,13,9.54,23.9,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,,7697928,Timberwolves vs. Bucks,0,Timberwolves,0.81,12,9.83,23.9,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,2026-12-24T04:02,7697927,Raptors vs. Grizzlies,1,Grizzlies,0.72,13,9.54,23.9,settled,Grizzlies,1,3.46
+Polymarket favorite,Polymarket: sports v3,2026-12-23T01:03,2026-12-24T04:02,7697928,Timberwolves vs. Bucks,0,Timberwolves,0.81,12,9.83,23.9,settled,Timberwolves,1,2.17
 Polymarket favorite,Polymarket: sports v3,2026-12-23T01:17,2026-12-24T03:32,7697915,Jazz vs. Knicks,1,Knicks,0.71,14,10.14,23.2,settled,Jazz,0,-10.14
 Polymarket favorite,Polymarket: sports v3,2026-12-23T01:17,2026-12-24T00:32,7712778,Spread: Louisiana (-8.5),1,Jacksonville State,0.7,14,10.01,17.7,settled,Jacksonville State,1,3.99
 Polymarket favorite,Polymarket: sports v3,2026-12-23T01:47,2026-12-24T00:32,7712774,Spread: Louisiana (-15.5),1,Jacksonville State,0.84,11,9.33,17.2,settled,Jacksonville State,1,1.67
@@ -2191,3 +2191,15 @@ Polymarket favorite,Polymarket: economics,2026-12-24T02:02,,7735655,Will Japanâ€
 Polymarket favorite,Polymarket: sports v3,2026-12-24T02:32,,7736312,Wyoming vs. Tulane: O/U 39.5,0,Over,0.71,14,10.14,17.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-24T03:17,,7736303,Spread: Tulane (-15.5),1,Wyoming,0.91,10,9.14,16.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-24T03:17,,7736311,Wyoming vs. Tulane: O/U 37.5,0,Over,0.74,13,9.79,16.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-24T04:02,,7736323,Wyoming vs. Tulane: O/U 61.5,1,Under,0.84,11,9.33,15.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-24T04:02,,7755950,Spread: San Diego State (-15.5),1,UNLV,0.92,10,9.24,20.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-24T04:02,,7755952,Spread: San Diego State (-14.5),1,UNLV,0.9,11,9.96,20.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-24T04:02,,7755956,Spread: San Diego State (-11.5),1,UNLV,0.86,11,9.54,20.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-24T04:02,,7755962,Spread: San Diego State (-6.5),1,UNLV,0.76,13,10.04,20.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-24T04:02,,7755966,Spread: San Diego State (-5.5),1,UNLV,0.74,13,9.79,20.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-24T04:02,,7755969,Spread: San Diego State (-4.5),1,UNLV,0.73,13,9.67,20.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-24T04:02,,7755973,Spread: San Diego State (-3.5),1,UNLV,0.7,14,10.01,20.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-24T04:02,,7756026,Spread: UNLV (-9.5),1,San Diego State,0.71,14,10.14,20.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-24T04:02,,7756029,Spread: UNLV (-10.5),1,San Diego State,0.74,13,9.79,20.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-24T04:02,,7756038,Spread: UNLV (-16.5),1,San Diego State,0.83,12,10.06,20.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-24T04:02,,7756048,San Diego State vs. UNLV: O/U 31.5,0,Over,0.92,10,9.24,20.0,open,,,

@@ -2095,17 +2095,17 @@ Favorite rule,Rain,2026-12-23T06:17,2026-12-24T13:02,KXRAIN-26DEC23-AUS,"Will it
 Favorite rule,Rain,2026-12-23T07:02,2026-12-24T14:02,KXRAIN-26DEC23-DEN,"Will it rain in Denver on Dec 23, 2026?",NO,No rain,0.94,10,9.44,24.0,settled,no,1,0.56
 Rain storm filter,Rain,2026-12-23T07:02,2026-12-24T14:02,KXRAIN-26DEC23-DEN,Rain in DEN on 2026-12-23,NO,No rain,0.94,10,9.44,24.0,settled,no,1,0.56
 Favorite rule,Rain,2026-12-23T07:47,2026-12-24T13:02,KXRAIN-26DEC23-PHIL,"Will it rain in Philadelphia on Dec 23, 2026?",YES,Rain,0.97,10,9.73,21.2,settled,yes,1,0.27
-Favorite rule,Diesel,2026-12-23T13:02,,KXDIESELD-26DEC24-T5.010,"Will Diesel Price on December 24, 2026 be above $5.010?",NO,NO,0.95,10,9.54,15.9,open,,,
-Favorite rule,Diesel,2026-12-23T13:02,,KXDIESELD-26DEC24-T4.980,"Will Diesel Price on December 24, 2026 be above $4.980?",YES,YES,0.96,10,9.63,15.9,open,,,
+Favorite rule,Diesel,2026-12-23T13:02,2026-12-24T14:17,KXDIESELD-26DEC24-T5.010,"Will Diesel Price on December 24, 2026 be above $5.010?",NO,NO,0.95,10,9.54,15.9,settled,no,1,0.46
+Favorite rule,Diesel,2026-12-23T13:02,2026-12-24T14:17,KXDIESELD-26DEC24-T4.980,"Will Diesel Price on December 24, 2026 be above $4.980?",YES,YES,0.96,10,9.63,15.9,settled,yes,1,0.37
 Polymarket favorite,Polymarket: sports v3,2026-12-23T13:02,2026-12-24T00:32,7712794,Spread: Jacksonville State (-8.5),1,Louisiana,0.85,11,9.43,6.0,settled,Louisiana,1,1.57
-Favorite rule,Diesel,2026-12-23T13:17,,KXDIESELD-26DEC24-T4.995,"Will Diesel Price on December 24, 2026 be above $4.995?",NO,NO,0.97,10,9.73,15.7,open,,,
-Favorite rule,Diesel,2026-12-23T13:32,,KXDIESELD-26DEC24-T5.000,"Will Diesel Price on December 24, 2026 be above $5.000?",NO,NO,0.98,10,9.82,15.4,open,,,
-Favorite rule,Diesel,2026-12-23T13:32,,KXDIESELD-26DEC24-T4.990,"Will Diesel Price on December 24, 2026 be above $4.990?",NO,NO,0.86,11,9.56,15.4,open,,,
-Favorite rule,Diesel,2026-12-23T13:47,,KXDIESELD-26DEC24-T4.975,"Will Diesel Price on December 24, 2026 be above $4.975?",YES,YES,0.97,10,9.73,15.2,open,,,
+Favorite rule,Diesel,2026-12-23T13:17,2026-12-24T14:17,KXDIESELD-26DEC24-T4.995,"Will Diesel Price on December 24, 2026 be above $4.995?",NO,NO,0.97,10,9.73,15.7,settled,no,1,0.27
+Favorite rule,Diesel,2026-12-23T13:32,2026-12-24T14:17,KXDIESELD-26DEC24-T5.000,"Will Diesel Price on December 24, 2026 be above $5.000?",NO,NO,0.98,10,9.82,15.4,settled,no,1,0.18
+Favorite rule,Diesel,2026-12-23T13:32,2026-12-24T14:17,KXDIESELD-26DEC24-T4.990,"Will Diesel Price on December 24, 2026 be above $4.990?",NO,NO,0.86,11,9.56,15.4,settled,no,1,1.44
+Favorite rule,Diesel,2026-12-23T13:47,2026-12-24T14:17,KXDIESELD-26DEC24-T4.975,"Will Diesel Price on December 24, 2026 be above $4.975?",YES,YES,0.97,10,9.73,15.2,settled,yes,1,0.27
 Favorite rule,Trump approval,2026-12-23T13:47,2026-12-23T18:02,KXTRUMPAPPROVE-26DEC23-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Dec 23, 2026?",YES,YES,0.83,12,10.08,4.2,settled,yes,1,1.92
-Favorite rule,TSA daily,2026-12-23T14:32,,KXTSAD-26DEC23-T2900000,"At least 2,900,000 passengers TSA passenger screenings on December 23, 2026?",NO,NO,0.86,11,9.56,21.4,open,,,
+Favorite rule,TSA daily,2026-12-23T14:32,2026-12-24T14:17,KXTSAD-26DEC23-T2900000,"At least 2,900,000 passengers TSA passenger screenings on December 23, 2026?",NO,NO,0.86,11,9.56,21.4,settled,no,1,1.44
 Polymarket favorite,Polymarket: sports v3,2026-12-23T15:17,2026-12-24T06:07,7697944,Mavericks vs. Kings,0,Mavericks,0.72,13,9.54,11.7,settled,Mavericks,1,3.46
-Favorite rule,Diesel,2026-12-23T16:17,,KXDIESELD-26DEC24-T4.985,"Will Diesel Price on December 24, 2026 be above $4.985?",NO,NO,0.74,13,9.8,12.7,open,,,
+Favorite rule,Diesel,2026-12-23T16:17,2026-12-24T14:17,KXDIESELD-26DEC24-T4.985,"Will Diesel Price on December 24, 2026 be above $4.985?",NO,NO,0.74,13,9.8,12.7,settled,yes,0,-9.8
 Favorite rule,Rain,2026-12-23T16:47,2026-12-24T13:02,KXRAIN-26DEC23-ORL,"Will it rain in Orlando on Dec 23, 2026?",NO,No rain,0.76,13,10.05,12.2,settled,no,1,2.95
 Polymarket favorite,Polymarket: sports v3,2026-12-23T17:32,2026-12-24T00:32,7712788,Spread: Jacksonville State (-2.5),1,Louisiana,0.71,14,10.14,1.5,settled,Louisiana,1,3.86
 Favorite rule,Trump approval,2026-12-23T18:02,,KXTRUMPAPPROVE-26DEC24-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 24, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
@@ -2147,8 +2147,8 @@ Polymarket favorite,Polymarket: sports v3,2026-12-23T21:32,2026-12-24T06:32,7736
 Polymarket favorite,Polymarket: sports v3,2026-12-23T21:32,2026-12-24T06:32,7736197,Spread: Oregon State (-16.5),1,Stanford,0.85,11,9.43,3.0,settled,Stanford,1,1.57
 Polymarket favorite,Polymarket: sports v3,2026-12-23T21:32,2026-12-24T05:48,7736201,Stanford vs. Oregon State: O/U 45.5,0,Over,0.91,10,9.14,3.0,settled,Over,1,0.85
 Polymarket favorite,Polymarket: sports v3,2026-12-23T21:47,2026-12-24T06:32,7736195,Spread: Oregon State (-12.5),1,Stanford,0.8,12,9.72,2.7,settled,Stanford,1,2.28
-Gas trader,Gas daily (national),2026-12-23T22:01,,KXAAAGASD-26DEC24-3.3550,Above 3.3550,NO,NO,0.91,10,9.16,,open,,,
-Gas trader,Gas daily (national),2026-12-23T22:01,,KXAAAGASD-26DEC24-3.3500,Above 3.3500,YES,YES,0.97,10,9.73,,open,,,
+Gas trader,Gas daily (national),2026-12-23T22:01,2026-12-24T14:16,KXAAAGASD-26DEC24-3.3550,Above 3.3550,NO,NO,0.91,10,9.16,,settled,no,1,0.84
+Gas trader,Gas daily (national),2026-12-23T22:01,2026-12-24T14:16,KXAAAGASD-26DEC24-3.3500,Above 3.3500,YES,YES,0.97,10,9.73,,settled,yes,1,0.27
 Polymarket favorite,Polymarket: sports v3,2026-12-23T22:02,2026-12-24T05:48,7736204,Stanford vs. Oregon State: O/U 51.5,0,Over,0.82,12,9.95,2.5,settled,Over,1,2.05
 Polymarket favorite,Polymarket: sports v3,2026-12-23T22:17,2026-12-24T06:17,7736177,Spread: Stanford (-6.5),1,Oregon State,0.7,14,10.01,2.2,settled,Stanford,0,-10.01
 Polymarket favorite,Polymarket: sports v3,2026-12-23T23:02,2026-12-24T06:07,7736207,Stanford vs. Oregon State: O/U 57.5,0,Over,0.7,14,10.01,1.5,settled,Over,1,3.99

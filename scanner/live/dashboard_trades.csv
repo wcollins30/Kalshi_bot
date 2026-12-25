@@ -2362,4 +2362,7 @@ Gas trader,Gas state change,2026-12-25T19:01,,KXAAAGASCDKY-26DEC26-MC,:: Above $
 Gas trader,Gas state change,2026-12-25T19:01,,KXAAAGASCDNV-26DEC26-SD,:: Above $4.2156 through $4.2256/gal,NO,NO,0.9,11,9.97,,open,,,
 Favorite rule,Trump approval,2026-12-25T19:32,,KXTRUMPAPPROVE-26DEC26-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 26, 2026?",YES,YES,0.98,10,9.82,22.4,open,,,
 Favorite rule,Trump approval,2026-12-25T19:32,,KXTRUMPAPPROVE-26DEC26-E37.6,"Will Trump's RCP approval average be exactly 37.6 on Dec 26, 2026?",NO,NO,0.98,10,9.82,22.4,open,,,
+Gas trader,Gas state change,2026-12-25T20:01,,KXAAAGASCDMI-26DEC26-SI,:: $3.5045 to below $3.5145/gal,NO,NO,0.97,10,9.73,,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-25T20:02,,7782516,Spread: Northwestern (-8.5),1,Virginia,0.74,13,9.79,21.0,open,,,
+Gas trader,Gas state change,2026-12-25T20:16,,KXAAAGASCDNE-26DEC26-LI,:: Up 1.5¢/gal or more,NO,NO,0.98,10,9.82,,open,,,
+Favorite rule,Rain,2026-12-25T20:17,,KXRAIN-26DEC25-SLC,"Will it rain in Salt Lake City on Dec 25, 2026?",NO,No rain,0.77,12,9.39,10.7,open,,,

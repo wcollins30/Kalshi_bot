@@ -1,3 +1,3 @@
-2026-12-25T05:15+00:00 polymarket=18416 kalshi=15837 pairs=31 locked_edge>0=6
+2026-12-25T05:20+00:00 polymarket=18673 kalshi=15835 pairs=31 locked_edge>0=6
 sample kalshi: New England wins New England || Denver wins Denver || Tampa Bay wins Tampa Bay || Los Angeles R wins Los Angeles R || Los Angeles C wins Los Angeles C
 sample polymarket: O/U 5.5 Rounds O/U 5.5 Rounds || Spread: UNLV (-0.5) Spread -0.5 || Spread: UNLV (-1.5) Spread -1.5 || Spread: UNLV (-2.5) Spread -2.5 || Spread: UNLV (-3.5) Spread -3.5

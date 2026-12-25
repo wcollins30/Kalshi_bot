@@ -697,3 +697,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-24T19:47:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC25,KXTRUMPAPPROVE-26DEC25-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 25, 2026?",NO,0.98,10,0.02,9.82,44.65,0.05,22.2,open,,,,,,,
 2026-12-24T20:17:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC25,KXTRUMPAPPROVE-26DEC25-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Dec 25, 2026?",YES,0.84,11,0.11,9.35,108.0,0.05,21.7,open,,,,,,,
 2026-12-24T21:32:01+00:00,KXTRUMPACTD,KXTRUMPACTD-26DEC24,KXTRUMPACTD-26DEC24-YES,"Will Trump issue a presidential action on Dec 24, 2026?",YES,0.97,10,0.03,9.73,16.0,0.05,17.5,open,,,,,,,
+2026-12-25T01:17:00+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC25,KXTRUMPAPPROVE-26DEC25-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 25, 2026?",NO,0.96,10,0.03,9.63,13.0,0.05,16.7,open,,,,,,,

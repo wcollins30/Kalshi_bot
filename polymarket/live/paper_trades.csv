@@ -1200,27 +1200,27 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-24T00:03:08+00:00,7736231,Liberty vs. New Mexico,Spread: Liberty (-10.5),sports v3,sports_fees_v3,1,New Mexico,0.74,13,0.169,9.79,1052.56,0.02,1.9,0,settled,New Mexico,3.21,2026-12-24T07:47:28+00:00
 2026-12-24T00:03:08+00:00,7736268,Liberty vs. New Mexico,Liberty vs. New Mexico: O/U 52.5,sports v3,sports_fees_v3,1,Under,0.7,14,0.21,10.01,119.0,0.04,1.9,0,settled,Over,-10.01,2026-12-24T07:47:28+00:00
 2026-12-24T00:17:19+00:00,7736230,Liberty vs. New Mexico,Spread: Liberty (-11.5),sports v3,sports_fees_v3,1,New Mexico,0.76,13,0.156,10.04,1106.92,0.03,1.7,357,settled,New Mexico,2.96,2026-12-24T07:47:28+00:00
-2026-12-24T01:02:19+00:00,7736276,Wyoming vs. Tulane,Spread: Wyoming (-19.5),sports v3,sports_fees_v3,1,Tulane,0.9,11,0.055,9.96,11.86,0.03,18.5,0,open,,,
-2026-12-24T01:02:19+00:00,7736278,Wyoming vs. Tulane,Spread: Wyoming (-16.5),sports v3,sports_fees_v3,1,Tulane,0.87,11,0.0715,9.64,3749.74,0.02,18.5,174,open,,,
-2026-12-24T01:02:19+00:00,7736281,Wyoming vs. Tulane,Spread: Wyoming (-10.5),sports v3,sports_fees_v3,1,Tulane,0.8,12,0.12,9.72,1555.56,0.03,18.5,276,open,,,
-2026-12-24T01:02:19+00:00,7736282,Wyoming vs. Tulane,Spread: Wyoming (-9.5),sports v3,sports_fees_v3,1,Tulane,0.76,13,0.156,10.04,1507.56,0.02,18.5,0,open,,,
-2026-12-24T01:02:19+00:00,7736283,Wyoming vs. Tulane,Spread: Wyoming (-8.5),sports v3,sports_fees_v3,1,Tulane,0.75,13,0.1625,9.91,76.0,0.04,18.5,0,open,,,
-2026-12-24T01:02:19+00:00,7736284,Wyoming vs. Tulane,Spread: Wyoming (-7.5),sports v3,sports_fees_v3,1,Tulane,0.73,13,0.1755,9.67,1063.13,0.03,18.5,0,open,,,
-2026-12-24T01:02:19+00:00,7736297,Wyoming vs. Tulane,Spread: Tulane (-5.5),sports v3,sports_fees_v3,1,Wyoming,0.7,14,0.21,10.01,1007.56,0.02,18.5,0,open,,,
-2026-12-24T01:02:19+00:00,7736298,Wyoming vs. Tulane,Spread: Tulane (-6.5),sports v3,sports_fees_v3,1,Wyoming,0.72,13,0.182,9.54,1012.56,0.02,18.5,214,open,,,
-2026-12-24T01:02:19+00:00,7736302,Wyoming vs. Tulane,Spread: Tulane (-14.5),sports v3,sports_fees_v3,1,Wyoming,0.9,11,0.055,9.96,5927.22,0.03,18.5,222,open,,,
-2026-12-24T01:02:19+00:00,7736305,Wyoming vs. Tulane,Wyoming vs. Tulane: O/U 25.5,sports v3,sports_fees_v3,0,Over,0.94,10,0.03,9.43,148.0,0.02,18.5,0,open,,,
-2026-12-24T01:02:19+00:00,7736308,Wyoming vs. Tulane,Wyoming vs. Tulane: O/U 31.5,sports v3,sports_fees_v3,0,Over,0.84,11,0.088,9.33,1025.33,0.02,18.5,145,open,,,
-2026-12-24T01:02:19+00:00,7736320,Wyoming vs. Tulane,Wyoming vs. Tulane: O/U 55.5,sports v3,sports_fees_v3,1,Under,0.76,13,0.156,10.04,1404.92,0.03,18.5,0,open,,,
+2026-12-24T01:02:19+00:00,7736276,Wyoming vs. Tulane,Spread: Wyoming (-19.5),sports v3,sports_fees_v3,1,Tulane,0.9,11,0.055,9.96,11.86,0.03,18.5,0,settled,Tulane,1.04,2026-12-25T01:17:23+00:00
+2026-12-24T01:02:19+00:00,7736278,Wyoming vs. Tulane,Spread: Wyoming (-16.5),sports v3,sports_fees_v3,1,Tulane,0.87,11,0.0715,9.64,3749.74,0.02,18.5,174,settled,Tulane,1.36,2026-12-25T01:17:23+00:00
+2026-12-24T01:02:19+00:00,7736281,Wyoming vs. Tulane,Spread: Wyoming (-10.5),sports v3,sports_fees_v3,1,Tulane,0.8,12,0.12,9.72,1555.56,0.03,18.5,276,settled,Tulane,2.28,2026-12-25T01:17:23+00:00
+2026-12-24T01:02:19+00:00,7736282,Wyoming vs. Tulane,Spread: Wyoming (-9.5),sports v3,sports_fees_v3,1,Tulane,0.76,13,0.156,10.04,1507.56,0.02,18.5,0,settled,Tulane,2.96,2026-12-25T01:17:23+00:00
+2026-12-24T01:02:19+00:00,7736283,Wyoming vs. Tulane,Spread: Wyoming (-8.5),sports v3,sports_fees_v3,1,Tulane,0.75,13,0.1625,9.91,76.0,0.04,18.5,0,settled,Tulane,3.09,2026-12-25T01:17:23+00:00
+2026-12-24T01:02:19+00:00,7736284,Wyoming vs. Tulane,Spread: Wyoming (-7.5),sports v3,sports_fees_v3,1,Tulane,0.73,13,0.1755,9.67,1063.13,0.03,18.5,0,settled,Wyoming,-9.67,2026-12-25T01:17:23+00:00
+2026-12-24T01:02:19+00:00,7736297,Wyoming vs. Tulane,Spread: Tulane (-5.5),sports v3,sports_fees_v3,1,Wyoming,0.7,14,0.21,10.01,1007.56,0.02,18.5,0,settled,Wyoming,3.99,2026-12-25T01:17:23+00:00
+2026-12-24T01:02:19+00:00,7736298,Wyoming vs. Tulane,Spread: Tulane (-6.5),sports v3,sports_fees_v3,1,Wyoming,0.72,13,0.182,9.54,1012.56,0.02,18.5,214,settled,Wyoming,3.46,2026-12-25T01:17:23+00:00
+2026-12-24T01:02:19+00:00,7736302,Wyoming vs. Tulane,Spread: Tulane (-14.5),sports v3,sports_fees_v3,1,Wyoming,0.9,11,0.055,9.96,5927.22,0.03,18.5,222,settled,Wyoming,1.04,2026-12-25T01:17:23+00:00
+2026-12-24T01:02:19+00:00,7736305,Wyoming vs. Tulane,Wyoming vs. Tulane: O/U 25.5,sports v3,sports_fees_v3,0,Over,0.94,10,0.03,9.43,148.0,0.02,18.5,0,settled,Over,0.57,2026-12-25T01:17:23+00:00
+2026-12-24T01:02:19+00:00,7736308,Wyoming vs. Tulane,Wyoming vs. Tulane: O/U 31.5,sports v3,sports_fees_v3,0,Over,0.84,11,0.088,9.33,1025.33,0.02,18.5,145,settled,Over,1.67,2026-12-25T01:17:23+00:00
+2026-12-24T01:02:19+00:00,7736320,Wyoming vs. Tulane,Wyoming vs. Tulane: O/U 55.5,sports v3,sports_fees_v3,1,Under,0.76,13,0.156,10.04,1404.92,0.03,18.5,0,settled,Over,-10.04,2026-12-25T01:17:23+00:00
 2026-12-24T01:17:19+00:00,7718031,Texans vs. Eagles,Texans vs. Eagles,sports v3,sports_fees_v3,0,Texans,0.76,13,0.156,10.04,56590.238421,0.01,24.0,1949,open,,,
 2026-12-24T01:32:18+00:00,7735654,November Unemployment Rate - Japan,Will Japan’s November 2026 unemployment rate be 2.5%?,economics,economics_fees,NO,No,0.75,13,0.0325,9.78,40.0,0.05,22.5,61,open,,,
-2026-12-24T01:32:18+00:00,7736300,Wyoming vs. Tulane,Spread: Tulane (-11.5),sports v3,sports_fees_v3,1,Wyoming,0.84,11,0.088,9.33,15.0,0.03,18.0,277,open,,,
+2026-12-24T01:32:18+00:00,7736300,Wyoming vs. Tulane,Spread: Tulane (-11.5),sports v3,sports_fees_v3,1,Wyoming,0.84,11,0.088,9.33,15.0,0.03,18.0,277,settled,Wyoming,1.67,2026-12-25T01:17:23+00:00
 2026-12-24T02:02:19+00:00,7735652,November Unemployment Rate - Japan,Will Japan’s November 2026 unemployment rate be ≤2.3%?,economics,economics_fees,NO,No,0.874,11,0.0139,9.63,36.1,0.033,22.0,157,open,,,
 2026-12-24T02:02:19+00:00,7735655,November Unemployment Rate - Japan,Will Japan’s November 2026 unemployment rate be ≥2.6%?,economics,economics_fees,NO,No,0.968,10,0.0032,9.68,16.0,0.031,22.0,230,open,,,
-2026-12-24T02:32:18+00:00,7736312,Wyoming vs. Tulane,Wyoming vs. Tulane: O/U 39.5,sports v3,sports_fees_v3,0,Over,0.71,14,0.203,10.14,131.0,0.03,17.0,0,open,,,
-2026-12-24T03:17:21+00:00,7736303,Wyoming vs. Tulane,Spread: Tulane (-15.5),sports v3,sports_fees_v3,1,Wyoming,0.91,10,0.045,9.14,50.0,0.05,16.2,0,open,,,
-2026-12-24T03:17:21+00:00,7736311,Wyoming vs. Tulane,Wyoming vs. Tulane: O/U 37.5,sports v3,sports_fees_v3,0,Over,0.74,13,0.169,9.79,2060.15,0.04,16.2,0,open,,,
-2026-12-24T04:02:19+00:00,7736323,Wyoming vs. Tulane,Wyoming vs. Tulane: O/U 61.5,sports v3,sports_fees_v3,1,Under,0.84,11,0.088,9.33,15.15,0.02,15.5,0,open,,,
+2026-12-24T02:32:18+00:00,7736312,Wyoming vs. Tulane,Wyoming vs. Tulane: O/U 39.5,sports v3,sports_fees_v3,0,Over,0.71,14,0.203,10.14,131.0,0.03,17.0,0,settled,Over,3.86,2026-12-25T01:17:23+00:00
+2026-12-24T03:17:21+00:00,7736303,Wyoming vs. Tulane,Spread: Tulane (-15.5),sports v3,sports_fees_v3,1,Wyoming,0.91,10,0.045,9.14,50.0,0.05,16.2,0,settled,Wyoming,0.85,2026-12-25T01:17:23+00:00
+2026-12-24T03:17:21+00:00,7736311,Wyoming vs. Tulane,Wyoming vs. Tulane: O/U 37.5,sports v3,sports_fees_v3,0,Over,0.74,13,0.169,9.79,2060.15,0.04,16.2,0,settled,Over,3.21,2026-12-25T01:17:23+00:00
+2026-12-24T04:02:19+00:00,7736323,Wyoming vs. Tulane,Wyoming vs. Tulane: O/U 61.5,sports v3,sports_fees_v3,1,Under,0.84,11,0.088,9.33,15.15,0.02,15.5,0,settled,Under,1.67,2026-12-25T01:17:23+00:00
 2026-12-24T04:02:19+00:00,7755950,San Diego State vs. UNLV,Spread: San Diego State (-15.5),sports v3,sports_fees_v3,1,UNLV,0.92,10,0.04,9.24,305.74,0.05,20.0,0,open,,,
 2026-12-24T04:02:19+00:00,7755952,San Diego State vs. UNLV,Spread: San Diego State (-14.5),sports v3,sports_fees_v3,1,UNLV,0.9,11,0.055,9.96,1151.56,0.02,20.0,0,open,,,
 2026-12-24T04:02:19+00:00,7755956,San Diego State vs. UNLV,Spread: San Diego State (-11.5),sports v3,sports_fees_v3,1,UNLV,0.86,11,0.077,9.54,1017.56,0.02,20.0,0,open,,,
@@ -1236,18 +1236,18 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-24T04:32:18+00:00,7718522,Texans vs. Eagles,Exact Margin: Eagles by 1-6,sports v3,sports_fees_v3,NO,No,0.9,11,0.055,9.96,51.4,0.04,20.7,0,open,,,
 2026-12-24T05:05:26+00:00,7330443,Fear & Greed Index on December 24?,Will the Fear & Greed Index be between 56 and 65 on December 24?,economics,economics_fees,NO,No,0.938,10,0.0062,9.39,20.0,0.031,23.9,2607,open,,,
 2026-12-24T05:05:26+00:00,7519908,Will Russia target Kyiv on...?,"Will Russia target Kyiv on December 24, 2026?",no fee,,NO,No,0.92,10,0.0,9.2,14.69,0.01,23.9,984,open,,,
-2026-12-24T05:05:26+00:00,7547086,Boxing: Jake Paul vs. Cédric Doumbé,Boxing: Jake Paul vs. Cédric Doumbé,sports v3,sports_fees_v3,0,Paul,0.72,13,0.182,9.54,77278.462224,0.01,23.9,788724,open,,,
-2026-12-24T06:17:31+00:00,7736301,Wyoming vs. Tulane,Spread: Tulane (-12.5),sports v3,sports_fees_v3,1,Wyoming,0.86,11,0.077,9.54,112.38,0.04,13.2,0,open,,,
-2026-12-24T06:17:31+00:00,7736310,Wyoming vs. Tulane,Wyoming vs. Tulane: O/U 35.5,sports v3,sports_fees_v3,0,Over,0.79,12,0.126,9.61,75.0,0.04,13.2,0,open,,,
+2026-12-24T05:05:26+00:00,7547086,Boxing: Jake Paul vs. Cédric Doumbé,Boxing: Jake Paul vs. Cédric Doumbé,sports v3,sports_fees_v3,0,Paul,0.72,13,0.182,9.54,77278.462224,0.01,23.9,788724,settled,Doumbé,-9.54,2026-12-25T01:17:23+00:00
+2026-12-24T06:17:31+00:00,7736301,Wyoming vs. Tulane,Spread: Tulane (-12.5),sports v3,sports_fees_v3,1,Wyoming,0.86,11,0.077,9.54,112.38,0.04,13.2,0,settled,Wyoming,1.46,2026-12-25T01:17:23+00:00
+2026-12-24T06:17:31+00:00,7736310,Wyoming vs. Tulane,Wyoming vs. Tulane: O/U 35.5,sports v3,sports_fees_v3,0,Over,0.79,12,0.126,9.61,75.0,0.04,13.2,0,settled,Over,2.39,2026-12-25T01:17:23+00:00
 2026-12-24T06:47:34+00:00,7718520,Texans vs. Eagles,Exact Margin: Texans by 1-6,sports v3,sports_fees_v3,NO,No,0.81,12,0.114,9.83,17.0,0.04,18.5,0,open,,,
 2026-12-24T08:02:29+00:00,7492166,Israel military action against Lebanon on...?,Israel military action against Lebanon on December 24?,no fee,,YES,Yes,0.98,10,0.0,9.8,97.533673,0.03,20.9,329,settled,Yes,0.2,2026-12-24T10:32:28+00:00
 2026-12-24T09:47:28+00:00,7755948,San Diego State vs. UNLV,Spread: San Diego State (-18.5),sports v3,sports_fees_v3,1,UNLV,0.95,10,0.025,9.53,116.56,0.05,14.2,0,open,,,
-2026-12-24T11:17:33+00:00,7736299,Wyoming vs. Tulane,Spread: Tulane (-8.5),sports v3,sports_fees_v3,1,Wyoming,0.78,12,0.132,9.49,12.14,0.04,8.2,0,open,,,
+2026-12-24T11:17:33+00:00,7736299,Wyoming vs. Tulane,Spread: Tulane (-8.5),sports v3,sports_fees_v3,1,Wyoming,0.78,12,0.132,9.49,12.14,0.04,8.2,0,settled,Wyoming,2.51,2026-12-25T01:17:23+00:00
 2026-12-24T12:02:37+00:00,7348610,Where will it snow on Christmas 2026?,Will it snow in New York City on Christmas 2026?,weather,weather_fees,NO,No,0.884,11,0.0128,9.74,60.0,0.039,24.0,688,open,,,
 2026-12-24T12:02:37+00:00,7348611,Where will it snow on Christmas 2026?,Will it snow in Chicago on Christmas 2026?,weather,weather_fees,NO,No,0.94,10,0.006,9.41,15.01,0.02,24.0,633,open,,,
-2026-12-24T14:47:24+00:00,7736279,Wyoming vs. Tulane,Spread: Wyoming (-15.5),sports v3,sports_fees_v3,1,Tulane,0.87,11,0.0715,9.64,279.22,0.04,4.7,0,open,,,
-2026-12-24T15:02:27+00:00,7736319,Wyoming vs. Tulane,Wyoming vs. Tulane: O/U 53.5,sports v3,sports_fees_v3,1,Under,0.7,14,0.21,10.01,16.0,0.05,4.5,0,open,,,
-2026-12-24T15:17:26+00:00,7736280,Wyoming vs. Tulane,Spread: Wyoming (-12.5),sports v3,sports_fees_v3,1,Tulane,0.84,11,0.088,9.33,4245.0,0.03,4.2,0,open,,,
+2026-12-24T14:47:24+00:00,7736279,Wyoming vs. Tulane,Spread: Wyoming (-15.5),sports v3,sports_fees_v3,1,Tulane,0.87,11,0.0715,9.64,279.22,0.04,4.7,0,settled,Tulane,1.36,2026-12-25T01:17:23+00:00
+2026-12-24T15:02:27+00:00,7736319,Wyoming vs. Tulane,Wyoming vs. Tulane: O/U 53.5,sports v3,sports_fees_v3,1,Under,0.7,14,0.21,10.01,16.0,0.05,4.5,0,settled,Over,-10.01,2026-12-25T01:17:23+00:00
+2026-12-24T15:17:26+00:00,7736280,Wyoming vs. Tulane,Spread: Wyoming (-12.5),sports v3,sports_fees_v3,1,Tulane,0.84,11,0.088,9.33,4245.0,0.03,4.2,0,settled,Tulane,1.67,2026-12-25T01:17:23+00:00
 2026-12-24T18:32:25+00:00,7756055,San Diego State vs. UNLV,San Diego State vs. UNLV: O/U 37.5,sports v3,sports_fees_v3,0,Over,0.82,12,0.108,9.95,1038.36,0.03,5.5,0,open,,,
 2026-12-24T18:32:25+00:00,7756064,San Diego State vs. UNLV,San Diego State vs. UNLV: O/U 43.5,sports v3,sports_fees_v3,0,Over,0.7,14,0.21,10.01,1048.03,0.02,5.5,0,open,,,
 2026-12-24T19:32:24+00:00,7755954,San Diego State vs. UNLV,Spread: San Diego State (-12.5),sports v3,sports_fees_v3,1,UNLV,0.92,10,0.04,9.24,10050.0,0.05,4.5,0,open,,,
@@ -1284,3 +1284,4 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-25T00:32:23+00:00,7829911,"Elon Musk # tweets December 18 - December 25, 2026?","Will Elon Musk post 380-399 tweets from December 18 to December 25, 2026?",culture,culture_fees,NO,No,0.75,13,0.0325,9.78,51.99,0.01,16.5,31608,open,,,
 2026-12-25T00:47:21+00:00,7829914,"Elon Musk # tweets December 18 - December 25, 2026?","Will Elon Musk post 440-459 tweets from December 18 to December 25, 2026?",culture,culture_fees,NO,No,0.962,10,0.0038,9.62,590.79,0.007,16.2,48678,open,,,
 2026-12-25T01:02:21+00:00,7829874,"Donald Trump # Truth Social posts December 18 - December 25, 2026?","Will Donald Trump post 80-99 Truth Social posts from December 18 to December 25, 2026?",culture,culture_fees,YES,Yes,0.74,13,0.0338,9.65,69.97,0.04,16.0,3066,open,,,
+2026-12-25T01:17:23+00:00,7739550,Bills vs. Broncos,Exact Margin: Broncos by 1-6,sports v3,sports_fees_v3,NO,No,0.85,11,0.0825,9.43,50.0,0.04,20.2,0,open,,,

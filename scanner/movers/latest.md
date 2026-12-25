@@ -1,86 +1,86 @@
-# Big movers in the last 24h (2026-12-25T18:19+00:00)
+# Big movers in the last 24h (2026-12-25T19:19+00:00)
 
-295 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
+284 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
 
 | Venue | Category | Event | Market | Day ago | Now | Move | Bid/Ask | 24h vol | Closes |
 |---|---|---|---|---|---|---|---|---|---|
-| Polymarket | politics | Will the highest temperature in Paris be 11°C on December 25? | 11°C | 0c | 98c | +98 | 98c/99c | $7,164 | 2026-12-25 |
-| Polymarket | politics | Will the highest temperature in Milan be 11°C on December 25? | 11°C | 4c | 100c | +95 | 99c/100c | $5,590 | 2026-12-25 |
-| Polymarket | politics | Will the highest temperature in Tel Aviv be 28°C on December 25? | 28°C | 10c | 100c | +90 | 100c/100c | $3,410 | 2026-12-25 |
-| Polymarket | politics | Kawkab AC vs. Fath Union Sport: O/U 0.5 | O/U 0.5 | 85c | 0c | -85 | -/0c | $99,613 | 2026-12-25 |
-| Polymarket | politics | Exact Score: Kawkab AC 0 - 0 Fath Union Sport? | Kawkab AC 0 - 0 Fath Union Sport | 15c | 100c | +85 | 100c/100c | $2,437 | 2026-12-25 |
-| Polymarket | politics | Will the next Claude Opus model (5.6+) debut at a score of at least 1500 by June 30, 2027? | 1500+ | 84c | 0c | -84 | -/0c | $13,861 | 2027-07-01 |
-| Polymarket | politics | Will the next Claude Opus model (5.6+) debut at a score of at least 1505 by June 30, 2027? | 1505+ | 82c | 0c | -82 | -/0c | $14,021 | 2027-07-01 |
-| Polymarket | politics | Will the highest temperature in Ankara be 15°C or higher on December 25? | 15°C or higher | 19c | 100c | +81 | 100c/100c | $6,674 | 2026-12-25 |
-| Polymarket | politics | Will the highest temperature in Lucknow be 27°C on December 25? | 27°C | 22c | 100c | +77 | 100c/100c | $3,032 | 2026-12-25 |
-| Kalshi | Politics | When will Trump golf this weekend? (12/25-12/27) | Dec 25 | 19c | 95c | +76 | 95c/98c | $773 | 2026-12-27 |
-| Polymarket | politics | Counter-Strike: Team Nemesis vs Young27 - Map 1 Winner | Map 1 Winner | 75c | 0c | -75 | -/0c | $69,926 | 2026-12-25 |
-| Polymarket | politics | Will the highest temperature in New York City be between 52°F and 53°F on December 25? | 52°F to 53°F | 22c | 97c | +75 | 96c/99c | $8,834 | 2026-12-25 |
-| Polymarket | politics | Will the highest temperature in Cape Town be 34°C on December 25? | 34°C | 27c | 100c | +73 | 100c/100c | $2,468 | 2026-12-25 |
-| Polymarket | politics | Will the next Claude Sonnet model (5.6+) debut in the top 20 of the Text Arena leaderboard by June 30, 2027? | Top 20 | 72c | 0c | -72 | -/0c | $7,402 | 2027-07-01 |
-| Kalshi | Economics | US gas prices this week | Above 3.3400 | 15c | 85c | +70 | 85c/88c | $43,685 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Amsterdam be 12°C on December 25? | 12°C | 30c | 99c | +70 | 99c/100c | $4,937 | 2026-12-25 |
-| Polymarket | politics | Will the next Claude Sonnet model (5.6+) debut at a score of at least 1470 by June 30, 2027? | 1470+ | 70c | 0c | -70 | -/0c | $2,974 | 2027-07-01 |
-| Polymarket | politics | Will the highest temperature in Jeddah be 34°C on December 25? | 34°C | 31c | 100c | +69 | 100c/100c | $1,683 | 2026-12-25 |
-| Polymarket | politics | Will the highest temperature in Madrid be 15°C on December 25? | 15°C | 32c | 100c | +68 | 100c/100c | $3,114 | 2026-12-25 |
-| Polymarket | politics | Will the highest temperature in Amsterdam be 13°C on December 25? | 13°C | 69c | 1c | -68 | 0c/2c | $4,207 | 2026-12-25 |
-| Polymarket | politics | Will Kawkab AC vs. Fath Union Sport end in a draw? | Draw (Kawkab AC vs. Fath Union Sport) | 34c | 100c | +65 | 100c/100c | $14,127 | 2026-12-25 |
-| Polymarket | politics | Will the lowest temperature in Hong Kong be 13°C on December 25? | 13°C | 35c | 100c | +65 | 100c/100c | $2,907 | 2026-12-25 |
-| Polymarket | politics | Will the highest temperature in Warsaw be 5°C on December 25? | 5°C | 34c | 98c | +63 | 97c/98c | $3,614 | 2026-12-25 |
-| Polymarket | politics | Will the highest temperature in Paris be 13°C on December 25? | 13°C | 61c | 0c | -61 | -/0c | $5,490 | 2026-12-25 |
-| Polymarket | politics | Map Handicap: NEM (-1.5) vs Young27 (+1.5) | Map Handicap: NEM (-1.5) vs Young27 (+1.5) | 60c | 0c | -60 | -/0c | $30,610 | 2026-12-25 |
-| Polymarket | politics | Will the next Claude Opus model (5.6+) debut at a score of at least 1510 by June 30, 2027? | 1510+ | 60c | 0c | -60 | -/0c | $5,660 | 2027-07-01 |
-| Polymarket | politics | Will Elon Musk post 380-399 tweets from December 18 to December 25, 2026? | 380-399 | 40c | 100c | +60 | 100c/100c | $162,502 | 2026-12-25 |
-| Polymarket | politics | Kawkab AC vs. Fath Union Sport: O/U 1.5 | O/U 1.5 | 58c | 0c | -58 | -/0c | $10,424 | 2026-12-25 |
-| Polymarket | politics | Dota 2: Yellow Submarine vs 4Pirates - Game 2 Winner | Game 2 Winner | 85c | 27c | -58 | 25c/29c | $109,934 | 2026-12-25 |
-| Polymarket | politics | Kawkab AC vs. Fath Union Sport: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 58c | 0c | -58 | -/0c | $7,719 | 2026-12-25 |
-| Polymarket | politics | Will the highest temperature in Karachi be 25°C on December 25? | 25°C | 42c | 100c | +57 | 99c/100c | $2,256 | 2026-12-25 |
-| Polymarket | politics | Will the lowest temperature in Hong Kong be 14°C on December 25? | 14°C | 56c | 0c | -56 | -/0c | $3,234 | 2026-12-25 |
-| Polymarket | politics | Will Trump Accounts: Official App be #1 Free App in the US Apple App Store on December 25? | Trump Accounts: Official App | 56c | 0c | -56 | -/0c | $1,663 | 2026-12-26 |
-| Kalshi | Science and Technology | Anthropic market share this week (OpenRouter) | Above 6.1% | 60c | 4c | -56 | 6c/8c | $2,866 | 2027-01-03 |
-| Polymarket | politics | Will the highest temperature in Warsaw be 6°C on December 25? | 6°C | 58c | 2c | -56 | 2c/3c | $3,491 | 2026-12-25 |
-| Polymarket | politics | Will the next Claude Opus model (5.6+) debut in the top 10 of the Text Arena leaderboard by June 30, 2027? | Top 10 | 55c | 0c | -54 | -/0c | $3,674 | 2027-07-01 |
-| Kalshi | Science and Technology | Anthropic market share this week (OpenRouter) | Above 5.9% | 81c | 27c | -54 | 27c/30c | $3,845 | 2027-01-03 |
-| Polymarket | politics | KHL: Metallurg Magnitogorsk vs. Avangard Omsk |  | 54c | 0c | -54 | -/0c | $12,672 | 2026-12-25 |
-| Polymarket | politics | Will the highest temperature in Karachi be 24°C on December 25? | 24°C | 52c | 0c | -52 | -/0c | $8,343 | 2026-12-25 |
+| Polymarket | politics | Will the highest temperature in Paris be 11°C on December 25? | 11°C | 0c | 98c | +98 | 98c/99c | $7,219 | 2026-12-25 |
+| Polymarket | politics | Will the highest temperature in Milan be 11°C on December 25? | 11°C | 4c | 100c | +95 | 99c/100c | $5,595 | 2026-12-25 |
+| Polymarket | politics | Will the highest temperature in Tel Aviv be 28°C on December 25? | 28°C | 9c | 100c | +91 | 100c/100c | $3,399 | 2026-12-25 |
+| Polymarket | politics | Spurs vs. Knicks: O/U 192.5 | O/U 192.5 | 92c | 4c | -87 | 3c/5c | $8,059 | 2026-12-25 |
+| Polymarket | politics | Spurs vs. Knicks: O/U 188.5 | O/U 188.5 | 94c | 7c | -87 | 6c/8c | $23,456 | 2026-12-25 |
+| Polymarket | politics | Spurs vs. Knicks: O/U 190.5 | O/U 190.5 | 92c | 6c | -86 | 5c/7c | $16,937 | 2026-12-25 |
+| Polymarket | politics | Spurs vs. Knicks: O/U 194.5 | O/U 194.5 | 88c | 3c | -86 | 3c/3c | $24,393 | 2026-12-25 |
+| Polymarket | politics | Dota 2: Yellow Submarine vs 4Pirates - Game 2 Winner | Game 2 Winner | 84c | 0c | -84 | -/0c | $156,036 | 2026-12-25 |
+| Polymarket | politics | Spurs vs. Knicks: O/U 196.5 | O/U 196.5 | 86c | 3c | -82 | 2c/4c | $15,417 | 2026-12-25 |
+| Polymarket | politics | Counter-Strike: Team Nemesis vs Young27 (BO3) - CyberClash Playoffs | Match Winner | 82c | 0c | -82 | -/0c | $142,690 | 2026-12-25 |
+| Polymarket | politics | Spurs vs. Knicks: O/U 198.5 | O/U 198.5 | 82c | 2c | -80 | 1c/3c | $19,441 | 2026-12-25 |
+| Polymarket | politics | Spurs vs. Knicks: O/U 200.5 | O/U 200.5 | 81c | 2c | -79 | 1c/3c | $20,173 | 2026-12-25 |
+| Kalshi | Politics | When will Trump golf this weekend? (12/25-12/27) | Dec 25 | 19c | 96c | +77 | 96c/98c | $802 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in New York City be between 52°F and 53°F on December 25? | 52°F to 53°F | 21c | 98c | +77 | 96c/100c | $8,834 | 2026-12-25 |
+| Polymarket | politics | Will the highest temperature in Ankara be 15°C or higher on December 25? | 15°C or higher | 24c | 100c | +76 | 100c/100c | $6,589 | 2026-12-25 |
+| Polymarket | politics | Luka Dončić: Points O/U 9.5 | Luka Dončić: Points O/U 9.5 | 76c | 0c | -76 | -/1c | $2,379 | 2026-12-25 |
+| Polymarket | politics | Spurs vs. Knicks: O/U 202.5 | O/U 202.5 | 77c | 2c | -76 | 1c/2c | $4,242 | 2026-12-25 |
+| Polymarket | politics | Counter-Strike: Team Nemesis vs Young27 - Map 2 Winner | Map 2 Winner | 74c | 0c | -74 | -/0c | $105,444 | 2026-12-25 |
+| Polymarket | politics | Will the highest temperature in Atlanta be between 46°F and 47°F on December 25? | 46°F to 47°F | 6c | 80c | +73 | 75c/84c | $5,006 | 2026-12-25 |
+| Polymarket | politics | Will the highest temperature in Cape Town be 34°C on December 25? | 34°C | 28c | 100c | +71 | 100c/100c | $2,427 | 2026-12-25 |
+| Polymarket | politics | Game Handicap: YeS (-1.5) vs 4Pirates (+1.5) | Game Handicap: YeS (-1.5) vs 4Pirates (+1.5) | 71c | 0c | -71 | -/0c | $2,279 | 2026-12-25 |
+| Polymarket | politics | Spurs vs. Knicks: O/U 204.5 | O/U 204.5 | 72c | 1c | -71 | 0c/2c | $6,085 | 2026-12-25 |
+| Polymarket | politics | Will the highest temperature in Jeddah be 34°C on December 25? | 34°C | 32c | 100c | +68 | 100c/100c | $1,683 | 2026-12-25 |
+| Polymarket | politics | Will the highest temperature in Madrid be 15°C on December 25? | 15°C | 32c | 100c | +67 | 100c/100c | $2,973 | 2026-12-25 |
+| Polymarket | politics | Will the highest temperature in Warsaw be 5°C on December 25? | 5°C | 31c | 98c | +67 | 98c/99c | $3,525 | 2026-12-25 |
+| Polymarket | politics | Spurs vs. Knicks: O/U 206.5 | O/U 206.5 | 68c | 1c | -67 | 0c/2c | $6,249 | 2026-12-25 |
+| Polymarket | politics | Will the highest temperature in Amsterdam be 12°C on December 25? | 12°C | 32c | 99c | +67 | 97c/100c | $4,594 | 2026-12-25 |
+| Polymarket | politics | Will the lowest temperature in Hong Kong be 13°C on December 25? | 13°C | 35c | 100c | +65 | 100c/100c | $2,854 | 2026-12-25 |
+| Polymarket | politics | Will the highest temperature in Amsterdam be 13°C on December 25? | 13°C | 65c | 2c | -63 | 0c/3c | $4,098 | 2026-12-25 |
+| Polymarket | politics | Spurs vs. Knicks: O/U 208.5 | O/U 208.5 | 64c | 1c | -63 | 0c/1c | $40,087 | 2026-12-25 |
+| Polymarket | politics | Rome Odunze: Anytime Touchdown | Rome Odunze: Anytime Touchdown | 36c | 99c | +62 | 98c/100c | $2,645 | 2026-12-25 |
+| Polymarket | politics | Will the highest temperature in Atlanta be between 44°F and 45°F on December 25? | 44°F to 45°F | 81c | 20c | -62 | 15c/24c | $3,614 | 2026-12-25 |
+| Polymarket | politics | Will the highest temperature in Paris be 13°C on December 25? | 13°C | 61c | 0c | -61 | -/0c | $5,471 | 2026-12-25 |
+| Polymarket | politics | Map Handicap: NEM (-1.5) vs Young27 (+1.5) | Map Handicap: NEM (-1.5) vs Young27 (+1.5) | 60c | 0c | -60 | -/0c | $30,896 | 2026-12-25 |
+| Polymarket | politics | Will the highest temperature in Warsaw be 6°C on December 25? | 6°C | 62c | 2c | -60 | 1c/2c | $3,435 | 2026-12-25 |
+| Polymarket | politics | Spurs vs. Knicks: O/U 210.5 | O/U 210.5 | 58c | 1c | -58 | 0c/1c | $74,661 | 2026-12-25 |
+| Polymarket | politics | Will the next Claude Opus model (5.6+) debut in the top 10 of the Text Arena leaderboard by June 30, 2027? | Top 10 | 56c | 0c | -56 | -/0c | $3,674 | 2027-07-01 |
+| Polymarket | politics | Will the lowest temperature in Hong Kong be 14°C on December 25? | 14°C | 56c | 0c | -56 | -/0c | $3,189 | 2026-12-25 |
+| Kalshi | Science and Technology | Anthropic market share this week (OpenRouter) | Above 6.1% | 60c | 6c | -54 | 5c/7c | $3,866 | 2027-01-03 |
+| Polymarket | politics | Spurs vs. Knicks: O/U 212.5 | O/U 212.5 | 54c | 1c | -53 | 1c/1c | $333,135 | 2026-12-25 |
+| Kalshi | Science and Technology | Anthropic market share this week (OpenRouter) | Above 5.9% | 81c | 29c | -52 | 29c/30c | $4,466 | 2027-01-03 |
 | Polymarket | politics | Will the highest temperature in Jeddah be 33°C on December 25? | 33°C | 52c | 0c | -51 | -/0c | $1,705 | 2026-12-25 |
-| Polymarket | politics | Luka Dončić: Points O/U 9.5 | Luka Dončić: Points O/U 9.5 | 51c | 0c | -50 | -/1c | $2,379 | 2026-12-25 |
-| Polymarket | politics | Will the next Claude Sonnet model (5.6+) debut at a score of at least 1490 by June 30, 2027? | 1490+ | 50c | 0c | -50 | -/0c | $2,622 | 2027-07-01 |
 | Kalshi | Elections | GA-07 House winner? (2028) | Democratic party | 66c | 16c | -50 | 13c/14c | $602 | 2029-11-07 |
-| Polymarket | politics | Will the highest temperature in Miami be between 62°F and 63°F on December 25? | 62°F to 63°F | 8c | 58c | +50 | 55c/61c | $7,591 | 2026-12-25 |
 | Polymarket | politics | Bahcesehir Koleji vs. Trabzonspor: O/U 171.5 | O/U 171.5 | 51c | 100c | +49 | 100c/100c | $3,889 | 2026-12-25 |
-| Polymarket | politics | Ethereum Up or Down - December 25, 1:15PM-1:30PM ET |  | 50c | 98c | +48 | 98c/99c | $4,727 | 2026-12-25 |
+| Polymarket | politics | Spurs vs. Knicks: O/U 214.5 | O/U 214.5 | 49c | 1c | -48 | 0c/1c | $164,611 | 2026-12-25 |
 | Polymarket | politics | BC Dubai vs. Bosna Royal: O/U 169.5 | O/U 169.5 | 52c | 100c | +48 | 100c/100c | $2,299 | 2026-12-25 |
-| Polymarket | politics | Will the next Claude Opus model (5.6+) debut at a score of at least 1515 by June 30, 2027? | 1515+ | 48c | 0c | -48 | -/0c | $3,563 | 2027-07-01 |
-| Polymarket | politics | Dogecoin Up or Down - December 25, 1:15PM-1:30PM ET |  | 50c | 98c | +48 | 96c/99c | $1,465 | 2026-12-25 |
-| Polymarket | politics | Will the lowest temperature in Moscow be -3°C on December 25? | -3°C | 48c | 0c | -47 | 0c/0c | $5,288 | 2026-12-25 |
-| Polymarket | politics | Bitcoin Up or Down - December 25, 1:15PM-1:30PM ET |  | 50c | 97c | +47 | 97c/97c | $10,923 | 2026-12-25 |
-| Polymarket | politics | Will "Raising The Cannons: Season 1" be the top US Netflix show this week? | Raising The Cannons: Season 1 | 46c | 92c | +47 | 91c/93c | $8,154 | 2026-12-30 |
-| Polymarket | politics | Will "Werwulf" score at least 80 on the Rotten Tomatoes Tomatometer? | 80+ | 12c | 57c | +46 | 50c/65c | $1,722 | 2026-12-28 |
-| Polymarket | politics | KHL: Barys Astana vs. Traktor |  | 46c | 0c | -45 | -/0c | $25,559 | 2026-12-25 |
-| Polymarket | politics | KHL: Neftekhimik Nizhnekamsk vs. Ak Bars Kazan |  | 45c | 0c | -45 | 0c/1c | $8,103 | 2026-12-25 |
-| Polymarket | politics | Will Donald Trump post 80-99 Truth Social posts from December 18 to December 25, 2026? | 80-99 | 56c | 100c | +44 | 100c/100c | $13,103 | 2026-12-25 |
-| Kalshi | Politics | How many presidential actions will Trump take this week? (12/20-12/26) | At least 5 | 81c | 37c | -44 | 30c/38c | $35,828 | 2026-12-27 |
-| Polymarket | politics | Spurs vs. Knicks: O/U 208.5 | O/U 208.5 | 64c | 21c | -42 | 20c/22c | $38,911 | 2026-12-25 |
-| Kalshi | Politics | Traffic through the Bab el-Mandeb Strait? (12/21 - 12/27) | Above 200 | 65c | 23c | -42 | 17c/21c | $1,455 | 2026-12-29 |
-| Polymarket | politics | Spurs vs. Knicks: O/U 210.5 | O/U 210.5 | 58c | 16c | -42 | 16c/17c | $66,109 | 2026-12-25 |
-| Polymarket | politics | Kawkab AC vs. Fath Union Sport: Both Teams to Score | Both Teams to Score | 42c | 0c | -42 | -/0c | $26,204 | 2026-12-25 |
-| Polymarket | politics | Spurs vs. Knicks: O/U 212.5 | O/U 212.5 | 54c | 12c | -41 | 12c/13c | $327,147 | 2026-12-25 |
-| Polymarket | politics | Spurs vs. Knicks: O/U 206.5 | O/U 206.5 | 68c | 26c | -41 | 26c/27c | $5,405 | 2026-12-25 |
-| Polymarket | politics | Spurs vs. Knicks: O/U 204.5 | O/U 204.5 | 72c | 32c | -40 | 31c/32c | $3,952 | 2026-12-25 |
-| Kalshi | Economics | US gas prices this week | Above 3.3300 | 58c | 98c | +40 | 98c/99c | $54,978 | 2026-12-28 |
+| Kalshi | Economics | US gas prices this week | Above 3.3400 | 17c | 65c | +48 | 75c/76c | $48,281 | 2026-12-28 |
+| Kalshi | Politics | How many presidential actions will Trump take this week? (12/20-12/26) | At least 5 | 81c | 34c | -47 | 27c/34c | $35,332 | 2026-12-27 |
+| Polymarket | politics | Spurs vs. Knicks: O/U 215.5 | O/U 215.5 | 48c | 1c | -47 | 0c/1c | $18,944 | 2026-12-25 |
+| Polymarket | politics | Will the lowest temperature in Moscow be -3°C on December 25? | -3°C | 46c | 0c | -46 | 0c/0c | $5,493 | 2026-12-25 |
+| Polymarket | politics | KHL: Neftekhimik Nizhnekamsk vs. Ak Bars Kazan |  | 46c | 0c | -45 | -/1c | $12,834 | 2026-12-25 |
+| Polymarket | politics | Victor Wembanyama: Points O/U 29.5 | Victor Wembanyama: Points O/U 29.5 | 36c | 80c | +45 | 61c/100c | $3,651 | 2026-12-25 |
+| Polymarket | politics | Will "Dune: Part Three" gross at least $40M on its 2nd weekend? | $40M+ | 68c | 24c | -44 | 16c/31c | $1,951 | 2026-12-27 |
+| Polymarket | politics | Spurs vs. Knicks: O/U 216.5 | O/U 216.5 | 44c | 1c | -44 | -/1c | $2,057 | 2026-12-25 |
+| Polymarket | politics | Will the highest temperature in Miami be between 60°F and 61°F on December 25? | 60°F to 61°F | 3c | 46c | +43 | 45c/47c | $13,105 | 2026-12-25 |
+| Polymarket | politics | Ethereum Up or Down - December 25, 2:15PM-2:30PM ET |  | 50c | 92c | +42 | 92c/93c | $2,164 | 2026-12-25 |
+| Kalshi | Politics | Traffic through the Bab el-Mandeb Strait? (12/21 - 12/27) | Above 200 | 65c | 23c | -42 | 17c/20c | $1,455 | 2026-12-29 |
+| Polymarket | politics | Will Bitcoin dip to $48,000 December 21-27? | ↓ 48,000 | 86c | 44c | -42 | 43c/44c | $24,549 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Atlanta be between 54°F and 55°F on December 26? | 54°F to 55°F | 16c | 57c | +41 | 56c/59c | $4,995 | 2026-12-26 |
+| Polymarket | politics | Will the next Claude Opus model (5.6+) debut in the top 3 of the Text Arena leaderboard by June 30, 2027? | Top 3 | 41c | 0c | -41 | -/0c | $2,731 | 2027-07-01 |
+| Polymarket | politics | Will Ethereum dip to $1,500 December 21-27? | ↓ 1,500 | 62c | 22c | -40 | 22c/23c | $4,310 | 2026-12-28 |
 | Polymarket | politics | Luka Dončić: 3-Pointers Made O/U 2.5 | Luka Dončić: 3-Pointers Made O/U 2.5 | 40c | 0c | -40 | -/1c | $4,106 | 2026-12-25 |
-| Polymarket | politics | Will the next Claude Opus model (5.6+) debut at a score of at least 1520 by June 30, 2027? | 1520+ | 40c | 0c | -40 | -/0c | $2,566 | 2027-07-01 |
-| Polymarket | politics | Spurs vs. Knicks: O/U 202.5 | O/U 202.5 | 78c | 38c | -40 | 37c/39c | $2,359 | 2026-12-25 |
-| Polymarket | politics | Will "Dune: Part Three" gross at least $40M on its 2nd weekend? | $40M+ | 68c | 28c | -39 | 21c/36c | $1,909 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in London be 14°C on December 25? | 14°C | 61c | 100c | +39 | 100c/100c | $6,879 | 2026-12-25 |
-| Polymarket | politics | Will the total domestic gross for "The Hunger Games: Sunrise on the Reaping" be between $320M and $340M by December 31? | 320-340M | 58c | 19c | -39 | 15c/23c | $6,788 | 2027-01-01 |
-| Polymarket | politics | Spurs vs. Knicks: O/U 214.5 | O/U 214.5 | 48c | 10c | -38 | 9c/11c | $164,905 | 2026-12-25 |
-| Polymarket | politics | Spurs vs. Knicks: O/U 215.5 | O/U 215.5 | 48c | 9c | -38 | 8c/10c | $16,985 | 2026-12-25 |
+| Polymarket | politics | Will "Werwulf" score at least 80 on the Rotten Tomatoes Tomatometer? | 80+ | 18c | 57c | +39 | 50c/63c | $1,702 | 2026-12-28 |
+| Kalshi | Economics | US gas prices this week | Above 3.3300 | 56c | 95c | +39 | 94c/95c | $66,462 | 2026-12-28 |
+| Polymarket | politics | 1H Spread: Bears (-3.5) | 1H Spread -3.5 | 44c | 6c | -38 | 4c/7c | $4,604 | 2026-12-25 |
+| Polymarket | politics | 1H Spread: Bears (-2.5) | 1H Spread -2.5 | 50c | 12c | -38 | 11c/14c | $7,542 | 2026-12-25 |
 | Polymarket | politics | Will the highest temperature in Madrid be 16°C on December 25? | 16°C | 38c | 0c | -38 | -/0c | $4,340 | 2026-12-25 |
-| Polymarket | politics | Will the next Claude Sonnet model (5.6+) debut in the top 10 of the Text Arena leaderboard by June 30, 2027? | Top 10 | 38c | 0c | -38 | -/0c | $1,557 | 2027-07-01 |
-| Polymarket | politics | Games Total: O/U 2.5 | O/U 2.5 Games | 34c | 72c | +38 | 70c/73c | $2,176 | 2026-12-25 |
-| Polymarket | politics | Will the highest temperature in London be 15°C on December 25? | 15°C | 38c | 0c | -37 | -/0c | $6,552 | 2026-12-25 |
-| Polymarket | politics | Will the highest temperature in Tel Aviv be 26°C on December 25? | 26°C | 38c | 0c | -37 | -/0c | $3,354 | 2026-12-25 |
-| Polymarket | politics | Spurs vs. Knicks: O/U 216.5 | O/U 216.5 | 44c | 8c | -37 | 7c/8c | $1,741 | 2026-12-25 |
-| Polymarket | politics | Will Variational launch a token by December 31, 2026? | December 31, 2026 | 37c | 0c | -37 | 0c/0c | $1,028,540 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in Tel Aviv be 26°C on December 25? | 26°C | 38c | 0c | -38 | -/0c | $3,349 | 2026-12-25 |
+| Polymarket | politics | Will "Raising The Cannons: Season 1" be the #2 global Netflix show this week? | Raising The Cannons: Season 1 | 57c | 95c | +38 | 94c/96c | $3,300 | 2026-12-30 |
+| Polymarket | politics | Will the highest temperature in Miami be between 62°F and 63°F on December 25? | 62°F to 63°F | 8c | 46c | +38 | 45c/47c | $8,814 | 2026-12-25 |
+| Polymarket | politics | Will the highest temperature in London be 14°C on December 25? | 14°C | 63c | 100c | +37 | 100c/100c | $6,833 | 2026-12-25 |
+| Polymarket | politics | Bitcoin Up or Down - December 25, 2:20PM-2:25PM ET |  | 50c | 13c | -37 | 13c/13c | $34,079 | 2026-12-25 |
+| Polymarket | politics | Will the total domestic gross for "The Hunger Games: Sunrise on the Reaping" be between $320M and $340M by December 31? | 320-340M | 57c | 22c | -35 | 19c/25c | $6,567 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in Taipei be 13°C on December 26? | 13°C | 60c | 95c | +35 | 93c/97c | $3,469 | 2026-12-26 |
+| Polymarket | politics | Will the highest temperature in London be 15°C on December 25? | 15°C | 35c | 0c | -35 | -/0c | $6,526 | 2026-12-25 |
+| Polymarket | politics | Will the total domestic gross for "Dune: Part Three" be between $275M and $300M by January 31? | 275-300M | 48c | 13c | -34 | 12c/15c | $4,609 | 2027-02-01 |
+| Polymarket | politics | Will the total domestic gross for "The Hunger Games: Sunrise on the Reaping" be between $300M and $320M by December 31? | 300-320M | 42c | 77c | +34 | 72c/81c | $4,333 | 2027-01-01 |
+| Kalshi | Politics | Traffic through the Bab el-Mandeb Strait? (12/21 - 12/27) | Above 190 | 88c | 54c | -34 | 47c/52c | $2,736 | 2026-12-29 |
+| Polymarket | politics | Will Variational launch a token by December 31, 2026? | December 31, 2026 | 34c | 0c | -34 | 0c/0c | $1,048,646 | 2027-01-01 |
+| Polymarket | politics | Games Total: O/U 2.5 | O/U 2.5 Games | 34c | 0c | -34 | -/0c | $2,987 | 2026-12-25 |

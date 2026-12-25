@@ -611,3 +611,4 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-25T13:17:05+00:00,demo,KXDIESELD-26DEC26-T4.950,yes,0.97,10,pb-8e9072bf184f3aac0e0c7e41,no_fill,,0.0,0.0,0.0,,01a2ad59-1068-7478-9b90-dba2f1e1949b
 2026-12-25T14:32:03+00:00,demo,KXDIESELD-26DEC26-T4.945,yes,0.85,11,pb-cb06b80f7c52a45c8a0bcbb9,no_fill,,0.0,0.0,0.0,,01a2ad9d-b6a0-7c85-81b1-74515b6b0c92
 2026-12-25T14:47:03+00:00,demo,KXDIESELD-26DEC26-T4.965,no,0.83,12,pb-3a64b2fc73c1cf306cc56316,no_fill,,0.0,0.0,0.0,,01a2adab-6e58-7164-8726-ab7cdacca996
+2026-12-25T15:02:03+00:00,demo,KXDIESELD-26DEC26-T4.960,no,0.8,12,pb-92c8980b00aebacdfa0047a2,no_fill,,0.0,0.0,0.0,,01a2adb9-29f8-73ca-9392-bc6350f56be4

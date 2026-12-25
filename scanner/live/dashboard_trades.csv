@@ -2232,7 +2232,7 @@ Rain storm filter,Rain,2026-12-24T06:47,2026-12-25T14:02,KXRAIN-26DEC24-NOLA,Rai
 Polymarket favorite,Polymarket: sports v3,2026-12-24T06:47,2026-12-25T05:09,7718520,Exact Margin: Texans by 1-6,NO,No,0.81,12,9.83,18.5,settled,Yes,0,-9.83
 Polymarket favorite,Polymarket: no fee,2026-12-24T08:02,2026-12-24T10:32,7492166,Israel military action against Lebanon on December 24?,YES,Yes,0.98,10,9.8,20.9,settled,Yes,1,0.2
 Polymarket favorite,Polymarket: sports v3,2026-12-24T09:47,2026-12-25T05:47,7755948,Spread: San Diego State (-18.5),1,UNLV,0.95,10,9.53,14.2,settled,UNLV,1,0.48
-Favorite rule,Rain,2026-12-24T10:02,,KXRAIN-26DEC24-SFO,"Will it rain in San Francisco on Dec 24, 2026?",YES,Rain,0.97,10,9.73,22.0,open,,,
+Favorite rule,Rain,2026-12-24T10:02,2026-12-25T15:02,KXRAIN-26DEC24-SFO,"Will it rain in San Francisco on Dec 24, 2026?",YES,Rain,0.97,10,9.73,22.0,settled,yes,1,0.27
 Favorite rule,Rain,2026-12-24T10:02,2026-12-25T14:02,KXRAIN-26DEC24-ORL,"Will it rain in Orlando on Dec 24, 2026?",YES,Rain,0.98,10,9.82,19.0,settled,yes,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-24T11:17,2026-12-25T01:17,7736299,Spread: Tulane (-8.5),1,Wyoming,0.78,12,9.49,8.2,settled,Wyoming,1,2.51
 Polymarket favorite,Polymarket: weather,2026-12-24T12:02,,7348610,Will it snow in New York City on Christmas 2026?,NO,No,0.884,11,9.74,24.0,open,,,
@@ -2346,3 +2346,4 @@ Favorite rule,Diesel,2026-12-25T13:17,,KXDIESELD-26DEC26-T4.970,"Will Diesel Pri
 Favorite rule,Diesel,2026-12-25T13:17,,KXDIESELD-26DEC26-T4.950,"Will Diesel Price on December 26, 2026 be above $4.950?",YES,YES,0.97,10,9.73,15.7,open,,,
 Favorite rule,Diesel,2026-12-25T14:32,,KXDIESELD-26DEC26-T4.945,"Will Diesel Price on December 26, 2026 be above $4.945?",YES,YES,0.85,11,9.45,14.4,open,,,
 Favorite rule,Diesel,2026-12-25T14:47,,KXDIESELD-26DEC26-T4.965,"Will Diesel Price on December 26, 2026 be above $4.965?",NO,NO,0.83,12,10.08,14.2,open,,,
+Favorite rule,Diesel,2026-12-25T15:02,,KXDIESELD-26DEC26-T4.960,"Will Diesel Price on December 26, 2026 be above $4.960?",NO,NO,0.8,12,9.74,13.9,open,,,

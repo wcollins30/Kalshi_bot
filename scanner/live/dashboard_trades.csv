@@ -2256,12 +2256,12 @@ Polymarket favorite,Polymarket: sports v3,2026-12-24T18:32,2026-12-25T05:09,7756
 Gas trader,Gas state change,2026-12-24T19:01,,KXAAAGASCDOH-26DEC25-SD,:: Above $2.8478 through $2.8578/gal,NO,NO,0.91,10,9.16,,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-24T19:32,2026-12-25T05:47,7755954,Spread: San Diego State (-12.5),1,UNLV,0.92,10,9.24,4.5,settled,UNLV,1,0.76
 Polymarket favorite,Polymarket: sports v3,2026-12-24T19:32,2026-12-25T05:47,7756044,Spread: UNLV (-19.5),1,San Diego State,0.85,11,9.43,4.5,settled,UNLV,0,-9.43
-Gas trader,Gas state change,2026-12-24T19:46,,KXAAAGASCDDE-26DEC25-LI,:: $3.1594/gal or more,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-24T19:46,2026-12-25T08:46,KXAAAGASCDDE-26DEC25-LI,:: $3.1594/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-24T19:47,,KXTRUMPAPPROVE-26DEC25-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 25, 2026?",NO,NO,0.98,10,9.82,22.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-24T20:02,2026-12-25T05:47,7755959,Spread: San Diego State (-8.5),1,UNLV,0.87,11,9.64,4.0,settled,UNLV,1,1.36
 Favorite rule,Trump approval,2026-12-24T20:17,,KXTRUMPAPPROVE-26DEC25-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Dec 25, 2026?",YES,YES,0.84,11,9.35,21.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-24T20:17,2026-12-25T05:47,7755977,Spread: San Diego State (-2.5),1,UNLV,0.71,14,10.14,3.7,settled,UNLV,1,3.86
-Gas trader,Gas state change,2026-12-24T20:31,,KXAAAGASCDRI-26DEC25-LI,:: $3.3355/gal or more,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-24T20:31,2026-12-25T08:46,KXAAAGASCDRI-26DEC25-LI,:: $3.3355/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-24T20:47,2026-12-25T05:47,7756032,Spread: UNLV (-12.5),1,San Diego State,0.71,14,10.14,3.2,settled,UNLV,0,-10.14
 Polymarket favorite,Polymarket: sports v3,2026-12-24T21:17,2026-12-25T05:47,7755985,Spread: San Diego State (-0.5),1,UNLV,0.7,14,10.01,2.7,settled,UNLV,1,3.99
 Favorite rule,KXTRUMPACTD,2026-12-24T21:32,,KXTRUMPACTD-26DEC24-YES,"Will Trump issue a presidential action on Dec 24, 2026?",YES,YES,0.97,10,9.73,17.5,open,,,
@@ -2326,3 +2326,6 @@ Favorite rule,Rain,2026-12-25T05:47,,KXRAIN-26DEC25-CMH,"Will it rain in Columbu
 Polymarket favorite,Polymarket: sports v3,2026-12-25T06:02,,7739564,Exact Margin: Bears by 21+,NO,No,0.96,10,9.62,12.0,open,,,
 Favorite rule,Rain,2026-12-25T06:32,,KXRAIN-26DEC25-MIA,"Will it rain in Miami on Dec 25, 2026?",YES,Rain,0.73,13,9.67,22.5,open,,,
 Polymarket favorite,Polymarket: economics,2026-12-25T08:02,,7214175,"Will US crude oil reserves fall to 255M by December 25, 2026?",NO,No,0.93,10,9.31,20.9,open,,,
+Polymarket favorite,Polymarket: culture,2026-12-25T08:47,,7003373,Will EJAE appear at the 2026 NFL Christmas Day halftime show?,NO,No,0.97,10,9.7,20.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-25T08:47,,7780829,Will Western Sydney Wanderers FC vs. Newcastle United Jets FC end in a draw?,NO,No,0.8,12,9.72,23.9,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-25T08:47,,7780833,Will Newcastle United Jets FC win on 2026-12-26?,NO,No,0.79,12,9.61,23.9,open,,,

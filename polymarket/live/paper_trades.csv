@@ -1212,7 +1212,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-24T01:02:19+00:00,7736305,Wyoming vs. Tulane,Wyoming vs. Tulane: O/U 25.5,sports v3,sports_fees_v3,0,Over,0.94,10,0.03,9.43,148.0,0.02,18.5,0,settled,Over,0.57,2026-12-25T01:17:23+00:00
 2026-12-24T01:02:19+00:00,7736308,Wyoming vs. Tulane,Wyoming vs. Tulane: O/U 31.5,sports v3,sports_fees_v3,0,Over,0.84,11,0.088,9.33,1025.33,0.02,18.5,145,settled,Over,1.67,2026-12-25T01:17:23+00:00
 2026-12-24T01:02:19+00:00,7736320,Wyoming vs. Tulane,Wyoming vs. Tulane: O/U 55.5,sports v3,sports_fees_v3,1,Under,0.76,13,0.156,10.04,1404.92,0.03,18.5,0,settled,Over,-10.04,2026-12-25T01:17:23+00:00
-2026-12-24T01:17:19+00:00,7718031,Texans vs. Eagles,Texans vs. Eagles,sports v3,sports_fees_v3,0,Texans,0.76,13,0.156,10.04,56590.238421,0.01,24.0,1949,open,,,
+2026-12-24T01:17:19+00:00,7718031,Texans vs. Eagles,Texans vs. Eagles,sports v3,sports_fees_v3,0,Texans,0.76,13,0.156,10.04,56590.238421,0.01,24.0,1949,settled,Texans,2.96,2026-12-25T04:48:09+00:00
 2026-12-24T01:32:18+00:00,7735654,November Unemployment Rate - Japan,Will Japan’s November 2026 unemployment rate be 2.5%?,economics,economics_fees,NO,No,0.75,13,0.0325,9.78,40.0,0.05,22.5,61,settled,Yes,-9.78,2026-12-25T01:47:22+00:00
 2026-12-24T01:32:18+00:00,7736300,Wyoming vs. Tulane,Spread: Tulane (-11.5),sports v3,sports_fees_v3,1,Wyoming,0.84,11,0.088,9.33,15.0,0.03,18.0,277,settled,Wyoming,1.67,2026-12-25T01:17:23+00:00
 2026-12-24T02:02:19+00:00,7735652,November Unemployment Rate - Japan,Will Japan’s November 2026 unemployment rate be ≤2.3%?,economics,economics_fees,NO,No,0.874,11,0.0139,9.63,36.1,0.033,22.0,157,settled,No,1.37,2026-12-25T01:47:22+00:00
@@ -1233,7 +1233,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-24T04:02:19+00:00,7756038,San Diego State vs. UNLV,Spread: UNLV (-16.5),sports v3,sports_fees_v3,1,San Diego State,0.83,12,0.102,10.06,1161.56,0.03,20.0,0,open,,,
 2026-12-24T04:02:19+00:00,7756048,San Diego State vs. UNLV,San Diego State vs. UNLV: O/U 31.5,sports v3,sports_fees_v3,0,Over,0.92,10,0.04,9.24,2175.0,0.03,20.0,0,settled,Over,0.76,2026-12-25T04:17:21+00:00
 2026-12-24T04:17:17+00:00,7756022,San Diego State vs. UNLV,Spread: UNLV (-8.5),sports v3,sports_fees_v3,1,San Diego State,0.7,14,0.21,10.01,56.0,0.04,19.7,0,open,,,
-2026-12-24T04:32:18+00:00,7718522,Texans vs. Eagles,Exact Margin: Eagles by 1-6,sports v3,sports_fees_v3,NO,No,0.9,11,0.055,9.96,51.4,0.04,20.7,0,open,,,
+2026-12-24T04:32:18+00:00,7718522,Texans vs. Eagles,Exact Margin: Eagles by 1-6,sports v3,sports_fees_v3,NO,No,0.9,11,0.055,9.96,51.4,0.04,20.7,0,settled,No,1.04,2026-12-25T04:48:09+00:00
 2026-12-24T05:05:26+00:00,7330443,Fear & Greed Index on December 24?,Will the Fear & Greed Index be between 56 and 65 on December 24?,economics,economics_fees,NO,No,0.938,10,0.0062,9.39,20.0,0.031,23.9,2607,open,,,
 2026-12-24T05:05:26+00:00,7519908,Will Russia target Kyiv on...?,"Will Russia target Kyiv on December 24, 2026?",no fee,,NO,No,0.92,10,0.0,9.2,14.69,0.01,23.9,984,open,,,
 2026-12-24T05:05:26+00:00,7547086,Boxing: Jake Paul vs. Cédric Doumbé,Boxing: Jake Paul vs. Cédric Doumbé,sports v3,sports_fees_v3,0,Paul,0.72,13,0.182,9.54,77278.462224,0.01,23.9,788724,settled,Doumbé,-9.54,2026-12-25T01:17:23+00:00
@@ -1264,12 +1264,12 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-24T23:03:15+00:00,7829881,"Donald Trump # Truth Social posts December 18 - December 25, 2026?","Will Donald Trump post 120-139 Truth Social posts from December 18 to December 25, 2026?",culture,culture_fees,NO,No,0.978,10,0.0022,9.78,1069.44,0.005,17.9,2947,open,,,
 2026-12-24T23:03:15+00:00,7829910,"Elon Musk # tweets December 18 - December 25, 2026?","Will Elon Musk post 360-379 tweets from December 18 to December 25, 2026?",culture,culture_fees,NO,No,0.948,10,0.0052,9.49,30.0,0.006,17.9,66543,settled,No,0.51,2026-12-25T03:17:22+00:00
 2026-12-24T23:03:15+00:00,7829913,"Elon Musk # tweets December 18 - December 25, 2026?","Will Elon Musk post 420-439 tweets from December 18 to December 25, 2026?",culture,culture_fees,NO,No,0.893,11,0.0118,9.83,17.61,0.003,17.9,45071,open,,,
-2026-12-24T23:03:15+00:00,7837721,Texans vs. Eagles,Spread: Texans (-1.5),sports v3,sports_fees_v3,0,Texans,0.71,14,0.203,10.14,782.59,0.01,2.2,161,open,,,
-2026-12-24T23:03:15+00:00,7837749,Texans vs. Eagles,Spread: Texans (-13.5),sports v3,sports_fees_v3,1,Eagles,0.72,13,0.182,9.54,3229.87,0.02,2.2,1327,open,,,
-2026-12-24T23:03:15+00:00,7837750,Texans vs. Eagles,Spread: Texans (-14.5),sports v3,sports_fees_v3,1,Eagles,0.75,13,0.1625,9.91,1284.71,0.01,2.2,647,open,,,
-2026-12-24T23:03:15+00:00,7837751,Texans vs. Eagles,Spread: Texans (-16.5),sports v3,sports_fees_v3,1,Eagles,0.79,12,0.126,9.61,2318.0,0.01,2.2,521,open,,,
+2026-12-24T23:03:15+00:00,7837721,Texans vs. Eagles,Spread: Texans (-1.5),sports v3,sports_fees_v3,0,Texans,0.71,14,0.203,10.14,782.59,0.01,2.2,161,settled,Texans,3.86,2026-12-25T04:48:09+00:00
+2026-12-24T23:03:15+00:00,7837749,Texans vs. Eagles,Spread: Texans (-13.5),sports v3,sports_fees_v3,1,Eagles,0.72,13,0.182,9.54,3229.87,0.02,2.2,1327,settled,Eagles,3.46,2026-12-25T04:48:09+00:00
+2026-12-24T23:03:15+00:00,7837750,Texans vs. Eagles,Spread: Texans (-14.5),sports v3,sports_fees_v3,1,Eagles,0.75,13,0.1625,9.91,1284.71,0.01,2.2,647,settled,Eagles,3.09,2026-12-25T04:48:09+00:00
+2026-12-24T23:03:15+00:00,7837751,Texans vs. Eagles,Spread: Texans (-16.5),sports v3,sports_fees_v3,1,Eagles,0.79,12,0.126,9.61,2318.0,0.01,2.2,521,settled,Eagles,2.39,2026-12-25T04:48:09+00:00
 2026-12-24T23:32:25+00:00,7739548,Bills vs. Broncos,Exact Margin: Bills by 1-6,sports v3,sports_fees_v3,NO,No,0.79,12,0.126,9.61,33.0,0.04,22.0,0,open,,,
-2026-12-24T23:47:23+00:00,7837752,Texans vs. Eagles,Spread: Texans (-17.5),sports v3,sports_fees_v3,1,Eagles,0.82,12,0.108,9.95,1130.08,0.02,1.5,1725,open,,,
+2026-12-24T23:47:23+00:00,7837752,Texans vs. Eagles,Spread: Texans (-17.5),sports v3,sports_fees_v3,1,Eagles,0.82,12,0.108,9.95,1130.08,0.02,1.5,1725,settled,Eagles,2.05,2026-12-25T04:48:09+00:00
 2026-12-25T00:02:23+00:00,7739561,Packers vs. Bears,Exact Margin: Bears by 1-6,sports v3,sports_fees_v3,NO,No,0.8,12,0.12,9.72,21.66,0.04,18.0,0,open,,,
 2026-12-25T00:17:22+00:00,7838156,Packers vs. Bears,Spread: Packers (-3.5),sports v3,sports_fees_v3,1,Bears,0.76,13,0.156,10.04,986.0,0.01,17.7,672,open,,,
 2026-12-25T00:17:22+00:00,7838157,Packers vs. Bears,Spread: Packers (-4.5),sports v3,sports_fees_v3,1,Bears,0.78,12,0.132,9.49,729.36,0.03,17.7,0,open,,,

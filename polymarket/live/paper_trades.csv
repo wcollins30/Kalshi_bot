@@ -1221,18 +1221,18 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-24T03:17:21+00:00,7736303,Wyoming vs. Tulane,Spread: Tulane (-15.5),sports v3,sports_fees_v3,1,Wyoming,0.91,10,0.045,9.14,50.0,0.05,16.2,0,settled,Wyoming,0.85,2026-12-25T01:17:23+00:00
 2026-12-24T03:17:21+00:00,7736311,Wyoming vs. Tulane,Wyoming vs. Tulane: O/U 37.5,sports v3,sports_fees_v3,0,Over,0.74,13,0.169,9.79,2060.15,0.04,16.2,0,settled,Over,3.21,2026-12-25T01:17:23+00:00
 2026-12-24T04:02:19+00:00,7736323,Wyoming vs. Tulane,Wyoming vs. Tulane: O/U 61.5,sports v3,sports_fees_v3,1,Under,0.84,11,0.088,9.33,15.15,0.02,15.5,0,settled,Under,1.67,2026-12-25T01:17:23+00:00
-2026-12-24T04:02:19+00:00,7755950,San Diego State vs. UNLV,Spread: San Diego State (-15.5),sports v3,sports_fees_v3,1,UNLV,0.92,10,0.04,9.24,305.74,0.05,20.0,0,open,,,
-2026-12-24T04:02:19+00:00,7755952,San Diego State vs. UNLV,Spread: San Diego State (-14.5),sports v3,sports_fees_v3,1,UNLV,0.9,11,0.055,9.96,1151.56,0.02,20.0,0,open,,,
-2026-12-24T04:02:19+00:00,7755956,San Diego State vs. UNLV,Spread: San Diego State (-11.5),sports v3,sports_fees_v3,1,UNLV,0.86,11,0.077,9.54,1017.56,0.02,20.0,0,open,,,
-2026-12-24T04:02:19+00:00,7755962,San Diego State vs. UNLV,Spread: San Diego State (-6.5),sports v3,sports_fees_v3,1,UNLV,0.76,13,0.156,10.04,1017.56,0.02,20.0,0,open,,,
-2026-12-24T04:02:19+00:00,7755966,San Diego State vs. UNLV,Spread: San Diego State (-5.5),sports v3,sports_fees_v3,1,UNLV,0.74,13,0.169,9.79,1017.56,0.02,20.0,0,open,,,
-2026-12-24T04:02:19+00:00,7755969,San Diego State vs. UNLV,Spread: San Diego State (-4.5),sports v3,sports_fees_v3,1,UNLV,0.73,13,0.1755,9.67,1007.56,0.02,20.0,0,open,,,
-2026-12-24T04:02:19+00:00,7755973,San Diego State vs. UNLV,Spread: San Diego State (-3.5),sports v3,sports_fees_v3,1,UNLV,0.7,14,0.21,10.01,1017.56,0.03,20.0,0,open,,,
-2026-12-24T04:02:19+00:00,7756026,San Diego State vs. UNLV,Spread: UNLV (-9.5),sports v3,sports_fees_v3,1,San Diego State,0.71,14,0.203,10.14,1731.56,0.03,20.0,50,open,,,
-2026-12-24T04:02:19+00:00,7756029,San Diego State vs. UNLV,Spread: UNLV (-10.5),sports v3,sports_fees_v3,1,San Diego State,0.74,13,0.169,9.79,1017.56,0.03,20.0,0,open,,,
-2026-12-24T04:02:19+00:00,7756038,San Diego State vs. UNLV,Spread: UNLV (-16.5),sports v3,sports_fees_v3,1,San Diego State,0.83,12,0.102,10.06,1161.56,0.03,20.0,0,open,,,
+2026-12-24T04:02:19+00:00,7755950,San Diego State vs. UNLV,Spread: San Diego State (-15.5),sports v3,sports_fees_v3,1,UNLV,0.92,10,0.04,9.24,305.74,0.05,20.0,0,settled,UNLV,0.76,2026-12-25T05:47:25+00:00
+2026-12-24T04:02:19+00:00,7755952,San Diego State vs. UNLV,Spread: San Diego State (-14.5),sports v3,sports_fees_v3,1,UNLV,0.9,11,0.055,9.96,1151.56,0.02,20.0,0,settled,UNLV,1.04,2026-12-25T05:47:25+00:00
+2026-12-24T04:02:19+00:00,7755956,San Diego State vs. UNLV,Spread: San Diego State (-11.5),sports v3,sports_fees_v3,1,UNLV,0.86,11,0.077,9.54,1017.56,0.02,20.0,0,settled,UNLV,1.46,2026-12-25T05:47:25+00:00
+2026-12-24T04:02:19+00:00,7755962,San Diego State vs. UNLV,Spread: San Diego State (-6.5),sports v3,sports_fees_v3,1,UNLV,0.76,13,0.156,10.04,1017.56,0.02,20.0,0,settled,UNLV,2.96,2026-12-25T05:47:25+00:00
+2026-12-24T04:02:19+00:00,7755966,San Diego State vs. UNLV,Spread: San Diego State (-5.5),sports v3,sports_fees_v3,1,UNLV,0.74,13,0.169,9.79,1017.56,0.02,20.0,0,settled,UNLV,3.21,2026-12-25T05:47:25+00:00
+2026-12-24T04:02:19+00:00,7755969,San Diego State vs. UNLV,Spread: San Diego State (-4.5),sports v3,sports_fees_v3,1,UNLV,0.73,13,0.1755,9.67,1007.56,0.02,20.0,0,settled,UNLV,3.33,2026-12-25T05:47:25+00:00
+2026-12-24T04:02:19+00:00,7755973,San Diego State vs. UNLV,Spread: San Diego State (-3.5),sports v3,sports_fees_v3,1,UNLV,0.7,14,0.21,10.01,1017.56,0.03,20.0,0,settled,UNLV,3.99,2026-12-25T05:47:25+00:00
+2026-12-24T04:02:19+00:00,7756026,San Diego State vs. UNLV,Spread: UNLV (-9.5),sports v3,sports_fees_v3,1,San Diego State,0.71,14,0.203,10.14,1731.56,0.03,20.0,50,settled,UNLV,-10.14,2026-12-25T05:47:25+00:00
+2026-12-24T04:02:19+00:00,7756029,San Diego State vs. UNLV,Spread: UNLV (-10.5),sports v3,sports_fees_v3,1,San Diego State,0.74,13,0.169,9.79,1017.56,0.03,20.0,0,settled,UNLV,-9.79,2026-12-25T05:47:25+00:00
+2026-12-24T04:02:19+00:00,7756038,San Diego State vs. UNLV,Spread: UNLV (-16.5),sports v3,sports_fees_v3,1,San Diego State,0.83,12,0.102,10.06,1161.56,0.03,20.0,0,settled,UNLV,-10.06,2026-12-25T05:47:25+00:00
 2026-12-24T04:02:19+00:00,7756048,San Diego State vs. UNLV,San Diego State vs. UNLV: O/U 31.5,sports v3,sports_fees_v3,0,Over,0.92,10,0.04,9.24,2175.0,0.03,20.0,0,settled,Over,0.76,2026-12-25T04:17:21+00:00
-2026-12-24T04:17:17+00:00,7756022,San Diego State vs. UNLV,Spread: UNLV (-8.5),sports v3,sports_fees_v3,1,San Diego State,0.7,14,0.21,10.01,56.0,0.04,19.7,0,open,,,
+2026-12-24T04:17:17+00:00,7756022,San Diego State vs. UNLV,Spread: UNLV (-8.5),sports v3,sports_fees_v3,1,San Diego State,0.7,14,0.21,10.01,56.0,0.04,19.7,0,settled,UNLV,-10.01,2026-12-25T05:47:25+00:00
 2026-12-24T04:32:18+00:00,7718522,Texans vs. Eagles,Exact Margin: Eagles by 1-6,sports v3,sports_fees_v3,NO,No,0.9,11,0.055,9.96,51.4,0.04,20.7,0,settled,No,1.04,2026-12-25T04:48:09+00:00
 2026-12-24T05:05:26+00:00,7330443,Fear & Greed Index on December 24?,Will the Fear & Greed Index be between 56 and 65 on December 24?,economics,economics_fees,NO,No,0.938,10,0.0062,9.39,20.0,0.031,23.9,2607,open,,,
 2026-12-24T05:05:26+00:00,7519908,Will Russia target Kyiv on...?,"Will Russia target Kyiv on December 24, 2026?",no fee,,NO,No,0.92,10,0.0,9.2,14.69,0.01,23.9,984,open,,,
@@ -1241,7 +1241,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-24T06:17:31+00:00,7736310,Wyoming vs. Tulane,Wyoming vs. Tulane: O/U 35.5,sports v3,sports_fees_v3,0,Over,0.79,12,0.126,9.61,75.0,0.04,13.2,0,settled,Over,2.39,2026-12-25T01:17:23+00:00
 2026-12-24T06:47:34+00:00,7718520,Texans vs. Eagles,Exact Margin: Texans by 1-6,sports v3,sports_fees_v3,NO,No,0.81,12,0.114,9.83,17.0,0.04,18.5,0,settled,Yes,-9.83,2026-12-25T05:09:15+00:00
 2026-12-24T08:02:29+00:00,7492166,Israel military action against Lebanon on...?,Israel military action against Lebanon on December 24?,no fee,,YES,Yes,0.98,10,0.0,9.8,97.533673,0.03,20.9,329,settled,Yes,0.2,2026-12-24T10:32:28+00:00
-2026-12-24T09:47:28+00:00,7755948,San Diego State vs. UNLV,Spread: San Diego State (-18.5),sports v3,sports_fees_v3,1,UNLV,0.95,10,0.025,9.53,116.56,0.05,14.2,0,open,,,
+2026-12-24T09:47:28+00:00,7755948,San Diego State vs. UNLV,Spread: San Diego State (-18.5),sports v3,sports_fees_v3,1,UNLV,0.95,10,0.025,9.53,116.56,0.05,14.2,0,settled,UNLV,0.48,2026-12-25T05:47:25+00:00
 2026-12-24T11:17:33+00:00,7736299,Wyoming vs. Tulane,Spread: Tulane (-8.5),sports v3,sports_fees_v3,1,Wyoming,0.78,12,0.132,9.49,12.14,0.04,8.2,0,settled,Wyoming,2.51,2026-12-25T01:17:23+00:00
 2026-12-24T12:02:37+00:00,7348610,Where will it snow on Christmas 2026?,Will it snow in New York City on Christmas 2026?,weather,weather_fees,NO,No,0.884,11,0.0128,9.74,60.0,0.039,24.0,688,open,,,
 2026-12-24T12:02:37+00:00,7348611,Where will it snow on Christmas 2026?,Will it snow in Chicago on Christmas 2026?,weather,weather_fees,NO,No,0.94,10,0.006,9.41,15.01,0.02,24.0,633,open,,,
@@ -1250,15 +1250,15 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-24T15:17:26+00:00,7736280,Wyoming vs. Tulane,Spread: Wyoming (-12.5),sports v3,sports_fees_v3,1,Tulane,0.84,11,0.088,9.33,4245.0,0.03,4.2,0,settled,Tulane,1.67,2026-12-25T01:17:23+00:00
 2026-12-24T18:32:25+00:00,7756055,San Diego State vs. UNLV,San Diego State vs. UNLV: O/U 37.5,sports v3,sports_fees_v3,0,Over,0.82,12,0.108,9.95,1038.36,0.03,5.5,0,settled,Over,2.05,2026-12-25T04:32:21+00:00
 2026-12-24T18:32:25+00:00,7756064,San Diego State vs. UNLV,San Diego State vs. UNLV: O/U 43.5,sports v3,sports_fees_v3,0,Over,0.7,14,0.21,10.01,1048.03,0.02,5.5,0,settled,Over,3.99,2026-12-25T05:09:15+00:00
-2026-12-24T19:32:24+00:00,7755954,San Diego State vs. UNLV,Spread: San Diego State (-12.5),sports v3,sports_fees_v3,1,UNLV,0.92,10,0.04,9.24,10050.0,0.05,4.5,0,open,,,
-2026-12-24T19:32:24+00:00,7756044,San Diego State vs. UNLV,Spread: UNLV (-19.5),sports v3,sports_fees_v3,1,San Diego State,0.85,11,0.0825,9.43,11.97,0.03,4.5,0,open,,,
-2026-12-24T20:02:24+00:00,7755959,San Diego State vs. UNLV,Spread: San Diego State (-8.5),sports v3,sports_fees_v3,1,UNLV,0.87,11,0.0715,9.64,459.56,0.04,4.0,5,open,,,
-2026-12-24T20:17:24+00:00,7755977,San Diego State vs. UNLV,Spread: San Diego State (-2.5),sports v3,sports_fees_v3,1,UNLV,0.71,14,0.203,10.14,1545.0,0.02,3.7,409,open,,,
-2026-12-24T20:47:27+00:00,7756032,San Diego State vs. UNLV,Spread: UNLV (-12.5),sports v3,sports_fees_v3,1,San Diego State,0.71,14,0.203,10.14,29.87,0.04,3.2,0,open,,,
-2026-12-24T21:17:26+00:00,7755985,San Diego State vs. UNLV,Spread: San Diego State (-0.5),sports v3,sports_fees_v3,1,UNLV,0.7,14,0.21,10.01,258.0,0.04,2.7,5,open,,,
-2026-12-24T21:32:24+00:00,7755981,San Diego State vs. UNLV,Spread: San Diego State (-1.5),sports v3,sports_fees_v3,1,UNLV,0.7,14,0.21,10.01,1052.56,0.03,2.5,52,open,,,
-2026-12-24T22:17:25+00:00,7755989,San Diego State vs. UNLV,Spread: UNLV (-0.5),sports v3,sports_fees_v3,0,UNLV,0.71,14,0.203,10.14,536.99,0.05,1.7,5,open,,,
-2026-12-24T22:32:25+00:00,7755945,San Diego State vs. UNLV,San Diego State vs. UNLV,sports v3,sports_fees_v3,1,UNLV,0.7,14,0.21,10.01,102927.14143,0.01,1.5,19187,open,,,
+2026-12-24T19:32:24+00:00,7755954,San Diego State vs. UNLV,Spread: San Diego State (-12.5),sports v3,sports_fees_v3,1,UNLV,0.92,10,0.04,9.24,10050.0,0.05,4.5,0,settled,UNLV,0.76,2026-12-25T05:47:25+00:00
+2026-12-24T19:32:24+00:00,7756044,San Diego State vs. UNLV,Spread: UNLV (-19.5),sports v3,sports_fees_v3,1,San Diego State,0.85,11,0.0825,9.43,11.97,0.03,4.5,0,settled,UNLV,-9.43,2026-12-25T05:47:25+00:00
+2026-12-24T20:02:24+00:00,7755959,San Diego State vs. UNLV,Spread: San Diego State (-8.5),sports v3,sports_fees_v3,1,UNLV,0.87,11,0.0715,9.64,459.56,0.04,4.0,5,settled,UNLV,1.36,2026-12-25T05:47:25+00:00
+2026-12-24T20:17:24+00:00,7755977,San Diego State vs. UNLV,Spread: San Diego State (-2.5),sports v3,sports_fees_v3,1,UNLV,0.71,14,0.203,10.14,1545.0,0.02,3.7,409,settled,UNLV,3.86,2026-12-25T05:47:25+00:00
+2026-12-24T20:47:27+00:00,7756032,San Diego State vs. UNLV,Spread: UNLV (-12.5),sports v3,sports_fees_v3,1,San Diego State,0.71,14,0.203,10.14,29.87,0.04,3.2,0,settled,UNLV,-10.14,2026-12-25T05:47:25+00:00
+2026-12-24T21:17:26+00:00,7755985,San Diego State vs. UNLV,Spread: San Diego State (-0.5),sports v3,sports_fees_v3,1,UNLV,0.7,14,0.21,10.01,258.0,0.04,2.7,5,settled,UNLV,3.99,2026-12-25T05:47:25+00:00
+2026-12-24T21:32:24+00:00,7755981,San Diego State vs. UNLV,Spread: San Diego State (-1.5),sports v3,sports_fees_v3,1,UNLV,0.7,14,0.21,10.01,1052.56,0.03,2.5,52,settled,UNLV,3.99,2026-12-25T05:47:25+00:00
+2026-12-24T22:17:25+00:00,7755989,San Diego State vs. UNLV,Spread: UNLV (-0.5),sports v3,sports_fees_v3,0,UNLV,0.71,14,0.203,10.14,536.99,0.05,1.7,5,settled,UNLV,3.86,2026-12-25T05:47:25+00:00
+2026-12-24T22:32:25+00:00,7755945,San Diego State vs. UNLV,San Diego State vs. UNLV,sports v3,sports_fees_v3,1,UNLV,0.7,14,0.21,10.01,102927.14143,0.01,1.5,19187,settled,UNLV,3.99,2026-12-25T05:47:25+00:00
 2026-12-24T23:03:15+00:00,7739559,Packers vs. Bears,Exact Margin: Packers by 1-6,sports v3,sports_fees_v3,NO,No,0.87,11,0.0715,9.64,19.0,0.05,18.9,0,open,,,
 2026-12-24T23:03:15+00:00,7829878,"Donald Trump # Truth Social posts December 18 - December 25, 2026?","Will Donald Trump post 100-119 Truth Social posts from December 18 to December 25, 2026?",culture,culture_fees,NO,No,0.71,14,0.0406,9.98,42.84,0.03,17.9,1161,open,,,
 2026-12-24T23:03:15+00:00,7829881,"Donald Trump # Truth Social posts December 18 - December 25, 2026?","Will Donald Trump post 120-139 Truth Social posts from December 18 to December 25, 2026?",culture,culture_fees,NO,No,0.978,10,0.0022,9.78,1069.44,0.005,17.9,2947,open,,,

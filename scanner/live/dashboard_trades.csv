@@ -2202,7 +2202,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-24T04:02,,7755973,Spread: San 
 Polymarket favorite,Polymarket: sports v3,2026-12-24T04:02,,7756026,Spread: UNLV (-9.5),1,San Diego State,0.71,14,10.14,20.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-24T04:02,,7756029,Spread: UNLV (-10.5),1,San Diego State,0.74,13,9.79,20.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-24T04:02,,7756038,Spread: UNLV (-16.5),1,San Diego State,0.83,12,10.06,20.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-24T04:02,,7756048,San Diego State vs. UNLV: O/U 31.5,0,Over,0.92,10,9.24,20.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-24T04:02,2026-12-25T04:17,7756048,San Diego State vs. UNLV: O/U 31.5,0,Over,0.92,10,9.24,20.0,settled,Over,1,0.76
 Polymarket favorite,Polymarket: sports v3,2026-12-24T04:17,,7756022,Spread: UNLV (-8.5),1,San Diego State,0.7,14,10.01,19.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-24T04:32,,7718522,Exact Margin: Eagles by 1-6,NO,No,0.9,11,9.96,20.7,open,,,
 Favorite rule,Rain,2026-12-24T05:02,,KXRAIN-26DEC24-WPB,"Will it rain in West Palm Beach on Dec 24, 2026?",YES,Rain,0.83,12,10.08,24.0,open,,,
@@ -2306,3 +2306,4 @@ Polymarket favorite,Polymarket: sports v3,2026-12-25T04:02,,7838181,Spread: Bear
 Polymarket favorite,Polymarket: sports v3,2026-12-25T04:02,,7838182,Spread: Bears (-14.5),1,Packers,0.83,12,10.06,14.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-25T04:02,,7838183,Spread: Bears (-16.5),1,Packers,0.86,11,9.54,14.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-25T04:02,,7838184,Spread: Bears (-17.5),1,Packers,0.88,11,9.75,14.0,open,,,
+Favorite rule,Trump approval,2026-12-25T04:17,,KXTRUMPAPPROVE-26DEC25-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 25, 2026?",YES,YES,0.92,10,9.26,13.7,open,,,

@@ -1231,7 +1231,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-24T04:02:19+00:00,7756026,San Diego State vs. UNLV,Spread: UNLV (-9.5),sports v3,sports_fees_v3,1,San Diego State,0.71,14,0.203,10.14,1731.56,0.03,20.0,50,open,,,
 2026-12-24T04:02:19+00:00,7756029,San Diego State vs. UNLV,Spread: UNLV (-10.5),sports v3,sports_fees_v3,1,San Diego State,0.74,13,0.169,9.79,1017.56,0.03,20.0,0,open,,,
 2026-12-24T04:02:19+00:00,7756038,San Diego State vs. UNLV,Spread: UNLV (-16.5),sports v3,sports_fees_v3,1,San Diego State,0.83,12,0.102,10.06,1161.56,0.03,20.0,0,open,,,
-2026-12-24T04:02:19+00:00,7756048,San Diego State vs. UNLV,San Diego State vs. UNLV: O/U 31.5,sports v3,sports_fees_v3,0,Over,0.92,10,0.04,9.24,2175.0,0.03,20.0,0,open,,,
+2026-12-24T04:02:19+00:00,7756048,San Diego State vs. UNLV,San Diego State vs. UNLV: O/U 31.5,sports v3,sports_fees_v3,0,Over,0.92,10,0.04,9.24,2175.0,0.03,20.0,0,settled,Over,0.76,2026-12-25T04:17:21+00:00
 2026-12-24T04:17:17+00:00,7756022,San Diego State vs. UNLV,Spread: UNLV (-8.5),sports v3,sports_fees_v3,1,San Diego State,0.7,14,0.21,10.01,56.0,0.04,19.7,0,open,,,
 2026-12-24T04:32:18+00:00,7718522,Texans vs. Eagles,Exact Margin: Eagles by 1-6,sports v3,sports_fees_v3,NO,No,0.9,11,0.055,9.96,51.4,0.04,20.7,0,open,,,
 2026-12-24T05:05:26+00:00,7330443,Fear & Greed Index on December 24?,Will the Fear & Greed Index be between 56 and 65 on December 24?,economics,economics_fees,NO,No,0.938,10,0.0062,9.39,20.0,0.031,23.9,2607,open,,,

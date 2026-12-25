@@ -2205,40 +2205,40 @@ Polymarket favorite,Polymarket: sports v3,2026-12-24T04:02,2026-12-25T05:47,7756
 Polymarket favorite,Polymarket: sports v3,2026-12-24T04:02,2026-12-25T04:17,7756048,San Diego State vs. UNLV: O/U 31.5,0,Over,0.92,10,9.24,20.0,settled,Over,1,0.76
 Polymarket favorite,Polymarket: sports v3,2026-12-24T04:17,2026-12-25T05:47,7756022,Spread: UNLV (-8.5),1,San Diego State,0.7,14,10.01,19.7,settled,UNLV,0,-10.01
 Polymarket favorite,Polymarket: sports v3,2026-12-24T04:32,2026-12-25T04:48,7718522,Exact Margin: Eagles by 1-6,NO,No,0.9,11,9.96,20.7,settled,No,1,1.04
-Favorite rule,Rain,2026-12-24T05:02,,KXRAIN-26DEC24-WPB,"Will it rain in West Palm Beach on Dec 24, 2026?",YES,Rain,0.83,12,10.08,24.0,open,,,
-Favorite rule,Rain,2026-12-24T05:02,,KXRAIN-26DEC24-SDF,"Will it rain in Louisville on Dec 24, 2026?",NO,No rain,0.88,11,9.77,24.0,open,,,
-Favorite rule,Rain,2026-12-24T05:02,,KXRAIN-26DEC24-MIA,"Will it rain in Miami on Dec 24, 2026?",YES,Rain,0.79,12,9.62,24.0,open,,,
-Favorite rule,Rain,2026-12-24T05:02,,KXRAIN-26DEC24-LEX,"Will it rain in Lexington on Dec 24, 2026?",NO,No rain,0.83,12,10.08,24.0,open,,,
-Favorite rule,Rain,2026-12-24T05:02,,KXRAIN-26DEC24-DTW,"Will it rain in Detroit on Dec 24, 2026?",YES,Rain,0.91,10,9.16,24.0,open,,,
-Favorite rule,Rain,2026-12-24T05:02,,KXRAIN-26DEC24-CMH,"Will it rain in Columbus on Dec 24, 2026?",YES,Rain,0.87,11,9.66,24.0,open,,,
-Favorite rule,Rain,2026-12-24T05:02,,KXRAIN-26DEC24-CLE,"Will it rain in Cleveland on Dec 24, 2026?",YES,Rain,0.81,12,9.85,24.0,open,,,
-Favorite rule,Rain,2026-12-24T05:02,,KXRAIN-26DEC24-ATL,"Will it rain in Atlanta on Dec 24, 2026?",YES,Rain,0.85,11,9.45,24.0,open,,,
-Rain storm filter,Rain,2026-12-24T05:03,,KXRAIN-26DEC24-SDF,Rain in SDF on 2026-12-24,NO,No rain,0.9,11,9.97,23.9,open,,,
+Favorite rule,Rain,2026-12-24T05:02,2026-12-25T14:02,KXRAIN-26DEC24-WPB,"Will it rain in West Palm Beach on Dec 24, 2026?",YES,Rain,0.83,12,10.08,24.0,settled,yes,1,1.92
+Favorite rule,Rain,2026-12-24T05:02,2026-12-25T14:02,KXRAIN-26DEC24-SDF,"Will it rain in Louisville on Dec 24, 2026?",NO,No rain,0.88,11,9.77,24.0,settled,no,1,1.23
+Favorite rule,Rain,2026-12-24T05:02,2026-12-25T14:02,KXRAIN-26DEC24-MIA,"Will it rain in Miami on Dec 24, 2026?",YES,Rain,0.79,12,9.62,24.0,settled,no,0,-9.62
+Favorite rule,Rain,2026-12-24T05:02,2026-12-25T14:02,KXRAIN-26DEC24-LEX,"Will it rain in Lexington on Dec 24, 2026?",NO,No rain,0.83,12,10.08,24.0,settled,no,1,1.92
+Favorite rule,Rain,2026-12-24T05:02,2026-12-25T14:02,KXRAIN-26DEC24-DTW,"Will it rain in Detroit on Dec 24, 2026?",YES,Rain,0.91,10,9.16,24.0,settled,yes,1,0.84
+Favorite rule,Rain,2026-12-24T05:02,2026-12-25T14:02,KXRAIN-26DEC24-CMH,"Will it rain in Columbus on Dec 24, 2026?",YES,Rain,0.87,11,9.66,24.0,settled,yes,1,1.34
+Favorite rule,Rain,2026-12-24T05:02,2026-12-25T14:02,KXRAIN-26DEC24-CLE,"Will it rain in Cleveland on Dec 24, 2026?",YES,Rain,0.81,12,9.85,24.0,settled,yes,1,2.15
+Favorite rule,Rain,2026-12-24T05:02,2026-12-25T14:02,KXRAIN-26DEC24-ATL,"Will it rain in Atlanta on Dec 24, 2026?",YES,Rain,0.85,11,9.45,24.0,settled,yes,1,1.55
+Rain storm filter,Rain,2026-12-24T05:03,2026-12-25T14:02,KXRAIN-26DEC24-SDF,Rain in SDF on 2026-12-24,NO,No rain,0.9,11,9.97,23.9,settled,no,1,1.03
 Polymarket favorite,Polymarket: economics,2026-12-24T05:05,,7330443,Will the Fear & Greed Index be between 56 and 65 on December 24?,NO,No,0.938,10,9.39,23.9,open,,,
 Polymarket favorite,Polymarket: no fee,2026-12-24T05:05,,7519908,"Will Russia target Kyiv on December 24, 2026?",NO,No,0.92,10,9.2,23.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-24T05:05,2026-12-25T01:17,7547086,Boxing: Jake Paul vs. Cédric Doumbé,0,Paul,0.72,13,9.54,23.9,settled,Doumbé,0,-9.54
-Favorite rule,Rain,2026-12-24T05:17,,KXRAIN-26DEC24-IND,"Will it rain in Indianapolis on Dec 24, 2026?",NO,No rain,0.79,12,9.62,23.7,open,,,
-Favorite rule,Rain,2026-12-24T06:02,,KXRAIN-26DEC24-STL,"Will it rain in St. Louis on Dec 24, 2026?",NO,No rain,0.93,10,9.35,24.0,open,,,
-Favorite rule,Rain,2026-12-24T06:02,,KXRAIN-26DEC24-MIN,"Will it rain in Minneapolis on Dec 24, 2026?",YES,Rain,0.97,10,9.73,24.0,open,,,
-Favorite rule,Rain,2026-12-24T06:02,,KXRAIN-26DEC24-CHI,"Will it rain in Chicago on Dec 24, 2026?",NO,No rain,0.8,12,9.74,24.0,open,,,
+Favorite rule,Rain,2026-12-24T05:17,2026-12-25T14:02,KXRAIN-26DEC24-IND,"Will it rain in Indianapolis on Dec 24, 2026?",NO,No rain,0.79,12,9.62,23.7,settled,no,1,2.38
+Favorite rule,Rain,2026-12-24T06:02,2026-12-25T14:02,KXRAIN-26DEC24-STL,"Will it rain in St. Louis on Dec 24, 2026?",NO,No rain,0.93,10,9.35,24.0,settled,no,1,0.65
+Favorite rule,Rain,2026-12-24T06:02,2026-12-25T14:02,KXRAIN-26DEC24-MIN,"Will it rain in Minneapolis on Dec 24, 2026?",YES,Rain,0.97,10,9.73,24.0,settled,yes,1,0.27
+Favorite rule,Rain,2026-12-24T06:02,2026-12-25T14:02,KXRAIN-26DEC24-CHI,"Will it rain in Chicago on Dec 24, 2026?",NO,No rain,0.8,12,9.74,24.0,settled,no,1,2.26
 Favorite rule,Trump approval,2026-12-24T06:02,2026-12-24T18:02,KXTRUMPAPPROVE-26DEC24-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Dec 24, 2026?",YES,YES,0.77,12,9.39,11.9,settled,yes,1,2.61
-Rain storm filter,Rain,2026-12-24T06:02,,KXRAIN-26DEC24-STL,Rain in STL on 2026-12-24,NO,No rain,0.93,10,9.35,24.0,open,,,
-Favorite rule,Rain,2026-12-24T06:17,,KXRAIN-26DEC24-MKE,"Will it rain in Milwaukee on Dec 24, 2026?",NO,No rain,0.77,12,9.39,23.7,open,,,
-Rain storm filter,Rain,2026-12-24T06:17,,KXRAIN-26DEC24-MKE,Rain in MKE on 2026-12-24,NO,No rain,0.77,12,9.39,23.7,open,,,
+Rain storm filter,Rain,2026-12-24T06:02,2026-12-25T14:02,KXRAIN-26DEC24-STL,Rain in STL on 2026-12-24,NO,No rain,0.93,10,9.35,24.0,settled,no,1,0.65
+Favorite rule,Rain,2026-12-24T06:17,2026-12-25T14:02,KXRAIN-26DEC24-MKE,"Will it rain in Milwaukee on Dec 24, 2026?",NO,No rain,0.77,12,9.39,23.7,settled,no,1,2.61
+Rain storm filter,Rain,2026-12-24T06:17,2026-12-25T14:02,KXRAIN-26DEC24-MKE,Rain in MKE on 2026-12-24,NO,No rain,0.77,12,9.39,23.7,settled,no,1,2.61
 Polymarket favorite,Polymarket: sports v3,2026-12-24T06:17,2026-12-25T01:17,7736301,Spread: Tulane (-12.5),1,Wyoming,0.86,11,9.54,13.2,settled,Wyoming,1,1.46
 Polymarket favorite,Polymarket: sports v3,2026-12-24T06:17,2026-12-25T01:17,7736310,Wyoming vs. Tulane: O/U 35.5,0,Over,0.79,12,9.61,13.2,settled,Over,1,2.39
-Favorite rule,Rain,2026-12-24T06:47,,KXRAIN-26DEC24-NOLA,"Will it rain in New Orleans on Dec 24, 2026?",NO,No rain,0.97,10,9.73,23.2,open,,,
-Rain storm filter,Rain,2026-12-24T06:47,,KXRAIN-26DEC24-NOLA,Rain in NOLA on 2026-12-24,NO,No rain,0.97,10,9.73,23.2,open,,,
+Favorite rule,Rain,2026-12-24T06:47,2026-12-25T14:02,KXRAIN-26DEC24-NOLA,"Will it rain in New Orleans on Dec 24, 2026?",NO,No rain,0.97,10,9.73,23.2,settled,no,1,0.27
+Rain storm filter,Rain,2026-12-24T06:47,2026-12-25T14:02,KXRAIN-26DEC24-NOLA,Rain in NOLA on 2026-12-24,NO,No rain,0.97,10,9.73,23.2,settled,no,1,0.27
 Polymarket favorite,Polymarket: sports v3,2026-12-24T06:47,2026-12-25T05:09,7718520,Exact Margin: Texans by 1-6,NO,No,0.81,12,9.83,18.5,settled,Yes,0,-9.83
 Polymarket favorite,Polymarket: no fee,2026-12-24T08:02,2026-12-24T10:32,7492166,Israel military action against Lebanon on December 24?,YES,Yes,0.98,10,9.8,20.9,settled,Yes,1,0.2
 Polymarket favorite,Polymarket: sports v3,2026-12-24T09:47,2026-12-25T05:47,7755948,Spread: San Diego State (-18.5),1,UNLV,0.95,10,9.53,14.2,settled,UNLV,1,0.48
 Favorite rule,Rain,2026-12-24T10:02,,KXRAIN-26DEC24-SFO,"Will it rain in San Francisco on Dec 24, 2026?",YES,Rain,0.97,10,9.73,22.0,open,,,
-Favorite rule,Rain,2026-12-24T10:02,,KXRAIN-26DEC24-ORL,"Will it rain in Orlando on Dec 24, 2026?",YES,Rain,0.98,10,9.82,19.0,open,,,
+Favorite rule,Rain,2026-12-24T10:02,2026-12-25T14:02,KXRAIN-26DEC24-ORL,"Will it rain in Orlando on Dec 24, 2026?",YES,Rain,0.98,10,9.82,19.0,settled,yes,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-24T11:17,2026-12-25T01:17,7736299,Spread: Tulane (-8.5),1,Wyoming,0.78,12,9.49,8.2,settled,Wyoming,1,2.51
 Polymarket favorite,Polymarket: weather,2026-12-24T12:02,,7348610,Will it snow in New York City on Christmas 2026?,NO,No,0.884,11,9.74,24.0,open,,,
 Polymarket favorite,Polymarket: weather,2026-12-24T12:02,,7348611,Will it snow in Chicago on Christmas 2026?,NO,No,0.94,10,9.41,24.0,open,,,
-Favorite rule,Rain,2026-12-24T12:32,,KXRAIN-26DEC24-SGF,"Will it rain in Springfield on Dec 24, 2026?",NO,No rain,0.96,10,9.63,17.5,open,,,
-Rain storm filter,Rain,2026-12-24T12:32,,KXRAIN-26DEC24-SGF,Rain in SGF on 2026-12-24,NO,No rain,0.96,10,9.63,17.5,open,,,
+Favorite rule,Rain,2026-12-24T12:32,2026-12-25T14:02,KXRAIN-26DEC24-SGF,"Will it rain in Springfield on Dec 24, 2026?",NO,No rain,0.96,10,9.63,17.5,settled,no,1,0.37
+Rain storm filter,Rain,2026-12-24T12:32,2026-12-25T14:02,KXRAIN-26DEC24-SGF,Rain in SGF on 2026-12-24,NO,No rain,0.96,10,9.63,17.5,settled,no,1,0.37
 Favorite rule,Diesel,2026-12-24T13:02,,KXDIESELD-26DEC25-T4.990,"Will Diesel Price on December 25, 2026 be above $4.990?",NO,NO,0.96,10,9.63,15.9,open,,,
 Favorite rule,Diesel,2026-12-24T13:02,,KXDIESELD-26DEC25-T4.985,"Will Diesel Price on December 25, 2026 be above $4.985?",NO,NO,0.91,10,9.16,15.9,open,,,
 Favorite rule,Diesel,2026-12-24T13:17,,KXDIESELD-26DEC25-T4.965,"Will Diesel Price on December 25, 2026 be above $4.965?",YES,YES,0.89,11,9.87,15.7,open,,,

@@ -1,3 +1,3 @@
-2026-12-25T16:57+00:00 polymarket=20608 kalshi=15770 pairs=41 locked_edge>0=6
+2026-12-25T19:46+00:00 polymarket=20421 kalshi=15525 pairs=36 locked_edge>0=6
 sample kalshi: New England wins New England || Denver wins Denver || Tampa Bay wins Tampa Bay || Los Angeles R wins Los Angeles R || Los Angeles C wins Los Angeles C
-sample polymarket: Spurs vs. Knicks  || Spread: Spurs (-1.5) Spread -1.5 || Spurs vs. Knicks: O/U 216.5 O/U 216.5 || Spread: Spurs (-2.5) Spread -2.5 || Spurs vs. Knicks: O/U 214.5 O/U 214.5
+sample polymarket: Packers vs. Bears  || Exact Margin: Packers by 1-6 Exact Margin: Packers by 1-6 || Exact Margin: Bears by 1-6 Exact Margin: Bears by 1-6 || Spread: Packers (-1.5) Spread -1.5 || Spread: Packers (-2.5) Spread -2.5

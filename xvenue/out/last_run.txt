@@ -1,3 +1,3 @@
-2026-12-26T07:21+00:00 polymarket=19400 kalshi=15286 pairs=29 locked_edge>0=5
+2026-12-26T07:26+00:00 polymarket=19421 kalshi=15331 pairs=28 locked_edge>0=4
 sample kalshi: New England wins New England || Denver wins Denver || Tampa Bay wins Tampa Bay || Los Angeles R wins Los Angeles R || Los Angeles C wins Los Angeles C
 sample polymarket: Will Marine Le Pen win the 2027 French presidential election? Marine Le Pen || Will Jordan Bardella win the 2027 French presidential election? Jordan Bardella || Will Éric Zemmour win the 2027 French presidential election? Éric Zemmour || Will Édouard Philippe win the 2027 French presidential election? Édouard Philipp || Will David Lisnard win the 2027 French presidential election? David Lisnard

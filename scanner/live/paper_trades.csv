@@ -725,3 +725,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-26T06:02:00+00:00,KXRAIN,KXRAIN-26DEC26,KXRAIN-26DEC26-HOU,"Will it rain in Houston on Dec 26, 2026?",NO,0.82,12,0.13,9.97,25.0,0.01,24.0,open,,,,8,0.0,7,7
 2026-12-26T06:02:00+00:00,KXRAIN,KXRAIN-26DEC26,KXRAIN-26DEC26-CHI,"Will it rain in Chicago on Dec 26, 2026?",NO,0.71,14,0.21,10.15,100.0,0.02,24.0,open,,,,15,0.0,45,45
 2026-12-26T07:02:00+00:00,KXRAIN,KXRAIN-26DEC26,KXRAIN-26DEC26-SGF,"Will it rain in Springfield on Dec 26, 2026?",NO,0.72,13,0.19,9.55,67.0,0.01,23.0,open,,,,17,0.0,23,23
+2026-12-26T07:32:01+00:00,KXRAIN,KXRAIN-26DEC26,KXRAIN-26DEC26-DTW,"Will it rain in Detroit on Dec 26, 2026?",NO,0.98,10,0.02,9.82,629.0,0.01,21.5,open,,,,8,0.8,22,15

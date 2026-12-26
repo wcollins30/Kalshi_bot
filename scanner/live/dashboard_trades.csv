@@ -2360,8 +2360,8 @@ Polymarket favorite,Polymarket: sports v3,2026-12-25T17:17,,7782497,Spread: Virg
 Polymarket favorite,Polymarket: sports v3,2026-12-25T17:17,,7782515,Spread: Northwestern (-7.5),1,Virginia,0.71,14,10.14,23.7,open,,,
 Gas trader,Gas state change,2026-12-25T19:01,2026-12-26T09:16,KXAAAGASCDKY-26DEC26-MC,:: Above $2.9930 and below $3.0030/gal,NO,NO,0.91,10,9.16,,settled,no,1,0.84
 Gas trader,Gas state change,2026-12-25T19:01,2026-12-26T09:01,KXAAAGASCDNV-26DEC26-SD,:: Above $4.2156 through $4.2256/gal,NO,NO,0.9,11,9.97,,settled,no,1,1.03
-Favorite rule,Trump approval,2026-12-25T19:32,,KXTRUMPAPPROVE-26DEC26-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 26, 2026?",YES,YES,0.98,10,9.82,22.4,open,,,
-Favorite rule,Trump approval,2026-12-25T19:32,,KXTRUMPAPPROVE-26DEC26-E37.6,"Will Trump's RCP approval average be exactly 37.6 on Dec 26, 2026?",NO,NO,0.98,10,9.82,22.4,open,,,
+Favorite rule,Trump approval,2026-12-25T19:32,2026-12-26T18:02,KXTRUMPAPPROVE-26DEC26-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 26, 2026?",YES,YES,0.98,10,9.82,22.4,settled,yes,1,0.18
+Favorite rule,Trump approval,2026-12-25T19:32,2026-12-26T18:02,KXTRUMPAPPROVE-26DEC26-E37.6,"Will Trump's RCP approval average be exactly 37.6 on Dec 26, 2026?",NO,NO,0.98,10,9.82,22.4,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-25T20:01,2026-12-26T09:01,KXAAAGASCDMI-26DEC26-SI,:: $3.5045 to below $3.5145/gal,NO,NO,0.97,10,9.73,,settled,no,1,0.27
 Polymarket favorite,Polymarket: sports v3,2026-12-25T20:02,,7782516,Spread: Northwestern (-8.5),1,Virginia,0.74,13,9.79,21.0,open,,,
 Gas trader,Gas state change,2026-12-25T20:16,2026-12-26T14:46,KXAAAGASCDNE-26DEC26-LI,:: Up 1.5¢/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
@@ -2418,7 +2418,7 @@ Favorite rule,Rain,2026-12-26T08:17,,KXRAIN-26DEC26-PIT,"Will it rain in Pittsbu
 Rain storm filter,Rain,2026-12-26T08:17,,KXRAIN-26DEC26-PIT,Rain in PIT on 2026-12-26,NO,No rain,0.98,10,9.82,20.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-26T09:02,,7782566,Spread: Pittsburgh (-0.5),1,James Madison,0.74,13,9.79,10.0,open,,,
 Favorite rule,Rain,2026-12-26T10:32,,KXRAIN-26DEC26-NYC,"Will it rain in New York City on Dec 26, 2026?",NO,No rain,0.98,10,9.82,18.5,open,,,
-Favorite rule,Trump approval,2026-12-26T10:32,,KXTRUMPAPPROVE-26DEC26-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Dec 26, 2026?",NO,NO,0.98,10,9.82,7.4,open,,,
+Favorite rule,Trump approval,2026-12-26T10:32,2026-12-26T18:02,KXTRUMPAPPROVE-26DEC26-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Dec 26, 2026?",NO,NO,0.98,10,9.82,7.4,settled,no,1,0.18
 Rain storm filter,Rain,2026-12-26T10:32,,KXRAIN-26DEC26-NYC,Rain in NYC on 2026-12-26,NO,No rain,0.98,10,9.82,18.5,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-26T12:02,,7575414,"Will ""Mr. Irrelevant"" Opening Weekend Box Office be between 6m and 8m?",NO,No,0.949,10,9.5,24.0,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-26T12:02,,7660105,"Will ""Jumanji: Open World"" Opening Weekend Box Office be between 50m and 55m?",NO,No,0.84,11,9.26,24.0,open,,,
@@ -2453,3 +2453,19 @@ Favorite rule,TSA daily,2026-12-26T17:17,,KXTSAD-26DEC26-T2600000,"At least 2,60
 Polymarket favorite,Polymarket: culture,2026-12-26T17:17,,7575416,"Will ""Mr. Irrelevant"" Opening Weekend Box Office be between 10m and 12m?",NO,No,0.71,14,9.98,18.7,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-26T17:17,,7660107,"Will ""Jumanji: Open World"" Opening Weekend Box Office be between 60m and 65m?",NO,No,0.7,14,9.84,18.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-26T17:47,,7782590,James Madison vs. Pittsburgh: O/U 57.5,1,Under,0.73,13,9.67,1.2,open,,,
+Favorite rule,Trump approval,2026-12-26T18:02,,KXTRUMPAPPROVE-26DEC27-E37.6,"Will Trump's RCP approval average be exactly 37.6 on Dec 27, 2026?",NO,NO,0.96,10,9.63,23.9,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-26T18:02,,7782603,Spread: Illinois (-7.5),1,North Carolina,0.9,11,9.96,2.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-26T18:02,,7782604,Spread: Illinois (-4.5),1,North Carolina,0.85,11,9.43,2.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-26T18:02,,7782605,Spread: Illinois (-2.5),1,North Carolina,0.78,12,9.49,2.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-26T18:02,,7782606,Spread: Illinois (-1.5),1,North Carolina,0.76,13,10.04,2.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-26T18:02,,7782609,Spread: North Carolina (-1.5),0,North Carolina,0.73,13,9.67,2.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-26T18:02,,7782610,Spread: North Carolina (-2.5),0,North Carolina,0.7,14,10.01,2.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-26T18:02,,7782623,Spread: North Carolina (-16.5),1,Illinois,0.7,14,10.01,2.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-26T18:02,,7782624,Spread: North Carolina (-19.5),1,Illinois,0.77,12,9.38,2.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-26T18:02,,7782625,Spread: North Carolina (-20.5),1,Illinois,0.79,12,9.61,2.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-26T18:02,,7782627,Spread: North Carolina (-23.5),1,Illinois,0.85,11,9.43,2.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-26T18:02,,7782629,Illinois vs. North Carolina: O/U 27.5,0,Over,0.93,10,9.34,2.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-26T18:02,,7782635,Illinois vs. North Carolina: O/U 39.5,0,Over,0.71,14,10.14,2.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-26T18:02,,7782644,Illinois vs. North Carolina: O/U 57.5,1,Under,0.79,12,9.61,2.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-26T18:02,,7782647,Illinois vs. North Carolina: O/U 63.5,1,Under,0.88,11,9.75,2.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-26T18:02,,7782653,Spread: Marshall (-20.5),1,Central Michigan,0.87,11,9.64,4.5,open,,,

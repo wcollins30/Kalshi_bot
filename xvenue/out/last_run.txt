@@ -1,3 +1,3 @@
-2026-12-26T01:38+00:00 polymarket=20210 kalshi=14580 pairs=35 locked_edge>0=6
+2026-12-26T04:27+00:00 polymarket=19443 kalshi=14479 pairs=30 locked_edge>0=5
 sample kalshi: New England wins New England || Denver wins Denver || Tampa Bay wins Tampa Bay || Los Angeles R wins Los Angeles R || Los Angeles C wins Los Angeles C
-sample polymarket: Rams vs. Seahawks  || Exact Margin: Rams by 1-6 Exact Margin: Rams by 1-6 || Exact Margin: Seahawks by 1-6 Exact Margin: Seahawks by 1-6 || Exact Margin: Seahawks by 21+ Exact Margin: Seahawks by 21+ || Spread: Rams (-1.5) Spread -1.5
+sample polymarket: Exact Margin: Seahawks by 7-13 Exact Margin: Seahawks by 7-13 || Spread: Seahawks (-1.5) Spread -1.5 || Spread: Seahawks (-2.5) Spread -2.5 || Spread: Seahawks (-3.5) Spread -3.5 || Spread: Seahawks (-4.5) Spread -4.5

@@ -743,3 +743,5 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-26T16:47:01+00:00,KXRAIN,KXRAIN-26DEC26,KXRAIN-26DEC26-MCI,"Will it rain in Kansas City on Dec 26, 2026?",YES,0.7,14,0.21,10.01,37.88,0.02,13.2,open,,,,,,,
 2026-12-26T17:17:01+00:00,KXTSAD,KXTSAD-26DEC26,KXTSAD-26DEC26-T2600000,"At least 2,600,000 passengers TSA passenger screenings on December 26, 2026?",YES,0.86,11,0.1,9.56,100.0,0.04,18.7,open,,,,,,,
 2026-12-26T18:02:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC27,KXTRUMPAPPROVE-26DEC27-E37.6,"Will Trump's RCP approval average be exactly 37.6 on Dec 27, 2026?",NO,0.96,10,0.03,9.63,40.6,0.04,23.9,open,,,,,,,
+2026-12-26T18:32:00+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC27,KXTRUMPAPPROVE-26DEC27-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 27, 2026?",NO,0.98,10,0.02,9.82,107.3,0.04,23.4,open,,,,,,,
+2026-12-26T18:32:00+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC27,KXTRUMPAPPROVE-26DEC27-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 27, 2026?",YES,0.83,12,0.12,10.08,100.0,0.03,23.4,open,,,,,,,

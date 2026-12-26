@@ -5581,6 +5581,7 @@ prism_id,entity,kind,date,value
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Dental Care,share,2026-12-18,92.67
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Dental Care,share,2026-12-19,92.44
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Dental Care,share,2026-12-20,92.4
+7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Dental Care,share,2026-12-21,92.44
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Dental Care,yoy,2026-12-01,114.03
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Dental Care,yoy,2026-12-02,109.72
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Dental Care,yoy,2026-12-03,108.37
@@ -5601,6 +5602,7 @@ prism_id,entity,kind,date,value
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Dental Care,yoy,2026-12-18,99.22
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Dental Care,yoy,2026-12-19,95.09
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Dental Care,yoy,2026-12-20,93.93
+7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Dental Care,yoy,2026-12-21,100.34
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,share,2026-12-01,5.57
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,share,2026-12-02,5.75
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,share,2026-12-03,5.9
@@ -5621,6 +5623,7 @@ prism_id,entity,kind,date,value
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,share,2026-12-18,7.33
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,share,2026-12-19,7.56
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,share,2026-12-20,7.6
+7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,share,2026-12-21,7.56
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,yoy,2026-12-01,107.07
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,yoy,2026-12-02,107.84
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,yoy,2026-12-03,106.51
@@ -5641,6 +5644,7 @@ prism_id,entity,kind,date,value
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,yoy,2026-12-18,103.12
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,yoy,2026-12-19,100.13
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,yoy,2026-12-20,96.57
+7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Vision Care,yoy,2026-12-21,101.88
 8370cdc4-af4b-4cb0-a206-5c7dda7af262,BP (British Petroleum),share,2026-12-01,39.52
 8370cdc4-af4b-4cb0-a206-5c7dda7af262,BP (British Petroleum),share,2026-12-02,38.22
 8370cdc4-af4b-4cb0-a206-5c7dda7af262,BP (British Petroleum),share,2026-12-03,35.79
@@ -8148,6 +8152,8 @@ c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Furniture Row,share,2026-12-18,9.12
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Furniture Row,share,2026-12-19,9.37
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Furniture Row,share,2026-12-20,9.61
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Furniture Row,share,2026-12-21,9.59
+c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Furniture Row,share,2026-12-22,9.54
+c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Furniture Row,share,2026-12-23,9.54
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Furniture Row,yoy,2026-12-01,29.35
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Furniture Row,yoy,2026-12-02,40.26
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Furniture Row,yoy,2026-12-03,47.66
@@ -8169,6 +8175,8 @@ c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Furniture Row,yoy,2026-12-18,79.28
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Furniture Row,yoy,2026-12-19,82.71
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Furniture Row,yoy,2026-12-20,79.25
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Furniture Row,yoy,2026-12-21,79.05
+c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Furniture Row,yoy,2026-12-22,78.83
+c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Furniture Row,yoy,2026-12-23,76.25
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Havertys,share,2026-12-01,28.5
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Havertys,share,2026-12-02,25.7
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Havertys,share,2026-12-03,27.58
@@ -8190,6 +8198,8 @@ c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Havertys,share,2026-12-18,22.85
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Havertys,share,2026-12-19,23.57
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Havertys,share,2026-12-20,23.0
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Havertys,share,2026-12-21,22.1
+c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Havertys,share,2026-12-22,22.35
+c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Havertys,share,2026-12-23,22.35
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Havertys,yoy,2026-12-01,1670.19
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Havertys,yoy,2026-12-02,200.22
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Havertys,yoy,2026-12-03,145.86
@@ -8211,6 +8221,8 @@ c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Havertys,yoy,2026-12-18,98.16
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Havertys,yoy,2026-12-19,100.4
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Havertys,yoy,2026-12-20,91.7
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Havertys,yoy,2026-12-21,92.16
+c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Havertys,yoy,2026-12-22,97.34
+c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Havertys,yoy,2026-12-23,90.65
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,La-Z-Boy,share,2026-12-01,6.57
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,La-Z-Boy,share,2026-12-02,17.91
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,La-Z-Boy,share,2026-12-03,14.76
@@ -8232,6 +8244,8 @@ c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,La-Z-Boy,share,2026-12-18,19.41
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,La-Z-Boy,share,2026-12-19,18.48
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,La-Z-Boy,share,2026-12-20,18.1
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,La-Z-Boy,share,2026-12-21,19.39
+c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,La-Z-Boy,share,2026-12-22,18.78
+c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,La-Z-Boy,share,2026-12-23,18.78
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,La-Z-Boy,yoy,2026-12-01,13.44
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,La-Z-Boy,yoy,2026-12-02,70.59
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,La-Z-Boy,yoy,2026-12-03,47.18
@@ -8253,6 +8267,8 @@ c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,La-Z-Boy,yoy,2026-12-18,97.7
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,La-Z-Boy,yoy,2026-12-19,90.1
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,La-Z-Boy,yoy,2026-12-20,89.77
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,La-Z-Boy,yoy,2026-12-21,99.65
+c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,La-Z-Boy,yoy,2026-12-22,93.47
+c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,La-Z-Boy,yoy,2026-12-23,91.02
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Living Spaces Furniture,share,2026-12-01,59.07
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Living Spaces Furniture,share,2026-12-02,51.41
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Living Spaces Furniture,share,2026-12-03,52.48
@@ -8274,6 +8290,8 @@ c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Living Spaces Furniture,share,2026-12-18,48
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Living Spaces Furniture,share,2026-12-19,48.58
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Living Spaces Furniture,share,2026-12-20,49.29
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Living Spaces Furniture,share,2026-12-21,48.92
+c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Living Spaces Furniture,share,2026-12-22,49.33
+c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Living Spaces Furniture,share,2026-12-23,49.33
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Living Spaces Furniture,yoy,2026-12-01,140.58
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Living Spaces Furniture,yoy,2026-12-02,112.46
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Living Spaces Furniture,yoy,2026-12-03,107.84
@@ -8295,6 +8313,8 @@ c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Living Spaces Furniture,yoy,2026-12-18,110.
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Living Spaces Furniture,yoy,2026-12-19,111.88
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Living Spaces Furniture,yoy,2026-12-20,110.7
 c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Living Spaces Furniture,yoy,2026-12-21,110.92
+c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Living Spaces Furniture,yoy,2026-12-22,112.42
+c6e2a3b4-b807-4ef7-bc77-38bc8a8e0083,Living Spaces Furniture,yoy,2026-12-23,106.34
 c6fab018-241e-49db-b56c-9521e27f871f,Amazon,share,2026-12-01,94.04
 c6fab018-241e-49db-b56c-9521e27f871f,Amazon,share,2026-12-02,93.99
 c6fab018-241e-49db-b56c-9521e27f871f,Amazon,share,2026-12-03,93.84

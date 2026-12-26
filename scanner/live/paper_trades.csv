@@ -727,3 +727,5 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-26T07:02:00+00:00,KXRAIN,KXRAIN-26DEC26,KXRAIN-26DEC26-SGF,"Will it rain in Springfield on Dec 26, 2026?",NO,0.72,13,0.19,9.55,67.0,0.01,23.0,open,,,,17,0.0,23,23
 2026-12-26T07:32:01+00:00,KXRAIN,KXRAIN-26DEC26,KXRAIN-26DEC26-DTW,"Will it rain in Detroit on Dec 26, 2026?",NO,0.98,10,0.02,9.82,629.0,0.01,21.5,open,,,,8,0.8,22,15
 2026-12-26T08:17:00+00:00,KXRAIN,KXRAIN-26DEC26,KXRAIN-26DEC26-PIT,"Will it rain in Pittsburgh on Dec 26, 2026?",NO,0.98,10,0.02,9.82,552.49,0.01,20.7,open,,,,1,0.0,2,2
+2026-12-26T10:32:03+00:00,KXRAIN,KXRAIN-26DEC26,KXRAIN-26DEC26-NYC,"Will it rain in New York City on Dec 26, 2026?",NO,0.98,10,0.02,9.82,533.74,0.01,18.5,open,,,,1,0.0,2,2
+2026-12-26T10:32:03+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC26,KXTRUMPAPPROVE-26DEC26-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Dec 26, 2026?",NO,0.98,10,0.02,9.82,35.0,0.03,7.4,open,,,,,,,

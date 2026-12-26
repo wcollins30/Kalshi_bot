@@ -2417,3 +2417,6 @@ Polymarket favorite,Polymarket: sports v3,2026-12-26T07:47,,7782574,Spread: Pitt
 Favorite rule,Rain,2026-12-26T08:17,,KXRAIN-26DEC26-PIT,"Will it rain in Pittsburgh on Dec 26, 2026?",NO,No rain,0.98,10,9.82,20.7,open,,,
 Rain storm filter,Rain,2026-12-26T08:17,,KXRAIN-26DEC26-PIT,Rain in PIT on 2026-12-26,NO,No rain,0.98,10,9.82,20.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-26T09:02,,7782566,Spread: Pittsburgh (-0.5),1,James Madison,0.74,13,9.79,10.0,open,,,
+Favorite rule,Rain,2026-12-26T10:32,,KXRAIN-26DEC26-NYC,"Will it rain in New York City on Dec 26, 2026?",NO,No rain,0.98,10,9.82,18.5,open,,,
+Favorite rule,Trump approval,2026-12-26T10:32,,KXTRUMPAPPROVE-26DEC26-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Dec 26, 2026?",NO,NO,0.98,10,9.82,7.4,open,,,
+Rain storm filter,Rain,2026-12-26T10:32,,KXRAIN-26DEC26-NYC,Rain in NYC on 2026-12-26,NO,No rain,0.98,10,9.82,18.5,open,,,

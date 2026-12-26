@@ -633,3 +633,6 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-26T13:47:02+00:00,demo,KXDIESELD-26DEC27-T4.935,no,0.79,12,pb-5b94eba0fc693f4e324503bd,no_fill,,0.0,0.0,0.0,,01a2b29a-dbd8-7d48-acb5-951c95492ce9
 2026-12-26T14:02:02+00:00,demo,KXDIESELD-26DEC27-T4.930,no,0.83,12,pb-2094b929d81d6492344138dc,no_fill,,0.0,0.0,0.0,,01a2b2a8-9390-7de2-8d3e-adc1f7b34e9b
 2026-12-26T14:02:02+00:00,demo,KXDIESELD-26DEC27-T4.915,yes,0.87,11,pb-74e281f1afc24f48304c6884,no_fill,,0.0,0.0,0.0,,01a2b2a8-9778-756e-9b71-669109094bc5
+2026-12-26T14:32:02+00:00,demo,KXDIESELD-26DEC27-T4.910,yes,0.94,10,pb-e02307336684069c3f24be7b,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-26T14:32:03+00:00,demo,KXDIESELD-26DEC27-T4.905,yes,0.96,10,pb-d7131a45b08e18cab669226e,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-26T14:32:03+00:00,demo,KXDIESELD-26DEC27-T4.900,yes,0.97,10,pb-fcb3e8fd2e605525c6d53d91,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,

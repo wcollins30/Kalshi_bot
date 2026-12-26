@@ -1,3 +1,3 @@
-2026-12-26T21:52+00:00 polymarket=19596 kalshi=15422 pairs=59 locked_edge>0=0
+2026-12-26T21:56+00:00 polymarket=19731 kalshi=15409 pairs=58 locked_edge>0=1
 sample kalshi: New England wins New England || Denver wins Denver || Tampa Bay wins Tampa Bay || Los Angeles R wins Los Angeles R || Los Angeles C wins Los Angeles C
 sample polymarket: Spread: Manchester City FC (-1.5) Manchester City FC (-1.5) || Spread: Manchester City FC (-2.5) Manchester City FC (-2.5) || Newcastle United FC vs. Manchester City FC: O/U 0.5 O/U 0.5 || Newcastle United FC vs. Manchester City FC: O/U 1.5 O/U 1.5 || Newcastle United FC vs. Manchester City FC: O/U 2.5 O/U 2.5

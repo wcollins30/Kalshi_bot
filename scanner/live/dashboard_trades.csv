@@ -2394,7 +2394,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-26T04:02,,7782576,Spread: Pitt
 Polymarket favorite,Polymarket: sports v3,2026-12-26T04:02,,7782577,James Madison vs. Pittsburgh: O/U 31.5,0,Over,0.92,10,9.24,15.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-26T04:17,,7782580,James Madison vs. Pittsburgh: O/U 37.5,0,Over,0.84,11,9.33,14.7,open,,,
 Favorite rule,Rain,2026-12-26T05:02,,KXRAIN-26DEC26-IND,"Will it rain in Indianapolis on Dec 26, 2026?",NO,No rain,0.96,10,9.63,24.0,open,,,
-Polymarket favorite,Polymarket: no fee,2026-12-26T05:02,,7492168,Israel military action against Lebanon on December 26?,YES,Yes,0.85,11,9.35,23.9,open,,,
+Polymarket favorite,Polymarket: no fee,2026-12-26T05:02,2026-12-26T22:02,7492168,Israel military action against Lebanon on December 26?,YES,Yes,0.85,11,9.35,23.9,settled,Yes,1,1.65
 Polymarket favorite,Polymarket: sports v3,2026-12-26T05:17,,7782564,Spread: James Madison (-1.5),0,James Madison,0.7,14,10.01,13.7,open,,,
 Rain storm filter,Rain,2026-12-26T05:32,,KXRAIN-26DEC26-IND,Rain in IND on 2026-12-26,NO,No rain,0.98,10,9.82,23.5,open,,,
 Favorite rule,Rain,2026-12-26T06:02,,KXRAIN-26DEC26-STL,"Will it rain in St. Louis on Dec 26, 2026?",NO,No rain,0.81,12,9.85,24.0,open,,,
@@ -2508,3 +2508,4 @@ Gas trader,Gas state change,2026-12-26T21:16,,KXAAAGASCDAZ-26DEC27-LD,:: $3.4773
 Polymarket favorite,Polymarket: sports v3,2026-12-26T21:32,,7788142,Thunder vs. Rockets,1,Rockets,0.71,14,10.14,23.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-26T21:32,,7788306,Bengals vs. Colts,0,Bengals,0.82,12,9.95,7.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-26T21:32,,7788307,Commanders vs. Vikings,1,Vikings,0.76,13,10.04,7.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-26T22:02,,7788407,Exact Margin: Colts by 1-6,NO,No,0.92,10,9.24,7.0,open,,,

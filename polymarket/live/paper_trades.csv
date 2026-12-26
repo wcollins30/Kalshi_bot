@@ -1316,29 +1316,29 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-25T12:32:24+00:00,7800443,Western Sydney Wanderers FC vs. Newcastle United Jets FC - More Markets,Western Sydney Wanderers FC vs. Newcastle United Jets FC: O/U 5.5,sports v3,sports_fees_v3,1,Under,0.83,12,0.102,10.06,679.0,0.02,20.1,0,settled,Over,-10.06,2026-12-26T11:17:22+00:00
 2026-12-25T12:32:24+00:00,7800444,Western Sydney Wanderers FC vs. Newcastle United Jets FC - More Markets,Western Sydney Wanderers FC vs. Newcastle United Jets FC: O/U 6.5,sports v3,sports_fees_v3,1,Under,0.93,10,0.035,9.34,1250.0,0.03,20.1,0,settled,Under,0.66,2026-12-26T11:17:22+00:00
 2026-12-25T12:32:24+00:00,7800445,Western Sydney Wanderers FC vs. Newcastle United Jets FC - More Markets,Western Sydney Wanderers FC vs. Newcastle United Jets FC: O/U 7.5,sports v3,sports_fees_v3,1,Under,0.974,10,0.013,9.75,723.0,0.015,20.1,0,settled,Under,0.25,2026-12-26T11:17:22+00:00
-2026-12-25T17:02:24+00:00,7782499,Virginia vs. Northwestern,Spread: Virginia (-11.5),sports v3,sports_fees_v3,1,Northwestern,0.87,11,0.0715,9.64,1269.74,0.04,24.0,0,open,,,
-2026-12-25T17:02:24+00:00,7782500,Virginia vs. Northwestern,Spread: Virginia (-8.5),sports v3,sports_fees_v3,1,Northwestern,0.83,12,0.102,10.06,14.0,0.05,24.0,0,open,,,
-2026-12-25T17:02:24+00:00,7782501,Virginia vs. Northwestern,Spread: Virginia (-6.5),sports v3,sports_fees_v3,1,Northwestern,0.76,13,0.156,10.04,2128.46,0.04,24.0,0,open,,,
-2026-12-25T17:02:24+00:00,7782502,Virginia vs. Northwestern,Spread: Virginia (-5.5),sports v3,sports_fees_v3,1,Northwestern,0.73,13,0.1755,9.67,1012.56,0.03,24.0,0,open,,,
-2026-12-25T17:02:24+00:00,7782503,Virginia vs. Northwestern,Spread: Virginia (-4.5),sports v3,sports_fees_v3,1,Northwestern,0.72,13,0.182,9.54,1131.56,0.04,24.0,0,open,,,
-2026-12-25T17:02:24+00:00,7782517,Virginia vs. Northwestern,Spread: Northwestern (-9.5),sports v3,sports_fees_v3,1,Virginia,0.75,13,0.1625,9.91,2082.56,0.04,24.0,0,open,,,
-2026-12-25T17:02:24+00:00,7782518,Virginia vs. Northwestern,Spread: Northwestern (-10.5),sports v3,sports_fees_v3,1,Virginia,0.77,12,0.138,9.38,1005.0,0.02,24.0,0,open,,,
-2026-12-25T17:02:24+00:00,7782521,Virginia vs. Northwestern,Spread: Northwestern (-16.5),sports v3,sports_fees_v3,1,Virginia,0.86,11,0.077,9.54,5223.0,0.02,24.0,2062,open,,,
-2026-12-25T17:17:21+00:00,7782497,Virginia vs. Northwestern,Spread: Virginia (-14.5),sports v3,sports_fees_v3,1,Northwestern,0.89,11,0.0605,9.85,14.14,0.01,23.7,84,open,,,
-2026-12-25T17:17:21+00:00,7782515,Virginia vs. Northwestern,Spread: Northwestern (-7.5),sports v3,sports_fees_v3,1,Virginia,0.71,14,0.203,10.14,20.0,0.02,23.7,0,open,,,
-2026-12-25T20:02:21+00:00,7782516,Virginia vs. Northwestern,Spread: Northwestern (-8.5),sports v3,sports_fees_v3,1,Virginia,0.74,13,0.169,9.79,157.9,0.05,21.0,0,open,,,
-2026-12-25T20:32:21+00:00,7782527,Virginia vs. Northwestern,Virginia vs. Northwestern: O/U 26.5,sports v3,sports_fees_v3,0,Over,0.9,11,0.055,9.96,288.04,0.03,20.5,0,open,,,
-2026-12-25T20:32:21+00:00,7782530,Virginia vs. Northwestern,Virginia vs. Northwestern: O/U 32.5,sports v3,sports_fees_v3,0,Over,0.79,12,0.126,9.61,1035.58,0.02,20.5,0,open,,,
+2026-12-25T17:02:24+00:00,7782499,Virginia vs. Northwestern,Spread: Virginia (-11.5),sports v3,sports_fees_v3,1,Northwestern,0.87,11,0.0715,9.64,1269.74,0.04,24.0,0,settled,Northwestern,1.36,2026-12-26T22:32:22+00:00
+2026-12-25T17:02:24+00:00,7782500,Virginia vs. Northwestern,Spread: Virginia (-8.5),sports v3,sports_fees_v3,1,Northwestern,0.83,12,0.102,10.06,14.0,0.05,24.0,0,settled,Northwestern,1.94,2026-12-26T22:32:22+00:00
+2026-12-25T17:02:24+00:00,7782501,Virginia vs. Northwestern,Spread: Virginia (-6.5),sports v3,sports_fees_v3,1,Northwestern,0.76,13,0.156,10.04,2128.46,0.04,24.0,0,settled,Northwestern,2.96,2026-12-26T22:32:22+00:00
+2026-12-25T17:02:24+00:00,7782502,Virginia vs. Northwestern,Spread: Virginia (-5.5),sports v3,sports_fees_v3,1,Northwestern,0.73,13,0.1755,9.67,1012.56,0.03,24.0,0,settled,Northwestern,3.33,2026-12-26T22:32:22+00:00
+2026-12-25T17:02:24+00:00,7782503,Virginia vs. Northwestern,Spread: Virginia (-4.5),sports v3,sports_fees_v3,1,Northwestern,0.72,13,0.182,9.54,1131.56,0.04,24.0,0,settled,Northwestern,3.46,2026-12-26T22:32:22+00:00
+2026-12-25T17:02:24+00:00,7782517,Virginia vs. Northwestern,Spread: Northwestern (-9.5),sports v3,sports_fees_v3,1,Virginia,0.75,13,0.1625,9.91,2082.56,0.04,24.0,0,settled,Virginia,3.09,2026-12-26T22:32:22+00:00
+2026-12-25T17:02:24+00:00,7782518,Virginia vs. Northwestern,Spread: Northwestern (-10.5),sports v3,sports_fees_v3,1,Virginia,0.77,12,0.138,9.38,1005.0,0.02,24.0,0,settled,Virginia,2.62,2026-12-26T22:32:22+00:00
+2026-12-25T17:02:24+00:00,7782521,Virginia vs. Northwestern,Spread: Northwestern (-16.5),sports v3,sports_fees_v3,1,Virginia,0.86,11,0.077,9.54,5223.0,0.02,24.0,2062,settled,Virginia,1.46,2026-12-26T22:32:22+00:00
+2026-12-25T17:17:21+00:00,7782497,Virginia vs. Northwestern,Spread: Virginia (-14.5),sports v3,sports_fees_v3,1,Northwestern,0.89,11,0.0605,9.85,14.14,0.01,23.7,84,settled,Northwestern,1.15,2026-12-26T22:32:22+00:00
+2026-12-25T17:17:21+00:00,7782515,Virginia vs. Northwestern,Spread: Northwestern (-7.5),sports v3,sports_fees_v3,1,Virginia,0.71,14,0.203,10.14,20.0,0.02,23.7,0,settled,Virginia,3.86,2026-12-26T22:32:22+00:00
+2026-12-25T20:02:21+00:00,7782516,Virginia vs. Northwestern,Spread: Northwestern (-8.5),sports v3,sports_fees_v3,1,Virginia,0.74,13,0.169,9.79,157.9,0.05,21.0,0,settled,Virginia,3.21,2026-12-26T22:32:22+00:00
+2026-12-25T20:32:21+00:00,7782527,Virginia vs. Northwestern,Virginia vs. Northwestern: O/U 26.5,sports v3,sports_fees_v3,0,Over,0.9,11,0.055,9.96,288.04,0.03,20.5,0,settled,Over,1.04,2026-12-26T22:32:22+00:00
+2026-12-25T20:32:21+00:00,7782530,Virginia vs. Northwestern,Virginia vs. Northwestern: O/U 32.5,sports v3,sports_fees_v3,0,Over,0.79,12,0.126,9.61,1035.58,0.02,20.5,0,settled,Over,2.39,2026-12-26T22:32:22+00:00
 2026-12-25T22:32:21+00:00,7761735,Trail Blazers vs. Wizards,Trail Blazers vs. Wizards,sports v3,sports_fees_v3,0,Trail Blazers,0.7,14,0.21,10.01,678.16,0.01,19.5,5383,settled,Wizards,-10.01,2026-12-26T21:03:15+00:00
-2026-12-25T22:32:21+00:00,7782520,Virginia vs. Northwestern,Spread: Northwestern (-15.5),sports v3,sports_fees_v3,1,Virginia,0.86,11,0.077,9.54,12.56,0.05,18.5,0,open,,,
-2026-12-25T22:47:24+00:00,7782539,Virginia vs. Northwestern,Virginia vs. Northwestern: O/U 50.5,sports v3,sports_fees_v3,1,Under,0.72,13,0.182,9.54,1059.69,0.03,18.2,0,open,,,
-2026-12-26T00:17:20+00:00,7782542,Virginia vs. Northwestern,Virginia vs. Northwestern: O/U 56.5,sports v3,sports_fees_v3,1,Under,0.82,12,0.108,9.95,1053.9,0.02,16.7,25,open,,,
-2026-12-26T00:17:20+00:00,7782545,Virginia vs. Northwestern,Virginia vs. Northwestern: O/U 62.5,sports v3,sports_fees_v3,1,Under,0.93,10,0.035,9.34,1783.23,0.05,16.7,1757,open,,,
+2026-12-25T22:32:21+00:00,7782520,Virginia vs. Northwestern,Spread: Northwestern (-15.5),sports v3,sports_fees_v3,1,Virginia,0.86,11,0.077,9.54,12.56,0.05,18.5,0,settled,Virginia,1.46,2026-12-26T22:32:22+00:00
+2026-12-25T22:47:24+00:00,7782539,Virginia vs. Northwestern,Virginia vs. Northwestern: O/U 50.5,sports v3,sports_fees_v3,1,Under,0.72,13,0.182,9.54,1059.69,0.03,18.2,0,settled,Under,3.46,2026-12-26T22:32:22+00:00
+2026-12-26T00:17:20+00:00,7782542,Virginia vs. Northwestern,Virginia vs. Northwestern: O/U 56.5,sports v3,sports_fees_v3,1,Under,0.82,12,0.108,9.95,1053.9,0.02,16.7,25,settled,Under,2.05,2026-12-26T22:32:22+00:00
+2026-12-26T00:17:20+00:00,7782545,Virginia vs. Northwestern,Virginia vs. Northwestern: O/U 62.5,sports v3,sports_fees_v3,1,Under,0.93,10,0.035,9.34,1783.23,0.05,16.7,1757,settled,Under,0.66,2026-12-26T22:32:22+00:00
 2026-12-26T00:17:20+00:00,7782549,James Madison vs. Pittsburgh,Spread: James Madison (-20.5),sports v3,sports_fees_v3,1,Pittsburgh,0.83,12,0.102,10.06,1047.56,0.02,18.7,17,open,,,
 2026-12-26T03:02:21+00:00,7782546,James Madison vs. Pittsburgh,James Madison vs. Pittsburgh,sports v3,sports_fees_v3,0,James Madison,0.7,14,0.21,10.01,11667.69,0.01,16.0,5775,open,,,
 2026-12-26T03:32:21+00:00,7761764,Grizzlies vs. Clippers,Grizzlies vs. Clippers,sports v3,sports_fees_v3,0,Grizzlies,0.75,13,0.1625,9.91,3144.753336,0.01,24.0,4272,open,,,
-2026-12-26T03:48:11+00:00,7782495,Virginia vs. Northwestern,Spread: Virginia (-18.5),sports v3,sports_fees_v3,1,Northwestern,0.96,10,0.02,9.62,708.56,0.05,13.2,0,open,,,
-2026-12-26T04:02:19+00:00,7782496,Virginia vs. Northwestern,Spread: Virginia (-15.5),sports v3,sports_fees_v3,1,Northwestern,0.94,10,0.03,9.43,10032.56,0.05,13.0,0,open,,,
+2026-12-26T03:48:11+00:00,7782495,Virginia vs. Northwestern,Spread: Virginia (-18.5),sports v3,sports_fees_v3,1,Northwestern,0.96,10,0.02,9.62,708.56,0.05,13.2,0,settled,Northwestern,0.38,2026-12-26T22:32:22+00:00
+2026-12-26T04:02:19+00:00,7782496,Virginia vs. Northwestern,Spread: Virginia (-15.5),sports v3,sports_fees_v3,1,Northwestern,0.94,10,0.03,9.43,10032.56,0.05,13.0,0,settled,Northwestern,0.57,2026-12-26T22:32:22+00:00
 2026-12-26T04:02:19+00:00,7782551,James Madison vs. Pittsburgh,Spread: James Madison (-17.5),sports v3,sports_fees_v3,1,Pittsburgh,0.78,12,0.132,9.49,1309.56,0.02,15.0,0,open,,,
 2026-12-26T04:02:19+00:00,7782552,James Madison vs. Pittsburgh,Spread: James Madison (-14.5),sports v3,sports_fees_v3,1,Pittsburgh,0.73,13,0.1755,9.67,1045.44,0.02,15.0,0,open,,,
 2026-12-26T04:02:19+00:00,7782567,James Madison vs. Pittsburgh,Spread: Pittsburgh (-1.5),sports v3,sports_fees_v3,1,James Madison,0.71,14,0.203,10.14,1047.56,0.02,15.0,0,open,,,
@@ -1354,8 +1354,8 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-26T04:17:18+00:00,7782580,James Madison vs. Pittsburgh,James Madison vs. Pittsburgh: O/U 37.5,sports v3,sports_fees_v3,0,Over,0.84,11,0.088,9.33,1048.64,0.03,14.7,0,open,,,
 2026-12-26T05:02:27+00:00,7492168,Israel military action against Lebanon on...?,Israel military action against Lebanon on December 26?,no fee,,YES,Yes,0.85,11,0.0,9.35,103.9,0.01,23.9,177,settled,Yes,1.65,2026-12-26T22:02:22+00:00
 2026-12-26T05:17:22+00:00,7782564,James Madison vs. Pittsburgh,Spread: James Madison (-1.5),sports v3,sports_fees_v3,0,James Madison,0.7,14,0.21,10.01,1007.56,0.03,13.7,0,open,,,
-2026-12-26T06:09:17+00:00,7782532,Virginia vs. Northwestern,Virginia vs. Northwestern: O/U 36.5,sports v3,sports_fees_v3,0,Over,0.72,13,0.182,9.54,95.25,0.04,10.8,0,open,,,
-2026-12-26T06:17:23+00:00,7782504,Virginia vs. Northwestern,Spread: Virginia (-3.5),sports v3,sports_fees_v3,1,Northwestern,0.7,14,0.21,10.01,1818.05,0.04,10.7,0,open,,,
+2026-12-26T06:09:17+00:00,7782532,Virginia vs. Northwestern,Virginia vs. Northwestern: O/U 36.5,sports v3,sports_fees_v3,0,Over,0.72,13,0.182,9.54,95.25,0.04,10.8,0,settled,Under,-9.54,2026-12-26T22:32:22+00:00
+2026-12-26T06:17:23+00:00,7782504,Virginia vs. Northwestern,Spread: Virginia (-3.5),sports v3,sports_fees_v3,1,Northwestern,0.7,14,0.21,10.01,1818.05,0.04,10.7,0,settled,Northwestern,3.99,2026-12-26T22:32:22+00:00
 2026-12-26T06:47:25+00:00,7782565,James Madison vs. Pittsburgh,Spread: James Madison (-0.5),sports v3,sports_fees_v3,0,James Madison,0.73,13,0.1755,9.67,39.0,0.03,12.2,0,open,,,
 2026-12-26T07:47:24+00:00,7782563,James Madison vs. Pittsburgh,Spread: James Madison (-2.5),sports v3,sports_fees_v3,0,James Madison,0.7,14,0.21,10.01,1984.56,0.02,11.2,0,open,,,
 2026-12-26T07:47:24+00:00,7782574,James Madison vs. Pittsburgh,Spread: Pittsburgh (-12.5),sports v3,sports_fees_v3,1,James Madison,0.94,10,0.03,9.43,115.42,0.04,11.2,0,open,,,
@@ -1366,8 +1366,8 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-26T12:02:22+00:00,7678724,"""Werwulf"" Opening Weekend Box Office?","Will ""Werwulf"" Opening Weekend Box Office be between 16m and 20m?",culture,culture_fees,YES,Yes,0.74,13,0.0338,9.65,49.99,0.03,24.0,1177,open,,,
 2026-12-26T12:02:22+00:00,7678725,"""Werwulf"" Opening Weekend Box Office?","Will ""Werwulf"" Opening Weekend Box Office be between 20m and 24m?",culture,culture_fees,NO,No,0.76,13,0.0312,9.91,20.0,0.03,24.0,1233,open,,,
 2026-12-26T12:02:22+00:00,7782548,James Madison vs. Pittsburgh,Spread: James Madison (-21.5),sports v3,sports_fees_v3,1,Pittsburgh,0.84,11,0.088,9.33,12.31,0.05,7.0,5,open,,,
-2026-12-26T13:32:23+00:00,7782519,Virginia vs. Northwestern,Spread: Northwestern (-12.5),sports v3,sports_fees_v3,1,Virginia,0.79,12,0.126,9.61,100.22,0.04,3.5,0,open,,,
-2026-12-26T14:17:23+00:00,7782528,Virginia vs. Northwestern,Virginia vs. Northwestern: O/U 28.5,sports v3,sports_fees_v3,0,Over,0.89,11,0.0605,9.85,22.9,0.04,2.7,0,open,,,
+2026-12-26T13:32:23+00:00,7782519,Virginia vs. Northwestern,Spread: Northwestern (-12.5),sports v3,sports_fees_v3,1,Virginia,0.79,12,0.126,9.61,100.22,0.04,3.5,0,settled,Virginia,2.39,2026-12-26T22:32:22+00:00
+2026-12-26T14:17:23+00:00,7782528,Virginia vs. Northwestern,Virginia vs. Northwestern: O/U 28.5,sports v3,sports_fees_v3,0,Over,0.89,11,0.0605,9.85,22.9,0.04,2.7,0,settled,Over,1.15,2026-12-26T22:32:22+00:00
 2026-12-26T16:02:25+00:00,7782582,James Madison vs. Pittsburgh,James Madison vs. Pittsburgh: O/U 41.5,sports v3,sports_fees_v3,0,Over,0.72,13,0.182,9.54,13.29,0.03,3.0,0,open,,,
 2026-12-26T16:02:25+00:00,7782592,James Madison vs. Pittsburgh,James Madison vs. Pittsburgh: O/U 61.5,sports v3,sports_fees_v3,1,Under,0.79,12,0.126,9.61,1015.61,0.03,3.0,0,open,,,
 2026-12-26T16:02:25+00:00,7782595,James Madison vs. Pittsburgh,James Madison vs. Pittsburgh: O/U 67.5,sports v3,sports_fees_v3,1,Under,0.88,11,0.066,9.75,1274.54,0.03,3.0,0,open,,,

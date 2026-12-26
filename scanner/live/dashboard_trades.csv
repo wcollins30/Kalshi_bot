@@ -2348,38 +2348,38 @@ Favorite rule,Diesel,2026-12-25T14:32,2026-12-26T14:47,KXDIESELD-26DEC26-T4.945,
 Favorite rule,Diesel,2026-12-25T14:47,2026-12-26T14:47,KXDIESELD-26DEC26-T4.965,"Will Diesel Price on December 26, 2026 be above $4.965?",NO,NO,0.83,12,10.08,14.2,settled,no,1,1.92
 Favorite rule,Diesel,2026-12-25T15:02,2026-12-26T14:47,KXDIESELD-26DEC26-T4.960,"Will Diesel Price on December 26, 2026 be above $4.960?",NO,NO,0.8,12,9.74,13.9,settled,no,1,2.26
 Favorite rule,Diesel,2026-12-25T15:17,2026-12-26T14:47,KXDIESELD-26DEC26-T4.940,"Will Diesel Price on December 26, 2026 be above $4.940?",YES,YES,0.95,10,9.54,13.7,settled,yes,1,0.46
-Polymarket favorite,Polymarket: sports v3,2026-12-25T17:02,,7782499,Spread: Virginia (-11.5),1,Northwestern,0.87,11,9.64,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-25T17:02,,7782500,Spread: Virginia (-8.5),1,Northwestern,0.83,12,10.06,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-25T17:02,,7782501,Spread: Virginia (-6.5),1,Northwestern,0.76,13,10.04,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-25T17:02,,7782502,Spread: Virginia (-5.5),1,Northwestern,0.73,13,9.67,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-25T17:02,,7782503,Spread: Virginia (-4.5),1,Northwestern,0.72,13,9.54,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-25T17:02,,7782517,Spread: Northwestern (-9.5),1,Virginia,0.75,13,9.91,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-25T17:02,,7782518,Spread: Northwestern (-10.5),1,Virginia,0.77,12,9.38,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-25T17:02,,7782521,Spread: Northwestern (-16.5),1,Virginia,0.86,11,9.54,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-25T17:17,,7782497,Spread: Virginia (-14.5),1,Northwestern,0.89,11,9.85,23.7,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-25T17:17,,7782515,Spread: Northwestern (-7.5),1,Virginia,0.71,14,10.14,23.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-25T17:02,2026-12-26T22:32,7782499,Spread: Virginia (-11.5),1,Northwestern,0.87,11,9.64,24.0,settled,Northwestern,1,1.36
+Polymarket favorite,Polymarket: sports v3,2026-12-25T17:02,2026-12-26T22:32,7782500,Spread: Virginia (-8.5),1,Northwestern,0.83,12,10.06,24.0,settled,Northwestern,1,1.94
+Polymarket favorite,Polymarket: sports v3,2026-12-25T17:02,2026-12-26T22:32,7782501,Spread: Virginia (-6.5),1,Northwestern,0.76,13,10.04,24.0,settled,Northwestern,1,2.96
+Polymarket favorite,Polymarket: sports v3,2026-12-25T17:02,2026-12-26T22:32,7782502,Spread: Virginia (-5.5),1,Northwestern,0.73,13,9.67,24.0,settled,Northwestern,1,3.33
+Polymarket favorite,Polymarket: sports v3,2026-12-25T17:02,2026-12-26T22:32,7782503,Spread: Virginia (-4.5),1,Northwestern,0.72,13,9.54,24.0,settled,Northwestern,1,3.46
+Polymarket favorite,Polymarket: sports v3,2026-12-25T17:02,2026-12-26T22:32,7782517,Spread: Northwestern (-9.5),1,Virginia,0.75,13,9.91,24.0,settled,Virginia,1,3.09
+Polymarket favorite,Polymarket: sports v3,2026-12-25T17:02,2026-12-26T22:32,7782518,Spread: Northwestern (-10.5),1,Virginia,0.77,12,9.38,24.0,settled,Virginia,1,2.62
+Polymarket favorite,Polymarket: sports v3,2026-12-25T17:02,2026-12-26T22:32,7782521,Spread: Northwestern (-16.5),1,Virginia,0.86,11,9.54,24.0,settled,Virginia,1,1.46
+Polymarket favorite,Polymarket: sports v3,2026-12-25T17:17,2026-12-26T22:32,7782497,Spread: Virginia (-14.5),1,Northwestern,0.89,11,9.85,23.7,settled,Northwestern,1,1.15
+Polymarket favorite,Polymarket: sports v3,2026-12-25T17:17,2026-12-26T22:32,7782515,Spread: Northwestern (-7.5),1,Virginia,0.71,14,10.14,23.7,settled,Virginia,1,3.86
 Gas trader,Gas state change,2026-12-25T19:01,2026-12-26T09:16,KXAAAGASCDKY-26DEC26-MC,:: Above $2.9930 and below $3.0030/gal,NO,NO,0.91,10,9.16,,settled,no,1,0.84
 Gas trader,Gas state change,2026-12-25T19:01,2026-12-26T09:01,KXAAAGASCDNV-26DEC26-SD,:: Above $4.2156 through $4.2256/gal,NO,NO,0.9,11,9.97,,settled,no,1,1.03
 Favorite rule,Trump approval,2026-12-25T19:32,2026-12-26T18:02,KXTRUMPAPPROVE-26DEC26-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 26, 2026?",YES,YES,0.98,10,9.82,22.4,settled,yes,1,0.18
 Favorite rule,Trump approval,2026-12-25T19:32,2026-12-26T18:02,KXTRUMPAPPROVE-26DEC26-E37.6,"Will Trump's RCP approval average be exactly 37.6 on Dec 26, 2026?",NO,NO,0.98,10,9.82,22.4,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-25T20:01,2026-12-26T09:01,KXAAAGASCDMI-26DEC26-SI,:: $3.5045 to below $3.5145/gal,NO,NO,0.97,10,9.73,,settled,no,1,0.27
-Polymarket favorite,Polymarket: sports v3,2026-12-25T20:02,,7782516,Spread: Northwestern (-8.5),1,Virginia,0.74,13,9.79,21.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-25T20:02,2026-12-26T22:32,7782516,Spread: Northwestern (-8.5),1,Virginia,0.74,13,9.79,21.0,settled,Virginia,1,3.21
 Gas trader,Gas state change,2026-12-25T20:16,2026-12-26T14:46,KXAAAGASCDNE-26DEC26-LI,:: Up 1.5¢/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Favorite rule,Rain,2026-12-25T20:17,2026-12-26T14:17,KXRAIN-26DEC25-SLC,"Will it rain in Salt Lake City on Dec 25, 2026?",NO,No rain,0.77,12,9.39,10.7,settled,no,1,2.61
-Polymarket favorite,Polymarket: sports v3,2026-12-25T20:32,,7782527,Virginia vs. Northwestern: O/U 26.5,0,Over,0.9,11,9.96,20.5,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-25T20:32,,7782530,Virginia vs. Northwestern: O/U 32.5,0,Over,0.79,12,9.61,20.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-25T20:32,2026-12-26T22:32,7782527,Virginia vs. Northwestern: O/U 26.5,0,Over,0.9,11,9.96,20.5,settled,Over,1,1.04
+Polymarket favorite,Polymarket: sports v3,2026-12-25T20:32,2026-12-26T22:32,7782530,Virginia vs. Northwestern: O/U 32.5,0,Over,0.79,12,9.61,20.5,settled,Over,1,2.39
 Gas trader,Gas daily (national),2026-12-25T22:01,2026-12-26T15:01,KXAAAGASD-26DEC26-3.3550,Above 3.3550,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-25T22:32,2026-12-26T21:03,7761735,Trail Blazers vs. Wizards,0,Trail Blazers,0.7,14,10.01,19.5,settled,Wizards,0,-10.01
-Polymarket favorite,Polymarket: sports v3,2026-12-25T22:32,,7782520,Spread: Northwestern (-15.5),1,Virginia,0.86,11,9.54,18.5,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-25T22:47,,7782539,Virginia vs. Northwestern: O/U 50.5,1,Under,0.72,13,9.54,18.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-25T22:32,2026-12-26T22:32,7782520,Spread: Northwestern (-15.5),1,Virginia,0.86,11,9.54,18.5,settled,Virginia,1,1.46
+Polymarket favorite,Polymarket: sports v3,2026-12-25T22:47,2026-12-26T22:32,7782539,Virginia vs. Northwestern: O/U 50.5,1,Under,0.72,13,9.54,18.2,settled,Under,1,3.46
 Gas trader,Gas daily (national),2026-12-25T23:16,2026-12-26T15:01,KXAAAGASD-26DEC26-3.3500,Above 3.3500,YES,YES,0.87,11,9.66,,settled,yes,1,1.34
-Polymarket favorite,Polymarket: sports v3,2026-12-26T00:17,,7782542,Virginia vs. Northwestern: O/U 56.5,1,Under,0.82,12,9.95,16.7,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-26T00:17,,7782545,Virginia vs. Northwestern: O/U 62.5,1,Under,0.93,10,9.34,16.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-26T00:17,2026-12-26T22:32,7782542,Virginia vs. Northwestern: O/U 56.5,1,Under,0.82,12,9.95,16.7,settled,Under,1,2.05
+Polymarket favorite,Polymarket: sports v3,2026-12-26T00:17,2026-12-26T22:32,7782545,Virginia vs. Northwestern: O/U 62.5,1,Under,0.93,10,9.34,16.7,settled,Under,1,0.66
 Polymarket favorite,Polymarket: sports v3,2026-12-26T00:17,,7782549,Spread: James Madison (-20.5),1,Pittsburgh,0.83,12,10.06,18.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-26T03:02,,7782546,James Madison vs. Pittsburgh,0,James Madison,0.7,14,10.01,16.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-26T03:32,,7761764,Grizzlies vs. Clippers,0,Grizzlies,0.75,13,9.91,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-26T03:48,,7782495,Spread: Virginia (-18.5),1,Northwestern,0.96,10,9.62,13.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-26T04:02,,7782496,Spread: Virginia (-15.5),1,Northwestern,0.94,10,9.43,13.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-26T03:48,2026-12-26T22:32,7782495,Spread: Virginia (-18.5),1,Northwestern,0.96,10,9.62,13.2,settled,Northwestern,1,0.38
+Polymarket favorite,Polymarket: sports v3,2026-12-26T04:02,2026-12-26T22:32,7782496,Spread: Virginia (-15.5),1,Northwestern,0.94,10,9.43,13.0,settled,Northwestern,1,0.57
 Polymarket favorite,Polymarket: sports v3,2026-12-26T04:02,,7782551,Spread: James Madison (-17.5),1,Pittsburgh,0.78,12,9.49,15.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-26T04:02,,7782552,Spread: James Madison (-14.5),1,Pittsburgh,0.73,13,9.67,15.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-26T04:02,,7782567,Spread: Pittsburgh (-1.5),1,James Madison,0.71,14,10.14,15.0,open,,,
@@ -2405,8 +2405,8 @@ Rain storm filter,Rain,2026-12-26T06:02,,KXRAIN-26DEC26-STL,Rain in STL on 2026-
 Rain storm filter,Rain,2026-12-26T06:02,,KXRAIN-26DEC26-NOLA,Rain in NOLA on 2026-12-26,NO,No rain,0.81,12,9.85,24.0,open,,,
 Rain storm filter,Rain,2026-12-26T06:02,,KXRAIN-26DEC26-HOU,Rain in HOU on 2026-12-26,NO,No rain,0.82,12,9.97,24.0,open,,,
 Rain storm filter,Rain,2026-12-26T06:02,,KXRAIN-26DEC26-CHI,Rain in CHI on 2026-12-26,NO,No rain,0.71,14,10.15,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-26T06:09,,7782532,Virginia vs. Northwestern: O/U 36.5,0,Over,0.72,13,9.54,10.8,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-26T06:17,,7782504,Spread: Virginia (-3.5),1,Northwestern,0.7,14,10.01,10.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-26T06:09,2026-12-26T22:32,7782532,Virginia vs. Northwestern: O/U 36.5,0,Over,0.72,13,9.54,10.8,settled,Under,0,-9.54
+Polymarket favorite,Polymarket: sports v3,2026-12-26T06:17,2026-12-26T22:32,7782504,Spread: Virginia (-3.5),1,Northwestern,0.7,14,10.01,10.7,settled,Northwestern,1,3.99
 Polymarket favorite,Polymarket: sports v3,2026-12-26T06:47,,7782565,Spread: James Madison (-0.5),0,James Madison,0.73,13,9.67,12.2,open,,,
 Favorite rule,Rain,2026-12-26T07:02,,KXRAIN-26DEC26-SGF,"Will it rain in Springfield on Dec 26, 2026?",NO,No rain,0.72,13,9.55,23.0,open,,,
 Rain storm filter,Rain,2026-12-26T07:02,,KXRAIN-26DEC26-SGF,Rain in SGF on 2026-12-26,NO,No rain,0.72,13,9.55,23.0,open,,,
@@ -2430,11 +2430,11 @@ Favorite rule,Diesel,2026-12-26T13:02,,KXDIESELD-26DEC27-T4.945,"Will Diesel Pri
 Favorite rule,Diesel,2026-12-26T13:02,,KXDIESELD-26DEC27-T4.925,"Will Diesel Price on December 27, 2026 be above $4.925?",YES,YES,0.93,10,9.35,15.9,open,,,
 Favorite rule,Diesel,2026-12-26T13:02,,KXDIESELD-26DEC27-T4.920,"Will Diesel Price on December 27, 2026 be above $4.920?",YES,YES,0.98,10,9.82,15.9,open,,,
 Favorite rule,Diesel,2026-12-26T13:17,,KXDIESELD-26DEC27-T4.940,"Will Diesel Price on December 27, 2026 be above $4.940?",NO,NO,0.87,11,9.66,15.7,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-26T13:32,,7782519,Spread: Northwestern (-12.5),1,Virginia,0.79,12,9.61,3.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-26T13:32,2026-12-26T22:32,7782519,Spread: Northwestern (-12.5),1,Virginia,0.79,12,9.61,3.5,settled,Virginia,1,2.39
 Favorite rule,Diesel,2026-12-26T13:47,,KXDIESELD-26DEC27-T4.935,"Will Diesel Price on December 27, 2026 be above $4.935?",NO,NO,0.79,12,9.62,15.2,open,,,
 Favorite rule,Diesel,2026-12-26T14:02,,KXDIESELD-26DEC27-T4.930,"Will Diesel Price on December 27, 2026 be above $4.930?",NO,NO,0.83,12,10.08,14.9,open,,,
 Favorite rule,Diesel,2026-12-26T14:02,,KXDIESELD-26DEC27-T4.915,"Will Diesel Price on December 27, 2026 be above $4.915?",YES,YES,0.87,11,9.66,14.9,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-26T14:17,,7782528,Virginia vs. Northwestern: O/U 28.5,0,Over,0.89,11,9.85,2.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-26T14:17,2026-12-26T22:32,7782528,Virginia vs. Northwestern: O/U 28.5,0,Over,0.89,11,9.85,2.7,settled,Over,1,1.15
 Favorite rule,Diesel,2026-12-26T14:32,,KXDIESELD-26DEC27-T4.910,"Will Diesel Price on December 27, 2026 be above $4.910?",YES,YES,0.94,10,9.44,14.4,open,,,
 Favorite rule,Diesel,2026-12-26T14:32,,KXDIESELD-26DEC27-T4.905,"Will Diesel Price on December 27, 2026 be above $4.905?",YES,YES,0.96,10,9.63,14.4,open,,,
 Favorite rule,Diesel,2026-12-26T14:32,,KXDIESELD-26DEC27-T4.900,"Will Diesel Price on December 27, 2026 be above $4.900?",YES,YES,0.97,10,9.73,14.4,open,,,

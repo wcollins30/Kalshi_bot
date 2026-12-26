@@ -2359,10 +2359,10 @@ Polymarket favorite,Polymarket: sports v3,2026-12-25T17:02,,7782521,Spread: Nort
 Polymarket favorite,Polymarket: sports v3,2026-12-25T17:17,,7782497,Spread: Virginia (-14.5),1,Northwestern,0.89,11,9.85,23.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-25T17:17,,7782515,Spread: Northwestern (-7.5),1,Virginia,0.71,14,10.14,23.7,open,,,
 Gas trader,Gas state change,2026-12-25T19:01,,KXAAAGASCDKY-26DEC26-MC,:: Above $2.9930 and below $3.0030/gal,NO,NO,0.91,10,9.16,,open,,,
-Gas trader,Gas state change,2026-12-25T19:01,,KXAAAGASCDNV-26DEC26-SD,:: Above $4.2156 through $4.2256/gal,NO,NO,0.9,11,9.97,,open,,,
+Gas trader,Gas state change,2026-12-25T19:01,2026-12-26T09:01,KXAAAGASCDNV-26DEC26-SD,:: Above $4.2156 through $4.2256/gal,NO,NO,0.9,11,9.97,,settled,no,1,1.03
 Favorite rule,Trump approval,2026-12-25T19:32,,KXTRUMPAPPROVE-26DEC26-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 26, 2026?",YES,YES,0.98,10,9.82,22.4,open,,,
 Favorite rule,Trump approval,2026-12-25T19:32,,KXTRUMPAPPROVE-26DEC26-E37.6,"Will Trump's RCP approval average be exactly 37.6 on Dec 26, 2026?",NO,NO,0.98,10,9.82,22.4,open,,,
-Gas trader,Gas state change,2026-12-25T20:01,,KXAAAGASCDMI-26DEC26-SI,:: $3.5045 to below $3.5145/gal,NO,NO,0.97,10,9.73,,open,,,
+Gas trader,Gas state change,2026-12-25T20:01,2026-12-26T09:01,KXAAAGASCDMI-26DEC26-SI,:: $3.5045 to below $3.5145/gal,NO,NO,0.97,10,9.73,,settled,no,1,0.27
 Polymarket favorite,Polymarket: sports v3,2026-12-25T20:02,,7782516,Spread: Northwestern (-8.5),1,Virginia,0.74,13,9.79,21.0,open,,,
 Gas trader,Gas state change,2026-12-25T20:16,,KXAAAGASCDNE-26DEC26-LI,:: Up 1.5¢/gal or more,NO,NO,0.98,10,9.82,,open,,,
 Favorite rule,Rain,2026-12-25T20:17,,KXRAIN-26DEC25-SLC,"Will it rain in Salt Lake City on Dec 25, 2026?",NO,No rain,0.77,12,9.39,10.7,open,,,
@@ -2416,3 +2416,4 @@ Polymarket favorite,Polymarket: sports v3,2026-12-26T07:47,,7782563,Spread: Jame
 Polymarket favorite,Polymarket: sports v3,2026-12-26T07:47,,7782574,Spread: Pittsburgh (-12.5),1,James Madison,0.94,10,9.43,11.2,open,,,
 Favorite rule,Rain,2026-12-26T08:17,,KXRAIN-26DEC26-PIT,"Will it rain in Pittsburgh on Dec 26, 2026?",NO,No rain,0.98,10,9.82,20.7,open,,,
 Rain storm filter,Rain,2026-12-26T08:17,,KXRAIN-26DEC26-PIT,Rain in PIT on 2026-12-26,NO,No rain,0.98,10,9.82,20.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-26T09:02,,7782566,Spread: Pittsburgh (-0.5),1,James Madison,0.74,13,9.79,10.0,open,,,

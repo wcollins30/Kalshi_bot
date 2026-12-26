@@ -2364,15 +2364,15 @@ Favorite rule,Trump approval,2026-12-25T19:32,,KXTRUMPAPPROVE-26DEC26-E37.7,"Wil
 Favorite rule,Trump approval,2026-12-25T19:32,,KXTRUMPAPPROVE-26DEC26-E37.6,"Will Trump's RCP approval average be exactly 37.6 on Dec 26, 2026?",NO,NO,0.98,10,9.82,22.4,open,,,
 Gas trader,Gas state change,2026-12-25T20:01,2026-12-26T09:01,KXAAAGASCDMI-26DEC26-SI,:: $3.5045 to below $3.5145/gal,NO,NO,0.97,10,9.73,,settled,no,1,0.27
 Polymarket favorite,Polymarket: sports v3,2026-12-25T20:02,,7782516,Spread: Northwestern (-8.5),1,Virginia,0.74,13,9.79,21.0,open,,,
-Gas trader,Gas state change,2026-12-25T20:16,,KXAAAGASCDNE-26DEC26-LI,:: Up 1.5¢/gal or more,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-25T20:16,2026-12-26T14:46,KXAAAGASCDNE-26DEC26-LI,:: Up 1.5¢/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Favorite rule,Rain,2026-12-25T20:17,2026-12-26T14:17,KXRAIN-26DEC25-SLC,"Will it rain in Salt Lake City on Dec 25, 2026?",NO,No rain,0.77,12,9.39,10.7,settled,no,1,2.61
 Polymarket favorite,Polymarket: sports v3,2026-12-25T20:32,,7782527,Virginia vs. Northwestern: O/U 26.5,0,Over,0.9,11,9.96,20.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-25T20:32,,7782530,Virginia vs. Northwestern: O/U 32.5,0,Over,0.79,12,9.61,20.5,open,,,
-Gas trader,Gas daily (national),2026-12-25T22:01,,KXAAAGASD-26DEC26-3.3550,Above 3.3550,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas daily (national),2026-12-25T22:01,2026-12-26T15:01,KXAAAGASD-26DEC26-3.3550,Above 3.3550,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-25T22:32,,7761735,Trail Blazers vs. Wizards,0,Trail Blazers,0.7,14,10.01,19.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-25T22:32,,7782520,Spread: Northwestern (-15.5),1,Virginia,0.86,11,9.54,18.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-25T22:47,,7782539,Virginia vs. Northwestern: O/U 50.5,1,Under,0.72,13,9.54,18.2,open,,,
-Gas trader,Gas daily (national),2026-12-25T23:16,,KXAAAGASD-26DEC26-3.3500,Above 3.3500,YES,YES,0.87,11,9.66,,open,,,
+Gas trader,Gas daily (national),2026-12-25T23:16,2026-12-26T15:01,KXAAAGASD-26DEC26-3.3500,Above 3.3500,YES,YES,0.87,11,9.66,,settled,yes,1,1.34
 Polymarket favorite,Polymarket: sports v3,2026-12-26T00:17,,7782542,Virginia vs. Northwestern: O/U 56.5,1,Under,0.82,12,9.95,16.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-26T00:17,,7782545,Virginia vs. Northwestern: O/U 62.5,1,Under,0.93,10,9.34,16.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-26T00:17,,7782549,Spread: James Madison (-20.5),1,Pittsburgh,0.83,12,10.06,18.7,open,,,

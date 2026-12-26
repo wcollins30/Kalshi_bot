@@ -1,16 +1,17 @@
 # Gas favorite strategy: live PAPER results
 
-Updated 2026-12-26 14:31 ET. Fake money, real live prices. $10 per trade.
+Updated 2026-12-26 14:46 ET. Fake money, real live prices. $10 per trade.
 
 - Settled: 183 trades, won 173 (94.5%), P&L $-7.64 (-0.4% of money risked)
 - Backtest expectation: roughly +2% to +5% of money risked, win rate ~94-97%
   - daily_evening: 40 trades, won 36, P&L $-8.55
   - state_change_12h: 138 trades, won 133, P&L $6.06
   - weekly_last24h: 5 trades, won 4, P&L $-5.15
-- Open: 2 trades, $19.64 at risk
+- Open: 3 trades, $28.90 at risk
 
 | Opened (ET) | Strategy | Market | Side | Price | Contracts | Result | P&L |
 |---|---|---|---|---|---|---|---|
+| 12-26 14:46 | state_change_12h | KXAAAGASCDOR-26DEC27-LD :: $3.7125/gal or less | NO | 92c | 10 | open |  |
 | 12-26 14:31 | state_change_12h | KXAAAGASCDMD-26DEC27-LI :: $3.2326/gal or more | NO | 98c | 10 | open |  |
 | 12-26 14:16 | state_change_12h | KXAAAGASCDOK-26DEC27-LI :: Up 1.5¢/gal or more | NO | 98c | 10 | open |  |
 | 12-25 18:16 | daily_evening | KXAAAGASD-26DEC26-3.3500 Above 3.3500 | YES | 87c | 11 | yes | 1.34 |
@@ -70,4 +71,3 @@ Updated 2026-12-26 14:31 ET. Fake money, real live prices. $10 per trade.
 | 12-21 16:31 | state_change_12h | KXAAAGASCDHI-26DEC22-LI :: $5.5213/gal or more | NO | 98c | 10 | no | 0.18 |
 | 12-21 16:31 | state_change_12h | KXAAAGASCDRI-26DEC22-SI :: $3.3505 to below $3.3605/gal | NO | 94c | 10 | no | 0.56 |
 | 12-21 16:31 | state_change_12h | KXAAAGASCDRI-26DEC22-LI :: $3.3605/gal or more | NO | 98c | 10 | no | 0.18 |
-| 12-21 16:16 | state_change_12h | KXAAAGASCDIA-26DEC22-LI :: $2.8706/gal or more | NO | 91c | 10 | no | 0.84 |

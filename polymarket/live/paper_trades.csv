@@ -1423,7 +1423,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-26T21:32:21+00:00,7788142,Thunder vs. Rockets,Thunder vs. Rockets,sports v3,sports_fees_v3,1,Rockets,0.71,14,0.203,10.14,449.29,0.01,23.0,2313,open,,,
 2026-12-26T21:32:21+00:00,7788306,Bengals vs. Colts,Bengals vs. Colts,sports v3,sports_fees_v3,0,Bengals,0.82,12,0.108,9.95,73078.659397,0.01,7.5,691976,settled,Bengals,2.05,2026-12-27T01:02:23+00:00
 2026-12-26T21:32:21+00:00,7788307,Commanders vs. Vikings,Commanders vs. Vikings,sports v3,sports_fees_v3,1,Vikings,0.76,13,0.156,10.04,287116.31691,0.01,7.5,6888,open,,,
-2026-12-26T22:02:22+00:00,7788407,Bengals vs. Colts,Exact Margin: Colts by 1-6,sports v3,sports_fees_v3,NO,No,0.92,10,0.04,9.24,102.66,0.05,7.0,0,open,,,
+2026-12-26T22:02:22+00:00,7788407,Bengals vs. Colts,Exact Margin: Colts by 1-6,sports v3,sports_fees_v3,NO,No,0.92,10,0.04,9.24,102.66,0.05,7.0,0,settled,No,0.76,2026-12-27T01:17:20+00:00
 2026-12-26T23:02:22+00:00,7788148,Wizards vs. Cavaliers,Wizards vs. Cavaliers,sports v3,sports_fees_v3,1,Cavaliers,0.8,12,0.12,9.72,319.775,0.01,24.0,3089,open,,,
 2026-12-26T23:02:22+00:00,7788155,Hornets vs. Heat,Hornets vs. Heat,sports v3,sports_fees_v3,1,Heat,0.82,12,0.108,9.95,28.231712,0.01,24.0,7019,open,,,
 2026-12-26T23:02:22+00:00,7788156,Nets vs. Knicks,Nets vs. Knicks,sports v3,sports_fees_v3,1,Knicks,0.77,12,0.138,9.38,818.0,0.01,24.0,6103,open,,,

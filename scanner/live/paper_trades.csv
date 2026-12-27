@@ -779,3 +779,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-27T15:32:02+00:00,KXTSAW,KXTSAW-26DEC27,KXTSAW-26DEC27-A2.55,Will more than 2550000 people be **screened by the TSA** on average this week? | 2.55 million,YES,0.9,11,0.07,9.97,57.0,0.02,13.4,open,,,,,,,
 2026-12-27T15:32:02+00:00,KXRT,KXRT-ANG,KXRT-ANG-25,The Angry Birds Movie 3 Rotten Tomatoes score? | Above 25,YES,0.71,14,0.21,10.15,20.0,0.04,23.5,open,,,,,,,
 2026-12-27T16:02:00+00:00,KXRT,KXRT-JUM,KXRT-JUM-45,Jumanji: Open World Rotten Tomatoes score? | Above 45,NO,0.89,11,0.08,9.87,17.0,0.03,23.0,open,,,,,,,
+2026-12-27T16:47:00+00:00,KXRT,KXRT-MRI,KXRT-MRI-90,Mr. Irrelevant Rotten Tomatoes score? | Above 90,YES,0.83,12,0.12,10.08,560.0,0.02,22.2,open,,,,,,,

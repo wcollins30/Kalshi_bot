@@ -2377,7 +2377,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-26T00:17,2026-12-26T22:32,7782
 Polymarket favorite,Polymarket: sports v3,2026-12-26T00:17,2026-12-26T22:32,7782545,Virginia vs. Northwestern: O/U 62.5,1,Under,0.93,10,9.34,16.7,settled,Under,1,0.66
 Polymarket favorite,Polymarket: sports v3,2026-12-26T00:17,2026-12-27T01:02,7782549,Spread: James Madison (-20.5),1,Pittsburgh,0.83,12,10.06,18.7,settled,Pittsburgh,1,1.94
 Polymarket favorite,Polymarket: sports v3,2026-12-26T03:02,2026-12-27T01:02,7782546,James Madison vs. Pittsburgh,0,James Madison,0.7,14,10.01,16.0,settled,James Madison,1,3.99
-Polymarket favorite,Polymarket: sports v3,2026-12-26T03:32,,7761764,Grizzlies vs. Clippers,0,Grizzlies,0.75,13,9.91,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-26T03:32,2026-12-27T06:32,7761764,Grizzlies vs. Clippers,0,Grizzlies,0.75,13,9.91,24.0,settled,Grizzlies,1,3.09
 Polymarket favorite,Polymarket: sports v3,2026-12-26T03:48,2026-12-26T22:32,7782495,Spread: Virginia (-18.5),1,Northwestern,0.96,10,9.62,13.2,settled,Northwestern,1,0.38
 Polymarket favorite,Polymarket: sports v3,2026-12-26T04:02,2026-12-26T22:32,7782496,Spread: Virginia (-15.5),1,Northwestern,0.94,10,9.43,13.0,settled,Northwestern,1,0.57
 Polymarket favorite,Polymarket: sports v3,2026-12-26T04:02,2026-12-27T01:02,7782551,Spread: James Madison (-17.5),1,Pittsburgh,0.78,12,9.49,15.0,settled,Pittsburgh,1,2.51
@@ -2552,3 +2552,4 @@ Gas trader,Gas weekly,2026-12-27T06:01,,KXAAAGASW-26DEC28-3.3300,Above 3.3300,YE
 Favorite rule,Rain,2026-12-27T06:02,,KXRAIN-26DEC27-NOLA,"Will it rain in New Orleans on Dec 27, 2026?",YES,Rain,0.91,10,9.16,24.0,open,,,
 Polymarket favorite,Polymarket: politics,2026-12-27T06:02,,7536042,Will Radomir Saičić receive between 50% and 55% of the vote in the first round of the 2026 Serbian presidential election,NO,No,0.977,10,9.77,17.9,open,,,
 Favorite rule,Rain,2026-12-27T06:17,,KXRAIN-26DEC27-SDF,"Will it rain in Louisville on Dec 27, 2026?",NO,No rain,0.7,14,10.01,22.7,open,,,
+Favorite rule,Rain,2026-12-27T06:32,,KXRAIN-26DEC27-CHI,"Will it rain in Chicago on Dec 27, 2026?",YES,Rain,0.74,13,9.8,23.5,open,,,

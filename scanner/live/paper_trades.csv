@@ -770,3 +770,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-27T13:02:00+00:00,KXDIESELD,KXDIESELD-26DEC28,KXDIESELD-26DEC28-T4.875,"Will Diesel Price on December 28, 2026 be above $4.875?",YES,0.97,10,0.03,9.73,1000.0,0.02,15.9,open,,,,,,,
 2026-12-27T13:17:00+00:00,KXDIESELD,KXDIESELD-26DEC28,KXDIESELD-26DEC28-T4.900,"Will Diesel Price on December 28, 2026 be above $4.900?",NO,0.97,10,0.03,9.73,1000.0,0.02,15.7,open,,,,,,,
 2026-12-27T13:17:00+00:00,KXDIESELD,KXDIESELD-26DEC28,KXDIESELD-26DEC28-T4.895,"Will Diesel Price on December 28, 2026 be above $4.895?",NO,0.85,11,0.1,9.45,1000.99,0.04,15.7,open,,,,,,,
+2026-12-27T13:32:01+00:00,KXDIESELD,KXDIESELD-26DEC28,KXDIESELD-26DEC28-T4.890,"Will Diesel Price on December 28, 2026 be above $4.890?",NO,0.75,13,0.18,9.93,1000.99,0.04,15.4,open,,,,,,,

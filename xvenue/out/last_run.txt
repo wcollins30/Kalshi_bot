@@ -1,3 +1,3 @@
-2026-12-27T18:14+00:00 polymarket=19181 kalshi=15859 pairs=110 locked_edge>0=6
+2026-12-27T21:03+00:00 polymarket=19071 kalshi=13047 pairs=86 locked_edge>0=5
 sample kalshi: New England wins New England || Denver wins Denver || Tampa Bay wins Tampa Bay || Los Angeles R wins Los Angeles R || Los Angeles C wins Los Angeles C
-sample polymarket: Will Manchester United FC win on 2026-12-27? Manchester United FC || Will Manchester United FC vs. Nottingham Forest FC end in a draw? Draw (Manchest || Spread: Manchester United FC (-1.5) Manchester United FC (-1.5) || Spread: Manchester United FC (-2.5) Manchester United FC (-2.5) || Spread: Manchester United FC (-3.5) Manchester United FC (-3.5)
+sample polymarket: Spread: Jets (-1.5) Spread -1.5 || Spread: Jets (-2.5) Spread -2.5 || Spread: Jets (-3.5) Spread -3.5 || Spread: Jets (-4.5) Spread -4.5 || Spread: Jets (-5.5) Spread -5.5

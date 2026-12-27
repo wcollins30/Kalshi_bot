@@ -678,3 +678,5 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-27T16:02:16+00:00,demo,KXRT-JUM-45,no,0.89,11,pb-5ebc6ad74ad2ed8a42b4ef34,filled,,11.0,0.89,9.86,0.0,01a2b83d-0340-7dad-b2e6-0d93354b5869
 2026-12-27T16:47:14+00:00,demo,KXRT-MRI-90,yes,0.83,12,pb-2f30ca67924a5a88e4088685,filled,,12.0,0.83,10.08,0.0,01a2b866-3238-7673-bc16-d6d8fe9ed514
 2026-12-27T17:47:09+00:00,demo,KXTSAD-26DEC27-T3000000,no,0.88,11,pb-2b18783af089ba867a413216,no_fill,,0.0,0.0,0.0,,01a2b89d-0948-7128-af8f-9b5c65ef9e2b
+2026-12-27T18:02:10+00:00,demo,KXTRUMPAPPROVE-26DEC28-E37.9,no,0.98,10,pb-5531b265ee798e2cddb24a61,no_fill,,0.0,0.0,0.0,,01a2b8aa-c8d0-7e37-9edd-3faeaa09242a
+2026-12-27T18:02:10+00:00,demo,KXTRUMPAPPROVE-26DEC28-E37.5,no,0.98,10,pb-69fc841c2cbe65398e9dd6c8,no_fill,,0.0,0.0,0.0,,01a2b8aa-c8d0-78ba-9d54-9fe77a42acd1

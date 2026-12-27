@@ -1371,32 +1371,32 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-26T16:02:25+00:00,7782582,James Madison vs. Pittsburgh,James Madison vs. Pittsburgh: O/U 41.5,sports v3,sports_fees_v3,0,Over,0.72,13,0.182,9.54,13.29,0.03,3.0,0,settled,Over,3.46,2026-12-27T01:02:23+00:00
 2026-12-26T16:02:25+00:00,7782592,James Madison vs. Pittsburgh,James Madison vs. Pittsburgh: O/U 61.5,sports v3,sports_fees_v3,1,Under,0.79,12,0.126,9.61,1015.61,0.03,3.0,0,settled,Under,2.39,2026-12-27T01:02:23+00:00
 2026-12-26T16:02:25+00:00,7782595,James Madison vs. Pittsburgh,James Madison vs. Pittsburgh: O/U 67.5,sports v3,sports_fees_v3,1,Under,0.88,11,0.066,9.75,1274.54,0.03,3.0,0,settled,Under,1.25,2026-12-27T01:02:23+00:00
-2026-12-26T16:02:25+00:00,7782598,Illinois vs. North Carolina,Illinois vs. North Carolina,sports v3,sports_fees_v3,1,North Carolina,0.73,13,0.1755,9.67,431.28357,0.01,4.5,7509,open,,,
-2026-12-26T16:02:25+00:00,7782599,Illinois vs. North Carolina,Spread: Illinois (-14.5),sports v3,sports_fees_v3,1,North Carolina,0.96,10,0.02,9.62,3522.7,0.02,4.5,0,open,,,
-2026-12-26T16:02:25+00:00,7782600,Illinois vs. North Carolina,Spread: Illinois (-11.5),sports v3,sports_fees_v3,1,North Carolina,0.94,10,0.03,9.43,1007.56,0.03,4.5,0,open,,,
+2026-12-26T16:02:25+00:00,7782598,Illinois vs. North Carolina,Illinois vs. North Carolina,sports v3,sports_fees_v3,1,North Carolina,0.73,13,0.1755,9.67,431.28357,0.01,4.5,7509,settled,Illinois,-9.67,2026-12-27T02:02:19+00:00
+2026-12-26T16:02:25+00:00,7782599,Illinois vs. North Carolina,Spread: Illinois (-14.5),sports v3,sports_fees_v3,1,North Carolina,0.96,10,0.02,9.62,3522.7,0.02,4.5,0,settled,Illinois,-9.62,2026-12-27T02:02:19+00:00
+2026-12-26T16:02:25+00:00,7782600,Illinois vs. North Carolina,Spread: Illinois (-11.5),sports v3,sports_fees_v3,1,North Carolina,0.94,10,0.03,9.43,1007.56,0.03,4.5,0,settled,Illinois,-9.43,2026-12-27T02:02:19+00:00
 2026-12-26T16:32:25+00:00,7660104,"""Jumanji: Open World"" Opening Weekend Box Office?","Will ""Jumanji: Open World"" Opening Weekend Box Office be between 45m and 50m?",culture,culture_fees,NO,No,0.976,10,0.0024,9.76,14.07,0.05,19.5,4557,open,,,
 2026-12-26T16:47:25+00:00,7782562,James Madison vs. Pittsburgh,Spread: James Madison (-3.5),sports v3,sports_fees_v3,0,James Madison,0.7,14,0.21,10.01,2033.16,0.03,2.2,1463,settled,James Madison,3.99,2026-12-27T01:02:23+00:00
-2026-12-26T17:02:26+00:00,7782601,Illinois vs. North Carolina,Spread: Illinois (-10.5),sports v3,sports_fees_v3,1,North Carolina,0.93,10,0.035,9.34,1982.56,0.03,3.5,0,open,,,
+2026-12-26T17:02:26+00:00,7782601,Illinois vs. North Carolina,Spread: Illinois (-10.5),sports v3,sports_fees_v3,1,North Carolina,0.93,10,0.035,9.34,1982.56,0.03,3.5,0,settled,Illinois,-9.34,2026-12-27T02:02:19+00:00
 2026-12-26T17:17:23+00:00,7575416,"""Mr. Irrelevant"" Opening Weekend Box Office","Will ""Mr. Irrelevant"" Opening Weekend Box Office be between 10m and 12m?",culture,culture_fees,NO,No,0.71,14,0.0406,9.98,25.0,0.043,18.7,1206,open,,,
 2026-12-26T17:17:23+00:00,7660107,"""Jumanji: Open World"" Opening Weekend Box Office?","Will ""Jumanji: Open World"" Opening Weekend Box Office be between 60m and 65m?",culture,culture_fees,NO,No,0.7,14,0.042,9.84,16.471428,0.01,18.7,3264,open,,,
 2026-12-26T17:47:23+00:00,7782590,James Madison vs. Pittsburgh,James Madison vs. Pittsburgh: O/U 57.5,sports v3,sports_fees_v3,1,Under,0.73,13,0.1755,9.67,122.92,0.05,1.2,0,settled,Under,3.33,2026-12-27T01:02:23+00:00
-2026-12-26T18:02:26+00:00,7782603,Illinois vs. North Carolina,Spread: Illinois (-7.5),sports v3,sports_fees_v3,1,North Carolina,0.9,11,0.055,9.96,1605.76,0.03,2.5,0,open,,,
-2026-12-26T18:02:26+00:00,7782604,Illinois vs. North Carolina,Spread: Illinois (-4.5),sports v3,sports_fees_v3,1,North Carolina,0.85,11,0.0825,9.43,1197.22,0.03,2.5,25,open,,,
-2026-12-26T18:02:26+00:00,7782605,Illinois vs. North Carolina,Spread: Illinois (-2.5),sports v3,sports_fees_v3,1,North Carolina,0.78,12,0.132,9.49,1052.56,0.03,2.5,0,open,,,
-2026-12-26T18:02:26+00:00,7782606,Illinois vs. North Carolina,Spread: Illinois (-1.5),sports v3,sports_fees_v3,1,North Carolina,0.76,13,0.156,10.04,1052.56,0.03,2.5,0,open,,,
-2026-12-26T18:02:26+00:00,7782609,Illinois vs. North Carolina,Spread: North Carolina (-1.5),sports v3,sports_fees_v3,0,North Carolina,0.73,13,0.1755,9.67,1052.56,0.03,2.5,0,open,,,
-2026-12-26T18:02:26+00:00,7782610,Illinois vs. North Carolina,Spread: North Carolina (-2.5),sports v3,sports_fees_v3,0,North Carolina,0.7,14,0.21,10.01,1052.56,0.02,2.5,0,open,,,
-2026-12-26T18:02:26+00:00,7782623,Illinois vs. North Carolina,Spread: North Carolina (-16.5),sports v3,sports_fees_v3,1,Illinois,0.7,14,0.21,10.01,1052.56,0.02,2.5,896,open,,,
-2026-12-26T18:02:26+00:00,7782624,Illinois vs. North Carolina,Spread: North Carolina (-19.5),sports v3,sports_fees_v3,1,Illinois,0.77,12,0.138,9.38,12.56,0.03,2.5,0,open,,,
-2026-12-26T18:02:26+00:00,7782625,Illinois vs. North Carolina,Spread: North Carolina (-20.5),sports v3,sports_fees_v3,1,Illinois,0.79,12,0.126,9.61,1057.56,0.02,2.5,1199,open,,,
-2026-12-26T18:02:26+00:00,7782627,Illinois vs. North Carolina,Spread: North Carolina (-23.5),sports v3,sports_fees_v3,1,Illinois,0.85,11,0.0825,9.43,1052.56,0.02,2.5,0,open,,,
+2026-12-26T18:02:26+00:00,7782603,Illinois vs. North Carolina,Spread: Illinois (-7.5),sports v3,sports_fees_v3,1,North Carolina,0.9,11,0.055,9.96,1605.76,0.03,2.5,0,settled,Illinois,-9.96,2026-12-27T02:02:19+00:00
+2026-12-26T18:02:26+00:00,7782604,Illinois vs. North Carolina,Spread: Illinois (-4.5),sports v3,sports_fees_v3,1,North Carolina,0.85,11,0.0825,9.43,1197.22,0.03,2.5,25,settled,Illinois,-9.43,2026-12-27T02:02:19+00:00
+2026-12-26T18:02:26+00:00,7782605,Illinois vs. North Carolina,Spread: Illinois (-2.5),sports v3,sports_fees_v3,1,North Carolina,0.78,12,0.132,9.49,1052.56,0.03,2.5,0,settled,Illinois,-9.49,2026-12-27T02:02:19+00:00
+2026-12-26T18:02:26+00:00,7782606,Illinois vs. North Carolina,Spread: Illinois (-1.5),sports v3,sports_fees_v3,1,North Carolina,0.76,13,0.156,10.04,1052.56,0.03,2.5,0,settled,Illinois,-10.04,2026-12-27T02:02:19+00:00
+2026-12-26T18:02:26+00:00,7782609,Illinois vs. North Carolina,Spread: North Carolina (-1.5),sports v3,sports_fees_v3,0,North Carolina,0.73,13,0.1755,9.67,1052.56,0.03,2.5,0,settled,Illinois,-9.67,2026-12-27T02:02:19+00:00
+2026-12-26T18:02:26+00:00,7782610,Illinois vs. North Carolina,Spread: North Carolina (-2.5),sports v3,sports_fees_v3,0,North Carolina,0.7,14,0.21,10.01,1052.56,0.02,2.5,0,settled,Illinois,-10.01,2026-12-27T02:02:19+00:00
+2026-12-26T18:02:26+00:00,7782623,Illinois vs. North Carolina,Spread: North Carolina (-16.5),sports v3,sports_fees_v3,1,Illinois,0.7,14,0.21,10.01,1052.56,0.02,2.5,896,settled,Illinois,3.99,2026-12-27T02:02:19+00:00
+2026-12-26T18:02:26+00:00,7782624,Illinois vs. North Carolina,Spread: North Carolina (-19.5),sports v3,sports_fees_v3,1,Illinois,0.77,12,0.138,9.38,12.56,0.03,2.5,0,settled,Illinois,2.62,2026-12-27T02:02:19+00:00
+2026-12-26T18:02:26+00:00,7782625,Illinois vs. North Carolina,Spread: North Carolina (-20.5),sports v3,sports_fees_v3,1,Illinois,0.79,12,0.126,9.61,1057.56,0.02,2.5,1199,settled,Illinois,2.39,2026-12-27T02:02:19+00:00
+2026-12-26T18:02:26+00:00,7782627,Illinois vs. North Carolina,Spread: North Carolina (-23.5),sports v3,sports_fees_v3,1,Illinois,0.85,11,0.0825,9.43,1052.56,0.02,2.5,0,settled,Illinois,1.57,2026-12-27T02:02:19+00:00
 2026-12-26T18:02:26+00:00,7782629,Illinois vs. North Carolina,Illinois vs. North Carolina: O/U 27.5,sports v3,sports_fees_v3,0,Over,0.93,10,0.035,9.34,2927.7,0.03,2.5,1899,settled,Over,0.66,2026-12-27T01:47:21+00:00
 2026-12-26T18:02:26+00:00,7782635,Illinois vs. North Carolina,Illinois vs. North Carolina: O/U 39.5,sports v3,sports_fees_v3,0,Over,0.71,14,0.203,10.14,1030.92,0.02,2.5,0,settled,Over,3.86,2026-12-27T01:47:21+00:00
-2026-12-26T18:02:26+00:00,7782644,Illinois vs. North Carolina,Illinois vs. North Carolina: O/U 57.5,sports v3,sports_fees_v3,1,Under,0.79,12,0.126,9.61,3038.91,0.03,2.5,0,open,,,
-2026-12-26T18:02:26+00:00,7782647,Illinois vs. North Carolina,Illinois vs. North Carolina: O/U 63.5,sports v3,sports_fees_v3,1,Under,0.88,11,0.066,9.75,15.15,0.02,2.5,0,open,,,
+2026-12-26T18:02:26+00:00,7782644,Illinois vs. North Carolina,Illinois vs. North Carolina: O/U 57.5,sports v3,sports_fees_v3,1,Under,0.79,12,0.126,9.61,3038.91,0.03,2.5,0,settled,Under,2.39,2026-12-27T02:02:19+00:00
+2026-12-26T18:02:26+00:00,7782647,Illinois vs. North Carolina,Illinois vs. North Carolina: O/U 63.5,sports v3,sports_fees_v3,1,Under,0.88,11,0.066,9.75,15.15,0.02,2.5,0,settled,Under,1.25,2026-12-27T02:02:19+00:00
 2026-12-26T18:02:26+00:00,7782653,Marshall vs. Central Michigan,Spread: Marshall (-20.5),sports v3,sports_fees_v3,1,Central Michigan,0.87,11,0.0715,9.64,2453.56,0.02,4.5,0,open,,,
-2026-12-26T18:17:25+00:00,7782642,Illinois vs. North Carolina,Illinois vs. North Carolina: O/U 53.5,sports v3,sports_fees_v3,1,Under,0.7,14,0.21,10.01,62.0,0.05,2.2,0,open,,,
-2026-12-26T18:17:25+00:00,7782643,Illinois vs. North Carolina,Illinois vs. North Carolina: O/U 55.5,sports v3,sports_fees_v3,1,Under,0.76,13,0.156,10.04,18.0,0.03,2.2,0,open,,,
+2026-12-26T18:17:25+00:00,7782642,Illinois vs. North Carolina,Illinois vs. North Carolina: O/U 53.5,sports v3,sports_fees_v3,1,Under,0.7,14,0.21,10.01,62.0,0.05,2.2,0,settled,Under,3.99,2026-12-27T02:02:19+00:00
+2026-12-26T18:17:25+00:00,7782643,Illinois vs. North Carolina,Illinois vs. North Carolina: O/U 55.5,sports v3,sports_fees_v3,1,Under,0.76,13,0.156,10.04,18.0,0.03,2.2,0,settled,Under,2.96,2026-12-27T02:02:19+00:00
 2026-12-26T19:32:25+00:00,7782655,Marshall vs. Central Michigan,Spread: Marshall (-17.5),sports v3,sports_fees_v3,1,Central Michigan,0.79,12,0.126,9.61,1112.56,0.02,3.0,3222,open,,,
 2026-12-26T19:32:25+00:00,7782656,Marshall vs. Central Michigan,Spread: Marshall (-14.5),sports v3,sports_fees_v3,1,Central Michigan,0.75,13,0.1625,9.91,1112.56,0.03,3.0,1898,open,,,
 2026-12-26T19:32:25+00:00,7782669,Marshall vs. Central Michigan,Spread: Marshall (-0.5),sports v3,sports_fees_v3,0,Marshall,0.7,14,0.21,10.01,71.65,0.04,3.0,0,open,,,

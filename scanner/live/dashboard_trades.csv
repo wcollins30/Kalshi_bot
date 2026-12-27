@@ -2601,3 +2601,4 @@ Gas trader,Gas state change,2026-12-27T21:01,,KXAAAGASCDDE-26DEC28-SI,:: $3.1249
 Gas trader,Gas state change,2026-12-27T21:01,,KXAAAGASCDVA-26DEC28-LI,:: $3.2754/gal or more,NO,NO,0.98,10,9.82,,open,,,
 Gas trader,Gas state change,2026-12-27T21:16,,KXAAAGASCDNE-26DEC28-LI,:: $3.0290/gal or more,NO,NO,0.98,10,9.82,,open,,,
 Favorite rule,Rotten Tomatoes,2026-12-27T21:17,,KXRT-WER-80,Werwulf Rotten Tomatoes score? | Above 80,NO,NO,0.7,14,10.01,17.7,open,,,
+Gas trader,Gas daily (national),2026-12-27T22:01,,KXAAAGASD-26DEC28-3.3350,Above 3.3350,NO,NO,0.85,11,9.45,,open,,,

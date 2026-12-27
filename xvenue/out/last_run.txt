@@ -1,3 +1,3 @@
-2026-12-27T15:21+00:00 polymarket=20129 kalshi=15711 pairs=137 locked_edge>0=5
+2026-12-27T18:10+00:00 polymarket=19050 kalshi=15941 pairs=98 locked_edge>0=4
 sample kalshi: New England wins New England || Denver wins Denver || Tampa Bay wins Tampa Bay || Los Angeles R wins Los Angeles R || Los Angeles C wins Los Angeles C
-sample polymarket: Will Coventry City FC win on 2026-12-27? Coventry City FC || Will Coventry City FC vs. Chelsea FC end in a draw? Draw (Coventry City FC vs. C || Will Chelsea FC win on 2026-12-27? Chelsea FC || Will Gavin Newsom win the 2028 Democratic presidential nomination? Gavin Newsom || Will Alexandria Ocasio-Cortez win the 2028 Democratic presidential nomination? A
+sample polymarket: Will Manchester United FC win on 2026-12-27? Manchester United FC || Will Manchester United FC vs. Nottingham Forest FC end in a draw? Draw (Manchest || Will Nottingham Forest FC win on 2026-12-27? Nottingham Forest FC || Spread: Manchester United FC (-1.5) Manchester United FC (-1.5) || Spread: Manchester United FC (-2.5) Manchester United FC (-2.5)

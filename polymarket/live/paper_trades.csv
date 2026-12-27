@@ -1390,8 +1390,8 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-26T18:02:26+00:00,7782624,Illinois vs. North Carolina,Spread: North Carolina (-19.5),sports v3,sports_fees_v3,1,Illinois,0.77,12,0.138,9.38,12.56,0.03,2.5,0,open,,,
 2026-12-26T18:02:26+00:00,7782625,Illinois vs. North Carolina,Spread: North Carolina (-20.5),sports v3,sports_fees_v3,1,Illinois,0.79,12,0.126,9.61,1057.56,0.02,2.5,1199,open,,,
 2026-12-26T18:02:26+00:00,7782627,Illinois vs. North Carolina,Spread: North Carolina (-23.5),sports v3,sports_fees_v3,1,Illinois,0.85,11,0.0825,9.43,1052.56,0.02,2.5,0,open,,,
-2026-12-26T18:02:26+00:00,7782629,Illinois vs. North Carolina,Illinois vs. North Carolina: O/U 27.5,sports v3,sports_fees_v3,0,Over,0.93,10,0.035,9.34,2927.7,0.03,2.5,1899,open,,,
-2026-12-26T18:02:26+00:00,7782635,Illinois vs. North Carolina,Illinois vs. North Carolina: O/U 39.5,sports v3,sports_fees_v3,0,Over,0.71,14,0.203,10.14,1030.92,0.02,2.5,0,open,,,
+2026-12-26T18:02:26+00:00,7782629,Illinois vs. North Carolina,Illinois vs. North Carolina: O/U 27.5,sports v3,sports_fees_v3,0,Over,0.93,10,0.035,9.34,2927.7,0.03,2.5,1899,settled,Over,0.66,2026-12-27T01:47:21+00:00
+2026-12-26T18:02:26+00:00,7782635,Illinois vs. North Carolina,Illinois vs. North Carolina: O/U 39.5,sports v3,sports_fees_v3,0,Over,0.71,14,0.203,10.14,1030.92,0.02,2.5,0,settled,Over,3.86,2026-12-27T01:47:21+00:00
 2026-12-26T18:02:26+00:00,7782644,Illinois vs. North Carolina,Illinois vs. North Carolina: O/U 57.5,sports v3,sports_fees_v3,1,Under,0.79,12,0.126,9.61,3038.91,0.03,2.5,0,open,,,
 2026-12-26T18:02:26+00:00,7782647,Illinois vs. North Carolina,Illinois vs. North Carolina: O/U 63.5,sports v3,sports_fees_v3,1,Under,0.88,11,0.066,9.75,15.15,0.02,2.5,0,open,,,
 2026-12-26T18:02:26+00:00,7782653,Marshall vs. Central Michigan,Spread: Marshall (-20.5),sports v3,sports_fees_v3,1,Central Michigan,0.87,11,0.0715,9.64,2453.56,0.02,4.5,0,open,,,

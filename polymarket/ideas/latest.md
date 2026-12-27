@@ -1,4 +1,4 @@
-# Polymarket idea scan — 2026-12-27 18:09 UTC
+# Polymarket idea scan — 2026-12-27 18:14 UTC
 
 1671 events, 6971 open markets (politics, elections, world). Candidates only: each needs research before it's a bet.
 
@@ -6,12 +6,6 @@
 
 | Market | Favored side | Price | Spread | Days left | Liquidity | 24h vol | 1-week move |
 |---|---|---|---|---|---|---|---|
-| Will Donald Trump post 80-99 Truth Social posts from December 22 to December 29, 2026? | NO | 82c | 3c | 2 | $2,697 | $2,177 | +0c |
-| Will Elon Musk post 300-319 tweets from December 22 to December 29, 2026? | NO | 96c | 0c | 2 | $38,592 | $23,843 | -5c |
-| Will Elon Musk post 320-339 tweets from December 22 to December 29, 2026? | NO | 84c | 0c | 2 | $34,487 | $29,969 | +2c |
-| Will Elon Musk post 380-399 tweets from December 22 to December 29, 2026? | NO | 83c | 1c | 2 | $46,705 | $22,594 | +7c |
-| Will Elon Musk post 400-419 tweets from December 22 to December 29, 2026? | NO | 93c | 1c | 2 | $38,265 | $20,095 | +1c |
-| Will Elon Musk post 420-439 tweets from December 22 to December 29, 2026? | NO | 97c | 0c | 2 | $43,782 | $17,965 | -1c |
 | Will Elon Musk post 40-64 tweets from December 28 to December 30, 2026? | NO | 91c | 1c | 3 | $7,350 | $1,114 | +0c |
 | Will Elon Musk post 115-139 tweets from December 28 to December 30, 2026? | NO | 83c | 1c | 3 | $12,195 | $186 | +0c |
 | Will Elon Musk post 140-164 tweets from December 28 to December 30, 2026? | NO | 96c | 1c | 3 | $10,672 | $2,034 | +0c |
@@ -66,43 +60,49 @@
 | Harris's Democratic nomination odds dip to 3% by December 31? | NO | 96c | 0c | 4 | $25,783 | $188 | +1c |
 | Rubio's Republican nomination odds dip to 15% by December 31? | NO | 98c | 4c | 4 | $15,896 | $46 | -2c |
 | Democratic 2028 presidential odds hit 70% by December 31? | NO | 96c | 0c | 4 | $33,077 | $131 | +2c |
+| Aleksandar Vučić arrested by December 31, 2026? | NO | 98c | 2c | 4 | $14,780 | $1,231 | -2c |
+| Next Russia-Ukraine senior diplomatic meeting by December 31, 2026? | NO | 97c | 0c | 4 | $42,082 | $3,041 | -7c |
+| EU country blames Russia for new sabotage attack by December 31, 2026? | NO | 88c | 4c | 4 | $24,597 | $2,786 | -12c |
+| US imposes new sanctions on China by December 31, 2026? | YES | 95c | 4c | 4 | $4,443 | $853 | +66c |
+| Will Trump speak to Jensen Huang by December 31? | NO | 98c | 3c | 4 | $17,261 | $47 | -17c |
+| Russian missile or drone impact in an EU country by December 31, 2026? | NO | 87c | 3c | 4 | $7,646 | $16,023 | +4c |
 
 ## 2. Big recent moves (check the news behind them)
 
 | Market | Yes price | 1-day | 1-week | 24h vol | Days left |
 |---|---|---|---|---|---|
-| Will Export-control chip security become law this year? | 10c | -61c | -47c | $70,804 | 4.5 |
-| Will AI-chip export licensing become law this year? | 10c | -54c | -40c | $58,717 | 4.5 |
-| Houthis capture Taiz city by December 31? | 30c | -49c | +20c | $156,138 | 4.5 |
-| Will voter turnout in the first round of the 2026 Serbia presidential election be 40-45%? | 0c | -34c | -29c | $39,887 | 0.5 |
-| Will the Houthis successfully target shipping by December 31, 2026? | 91c | +32c | +30c | $14,944 | 4.5 |
-| Houthis capture Taiz city by January 31, 2027? | 79c | -10c | +48c | $14,036 | 35.5 |
+| Will Export-control chip security become law this year? | 10c | -61c | -47c | $70,804 | 4.4 |
+| Will AI-chip export licensing become law this year? | 10c | -54c | -40c | $58,717 | 4.4 |
+| Houthis capture Taiz city by December 31? | 30c | -49c | +20c | $156,138 | 4.4 |
+| Will voter turnout in the first round of the 2026 Serbia presidential election be 40-45%? | 0c | -34c | -29c | $39,887 | 0.4 |
+| Will the Houthis successfully target shipping by December 31, 2026? | 91c | +32c | +30c | $14,944 | 4.4 |
+| Houthis capture Taiz city by January 31, 2027? | 79c | -10c | +48c | $14,036 | 35.4 |
 | Cho Jung-tai announced resignation or removal by June 30, 2027? | 51c | -20c | -20c | $1,885 | 185.4 |
-| Will the Houthis successfully target shipping by January 31, 2027? | 95c | +14c | +21c | $5,444 | 35.5 |
-| Will the US federal government take a stake in Taiwan Semiconductor Manufacturing Company  | 6c | +2c | -46c | $6,334 | 369.5 |
+| Will the Houthis successfully target shipping by January 31, 2027? | 95c | +14c | +21c | $5,444 | 35.4 |
+| Will the US federal government take a stake in Taiwan Semiconductor Manufacturing Company  | 6c | +2c | -46c | $6,334 | 369.4 |
 | Will Elon Musk Testify to Congress about Epstein? | 2c | -12c | -24c | $1,020 | 185.4 |
-| Will the US federal government take a stake in Anduril Industries, Inc. by December 31, 20 | 11c | -2c | -40c | $1,731 | 369.5 |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | 62c | -13c | +18c | $6,120 | 19.5 |
-| Will Hezbollah target Israel by December 31, 2026? | 17c | +15c | +13c | $15,675 | 4.5 |
-| Will Elon Musk post 40-64 tweets from December 26 to December 28, 2026? | 30c | +20c | +0c | $36,528 | 1.0 |
+| Will the US federal government take a stake in Anduril Industries, Inc. by December 31, 20 | 11c | -2c | -40c | $1,731 | 369.4 |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | 62c | -13c | +18c | $6,120 | 19.4 |
+| Will Hezbollah target Israel by December 31, 2026? | 17c | +15c | +13c | $15,675 | 4.4 |
+| Will Elon Musk post 40-64 tweets from December 26 to December 28, 2026? | 30c | +20c | +0c | $36,528 | 0.9 |
 | Cho Jung-tai announced resignation or removal by March 31, 2027? | 41c | -16c | -10c | $6,107 | 94.4 |
-| Cho Jung-tai announced resignation or removal by December 31, 2027? | 66c | -12c | -16c | $8,845 | 369.5 |
-| Will Elon Musk post 340-359 tweets from December 22 to December 29, 2026? | 24c | +14c | +10c | $21,647 | 2.0 |
+| Cho Jung-tai announced resignation or removal by December 31, 2027? | 66c | -12c | -16c | $8,845 | 369.4 |
+| Will Elon Musk post 340-359 tweets from December 22 to December 29, 2026? | 24c | +14c | +10c | $21,647 | 1.9 |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | 94c | -2c | +33c | $3,891 | 551.4 |
-| Will no one replace Pete Hegseth as Secretary of Defense by December 31, 2027? | 48c | -14c | +9c | $1,138 | 369.5 |
-| Will Elon Musk post 90-114 tweets from December 26 to December 28, 2026? | 16c | -18c | +0c | $16,723 | 1.0 |
-| Will Donald Trump post 40-59 Truth Social posts from December 22 to December 29, 2026? | 21c | +18c | +0c | $3,270 | 2.0 |
-| Will the US federal government take a stake in Palantir Technologies Inc. by December 31,  | 11c | +0c | -36c | $5,465 | 369.5 |
-| Will the US federal government take a stake in Micron Technology, Inc. by December 31, 202 | 13c | -2c | -32c | $2,003 | 369.5 |
-| Will Donald Trump post 60-79 Truth Social posts from December 22 to December 29, 2026? | 50c | +6c | +24c | $2,012 | 2.0 |
-| Will 18+ ships transit the Strait of Hormuz week of December 21? | 62c | +12c | -10c | $1,258 | 0.5 |
-| Will Donald Trump post 80-99 Truth Social posts from December 22 to December 29, 2026? | 20c | -17c | +0c | $2,177 | 2.0 |
-| Will Elon Musk post 65-89 tweets from December 26 to December 28, 2026? | 50c | +16c | +0c | $13,279 | 1.0 |
-| Will Elon Musk post 115-139 tweets from December 26 to December 28, 2026? | 3c | -15c | +0c | $11,213 | 1.0 |
+| Will no one replace Pete Hegseth as Secretary of Defense by December 31, 2027? | 48c | -14c | +9c | $1,138 | 369.4 |
+| Will Elon Musk post 90-114 tweets from December 26 to December 28, 2026? | 16c | -18c | +0c | $16,723 | 0.9 |
+| Will Donald Trump post 40-59 Truth Social posts from December 22 to December 29, 2026? | 21c | +18c | +0c | $3,270 | 1.9 |
+| Will the US federal government take a stake in Palantir Technologies Inc. by December 31,  | 11c | +0c | -36c | $5,465 | 369.4 |
+| Will the US federal government take a stake in Micron Technology, Inc. by December 31, 202 | 13c | -2c | -32c | $2,003 | 369.4 |
+| Will Donald Trump post 60-79 Truth Social posts from December 22 to December 29, 2026? | 50c | +6c | +24c | $2,012 | 1.9 |
+| Will 18+ ships transit the Strait of Hormuz week of December 21? | 62c | +12c | -10c | $1,258 | 0.4 |
+| Will Donald Trump post 80-99 Truth Social posts from December 22 to December 29, 2026? | 20c | -17c | +0c | $2,177 | 1.9 |
+| Will Elon Musk post 65-89 tweets from December 26 to December 28, 2026? | 50c | +16c | +0c | $13,279 | 0.9 |
+| Will Elon Musk post 115-139 tweets from December 26 to December 28, 2026? | 3c | -15c | +0c | $11,213 | 0.9 |
 | Will voter turnout in the first round of the 2027 France presidential election be 76-78%? | 32c | +12c | +4c | $1,162 | 112.4 |
-| NATO downs another Russian drone by December 31? | 30c | -12c | -5c | $20,523 | 4.5 |
-| Will Elon Musk post 400-419 tweets from December 22 to December 29, 2026? | 8c | -12c | +1c | $20,095 | 2.0 |
-| Will Russia and Ukraine hold any diplomatic meeting by December 31, 2026? | 54c | +2c | -22c | $2,567 | 4.5 |
+| NATO downs another Russian drone by December 31? | 30c | -12c | -5c | $20,523 | 4.4 |
+| Will Elon Musk post 400-419 tweets from December 22 to December 29, 2026? | 8c | -12c | +1c | $20,095 | 1.9 |
+| Will Russia and Ukraine hold any diplomatic meeting by December 31, 2026? | 54c | +2c | -22c | $2,567 | 4.4 |
 
 ## 3. Multi-candidate markets whose prices don't add to $1
 
@@ -145,7 +145,7 @@ Sum of Yes asks below $1 = buying every Yes costs less than the guaranteed $1 pa
 
 | Market | Yes | Days left | Liquidity |
 |---|---|---|---|
-| Will there be no change in Fed interest rates after the January 2027 meeting? | 8c | 32 | $1,004,964 |
+| Will there be no change in Fed interest rates after the January 2027 meeting? | 8c | 31 | $1,004,964 |
 | Will Jean-Luc Mélenchon win the 2027 French presidential election? | 8c | 112 | $922,674 |
 | Will François Hollande win the 2027 French presidential election? | 5c | 112 | $584,040 |
 | Will the Fed decrease interest rates by 25 bps after the March 2027 meeting? | 3c | 80 | $173,990 |
@@ -164,10 +164,10 @@ Sum of Yes asks below $1 = buying every Yes costs less than the guaranteed $1 pa
 | Will Peter Obi win the 2027 Nigerian Presidential Election? | 10c | 20 | $28,659 |
 | Will the US strike 9 countries in 2026? | 12c | 4 | $27,986 |
 | Will Raphaël Glucksmann win the second-most votes in the first round of the 2027 French pr | 4c | 112 | $27,412 |
-| 250-254 votes for Hakeem Jeffries to be Speaker on first ballot? | 4c | 8 | $26,795 |
+| 250-254 votes for Hakeem Jeffries to be Speaker on first ballot? | 4c | 7 | $26,795 |
 | Will Susana Mendoza win the 2027 Chicago mayoral election? | 7c | 100 | $26,738 |
 | Will Viktor Orbán be the next Secretary-General of the United Nations? | 3c | 3 | $25,958 |
-| 260-264 votes for Hakeem Jeffries to be Speaker on first ballot? | 6c | 8 | $24,765 |
+| 260-264 votes for Hakeem Jeffries to be Speaker on first ballot? | 6c | 7 | $24,765 |
 | Will the next governing coalition of New Zealand include Labour + Green? | 3c | -50 | $23,430 |
 | Will between 188 and 189 Deputies vote “Yes” in Feijóo’s first investiture vote? | 9c | 94 | $23,283 |
 | Will Petteri Orpo be the next Prime Minister of Finland? | 3c | 112 | $19,647 |

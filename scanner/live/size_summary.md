@@ -1,6 +1,6 @@
 # Bet size test: what if the paper bets were bigger? (PAPER, data only)
 
-Updated 2026-12-27T18:17+00:00. Each paper bet is re-priced at $25/$50/$100 from the live order book.
+Updated 2026-12-27T18:32+00:00. Each paper bet is re-priced at $25/$50/$100 from the live order book.
 - **One-shot**: buy it all at once, walking up the book. **Split**: take at most half the best-price depth per 15-min check, only within 1c of the signal price, for up to ~2 hours.
 - Bets logged: 831 (49 open, 782 settled).
 
@@ -15,7 +15,7 @@ Updated 2026-12-27T18:17+00:00. Each paper bet is re-priced at $25/$50/$100 from
 | KXRAIN (storm filter) | 145 | $151 | +0.7c / 98% | 96% | +0.7c / 99% | 94% | +0.9c / 99% | 90% |
 | KXRT | 14 | $346 | +0.8c / 98% | 98% | +0.9c / 99% | 97% | +1.0c / 99% | 91% |
 | KXTRUMPACTD | 4 | $74 | +1.8c / 98% | 98% | +3.1c / 99% | 99% | +4.8c / 96% | 81% |
-| KXTRUMPAPPROVE | 142 | $47 | +0.6c / 98% | 97% | +0.8c / 98% | 95% | +1.3c / 95% | 86% |
+| KXTRUMPAPPROVE | 142 | $47 | +0.6c / 98% | 97% | +0.8c / 98% | 95% | +1.3c / 95% | 87% |
 | KXTSAD | 32 | $37 | +1.1c / 98% | 97% | +1.4c / 98% | 91% | +2.0c / 97% | 81% |
 | KXTSAW | 8 | $143 | +0.6c / 98% | 98% | +0.6c / 99% | 99% | +0.9c / 99% | 93% |
 | KXYTVIEWSW | 3 | $98 | +0.2c / 97% | 97% | +0.2c / 98% | 98% | +0.4c / 99% | 99% |
@@ -52,10 +52,10 @@ Only bets logged after Dec 5 with all three checkpoints (779 so far). 'late' ent
 
 | Rule | Bets | Won | P&L | Return |
 |---|---|---|---|---|
-| Current rule (ex Truth Social) | 733 | 659 | $+91.71 | +1.3% |
+| Current rule (ex Truth Social) | 734 | 659 | $+81.78 | +1.1% |
 | Price 80-95c only | 314 | 287 | $+75.42 | +2.5% |
-| Rain: 'no rain' only | 584 | 526 | $+51.87 | +0.9% |
-| One bet per event on clustered markets | 602 | 538 | $+100.82 | +1.7% |
+| Rain: 'no rain' only | 585 | 526 | $+41.94 | +0.7% |
+| One bet per event on clustered markets | 603 | 538 | $+90.89 | +1.6% |
 | All three filters | 197 | 177 | $+22.16 | +1.2% |
 
 Slip = average price paid above the signal price, in cents (the edge is only ~3-4c, so 1-2c of slip is a lot).

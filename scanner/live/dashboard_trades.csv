@@ -2493,7 +2493,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-26T19:32,2026-12-27T03:47,7782
 Polymarket favorite,Polymarket: sports v3,2026-12-26T19:32,2026-12-27T03:47,7782694,Marshall vs. Central Michigan: O/U 54.5,1,Under,0.78,12,9.49,3.0,settled,Over,0,-9.49
 Polymarket favorite,Polymarket: sports v3,2026-12-26T19:32,2026-12-27T04:02,7782697,Marshall vs. Central Michigan: O/U 60.5,1,Under,0.89,11,9.85,3.0,settled,Over,0,-9.85
 Polymarket favorite,Polymarket: sports v3,2026-12-26T19:32,2026-12-27T04:02,7782700,Marshall vs. Central Michigan: O/U 66.5,1,Under,0.96,10,9.62,3.0,settled,Under,1,0.38
-Polymarket favorite,Polymarket: sports v3,2026-12-26T19:32,,7788281,Cardinals vs. Saints,1,Saints,0.72,13,9.54,22.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-26T19:32,2026-12-27T21:32,7788281,Cardinals vs. Saints,1,Saints,0.72,13,9.54,22.5,settled,Saints,1,3.46
 Gas trader,Gas state change,2026-12-26T19:46,2026-12-27T09:46,KXAAAGASCDOR-26DEC27-LD,:: $3.7125/gal or less,NO,NO,0.92,10,9.26,,settled,no,1,0.74
 Polymarket favorite,Polymarket: sports v3,2026-12-26T19:47,2026-12-27T03:32,7782692,Marshall vs. Central Michigan: O/U 50.5,1,Under,0.71,14,10.14,2.7,settled,Over,0,-10.14
 Polymarket favorite,Polymarket: sports v3,2026-12-26T19:47,2026-12-27T04:02,7782698,Marshall vs. Central Michigan: O/U 62.5,1,Under,0.92,10,9.24,2.7,settled,Over,0,-9.24
@@ -2599,4 +2599,5 @@ Gas trader,Gas state change,2026-12-27T21:01,,KXAAAGASCDAR-26DEC28-LI,:: $2.8962
 Gas trader,Gas state change,2026-12-27T21:01,,KXAAAGASCDCA-26DEC28-LD,:: $5.1673/gal or less,NO,NO,0.93,10,9.35,,open,,,
 Gas trader,Gas state change,2026-12-27T21:01,,KXAAAGASCDDE-26DEC28-SI,:: $3.1249 to below $3.1349/gal,NO,NO,0.98,10,9.82,,open,,,
 Gas trader,Gas state change,2026-12-27T21:01,,KXAAAGASCDVA-26DEC28-LI,:: $3.2754/gal or more,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-27T21:16,,KXAAAGASCDNE-26DEC28-LI,:: $3.0290/gal or more,NO,NO,0.98,10,9.82,,open,,,
 Favorite rule,Rotten Tomatoes,2026-12-27T21:17,,KXRT-WER-80,Werwulf Rotten Tomatoes score? | Above 80,NO,NO,0.7,14,10.01,17.7,open,,,

@@ -1334,52 +1334,52 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-25T22:47:24+00:00,7782539,Virginia vs. Northwestern,Virginia vs. Northwestern: O/U 50.5,sports v3,sports_fees_v3,1,Under,0.72,13,0.182,9.54,1059.69,0.03,18.2,0,settled,Under,3.46,2026-12-26T22:32:22+00:00
 2026-12-26T00:17:20+00:00,7782542,Virginia vs. Northwestern,Virginia vs. Northwestern: O/U 56.5,sports v3,sports_fees_v3,1,Under,0.82,12,0.108,9.95,1053.9,0.02,16.7,25,settled,Under,2.05,2026-12-26T22:32:22+00:00
 2026-12-26T00:17:20+00:00,7782545,Virginia vs. Northwestern,Virginia vs. Northwestern: O/U 62.5,sports v3,sports_fees_v3,1,Under,0.93,10,0.035,9.34,1783.23,0.05,16.7,1757,settled,Under,0.66,2026-12-26T22:32:22+00:00
-2026-12-26T00:17:20+00:00,7782549,James Madison vs. Pittsburgh,Spread: James Madison (-20.5),sports v3,sports_fees_v3,1,Pittsburgh,0.83,12,0.102,10.06,1047.56,0.02,18.7,17,open,,,
-2026-12-26T03:02:21+00:00,7782546,James Madison vs. Pittsburgh,James Madison vs. Pittsburgh,sports v3,sports_fees_v3,0,James Madison,0.7,14,0.21,10.01,11667.69,0.01,16.0,5775,open,,,
+2026-12-26T00:17:20+00:00,7782549,James Madison vs. Pittsburgh,Spread: James Madison (-20.5),sports v3,sports_fees_v3,1,Pittsburgh,0.83,12,0.102,10.06,1047.56,0.02,18.7,17,settled,Pittsburgh,1.94,2026-12-27T01:02:23+00:00
+2026-12-26T03:02:21+00:00,7782546,James Madison vs. Pittsburgh,James Madison vs. Pittsburgh,sports v3,sports_fees_v3,0,James Madison,0.7,14,0.21,10.01,11667.69,0.01,16.0,5775,settled,James Madison,3.99,2026-12-27T01:02:23+00:00
 2026-12-26T03:32:21+00:00,7761764,Grizzlies vs. Clippers,Grizzlies vs. Clippers,sports v3,sports_fees_v3,0,Grizzlies,0.75,13,0.1625,9.91,3144.753336,0.01,24.0,4272,open,,,
 2026-12-26T03:48:11+00:00,7782495,Virginia vs. Northwestern,Spread: Virginia (-18.5),sports v3,sports_fees_v3,1,Northwestern,0.96,10,0.02,9.62,708.56,0.05,13.2,0,settled,Northwestern,0.38,2026-12-26T22:32:22+00:00
 2026-12-26T04:02:19+00:00,7782496,Virginia vs. Northwestern,Spread: Virginia (-15.5),sports v3,sports_fees_v3,1,Northwestern,0.94,10,0.03,9.43,10032.56,0.05,13.0,0,settled,Northwestern,0.57,2026-12-26T22:32:22+00:00
-2026-12-26T04:02:19+00:00,7782551,James Madison vs. Pittsburgh,Spread: James Madison (-17.5),sports v3,sports_fees_v3,1,Pittsburgh,0.78,12,0.132,9.49,1309.56,0.02,15.0,0,open,,,
-2026-12-26T04:02:19+00:00,7782552,James Madison vs. Pittsburgh,Spread: James Madison (-14.5),sports v3,sports_fees_v3,1,Pittsburgh,0.73,13,0.1755,9.67,1045.44,0.02,15.0,0,open,,,
-2026-12-26T04:02:19+00:00,7782567,James Madison vs. Pittsburgh,Spread: Pittsburgh (-1.5),sports v3,sports_fees_v3,1,James Madison,0.71,14,0.203,10.14,1047.56,0.02,15.0,0,open,,,
-2026-12-26T04:02:19+00:00,7782568,James Madison vs. Pittsburgh,Spread: Pittsburgh (-2.5),sports v3,sports_fees_v3,1,James Madison,0.73,13,0.1755,9.67,1047.56,0.02,15.0,0,open,,,
-2026-12-26T04:02:19+00:00,7782569,James Madison vs. Pittsburgh,Spread: Pittsburgh (-3.5),sports v3,sports_fees_v3,1,James Madison,0.78,12,0.132,9.49,1047.56,0.02,15.0,0,open,,,
-2026-12-26T04:02:19+00:00,7782570,James Madison vs. Pittsburgh,Spread: Pittsburgh (-4.5),sports v3,sports_fees_v3,1,James Madison,0.79,12,0.126,9.61,26.8,0.02,15.0,0,open,,,
-2026-12-26T04:02:19+00:00,7782571,James Madison vs. Pittsburgh,Spread: Pittsburgh (-6.5),sports v3,sports_fees_v3,1,James Madison,0.83,12,0.102,10.06,1047.56,0.02,15.0,0,open,,,
-2026-12-26T04:02:19+00:00,7782572,James Madison vs. Pittsburgh,Spread: Pittsburgh (-9.5),sports v3,sports_fees_v3,1,James Madison,0.89,11,0.0605,9.85,1047.56,0.03,15.0,0,open,,,
-2026-12-26T04:02:19+00:00,7782573,James Madison vs. Pittsburgh,Spread: Pittsburgh (-10.5),sports v3,sports_fees_v3,1,James Madison,0.9,11,0.055,9.96,1047.56,0.02,15.0,0,open,,,
-2026-12-26T04:02:19+00:00,7782575,James Madison vs. Pittsburgh,Spread: Pittsburgh (-13.5),sports v3,sports_fees_v3,1,James Madison,0.94,10,0.03,9.43,4088.6,0.02,15.0,0,open,,,
-2026-12-26T04:02:19+00:00,7782576,James Madison vs. Pittsburgh,Spread: Pittsburgh (-16.5),sports v3,sports_fees_v3,1,James Madison,0.95,10,0.025,9.53,1268.56,0.03,15.0,0,open,,,
-2026-12-26T04:02:19+00:00,7782577,James Madison vs. Pittsburgh,James Madison vs. Pittsburgh: O/U 31.5,sports v3,sports_fees_v3,0,Over,0.92,10,0.04,9.24,1766.16,0.03,15.0,0,open,,,
-2026-12-26T04:17:18+00:00,7782580,James Madison vs. Pittsburgh,James Madison vs. Pittsburgh: O/U 37.5,sports v3,sports_fees_v3,0,Over,0.84,11,0.088,9.33,1048.64,0.03,14.7,0,open,,,
+2026-12-26T04:02:19+00:00,7782551,James Madison vs. Pittsburgh,Spread: James Madison (-17.5),sports v3,sports_fees_v3,1,Pittsburgh,0.78,12,0.132,9.49,1309.56,0.02,15.0,0,settled,Pittsburgh,2.51,2026-12-27T01:02:23+00:00
+2026-12-26T04:02:19+00:00,7782552,James Madison vs. Pittsburgh,Spread: James Madison (-14.5),sports v3,sports_fees_v3,1,Pittsburgh,0.73,13,0.1755,9.67,1045.44,0.02,15.0,0,settled,Pittsburgh,3.33,2026-12-27T01:02:23+00:00
+2026-12-26T04:02:19+00:00,7782567,James Madison vs. Pittsburgh,Spread: Pittsburgh (-1.5),sports v3,sports_fees_v3,1,James Madison,0.71,14,0.203,10.14,1047.56,0.02,15.0,0,settled,James Madison,3.86,2026-12-27T01:02:23+00:00
+2026-12-26T04:02:19+00:00,7782568,James Madison vs. Pittsburgh,Spread: Pittsburgh (-2.5),sports v3,sports_fees_v3,1,James Madison,0.73,13,0.1755,9.67,1047.56,0.02,15.0,0,settled,James Madison,3.33,2026-12-27T01:02:23+00:00
+2026-12-26T04:02:19+00:00,7782569,James Madison vs. Pittsburgh,Spread: Pittsburgh (-3.5),sports v3,sports_fees_v3,1,James Madison,0.78,12,0.132,9.49,1047.56,0.02,15.0,0,settled,James Madison,2.51,2026-12-27T01:02:23+00:00
+2026-12-26T04:02:19+00:00,7782570,James Madison vs. Pittsburgh,Spread: Pittsburgh (-4.5),sports v3,sports_fees_v3,1,James Madison,0.79,12,0.126,9.61,26.8,0.02,15.0,0,settled,James Madison,2.39,2026-12-27T01:02:23+00:00
+2026-12-26T04:02:19+00:00,7782571,James Madison vs. Pittsburgh,Spread: Pittsburgh (-6.5),sports v3,sports_fees_v3,1,James Madison,0.83,12,0.102,10.06,1047.56,0.02,15.0,0,settled,James Madison,1.94,2026-12-27T01:02:23+00:00
+2026-12-26T04:02:19+00:00,7782572,James Madison vs. Pittsburgh,Spread: Pittsburgh (-9.5),sports v3,sports_fees_v3,1,James Madison,0.89,11,0.0605,9.85,1047.56,0.03,15.0,0,settled,James Madison,1.15,2026-12-27T01:02:23+00:00
+2026-12-26T04:02:19+00:00,7782573,James Madison vs. Pittsburgh,Spread: Pittsburgh (-10.5),sports v3,sports_fees_v3,1,James Madison,0.9,11,0.055,9.96,1047.56,0.02,15.0,0,settled,James Madison,1.04,2026-12-27T01:02:23+00:00
+2026-12-26T04:02:19+00:00,7782575,James Madison vs. Pittsburgh,Spread: Pittsburgh (-13.5),sports v3,sports_fees_v3,1,James Madison,0.94,10,0.03,9.43,4088.6,0.02,15.0,0,settled,James Madison,0.57,2026-12-27T01:02:23+00:00
+2026-12-26T04:02:19+00:00,7782576,James Madison vs. Pittsburgh,Spread: Pittsburgh (-16.5),sports v3,sports_fees_v3,1,James Madison,0.95,10,0.025,9.53,1268.56,0.03,15.0,0,settled,James Madison,0.48,2026-12-27T01:02:23+00:00
+2026-12-26T04:02:19+00:00,7782577,James Madison vs. Pittsburgh,James Madison vs. Pittsburgh: O/U 31.5,sports v3,sports_fees_v3,0,Over,0.92,10,0.04,9.24,1766.16,0.03,15.0,0,settled,Over,0.76,2026-12-27T01:02:23+00:00
+2026-12-26T04:17:18+00:00,7782580,James Madison vs. Pittsburgh,James Madison vs. Pittsburgh: O/U 37.5,sports v3,sports_fees_v3,0,Over,0.84,11,0.088,9.33,1048.64,0.03,14.7,0,settled,Over,1.67,2026-12-27T01:02:23+00:00
 2026-12-26T05:02:27+00:00,7492168,Israel military action against Lebanon on...?,Israel military action against Lebanon on December 26?,no fee,,YES,Yes,0.85,11,0.0,9.35,103.9,0.01,23.9,177,settled,Yes,1.65,2026-12-26T22:02:22+00:00
-2026-12-26T05:17:22+00:00,7782564,James Madison vs. Pittsburgh,Spread: James Madison (-1.5),sports v3,sports_fees_v3,0,James Madison,0.7,14,0.21,10.01,1007.56,0.03,13.7,0,open,,,
+2026-12-26T05:17:22+00:00,7782564,James Madison vs. Pittsburgh,Spread: James Madison (-1.5),sports v3,sports_fees_v3,0,James Madison,0.7,14,0.21,10.01,1007.56,0.03,13.7,0,settled,James Madison,3.99,2026-12-27T01:02:23+00:00
 2026-12-26T06:09:17+00:00,7782532,Virginia vs. Northwestern,Virginia vs. Northwestern: O/U 36.5,sports v3,sports_fees_v3,0,Over,0.72,13,0.182,9.54,95.25,0.04,10.8,0,settled,Under,-9.54,2026-12-26T22:32:22+00:00
 2026-12-26T06:17:23+00:00,7782504,Virginia vs. Northwestern,Spread: Virginia (-3.5),sports v3,sports_fees_v3,1,Northwestern,0.7,14,0.21,10.01,1818.05,0.04,10.7,0,settled,Northwestern,3.99,2026-12-26T22:32:22+00:00
-2026-12-26T06:47:25+00:00,7782565,James Madison vs. Pittsburgh,Spread: James Madison (-0.5),sports v3,sports_fees_v3,0,James Madison,0.73,13,0.1755,9.67,39.0,0.03,12.2,0,open,,,
-2026-12-26T07:47:24+00:00,7782563,James Madison vs. Pittsburgh,Spread: James Madison (-2.5),sports v3,sports_fees_v3,0,James Madison,0.7,14,0.21,10.01,1984.56,0.02,11.2,0,open,,,
-2026-12-26T07:47:24+00:00,7782574,James Madison vs. Pittsburgh,Spread: Pittsburgh (-12.5),sports v3,sports_fees_v3,1,James Madison,0.94,10,0.03,9.43,115.42,0.04,11.2,0,open,,,
-2026-12-26T09:02:25+00:00,7782566,James Madison vs. Pittsburgh,Spread: Pittsburgh (-0.5),sports v3,sports_fees_v3,1,James Madison,0.74,13,0.169,9.79,104.0,0.04,10.0,0,open,,,
+2026-12-26T06:47:25+00:00,7782565,James Madison vs. Pittsburgh,Spread: James Madison (-0.5),sports v3,sports_fees_v3,0,James Madison,0.73,13,0.1755,9.67,39.0,0.03,12.2,0,settled,James Madison,3.33,2026-12-27T01:02:23+00:00
+2026-12-26T07:47:24+00:00,7782563,James Madison vs. Pittsburgh,Spread: James Madison (-2.5),sports v3,sports_fees_v3,0,James Madison,0.7,14,0.21,10.01,1984.56,0.02,11.2,0,settled,James Madison,3.99,2026-12-27T01:02:23+00:00
+2026-12-26T07:47:24+00:00,7782574,James Madison vs. Pittsburgh,Spread: Pittsburgh (-12.5),sports v3,sports_fees_v3,1,James Madison,0.94,10,0.03,9.43,115.42,0.04,11.2,0,settled,James Madison,0.57,2026-12-27T01:02:23+00:00
+2026-12-26T09:02:25+00:00,7782566,James Madison vs. Pittsburgh,Spread: Pittsburgh (-0.5),sports v3,sports_fees_v3,1,James Madison,0.74,13,0.169,9.79,104.0,0.04,10.0,0,settled,James Madison,3.21,2026-12-27T01:02:23+00:00
 2026-12-26T12:02:22+00:00,7575414,"""Mr. Irrelevant"" Opening Weekend Box Office","Will ""Mr. Irrelevant"" Opening Weekend Box Office be between 6m and 8m?",culture,culture_fees,NO,No,0.949,10,0.0051,9.5,19.94,0.024,24.0,363,open,,,
 2026-12-26T12:02:22+00:00,7660105,"""Jumanji: Open World"" Opening Weekend Box Office?","Will ""Jumanji: Open World"" Opening Weekend Box Office be between 50m and 55m?",culture,culture_fees,NO,No,0.84,11,0.0176,9.26,12.0,0.04,24.0,7102,open,,,
 2026-12-26T12:02:22+00:00,7660108,"""Jumanji: Open World"" Opening Weekend Box Office?","Will ""Jumanji: Open World"" Opening Weekend Box Office be at least 65m?",culture,culture_fees,NO,No,0.87,11,0.0143,9.58,135.5,0.01,24.0,10389,open,,,
 2026-12-26T12:02:22+00:00,7678724,"""Werwulf"" Opening Weekend Box Office?","Will ""Werwulf"" Opening Weekend Box Office be between 16m and 20m?",culture,culture_fees,YES,Yes,0.74,13,0.0338,9.65,49.99,0.03,24.0,1177,open,,,
 2026-12-26T12:02:22+00:00,7678725,"""Werwulf"" Opening Weekend Box Office?","Will ""Werwulf"" Opening Weekend Box Office be between 20m and 24m?",culture,culture_fees,NO,No,0.76,13,0.0312,9.91,20.0,0.03,24.0,1233,open,,,
-2026-12-26T12:02:22+00:00,7782548,James Madison vs. Pittsburgh,Spread: James Madison (-21.5),sports v3,sports_fees_v3,1,Pittsburgh,0.84,11,0.088,9.33,12.31,0.05,7.0,5,open,,,
+2026-12-26T12:02:22+00:00,7782548,James Madison vs. Pittsburgh,Spread: James Madison (-21.5),sports v3,sports_fees_v3,1,Pittsburgh,0.84,11,0.088,9.33,12.31,0.05,7.0,5,settled,Pittsburgh,1.67,2026-12-27T01:02:23+00:00
 2026-12-26T13:32:23+00:00,7782519,Virginia vs. Northwestern,Spread: Northwestern (-12.5),sports v3,sports_fees_v3,1,Virginia,0.79,12,0.126,9.61,100.22,0.04,3.5,0,settled,Virginia,2.39,2026-12-26T22:32:22+00:00
 2026-12-26T14:17:23+00:00,7782528,Virginia vs. Northwestern,Virginia vs. Northwestern: O/U 28.5,sports v3,sports_fees_v3,0,Over,0.89,11,0.0605,9.85,22.9,0.04,2.7,0,settled,Over,1.15,2026-12-26T22:32:22+00:00
-2026-12-26T16:02:25+00:00,7782582,James Madison vs. Pittsburgh,James Madison vs. Pittsburgh: O/U 41.5,sports v3,sports_fees_v3,0,Over,0.72,13,0.182,9.54,13.29,0.03,3.0,0,open,,,
-2026-12-26T16:02:25+00:00,7782592,James Madison vs. Pittsburgh,James Madison vs. Pittsburgh: O/U 61.5,sports v3,sports_fees_v3,1,Under,0.79,12,0.126,9.61,1015.61,0.03,3.0,0,open,,,
-2026-12-26T16:02:25+00:00,7782595,James Madison vs. Pittsburgh,James Madison vs. Pittsburgh: O/U 67.5,sports v3,sports_fees_v3,1,Under,0.88,11,0.066,9.75,1274.54,0.03,3.0,0,open,,,
+2026-12-26T16:02:25+00:00,7782582,James Madison vs. Pittsburgh,James Madison vs. Pittsburgh: O/U 41.5,sports v3,sports_fees_v3,0,Over,0.72,13,0.182,9.54,13.29,0.03,3.0,0,settled,Over,3.46,2026-12-27T01:02:23+00:00
+2026-12-26T16:02:25+00:00,7782592,James Madison vs. Pittsburgh,James Madison vs. Pittsburgh: O/U 61.5,sports v3,sports_fees_v3,1,Under,0.79,12,0.126,9.61,1015.61,0.03,3.0,0,settled,Under,2.39,2026-12-27T01:02:23+00:00
+2026-12-26T16:02:25+00:00,7782595,James Madison vs. Pittsburgh,James Madison vs. Pittsburgh: O/U 67.5,sports v3,sports_fees_v3,1,Under,0.88,11,0.066,9.75,1274.54,0.03,3.0,0,settled,Under,1.25,2026-12-27T01:02:23+00:00
 2026-12-26T16:02:25+00:00,7782598,Illinois vs. North Carolina,Illinois vs. North Carolina,sports v3,sports_fees_v3,1,North Carolina,0.73,13,0.1755,9.67,431.28357,0.01,4.5,7509,open,,,
 2026-12-26T16:02:25+00:00,7782599,Illinois vs. North Carolina,Spread: Illinois (-14.5),sports v3,sports_fees_v3,1,North Carolina,0.96,10,0.02,9.62,3522.7,0.02,4.5,0,open,,,
 2026-12-26T16:02:25+00:00,7782600,Illinois vs. North Carolina,Spread: Illinois (-11.5),sports v3,sports_fees_v3,1,North Carolina,0.94,10,0.03,9.43,1007.56,0.03,4.5,0,open,,,
 2026-12-26T16:32:25+00:00,7660104,"""Jumanji: Open World"" Opening Weekend Box Office?","Will ""Jumanji: Open World"" Opening Weekend Box Office be between 45m and 50m?",culture,culture_fees,NO,No,0.976,10,0.0024,9.76,14.07,0.05,19.5,4557,open,,,
-2026-12-26T16:47:25+00:00,7782562,James Madison vs. Pittsburgh,Spread: James Madison (-3.5),sports v3,sports_fees_v3,0,James Madison,0.7,14,0.21,10.01,2033.16,0.03,2.2,1463,open,,,
+2026-12-26T16:47:25+00:00,7782562,James Madison vs. Pittsburgh,Spread: James Madison (-3.5),sports v3,sports_fees_v3,0,James Madison,0.7,14,0.21,10.01,2033.16,0.03,2.2,1463,settled,James Madison,3.99,2026-12-27T01:02:23+00:00
 2026-12-26T17:02:26+00:00,7782601,Illinois vs. North Carolina,Spread: Illinois (-10.5),sports v3,sports_fees_v3,1,North Carolina,0.93,10,0.035,9.34,1982.56,0.03,3.5,0,open,,,
 2026-12-26T17:17:23+00:00,7575416,"""Mr. Irrelevant"" Opening Weekend Box Office","Will ""Mr. Irrelevant"" Opening Weekend Box Office be between 10m and 12m?",culture,culture_fees,NO,No,0.71,14,0.0406,9.98,25.0,0.043,18.7,1206,open,,,
 2026-12-26T17:17:23+00:00,7660107,"""Jumanji: Open World"" Opening Weekend Box Office?","Will ""Jumanji: Open World"" Opening Weekend Box Office be between 60m and 65m?",culture,culture_fees,NO,No,0.7,14,0.042,9.84,16.471428,0.01,18.7,3264,open,,,
-2026-12-26T17:47:23+00:00,7782590,James Madison vs. Pittsburgh,James Madison vs. Pittsburgh: O/U 57.5,sports v3,sports_fees_v3,1,Under,0.73,13,0.1755,9.67,122.92,0.05,1.2,0,open,,,
+2026-12-26T17:47:23+00:00,7782590,James Madison vs. Pittsburgh,James Madison vs. Pittsburgh: O/U 57.5,sports v3,sports_fees_v3,1,Under,0.73,13,0.1755,9.67,122.92,0.05,1.2,0,settled,Under,3.33,2026-12-27T01:02:23+00:00
 2026-12-26T18:02:26+00:00,7782603,Illinois vs. North Carolina,Spread: Illinois (-7.5),sports v3,sports_fees_v3,1,North Carolina,0.9,11,0.055,9.96,1605.76,0.03,2.5,0,open,,,
 2026-12-26T18:02:26+00:00,7782604,Illinois vs. North Carolina,Spread: Illinois (-4.5),sports v3,sports_fees_v3,1,North Carolina,0.85,11,0.0825,9.43,1197.22,0.03,2.5,25,open,,,
 2026-12-26T18:02:26+00:00,7782605,Illinois vs. North Carolina,Spread: Illinois (-2.5),sports v3,sports_fees_v3,1,North Carolina,0.78,12,0.132,9.49,1052.56,0.03,2.5,0,open,,,
@@ -1421,7 +1421,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-26T20:02:24+00:00,7782670,Marshall vs. Central Michigan,Spread: Central Michigan (-0.5),sports v3,sports_fees_v3,1,Marshall,0.7,14,0.21,10.01,16.25,0.04,2.5,0,open,,,
 2026-12-26T20:32:23+00:00,7782696,Marshall vs. Central Michigan,Marshall vs. Central Michigan: O/U 58.5,sports v3,sports_fees_v3,1,Under,0.87,11,0.0715,9.64,221.0,0.05,2.0,0,open,,,
 2026-12-26T21:32:21+00:00,7788142,Thunder vs. Rockets,Thunder vs. Rockets,sports v3,sports_fees_v3,1,Rockets,0.71,14,0.203,10.14,449.29,0.01,23.0,2313,open,,,
-2026-12-26T21:32:21+00:00,7788306,Bengals vs. Colts,Bengals vs. Colts,sports v3,sports_fees_v3,0,Bengals,0.82,12,0.108,9.95,73078.659397,0.01,7.5,691976,open,,,
+2026-12-26T21:32:21+00:00,7788306,Bengals vs. Colts,Bengals vs. Colts,sports v3,sports_fees_v3,0,Bengals,0.82,12,0.108,9.95,73078.659397,0.01,7.5,691976,settled,Bengals,2.05,2026-12-27T01:02:23+00:00
 2026-12-26T21:32:21+00:00,7788307,Commanders vs. Vikings,Commanders vs. Vikings,sports v3,sports_fees_v3,1,Vikings,0.76,13,0.156,10.04,287116.31691,0.01,7.5,6888,open,,,
 2026-12-26T22:02:22+00:00,7788407,Bengals vs. Colts,Exact Margin: Colts by 1-6,sports v3,sports_fees_v3,NO,No,0.92,10,0.04,9.24,102.66,0.05,7.0,0,open,,,
 2026-12-26T23:02:22+00:00,7788148,Wizards vs. Cavaliers,Wizards vs. Cavaliers,sports v3,sports_fees_v3,1,Cavaliers,0.8,12,0.12,9.72,319.775,0.01,24.0,3089,open,,,

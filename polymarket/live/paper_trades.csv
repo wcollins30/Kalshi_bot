@@ -1420,7 +1420,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-26T19:47:25+00:00,7782698,Marshall vs. Central Michigan,Marshall vs. Central Michigan: O/U 62.5,sports v3,sports_fees_v3,1,Under,0.92,10,0.04,9.24,344.24,0.05,2.7,0,settled,Over,-9.24,2026-12-27T04:02:19+00:00
 2026-12-26T20:02:24+00:00,7782670,Marshall vs. Central Michigan,Spread: Central Michigan (-0.5),sports v3,sports_fees_v3,1,Marshall,0.7,14,0.21,10.01,16.25,0.04,2.5,0,settled,Marshall,3.99,2026-12-27T04:17:19+00:00
 2026-12-26T20:32:23+00:00,7782696,Marshall vs. Central Michigan,Marshall vs. Central Michigan: O/U 58.5,sports v3,sports_fees_v3,1,Under,0.87,11,0.0715,9.64,221.0,0.05,2.0,0,settled,Over,-9.64,2026-12-27T04:17:19+00:00
-2026-12-26T21:32:21+00:00,7788142,Thunder vs. Rockets,Thunder vs. Rockets,sports v3,sports_fees_v3,1,Rockets,0.71,14,0.203,10.14,449.29,0.01,23.0,2313,open,,,
+2026-12-26T21:32:21+00:00,7788142,Thunder vs. Rockets,Thunder vs. Rockets,sports v3,sports_fees_v3,1,Rockets,0.71,14,0.203,10.14,449.29,0.01,23.0,2313,settled,Thunder,-10.14,2026-12-27T23:32:31+00:00
 2026-12-26T21:32:21+00:00,7788306,Bengals vs. Colts,Bengals vs. Colts,sports v3,sports_fees_v3,0,Bengals,0.82,12,0.108,9.95,73078.659397,0.01,7.5,691976,settled,Bengals,2.05,2026-12-27T01:02:23+00:00
 2026-12-26T21:32:21+00:00,7788307,Commanders vs. Vikings,Commanders vs. Vikings,sports v3,sports_fees_v3,1,Vikings,0.76,13,0.156,10.04,287116.31691,0.01,7.5,6888,settled,Commanders,-10.04,2026-12-27T04:32:19+00:00
 2026-12-26T22:02:22+00:00,7788407,Bengals vs. Colts,Exact Margin: Colts by 1-6,sports v3,sports_fees_v3,NO,No,0.92,10,0.04,9.24,102.66,0.05,7.0,0,settled,No,0.76,2026-12-27T01:17:20+00:00
@@ -1447,3 +1447,4 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-27T23:02:34+00:00,7808646,Stonehill Skyhawks vs. New Hampshire Wildcats (W),Stonehill Skyhawks vs. New Hampshire Wildcats (W),sports v3,sports_fees_v3,1,New Hampshire Wildcats,0.86,11,0.077,9.54,133.86,0.03,22.0,1,open,,,
 2026-12-27T23:02:34+00:00,7808674,Syracuse Orange vs. Duke Blue Devils (W),Syracuse Orange vs. Duke Blue Devils (W),sports v3,sports_fees_v3,1,Duke Blue Devils,0.95,10,0.025,9.53,22.0,0.04,24.0,30,open,,,
 2026-12-27T23:02:34+00:00,7808706,Vermont Catamounts vs. Dartmouth Big Green (W),Vermont Catamounts vs. Dartmouth Big Green (W),sports v3,sports_fees_v3,0,Vermont Catamounts,0.71,14,0.203,10.14,111.0,0.03,23.5,0,open,,,
+2026-12-27T23:32:31+00:00,7298988,"""Werwulf"" Rotten Tomatoes Score?","Will ""Werwulf"" score at least 80 on the Rotten Tomatoes Tomatometer?",culture,culture_fees,YES,Yes,0.953,10,0.0047,9.53,20.0,0.047,15.5,989,open,,,

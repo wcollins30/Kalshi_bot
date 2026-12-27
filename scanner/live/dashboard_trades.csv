@@ -2505,7 +2505,7 @@ Gas trader,Gas state change,2026-12-26T20:16,2026-12-27T09:16,KXAAAGASCDND-26DEC
 Polymarket favorite,Polymarket: sports v3,2026-12-26T20:32,2026-12-27T04:17,7782696,Marshall vs. Central Michigan: O/U 58.5,1,Under,0.87,11,9.64,2.0,settled,Over,0,-9.64
 Gas trader,Gas state change,2026-12-26T21:01,2026-12-27T10:01,KXAAAGASCDCA-26DEC27-LD,:: $5.1574/gal or less,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-26T21:16,2026-12-27T09:16,KXAAAGASCDAZ-26DEC27-LD,:: $3.4773/gal or less,NO,NO,0.98,10,9.82,,settled,no,1,0.18
-Polymarket favorite,Polymarket: sports v3,2026-12-26T21:32,,7788142,Thunder vs. Rockets,1,Rockets,0.71,14,10.14,23.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-26T21:32,2026-12-27T23:32,7788142,Thunder vs. Rockets,1,Rockets,0.71,14,10.14,23.0,settled,Thunder,0,-10.14
 Polymarket favorite,Polymarket: sports v3,2026-12-26T21:32,2026-12-27T01:02,7788306,Bengals vs. Colts,0,Bengals,0.82,12,9.95,7.5,settled,Bengals,1,2.05
 Polymarket favorite,Polymarket: sports v3,2026-12-26T21:32,2026-12-27T04:32,7788307,Commanders vs. Vikings,1,Vikings,0.76,13,10.04,7.5,settled,Commanders,0,-10.04
 Gas trader,Gas daily (national),2026-12-26T22:01,2026-12-27T15:46,KXAAAGASD-26DEC27-3.3450,Above 3.3450,NO,NO,0.87,11,9.66,,settled,no,1,1.34
@@ -2608,3 +2608,4 @@ Polymarket favorite,Polymarket: sports v3,2026-12-27T23:02,,7808431,Charleston S
 Polymarket favorite,Polymarket: sports v3,2026-12-27T23:02,,7808646,Stonehill Skyhawks vs. New Hampshire Wildcats (W),1,New Hampshire Wildcats,0.86,11,9.54,22.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-27T23:02,,7808674,Syracuse Orange vs. Duke Blue Devils (W),1,Duke Blue Devils,0.95,10,9.53,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-27T23:02,,7808706,Vermont Catamounts vs. Dartmouth Big Green (W),0,Vermont Catamounts,0.71,14,10.14,23.5,open,,,
+Polymarket favorite,Polymarket: culture,2026-12-27T23:32,,7298988,"Will ""Werwulf"" score at least 80 on the Rotten Tomatoes Tomatometer?",YES,Yes,0.953,10,9.53,15.5,open,,,

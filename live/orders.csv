@@ -642,3 +642,16 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-26T18:02:08+00:00,demo,KXTRUMPAPPROVE-26DEC27-E37.6,no,0.96,10,pb-a4f4e1a5c13e03e603a47613,no_fill,,0.0,0.0,0.0,,01a2b384-6500-7cc3-8a75-21dd2d3007d0
 2026-12-26T18:32:07+00:00,demo,KXTRUMPAPPROVE-26DEC27-E38.0,no,0.98,10,pb-3115cbe73e3d34063fe814c8,no_fill,,0.0,0.0,0.0,,01a2b39f-dc40-70dd-995f-807ceef617c7
 2026-12-26T18:32:08+00:00,demo,KXTRUMPAPPROVE-26DEC27-E37.7,yes,0.83,12,pb-a7d4513dce24320465652790,no_fill,,0.0,0.0,0.0,,01a2b39f-dc40-7fd7-8d60-0649223ddc64
+2026-12-27T05:02:04+00:00,demo,KXRAIN-26DEC27-WPB,no,0.77,12,pb-c5b6b6c29c32610f74041859,filled,,12.0,0.77,9.39,0.0,01a2b5e0-94e0-7e25-9e9f-0d75feb6cd55
+2026-12-27T05:02:05+00:00,demo,KXRAIN-26DEC27-TTN,no,0.95,10,pb-a7f255999cf64dc6dab62e9e,filled,,10.0,0.95,9.53,0.0,01a2b5e0-98c8-72be-9fc4-6384759f1aab
+2026-12-27T05:02:06+00:00,demo,KXRAIN-26DEC27-PVD,no,0.97,10,pb-1f9267210cebe2b1e299a89d,filled,,10.0,0.97,9.72,0.0,01a2b5e0-9cb0-79c5-9530-05e7544c033a
+2026-12-27T05:02:06+00:00,demo,KXRAIN-26DEC27-PHIL,no,0.82,12,pb-0a487bb869796544deaaa075,filled,,12.0,0.82,9.96,0.0,01a2b5e0-a098-7a8a-bef3-737642e82dea
+2026-12-27T05:02:07+00:00,demo,KXRAIN-26DEC27-NYC,no,0.94,10,pb-70cee74f13da6cc8e2990486,filled,,10.0,0.94,9.44,0.0,01a2b5e0-a098-73c0-ac10-5beec11d7905
+2026-12-27T05:02:08+00:00,demo,KXRAIN-26DEC27-MIA,no,0.73,13,pb-761c157fee95a3c4bf775f02,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-27T05:02:09+00:00,demo,KXRAIN-26DEC27-EWR,no,0.93,10,pb-f8f60dd63adf6a301ccb5735,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-27T05:02:09+00:00,demo,KXRAIN-26DEC27-DTW,yes,0.75,13,pb-a19637b7e6aafad090af00b2,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-27T05:02:25+00:00,demo,KXRAIN-26DEC27-DC,yes,0.76,13,pb-540167d2af137af4c6f8f8a7,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-27T05:02:41+00:00,demo,KXRAIN-26DEC27-CMH,no,0.82,12,pb-5f959f01ffecfd6e15d698f9,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-27T05:02:56+00:00,demo,KXRAIN-26DEC27-CLE,no,0.73,13,pb-ee2da62363a2f7e2afce4104,error,"400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}",0,,0,,
+2026-12-27T05:03:01+00:00,demo,KXTSAW-26DEC27-A2.60,no,0.96,10,pb-a3303c56bc535b89880cd0f7,no_fill,,0.0,0.0,0.0,,01a2b5e1-7388-76c9-bb99-d2803848bb8f
+2026-12-27T05:03:01+00:00,demo,KXTSAW-26DEC27-A2.50,yes,0.98,10,pb-849d30b69776b12f345dea3e,no_fill,,0.0,0.0,0.0,,01a2b5e1-7388-798b-937e-b2887c5cd456

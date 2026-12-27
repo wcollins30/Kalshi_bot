@@ -2474,7 +2474,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-26T18:17,2026-12-27T02:02,7782
 Favorite rule,Trump approval,2026-12-26T18:32,,KXTRUMPAPPROVE-26DEC27-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 27, 2026?",NO,NO,0.98,10,9.82,23.4,open,,,
 Favorite rule,Trump approval,2026-12-26T18:32,,KXTRUMPAPPROVE-26DEC27-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 27, 2026?",YES,YES,0.83,12,10.08,23.4,open,,,
 Gas trader,Gas state change,2026-12-26T19:16,,KXAAAGASCDOK-26DEC27-LI,:: Up 1.5¢/gal or more,NO,NO,0.98,10,9.82,,open,,,
-Gas trader,Gas state change,2026-12-26T19:31,,KXAAAGASCDMD-26DEC27-LI,:: $3.2326/gal or more,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-26T19:31,2026-12-27T09:16,KXAAAGASCDMD-26DEC27-LI,:: $3.2326/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-26T19:32,2026-12-27T04:02,7782655,Spread: Marshall (-17.5),1,Central Michigan,0.79,12,9.61,3.0,settled,Central Michigan,1,2.39
 Polymarket favorite,Polymarket: sports v3,2026-12-26T19:32,2026-12-27T04:02,7782656,Spread: Marshall (-14.5),1,Central Michigan,0.75,13,9.91,3.0,settled,Marshall,0,-9.91
 Polymarket favorite,Polymarket: sports v3,2026-12-26T19:32,2026-12-27T04:17,7782669,Spread: Marshall (-0.5),0,Marshall,0.7,14,10.01,3.0,settled,Marshall,1,3.99
@@ -2501,10 +2501,10 @@ Polymarket favorite,Polymarket: sports v3,2026-12-26T20:02,2026-12-27T04:17,7782
 Gas trader,Gas state change,2026-12-26T20:16,,KXAAAGASCDHI-26DEC27-LI,:: $5.5239/gal or more,NO,NO,0.98,10,9.82,,open,,,
 Gas trader,Gas state change,2026-12-26T20:16,,KXAAAGASCDHI-26DEC27-LD,:: $5.4939/gal or less,NO,NO,0.93,10,9.35,,open,,,
 Gas trader,Gas state change,2026-12-26T20:16,,KXAAAGASCDKS-26DEC27-LI,:: $2.9559/gal or more,NO,NO,0.96,10,9.63,,open,,,
-Gas trader,Gas state change,2026-12-26T20:16,,KXAAAGASCDND-26DEC27-LI,:: $3.0483/gal or more,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-26T20:16,2026-12-27T09:16,KXAAAGASCDND-26DEC27-LI,:: $3.0483/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-26T20:32,2026-12-27T04:17,7782696,Marshall vs. Central Michigan: O/U 58.5,1,Under,0.87,11,9.64,2.0,settled,Over,0,-9.64
 Gas trader,Gas state change,2026-12-26T21:01,,KXAAAGASCDCA-26DEC27-LD,:: $5.1574/gal or less,NO,NO,0.98,10,9.82,,open,,,
-Gas trader,Gas state change,2026-12-26T21:16,,KXAAAGASCDAZ-26DEC27-LD,:: $3.4773/gal or less,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-26T21:16,2026-12-27T09:16,KXAAAGASCDAZ-26DEC27-LD,:: $3.4773/gal or less,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-26T21:32,,7788142,Thunder vs. Rockets,1,Rockets,0.71,14,10.14,23.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-26T21:32,2026-12-27T01:02,7788306,Bengals vs. Colts,0,Bengals,0.82,12,9.95,7.5,settled,Bengals,1,2.05
 Polymarket favorite,Polymarket: sports v3,2026-12-26T21:32,2026-12-27T04:32,7788307,Commanders vs. Vikings,1,Vikings,0.76,13,10.04,7.5,settled,Commanders,0,-10.04

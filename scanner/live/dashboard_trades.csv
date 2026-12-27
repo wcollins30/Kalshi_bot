@@ -2426,30 +2426,30 @@ Polymarket favorite,Polymarket: culture,2026-12-26T12:02,,7660108,"Will ""Jumanj
 Polymarket favorite,Polymarket: culture,2026-12-26T12:02,,7678724,"Will ""Werwulf"" Opening Weekend Box Office be between 16m and 20m?",YES,Yes,0.74,13,9.65,24.0,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-26T12:02,,7678725,"Will ""Werwulf"" Opening Weekend Box Office be between 20m and 24m?",NO,No,0.76,13,9.91,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-26T12:02,2026-12-27T01:02,7782548,Spread: James Madison (-21.5),1,Pittsburgh,0.84,11,9.33,7.0,settled,Pittsburgh,1,1.67
-Favorite rule,Diesel,2026-12-26T13:02,,KXDIESELD-26DEC27-T4.945,"Will Diesel Price on December 27, 2026 be above $4.945?",NO,NO,0.91,10,9.16,15.9,open,,,
-Favorite rule,Diesel,2026-12-26T13:02,,KXDIESELD-26DEC27-T4.925,"Will Diesel Price on December 27, 2026 be above $4.925?",YES,YES,0.93,10,9.35,15.9,open,,,
-Favorite rule,Diesel,2026-12-26T13:02,,KXDIESELD-26DEC27-T4.920,"Will Diesel Price on December 27, 2026 be above $4.920?",YES,YES,0.98,10,9.82,15.9,open,,,
-Favorite rule,Diesel,2026-12-26T13:17,,KXDIESELD-26DEC27-T4.940,"Will Diesel Price on December 27, 2026 be above $4.940?",NO,NO,0.87,11,9.66,15.7,open,,,
+Favorite rule,Diesel,2026-12-26T13:02,2026-12-27T15:17,KXDIESELD-26DEC27-T4.945,"Will Diesel Price on December 27, 2026 be above $4.945?",NO,NO,0.91,10,9.16,15.9,settled,no,1,0.84
+Favorite rule,Diesel,2026-12-26T13:02,2026-12-27T15:17,KXDIESELD-26DEC27-T4.925,"Will Diesel Price on December 27, 2026 be above $4.925?",YES,YES,0.93,10,9.35,15.9,settled,no,0,-9.35
+Favorite rule,Diesel,2026-12-26T13:02,2026-12-27T15:17,KXDIESELD-26DEC27-T4.920,"Will Diesel Price on December 27, 2026 be above $4.920?",YES,YES,0.98,10,9.82,15.9,settled,no,0,-9.82
+Favorite rule,Diesel,2026-12-26T13:17,2026-12-27T15:17,KXDIESELD-26DEC27-T4.940,"Will Diesel Price on December 27, 2026 be above $4.940?",NO,NO,0.87,11,9.66,15.7,settled,no,1,1.34
 Polymarket favorite,Polymarket: sports v3,2026-12-26T13:32,2026-12-26T22:32,7782519,Spread: Northwestern (-12.5),1,Virginia,0.79,12,9.61,3.5,settled,Virginia,1,2.39
-Favorite rule,Diesel,2026-12-26T13:47,,KXDIESELD-26DEC27-T4.935,"Will Diesel Price on December 27, 2026 be above $4.935?",NO,NO,0.79,12,9.62,15.2,open,,,
-Favorite rule,Diesel,2026-12-26T14:02,,KXDIESELD-26DEC27-T4.930,"Will Diesel Price on December 27, 2026 be above $4.930?",NO,NO,0.83,12,10.08,14.9,open,,,
-Favorite rule,Diesel,2026-12-26T14:02,,KXDIESELD-26DEC27-T4.915,"Will Diesel Price on December 27, 2026 be above $4.915?",YES,YES,0.87,11,9.66,14.9,open,,,
+Favorite rule,Diesel,2026-12-26T13:47,2026-12-27T15:17,KXDIESELD-26DEC27-T4.935,"Will Diesel Price on December 27, 2026 be above $4.935?",NO,NO,0.79,12,9.62,15.2,settled,no,1,2.38
+Favorite rule,Diesel,2026-12-26T14:02,2026-12-27T15:17,KXDIESELD-26DEC27-T4.930,"Will Diesel Price on December 27, 2026 be above $4.930?",NO,NO,0.83,12,10.08,14.9,settled,no,1,1.92
+Favorite rule,Diesel,2026-12-26T14:02,2026-12-27T15:17,KXDIESELD-26DEC27-T4.915,"Will Diesel Price on December 27, 2026 be above $4.915?",YES,YES,0.87,11,9.66,14.9,settled,no,0,-9.66
 Polymarket favorite,Polymarket: sports v3,2026-12-26T14:17,2026-12-26T22:32,7782528,Virginia vs. Northwestern: O/U 28.5,0,Over,0.89,11,9.85,2.7,settled,Over,1,1.15
-Favorite rule,Diesel,2026-12-26T14:32,,KXDIESELD-26DEC27-T4.910,"Will Diesel Price on December 27, 2026 be above $4.910?",YES,YES,0.94,10,9.44,14.4,open,,,
-Favorite rule,Diesel,2026-12-26T14:32,,KXDIESELD-26DEC27-T4.905,"Will Diesel Price on December 27, 2026 be above $4.905?",YES,YES,0.96,10,9.63,14.4,open,,,
-Favorite rule,Diesel,2026-12-26T14:32,,KXDIESELD-26DEC27-T4.900,"Will Diesel Price on December 27, 2026 be above $4.900?",YES,YES,0.97,10,9.73,14.4,open,,,
+Favorite rule,Diesel,2026-12-26T14:32,2026-12-27T15:17,KXDIESELD-26DEC27-T4.910,"Will Diesel Price on December 27, 2026 be above $4.910?",YES,YES,0.94,10,9.44,14.4,settled,yes,1,0.56
+Favorite rule,Diesel,2026-12-26T14:32,2026-12-27T15:17,KXDIESELD-26DEC27-T4.905,"Will Diesel Price on December 27, 2026 be above $4.905?",YES,YES,0.96,10,9.63,14.4,settled,yes,1,0.37
+Favorite rule,Diesel,2026-12-26T14:32,2026-12-27T15:17,KXDIESELD-26DEC27-T4.900,"Will Diesel Price on December 27, 2026 be above $4.900?",YES,YES,0.97,10,9.73,14.4,settled,yes,1,0.27
 Polymarket favorite,Polymarket: sports v3,2026-12-26T16:02,2026-12-27T01:02,7782582,James Madison vs. Pittsburgh: O/U 41.5,0,Over,0.72,13,9.54,3.0,settled,Over,1,3.46
 Polymarket favorite,Polymarket: sports v3,2026-12-26T16:02,2026-12-27T01:02,7782592,James Madison vs. Pittsburgh: O/U 61.5,1,Under,0.79,12,9.61,3.0,settled,Under,1,2.39
 Polymarket favorite,Polymarket: sports v3,2026-12-26T16:02,2026-12-27T01:02,7782595,James Madison vs. Pittsburgh: O/U 67.5,1,Under,0.88,11,9.75,3.0,settled,Under,1,1.25
 Polymarket favorite,Polymarket: sports v3,2026-12-26T16:02,2026-12-27T02:02,7782598,Illinois vs. North Carolina,1,North Carolina,0.73,13,9.67,4.5,settled,Illinois,0,-9.67
 Polymarket favorite,Polymarket: sports v3,2026-12-26T16:02,2026-12-27T02:02,7782599,Spread: Illinois (-14.5),1,North Carolina,0.96,10,9.62,4.5,settled,Illinois,0,-9.62
 Polymarket favorite,Polymarket: sports v3,2026-12-26T16:02,2026-12-27T02:02,7782600,Spread: Illinois (-11.5),1,North Carolina,0.94,10,9.43,4.5,settled,Illinois,0,-9.43
-Favorite rule,TSA daily,2026-12-26T16:17,,KXTSAD-26DEC26-T2900000,"At least 2,900,000 passengers TSA passenger screenings on December 26, 2026?",NO,NO,0.98,10,9.82,19.7,open,,,
+Favorite rule,TSA daily,2026-12-26T16:17,2026-12-27T15:17,KXTSAD-26DEC26-T2900000,"At least 2,900,000 passengers TSA passenger screenings on December 26, 2026?",NO,NO,0.98,10,9.82,19.7,settled,no,1,0.18
 Polymarket favorite,Polymarket: culture,2026-12-26T16:32,,7660104,"Will ""Jumanji: Open World"" Opening Weekend Box Office be between 45m and 50m?",NO,No,0.976,10,9.76,19.5,open,,,
 Favorite rule,Rain,2026-12-26T16:47,2026-12-27T13:02,KXRAIN-26DEC26-MCI,"Will it rain in Kansas City on Dec 26, 2026?",YES,Rain,0.7,14,10.01,13.2,settled,yes,1,3.99
 Polymarket favorite,Polymarket: sports v3,2026-12-26T16:47,2026-12-27T01:02,7782562,Spread: James Madison (-3.5),0,James Madison,0.7,14,10.01,2.2,settled,James Madison,1,3.99
 Polymarket favorite,Polymarket: sports v3,2026-12-26T17:02,2026-12-27T02:02,7782601,Spread: Illinois (-10.5),1,North Carolina,0.93,10,9.34,3.5,settled,Illinois,0,-9.34
-Favorite rule,TSA daily,2026-12-26T17:17,,KXTSAD-26DEC26-T2600000,"At least 2,600,000 passengers TSA passenger screenings on December 26, 2026?",YES,YES,0.86,11,9.56,18.7,open,,,
+Favorite rule,TSA daily,2026-12-26T17:17,2026-12-27T15:17,KXTSAD-26DEC26-T2600000,"At least 2,600,000 passengers TSA passenger screenings on December 26, 2026?",YES,YES,0.86,11,9.56,18.7,settled,yes,1,1.44
 Polymarket favorite,Polymarket: culture,2026-12-26T17:17,,7575416,"Will ""Mr. Irrelevant"" Opening Weekend Box Office be between 10m and 12m?",NO,No,0.71,14,9.98,18.7,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-26T17:17,,7660107,"Will ""Jumanji: Open World"" Opening Weekend Box Office be between 60m and 65m?",NO,No,0.7,14,9.84,18.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-26T17:47,2026-12-27T01:02,7782590,James Madison vs. Pittsburgh: O/U 57.5,1,Under,0.73,13,9.67,1.2,settled,Under,1,3.33

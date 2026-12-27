@@ -1409,8 +1409,8 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-26T19:32:25+00:00,7782677,Marshall vs. Central Michigan,Spread: Central Michigan (-10.5),sports v3,sports_fees_v3,1,Marshall,0.9,11,0.055,9.96,1045.0,0.02,3.0,314,open,,,
 2026-12-26T19:32:25+00:00,7782679,Marshall vs. Central Michigan,Spread: Central Michigan (-13.5),sports v3,sports_fees_v3,1,Marshall,0.92,10,0.04,9.24,1552.56,0.02,3.0,0,open,,,
 2026-12-26T19:32:25+00:00,7782680,Marshall vs. Central Michigan,Spread: Central Michigan (-16.5),sports v3,sports_fees_v3,1,Marshall,0.96,10,0.02,9.62,26025.92,0.03,3.0,0,open,,,
-2026-12-26T19:32:25+00:00,7782682,Marshall vs. Central Michigan,Marshall vs. Central Michigan: O/U 30.5,sports v3,sports_fees_v3,0,Over,0.84,11,0.088,9.33,1060.21,0.03,3.0,0,open,,,
-2026-12-26T19:32:25+00:00,7782685,Marshall vs. Central Michigan,Marshall vs. Central Michigan: O/U 36.5,sports v3,sports_fees_v3,0,Over,0.7,14,0.21,10.01,1020.0,0.03,3.0,136,open,,,
+2026-12-26T19:32:25+00:00,7782682,Marshall vs. Central Michigan,Marshall vs. Central Michigan: O/U 30.5,sports v3,sports_fees_v3,0,Over,0.84,11,0.088,9.33,1060.21,0.03,3.0,0,settled,Over,1.67,2026-12-27T03:17:20+00:00
+2026-12-26T19:32:25+00:00,7782685,Marshall vs. Central Michigan,Marshall vs. Central Michigan: O/U 36.5,sports v3,sports_fees_v3,0,Over,0.7,14,0.21,10.01,1020.0,0.03,3.0,136,settled,Over,3.99,2026-12-27T03:17:20+00:00
 2026-12-26T19:32:25+00:00,7782693,Marshall vs. Central Michigan,Marshall vs. Central Michigan: O/U 52.5,sports v3,sports_fees_v3,1,Under,0.75,13,0.1625,9.91,197.91,0.03,3.0,0,open,,,
 2026-12-26T19:32:25+00:00,7782694,Marshall vs. Central Michigan,Marshall vs. Central Michigan: O/U 54.5,sports v3,sports_fees_v3,1,Under,0.78,12,0.132,9.49,1109.81,0.02,3.0,5,open,,,
 2026-12-26T19:32:25+00:00,7782697,Marshall vs. Central Michigan,Marshall vs. Central Michigan: O/U 60.5,sports v3,sports_fees_v3,1,Under,0.89,11,0.0605,9.85,15.46,0.03,3.0,0,open,,,

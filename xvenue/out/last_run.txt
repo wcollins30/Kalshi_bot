@@ -1,3 +1,3 @@
-2026-12-27T00:50+00:00 polymarket=19008 kalshi=14876 pairs=69 locked_edge>0=0
+2026-12-27T03:39+00:00 polymarket=18278 kalshi=14687 pairs=66 locked_edge>0=0
 sample kalshi: New England wins New England || Denver wins Denver || Tampa Bay wins Tampa Bay || Los Angeles R wins Los Angeles R || Los Angeles C wins Los Angeles C
-sample polymarket: Bengals vs. Colts  || Bengals vs. Colts: 2H Moneyline 2H Moneyline || Exact Margin: Bengals by 13-18 Exact Margin: Bengals by 13-18 || Spread: Bengals (-1.5) Spread -1.5 || Spread: Bengals (-2.5) Spread -2.5
+sample polymarket: Commanders vs. Vikings  || Exact Margin: Commanders by 1-6 Exact Margin: Commanders by 1-6 || Exact Margin: Vikings by 1-6 Exact Margin: Vikings by 1-6 || Spread: Commanders (-1.5) Spread -1.5 || Spread: Commanders (-2.5) Spread -2.5

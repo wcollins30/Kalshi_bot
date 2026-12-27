@@ -2556,3 +2556,6 @@ Favorite rule,Rain,2026-12-27T06:32,,KXRAIN-26DEC27-CHI,"Will it rain in Chicago
 Favorite rule,Rain,2026-12-27T07:47,,KXRAIN-26DEC27-SLC,"Will it rain in Salt Lake City on Dec 27, 2026?",NO,No rain,0.9,11,9.97,23.2,open,,,
 Favorite rule,Rain,2026-12-27T08:02,,KXRAIN-26DEC27-SFO,"Will it rain in San Francisco on Dec 27, 2026?",NO,No rain,0.98,10,9.82,24.0,open,,,
 Rain storm filter,Rain,2026-12-27T08:02,,KXRAIN-26DEC27-SFO,Rain in SFO on 2026-12-27,NO,No rain,0.98,10,9.82,24.0,open,,,
+Polymarket favorite,Polymarket: politics,2026-12-27T11:02,,7663407,Will Radomir Saičić receive between 70% and 75% of the vote in the first round of the 2026 Serbian presidential election,NO,No,0.87,11,9.58,12.9,open,,,
+Polymarket favorite,Polymarket: politics,2026-12-27T11:02,,7663410,Will Radomir Saičić receive between 85% and 90% of the vote in the first round of the 2026 Serbian presidential election,NO,No,0.8,12,9.62,12.9,open,,,
+Polymarket favorite,Polymarket: politics,2026-12-27T11:02,,7663411,Will Radomir Saičić receive between 90% and 95% of the vote in the first round of the 2026 Serbian presidential election,NO,No,0.905,11,9.97,12.9,open,,,

@@ -683,3 +683,4 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-27T18:17:12+00:00,demo,KXTRUMPAPPROVE-26DEC28-E37.6,no,0.9,11,pb-397420a938cae11c3df363d7,no_fill,,0.0,0.0,0.0,,01a2b8b8-8c40-7ee1-96c7-895d9ba30505
 2026-12-27T19:17:10+00:00,demo,KXTRUMPAPPROVE-26DEC28-E37.8,no,0.79,12,pb-6932ee155f9b4a8afdf5588f,no_fill,,0.0,0.0,0.0,,01a2b8ef-72f0-753e-842f-642bd9cdb48d
 2026-12-27T20:32:13+00:00,demo,KXRT-JUM-42,yes,0.98,10,pb-d71887db0a367d50e9153d4f,error,"404 {""error"":{""code"":""not_found"",""message"":""not found""}}",0,,0,,
+2026-12-27T20:47:06+00:00,demo,KXRAIN-26DEC27-TPA,yes,0.77,12,pb-9b378faea2eee60b8532d33e,no_fill,,0.0,0.0,0.0,,01a2b941-c910-76cf-97af-120f611d8331

@@ -2593,3 +2593,4 @@ Gas trader,Gas state change,2026-12-27T20:16,,KXAAAGASCDHI-26DEC28-SI,:: $5.5068
 Gas trader,Gas state change,2026-12-27T20:16,,KXAAAGASCDNV-26DEC28-LI,:: $4.2478/gal or more,NO,NO,0.97,10,9.73,,open,,,
 Gas trader,Gas state change,2026-12-27T20:31,,KXAAAGASCDMI-26DEC28-LI,:: $3.5034/gal or more,NO,NO,0.98,10,9.82,,open,,,
 Favorite rule,Rotten Tomatoes,2026-12-27T20:32,,KXRT-JUM-42,Jumanji: Open World Rotten Tomatoes score? | Above 42,YES,YES,0.98,10,9.82,18.5,open,,,
+Favorite rule,Rain,2026-12-27T20:47,,KXRAIN-26DEC27-TPA,"Will it rain in Tampa on Dec 27, 2026?",YES,Rain,0.77,12,9.39,8.2,open,,,

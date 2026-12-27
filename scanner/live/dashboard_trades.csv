@@ -2546,7 +2546,7 @@ Rain storm filter,Rain,2026-12-27T05:03,,KXRAIN-26DEC27-EWR,Rain in EWR on 2026-
 Rain storm filter,Rain,2026-12-27T05:03,,KXRAIN-26DEC27-CMH,Rain in CMH on 2026-12-27,NO,No rain,0.81,12,9.85,23.9,open,,,
 Rain storm filter,Rain,2026-12-27T05:03,,KXRAIN-26DEC27-CLE,Rain in CLE on 2026-12-27,NO,No rain,0.73,13,9.67,23.9,open,,,
 Gas trader,Gas weekly,2026-12-27T05:16,,KXAAAGASW-26DEC28-3.3400,Above 3.3400,NO,NO,0.72,13,9.55,,open,,,
-Polymarket favorite,Polymarket: no fee,2026-12-27T05:16,,7519911,"Will Russia target Kyiv on December 27, 2026?",YES,Yes,0.877,11,9.65,23.7,open,,,
+Polymarket favorite,Polymarket: no fee,2026-12-27T05:16,2026-12-27T13:47,7519911,"Will Russia target Kyiv on December 27, 2026?",YES,Yes,0.877,11,9.65,23.7,settled,Yes,1,1.35
 Favorite rule,Rain,2026-12-27T05:47,,KXRAIN-26DEC27-ORL,"Will it rain in Orlando on Dec 27, 2026?",NO,No rain,0.7,14,10.01,23.2,open,,,
 Gas trader,Gas weekly,2026-12-27T06:01,,KXAAAGASW-26DEC28-3.3300,Above 3.3300,YES,YES,0.98,10,9.82,,open,,,
 Favorite rule,Rain,2026-12-27T06:02,,KXRAIN-26DEC27-NOLA,"Will it rain in New Orleans on Dec 27, 2026?",YES,Rain,0.91,10,9.16,24.0,open,,,

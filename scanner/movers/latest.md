@@ -1,86 +1,86 @@
-# Big movers in the last 24h (2026-12-27T15:20+00:00)
+# Big movers in the last 24h (2026-12-27T16:20+00:00)
 
-275 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
+267 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
 
 | Venue | Category | Event | Market | Day ago | Now | Move | Bid/Ask | 24h vol | Closes |
 |---|---|---|---|---|---|---|---|---|---|
-| Polymarket | politics | Will the highest temperature in Tokyo be 9°C on December 27? | 9°C | 10c | 100c | +89 | 100c/100c | $3,699 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Lucknow be 24°C on December 27? | 24°C | 16c | 100c | +84 | 100c/100c | $2,429 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Milan be 10°C on December 27? | 10°C | 14c | 98c | +84 | 98c/99c | $10,010 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Qingdao be 3°C on December 27? | 3°C | 20c | 100c | +80 | 100c/100c | $2,832 | 2026-12-27 |
-| Polymarket | politics | Will "Last Christmas - Wham!" be the Billboard Hot 100 #2 song for the week of January 2? | Last Christmas - Wham! | 18c | 96c | +77 | 96c/96c | $4,199 | 2026-12-29 |
-| Polymarket | politics | Will the highest temperature in Shanghai be 5°C on December 27? | 5°C | 23c | 100c | +77 | 100c/100c | $3,326 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Helsinki be 7°C on December 27? | 7°C | 25c | 100c | +75 | 99c/100c | $4,818 | 2026-12-27 |
-| Polymarket | politics | Mantova 1911 vs. Calcio Padova: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 74c | 0c | -74 | -/0c | $8,185 | 2026-12-27 |
-| Polymarket | politics | PDC World Championship: Cor Dekker vs Kevin Doets |  | 14c | 87c | +73 | 83c/91c | $18,771 | 2027-01-03 |
-| Polymarket | politics | Will the highest temperature in Helsinki be 6°C on December 27? | 6°C | 73c | 0c | -73 | -/0c | $3,503 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Sao Paulo be 32°C on December 27? | 32°C | 24c | 97c | +73 | 96c/98c | $2,109 | 2026-12-27 |
-| Polymarket | politics | US Cremonese vs. Ascoli Calcio 1898 FC: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 72c | 0c | -72 | -/0c | $9,591 | 2026-12-27 |
+| Polymarket | politics | Spread: Carrarese Calcio (-2.5) | Carrarese Calcio (-2.5) | 5c | 100c | +95 | 100c/100c | $3,524 | 2026-12-27 |
+| Polymarket | politics | PDC World Championship: Cor Dekker vs Kevin Doets |  | 14c | 100c | +86 | 100c/100c | $23,516 | 2027-01-03 |
+| Polymarket | politics | Spread: Carrarese Calcio (-1.5) | Carrarese Calcio (-1.5) | 14c | 100c | +86 | 100c/100c | $7,675 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Lucknow be 24°C on December 27? | 24°C | 14c | 100c | +85 | 100c/100c | $2,434 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Milan be 10°C on December 27? | 10°C | 14c | 99c | +84 | 98c/99c | $13,401 | 2026-12-27 |
+| Polymarket | politics | Mantova 1911 vs. Calcio Padova: O/U 1.5 | O/U 1.5 | 80c | 0c | -79 | -/0c | $25,855 | 2026-12-27 |
+| Polymarket | politics | KRC Genk vs. Lommel SK: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 80c | 0c | -79 | -/0c | $8,169 | 2026-12-27 |
+| Polymarket | politics | US Catanzaro 1929 vs. Empoli FC: O/U 1.5 | O/U 1.5 | 80c | 0c | -79 | -/0c | $7,732 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Helsinki be 7°C on December 27? | 7°C | 21c | 100c | +79 | 99c/100c | $4,646 | 2026-12-27 |
+| Polymarket | politics | Will "Last Christmas - Wham!" be the Billboard Hot 100 #2 song for the week of January 2? | Last Christmas - Wham! | 17c | 96c | +78 | 96c/96c | $4,199 | 2026-12-29 |
+| Polymarket | politics | Will the highest temperature in Helsinki be 6°C on December 27? | 6°C | 77c | 0c | -77 | -/0c | $3,484 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Shanghai be 5°C on December 27? | 5°C | 23c | 100c | +77 | 100c/100c | $3,303 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Sao Paulo be 32°C on December 27? | 32°C | 22c | 98c | +77 | 98c/99c | $2,222 | 2026-12-27 |
+| Polymarket | politics | Hamburg Towers vs. Alba Berlin |  | 26c | 100c | +74 | 100c/100c | $49,311 | 2027-01-03 |
+| Polymarket | politics | Will Virtus Entella win on 2026-12-27? | Virtus Entella | 26c | 100c | +74 | 100c/100c | $37,437 | 2026-12-27 |
+| Kalshi | Science and Technology | OpenRouter token usage in Dec 21–27, 2026 | Above 277T tokens | 14c | 87c | +73 | 72c/87c | $1,903 | 2026-12-28 |
+| Polymarket | politics | US Cremonese vs. Ascoli Calcio 1898 FC: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 72c | 0c | -72 | -/0c | $13,591 | 2026-12-27 |
 | Polymarket | politics | US Catanzaro 1929 vs. Empoli FC: 1st Half O/U 0.5 | 1st Half O/U 0.5 | 72c | 0c | -72 | -/0c | $4,581 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Hong Kong be 14°C on December 27? | 14°C | 28c | 100c | +72 | 100c/100c | $7,689 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Manila be 29°C on December 27? | 29°C | 28c | 100c | +72 | 100c/100c | $2,048 | 2026-12-27 |
-| Polymarket | politics | Spread: Carrarese Calcio (-1.5) | Carrarese Calcio (-1.5) | 14c | 84c | +70 | 84c/85c | $7,607 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Kuala Lumpur be 29°C on December 27? | 29°C | 30c | 100c | +70 | 100c/100c | $4,199 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Madrid be 13°C on December 27? | 13°C | 30c | 99c | +69 | 99c/99c | $3,215 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Shanghai be 6°C on December 27? | 6°C | 68c | 0c | -68 | -/0c | $4,693 | 2026-12-27 |
-| Polymarket | politics | Coventry City FC vs. Chelsea FC: Chelsea FC O/U 2.5 | Chelsea FC O/U 2.5 | 32c | 100c | +67 | 100c/100c | $6,403 | 2026-12-27 |
-| Polymarket | politics | Arka Gdynia vs. MKS Dabrowa Gornicza |  | 67c | 0c | -67 | -/0c | $2,936 | 2027-01-03 |
-| Polymarket | politics | Will the highest temperature in Seoul (Incheon) be 2°C on December 27? | 2°C | 34c | 100c | +66 | 100c/100c | $9,443 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Singapore be 27°C on December 27? | 27°C | 34c | 99c | +66 | 99c/100c | $4,382 | 2026-12-27 |
-| Kalshi | Economics | Diesel prices this week | Above $4.90 | 84c | 19c | -65 | 19c/27c | $27,588 | 2026-12-28 |
-| Polymarket | politics | Spread: Chelsea FC (-2.5) | Chelsea FC (-2.5) | 16c | 80c | +63 | 79c/80c | $41,744 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Busan be 2°C on December 27? | 2°C | 38c | 100c | +62 | 100c/100c | $4,005 | 2026-12-27 |
-| Polymarket | politics | Will Export-control chip security become law this year? | Export-control chip security | 71c | 9c | -62 | 8c/9c | $71,079 | 2027-01-01 |
-| Polymarket | politics | Will Carrarese Calcio win on 2026-12-27? | Carrarese Calcio | 36c | 98c | +62 | 98c/98c | $44,703 | 2026-12-27 |
-| Polymarket | politics | Spread: Chelsea FC (-1.5) | Chelsea FC (-1.5) | 34c | 96c | +62 | 95c/96c | $132,198 | 2026-12-27 |
-| Polymarket | politics | Will "Avengers: Doomsday" gross at least $120M on its 2nd weekend? | $120M+ | 76c | 14c | -62 | 11c/18c | $38,063 | 2026-12-27 |
-| Polymarket | politics | Jiangsu Dragons vs. Guangzhou Loong Lions |  | 60c | 0c | -60 | -/0c | $162,073 | 2027-01-03 |
-| Polymarket | politics | Will the highest temperature in Hong Kong be 15°C on December 27? | 15°C | 60c | 0c | -59 | 0c/1c | $4,411 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Karachi be 22°C on December 27? | 22°C | 57c | 0c | -57 | -/0c | $12,990 | 2026-12-27 |
-| Polymarket | politics | Sao Jose dos Campos vs. Brasilia Basquete |  | 44c | 99c | +54 | 98c/100c | $3,492 | 2027-01-03 |
-| Kalshi | Science and Technology | Google market share this week (OpenRouter) | Above 12.7% | 61c | 7c | -54 | 2c/7c | $5,123 | 2027-01-03 |
-| Polymarket | politics | Shanghai Sharks vs. Xinjiang Flying Tigers: O/U 177.5 | O/U 177.5 | 46c | 100c | +54 | 100c/100c | $5,378 | 2026-12-27 |
-| Polymarket | politics | Krka vs. Cibona |  | 54c | 0c | -53 | -/0c | $2,548 | 2027-01-03 |
-| Polymarket | politics | Spread: Jiangsu Dragons (-3.5) | Jiangsu Dragons (-3.5) | 52c | 0c | -52 | -/0c | $7,738 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Busan be 3°C on December 27? | 3°C | 52c | 0c | -52 | -/0c | $4,257 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Tokyo be 8°C on December 27? | 8°C | 52c | 0c | -52 | -/0c | $5,895 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Chengdu be 13°C on December 27? | 13°C | 48c | 100c | +52 | 100c/100c | $5,701 | 2026-12-27 |
-| Polymarket | politics | Will "Mr. Irrelevant" Opening Weekend Box Office be between 8m and 10m? | 8m-10m | 42c | 94c | +52 | 90c/97c | $2,511 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Munich be 6°C on December 27? | 6°C | 48c | 99c | +51 | 99c/100c | $4,163 | 2026-12-27 |
-| Polymarket | politics | Will AI-chip export licensing become law this year? | AI-chip export licensing | 61c | 10c | -50 | 10c/11c | $58,785 | 2027-01-01 |
-| Polymarket | politics | Jiangsu Dragons vs. Guangzhou Loong Lions: O/U 173.5 | O/U 173.5 | 50c | 0c | -50 | -/0c | $7,817 | 2026-12-27 |
-| Polymarket | politics | Zhejiang Golden Bulls vs. Ningbo Rockets: O/U 163.5 | O/U 163.5 | 50c | 100c | +50 | 100c/100c | $5,629 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Beijing be 4°C on December 27? | 4°C | 50c | 100c | +50 | 100c/100c | $2,822 | 2026-12-27 |
-| Polymarket | politics | Coventry City FC vs. Chelsea FC: O/U 7.5 Total Corners | Total Corners: O/U 7.5 | 74c | 26c | -48 | 21c/31c | $2,118 | 2026-12-27 |
-| Kalshi | Science and Technology | OpenRouter token usage in Dec 21–27, 2026 | Above 277T tokens | 14c | 62c | +48 | 67c/87c | $1,625 | 2026-12-28 |
-| Polymarket | politics | Will the US national average gas price be between $3.3300 and $3.3399 on December 27? | $3.3300-3.3399 | 48c | 0c | -48 | -/0c | $1,981 | 2026-12-27 |
-| Polymarket | politics | Spread: Zhejiang Golden Bulls (-20.5) | Zhejiang Golden Bulls (-20.5) | 48c | 0c | -47 | -/0c | $8,612 | 2026-12-27 |
-| Kalshi | Science and Technology | Anthropic market share this week (OpenRouter) | Above 5.6% | 53c | 99c | +46 | 94c/100c | $4,640 | 2027-01-03 |
-| Polymarket | politics | US Catanzaro 1929 vs. Empoli FC: O/U 2.5 | O/U 2.5 | 56c | 10c | -46 | 10c/11c | $5,570 | 2026-12-27 |
-| Polymarket | politics | US Catanzaro 1929 vs. Empoli FC: O/U 1.5 | O/U 1.5 | 80c | 34c | -46 | 33c/34c | $5,323 | 2026-12-27 |
-| Polymarket | politics | Coventry City FC vs. Chelsea FC: O/U 9.5 Total Corners | Total Corners: O/U 9.5 | 56c | 10c | -46 | -/20c | $3,753 | 2026-12-27 |
-| Polymarket | politics | Spread: Shanghai Sharks (-13.5) | Shanghai Sharks (-13.5) | 46c | 0c | -46 | -/0c | $7,170 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Guangzhou be 15°C on December 27? | 15°C | 55c | 100c | +46 | 100c/100c | $4,132 | 2026-12-27 |
-| Polymarket | politics | Shenzhen Leopards vs. Nanjing Monkey King: O/U 175.5 | O/U 175.5 | 55c | 100c | +45 | 100c/100c | $6,028 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Qingdao be 3°C on December 27? | 3°C | 28c | 100c | +72 | 100c/100c | $2,719 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Kuala Lumpur be 29°C on December 27? | 29°C | 28c | 100c | +72 | 100c/100c | $4,199 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Madrid be 13°C on December 27? | 13°C | 28c | 100c | +71 | 99c/100c | $3,327 | 2026-12-27 |
+| Polymarket | politics | Virtus Entella vs. Benevento Calcio: O/U 1.5 | O/U 1.5 | 71c | 0c | -71 | -/0c | $8,665 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Shanghai be 6°C on December 27? | 6°C | 70c | 0c | -70 | -/0c | $4,701 | 2026-12-27 |
+| Polymarket | politics | Will SS Arezzo vs. L.R. Vicenza end in a draw? | Draw (SS Arezzo vs. L.R. Vicenza) | 32c | 100c | +68 | 100c/100c | $17,149 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Hong Kong be 14°C on December 27? | 14°C | 32c | 100c | +68 | 100c/100c | $7,860 | 2026-12-27 |
+| Polymarket | politics | Will FC Porto B win on 2026-12-27? | FC Porto B | 33c | 100c | +67 | 100c/100c | $6,243 | 2026-12-27 |
+| Polymarket | politics | EC Pinheiros SP vs. Bauru Basket SP |  | 66c | 0c | -66 | -/0c | $5,110 | 2027-01-03 |
+| Polymarket | politics | Will Carrarese Calcio win on 2026-12-27? | Carrarese Calcio | 36c | 100c | +64 | 100c/100c | $48,837 | 2026-12-27 |
+| Polymarket | politics | Will Export-control chip security become law this year? | Export-control chip security | 72c | 9c | -63 | 8c/9c | $71,117 | 2027-01-01 |
+| Kalshi | Science and Technology | Google market share this week (OpenRouter) | Above 12.7% | 61c | 1c | -60 | 0c/4c | $3,540 | 2027-01-03 |
+| Polymarket | politics | Will the highest temperature in Karachi be 22°C on December 27? | 22°C | 58c | 0c | -58 | -/0c | $12,996 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Hong Kong be 15°C on December 27? | 15°C | 57c | 0c | -57 | -/0c | $4,582 | 2026-12-27 |
+| Polymarket | politics | US Catanzaro 1929 vs. Empoli FC: Both Teams to Score | Both Teams to Score | 57c | 0c | -57 | -/0c | $2,573 | 2026-12-27 |
+| Polymarket | politics | US Catanzaro 1929 vs. Empoli FC: O/U 2.5 | O/U 2.5 | 56c | 0c | -56 | -/0c | $8,723 | 2026-12-27 |
+| Polymarket | politics | US Cremonese vs. Ascoli Calcio 1898 FC: O/U 2.5 | O/U 2.5 | 56c | 0c | -55 | -/0c | $12,338 | 2026-12-27 |
+| Polymarket | politics | Sao Jose dos Campos vs. Brasilia Basquete |  | 44c | 100c | +55 | 100c/100c | $3,517 | 2027-01-03 |
+| Polymarket | politics | Will the highest temperature in Munich be 6°C on December 27? | 6°C | 46c | 100c | +54 | 99c/100c | $4,133 | 2026-12-27 |
+| Polymarket | politics | Will US Catanzaro 1929 win on 2026-12-27? | US Catanzaro 1929 | 54c | 0c | -53 | -/0c | $34,546 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Beijing be 4°C on December 27? | 4°C | 46c | 100c | +53 | 100c/100c | $2,805 | 2026-12-27 |
+| Polymarket | politics | Krka vs. Cibona |  | 54c | 0c | -53 | -/0c | $2,640 | 2027-01-03 |
+| Kalshi | Science and Technology | OpenAI market share this week (OpenRouter) | Above 17.6% | 18c | 71c | +53 | 75c/92c | $6,450 | 2027-01-03 |
+| Polymarket | politics | Will the highest temperature in Chengdu be 13°C on December 27? | 13°C | 48c | 100c | +52 | 100c/100c | $5,627 | 2026-12-27 |
+| Polymarket | politics | KRC Genk vs. Lommel SK: O/U 2.5 | O/U 2.5 | 68c | 16c | -52 | 16c/17c | $38,821 | 2026-12-27 |
+| Polymarket | politics | FC Südtirol vs. Carrarese Calcio: Both Teams to Score | Both Teams to Score | 52c | 0c | -52 | -/0c | $7,723 | 2026-12-27 |
+| Polymarket | politics | Virtus Entella vs. Benevento Calcio: Both Teams to Score | Both Teams to Score | 52c | 0c | -51 | -/0c | $2,760 | 2026-12-27 |
+| Polymarket | politics | Will AI-chip export licensing become law this year? | AI-chip export licensing | 62c | 11c | -50 | 10c/12c | $59,399 | 2027-01-01 |
+| Polymarket | politics | Solana Up or Down on December 27? |  | 50c | 99c | +49 | 99c/100c | $6,010 | 2026-12-27 |
+| Polymarket | politics | Will "Jumanji: Open World" Opening Weekend Box Office be between 55m and 60m? | 55m-60m | 34c | 83c | +49 | 79c/87c | $7,015 | 2026-12-27 |
+| Polymarket | politics | Bitcoin Up or Down on December 27? |  | 50c | 99c | +49 | 98c/100c | $64,843 | 2026-12-27 |
+| Polymarket | politics | Will US Cremonese win on 2026-12-27? | US Cremonese | 48c | 0c | -48 | -/0c | $55,962 | 2026-12-27 |
+| Polymarket | politics | Will the price of Solana be between $60 and $70 on December 27? | 60-70 | 52c | 100c | +48 | 100c/100c | $3,284 | 2026-12-27 |
+| Polymarket | politics | Hamburg Towers vs. Alba Berlin: O/U 177.5 | O/U 177.5 | 52c | 100c | +47 | 100c/100c | $2,439 | 2026-12-27 |
+| Polymarket | politics | Will voter turnout in the first round of the 2026 Serbia presidential election be 30-35%? | 30-35% | 12c | 59c | +47 | 56c/62c | $43,553 | 2026-12-28 |
+| Polymarket | politics | Will the price of Solana be above $60 on December 27? | 60 | 53c | 100c | +47 | 100c/100c | $4,307 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Guangzhou be 15°C on December 27? | 15°C | 54c | 100c | +46 | 100c/100c | $4,132 | 2026-12-27 |
+| Polymarket | politics | Will the US national average gas price be between $3.3300 and $3.3399 on December 27? | $3.3300-3.3399 | 46c | 0c | -46 | -/0c | $1,981 | 2026-12-27 |
+| Polymarket | politics | Will the price of Solana be between $50 and $60 on December 27? | 50-60 | 46c | 0c | -46 | 0c/0c | $4,892 | 2026-12-27 |
+| Kalshi | Economics | SOFR for December 24, 2026 | 4.21% or Above | 97c | 51c | -46 | 51c/78c | $3,590 | 2026-12-28 |
+| Polymarket | politics | Solana Up or Down - December 27, 8:00AM-12:00PM ET |  | 50c | 95c | +45 | 94c/96c | $3,072 | 2026-12-27 |
+| Polymarket | politics | Virtus Entella vs. Benevento Calcio: O/U 2.5 | O/U 2.5 | 44c | 0c | -44 | -/0c | $3,245 | 2026-12-27 |
+| Polymarket | politics | BC Rytas Vilnius vs. BC Lietkabelis Panevezys |  | 77c | 32c | -44 | 28c/37c | $3,231 | 2027-01-03 |
 | Polymarket | politics | Will the highest temperature in Chongqing be 12°C on December 27? | 12°C | 44c | 0c | -44 | -/0c | $2,835 | 2026-12-27 |
+| Polymarket | politics | Houthis capture Taiz city by December 31? | December 31, 2026 | 84c | 40c | -44 | 39c/41c | $146,034 | 2027-01-01 |
+| Polymarket | politics | Will SS Arezzo win on 2026-12-27? | SS Arezzo | 44c | 0c | -43 | -/0c | $27,574 | 2026-12-27 |
+| Polymarket | politics | Will Benevento Calcio win on 2026-12-27? | Benevento Calcio | 44c | 0c | -43 | -/0c | $18,351 | 2026-12-27 |
 | Kalshi | Politics | Peak Strait of Hormuz traffic day? (12/21 - 12/27) | December 27 | 15c | 58c | +43 | 46c/54c | $12,858 | 2026-12-29 |
-| Polymarket | politics | Map Handicap: FUT (-1.5) vs Eternal Fire (+1.5) | Map Handicap: FUT (-1.5) vs Eternal Fire (+1.5) | 57c | 100c | +43 | 100c/100c | $8,124 | 2026-12-27 |
-| Polymarket | politics | Bitcoin Up or Down on December 27? |  | 50c | 92c | +42 | 91c/93c | $57,748 | 2026-12-27 |
+| Polymarket | politics | KRC Genk vs. Lommel SK: Both Teams to Score | Both Teams to Score | 58c | 16c | -42 | 15c/16c | $3,939 | 2026-12-27 |
+| Polymarket | politics | SS Arezzo vs. L.R. Vicenza: O/U 2.5 | O/U 2.5 | 42c | 0c | -42 | -/0c | $16,269 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Munich be 7°C on December 27? | 7°C | 42c | 0c | -42 | 0c/0c | $5,208 | 2026-12-27 |
+| Polymarket | politics | KRC Genk vs. Lommel SK: O/U 3.5 | O/U 3.5 | 46c | 4c | -42 | 4c/5c | $6,986 | 2026-12-27 |
 | Polymarket | politics | M25 Bali: Ethan David Zapp vs Yu Tanaka |  | 13c | 55c | +42 | 10c/100c | $6,151 | 2027-01-03 |
-| Polymarket | politics | Coventry City FC vs. Chelsea FC: O/U 10.5 Total Corners | Total Corners: O/U 10.5 | 45c | 4c | -40 | 1c/8c | $8,027 | 2026-12-27 |
-| Polymarket | politics | Coventry City FC vs. Chelsea FC: O/U 2.5 | O/U 2.5 | 60c | 100c | +40 | 100c/100c | $281,467 | 2026-12-27 |
-| Polymarket | politics | Coventry City FC vs. Chelsea FC: Chelsea FC O/U 1.5 | Chelsea FC O/U 1.5 | 60c | 100c | +40 | 100c/100c | $8,156 | 2026-12-27 |
-| Polymarket | politics | KHL: Avangard Omsk vs. HC Dynamo Moscow |  | 60c | 100c | +40 | 100c/100c | $5,557 | 2026-12-27 |
-| Polymarket | politics | Will Virtus Entella win on 2026-12-27? | Virtus Entella | 26c | 64c | +38 | 63c/65c | $13,578 | 2026-12-27 |
-| Polymarket | politics | Bitcoin Up or Down - December 27, 10:15AM-10:30AM ET |  | 50c | 88c | +38 | 88c/89c | $10,136 | 2026-12-27 |
-| Kalshi | Economics | TSA avg check-ins from Dec 21 to 27, 2026? | Above 2.55 million | 51c | 89c | +38 | 88c/90c | $1,701 | 2026-12-28 |
-| Polymarket | politics | KHL: Traktor vs. Neftekhimik Nizhnekamsk |  | 62c | 100c | +38 | 100c/100c | $2,161 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Munich be 7°C on December 27? | 7°C | 38c | 1c | -38 | 0c/2c | $5,348 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Tel Aviv be 20°C on December 27? | 20°C | 62c | 100c | +38 | 99c/100c | $2,224 | 2026-12-27 |
-| Polymarket | politics | Valorant: FUT Esports vs Eternal Fire - Map 3 Winner | Map 3 Winner | 62c | 100c | +37 | 100c/100c | $21,692 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Madrid be 14°C on December 27? | 14°C | 38c | 1c | -37 | 1c/1c | $4,574 | 2026-12-27 |
-| Polymarket | politics | Will "Jumanji: Open World" Opening Weekend Box Office be between 55m and 60m? | 55m-60m | 34c | 70c | +36 | 67c/73c | $5,767 | 2026-12-27 |
-| Polymarket | politics | Will the total domestic gross for "Dune: Part Three" be between $250M and $275M by January 31? | 250-275M | 18c | 54c | +36 | 52c/56c | $7,305 | 2027-02-01 |
-| Polymarket | politics | Unics Kazan vs. CSKA Moscow |  | 36c | 0c | -35 | -/0c | $2,129 | 2027-01-03 |
-| Polymarket | politics | Will Benevento Calcio win on 2026-12-27? | Benevento Calcio | 44c | 8c | -35 | 8c/9c | $7,588 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Paris be 11°C on December 27? | 11°C | 63c | 98c | +35 | 97c/99c | $4,840 | 2026-12-27 |
+| Polymarket | politics | SC Corinthians Paulista vs. EC Uniao Corinthians |  | 58c | 100c | +41 | 100c/100c | $18,006 | 2027-01-03 |
+| Kalshi | Science and Technology | Anthropic market share this week (OpenRouter) | Above 5.6% | 58c | 99c | +41 | 99c/100c | $3,783 | 2027-01-03 |
+| Polymarket | politics | Will "Avengers: Doomsday" gross at least $120M on its 2nd weekend? | $120M+ | 54c | 12c | -41 | 10c/15c | $36,941 | 2026-12-27 |
+| Polymarket | politics | Will AVS Futebol SAD win on 2026-12-27? | AVS Futebol SAD | 41c | 0c | -41 | -/0c | $7,081 | 2026-12-27 |
+| Polymarket | politics | Ethereum Up or Down - December 27, 8:00AM-12:00PM ET |  | 50c | 90c | +40 | 89c/91c | $11,478 | 2026-12-27 |
+| Polymarket | politics | BCM Gravelines Dunkerque vs. Pau-Lacq-Orthez |  | 43c | 83c | +40 | 81c/85c | $3,728 | 2027-01-03 |
+| Polymarket | politics | Will the highest temperature in Tel Aviv be 20°C on December 27? | 20°C | 60c | 100c | +40 | 100c/100c | $2,218 | 2026-12-27 |
+| Polymarket | politics | Will the price of XRP be between $0.80 and $0.90 on December 27? | 0.80-0.90 | 57c | 97c | +40 | 95c/98c | $4,933 | 2026-12-27 |
+| Polymarket | politics | Will the median home value in Miami be between $851,000 and $870,000 on December 31? | $851K - $870K | 34c | 73c | +40 | 70c/76c | $3,384 | 2027-01-11 |

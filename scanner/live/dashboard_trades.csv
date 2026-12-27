@@ -2576,3 +2576,4 @@ Favorite rule,TSA weekly,2026-12-27T15:32,,KXTSAW-26DEC27-A2.55,Will more than 2
 Favorite rule,Rotten Tomatoes,2026-12-27T15:32,,KXRT-ANG-25,The Angry Birds Movie 3 Rotten Tomatoes score? | Above 25,YES,YES,0.71,14,10.15,23.5,open,,,
 Favorite rule,Rotten Tomatoes,2026-12-27T16:02,,KXRT-JUM-45,Jumanji: Open World Rotten Tomatoes score? | Above 45,NO,NO,0.89,11,9.87,23.0,open,,,
 Favorite rule,Rotten Tomatoes,2026-12-27T16:47,,KXRT-MRI-90,Mr. Irrelevant Rotten Tomatoes score? | Above 90,YES,YES,0.83,12,10.08,22.2,open,,,
+Favorite rule,TSA daily,2026-12-27T17:47,,KXTSAD-26DEC27-T3000000,"At least 3,000,000 passengers TSA passenger screenings on December 27, 2026?",NO,NO,0.88,11,9.77,18.2,open,,,

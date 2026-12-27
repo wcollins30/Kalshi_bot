@@ -2554,3 +2554,5 @@ Polymarket favorite,Polymarket: politics,2026-12-27T06:02,,7536042,Will Radomir 
 Favorite rule,Rain,2026-12-27T06:17,,KXRAIN-26DEC27-SDF,"Will it rain in Louisville on Dec 27, 2026?",NO,No rain,0.7,14,10.01,22.7,open,,,
 Favorite rule,Rain,2026-12-27T06:32,,KXRAIN-26DEC27-CHI,"Will it rain in Chicago on Dec 27, 2026?",YES,Rain,0.74,13,9.8,23.5,open,,,
 Favorite rule,Rain,2026-12-27T07:47,,KXRAIN-26DEC27-SLC,"Will it rain in Salt Lake City on Dec 27, 2026?",NO,No rain,0.9,11,9.97,23.2,open,,,
+Favorite rule,Rain,2026-12-27T08:02,,KXRAIN-26DEC27-SFO,"Will it rain in San Francisco on Dec 27, 2026?",NO,No rain,0.98,10,9.82,24.0,open,,,
+Rain storm filter,Rain,2026-12-27T08:02,,KXRAIN-26DEC27-SFO,Rain in SFO on 2026-12-27,NO,No rain,0.98,10,9.82,24.0,open,,,

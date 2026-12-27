@@ -2503,7 +2503,7 @@ Gas trader,Gas state change,2026-12-26T20:16,2026-12-27T09:31,KXAAAGASCDHI-26DEC
 Gas trader,Gas state change,2026-12-26T20:16,2026-12-27T09:46,KXAAAGASCDKS-26DEC27-LI,:: $2.9559/gal or more,NO,NO,0.96,10,9.63,,settled,no,1,0.37
 Gas trader,Gas state change,2026-12-26T20:16,2026-12-27T09:16,KXAAAGASCDND-26DEC27-LI,:: $3.0483/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-26T20:32,2026-12-27T04:17,7782696,Marshall vs. Central Michigan: O/U 58.5,1,Under,0.87,11,9.64,2.0,settled,Over,0,-9.64
-Gas trader,Gas state change,2026-12-26T21:01,,KXAAAGASCDCA-26DEC27-LD,:: $5.1574/gal or less,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-26T21:01,2026-12-27T10:01,KXAAAGASCDCA-26DEC27-LD,:: $5.1574/gal or less,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-26T21:16,2026-12-27T09:16,KXAAAGASCDAZ-26DEC27-LD,:: $3.4773/gal or less,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-26T21:32,,7788142,Thunder vs. Rockets,1,Rockets,0.71,14,10.14,23.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-26T21:32,2026-12-27T01:02,7788306,Bengals vs. Colts,0,Bengals,0.82,12,9.95,7.5,settled,Bengals,1,2.05

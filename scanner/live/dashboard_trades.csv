@@ -2473,7 +2473,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-26T18:17,2026-12-27T02:02,7782
 Polymarket favorite,Polymarket: sports v3,2026-12-26T18:17,2026-12-27T02:02,7782643,Illinois vs. North Carolina: O/U 55.5,1,Under,0.76,13,10.04,2.2,settled,Under,1,2.96
 Favorite rule,Trump approval,2026-12-26T18:32,,KXTRUMPAPPROVE-26DEC27-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 27, 2026?",NO,NO,0.98,10,9.82,23.4,open,,,
 Favorite rule,Trump approval,2026-12-26T18:32,,KXTRUMPAPPROVE-26DEC27-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 27, 2026?",YES,YES,0.83,12,10.08,23.4,open,,,
-Gas trader,Gas state change,2026-12-26T19:16,,KXAAAGASCDOK-26DEC27-LI,:: Up 1.5¢/gal or more,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-26T19:16,2026-12-27T15:16,KXAAAGASCDOK-26DEC27-LI,:: Up 1.5¢/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-26T19:31,2026-12-27T09:16,KXAAAGASCDMD-26DEC27-LI,:: $3.2326/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-26T19:32,2026-12-27T04:02,7782655,Spread: Marshall (-17.5),1,Central Michigan,0.79,12,9.61,3.0,settled,Central Michigan,1,2.39
 Polymarket favorite,Polymarket: sports v3,2026-12-26T19:32,2026-12-27T04:02,7782656,Spread: Marshall (-14.5),1,Central Michigan,0.75,13,9.91,3.0,settled,Marshall,0,-9.91
@@ -2572,3 +2572,5 @@ Favorite rule,Diesel,2026-12-27T14:17,,KXDIESELD-26DEC28-T4.885,"Will Diesel Pri
 Favorite rule,Rain,2026-12-27T14:47,,KXRAIN-26DEC27-PIT,"Will it rain in Pittsburgh on Dec 27, 2026?",YES,Rain,0.73,13,9.67,14.2,open,,,
 Favorite rule,Rotten Tomatoes,2026-12-27T15:02,,KXRT-ANG-27,The Angry Birds Movie 3 Rotten Tomatoes score? | Above 27,NO,NO,0.83,12,10.08,24.0,open,,,
 Favorite rule,Rotten Tomatoes,2026-12-27T15:02,,KXRT-ANG-30,The Angry Birds Movie 3 Rotten Tomatoes score? | Above 30,NO,NO,0.98,10,9.82,24.0,open,,,
+Favorite rule,TSA weekly,2026-12-27T15:32,,KXTSAW-26DEC27-A2.55,Will more than 2550000 people be **screened by the TSA** on average this week? | 2.55 million,YES,YES,0.9,11,9.97,13.4,open,,,
+Favorite rule,Rotten Tomatoes,2026-12-27T15:32,,KXRT-ANG-25,The Angry Birds Movie 3 Rotten Tomatoes score? | Above 25,YES,YES,0.71,14,10.15,23.5,open,,,

@@ -2584,20 +2584,20 @@ Gas trader,Gas state change,2026-12-27T19:01,2026-12-28T09:31,KXAAAGASCDHI-26DEC
 Gas trader,Gas state change,2026-12-27T19:01,2026-12-28T09:16,KXAAAGASCDOH-26DEC28-MC,:: Above $2.7923 and below $2.8023/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-27T19:01,2026-12-28T09:31,KXAAAGASCDWA-26DEC28-SI,:: $4.1034 to below $4.1134/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-27T19:01,2026-12-28T09:31,KXAAAGASCDWY-26DEC28-SI,:: $3.2215 to below $3.2315/gal,NO,NO,0.95,10,9.54,,settled,no,1,0.46
-Gas trader,Gas state change,2026-12-27T19:16,,KXAAAGASCDCO-26DEC28-SI,:: $3.1190 to below $3.1290/gal,NO,NO,0.97,10,9.73,,open,,,
-Gas trader,Gas state change,2026-12-27T19:16,,KXAAAGASCDKY-26DEC28-LI,:: $2.9836/gal or more,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-27T19:16,2026-12-28T09:46,KXAAAGASCDCO-26DEC28-SI,:: $3.1190 to below $3.1290/gal,NO,NO,0.97,10,9.73,,settled,no,1,0.27
+Gas trader,Gas state change,2026-12-27T19:16,2026-12-28T09:46,KXAAAGASCDKY-26DEC28-LI,:: $2.9836/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-27T19:16,2026-12-28T09:16,KXAAAGASCDOR-26DEC28-LI,:: $3.7395/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-27T19:17,,KXTRUMPAPPROVE-26DEC28-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Dec 28, 2026?",NO,NO,0.79,12,9.62,22.7,open,,,
-Gas trader,Gas state change,2026-12-27T20:01,,KXAAAGASCDCO-26DEC28-LI,:: $3.1290/gal or more,NO,NO,0.96,10,9.63,,open,,,
+Gas trader,Gas state change,2026-12-27T20:01,2026-12-28T09:46,KXAAAGASCDCO-26DEC28-LI,:: $3.1290/gal or more,NO,NO,0.96,10,9.63,,settled,no,1,0.37
 Gas trader,Gas state change,2026-12-27T20:16,2026-12-28T09:31,KXAAAGASCDHI-26DEC28-SI,:: $5.5068 to below $5.5168/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
-Gas trader,Gas state change,2026-12-27T20:16,,KXAAAGASCDNV-26DEC28-LI,:: $4.2478/gal or more,NO,NO,0.97,10,9.73,,open,,,
+Gas trader,Gas state change,2026-12-27T20:16,2026-12-28T09:46,KXAAAGASCDNV-26DEC28-LI,:: $4.2478/gal or more,NO,NO,0.97,10,9.73,,settled,no,1,0.27
 Gas trader,Gas state change,2026-12-27T20:31,2026-12-28T09:16,KXAAAGASCDMI-26DEC28-LI,:: $3.5034/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Favorite rule,Rotten Tomatoes,2026-12-27T20:32,,KXRT-JUM-42,Jumanji: Open World Rotten Tomatoes score? | Above 42,YES,YES,0.98,10,9.82,18.5,open,,,
 Favorite rule,Rain,2026-12-27T20:47,,KXRAIN-26DEC27-TPA,"Will it rain in Tampa on Dec 27, 2026?",YES,Rain,0.77,12,9.39,8.2,open,,,
-Gas trader,Gas state change,2026-12-27T21:01,,KXAAAGASCDAK-26DEC28-LI,:: $3.8320/gal or more,NO,NO,0.98,10,9.82,,open,,,
-Gas trader,Gas state change,2026-12-27T21:01,,KXAAAGASCDAR-26DEC28-LI,:: $2.8962/gal or more,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-27T21:01,2026-12-28T09:46,KXAAAGASCDAK-26DEC28-LI,:: $3.8320/gal or more,NO,NO,0.98,10,9.82,,settled,yes,0,-9.82
+Gas trader,Gas state change,2026-12-27T21:01,2026-12-28T09:46,KXAAAGASCDAR-26DEC28-LI,:: $2.8962/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-27T21:01,2026-12-28T09:16,KXAAAGASCDCA-26DEC28-LD,:: $5.1673/gal or less,NO,NO,0.93,10,9.35,,settled,no,1,0.65
-Gas trader,Gas state change,2026-12-27T21:01,,KXAAAGASCDDE-26DEC28-SI,:: $3.1249 to below $3.1349/gal,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-27T21:01,2026-12-28T09:46,KXAAAGASCDDE-26DEC28-SI,:: $3.1249 to below $3.1349/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-27T21:01,2026-12-28T09:31,KXAAAGASCDVA-26DEC28-LI,:: $3.2754/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-27T21:16,2026-12-28T09:31,KXAAAGASCDNE-26DEC28-LI,:: $3.0290/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Favorite rule,Rotten Tomatoes,2026-12-27T21:17,,KXRT-WER-80,Werwulf Rotten Tomatoes score? | Above 80,NO,NO,0.7,14,10.01,17.7,open,,,

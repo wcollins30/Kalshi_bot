@@ -1,6 +1,6 @@
 # Polymarket favorite rule: PAPER results
 
-Updated 2026-12-28T04:32+00:00. Same rule as the Kalshi favorite trader: $10 per trade, live prices, estimated taker fee. Crypto price markets skipped.
+Updated 2026-12-28T04:47+00:00. Same rule as the Kalshi favorite trader: $10 per trade, live prices, estimated taker fee. Crypto price markets skipped.
 
 - Settled: 1411 trades, won 1188 (84.2% vs 84.2% implied by price), P&L $-136.11 (-1.0%)
   - sports v3: 1281 trades, won 1074, P&L $-120.35

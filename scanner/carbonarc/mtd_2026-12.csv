@@ -2360,6 +2360,9 @@ prism_id,entity,kind,date,value
 531c117e-393f-46f7-8de5-aa80b4f678d4,House of the Dragon (2022 - TV),share,2026-12-21,68.68
 531c117e-393f-46f7-8de5-aa80b4f678d4,House of the Dragon (2022 - TV),share,2026-12-22,68.65
 531c117e-393f-46f7-8de5-aa80b4f678d4,House of the Dragon (2022 - TV),share,2026-12-23,68.64
+531c117e-393f-46f7-8de5-aa80b4f678d4,House of the Dragon (2022 - TV),share,2026-12-24,68.6
+531c117e-393f-46f7-8de5-aa80b4f678d4,House of the Dragon (2022 - TV),share,2026-12-25,68.58
+531c117e-393f-46f7-8de5-aa80b4f678d4,House of the Dragon (2022 - TV),share,2026-12-26,68.56
 531c117e-393f-46f7-8de5-aa80b4f678d4,House of the Dragon (2022 - TV),yoy,2026-12-01,269.99
 531c117e-393f-46f7-8de5-aa80b4f678d4,House of the Dragon (2022 - TV),yoy,2026-12-02,229.88
 531c117e-393f-46f7-8de5-aa80b4f678d4,House of the Dragon (2022 - TV),yoy,2026-12-03,228.1
@@ -2383,6 +2386,9 @@ prism_id,entity,kind,date,value
 531c117e-393f-46f7-8de5-aa80b4f678d4,House of the Dragon (2022 - TV),yoy,2026-12-21,217.53
 531c117e-393f-46f7-8de5-aa80b4f678d4,House of the Dragon (2022 - TV),yoy,2026-12-22,216.91
 531c117e-393f-46f7-8de5-aa80b4f678d4,House of the Dragon (2022 - TV),yoy,2026-12-23,216.88
+531c117e-393f-46f7-8de5-aa80b4f678d4,House of the Dragon (2022 - TV),yoy,2026-12-24,216.69
+531c117e-393f-46f7-8de5-aa80b4f678d4,House of the Dragon (2022 - TV),yoy,2026-12-25,216.63
+531c117e-393f-46f7-8de5-aa80b4f678d4,House of the Dragon (2022 - TV),yoy,2026-12-26,215.94
 531c117e-393f-46f7-8de5-aa80b4f678d4,The Bear (2022 - TV),share,2026-12-01,30.42
 531c117e-393f-46f7-8de5-aa80b4f678d4,The Bear (2022 - TV),share,2026-12-02,30.48
 531c117e-393f-46f7-8de5-aa80b4f678d4,The Bear (2022 - TV),share,2026-12-03,30.98
@@ -2406,6 +2412,9 @@ prism_id,entity,kind,date,value
 531c117e-393f-46f7-8de5-aa80b4f678d4,The Bear (2022 - TV),share,2026-12-21,31.32
 531c117e-393f-46f7-8de5-aa80b4f678d4,The Bear (2022 - TV),share,2026-12-22,31.35
 531c117e-393f-46f7-8de5-aa80b4f678d4,The Bear (2022 - TV),share,2026-12-23,31.36
+531c117e-393f-46f7-8de5-aa80b4f678d4,The Bear (2022 - TV),share,2026-12-24,31.4
+531c117e-393f-46f7-8de5-aa80b4f678d4,The Bear (2022 - TV),share,2026-12-25,31.42
+531c117e-393f-46f7-8de5-aa80b4f678d4,The Bear (2022 - TV),share,2026-12-26,31.44
 531c117e-393f-46f7-8de5-aa80b4f678d4,The Bear (2022 - TV),yoy,2026-12-01,108.46
 531c117e-393f-46f7-8de5-aa80b4f678d4,The Bear (2022 - TV),yoy,2026-12-02,106.5
 531c117e-393f-46f7-8de5-aa80b4f678d4,The Bear (2022 - TV),yoy,2026-12-03,111.03
@@ -2429,6 +2438,9 @@ prism_id,entity,kind,date,value
 531c117e-393f-46f7-8de5-aa80b4f678d4,The Bear (2022 - TV),yoy,2026-12-21,105.43
 531c117e-393f-46f7-8de5-aa80b4f678d4,The Bear (2022 - TV),yoy,2026-12-22,105.62
 531c117e-393f-46f7-8de5-aa80b4f678d4,The Bear (2022 - TV),yoy,2026-12-23,105.71
+531c117e-393f-46f7-8de5-aa80b4f678d4,The Bear (2022 - TV),yoy,2026-12-24,105.76
+531c117e-393f-46f7-8de5-aa80b4f678d4,The Bear (2022 - TV),yoy,2026-12-25,106.05
+531c117e-393f-46f7-8de5-aa80b4f678d4,The Bear (2022 - TV),yoy,2026-12-26,106.03
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,share,2026-12-01,48.2
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,share,2026-12-02,47.97
 5506e194-a5b0-4ee4-ae60-2fdef867ea58,Bud Light,share,2026-12-03,47.69
@@ -5738,6 +5750,9 @@ prism_id,entity,kind,date,value
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man (2002 - Movie),share,2026-12-21,8.83
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man (2002 - Movie),share,2026-12-22,8.87
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man (2002 - Movie),share,2026-12-23,8.88
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man (2002 - Movie),share,2026-12-24,8.91
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man (2002 - Movie),share,2026-12-25,8.93
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man (2002 - Movie),share,2026-12-26,8.98
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man (2002 - Movie),yoy,2026-12-01,155.47
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man (2002 - Movie),yoy,2026-12-02,138.71
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man (2002 - Movie),yoy,2026-12-03,136.91
@@ -5761,6 +5776,9 @@ prism_id,entity,kind,date,value
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man (2002 - Movie),yoy,2026-12-21,133.75
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man (2002 - Movie),yoy,2026-12-22,135.21
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man (2002 - Movie),yoy,2026-12-23,136.7
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man (2002 - Movie),yoy,2026-12-24,137.75
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man (2002 - Movie),yoy,2026-12-25,139.27
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man (2002 - Movie),yoy,2026-12-26,140.18
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 2 (2004 - Movie),share,2026-12-01,7.21
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 2 (2004 - Movie),share,2026-12-02,6.92
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 2 (2004 - Movie),share,2026-12-03,7.0
@@ -5784,6 +5802,9 @@ prism_id,entity,kind,date,value
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 2 (2004 - Movie),share,2026-12-21,6.83
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 2 (2004 - Movie),share,2026-12-22,6.84
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 2 (2004 - Movie),share,2026-12-23,6.82
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 2 (2004 - Movie),share,2026-12-24,6.82
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 2 (2004 - Movie),share,2026-12-25,6.84
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 2 (2004 - Movie),share,2026-12-26,6.87
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 2 (2004 - Movie),yoy,2026-12-01,194.86
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 2 (2004 - Movie),yoy,2026-12-02,168.11
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 2 (2004 - Movie),yoy,2026-12-03,166.67
@@ -5807,6 +5828,9 @@ prism_id,entity,kind,date,value
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 2 (2004 - Movie),yoy,2026-12-21,135.91
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 2 (2004 - Movie),yoy,2026-12-22,137.85
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 2 (2004 - Movie),yoy,2026-12-23,138.82
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 2 (2004 - Movie),yoy,2026-12-24,140.32
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 2 (2004 - Movie),yoy,2026-12-25,141.92
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 2 (2004 - Movie),yoy,2026-12-26,143.78
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 3 (2007 - Movie),share,2026-12-01,8.48
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 3 (2007 - Movie),share,2026-12-02,8.54
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 3 (2007 - Movie),share,2026-12-03,8.6
@@ -5830,6 +5854,9 @@ prism_id,entity,kind,date,value
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 3 (2007 - Movie),share,2026-12-21,8.86
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 3 (2007 - Movie),share,2026-12-22,8.86
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 3 (2007 - Movie),share,2026-12-23,8.84
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 3 (2007 - Movie),share,2026-12-24,8.85
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 3 (2007 - Movie),share,2026-12-25,8.84
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 3 (2007 - Movie),share,2026-12-26,8.84
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 3 (2007 - Movie),yoy,2026-12-01,148.05
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 3 (2007 - Movie),yoy,2026-12-02,134.88
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 3 (2007 - Movie),yoy,2026-12-03,132.96
@@ -5853,6 +5880,9 @@ prism_id,entity,kind,date,value
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 3 (2007 - Movie),yoy,2026-12-21,137.93
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 3 (2007 - Movie),yoy,2026-12-22,139.01
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 3 (2007 - Movie),yoy,2026-12-23,140.14
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 3 (2007 - Movie),yoy,2026-12-24,140.82
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 3 (2007 - Movie),yoy,2026-12-25,141.77
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man 3 (2007 - Movie),yoy,2026-12-26,142.13
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Far from Home (2019 - Movie),share,2026-12-01,18.13
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Far from Home (2019 - Movie),share,2026-12-02,18.51
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Far from Home (2019 - Movie),share,2026-12-03,18.49
@@ -5876,6 +5906,9 @@ prism_id,entity,kind,date,value
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Far from Home (2019 - Movie),share,2026-12-21,18.34
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Far from Home (2019 - Movie),share,2026-12-22,18.31
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Far from Home (2019 - Movie),share,2026-12-23,18.3
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Far from Home (2019 - Movie),share,2026-12-24,18.28
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Far from Home (2019 - Movie),share,2026-12-25,18.27
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Far from Home (2019 - Movie),share,2026-12-26,18.25
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Far from Home (2019 - Movie),yoy,2026-12-01,168.68
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Far from Home (2019 - Movie),yoy,2026-12-02,152.25
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Far from Home (2019 - Movie),yoy,2026-12-03,145.18
@@ -5899,6 +5932,9 @@ prism_id,entity,kind,date,value
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Far from Home (2019 - Movie),yoy,2026-12-21,132.36
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Far from Home (2019 - Movie),yoy,2026-12-22,133.15
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Far from Home (2019 - Movie),yoy,2026-12-23,134.29
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Far from Home (2019 - Movie),yoy,2026-12-24,136.02
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Far from Home (2019 - Movie),yoy,2026-12-25,137.25
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Far from Home (2019 - Movie),yoy,2026-12-26,137.44
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Homecoming (2017 - Movie),share,2026-12-01,13.4
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Homecoming (2017 - Movie),share,2026-12-02,13.86
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Homecoming (2017 - Movie),share,2026-12-03,13.88
@@ -5922,6 +5958,9 @@ prism_id,entity,kind,date,value
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Homecoming (2017 - Movie),share,2026-12-21,13.65
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Homecoming (2017 - Movie),share,2026-12-22,13.67
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Homecoming (2017 - Movie),share,2026-12-23,13.72
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Homecoming (2017 - Movie),share,2026-12-24,13.74
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Homecoming (2017 - Movie),share,2026-12-25,13.73
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Homecoming (2017 - Movie),share,2026-12-26,13.7
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Homecoming (2017 - Movie),yoy,2026-12-01,215.86
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Homecoming (2017 - Movie),yoy,2026-12-02,197.7
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Homecoming (2017 - Movie),yoy,2026-12-03,200.39
@@ -5945,6 +5984,9 @@ prism_id,entity,kind,date,value
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Homecoming (2017 - Movie),yoy,2026-12-21,171.17
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Homecoming (2017 - Movie),yoy,2026-12-22,172.22
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Homecoming (2017 - Movie),yoy,2026-12-23,172.98
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Homecoming (2017 - Movie),yoy,2026-12-24,173.44
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Homecoming (2017 - Movie),yoy,2026-12-25,174.82
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: Homecoming (2017 - Movie),yoy,2026-12-26,174.68
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: No Way Home (2021 - Movie),share,2026-12-01,28.61
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: No Way Home (2021 - Movie),share,2026-12-02,28.44
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: No Way Home (2021 - Movie),share,2026-12-03,28.0
@@ -5968,6 +6010,9 @@ prism_id,entity,kind,date,value
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: No Way Home (2021 - Movie),share,2026-12-21,27.85
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: No Way Home (2021 - Movie),share,2026-12-22,27.81
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: No Way Home (2021 - Movie),share,2026-12-23,27.78
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: No Way Home (2021 - Movie),share,2026-12-24,27.75
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: No Way Home (2021 - Movie),share,2026-12-25,27.71
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: No Way Home (2021 - Movie),share,2026-12-26,27.66
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: No Way Home (2021 - Movie),yoy,2026-12-01,132.2
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: No Way Home (2021 - Movie),yoy,2026-12-02,118.46
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: No Way Home (2021 - Movie),yoy,2026-12-03,115.61
@@ -5991,6 +6036,9 @@ prism_id,entity,kind,date,value
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: No Way Home (2021 - Movie),yoy,2026-12-21,105.75
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: No Way Home (2021 - Movie),yoy,2026-12-22,106.08
 79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: No Way Home (2021 - Movie),yoy,2026-12-23,106.66
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: No Way Home (2021 - Movie),yoy,2026-12-24,107.44
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: No Way Home (2021 - Movie),yoy,2026-12-25,108.45
+79ef98ac-fa26-44d1-baf0-75a63e28b161,Spider-Man: No Way Home (2021 - Movie),yoy,2026-12-26,108.76
 79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man (2012 - Movie),share,2026-12-01,7.68
 79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man (2012 - Movie),share,2026-12-02,7.57
 79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man (2012 - Movie),share,2026-12-03,7.95
@@ -6014,6 +6062,9 @@ prism_id,entity,kind,date,value
 79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man (2012 - Movie),share,2026-12-21,7.96
 79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man (2012 - Movie),share,2026-12-22,7.97
 79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man (2012 - Movie),share,2026-12-23,7.99
+79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man (2012 - Movie),share,2026-12-24,8.01
+79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man (2012 - Movie),share,2026-12-25,8.02
+79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man (2012 - Movie),share,2026-12-26,8.04
 79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man (2012 - Movie),yoy,2026-12-01,119.9
 79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man (2012 - Movie),yoy,2026-12-02,111.72
 79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man (2012 - Movie),yoy,2026-12-03,117.24
@@ -6037,6 +6088,9 @@ prism_id,entity,kind,date,value
 79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man (2012 - Movie),yoy,2026-12-21,111.93
 79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man (2012 - Movie),yoy,2026-12-22,113.33
 79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man (2012 - Movie),yoy,2026-12-23,114.58
+79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man (2012 - Movie),yoy,2026-12-24,115.78
+79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man (2012 - Movie),yoy,2026-12-25,116.6
+79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man (2012 - Movie),yoy,2026-12-26,117.4
 79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man 2 (2014 - Movie),share,2026-12-01,7.75
 79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man 2 (2014 - Movie),share,2026-12-02,7.61
 79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man 2 (2014 - Movie),share,2026-12-03,7.69
@@ -6060,6 +6114,9 @@ prism_id,entity,kind,date,value
 79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man 2 (2014 - Movie),share,2026-12-21,7.67
 79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man 2 (2014 - Movie),share,2026-12-22,7.67
 79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man 2 (2014 - Movie),share,2026-12-23,7.66
+79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man 2 (2014 - Movie),share,2026-12-24,7.65
+79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man 2 (2014 - Movie),share,2026-12-25,7.66
+79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man 2 (2014 - Movie),share,2026-12-26,7.67
 79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man 2 (2014 - Movie),yoy,2026-12-01,152.98
 79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man 2 (2014 - Movie),yoy,2026-12-02,134.04
 79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man 2 (2014 - Movie),yoy,2026-12-03,136.99
@@ -6083,6 +6140,9 @@ prism_id,entity,kind,date,value
 79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man 2 (2014 - Movie),yoy,2026-12-21,126.76
 79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man 2 (2014 - Movie),yoy,2026-12-22,127.79
 79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man 2 (2014 - Movie),yoy,2026-12-23,128.22
+79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man 2 (2014 - Movie),yoy,2026-12-24,128.69
+79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man 2 (2014 - Movie),yoy,2026-12-25,129.85
+79ef98ac-fa26-44d1-baf0-75a63e28b161,The Amazing Spider-Man 2 (2014 - Movie),yoy,2026-12-26,130.34
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Dental Care,share,2026-12-01,94.43
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Dental Care,share,2026-12-02,94.25
 7c353c22-5a90-47e0-9197-b26f2d850f9f,Primary Dental Care,share,2026-12-03,94.1

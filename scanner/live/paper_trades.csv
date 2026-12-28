@@ -793,3 +793,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-28T06:02:02+00:00,KXRAIN,KXRAIN-26DEC28,KXRAIN-26DEC28-SGF,"Will it rain in Springfield on Dec 28, 2026?",NO,0.93,10,0.05,9.35,508.0,0.02,24.0,open,,,,6,0.0,14,14
 2026-12-28T08:02:00+00:00,KXRAIN,KXRAIN-26DEC28,KXRAIN-26DEC28-SEA,"Will it rain in Seattle on Dec 28, 2026?",YES,0.93,10,0.05,9.35,53.06,0.01,24.0,open,,,,66,6.3,76,73
 2026-12-28T08:02:00+00:00,KXRAIN,KXRAIN-26DEC28,KXRAIN-26DEC28-LAX,"Will it rain in Los Angeles on Dec 28, 2026?",YES,0.86,11,0.1,9.56,45.0,0.03,24.0,open,,,,82,0.8,87,87
+2026-12-28T12:32:00+00:00,KXRAIN,KXRAIN-26DEC28,KXRAIN-26DEC28-SAN,"Will it rain in San Diego on Dec 28, 2026?",NO,0.7,14,0.21,10.01,18.0,0.01,19.5,open,,,,14,0.7,68,68

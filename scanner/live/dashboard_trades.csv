@@ -2423,8 +2423,8 @@ Rain storm filter,Rain,2026-12-26T10:32,2026-12-27T13:04,KXRAIN-26DEC26-NYC,Rain
 Polymarket favorite,Polymarket: culture,2026-12-26T12:02,,7575414,"Will ""Mr. Irrelevant"" Opening Weekend Box Office be between 6m and 8m?",NO,No,0.949,10,9.5,24.0,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-26T12:02,,7660105,"Will ""Jumanji: Open World"" Opening Weekend Box Office be between 50m and 55m?",NO,No,0.84,11,9.26,24.0,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-26T12:02,,7660108,"Will ""Jumanji: Open World"" Opening Weekend Box Office be at least 65m?",NO,No,0.87,11,9.58,24.0,open,,,
-Polymarket favorite,Polymarket: culture,2026-12-26T12:02,,7678724,"Will ""Werwulf"" Opening Weekend Box Office be between 16m and 20m?",YES,Yes,0.74,13,9.65,24.0,open,,,
-Polymarket favorite,Polymarket: culture,2026-12-26T12:02,,7678725,"Will ""Werwulf"" Opening Weekend Box Office be between 20m and 24m?",NO,No,0.76,13,9.91,24.0,open,,,
+Polymarket favorite,Polymarket: culture,2026-12-26T12:02,2026-12-28T22:32,7678724,"Will ""Werwulf"" Opening Weekend Box Office be between 16m and 20m?",YES,Yes,0.74,13,9.65,24.0,settled,No,0,-9.65
+Polymarket favorite,Polymarket: culture,2026-12-26T12:02,2026-12-28T22:32,7678725,"Will ""Werwulf"" Opening Weekend Box Office be between 20m and 24m?",NO,No,0.76,13,9.91,24.0,settled,Yes,0,-9.91
 Polymarket favorite,Polymarket: sports v3,2026-12-26T12:02,2026-12-27T01:02,7782548,Spread: James Madison (-21.5),1,Pittsburgh,0.84,11,9.33,7.0,settled,Pittsburgh,1,1.67
 Favorite rule,Diesel,2026-12-26T13:02,2026-12-27T15:17,KXDIESELD-26DEC27-T4.945,"Will Diesel Price on December 27, 2026 be above $4.945?",NO,NO,0.91,10,9.16,15.9,settled,no,1,0.84
 Favorite rule,Diesel,2026-12-26T13:02,2026-12-27T15:17,KXDIESELD-26DEC27-T4.925,"Will Diesel Price on December 27, 2026 be above $4.925?",YES,YES,0.93,10,9.35,15.9,settled,no,0,-9.35

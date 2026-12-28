@@ -1,8 +1,8 @@
 # Bet size test: what if the paper bets were bigger? (PAPER, data only)
 
-Updated 2026-12-28T14:02+00:00. Each paper bet is re-priced at $25/$50/$100 from the live order book.
+Updated 2026-12-28T14:17+00:00. Each paper bet is re-priced at $25/$50/$100 from the live order book.
 - **One-shot**: buy it all at once, walking up the book. **Split**: take at most half the best-price depth per 15-min check, only within 1c of the signal price, for up to ~2 hours.
-- Bets logged: 848 (36 open, 812 settled).
+- Bets logged: 848 (26 open, 822 settled).
 
 ## Fills (all logged bets)
 
@@ -24,10 +24,10 @@ Updated 2026-12-28T14:02+00:00. Each paper bet is re-priced at $25/$50/$100 from
 
 | Market | Bets | $10 at signal price | $25 one-shot | $25 split | $50 one-shot | $50 split | $100 one-shot | $100 split |
 |---|---|---|---|---|---|---|---|---|
-| KXRAIN | 342 | $+63.96 (+1.9%) | $+171.63 (+2.0%) | $+157.93 (+1.9%) | $+326.87 (+1.9%) | $+298.63 (+1.8%) | $+507.98 (+1.5%) | $+422.01 (+1.4%) |
-| KXTSAD | 31 | $+0.32 (+0.1%) | $+0.18 (+0.0%) | $+9.64 (+1.3%) | $-9.24 (-0.6%) | $+15.00 (+1.1%) | $-48.74 (-1.6%) | $+35.26 (+1.4%) |
+| KXRAIN | 343 | $+64.99 (+1.9%) | $+174.12 (+2.1%) | $+160.93 (+1.9%) | $+331.62 (+2.0%) | $+305.92 (+1.9%) | $+516.15 (+1.5%) | $+429.30 (+1.4%) |
+| KXTSAD | 32 | $+1.55 (+0.5%) | $+3.33 (+0.4%) | $+12.79 (+1.6%) | $-2.94 (-0.2%) | $+21.30 (+1.5%) | $-37.07 (-1.2%) | $+47.87 (+1.8%) |
 | KXTRUMPAPPROVE | 139 | $-10.98 (-0.8%) | $-31.93 (-0.9%) | $-27.25 (-0.8%) | $-83.68 (-1.2%) | $-20.10 (-0.3%) | $-231.55 (-1.7%) | $+3.47 (+0.0%) |
-| KXDIESELD | 113 | $-40.18 (-3.7%) | $-97.77 (-3.5%) | $-97.47 (-3.5%) | $-195.51 (-3.5%) | $-203.93 (-3.7%) | $-396.14 (-3.5%) | $-374.24 (-3.4%) |
+| KXDIESELD | 121 | $-86.87 (-7.4%) | $-216.08 (-7.3%) | $-215.78 (-7.3%) | $-433.91 (-7.3%) | $-442.42 (-7.4%) | $-874.12 (-7.3%) | $-852.60 (-7.2%) |
 | KXTSAW | 8 | $-5.12 (-6.6%) | $-11.77 (-6.0%) | $-11.77 (-6.0%) | $-23.93 (-6.1%) | $-23.95 (-6.1%) | $-50.94 (-6.4%) | $-52.56 (-7.0%) |
 | KXRAIN (storm filter) | 144 | $+29.69 (+2.1%) | $+79.75 (+2.3%) | $+74.33 (+2.2%) | $+157.91 (+2.2%) | $+169.87 (+2.5%) | $+289.18 (+2.0%) | $+342.03 (+2.6%) |
 | KXRT | 9 | $-4.97 (-5.7%) | $-11.37 (-5.1%) | $-11.71 (-5.3%) | $-23.46 (-5.3%) | $-22.83 (-5.1%) | $-47.79 (-5.3%) | $-44.98 (-5.0%) |
@@ -35,28 +35,28 @@ Updated 2026-12-28T14:02+00:00. Each paper bet is re-priced at $25/$50/$100 from
 | KXTRUMPACTD | 4 | $-5.14 (-13.1%) | $-13.02 (-13.3%) | $-13.40 (-13.6%) | $-26.28 (-13.3%) | $-26.68 (-13.4%) | $-63.95 (-16.7%) | $-19.81 (-6.1%) |
 | KXALBUMEQUIV | 14 | $+5.13 (+3.8%) | $+13.11 (+3.8%) | $+13.34 (+3.9%) | $+25.66 (+3.8%) | $+26.65 (+4.0%) | $+49.03 (+3.9%) | $+52.57 (+4.0%) |
 | KXYTVIEWSW | 3 | $-19.08 (-65.6%) | $-47.68 (-65.6%) | $-47.68 (-65.6%) | $-97.27 (-66.0%) | $-97.27 (-66.0%) | $-196.96 (-66.1%) | $-196.46 (-66.0%) |
-| **All** | 812 | $+16.66 (+0.2%) | $+58.04 (+0.3%) | $+53.71 (+0.3%) | $+63.90 (+0.2%) | $+130.28 (+0.3%) | $-165.86 (-0.2%) | $+182.60 (+0.3%) |
+| **All** | 822 | $-27.77 (-0.3%) | $-54.63 (-0.3%) | $-58.45 (-0.3%) | $-163.45 (-0.4%) | $-94.62 (-0.2%) | $-624.00 (-0.8%) | $-275.86 (-0.4%) |
 
 ## Entry timing (same bets, $10, entered closer to the close)
 
 | Entered | Bets placed | Won | P&L | Return |
 |---|---|---|---|---|
-| As now (first chance, up to 24h) | 809 | 723 | $+35.74 | +0.5% |
-| 12h before close | 426 | 380 | $-9.93 | -0.2% |
-| 6h before close | 288 | 260 | $-69.19 | -2.5% |
-| 2h before close | 145 | 129 | $-58.67 | -4.2% |
+| As now (first chance, up to 24h) | 819 | 728 | $-8.69 | -0.1% |
+| 12h before close | 428 | 381 | $-18.96 | -0.5% |
+| 6h before close | 290 | 261 | $-78.77 | -2.8% |
+| 2h before close | 147 | 131 | $-58.22 | -4.1% |
 
-Only bets logged after Dec 5 with all three checkpoints (809 so far). 'late' entries keep their real price.
+Only bets logged after Dec 5 with all three checkpoints (819 so far). 'late' entries keep their real price.
 
 ## Rule variants (favorite rule, settled bets, $10 each)
 
 | Rule | Bets | Won | P&L | Return |
 |---|---|---|---|---|
-| Current rule (ex Truth Social) | 755 | 675 | $+60.46 | +0.8% |
-| Price 80-95c only | 321 | 293 | $+71.02 | +2.3% |
-| Rain: 'no rain' only | 599 | 537 | $+26.77 | +0.5% |
-| One bet per event on clustered markets | 624 | 554 | $+69.57 | +1.1% |
-| All three filters | 203 | 182 | $+16.92 | +0.9% |
+| Current rule (ex Truth Social) | 765 | 680 | $+16.03 | +0.2% |
+| Price 80-95c only | 326 | 296 | $+55.51 | +1.8% |
+| Rain: 'no rain' only | 609 | 542 | $-17.66 | -0.3% |
+| One bet per event on clustered markets | 634 | 559 | $+25.14 | +0.4% |
+| All three filters | 208 | 185 | $+1.41 | +0.1% |
 
 Slip = average price paid above the signal price, in cents (the edge is only ~3-4c, so 1-2c of slip is a lot).
 Filled = share of the target dollars that could actually be bought within 5 price levels (one-shot) or within the split rules.

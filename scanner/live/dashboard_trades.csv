@@ -2603,7 +2603,7 @@ Gas trader,Gas state change,2026-12-27T21:16,,KXAAAGASCDNE-26DEC28-LI,:: $3.0290
 Favorite rule,Rotten Tomatoes,2026-12-27T21:17,,KXRT-WER-80,Werwulf Rotten Tomatoes score? | Above 80,NO,NO,0.7,14,10.01,17.7,open,,,
 Gas trader,Gas daily (national),2026-12-27T22:01,,KXAAAGASD-26DEC28-3.3350,Above 3.3350,NO,NO,0.85,11,9.45,,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-27T23:02,2026-12-28T04:02,7788175,Pacers vs. Nuggets,1,Nuggets,0.82,12,9.95,2.0,settled,Nuggets,1,2.05
-Polymarket favorite,Polymarket: sports v3,2026-12-27T23:02,,7788185,76ers vs. Clippers,0,76ers,0.78,12,9.49,3.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-27T23:02,2026-12-28T05:02,7788185,76ers vs. Clippers,0,76ers,0.78,12,9.49,3.0,settled,76ers,1,2.51
 Polymarket favorite,Polymarket: sports v3,2026-12-27T23:02,,7808431,Charleston Southern Buccaneers vs. Old Dominion Monarchs,1,Old Dominion Monarchs,0.9,11,9.96,23.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-27T23:02,,7808646,Stonehill Skyhawks vs. New Hampshire Wildcats (W),1,New Hampshire Wildcats,0.86,11,9.54,22.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-27T23:02,,7808674,Syracuse Orange vs. Duke Blue Devils (W),1,Duke Blue Devils,0.95,10,9.53,24.0,open,,,
@@ -2621,3 +2621,8 @@ Polymarket favorite,Polymarket: sports v3,2026-12-28T04:02,,7808730,Fresno State
 Polymarket favorite,Polymarket: sports v3,2026-12-28T04:02,,7808740,Morgan State Bears vs. Old Dominion Monarchs (W),1,Old Dominion Monarchs,0.96,10,9.62,15.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-28T04:02,,7808982,Cavaliers vs. Celtics,1,Celtics,0.78,12,9.49,21.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-28T04:32,,7808986,Warriors vs. Suns,1,Suns,0.74,13,9.79,21.5,open,,,
+Favorite rule,Rain,2026-12-28T05:02,,KXRAIN-26DEC28-PIT,"Will it rain in Pittsburgh on Dec 28, 2026?",YES,Rain,0.88,11,9.77,24.0,open,,,
+Favorite rule,Rain,2026-12-28T05:02,,KXRAIN-26DEC28-CLE,"Will it rain in Cleveland on Dec 28, 2026?",NO,No rain,0.98,10,9.82,24.0,open,,,
+Rain storm filter,Rain,2026-12-28T05:02,,KXRAIN-26DEC28-CLE,Rain in CLE on 2026-12-28,NO,No rain,0.98,10,9.82,24.0,open,,,
+Polymarket favorite,Polymarket: tech,2026-12-28T05:02,,7518570,"Will the next Grok model (4.8+) be released on December 28, 2026?",NO,No,0.854,11,9.47,23.9,open,,,
+Polymarket favorite,Polymarket: no fee,2026-12-28T05:02,,7710267,"Shipping targeted in Hormuz on December 28, 2026?",YES,Yes,0.76,13,9.88,23.9,open,,,

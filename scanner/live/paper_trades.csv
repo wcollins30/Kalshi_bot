@@ -788,3 +788,5 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-27T20:32:01+00:00,KXRT,KXRT-JUM,KXRT-JUM-42,Jumanji: Open World Rotten Tomatoes score? | Above 42,YES,0.98,10,0.02,9.82,3300.0,0.03,18.5,open,,,,,,,
 2026-12-27T20:47:00+00:00,KXRAIN,KXRAIN-26DEC27,KXRAIN-26DEC27-TPA,"Will it rain in Tampa on Dec 27, 2026?",YES,0.77,12,0.15,9.39,16.0,0.01,8.2,open,,,,33,0.0,44,44
 2026-12-27T21:17:01+00:00,KXRT,KXRT-WER,KXRT-WER-80,Werwulf Rotten Tomatoes score? | Above 80,NO,0.7,14,0.21,10.01,576.18,0.03,17.7,open,,,,,,,
+2026-12-28T05:02:01+00:00,KXRAIN,KXRAIN-26DEC28,KXRAIN-26DEC28-PIT,"Will it rain in Pittsburgh on Dec 28, 2026?",YES,0.88,11,0.09,9.77,133.0,0.02,24.0,open,,,,32,0.8,23,58
+2026-12-28T05:02:01+00:00,KXRAIN,KXRAIN-26DEC28,KXRAIN-26DEC28-CLE,"Will it rain in Cleveland on Dec 28, 2026?",NO,0.98,10,0.02,9.82,527.5,0.01,24.0,open,,,,9,0.0,4,26

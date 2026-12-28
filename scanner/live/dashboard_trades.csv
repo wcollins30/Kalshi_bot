@@ -2580,16 +2580,16 @@ Favorite rule,TSA daily,2026-12-27T17:47,,KXTSAD-26DEC27-T3000000,"At least 3,00
 Favorite rule,Trump approval,2026-12-27T18:02,,KXTRUMPAPPROVE-26DEC28-E37.9,"Will Trump's RCP approval average be exactly 37.9 on Dec 28, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
 Favorite rule,Trump approval,2026-12-27T18:02,,KXTRUMPAPPROVE-26DEC28-E37.5,"Will Trump's RCP approval average be exactly 37.5 on Dec 28, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
 Favorite rule,Trump approval,2026-12-27T18:17,,KXTRUMPAPPROVE-26DEC28-E37.6,"Will Trump's RCP approval average be exactly 37.6 on Dec 28, 2026?",NO,NO,0.9,11,9.97,23.7,open,,,
-Gas trader,Gas state change,2026-12-27T19:01,,KXAAAGASCDHI-26DEC28-LI,:: $5.5168/gal or more,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-27T19:01,2026-12-28T09:31,KXAAAGASCDHI-26DEC28-LI,:: $5.5168/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-27T19:01,2026-12-28T09:16,KXAAAGASCDOH-26DEC28-MC,:: Above $2.7923 and below $2.8023/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
-Gas trader,Gas state change,2026-12-27T19:01,,KXAAAGASCDWA-26DEC28-SI,:: $4.1034 to below $4.1134/gal,NO,NO,0.98,10,9.82,,open,,,
-Gas trader,Gas state change,2026-12-27T19:01,,KXAAAGASCDWY-26DEC28-SI,:: $3.2215 to below $3.2315/gal,NO,NO,0.95,10,9.54,,open,,,
+Gas trader,Gas state change,2026-12-27T19:01,2026-12-28T09:31,KXAAAGASCDWA-26DEC28-SI,:: $4.1034 to below $4.1134/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
+Gas trader,Gas state change,2026-12-27T19:01,2026-12-28T09:31,KXAAAGASCDWY-26DEC28-SI,:: $3.2215 to below $3.2315/gal,NO,NO,0.95,10,9.54,,settled,no,1,0.46
 Gas trader,Gas state change,2026-12-27T19:16,,KXAAAGASCDCO-26DEC28-SI,:: $3.1190 to below $3.1290/gal,NO,NO,0.97,10,9.73,,open,,,
 Gas trader,Gas state change,2026-12-27T19:16,,KXAAAGASCDKY-26DEC28-LI,:: $2.9836/gal or more,NO,NO,0.98,10,9.82,,open,,,
 Gas trader,Gas state change,2026-12-27T19:16,2026-12-28T09:16,KXAAAGASCDOR-26DEC28-LI,:: $3.7395/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-27T19:17,,KXTRUMPAPPROVE-26DEC28-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Dec 28, 2026?",NO,NO,0.79,12,9.62,22.7,open,,,
 Gas trader,Gas state change,2026-12-27T20:01,,KXAAAGASCDCO-26DEC28-LI,:: $3.1290/gal or more,NO,NO,0.96,10,9.63,,open,,,
-Gas trader,Gas state change,2026-12-27T20:16,,KXAAAGASCDHI-26DEC28-SI,:: $5.5068 to below $5.5168/gal,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-27T20:16,2026-12-28T09:31,KXAAAGASCDHI-26DEC28-SI,:: $5.5068 to below $5.5168/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-27T20:16,,KXAAAGASCDNV-26DEC28-LI,:: $4.2478/gal or more,NO,NO,0.97,10,9.73,,open,,,
 Gas trader,Gas state change,2026-12-27T20:31,2026-12-28T09:16,KXAAAGASCDMI-26DEC28-LI,:: $3.5034/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Favorite rule,Rotten Tomatoes,2026-12-27T20:32,,KXRT-JUM-42,Jumanji: Open World Rotten Tomatoes score? | Above 42,YES,YES,0.98,10,9.82,18.5,open,,,
@@ -2598,8 +2598,8 @@ Gas trader,Gas state change,2026-12-27T21:01,,KXAAAGASCDAK-26DEC28-LI,:: $3.8320
 Gas trader,Gas state change,2026-12-27T21:01,,KXAAAGASCDAR-26DEC28-LI,:: $2.8962/gal or more,NO,NO,0.98,10,9.82,,open,,,
 Gas trader,Gas state change,2026-12-27T21:01,2026-12-28T09:16,KXAAAGASCDCA-26DEC28-LD,:: $5.1673/gal or less,NO,NO,0.93,10,9.35,,settled,no,1,0.65
 Gas trader,Gas state change,2026-12-27T21:01,,KXAAAGASCDDE-26DEC28-SI,:: $3.1249 to below $3.1349/gal,NO,NO,0.98,10,9.82,,open,,,
-Gas trader,Gas state change,2026-12-27T21:01,,KXAAAGASCDVA-26DEC28-LI,:: $3.2754/gal or more,NO,NO,0.98,10,9.82,,open,,,
-Gas trader,Gas state change,2026-12-27T21:16,,KXAAAGASCDNE-26DEC28-LI,:: $3.0290/gal or more,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-27T21:01,2026-12-28T09:31,KXAAAGASCDVA-26DEC28-LI,:: $3.2754/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
+Gas trader,Gas state change,2026-12-27T21:16,2026-12-28T09:31,KXAAAGASCDNE-26DEC28-LI,:: $3.0290/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Favorite rule,Rotten Tomatoes,2026-12-27T21:17,,KXRT-WER-80,Werwulf Rotten Tomatoes score? | Above 80,NO,NO,0.7,14,10.01,17.7,open,,,
 Gas trader,Gas daily (national),2026-12-27T22:01,,KXAAAGASD-26DEC28-3.3350,Above 3.3350,NO,NO,0.85,11,9.45,,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-27T23:02,2026-12-28T04:02,7788175,Pacers vs. Nuggets,1,Nuggets,0.82,12,9.95,2.0,settled,Nuggets,1,2.05

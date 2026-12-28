@@ -1,86 +1,86 @@
-# Big movers in the last 24h (2026-12-28T01:51+00:00)
+# Big movers in the last 24h (2026-12-28T02:50+00:00)
 
-318 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
+275 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
 
 | Venue | Category | Event | Market | Day ago | Now | Move | Bid/Ask | 24h vol | Closes |
 |---|---|---|---|---|---|---|---|---|---|
-| Polymarket | politics | Hornets vs. Heat: O/U 251.5 | O/U 251.5 | 3c | 100c | +97 | 100c/100c | $2,871 | 2026-12-27 |
-| Polymarket | politics | Hornets vs. Heat: O/U 249.5 | O/U 249.5 | 4c | 100c | +96 | 100c/100c | $2,933 | 2026-12-27 |
-| Polymarket | politics | Will voter turnout in the first round of the 2026 Serbia presidential election be 30-35%? | 30-35% | 7c | 98c | +92 | 97c/100c | $107,691 | 2026-12-28 |
-| Polymarket | politics | Spread: Hornets (-5.5) | Spread -5.5 | 12c | 100c | +88 | 100c/100c | $17,806 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Denver be between 54°F and 55°F on December 27? | 54°F to 55°F | 15c | 100c | +85 | 100c/100c | $3,731 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Sao Paulo be 32°C on December 27? | 32°C | 16c | 100c | +84 | 100c/100c | $2,693 | 2026-12-27 |
-| Polymarket | politics | Spread: Hornets (-1.5) | Spread -1.5 | 20c | 100c | +80 | 100c/100c | $7,049 | 2026-12-27 |
-| Polymarket | politics | Will Radomir Saičić receive between 85% and 90% of the vote in the first round of the 2026 Serbian presidential election | 85-90% | 20c | 98c | +78 | 96c/100c | $19,306 | 2026-12-27 |
-| Polymarket | politics | Will Trump not sign the chip export bill by January 8? | Not signed by January 8 | 13c | 91c | +78 | 90c/92c | $19,964 | 2027-01-09 |
-| Polymarket | politics | Hornets vs. Heat |  | 22c | 100c | +77 | 100c/100c | $1,083,067 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Toronto be 5°C on December 27? | 5°C | 26c | 100c | +73 | 100c/100c | $3,086 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Atlanta be between 42°F and 43°F on December 27? | 42°F to 43°F | 26c | 98c | +71 | 97c/99c | $6,358 | 2026-12-27 |
-| Polymarket | politics | Spread: Heat (-3.5) | Spread -3.5 | 68c | 0c | -68 | -/0c | $7,467 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Buenos Aires be 28°C on December 27? | 28°C | 33c | 100c | +67 | 100c/100c | $3,197 | 2026-12-27 |
-| Polymarket | politics | Spread: Spurs (-16.5) | Spread -16.5 | 24c | 91c | +66 | 89c/93c | $6,495 | 2026-12-28 |
-| Polymarket | politics | Spread: Spurs (-14.5) | Spread -14.5 | 28c | 95c | +66 | 94c/96c | $2,470 | 2026-12-28 |
-| Polymarket | politics | Spread: Heat (-4.5) | Spread -4.5 | 66c | 0c | -66 | -/0c | $13,993 | 2026-12-27 |
-| Polymarket | politics | Nets vs. Knicks: O/U 220.5 | O/U 220.5 | 34c | 100c | +65 | 100c/100c | $17,033 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in San Francisco be between 54°F and 55°F on December 27? | 54°F to 55°F | 33c | 97c | +64 | 96c/99c | $2,814 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Houston be between 64°F and 65°F on December 27? | 64°F to 65°F | 36c | 100c | +63 | 100c/100c | $3,888 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in New York City be between 48°F and 49°F on December 27? | 48°F to 49°F | 36c | 99c | +63 | 98c/100c | $3,546 | 2026-12-27 |
-| Polymarket | politics | Spread: Heat (-5.5) | Spread -5.5 | 63c | 0c | -63 | -/0c | $3,467 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Wellington be 22°C on December 28? | 22°C | 32c | 95c | +62 | 94c/96c | $3,655 | 2026-12-28 |
-| Polymarket | politics | Spread: Spurs (-12.5) | Spread -12.5 | 35c | 97c | +62 | 96c/98c | $1,908 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Hong Kong be 14°C on December 27? | 14°C | 38c | 100c | +62 | 100c/100c | $7,538 | 2026-12-27 |
-| Polymarket | politics | Nets vs. Knicks: O/U 218.5 | O/U 218.5 | 38c | 100c | +62 | 100c/100c | $9,840 | 2026-12-27 |
-| Polymarket | politics | Spread: Spurs (-21.5) | Spread -21.5 | 16c | 76c | +61 | 59c/94c | $6,419 | 2026-12-28 |
-| Polymarket | politics | Spread: Spurs (-23.5) | Spread -23.5 | 16c | 76c | +60 | 61c/90c | $10,572 | 2026-12-28 |
-| Polymarket | politics | Spread: Pistons (-9.5) | Spread -9.5 | 36c | 95c | +60 | 94c/96c | $9,511 | 2026-12-28 |
-| Polymarket | politics | Spread: Heat (-6.5) | Spread -6.5 | 60c | 0c | -60 | -/0c | $6,625 | 2026-12-27 |
-| Polymarket | politics | Will the lowest temperature in Tokyo be 1°C on December 28? | 1°C | 40c | 100c | +60 | 99c/100c | $2,548 | 2026-12-28 |
-| Kalshi | Science and Technology | OpenAI market share this week (OpenRouter) | Above 17.6% | 40c | 99c | +59 | 99c/100c | $4,252 | 2027-01-03 |
-| Kalshi | Science and Technology | OpenRouter token usage in Dec 21–27, 2026 | Above 277T tokens | 40c | 99c | +59 | 99c/100c | $2,771 | 2026-12-28 |
-| Polymarket | politics | Spread: Spurs (-10.5) | Spread -10.5 | 40c | 98c | +59 | 98c/99c | $1,886 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Miami be between 78°F and 79°F on December 27? | 78°F to 79°F | 42c | 100c | +58 | 100c/100c | $4,910 | 2026-12-27 |
-| Polymarket | politics | Spread: Heat (-7.5) | Spread -7.5 | 57c | 0c | -57 | -/0c | $5,102 | 2026-12-27 |
-| Polymarket | politics | Spread: Spurs (-19.5) | Spread -19.5 | 18c | 76c | +57 | 58c/93c | $3,114 | 2026-12-28 |
-| Polymarket | politics | Nets vs. Knicks: O/U 216.5 | O/U 216.5 | 44c | 100c | +56 | 100c/100c | $19,598 | 2026-12-27 |
-| Polymarket | politics | Spread: Pistons (-7.5) | Spread -7.5 | 40c | 96c | +56 | 96c/97c | $7,335 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in New York City be between 46°F and 47°F on December 27? | 46°F to 47°F | 56c | 0c | -56 | -/0c | $3,646 | 2026-12-27 |
-| Polymarket | politics | Spread: Jazz (-4.5) | Spread -4.5 | 44c | 100c | +55 | 100c/100c | $35,087 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Denver be between 54°F and 55°F on December 27? | 54°F to 55°F | 14c | 100c | +86 | 100c/100c | $3,731 | 2026-12-27 |
+| Polymarket | politics | 2Q Spread: Cowboys (-7.5) | 2Q Spread -7.5 | 11c | 96c | +85 | 95c/97c | $1,766 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Sao Paulo be 32°C on December 27? | 32°C | 17c | 100c | +83 | 100c/100c | $2,691 | 2026-12-27 |
+| Polymarket | politics | Will Radomir Saičić receive between 85% and 90% of the vote in the first round of the 2026 Serbian presidential election | 85-90% | 20c | 99c | +79 | 98c/100c | $19,306 | 2026-12-27 |
+| Polymarket | politics | 2Q Spread: Cowboys (-6.5) | 2Q Spread -6.5 | 18c | 96c | +78 | 95c/98c | $2,641 | 2026-12-28 |
+| Polymarket | politics | Will Trump not sign the chip export bill by January 8? | Not signed by January 8 | 18c | 93c | +76 | 92c/94c | $21,693 | 2027-01-09 |
+| Polymarket | politics | Will voter turnout in the first round of the 2026 Serbia presidential election be 30-35%? | 30-35% | 25c | 99c | +74 | 99c/100c | $105,033 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Toronto be 5°C on December 27? | 5°C | 26c | 100c | +74 | 100c/100c | $3,275 | 2026-12-27 |
+| Polymarket | politics | 2Q Spread: Cowboys (-3.5) | 2Q Spread -3.5 | 26c | 98c | +72 | 97c/100c | $2,705 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Wellington be 22°C on December 28? | 22°C | 30c | 99c | +70 | 99c/100c | $4,020 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Buenos Aires be 28°C on December 27? | 28°C | 32c | 100c | +68 | 100c/100c | $3,197 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in San Francisco be between 54°F and 55°F on December 27? | 54°F to 55°F | 34c | 97c | +63 | 96c/99c | $3,087 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in New York City be between 48°F and 49°F on December 27? | 48°F to 49°F | 37c | 99c | +62 | 99c/100c | $3,546 | 2026-12-27 |
+| Kalshi | Science and Technology | OpenRouter token usage in Dec 21–27, 2026 | Above 277T tokens | 40c | 99c | +59 | 99c/100c | $2,747 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Miami be between 78°F and 79°F on December 27? | 78°F to 79°F | 42c | 100c | +58 | 100c/100c | $4,905 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Atlanta be between 42°F and 43°F on December 27? | 42°F to 43°F | 24c | 81c | +56 | 62c/100c | $7,497 | 2026-12-27 |
+| Polymarket | politics | Jaguars vs. Cowboys: 1H O/U 28.5 | 1H O/U 28.5 | 44c | 100c | +56 | 99c/100c | $3,315 | 2026-12-28 |
 | Polymarket | politics | Independiente de Oliva vs. Atenas |  | 56c | 0c | -55 | -/0c | $3,091 | 2027-01-04 |
-| Polymarket | politics | Spread: Knicks (-9.5) | Spread -9.5 | 55c | 0c | -54 | -/0c | $45,982 | 2026-12-27 |
-| Polymarket | politics | Spread: Heat (-8.5) | Spread -8.5 | 54c | 0c | -54 | -/0c | $21,917 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Chicago be between 46°F and 47°F on December 27? | 46°F to 47°F | 46c | 100c | +53 | 100c/100c | $3,039 | 2026-12-27 |
-| Polymarket | politics | Spread: Pistons (-4.5) | Spread -4.5 | 46c | 99c | +53 | 98c/99c | $6,446 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Hong Kong be 15°C on December 27? | 15°C | 53c | 0c | -53 | -/0c | $4,355 | 2026-12-27 |
-| Polymarket | politics | Spread: Jazz (-3.5) | Spread -3.5 | 48c | 100c | +52 | 100c/100c | $15,650 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Singapore be 27°C on December 28? | 27°C | 20c | 72c | +52 | 69c/75c | $5,092 | 2026-12-28 |
-| Polymarket | politics | Spread: Spurs (-7.5) | Spread -7.5 | 47c | 99c | +52 | 98c/100c | $2,513 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Houston be between 62°F and 63°F on December 27? | 62°F to 63°F | 52c | 0c | -52 | -/0c | $10,773 | 2026-12-27 |
-| Polymarket | politics | Spread: Knicks (-10.5) | Spread -10.5 | 52c | 0c | -51 | -/0c | $475,056 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Wellington be 21°C on December 28? | 21°C | 52c | 0c | -51 | -/0c | $4,740 | 2026-12-28 |
-| Polymarket | politics | Bitcoin Up or Down - December 27, 8:00PM-9:00PM ET |  | 50c | 0c | -50 | -/0c | $51,406 | 2026-12-28 |
-| Polymarket | politics | Spread: Pistons (-3.5) | Spread -3.5 | 49c | 99c | +50 | 98c/100c | $12,706 | 2026-12-28 |
-| Polymarket | politics | Ethereum Up or Down - December 27, 8:00PM-9:00PM ET |  | 50c | 0c | -50 | -/0c | $8,961 | 2026-12-28 |
-| Polymarket | politics | BNB Up or Down - December 27, 8:00PM-9:00PM ET |  | 50c | 0c | -50 | -/0c | $1,701 | 2026-12-28 |
-| Polymarket | politics | Spread: Spurs (-6.5) | Spread -6.5 | 50c | 99c | +50 | 99c/100c | $42,418 | 2026-12-28 |
-| Polymarket | politics | Trail Blazers vs. Pistons: O/U 211.5 | O/U 211.5 | 72c | 22c | -50 | 20c/24c | $5,948 | 2026-12-28 |
-| Polymarket | politics | XRP Up or Down - December 27, 8:00PM-9:00PM ET |  | 50c | 0c | -50 | 0c/1c | $2,061 | 2026-12-28 |
-| Polymarket | politics | Spread: Heat (-9.5) | Spread -9.5 | 50c | 0c | -49 | -/0c | $67,259 | 2026-12-27 |
-| Polymarket | geopolitics | Solana Up or Down - December 27, 8:50PM-8:55PM ET |  | 50c | 1c | -49 | 0c/1c | $2,052 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Sao Paulo be 34°C or higher on December 27? | 34°C or higher | 49c | 0c | -49 | -/0c | $4,095 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Toronto be 4°C on December 27? | 4°C | 48c | 0c | -48 | -/0c | $1,892 | 2026-12-27 |
-| Polymarket | politics | Will "Avengers: Doomsday" gross at least $120M on its 2nd weekend? | $120M+ | 52c | 4c | -48 | 2c/7c | $27,622 | 2026-12-27 |
-| Polymarket | politics | Hyperliquid Up or Down - December 27, 8:00PM-9:00PM ET |  | 50c | 2c | -48 | 0c/4c | $2,913 | 2026-12-28 |
-| Polymarket | politics | Spread: Knicks (-11.5) | Spread -11.5 | 48c | 0c | -47 | -/0c | $87,446 | 2026-12-27 |
-| Polymarket | politics | Spread: Heat (-10.5) | Spread -10.5 | 46c | 0c | -46 | -/0c | $133,447 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Buenos Aires be 29°C on December 27? | 29°C | 46c | 0c | -46 | -/0c | $2,219 | 2026-12-27 |
-| Polymarket | politics | Bitcoin Up or Down - December 27, 8:45PM-9:00PM ET |  | 50c | 4c | -46 | 3c/4c | $19,317 | 2026-12-28 |
-| Polymarket | politics | Houthis capture Taiz city by December 31? | December 31, 2026 | 72c | 26c | -46 | 25c/26c | $156,960 | 2027-01-01 |
-| Polymarket | politics | Ethereum Up or Down - December 27, 8:45PM-9:00PM ET |  | 50c | 4c | -46 | 3c/4c | $2,634 | 2026-12-28 |
-| Polymarket | politics | Spread: Pistons (-16.5) | Spread -16.5 | 29c | 75c | +46 | 58c/92c | $7,567 | 2026-12-28 |
-| Polymarket | elections | M25 Bali: Ethan David Zapp vs Yu Tanaka |  | 9c | 55c | +46 | 10c/100c | $6,151 | 2027-01-03 |
-| Polymarket | politics | Spread: Pistons (-2.5) | Spread -2.5 | 54c | 99c | +46 | 99c/100c | $5,478 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Atlanta be between 44°F and 45°F on December 27? | 44°F to 45°F | 48c | 2c | -46 | 1c/4c | $2,550 | 2026-12-27 |
-| Polymarket | politics | Spread: Spurs (-5.5) | Spread -5.5 | 54c | 99c | +46 | 98c/100c | $267,668 | 2026-12-28 |
-| Polymarket | politics | Ethereum Up or Down - December 27, 8:50PM-8:55PM ET |  | 50c | 4c | -46 | 4c/5c | $6,997 | 2026-12-28 |
-| Polymarket | politics | 1H Spread: Jaguars (-7.5) | 1H Spread -7.5 | 29c | 74c | +45 | 72c/76c | $1,913 | 2026-12-28 |
-| Polymarket | politics | Spread: Pistons (-1.5) | Spread -1.5 | 55c | 99c | +45 | 98c/100c | $69,136 | 2026-12-28 |
+| Polymarket | politics | Cowboys 1H Team Total: O/U 13.5 | Cowboys 1H O/U 13.5 | 44c | 100c | +55 | 99c/100c | $1,567 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in New York City be between 46°F and 47°F on December 27? | 46°F to 47°F | 55c | 0c | -55 | -/0c | $3,620 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Wellington be 21°C on December 28? | 21°C | 52c | 0c | -52 | -/0c | $4,965 | 2026-12-28 |
+| Kalshi | Science and Technology | OpenAI market share this week (OpenRouter) | Above 17.6% | 48c | 99c | +51 | 99c/100c | $3,894 | 2027-01-03 |
+| Polymarket | politics | Will the highest temperature in Helsinki be 4°C on December 28? | 4°C | 42c | 92c | +51 | 92c/93c | $8,247 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Chicago be between 46°F and 47°F on December 27? | 46°F to 47°F | 49c | 100c | +51 | 100c/100c | $3,019 | 2026-12-27 |
+| Polymarket | politics | Bitcoin Up or Down - December 27, 9:00PM-10:00PM ET |  | 50c | 0c | -50 | 0c/0c | $53,450 | 2026-12-28 |
+| Polymarket | politics | Ethereum Up or Down - December 27, 9:00PM-10:00PM ET |  | 50c | 0c | -50 | 0c/1c | $8,701 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Helsinki be 5°C on December 28? | 5°C | 57c | 8c | -50 | 6c/9c | $6,532 | 2026-12-28 |
+| Polymarket | politics | Pacers vs. Nuggets: O/U 227.5 | O/U 227.5 | 58c | 9c | -50 | 5c/13c | $1,870 | 2026-12-28 |
+| Polymarket | politics | XRP Up or Down - December 27, 9:00PM-10:00PM ET |  | 50c | 1c | -49 | 0c/1c | $2,228 | 2026-12-28 |
+| Polymarket | politics | Solana Up or Down - December 27, 9:00PM-10:00PM ET |  | 50c | 1c | -49 | 0c/1c | $1,606 | 2026-12-28 |
+| Polymarket | politics | Will "Werwulf" Opening Weekend Box Office be between 20m and 24m? | 20m-24m | 18c | 68c | +49 | 50c/85c | $6,427 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Houston be between 64°F and 65°F on December 27? | 64°F to 65°F | 51c | 100c | +49 | 100c/100c | $2,845 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Seattle be between 50°F and 51°F on December 27? | 50°F to 51°F | 50c | 99c | +49 | 99c/100c | $1,749 | 2026-12-27 |
+| Polymarket | politics | Bitcoin Up or Down - December 27, 8:00PM-12:00AM ET |  | 50c | 2c | -48 | 1c/3c | $26,621 | 2026-12-28 |
+| Polymarket | politics | Will "Werwulf" Opening Weekend Box Office be between 16m and 20m? | 16m-20m | 79c | 31c | -48 | 14c/48c | $3,698 | 2026-12-27 |
+| Polymarket | politics | Bitcoin Up or Down - December 27, 9:45PM-10:00PM ET |  | 50c | 2c | -48 | 2c/2c | $9,640 | 2026-12-28 |
+| Polymarket | politics | M25 Bali: Ethan David Zapp vs Yu Tanaka |  | 8c | 55c | +48 | 10c/100c | $6,151 | 2027-01-03 |
+| Polymarket | politics | Pacers vs. Nuggets: O/U 225.5 | O/U 225.5 | 64c | 16c | -48 | 14c/18c | $5,484 | 2026-12-28 |
+| Polymarket | politics | XRP Up or Down - December 27, 8:00PM-12:00AM ET |  | 50c | 3c | -47 | 2c/4c | $4,296 | 2026-12-28 |
+| Polymarket | politics | Will the lowest temperature in Tokyo be 1°C on December 28? | 1°C | 43c | 90c | +47 | 80c/100c | $2,189 | 2026-12-28 |
+| Polymarket | politics | Will Ryan Flournoy score the first touchdown? | Ryan Flournoy | 3c | 50c | +47 | -/100c | $1,654 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Buenos Aires be 29°C on December 27? | 29°C | 47c | 0c | -47 | -/0c | $2,204 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Toronto be 4°C on December 27? | 4°C | 47c | 0c | -47 | -/0c | $1,867 | 2026-12-27 |
+| Polymarket | politics | Will "Avengers: Doomsday" gross at least $120M on its 2nd weekend? | $120M+ | 50c | 4c | -46 | 2c/5c | $27,454 | 2026-12-27 |
+| Polymarket | politics | Pacers vs. Nuggets: O/U 230.5 | O/U 230.5 | 54c | 7c | -46 | 6c/8c | $16,838 | 2026-12-28 |
+| Polymarket | politics | Dogecoin Up or Down - December 27, 8:00PM-12:00AM ET |  | 50c | 4c | -46 | 2c/5c | $1,618 | 2026-12-28 |
+| Polymarket | politics | Pacers vs. Nuggets: O/U 231.5 | O/U 231.5 | 52c | 6c | -46 | 3c/8c | $35,465 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Shanghai be 12°C on December 28? | 12°C | 53c | 8c | -46 | 6c/9c | $3,336 | 2026-12-28 |
+| Polymarket | politics | Ethereum Up or Down - December 27, 8:00PM-12:00AM ET |  | 50c | 5c | -45 | 4c/5c | $8,336 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Singapore be 27°C on December 28? | 27°C | 22c | 67c | +45 | 65c/69c | $5,302 | 2026-12-28 |
+| Polymarket | politics | Solana Up or Down - December 27, 8:00PM-12:00AM ET |  | 50c | 5c | -45 | 4c/6c | $4,250 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Sao Paulo be 34°C or higher on December 27? | 34°C or higher | 44c | 0c | -44 | -/0c | $4,065 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Atlanta be between 44°F and 45°F on December 27? | 44°F to 45°F | 49c | 5c | -44 | 0c/9c | $2,599 | 2026-12-27 |
+| Polymarket | politics | Will Parker Washington score the first touchdown? | Parker Washington | 6c | 50c | +44 | -/100c | $10,248 | 2026-12-28 |
+| Polymarket | politics | Jakobi Meyers: Receiving Yards O/U 49.5 | Jakobi Meyers: Receiving Yards O/U 49.5 | 28c | 72c | +44 | 65c/78c | $1,563 | 2026-12-28 |
+| Polymarket | politics | Pacers vs. Nuggets: O/U 233.5 | O/U 233.5 | 46c | 4c | -42 | 2c/6c | $58,930 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Houston be between 62°F and 63°F on December 27? | 62°F to 63°F | 42c | 0c | -42 | -/0c | $3,683 | 2026-12-27 |
+| Polymarket | politics | Pacers vs. Nuggets: O/U 221.5 | O/U 221.5 | 72c | 30c | -42 | 13c/47c | $6,258 | 2026-12-28 |
+| Polymarket | politics | 1H Spread: Jaguars (-3.5) | 1H Spread -3.5 | 46c | 4c | -42 | 2c/6c | $5,775 | 2026-12-28 |
+| Polymarket | politics | Dak Prescott: Passing Touchdowns O/U 2.5 | Dak Prescott: Passing Touchdowns O/U 2.5 | 14c | 56c | +42 | 41c/72c | $2,141 | 2026-12-28 |
+| Polymarket | politics | Houthis capture Taiz city by December 31? | December 31, 2026 | 65c | 24c | -41 | 24c/25c | $156,643 | 2027-01-01 |
+| Polymarket | politics | Ethereum Up or Down - December 27, 9:45PM-10:00PM ET |  | 50c | 9c | -41 | 8c/10c | $4,490 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Mexico City be 19°C on December 27? | 19°C | 59c | 100c | +41 | 100c/100c | $1,703 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Los Angeles be between 70°F and 71°F on December 27? | 70°F to 71°F | 60c | 100c | +40 | 100c/100c | $5,307 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Denver be between 52°F and 53°F on December 27? | 52°F to 53°F | 40c | 0c | -40 | -/0c | $2,397 | 2026-12-27 |
+| Polymarket | politics | NATO downs another Russian drone by December 31? | December 31 | 56c | 16c | -40 | 14c/17c | $11,347 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in San Francisco be between 56°F and 57°F on December 27? | 56°F to 57°F | 41c | 1c | -40 | 0c/2c | $2,073 | 2026-12-27 |
+| Polymarket | politics | Jaguars vs. Cowboys: 2Q O/U 14.5 | 2Q O/U 14.5 | 60c | 100c | +40 | 99c/100c | $5,503 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Chicago be between 44°F and 45°F on December 27? | 44°F to 45°F | 39c | 0c | -39 | -/0c | $2,971 | 2026-12-27 |
+| Polymarket | politics | 2Q Spread: Jaguars (-3.5) | 2Q Spread -3.5 | 40c | 1c | -39 | -/2c | $2,592 | 2026-12-28 |
+| Polymarket | politics | 1H Spread: Jaguars (-2.5) | 1H Spread -2.5 | 52c | 13c | -38 | 11c/15c | $6,118 | 2026-12-28 |
+| Polymarket | politics | Will Radomir Saičić receive between 80% and 85% of the vote in the first round of the 2026 Serbian presidential election | 80-85% | 39c | 1c | -38 | 0c/1c | $28,993 | 2026-12-27 |
+| Polymarket | politics | Pacers vs. Nuggets: O/U 229.5 | O/U 229.5 | 56c | 18c | -38 | 2c/33c | $10,260 | 2026-12-28 |
+| Polymarket | politics | Will Dak Prescott score the first touchdown? | Dak Prescott | 12c | 50c | +38 | -/100c | $4,375 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Atlanta be between 52°F and 53°F on December 28? | 52°F to 53°F | 50c | 12c | -38 | 11c/13c | $4,017 | 2026-12-28 |
+| Polymarket | politics | XRP Up or Down on December 28? |  | 50c | 12c | -38 | 11c/12c | $2,498 | 2026-12-28 |
+| Polymarket | politics | Will Elon Musk post 40-64 tweets from December 26 to December 28, 2026? | 40-64 | 13c | 50c | +38 | 50c/51c | $53,735 | 2026-12-28 |
+| Polymarket | politics | J.K. Dobbins: Anytime Touchdown | J.K. Dobbins: Anytime Touchdown | 12c | 50c | +38 | -/100c | $10,363 | 2026-12-28 |
+| Polymarket | politics | Bitcoin Up or Down on December 28? |  | 50c | 12c | -38 | 12c/13c | $9,827 | 2026-12-28 |
+| Polymarket | politics | Dota 2: Pandilo Brothers vs Troll Division (BO3) - Esports Pro Circuit  Decider Stage B | Match Winner | 54c | 16c | -37 | 13c/20c | $165,723 | 2026-12-27 |

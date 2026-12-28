@@ -1,86 +1,86 @@
-# Big movers in the last 24h (2026-12-28T06:50+00:00)
+# Big movers in the last 24h (2026-12-28T07:35+00:00)
 
-237 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
+258 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
 
 | Venue | Category | Event | Market | Day ago | Now | Move | Bid/Ask | 24h vol | Closes |
 |---|---|---|---|---|---|---|---|---|---|
-| Polymarket | politics | Will the highest temperature in Beijing be 6°C on December 28? | 6°C | 12c | 99c | +86 | 99c/99c | $5,677 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Taipei be 22°C on December 28? | 22°C | 11c | 96c | +85 | 93c/99c | $1,898 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Denver be between 54°F and 55°F on December 27? | 54°F to 55°F | 17c | 100c | +83 | 100c/100c | $3,620 | 2026-12-27 |
-| Polymarket | politics | Will voter turnout in the first round of the 2026 Serbia presidential election be 30-35%? | 30-35% | 17c | 99c | +82 | 98c/100c | $105,465 | 2026-12-28 |
-| Polymarket | politics | Will Radomir Saičić receive between 85% and 90% of the vote in the first round of the 2026 Serbian presidential election | 85-90% | 18c | 99c | +81 | 98c/100c | $19,500 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Beijing be 6°C on December 28? | 6°C | 11c | 99c | +88 | 99c/100c | $6,033 | 2026-12-28 |
+| Polymarket | politics | US strike on Cuba by December 31? | December 31 | 13c | 100c | +87 | 100c/100c | $1,189,111 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in Taipei be 22°C on December 28? | 22°C | 11c | 96c | +85 | 94c/99c | $2,073 | 2026-12-28 |
+| Polymarket | politics | Will the US strike 8 countries in 2026? | 8 | 84c | 0c | -84 | 0c/0c | $43,089 | 2027-01-01 |
+| Polymarket | politics | Will the US strike 9 countries in 2026? | 9 | 15c | 98c | +83 | 98c/98c | $28,193 | 2027-01-01 |
+| Polymarket | politics | US x Cuba military clash in 2026? |  | 16c | 97c | +80 | 96c/98c | $77,846 | 2027-01-01 |
+| Polymarket | politics | Will Radomir Saičić receive between 85% and 90% of the vote in the first round of the 2026 Serbian presidential election | 85-90% | 18c | 98c | +80 | 97c/99c | $19,468 | 2026-12-27 |
 | Kalshi | Science and Technology | OpenAI market share this week (OpenRouter) | Above 17.6% | 19c | 99c | +80 | 99c/100c | $2,823 | 2027-01-03 |
-| Polymarket | politics | Will Trump not sign the chip export bill by January 8? | Not signed by January 8 | 16c | 96c | +80 | 96c/96c | $23,982 | 2027-01-09 |
-| Polymarket | politics | Will "Werwulf" Opening Weekend Box Office be between 16m and 20m? | 16m-20m | 88c | 11c | -77 | 4c/18c | $2,122 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Singapore be 27°C on December 28? | 27°C | 19c | 95c | +76 | 93c/97c | $7,018 | 2026-12-28 |
-| Polymarket | politics | Will "Werwulf" Opening Weekend Box Office be between 20m and 24m? | 20m-24m | 12c | 80c | +68 | 64c/96c | $6,193 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Wellington be 22°C on December 28? | 22°C | 33c | 100c | +67 | 100c/100c | $4,815 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in San Francisco be between 54°F and 55°F on December 27? | 54°F to 55°F | 33c | 100c | +67 | 100c/100c | $3,599 | 2026-12-27 |
-| Polymarket | politics | Will Elon Musk post 40-64 tweets from December 26 to December 28, 2026? | 40-64 | 8c | 63c | +55 | 62c/64c | $67,199 | 2026-12-28 |
-| Polymarket | politics | Will "Jumanji: Open World" score at least 45 on the Rotten Tomatoes Tomatometer? | 45+ | 74c | 22c | -52 | 5c/39c | $1,568 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Los Angeles be between 70°F and 71°F on December 27? | 70°F to 71°F | 50c | 100c | +50 | 100c/100c | $4,804 | 2026-12-27 |
-| Polymarket | politics | Ethereum Up or Down - December 28, 1:00AM-2:00AM ET |  | 50c | 0c | -50 | 0c/1c | $11,158 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Chengdu be 10°C on December 28? | 10°C | 30c | 80c | +49 | 73c/86c | $1,704 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Houston be between 64°F and 65°F on December 27? | 64°F to 65°F | 51c | 100c | +49 | 100c/100c | $2,469 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Dallas be 66°F or higher on December 29? | 66°F or higher | 49c | 0c | -49 | 0c/1c | $2,713 | 2026-12-29 |
-| Polymarket | politics | Solana Up or Down - December 28, 1:50AM-1:55AM ET |  | 50c | 2c | -48 | 1c/3c | $1,408 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Miami be 82°F or higher on December 29? | 82°F or higher | 48c | 0c | -48 | -/0c | $2,685 | 2026-12-29 |
-| Polymarket | politics | Will the highest temperature in Wellington be 21°C on December 28? | 21°C | 48c | 0c | -47 | -/0c | $4,870 | 2026-12-28 |
-| Kalshi | Science and Technology | OpenAI’s share of spend for Dec 28, 2026 (Vercel) | Above 21.2% | 23c | 70c | +47 | 71c/86c | $569 | 2027-01-04 |
-| Polymarket | politics | Will the highest temperature in Atlanta be between 52°F and 53°F on December 28? | 52°F to 53°F | 55c | 8c | -47 | 7c/9c | $3,542 | 2026-12-28 |
-| Polymarket | politics | XRP Up or Down - December 28, 1:00AM-2:00AM ET |  | 50c | 3c | -47 | 2c/4c | $2,885 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Seattle be between 50°F and 51°F on December 27? | 50°F to 51°F | 52c | 99c | +47 | 99c/100c | $1,819 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Atlanta be 39°F or below on December 29? | 39°F or below | 48c | 1c | -47 | 0c/1c | $5,180 | 2026-12-29 |
-| Polymarket | politics | BNB Up or Down - December 28, 1:00AM-2:00AM ET |  | 50c | 3c | -47 | 2c/5c | $1,426 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Chicago be between 46°F and 47°F on December 27? | 46°F to 47°F | 54c | 100c | +46 | 100c/100c | $2,897 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Beijing be 5°C on December 28? | 5°C | 45c | 0c | -45 | -/0c | $4,979 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in New York City be 58°F or higher on December 29? | 58°F or higher | 44c | 0c | -44 | -/0c | $2,725 | 2026-12-29 |
-| Polymarket | politics | Solana Up or Down - December 28, 1:00AM-2:00AM ET |  | 50c | 6c | -44 | 4c/8c | $2,547 | 2026-12-28 |
-| Polymarket | politics | XRP Up or Down on December 28? |  | 50c | 6c | -44 | 5c/7c | $3,250 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Shenzhen be 17°C on December 28? | 17°C | 48c | 92c | +44 | 88c/95c | $2,288 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Houston be between 62°F and 63°F on December 27? | 62°F to 63°F | 44c | 0c | -43 | -/0c | $3,115 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Tokyo be 11°C on December 28? | 11°C | 56c | 99c | +43 | 99c/100c | $3,292 | 2026-12-28 |
-| Polymarket | politics | Bitcoin Up or Down on December 28? |  | 50c | 8c | -42 | 7c/8c | $18,363 | 2026-12-28 |
-| Polymarket | politics | Ethereum Up or Down on December 28? |  | 50c | 8c | -42 | 7c/8c | $7,537 | 2026-12-28 |
-| Polymarket | politics | Bitcoin Up or Down - December 28, 1:45AM-2:00AM ET |  | 50c | 92c | +42 | 92c/93c | $17,387 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Denver be between 52°F and 53°F on December 27? | 52°F to 53°F | 42c | 0c | -42 | -/0c | $2,387 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Mexico City be 19°C on December 27? | 19°C | 58c | 100c | +42 | 100c/100c | $1,434 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Shanghai be 11°C on December 28? | 11°C | 58c | 99c | +41 | 99c/100c | $5,899 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Hong Kong be 17°C on December 28? | 17°C | 57c | 98c | +41 | 97c/100c | $8,239 | 2026-12-28 |
-| Polymarket | politics | Houthis capture Taiz city by December 31? | December 31, 2026 | 65c | 24c | -41 | 23c/25c | $156,002 | 2027-01-01 |
-| Polymarket | politics | Will the highest temperature in Chongqing be 9°C on December 28? | 9°C | 14c | 55c | +41 | 43c/67c | $1,750 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Los Angeles be between 72°F and 73°F on December 27? | 72°F to 73°F | 41c | 0c | -41 | -/0c | $3,412 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in San Francisco be between 56°F and 57°F on December 27? | 56°F to 57°F | 41c | 0c | -41 | 0c/0c | $2,123 | 2026-12-27 |
-| Polymarket | politics | Will the highest temperature in Busan be 8°C on December 28? | 8°C | 58c | 98c | +40 | 98c/99c | $2,342 | 2026-12-28 |
-| Polymarket | politics | Will there be no next Grok model (4.8+) release by December 31, 2026? | No release by December 31 | 80c | 40c | -40 | 39c/41c | $6,662 | 2027-01-01 |
-| Polymarket | politics | Will the highest temperature in Houston be between 54°F and 55°F on December 29? | 54°F to 55°F | 40c | 0c | -39 | 0c/0c | $2,507 | 2026-12-29 |
-| Polymarket | politics | Next Grok Model (4.8+) released by December 31, 2026? | December 31 | 20c | 58c | +39 | 57c/60c | $15,419 | 2027-01-01 |
-| Polymarket | politics | Bitcoin Up or Down - December 28, 1:00AM-2:00AM ET |  | 50c | 12c | -38 | 11c/12c | $48,772 | 2026-12-28 |
-| Polymarket | politics | Will Radomir Saičić receive between 80% and 85% of the vote in the first round of the 2026 Serbian presidential election | 80-85% | 40c | 1c | -38 | 0c/2c | $28,993 | 2026-12-27 |
-| Polymarket | politics | Bitcoin Up or Down - December 28, 1:50AM-1:55AM ET |  | 50c | 88c | +38 | 88c/89c | $27,019 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Seoul (Incheon) be 3°C on December 28? | 3°C | 61c | 99c | +38 | 99c/100c | $7,680 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Paris be 13°C on December 28? | 13°C | 62c | 25c | -38 | 23c/27c | $2,742 | 2026-12-28 |
-| Polymarket | politics | Solana Up or Down on December 28? |  | 50c | 12c | -38 | 12c/13c | $2,325 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Beijing be 4°C on December 28? | 4°C | 38c | 0c | -37 | -/0c | $5,513 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Denver be between 54°F and 55°F on December 27? | 54°F to 55°F | 20c | 100c | +79 | 100c/100c | $3,482 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Singapore be 27°C on December 28? | 27°C | 19c | 96c | +77 | 95c/98c | $7,253 | 2026-12-28 |
+| Polymarket | politics | Will voter turnout in the first round of the 2026 Serbia presidential election be 30-35%? | 30-35% | 19c | 96c | +77 | 92c/100c | $108,891 | 2026-12-28 |
+| Polymarket | politics | Will Trump not sign the chip export bill by January 8? | Not signed by January 8 | 18c | 91c | +73 | 90c/92c | $25,168 | 2027-01-09 |
+| Polymarket | politics | Will the highest temperature in San Francisco be between 54°F and 55°F on December 27? | 54°F to 55°F | 32c | 100c | +68 | 100c/100c | $3,762 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Guangzhou be 19°C on December 28? | 19°C | 34c | 99c | +65 | 98c/100c | $3,960 | 2026-12-28 |
+| Polymarket | politics | Will Elon Musk post 40-64 tweets from December 26 to December 28, 2026? | 40-64 | 12c | 74c | +62 | 72c/75c | $70,284 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Wellington be 22°C on December 28? | 22°C | 40c | 100c | +60 | 100c/100c | $4,827 | 2026-12-28 |
+| Polymarket | politics | Will "Werwulf" Opening Weekend Box Office be between 20m and 24m? | 20m-24m | 28c | 88c | +59 | 80c/96c | $6,193 | 2026-12-27 |
+| Polymarket | politics | Will "Werwulf" Opening Weekend Box Office be between 16m and 20m? | 16m-20m | 72c | 14c | -59 | 3c/24c | $2,380 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Los Angeles be between 70°F and 71°F on December 27? | 70°F to 71°F | 44c | 100c | +56 | 100c/100c | $4,294 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Chengdu be 10°C on December 28? | 10°C | 31c | 86c | +55 | 77c/95c | $1,859 | 2026-12-28 |
+| Polymarket | politics | Will "Jumanji: Open World" score at least 45 on the Rotten Tomatoes Tomatometer? | 45+ | 74c | 20c | -55 | -/39c | $1,569 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Shenzhen be 17°C on December 28? | 17°C | 46c | 98c | +52 | 97c/99c | $2,503 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Qingdao be 6°C on December 28? | 6°C | 48c | 99c | +50 | 98c/100c | $1,488 | 2026-12-28 |
+| Polymarket | politics | Bitcoin Up or Down - December 28, 2:35AM-2:40AM ET |  | 50c | 0c | -50 | -/0c | $64,673 | 2026-12-28 |
+| Polymarket | politics | Ethereum Up or Down - December 28, 2:35AM-2:40AM ET |  | 50c | 0c | -50 | -/0c | $5,907 | 2026-12-28 |
+| Polymarket | politics | XRP Up or Down - December 28, 2:35AM-2:40AM ET |  | 50c | 0c | -50 | -/0c | $2,572 | 2026-12-28 |
+| Polymarket | politics | Solana Up or Down - December 28, 2:35AM-2:40AM ET |  | 50c | 0c | -50 | -/0c | $2,047 | 2026-12-28 |
+| Polymarket | politics | XRP Up or Down - December 28, 2:00AM-3:00AM ET |  | 50c | 0c | -50 | 0c/1c | $2,267 | 2026-12-28 |
+| Polymarket | politics | Ethereum Up or Down - December 28, 2:00AM-3:00AM ET |  | 50c | 1c | -49 | 0c/1c | $8,585 | 2026-12-28 |
+| Polymarket | politics | Solana Up or Down - December 28, 2:00AM-3:00AM ET |  | 50c | 1c | -49 | 0c/1c | $3,867 | 2026-12-28 |
+| Polymarket | politics | XRP Up or Down - December 28, 12:00AM-4:00AM ET |  | 50c | 1c | -49 | 1c/1c | $2,933 | 2026-12-28 |
+| Polymarket | politics | Bitcoin Up or Down - December 28, 2:00AM-3:00AM ET |  | 50c | 1c | -49 | 1c/1c | $37,257 | 2026-12-28 |
+| Polymarket | politics | Ethereum Up or Down - December 28, 12:00AM-4:00AM ET |  | 50c | 1c | -49 | 1c/2c | $5,412 | 2026-12-28 |
+| Polymarket | politics | Solana Up or Down - December 28, 12:00AM-4:00AM ET |  | 50c | 2c | -48 | 1c/2c | $2,128 | 2026-12-28 |
+| Kalshi | Science and Technology | OpenAI’s share of spend for Dec 28, 2026 (Vercel) | Above 21.2% | 23c | 70c | +47 | 70c/81c | $569 | 2027-01-04 |
+| Polymarket | politics | Will the highest temperature in Beijing be 5°C on December 28? | 5°C | 46c | 0c | -46 | -/0c | $4,721 | 2026-12-28 |
+| Polymarket | politics | XRP Up or Down on December 28? |  | 50c | 3c | -46 | 2c/4c | $4,350 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Hong Kong be 17°C on December 28? | 17°C | 54c | 100c | +46 | 99c/100c | $8,062 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Los Angeles be between 72°F and 73°F on December 27? | 72°F to 73°F | 46c | 0c | -46 | -/0c | $3,340 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Busan be 8°C on December 28? | 8°C | 54c | 100c | +46 | 100c/100c | $2,824 | 2026-12-28 |
+| Polymarket | politics | Ethereum Up or Down on December 28? |  | 50c | 4c | -46 | 4c/4c | $8,614 | 2026-12-28 |
+| Polymarket | politics | Bitcoin Up or Down on December 28? |  | 50c | 4c | -46 | 4c/5c | $23,070 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Atlanta be between 52°F and 53°F on December 28? | 52°F to 53°F | 52c | 8c | -44 | 7c/9c | $3,540 | 2026-12-28 |
+| Polymarket | politics | Solana Up or Down on December 28? |  | 50c | 7c | -43 | 6c/8c | $2,810 | 2026-12-28 |
+| Polymarket | politics | Will the price of Solana be above $60 on December 28? | 60 | 55c | 12c | -43 | 10c/13c | $2,578 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Denver be between 52°F and 53°F on December 27? | 52°F to 53°F | 43c | 0c | -43 | -/0c | $2,382 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Tokyo be 11°C on December 28? | 11°C | 58c | 100c | +42 | 99c/100c | $3,284 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Wuhan be 12°C on December 28? | 12°C | 54c | 95c | +41 | 92c/98c | $2,535 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in San Francisco be between 56°F and 57°F on December 27? | 56°F to 57°F | 42c | 0c | -41 | -/0c | $2,313 | 2026-12-27 |
+| Polymarket | politics | Will the highest temperature in Helsinki be 4°C on December 28? | 4°C | 36c | 77c | +41 | 74c/80c | $8,424 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Seoul (Incheon) be 3°C on December 28? | 3°C | 58c | 99c | +41 | 99c/100c | $8,179 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Guangzhou be 18°C on December 28? | 18°C | 40c | 0c | -40 | -/0c | $2,523 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Shanghai be 11°C on December 28? | 11°C | 60c | 100c | +39 | 100c/100c | $6,261 | 2026-12-28 |
+| Polymarket | politics | Will the price of Ethereum be above $1,600 on December 28? | 1,600 | 44c | 4c | -39 | 4c/5c | $14,017 | 2026-12-28 |
+| Polymarket | politics | Bitcoin Up or Down - December 28, 12:00AM-4:00AM ET |  | 50c | 12c | -38 | 11c/12c | $25,826 | 2026-12-28 |
+| Polymarket | politics | Next Grok Model (4.8+) released by December 31, 2026? | December 31 | 20c | 58c | +38 | 56c/60c | $15,502 | 2027-01-01 |
+| Polymarket | politics | Will USD/JPY hit 180 (High) before 2028? | ↑180 | 7c | 46c | +38 | 37c/54c | $1,964 | 2028-01-01 |
+| Polymarket | politics | Will the highest temperature in Chongqing be 8°C on December 28? | 8°C | 5c | 43c | +38 | 37c/50c | $2,857 | 2026-12-28 |
+| Polymarket | politics | Houthis capture Taiz city by December 31? | December 31, 2026 | 66c | 28c | -38 | 26c/31c | $155,616 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in Helsinki be 5°C on December 28? | 5°C | 62c | 24c | -38 | 21c/26c | $7,145 | 2026-12-28 |
+| Polymarket | politics | Solana Up or Down - December 28, 2:30AM-2:45AM ET |  | 50c | 88c | +38 | 87c/89c | $3,493 | 2026-12-28 |
 | Polymarket | politics | Dota 2: Pandilo Brothers vs Troll Division (BO3) - Esports Pro Circuit  Decider Stage B | Match Winner | 54c | 16c | -37 | 13c/20c | $165,723 | 2026-12-27 |
-| Polymarket | politics | Will Trump sign the chip export bill from December 29 to 31? | December 29-31 | 38c | 1c | -36 | 1c/1c | $8,856 | 2027-01-09 |
-| Polymarket | politics | Will the highest temperature in Wuhan be 12°C on December 28? | 12°C | 52c | 88c | +36 | 84c/91c | $2,123 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Helsinki be 4°C on December 28? | 4°C | 40c | 76c | +35 | 63c/88c | $8,167 | 2026-12-28 |
-| Polymarket | politics | Ethereum Up or Down - December 28, 12:00AM-4:00AM ET |  | 50c | 15c | -35 | 14c/16c | $3,837 | 2026-12-28 |
-| Polymarket | politics | Will Staehr join Falcons by February 1, 2027? | Falcons | 80c | 46c | -35 | 20c/71c | $1,986 | 2027-02-02 |
-| Polymarket | politics | Will the highest temperature in Manila be 31°C on December 28? | 31°C | 42c | 6c | -35 | -/13c | $1,933 | 2026-12-28 |
-| Polymarket | politics | Will the lowest temperature in London be 2°C on December 29? | 2°C | 35c | 0c | -35 | -/0c | $2,410 | 2026-12-29 |
-| Polymarket | politics | Will the highest temperature in Chongqing be 8°C on December 28? | 8°C | 5c | 40c | +35 | 25c/54c | $2,306 | 2026-12-28 |
+| Polymarket | politics | Will voter turnout in the first round of the 2026 Serbia presidential election be 35-40%? | 35-40% | 38c | 1c | -37 | 0c/2c | $77,220 | 2026-12-28 |
+| Polymarket | politics | Will Radomir Saičić receive between 80% and 85% of the vote in the first round of the 2026 Serbian presidential election | 80-85% | 38c | 2c | -36 | 1c/3c | $29,369 | 2026-12-27 |
+| Polymarket | politics | Will there be no next Grok model (4.8+) release by December 31, 2026? | No release by December 31 | 80c | 43c | -36 | 40c/46c | $7,020 | 2027-01-01 |
+| Kalshi | Politics | Peak Strait of Hormuz traffic day? (12/21 - 12/27) | December 25 | 36c | 72c | +36 | 72c/73c | $9,399 | 2026-12-29 |
+| Polymarket | politics | Will the highest temperature in Wellington be 21°C on December 28? | 21°C | 36c | 0c | -36 | -/0c | $4,790 | 2026-12-28 |
+| Polymarket | politics | Will the price of Bitcoin be above $50,000 on December 28? | 50,000 | 40c | 5c | -36 | 4c/5c | $38,889 | 2026-12-28 |
+| Polymarket | politics | Will the price of Ethereum be between $1,600 and $1,700 on December 28? | 1,600-1,700 | 40c | 4c | -36 | 3c/5c | $1,462 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Beijing be 4°C on December 28? | 4°C | 36c | 0c | -35 | -/0c | $5,361 | 2026-12-28 |
+| Polymarket | politics | Will the price of Bitcoin be above $48,000 on December 28? | 48,000 | 82c | 48c | -35 | 47c/48c | $51,969 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Atlanta be between 50°F and 51°F on December 29? | 50°F to 51°F | 48c | 13c | -34 | 12c/14c | $2,017 | 2026-12-29 |
+| Polymarket | politics | Will Gold (XAUUSD) hit (LOW) $3,400 Week of December 28 2026? | ↓ $3,400 | 44c | 9c | -34 | 7c/11c | $1,880 | 2026-12-31 |
+| Polymarket | politics | Will the price of Bitcoin be between $46,000 and $48,000 on December 28? | 46,000-48,000 | 14c | 47c | +34 | 46c/48c | $5,390 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Taipei be 26°C on December 29? | 26°C | 34c | 1c | -34 | 0c/2c | $5,085 | 2026-12-29 |
 | Polymarket | politics | Will the highest temperature in Taipei be 21°C on December 28? | 21°C | 34c | 0c | -34 | -/0c | $3,698 | 2026-12-28 |
-| Polymarket | politics | Will the lowest temperature in Paris be 3°C on December 29? | 3°C | 34c | 0c | -34 | -/0c | $2,670 | 2026-12-29 |
-| Polymarket | politics | Will Elon Musk post 90-114 tweets from December 26 to December 28, 2026? | 90-114 | 35c | 1c | -34 | 1c/1c | $34,343 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Seattle be between 42°F and 43°F on December 28? | 42°F to 43°F | 34c | 0c | -34 | 0c/0c | $2,460 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Qingdao be 3°C on December 29? | 3°C | 35c | 1c | -34 | 0c/2c | $2,591 | 2026-12-29 |
-| Polymarket | politics | Will the lowest temperature in Paris be 4°C on December 29? | 4°C | 34c | 1c | -34 | 0c/1c | $2,600 | 2026-12-29 |
-| Polymarket | politics | Will the highest temperature in Paris be 12°C on December 28? | 12°C | 35c | 68c | +34 | 67c/70c | $4,252 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Taipei be 27°C on December 29? | 27°C | 34c | 1c | -33 | 0c/2c | $2,465 | 2026-12-29 |
-| Polymarket | politics | Will the highest temperature in Taipei be 26°C on December 29? | 26°C | 34c | 1c | -33 | 0c/2c | $5,085 | 2026-12-29 |
-| Kalshi | Politics | Peak Strait of Hormuz traffic day? (12/21 - 12/27) | December 25 | 39c | 72c | +33 | 72c/73c | $9,405 | 2026-12-29 |
-| Polymarket | politics | Will the highest temperature in Helsinki be 5°C on December 28? | 5°C | 57c | 24c | -33 | 12c/37c | $7,184 | 2026-12-28 |
-| Polymarket | politics | Ethereum Up or Down - December 28, 1:45AM-2:00AM ET |  | 50c | 83c | +33 | 82c/84c | $5,499 | 2026-12-28 |
-| Polymarket | politics | Will the highest temperature in Guangzhou be 17°C on December 29? | 17°C | 34c | 2c | -33 | 0c/3c | $5,209 | 2026-12-29 |
+| Polymarket | politics | Will the lowest temperature in London be 2°C on December 29? | 2°C | 34c | 0c | -34 | -/0c | $2,410 | 2026-12-29 |
+| Polymarket | politics | Will the highest temperature in Chongqing be 9°C on December 28? | 9°C | 14c | 47c | +34 | 38c/56c | $2,042 | 2026-12-28 |
+| Polymarket | politics | XRP Up or Down - December 28, 2:30AM-2:45AM ET |  | 50c | 83c | +34 | 83c/85c | $1,604 | 2026-12-28 |
+| Polymarket | politics | Will the highest temperature in Taipei be 25°C on December 29? | 25°C | 35c | 2c | -33 | 0c/3c | $2,495 | 2026-12-29 |

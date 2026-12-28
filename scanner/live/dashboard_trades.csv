@@ -2628,3 +2628,5 @@ Polymarket favorite,Polymarket: tech,2026-12-28T05:02,,7518570,"Will the next Gr
 Polymarket favorite,Polymarket: no fee,2026-12-28T05:02,,7710267,"Shipping targeted in Hormuz on December 28, 2026?",YES,Yes,0.76,13,9.88,23.9,open,,,
 Favorite rule,Rain,2026-12-28T06:02,,KXRAIN-26DEC28-SGF,"Will it rain in Springfield on Dec 28, 2026?",NO,No rain,0.93,10,9.35,24.0,open,,,
 Rain storm filter,Rain,2026-12-28T06:17,,KXRAIN-26DEC28-SGF,Rain in SGF on 2026-12-28,NO,No rain,0.93,10,9.35,23.7,open,,,
+Favorite rule,Rain,2026-12-28T08:02,,KXRAIN-26DEC28-SEA,"Will it rain in Seattle on Dec 28, 2026?",YES,Rain,0.93,10,9.35,24.0,open,,,
+Favorite rule,Rain,2026-12-28T08:02,,KXRAIN-26DEC28-LAX,"Will it rain in Los Angeles on Dec 28, 2026?",YES,Rain,0.86,11,9.56,24.0,open,,,

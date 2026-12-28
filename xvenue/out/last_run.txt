@@ -1,3 +1,3 @@
-2026-12-27T23:58+00:00 polymarket=18290 kalshi=11475 pairs=56 locked_edge>0=6
+2026-12-28T00:02+00:00 polymarket=17537 kalshi=11432 pairs=44 locked_edge>0=6
 sample kalshi: New England wins New England || Denver wins Denver || Tampa Bay wins Tampa Bay || Los Angeles R wins Los Angeles R || Los Angeles C wins Los Angeles C
-sample polymarket: Exact Margin: Chiefs by 1-6 Exact Margin: Chiefs by 1-6 || Spread: 49ers (-1.5) Spread -1.5 || Spread: 49ers (-9.5) Spread -9.5 || Spread: Chiefs (-1.5) Spread -1.5 || Spread: Chiefs (-2.5) Spread -2.5
+sample polymarket: 49ers vs. Chiefs  || Exact Margin: Chiefs by 1-6 Exact Margin: Chiefs by 1-6 || Spread: 49ers (-9.5) Spread -9.5 || Spread: Chiefs (-1.5) Spread -1.5 || Spread: Chiefs (-2.5) Spread -2.5

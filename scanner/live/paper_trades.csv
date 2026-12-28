@@ -774,18 +774,18 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-27T14:02:01+00:00,KXRAIN,KXRAIN-26DEC27,KXRAIN-26DEC27-LEX,"Will it rain in Lexington on Dec 27, 2026?",YES,0.71,14,0.21,10.15,578.0,0.01,15.0,settled,yes,3.85,2026-12-28T13:32:01+00:00,46,1.5,37,37
 2026-12-27T14:17:52+00:00,KXDIESELD,KXDIESELD-26DEC28,KXDIESELD-26DEC28-T4.885,"Will Diesel Price on December 28, 2026 be above $4.885?",NO,0.74,13,0.18,9.8,50.0,0.03,14.7,settled,yes,-9.8,2026-12-28T14:17:00+00:00,,,,
 2026-12-27T14:47:01+00:00,KXRAIN,KXRAIN-26DEC27,KXRAIN-26DEC27-PIT,"Will it rain in Pittsburgh on Dec 27, 2026?",YES,0.73,13,0.18,9.67,79.0,0.01,14.2,settled,no,-9.67,2026-12-28T13:32:01+00:00,31,2.6,45,45
-2026-12-27T15:02:01+00:00,KXRT,KXRT-ANG,KXRT-ANG-27,The Angry Birds Movie 3 Rotten Tomatoes score? | Above 27,NO,0.83,12,0.12,10.08,417.4,0.01,24.0,open,,,,,,,
-2026-12-27T15:02:01+00:00,KXRT,KXRT-ANG,KXRT-ANG-30,The Angry Birds Movie 3 Rotten Tomatoes score? | Above 30,NO,0.98,10,0.02,9.82,254.84,0.02,24.0,open,,,,,,,
+2026-12-27T15:02:01+00:00,KXRT,KXRT-ANG,KXRT-ANG-27,The Angry Birds Movie 3 Rotten Tomatoes score? | Above 27,NO,0.83,12,0.12,10.08,417.4,0.01,24.0,settled,no,1.92,2026-12-28T15:17:00+00:00,,,,
+2026-12-27T15:02:01+00:00,KXRT,KXRT-ANG,KXRT-ANG-30,The Angry Birds Movie 3 Rotten Tomatoes score? | Above 30,NO,0.98,10,0.02,9.82,254.84,0.02,24.0,settled,no,0.18,2026-12-28T15:17:00+00:00,,,,
 2026-12-27T15:32:02+00:00,KXTSAW,KXTSAW-26DEC27,KXTSAW-26DEC27-A2.55,Will more than 2550000 people be **screened by the TSA** on average this week? | 2.55 million,YES,0.9,11,0.07,9.97,57.0,0.02,13.4,settled,yes,1.03,2026-12-28T14:02:00+00:00,,,,
-2026-12-27T15:32:02+00:00,KXRT,KXRT-ANG,KXRT-ANG-25,The Angry Birds Movie 3 Rotten Tomatoes score? | Above 25,YES,0.71,14,0.21,10.15,20.0,0.04,23.5,open,,,,,,,
-2026-12-27T16:02:00+00:00,KXRT,KXRT-JUM,KXRT-JUM-45,Jumanji: Open World Rotten Tomatoes score? | Above 45,NO,0.89,11,0.08,9.87,17.0,0.03,23.0,open,,,,,,,
-2026-12-27T16:47:00+00:00,KXRT,KXRT-MRI,KXRT-MRI-90,Mr. Irrelevant Rotten Tomatoes score? | Above 90,YES,0.83,12,0.12,10.08,560.0,0.02,22.2,open,,,,,,,
+2026-12-27T15:32:02+00:00,KXRT,KXRT-ANG,KXRT-ANG-25,The Angry Birds Movie 3 Rotten Tomatoes score? | Above 25,YES,0.71,14,0.21,10.15,20.0,0.04,23.5,settled,no,-10.15,2026-12-28T15:17:00+00:00,,,,
+2026-12-27T16:02:00+00:00,KXRT,KXRT-JUM,KXRT-JUM-45,Jumanji: Open World Rotten Tomatoes score? | Above 45,NO,0.89,11,0.08,9.87,17.0,0.03,23.0,settled,no,1.13,2026-12-28T15:17:00+00:00,,,,
+2026-12-27T16:47:00+00:00,KXRT,KXRT-MRI,KXRT-MRI-90,Mr. Irrelevant Rotten Tomatoes score? | Above 90,YES,0.83,12,0.12,10.08,560.0,0.02,22.2,settled,yes,1.92,2026-12-28T15:17:00+00:00,,,,
 2026-12-27T17:47:01+00:00,KXTSAD,KXTSAD-26DEC27,KXTSAD-26DEC27-T3000000,"At least 3,000,000 passengers TSA passenger screenings on December 27, 2026?",NO,0.88,11,0.09,9.77,100.0,0.03,18.2,settled,no,1.23,2026-12-28T14:17:00+00:00,,,,
 2026-12-27T18:02:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC28,KXTRUMPAPPROVE-26DEC28-E37.9,"Will Trump's RCP approval average be exactly 37.9 on Dec 28, 2026?",NO,0.98,10,0.02,9.82,35.9,0.04,23.9,open,,,,,,,
 2026-12-27T18:02:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC28,KXTRUMPAPPROVE-26DEC28-E37.5,"Will Trump's RCP approval average be exactly 37.5 on Dec 28, 2026?",NO,0.98,10,0.02,9.82,27.0,0.05,23.9,open,,,,,,,
 2026-12-27T18:17:03+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC28,KXTRUMPAPPROVE-26DEC28-E37.6,"Will Trump's RCP approval average be exactly 37.6 on Dec 28, 2026?",NO,0.9,11,0.07,9.97,69.2,0.05,23.7,open,,,,,,,
 2026-12-27T19:17:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC28,KXTRUMPAPPROVE-26DEC28-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Dec 28, 2026?",NO,0.79,12,0.14,9.62,80.7,0.03,22.7,open,,,,,,,
-2026-12-27T20:32:01+00:00,KXRT,KXRT-JUM,KXRT-JUM-42,Jumanji: Open World Rotten Tomatoes score? | Above 42,YES,0.98,10,0.02,9.82,3300.0,0.03,18.5,open,,,,,,,
+2026-12-27T20:32:01+00:00,KXRT,KXRT-JUM,KXRT-JUM-42,Jumanji: Open World Rotten Tomatoes score? | Above 42,YES,0.98,10,0.02,9.82,3300.0,0.03,18.5,settled,yes,0.18,2026-12-28T15:17:00+00:00,,,,
 2026-12-27T20:47:00+00:00,KXRAIN,KXRAIN-26DEC27,KXRAIN-26DEC27-TPA,"Will it rain in Tampa on Dec 27, 2026?",YES,0.77,12,0.15,9.39,16.0,0.01,8.2,settled,yes,2.61,2026-12-28T13:32:01+00:00,33,0.0,44,44
 2026-12-27T21:17:01+00:00,KXRT,KXRT-WER,KXRT-WER-80,Werwulf Rotten Tomatoes score? | Above 80,NO,0.7,14,0.21,10.01,576.18,0.03,17.7,open,,,,,,,
 2026-12-28T05:02:01+00:00,KXRAIN,KXRAIN-26DEC28,KXRAIN-26DEC28-PIT,"Will it rain in Pittsburgh on Dec 28, 2026?",YES,0.88,11,0.09,9.77,133.0,0.02,24.0,open,,,,32,0.8,23,58

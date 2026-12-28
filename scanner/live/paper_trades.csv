@@ -796,3 +796,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-28T12:32:00+00:00,KXRAIN,KXRAIN-26DEC28,KXRAIN-26DEC28-SAN,"Will it rain in San Diego on Dec 28, 2026?",NO,0.7,14,0.21,10.01,18.0,0.01,19.5,open,,,,14,0.7,68,68
 2026-12-28T13:02:00+00:00,KXDIESELD,KXDIESELD-26DEC29,KXDIESELD-26DEC29-T4.920,"Will Diesel Price on December 29, 2026 be above $4.920?",NO,0.98,10,0.02,9.82,1000.0,0.02,15.9,open,,,,,,,
 2026-12-28T13:02:00+00:00,KXDIESELD,KXDIESELD-26DEC29,KXDIESELD-26DEC29-T4.915,"Will Diesel Price on December 29, 2026 be above $4.915?",NO,0.95,10,0.04,9.54,1000.0,0.02,15.9,open,,,,,,,
+2026-12-28T13:17:52+00:00,KXDIESELD,KXDIESELD-26DEC29,KXDIESELD-26DEC29-T4.890,"Will Diesel Price on December 29, 2026 be above $4.890?",YES,0.91,10,0.06,9.16,2019.99,0.01,15.7,open,,,,,,,

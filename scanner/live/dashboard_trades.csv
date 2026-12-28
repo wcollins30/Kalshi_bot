@@ -2633,3 +2633,4 @@ Favorite rule,Rain,2026-12-28T08:02,,KXRAIN-26DEC28-LAX,"Will it rain in Los Ang
 Favorite rule,Rain,2026-12-28T12:32,,KXRAIN-26DEC28-SAN,"Will it rain in San Diego on Dec 28, 2026?",NO,No rain,0.7,14,10.01,19.5,open,,,
 Favorite rule,Diesel,2026-12-28T13:02,,KXDIESELD-26DEC29-T4.920,"Will Diesel Price on December 29, 2026 be above $4.920?",NO,NO,0.98,10,9.82,15.9,open,,,
 Favorite rule,Diesel,2026-12-28T13:02,,KXDIESELD-26DEC29-T4.915,"Will Diesel Price on December 29, 2026 be above $4.915?",NO,NO,0.95,10,9.54,15.9,open,,,
+Favorite rule,Diesel,2026-12-28T13:17,,KXDIESELD-26DEC29-T4.890,"Will Diesel Price on December 29, 2026 be above $4.890?",YES,YES,0.91,10,9.16,15.7,open,,,

@@ -2644,3 +2644,4 @@ Polymarket favorite,Polymarket: no fee,2026-12-28T14:17,,7492170,Israel military
 Favorite rule,Rain,2026-12-28T14:32,,KXRAIN-26DEC28-MCI,"Will it rain in Kansas City on Dec 28, 2026?",NO,No rain,0.73,13,9.67,15.4,open,,,
 Favorite rule,Diesel,2026-12-28T14:47,,KXDIESELD-26DEC29-T4.905,"Will Diesel Price on December 29, 2026 be above $4.905?",YES,YES,0.71,14,10.15,14.2,open,,,
 Favorite rule,Diesel,2026-12-28T14:47,,KXDIESELD-26DEC29-T4.900,"Will Diesel Price on December 29, 2026 be above $4.900?",YES,YES,0.88,11,9.77,14.2,open,,,
+Favorite rule,Rain,2026-12-28T15:47,,KXRAIN-26DEC28-MIN,"Will it rain in Minneapolis on Dec 28, 2026?",YES,Rain,0.73,13,9.67,14.2,open,,,

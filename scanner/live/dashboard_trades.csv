@@ -2523,36 +2523,36 @@ Polymarket favorite,Polymarket: culture,2026-12-27T00:32,,7575415,"Will ""Mr. Ir
 Polymarket favorite,Polymarket: culture,2026-12-27T00:32,,7589956,"Will ""The Angry Birds Movie 3"" 5-Day Opening Weekend Box Office be between 14m and 18m?",YES,Yes,0.7,14,9.84,11.5,open,,,
 Polymarket favorite,Polymarket: culture,2026-12-27T01:32,,7589957,"Will ""The Angry Birds Movie 3"" 5-Day Opening Weekend Box Office be between 18m and 22m?",NO,No,0.87,11,9.58,10.5,open,,,
 Gas trader,Gas weekly,2026-12-27T05:01,,KXAAAGASW-26DEC28-3.3500,Above 3.3500,NO,NO,0.95,10,9.54,,open,,,
-Favorite rule,Rain,2026-12-27T05:02,,KXRAIN-26DEC27-WPB,"Will it rain in West Palm Beach on Dec 27, 2026?",NO,No rain,0.77,12,9.39,24.0,open,,,
-Favorite rule,Rain,2026-12-27T05:02,,KXRAIN-26DEC27-TTN,"Will it rain in Trenton on Dec 27, 2026?",NO,No rain,0.95,10,9.54,24.0,open,,,
-Favorite rule,Rain,2026-12-27T05:02,,KXRAIN-26DEC27-PVD,"Will it rain in Providence on Dec 27, 2026?",NO,No rain,0.97,10,9.73,24.0,open,,,
-Favorite rule,Rain,2026-12-27T05:02,,KXRAIN-26DEC27-PHIL,"Will it rain in Philadelphia on Dec 27, 2026?",NO,No rain,0.82,12,9.97,24.0,open,,,
-Favorite rule,Rain,2026-12-27T05:02,,KXRAIN-26DEC27-NYC,"Will it rain in New York City on Dec 27, 2026?",NO,No rain,0.94,10,9.44,24.0,open,,,
-Favorite rule,Rain,2026-12-27T05:02,,KXRAIN-26DEC27-MIA,"Will it rain in Miami on Dec 27, 2026?",NO,No rain,0.73,13,9.67,24.0,open,,,
-Favorite rule,Rain,2026-12-27T05:02,,KXRAIN-26DEC27-EWR,"Will it rain in Newark on Dec 27, 2026?",NO,No rain,0.93,10,9.35,24.0,open,,,
-Favorite rule,Rain,2026-12-27T05:02,,KXRAIN-26DEC27-DTW,"Will it rain in Detroit on Dec 27, 2026?",YES,Rain,0.75,13,9.93,24.0,open,,,
-Favorite rule,Rain,2026-12-27T05:02,,KXRAIN-26DEC27-DC,"Will it rain in Washington DC on Dec 27, 2026?",YES,Rain,0.76,13,10.05,24.0,open,,,
-Favorite rule,Rain,2026-12-27T05:02,,KXRAIN-26DEC27-CMH,"Will it rain in Columbus on Dec 27, 2026?",NO,No rain,0.82,12,9.97,24.0,open,,,
-Favorite rule,Rain,2026-12-27T05:02,,KXRAIN-26DEC27-CLE,"Will it rain in Cleveland on Dec 27, 2026?",NO,No rain,0.73,13,9.67,24.0,open,,,
+Favorite rule,Rain,2026-12-27T05:02,2026-12-28T13:32,KXRAIN-26DEC27-WPB,"Will it rain in West Palm Beach on Dec 27, 2026?",NO,No rain,0.77,12,9.39,24.0,settled,no,1,2.61
+Favorite rule,Rain,2026-12-27T05:02,2026-12-28T13:32,KXRAIN-26DEC27-TTN,"Will it rain in Trenton on Dec 27, 2026?",NO,No rain,0.95,10,9.54,24.0,settled,no,1,0.46
+Favorite rule,Rain,2026-12-27T05:02,2026-12-28T13:32,KXRAIN-26DEC27-PVD,"Will it rain in Providence on Dec 27, 2026?",NO,No rain,0.97,10,9.73,24.0,settled,no,1,0.27
+Favorite rule,Rain,2026-12-27T05:02,2026-12-28T13:32,KXRAIN-26DEC27-PHIL,"Will it rain in Philadelphia on Dec 27, 2026?",NO,No rain,0.82,12,9.97,24.0,settled,no,1,2.03
+Favorite rule,Rain,2026-12-27T05:02,2026-12-28T13:32,KXRAIN-26DEC27-NYC,"Will it rain in New York City on Dec 27, 2026?",NO,No rain,0.94,10,9.44,24.0,settled,no,1,0.56
+Favorite rule,Rain,2026-12-27T05:02,2026-12-28T13:32,KXRAIN-26DEC27-MIA,"Will it rain in Miami on Dec 27, 2026?",NO,No rain,0.73,13,9.67,24.0,settled,no,1,3.33
+Favorite rule,Rain,2026-12-27T05:02,2026-12-28T13:32,KXRAIN-26DEC27-EWR,"Will it rain in Newark on Dec 27, 2026?",NO,No rain,0.93,10,9.35,24.0,settled,no,1,0.65
+Favorite rule,Rain,2026-12-27T05:02,2026-12-28T13:32,KXRAIN-26DEC27-DTW,"Will it rain in Detroit on Dec 27, 2026?",YES,Rain,0.75,13,9.93,24.0,settled,no,0,-9.93
+Favorite rule,Rain,2026-12-27T05:02,2026-12-28T13:32,KXRAIN-26DEC27-DC,"Will it rain in Washington DC on Dec 27, 2026?",YES,Rain,0.76,13,10.05,24.0,settled,yes,1,2.95
+Favorite rule,Rain,2026-12-27T05:02,2026-12-28T13:32,KXRAIN-26DEC27-CMH,"Will it rain in Columbus on Dec 27, 2026?",NO,No rain,0.82,12,9.97,24.0,settled,yes,0,-9.97
+Favorite rule,Rain,2026-12-27T05:02,2026-12-28T13:32,KXRAIN-26DEC27-CLE,"Will it rain in Cleveland on Dec 27, 2026?",NO,No rain,0.73,13,9.67,24.0,settled,no,1,3.33
 Favorite rule,TSA weekly,2026-12-27T05:02,,KXTSAW-26DEC27-A2.60,Will more than 2600000 people be **screened by the TSA** on average this week? | 2.6 million,NO,NO,0.96,10,9.63,23.9,open,,,
 Favorite rule,TSA weekly,2026-12-27T05:02,,KXTSAW-26DEC27-A2.50,Will more than 2500000 people be **screened by the TSA** on average this week? | 2.5 million,YES,YES,0.98,10,9.82,23.9,open,,,
-Rain storm filter,Rain,2026-12-27T05:03,,KXRAIN-26DEC27-WPB,Rain in WPB on 2026-12-27,NO,No rain,0.77,12,9.39,23.9,open,,,
-Rain storm filter,Rain,2026-12-27T05:03,,KXRAIN-26DEC27-TTN,Rain in TTN on 2026-12-27,NO,No rain,0.95,10,9.54,23.9,open,,,
-Rain storm filter,Rain,2026-12-27T05:03,,KXRAIN-26DEC27-PVD,Rain in PVD on 2026-12-27,NO,No rain,0.97,10,9.73,23.9,open,,,
-Rain storm filter,Rain,2026-12-27T05:03,,KXRAIN-26DEC27-PHIL,Rain in PHIL on 2026-12-27,NO,No rain,0.82,12,9.97,23.9,open,,,
-Rain storm filter,Rain,2026-12-27T05:03,,KXRAIN-26DEC27-ORL,Rain in ORL on 2026-12-27,NO,No rain,0.7,14,10.01,23.9,open,,,
-Rain storm filter,Rain,2026-12-27T05:03,,KXRAIN-26DEC27-NYC,Rain in NYC on 2026-12-27,NO,No rain,0.94,10,9.44,23.9,open,,,
-Rain storm filter,Rain,2026-12-27T05:03,,KXRAIN-26DEC27-EWR,Rain in EWR on 2026-12-27,NO,No rain,0.93,10,9.35,23.9,open,,,
-Rain storm filter,Rain,2026-12-27T05:03,,KXRAIN-26DEC27-CMH,Rain in CMH on 2026-12-27,NO,No rain,0.81,12,9.85,23.9,open,,,
-Rain storm filter,Rain,2026-12-27T05:03,,KXRAIN-26DEC27-CLE,Rain in CLE on 2026-12-27,NO,No rain,0.73,13,9.67,23.9,open,,,
+Rain storm filter,Rain,2026-12-27T05:03,2026-12-28T13:32,KXRAIN-26DEC27-WPB,Rain in WPB on 2026-12-27,NO,No rain,0.77,12,9.39,23.9,settled,no,1,2.61
+Rain storm filter,Rain,2026-12-27T05:03,2026-12-28T13:32,KXRAIN-26DEC27-TTN,Rain in TTN on 2026-12-27,NO,No rain,0.95,10,9.54,23.9,settled,no,1,0.46
+Rain storm filter,Rain,2026-12-27T05:03,2026-12-28T13:32,KXRAIN-26DEC27-PVD,Rain in PVD on 2026-12-27,NO,No rain,0.97,10,9.73,23.9,settled,no,1,0.27
+Rain storm filter,Rain,2026-12-27T05:03,2026-12-28T13:32,KXRAIN-26DEC27-PHIL,Rain in PHIL on 2026-12-27,NO,No rain,0.82,12,9.97,23.9,settled,no,1,2.03
+Rain storm filter,Rain,2026-12-27T05:03,2026-12-28T13:32,KXRAIN-26DEC27-ORL,Rain in ORL on 2026-12-27,NO,No rain,0.7,14,10.01,23.9,settled,yes,0,-10.01
+Rain storm filter,Rain,2026-12-27T05:03,2026-12-28T13:32,KXRAIN-26DEC27-NYC,Rain in NYC on 2026-12-27,NO,No rain,0.94,10,9.44,23.9,settled,no,1,0.56
+Rain storm filter,Rain,2026-12-27T05:03,2026-12-28T13:32,KXRAIN-26DEC27-EWR,Rain in EWR on 2026-12-27,NO,No rain,0.93,10,9.35,23.9,settled,no,1,0.65
+Rain storm filter,Rain,2026-12-27T05:03,2026-12-28T13:32,KXRAIN-26DEC27-CMH,Rain in CMH on 2026-12-27,NO,No rain,0.81,12,9.85,23.9,settled,yes,0,-9.85
+Rain storm filter,Rain,2026-12-27T05:03,2026-12-28T13:32,KXRAIN-26DEC27-CLE,Rain in CLE on 2026-12-27,NO,No rain,0.73,13,9.67,23.9,settled,no,1,3.33
 Gas trader,Gas weekly,2026-12-27T05:16,,KXAAAGASW-26DEC28-3.3400,Above 3.3400,NO,NO,0.72,13,9.55,,open,,,
 Polymarket favorite,Polymarket: no fee,2026-12-27T05:16,2026-12-27T13:47,7519911,"Will Russia target Kyiv on December 27, 2026?",YES,Yes,0.877,11,9.65,23.7,settled,Yes,1,1.35
-Favorite rule,Rain,2026-12-27T05:47,,KXRAIN-26DEC27-ORL,"Will it rain in Orlando on Dec 27, 2026?",NO,No rain,0.7,14,10.01,23.2,open,,,
+Favorite rule,Rain,2026-12-27T05:47,2026-12-28T13:32,KXRAIN-26DEC27-ORL,"Will it rain in Orlando on Dec 27, 2026?",NO,No rain,0.7,14,10.01,23.2,settled,yes,0,-10.01
 Gas trader,Gas weekly,2026-12-27T06:01,,KXAAAGASW-26DEC28-3.3300,Above 3.3300,YES,YES,0.98,10,9.82,,open,,,
-Favorite rule,Rain,2026-12-27T06:02,,KXRAIN-26DEC27-NOLA,"Will it rain in New Orleans on Dec 27, 2026?",YES,Rain,0.91,10,9.16,24.0,open,,,
+Favorite rule,Rain,2026-12-27T06:02,2026-12-28T13:32,KXRAIN-26DEC27-NOLA,"Will it rain in New Orleans on Dec 27, 2026?",YES,Rain,0.91,10,9.16,24.0,settled,yes,1,0.84
 Polymarket favorite,Polymarket: politics,2026-12-27T06:02,,7536042,Will Radomir Saičić receive between 50% and 55% of the vote in the first round of the 2026 Serbian presidential election,NO,No,0.977,10,9.77,17.9,open,,,
-Favorite rule,Rain,2026-12-27T06:17,,KXRAIN-26DEC27-SDF,"Will it rain in Louisville on Dec 27, 2026?",NO,No rain,0.7,14,10.01,22.7,open,,,
-Favorite rule,Rain,2026-12-27T06:32,,KXRAIN-26DEC27-CHI,"Will it rain in Chicago on Dec 27, 2026?",YES,Rain,0.74,13,9.8,23.5,open,,,
+Favorite rule,Rain,2026-12-27T06:17,2026-12-28T13:32,KXRAIN-26DEC27-SDF,"Will it rain in Louisville on Dec 27, 2026?",NO,No rain,0.7,14,10.01,22.7,settled,yes,0,-10.01
+Favorite rule,Rain,2026-12-27T06:32,2026-12-28T13:32,KXRAIN-26DEC27-CHI,"Will it rain in Chicago on Dec 27, 2026?",YES,Rain,0.74,13,9.8,23.5,settled,yes,1,3.2
 Favorite rule,Rain,2026-12-27T07:47,,KXRAIN-26DEC27-SLC,"Will it rain in Salt Lake City on Dec 27, 2026?",NO,No rain,0.9,11,9.97,23.2,open,,,
 Favorite rule,Rain,2026-12-27T08:02,,KXRAIN-26DEC27-SFO,"Will it rain in San Francisco on Dec 27, 2026?",NO,No rain,0.98,10,9.82,24.0,open,,,
 Rain storm filter,Rain,2026-12-27T08:02,,KXRAIN-26DEC27-SFO,Rain in SFO on 2026-12-27,NO,No rain,0.98,10,9.82,24.0,open,,,
@@ -2567,9 +2567,9 @@ Favorite rule,Diesel,2026-12-27T13:02,,KXDIESELD-26DEC28-T4.875,"Will Diesel Pri
 Favorite rule,Diesel,2026-12-27T13:17,,KXDIESELD-26DEC28-T4.900,"Will Diesel Price on December 28, 2026 be above $4.900?",NO,NO,0.97,10,9.73,15.7,open,,,
 Favorite rule,Diesel,2026-12-27T13:17,,KXDIESELD-26DEC28-T4.895,"Will Diesel Price on December 28, 2026 be above $4.895?",NO,NO,0.85,11,9.45,15.7,open,,,
 Favorite rule,Diesel,2026-12-27T13:32,,KXDIESELD-26DEC28-T4.890,"Will Diesel Price on December 28, 2026 be above $4.890?",NO,NO,0.75,13,9.93,15.4,open,,,
-Favorite rule,Rain,2026-12-27T14:02,,KXRAIN-26DEC27-LEX,"Will it rain in Lexington on Dec 27, 2026?",YES,Rain,0.71,14,10.15,15.0,open,,,
+Favorite rule,Rain,2026-12-27T14:02,2026-12-28T13:32,KXRAIN-26DEC27-LEX,"Will it rain in Lexington on Dec 27, 2026?",YES,Rain,0.71,14,10.15,15.0,settled,yes,1,3.85
 Favorite rule,Diesel,2026-12-27T14:17,,KXDIESELD-26DEC28-T4.885,"Will Diesel Price on December 28, 2026 be above $4.885?",NO,NO,0.74,13,9.8,14.7,open,,,
-Favorite rule,Rain,2026-12-27T14:47,,KXRAIN-26DEC27-PIT,"Will it rain in Pittsburgh on Dec 27, 2026?",YES,Rain,0.73,13,9.67,14.2,open,,,
+Favorite rule,Rain,2026-12-27T14:47,2026-12-28T13:32,KXRAIN-26DEC27-PIT,"Will it rain in Pittsburgh on Dec 27, 2026?",YES,Rain,0.73,13,9.67,14.2,settled,no,0,-9.67
 Favorite rule,Rotten Tomatoes,2026-12-27T15:02,,KXRT-ANG-27,The Angry Birds Movie 3 Rotten Tomatoes score? | Above 27,NO,NO,0.83,12,10.08,24.0,open,,,
 Favorite rule,Rotten Tomatoes,2026-12-27T15:02,,KXRT-ANG-30,The Angry Birds Movie 3 Rotten Tomatoes score? | Above 30,NO,NO,0.98,10,9.82,24.0,open,,,
 Favorite rule,TSA weekly,2026-12-27T15:32,,KXTSAW-26DEC27-A2.55,Will more than 2550000 people be **screened by the TSA** on average this week? | 2.55 million,YES,YES,0.9,11,9.97,13.4,open,,,
@@ -2593,7 +2593,7 @@ Gas trader,Gas state change,2026-12-27T20:16,2026-12-28T09:31,KXAAAGASCDHI-26DEC
 Gas trader,Gas state change,2026-12-27T20:16,2026-12-28T09:46,KXAAAGASCDNV-26DEC28-LI,:: $4.2478/gal or more,NO,NO,0.97,10,9.73,,settled,no,1,0.27
 Gas trader,Gas state change,2026-12-27T20:31,2026-12-28T09:16,KXAAAGASCDMI-26DEC28-LI,:: $3.5034/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Favorite rule,Rotten Tomatoes,2026-12-27T20:32,,KXRT-JUM-42,Jumanji: Open World Rotten Tomatoes score? | Above 42,YES,YES,0.98,10,9.82,18.5,open,,,
-Favorite rule,Rain,2026-12-27T20:47,,KXRAIN-26DEC27-TPA,"Will it rain in Tampa on Dec 27, 2026?",YES,Rain,0.77,12,9.39,8.2,open,,,
+Favorite rule,Rain,2026-12-27T20:47,2026-12-28T13:32,KXRAIN-26DEC27-TPA,"Will it rain in Tampa on Dec 27, 2026?",YES,Rain,0.77,12,9.39,8.2,settled,yes,1,2.61
 Gas trader,Gas state change,2026-12-27T21:01,2026-12-28T09:46,KXAAAGASCDAK-26DEC28-LI,:: $3.8320/gal or more,NO,NO,0.98,10,9.82,,settled,yes,0,-9.82
 Gas trader,Gas state change,2026-12-27T21:01,2026-12-28T09:46,KXAAAGASCDAR-26DEC28-LI,:: $2.8962/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-27T21:01,2026-12-28T09:16,KXAAAGASCDCA-26DEC28-LD,:: $5.1673/gal or less,NO,NO,0.93,10,9.35,,settled,no,1,0.65
@@ -2634,3 +2634,5 @@ Favorite rule,Rain,2026-12-28T12:32,,KXRAIN-26DEC28-SAN,"Will it rain in San Die
 Favorite rule,Diesel,2026-12-28T13:02,,KXDIESELD-26DEC29-T4.920,"Will Diesel Price on December 29, 2026 be above $4.920?",NO,NO,0.98,10,9.82,15.9,open,,,
 Favorite rule,Diesel,2026-12-28T13:02,,KXDIESELD-26DEC29-T4.915,"Will Diesel Price on December 29, 2026 be above $4.915?",NO,NO,0.95,10,9.54,15.9,open,,,
 Favorite rule,Diesel,2026-12-28T13:17,,KXDIESELD-26DEC29-T4.890,"Will Diesel Price on December 29, 2026 be above $4.890?",YES,YES,0.91,10,9.16,15.7,open,,,
+Favorite rule,Diesel,2026-12-28T13:32,,KXDIESELD-26DEC29-T4.910,"Will Diesel Price on December 29, 2026 be above $4.910?",NO,NO,0.86,11,9.56,15.4,open,,,
+Favorite rule,Diesel,2026-12-28T13:32,,KXDIESELD-26DEC29-T4.895,"Will Diesel Price on December 29, 2026 be above $4.895?",YES,YES,0.78,12,9.51,15.4,open,,,

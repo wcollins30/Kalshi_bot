@@ -700,3 +700,4 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-28T14:47:05+00:00,demo,KXDIESELD-26DEC29-T4.905,yes,0.71,14,pb-1c0c50ca09f2aa45db765866,no_fill,,0.0,0.0,0.0,,01a2bd1e-8a28-7b7f-8c7b-0270216ee840
 2026-12-28T14:47:05+00:00,demo,KXDIESELD-26DEC29-T4.900,yes,0.88,11,pb-3b4e2ad168fb7704fec78550,no_fill,,0.0,0.0,0.0,,01a2bd1e-8e10-7270-b7d3-3f7d47276c7b
 2026-12-28T15:47:05+00:00,demo,KXRAIN-26DEC28-MIN,yes,0.73,13,pb-8241d31bdeafb1d1b170ecc0,filled,,13.0,0.73,9.67,0.0,01a2bd55-7c90-75f2-a406-5a710683830f
+2026-12-28T16:47:11+00:00,demo,KXTSAD-26DEC28-T2800000,no,0.81,12,pb-a859f9804fc294d4aae53ada,no_fill,,0.0,0.0,0.0,,01a2bd8c-7e98-7508-87d0-292b540ad761

@@ -1,3 +1,3 @@
-2026-12-29T02:13+00:00 polymarket=18112 kalshi=12859 pairs=27 locked_edge>0=8
+2026-12-29T05:02+00:00 polymarket=17845 kalshi=12244 pairs=18 locked_edge>0=7
 sample kalshi: New England wins New England || Denver wins Denver || Tampa Bay wins Tampa Bay || Los Angeles R wins Los Angeles R || Los Angeles C wins Los Angeles C
-sample polymarket: Giants vs. Lions  || Exact Margin: Giants by 1-6 Exact Margin: Giants by 1-6 || Exact Margin: Lions by 1-6 Exact Margin: Lions by 1-6 || Spread: Giants (-1.5) Spread -1.5 || Spread: Giants (-2.5) Spread -2.5
+sample polymarket: Timberwolves vs. Nuggets  || Spread: Nuggets (-4.5) Spread -4.5 || Timberwolves vs. Nuggets: O/U 229.5 O/U 229.5 || Spread: Nuggets (-3.5) Spread -3.5 || Timberwolves vs. Nuggets: O/U 227.5 O/U 227.5

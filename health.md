@@ -1,0 +1,80 @@
+# Server health
+
+Written 2026-12-29 19:41 UTC. Up 0.1 days. Load 0.12.
+Memory free 574 of 961 MB. Disk free 26.7 of 30.1 GB.
+Code version 27da9fb. Last update news (2026-12-29 19:41 UTC): Started sol15-bot.
+
+## norain-bot: active
+
+Restarted by itself 1 times. Memory 14 MB.
+
+```
+2026-12-29T11:29:07-06:00  norain-bot.service: Failed with result 'signal'.
+2026-12-29T11:29:23-06:00  norain-bot.service: Scheduled restart job, restart counter is at 1.
+2026-12-29T11:29:23-06:00  Started norain-bot.service - Kalshi no-rain PAPER bot.
+2026-12-29T11:29:23-06:00  no-rain paper bot started: 3 bets on file, 3 open. PAPER ONLY.
+2026-12-29T11:29:27-06:00  check ok: 40 rain markets looked at, 3 bets open
+2026-12-29T11:29:28-06:00  backed up to GitHub
+2026-12-29T11:39:57-06:00  check ok: 40 rain markets looked at, 3 bets open
+2026-12-29T11:42:11-06:00  paper bet KXRAIN-26DEC29-EWR no rain at 97c, $10 stake, 11.3h left
+2026-12-29T11:42:12-06:00  check ok: 40 rain markets looked at, 4 bets open
+2026-12-29T11:42:13-06:00  backed up to GitHub
+2026-12-29T11:52:42-06:00  check ok: 39 rain markets looked at, 4 bets open
+2026-12-29T12:03:12-06:00  check ok: 39 rain markets looked at, 4 bets open
+2026-12-29T12:13:42-06:00  check ok: 39 rain markets looked at, 4 bets open
+2026-12-29T12:24:12-06:00  check ok: 39 rain markets looked at, 4 bets open
+2026-12-29T12:34:42-06:00  check ok: 39 rain markets looked at, 4 bets open
+2026-12-29T12:35:24-06:00  paper bet KXRAIN-26DEC29-PIT no rain at 76c, $20 stake, 10.41h left
+2026-12-29T12:35:27-06:00  check ok: 39 rain markets looked at, 5 bets open
+2026-12-29T12:35:28-06:00  backed up to GitHub
+2026-12-29T12:45:57-06:00  check ok: 38 rain markets looked at, 5 bets open
+2026-12-29T12:56:27-06:00  check ok: 38 rain markets looked at, 5 bets open
+2026-12-29T13:06:57-06:00  check ok: 38 rain markets looked at, 5 bets open
+2026-12-29T13:17:27-06:00  check ok: 38 rain markets looked at, 5 bets open
+2026-12-29T13:27:57-06:00  check ok: 38 rain markets looked at, 5 bets open
+2026-12-29T13:35:28-06:00  backed up to GitHub
+2026-12-29T13:38:27-06:00  check ok: 38 rain markets looked at, 5 bets open
+```
+
+## btc15-bot: active
+
+Restarted by itself 0 times. Memory 26 MB.
+
+```
+2026-12-29T12:53:05-06:00  Started btc15-bot.service - Kalshi 15-minute Bitcoin PAPER bot.
+2026-12-29T12:53:05-06:00  bitcoin model bot started: 0 bets on file, 0 open. PAPER ONLY. Watching prices for 10 minutes before any bet.
+2026-12-29T12:53:15-06:00  check ok: 0 rows on file, 0 model checks scored
+2026-12-29T12:53:26-06:00  backed up to GitHub
+2026-12-29T12:57:13-06:00  learner: refit on 17079 windows in 187s; unseen-data miss: formula 0.1295, learner 0.1287
+2026-12-29T12:57:26-06:00  learner: using new weights
+2026-12-29T13:04:18-06:00  paper bet KXBTC15M-26DEC291415-15 NO at 55c, model says 62%
+2026-12-29T13:08:15-06:00  check ok: 1 rows on file, 0 model checks scored
+2026-12-29T13:15:11-06:00  settled KXBTC15M-26DEC291415-15 bet WON $7.78
+2026-12-29T13:16:13-06:00  missed KXBTC15M-26DEC291430-30 YES at 52c, model says 60%
+2026-12-29T13:17:08-06:00  paper bet KXBTC15M-26DEC291430-30 YES at 55c, model says 66%
+2026-12-29T13:23:16-06:00  check ok: 3 rows on file, 7 model checks scored
+2026-12-29T13:23:27-06:00  backed up to GitHub
+2026-12-29T13:30:12-06:00  settled KXBTC15M-26DEC291430-30 missed LOST $-10.22
+2026-12-29T13:30:12-06:00  settled KXBTC15M-26DEC291430-30 bet LOST $-10.22
+2026-12-29T13:33:30-06:00  missed KXBTC15M-26DEC291445-45 YES at 62c, model says 70%
+2026-12-29T13:36:08-06:00  paper bet KXBTC15M-26DEC291445-45 YES at 78c, model says 84%
+2026-12-29T13:38:16-06:00  check ok: 5 rows on file, 12 model checks scored
+```
+
+## eth15-bot: active
+
+Restarted by itself 0 times. Memory 16 MB.
+
+```
+2026-12-29T13:41:32-06:00  Started eth15-bot.service - Kalshi PAPER bot eth15-bot (from server/bots.txt).
+2026-12-29T13:41:32-06:00  ETH model bot started: 0 bets on file, 0 open. PAPER ONLY. Watching prices for 10 minutes before any bet.
+```
+
+## sol15-bot: active
+
+Restarted by itself 0 times. Memory 16 MB.
+
+```
+2026-12-29T13:41:33-06:00  Started sol15-bot.service - Kalshi PAPER bot sol15-bot (from server/bots.txt).
+2026-12-29T13:41:33-06:00  SOL model bot started: 0 bets on file, 0 open. PAPER ONLY. Watching prices for 10 minutes before any bet.
+```

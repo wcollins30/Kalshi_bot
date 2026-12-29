@@ -1452,14 +1452,14 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-28T00:32:33+00:00,7808435,Campbell Fighting Camels vs. Mississippi State Bulldogs,Campbell Fighting Camels vs. Mississippi State Bulldogs,sports v3,sports_fees_v3,1,Mississippi State Bulldogs,0.95,10,0.025,9.53,2025.0,0.02,24.0,21,settled,Mississippi State Bulldogs,0.48,2026-12-29T04:47:21+00:00
 2026-12-28T00:32:33+00:00,7808437,Stetson Hatters vs. Central Arkansas Bears,Stetson Hatters vs. Central Arkansas Bears,sports v3,sports_fees_v3,1,Central Arkansas Bears,0.9,11,0.055,9.96,450.0,0.02,24.0,6,settled,Central Arkansas Bears,1.04,2026-12-29T04:47:21+00:00
 2026-12-28T00:32:33+00:00,7808644,NJIT Highlanders vs. Drexel Dragons (W),NJIT Highlanders vs. Drexel Dragons (W),sports v3,sports_fees_v3,1,Drexel Dragons,0.83,12,0.102,10.06,114.71,0.05,19.0,8,settled,Drexel Dragons,1.94,2026-12-28T23:32:31+00:00
-2026-12-28T00:32:33+00:00,7808688,Louisiana-Monroe Warhawks vs. Arkansas Razorbacks (W),Louisiana-Monroe Warhawks vs. Arkansas Razorbacks (W),sports v3,sports_fees_v3,1,Arkansas Razorbacks,0.979,10,0.0105,9.8,250.0,0.046,24.0,0,open,,,
+2026-12-28T00:32:33+00:00,7808688,Louisiana-Monroe Warhawks vs. Arkansas Razorbacks (W),Louisiana-Monroe Warhawks vs. Arkansas Razorbacks (W),sports v3,sports_fees_v3,1,Arkansas Razorbacks,0.979,10,0.0105,9.8,250.0,0.046,24.0,0,settled,Arkansas Razorbacks,0.2,2026-12-29T05:07:08+00:00
 2026-12-28T01:02:31+00:00,7808442,West Florida Argonauts vs. Tarleton State Texans,West Florida Argonauts vs. Tarleton State Texans,sports v3,sports_fees_v3,1,Tarleton State Texans,0.75,13,0.1625,9.91,850.0,0.01,24.0,0,open,,,
-2026-12-28T01:02:31+00:00,7808444,Washington State Cougars vs. LSU Tigers,Washington State Cougars vs. LSU Tigers,sports v3,sports_fees_v3,1,LSU Tigers,0.98,10,0.01,9.81,450.0,0.009,24.0,140,open,,,
+2026-12-28T01:02:31+00:00,7808444,Washington State Cougars vs. LSU Tigers,Washington State Cougars vs. LSU Tigers,sports v3,sports_fees_v3,1,LSU Tigers,0.98,10,0.01,9.81,450.0,0.009,24.0,140,settled,LSU Tigers,0.19,2026-12-29T05:07:08+00:00
 2026-12-28T03:02:43+00:00,7808449,Cornell Big Red vs. Washington Huskies,Cornell Big Red vs. Washington Huskies,sports v3,sports_fees_v3,1,Washington Huskies,0.92,10,0.04,9.24,1756.5,0.02,24.0,6,open,,,
 2026-12-28T04:02:35+00:00,7808730,Fresno State Bulldogs vs. Bowling Green Falcons (W),Fresno State Bulldogs vs. Bowling Green Falcons (W),sports v3,sports_fees_v3,0,Fresno State Bulldogs,0.76,13,0.156,10.04,15.42,0.04,14.0,9,settled,Fresno State Bulldogs,2.96,2026-12-28T22:17:33+00:00
 2026-12-28T04:02:35+00:00,7808740,Morgan State Bears vs. Old Dominion Monarchs (W),Morgan State Bears vs. Old Dominion Monarchs (W),sports v3,sports_fees_v3,1,Old Dominion Monarchs,0.96,10,0.02,9.62,100.0,0.019,15.0,0,settled,Old Dominion Monarchs,0.38,2026-12-28T23:02:32+00:00
 2026-12-28T04:02:35+00:00,7808982,Cavaliers vs. Celtics,Cavaliers vs. Celtics,sports v3,sports_fees_v3,1,Celtics,0.78,12,0.132,9.49,516.519746,0.01,21.0,12471,settled,Celtics,2.51,2026-12-29T04:17:22+00:00
-2026-12-28T04:32:36+00:00,7808986,Warriors vs. Suns,Warriors vs. Suns,sports v3,sports_fees_v3,1,Suns,0.74,13,0.169,9.79,1528.3,0.01,21.5,24081,open,,,
+2026-12-28T04:32:36+00:00,7808986,Warriors vs. Suns,Warriors vs. Suns,sports v3,sports_fees_v3,1,Suns,0.74,13,0.169,9.79,1528.3,0.01,21.5,24081,settled,Suns,3.21,2026-12-29T05:07:08+00:00
 2026-12-28T05:02:46+00:00,7518570,Next Grok Model (4.8+) released on...?,"Will the next Grok model (4.8+) be released on December 28, 2026?",tech,tech_fees,NO,No,0.854,11,0.0803,9.47,60.1,0.046,23.9,490,open,,,
 2026-12-28T05:02:46+00:00,7710267,Shipping successfully targeted in Hormuz on...?,"Shipping targeted in Hormuz on December 28, 2026?",no fee,,YES,Yes,0.76,13,0.0,9.88,67.11842,0.01,23.9,184,settled,Yes,3.12,2026-12-28T19:47:32+00:00
 2026-12-28T14:02:26+00:00,7809070,Giants vs. Lions,Giants vs. Lions,sports v3,sports_fees_v3,1,Lions,0.74,13,0.169,9.79,1065881.068144,0.01,11.2,12910,settled,Lions,3.21,2026-12-29T04:47:21+00:00
@@ -1467,7 +1467,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-28T14:02:26+00:00,7826776,Army vs. Virginia Tech,Spread: Army (-13.5),sports v3,sports_fees_v3,1,Virginia Tech,0.76,13,0.156,10.04,1183.25,0.02,5.0,1765,settled,Army,-10.04,2026-12-29T00:48:24+00:00
 2026-12-28T14:02:26+00:00,7826778,Army vs. Virginia Tech,Spread: Army (-10.5),sports v3,sports_fees_v3,1,Virginia Tech,0.72,13,0.182,9.54,1223.56,0.02,5.0,76,settled,Army,-9.54,2026-12-29T00:48:24+00:00
 2026-12-28T14:17:24+00:00,7492170,Israel military action against Lebanon on...?,Israel military action against Lebanon on December 28?,no fee,,YES,Yes,0.72,13,0.0,9.36,20.222222,0.04,14.7,1428,open,,,
-2026-12-28T16:47:40+00:00,7809469,Giants vs. Lions,Exact Margin: Giants by 1-6,sports v3,sports_fees_v3,NO,No,0.9,11,0.055,9.96,14.0,0.05,8.5,0,open,,,
+2026-12-28T16:47:40+00:00,7809469,Giants vs. Lions,Exact Margin: Giants by 1-6,sports v3,sports_fees_v3,NO,No,0.9,11,0.055,9.96,14.0,0.05,8.5,0,settled,No,1.04,2026-12-29T05:07:08+00:00
 2026-12-28T17:02:39+00:00,7826787,Army vs. Virginia Tech,Spread: Virginia Tech (-1.5),sports v3,sports_fees_v3,1,Army,0.71,14,0.203,10.14,2174.38,0.02,2.0,576,settled,Army,3.86,2026-12-29T00:48:24+00:00
 2026-12-28T17:47:31+00:00,7826785,Army vs. Virginia Tech,Spread: Army (-0.5),sports v3,sports_fees_v3,0,Army,0.71,14,0.203,10.14,394.71,0.05,1.2,791,settled,Army,3.86,2026-12-29T00:48:24+00:00
 2026-12-28T18:02:31+00:00,7826849,Duke vs. Arizona,Duke vs. Arizona,sports v3,sports_fees_v3,1,Arizona,0.8,12,0.12,9.72,5456.25,0.01,4.0,7020,settled,Arizona,2.28,2026-12-29T03:47:25+00:00
@@ -1485,7 +1485,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-28T18:02:31+00:00,7826863,Duke vs. Arizona,Spread: Arizona (-2.5),sports v3,sports_fees_v3,0,Arizona,0.77,12,0.138,9.38,1052.56,0.02,4.0,0,settled,Arizona,2.62,2026-12-29T03:47:25+00:00
 2026-12-28T18:02:31+00:00,7826864,Duke vs. Arizona,Spread: Arizona (-3.5),sports v3,sports_fees_v3,0,Arizona,0.73,13,0.1755,9.67,1052.56,0.02,4.0,8,settled,Arizona,3.33,2026-12-29T03:47:25+00:00
 2026-12-28T18:02:31+00:00,7826865,Duke vs. Arizona,Spread: Arizona (-4.5),sports v3,sports_fees_v3,0,Arizona,0.71,14,0.203,10.14,1052.56,0.01,4.0,0,settled,Arizona,3.86,2026-12-29T03:47:25+00:00
-2026-12-28T19:03:24+00:00,7809471,Giants vs. Lions,Exact Margin: Lions by 1-6,sports v3,sports_fees_v3,NO,No,0.82,12,0.108,9.95,618.78,0.04,6.2,0,open,,,
+2026-12-28T19:03:24+00:00,7809471,Giants vs. Lions,Exact Margin: Lions by 1-6,sports v3,sports_fees_v3,NO,No,0.82,12,0.108,9.95,618.78,0.04,6.2,0,settled,No,2.05,2026-12-29T05:07:08+00:00
 2026-12-28T19:03:24+00:00,7826877,Duke vs. Arizona,Spread: Arizona (-20.5),sports v3,sports_fees_v3,1,Duke,0.7,14,0.21,10.01,1132.11,0.02,2.9,970,settled,Duke,3.99,2026-12-29T03:47:25+00:00
 2026-12-28T19:17:32+00:00,7826866,Duke vs. Arizona,Spread: Arizona (-5.5),sports v3,sports_fees_v3,0,Arizona,0.7,14,0.21,10.01,1050.0,0.02,2.7,340,settled,Arizona,3.99,2026-12-29T03:47:25+00:00
 2026-12-28T19:32:33+00:00,7826861,Duke vs. Arizona,Spread: Arizona (-0.5),sports v3,sports_fees_v3,0,Arizona,0.83,12,0.102,10.06,130.19,0.05,2.5,0,settled,Arizona,1.94,2026-12-29T03:47:25+00:00
@@ -1500,11 +1500,11 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-28T21:02:33+00:00,7842339,Giants vs. Lions,Spread: Giants (-3.5),sports v3,sports_fees_v3,1,Lions,0.85,11,0.0825,9.43,20468.3,0.02,4.2,0,settled,Lions,1.57,2026-12-29T04:47:21+00:00
 2026-12-28T21:02:33+00:00,7842341,Giants vs. Lions,Spread: Giants (-4.5),sports v3,sports_fees_v3,1,Lions,0.87,11,0.0715,9.64,23115.48,0.02,4.2,926,settled,Lions,1.36,2026-12-29T04:47:21+00:00
 2026-12-28T21:02:33+00:00,7842344,Giants vs. Lions,Spread: Giants (-5.5),sports v3,sports_fees_v3,1,Lions,0.88,11,0.066,9.75,14849.64,0.02,4.2,0,settled,Lions,1.25,2026-12-29T04:47:21+00:00
-2026-12-28T21:02:33+00:00,7842346,Giants vs. Lions,Spread: Giants (-6.5),sports v3,sports_fees_v3,1,Lions,0.89,11,0.0605,9.85,15388.38,0.02,4.2,365,open,,,
-2026-12-28T21:02:33+00:00,7842349,Giants vs. Lions,Spread: Giants (-7.5),sports v3,sports_fees_v3,1,Lions,0.92,10,0.04,9.24,16803.48,0.02,4.2,0,open,,,
+2026-12-28T21:02:33+00:00,7842346,Giants vs. Lions,Spread: Giants (-6.5),sports v3,sports_fees_v3,1,Lions,0.89,11,0.0605,9.85,15388.38,0.02,4.2,365,settled,Lions,1.15,2026-12-29T05:07:08+00:00
+2026-12-28T21:02:33+00:00,7842349,Giants vs. Lions,Spread: Giants (-7.5),sports v3,sports_fees_v3,1,Lions,0.92,10,0.04,9.24,16803.48,0.02,4.2,0,settled,Lions,0.76,2026-12-29T05:07:08+00:00
 2026-12-28T21:02:33+00:00,7842351,Giants vs. Lions,Spread: Giants (-8.5),sports v3,sports_fees_v3,1,Lions,0.93,10,0.035,9.34,43961.04,0.02,4.2,5,settled,Lions,0.66,2026-12-29T04:47:21+00:00
 2026-12-28T21:02:33+00:00,7842353,Giants vs. Lions,Spread: Giants (-9.5),sports v3,sports_fees_v3,1,Lions,0.93,10,0.035,9.34,19169.13,0.01,4.2,476,settled,Lions,0.66,2026-12-29T04:47:21+00:00
-2026-12-28T21:02:33+00:00,7842356,Giants vs. Lions,Spread: Giants (-10.5),sports v3,sports_fees_v3,1,Lions,0.94,10,0.03,9.43,11710.58,0.02,4.2,20,open,,,
+2026-12-28T21:02:33+00:00,7842356,Giants vs. Lions,Spread: Giants (-10.5),sports v3,sports_fees_v3,1,Lions,0.94,10,0.03,9.43,11710.58,0.02,4.2,20,settled,Lions,0.57,2026-12-29T05:07:08+00:00
 2026-12-28T21:02:33+00:00,7842357,Giants vs. Lions,Spread: Giants (-13.5),sports v3,sports_fees_v3,1,Lions,0.96,10,0.02,9.62,439.0,0.007,4.2,0,settled,Lions,0.38,2026-12-29T04:47:21+00:00
 2026-12-28T21:17:32+00:00,7808438,Pfeiffer Falcons vs. High Point Panthers,Pfeiffer Falcons vs. High Point Panthers,sports v3,sports_fees_v3,1,High Point Panthers,0.77,12,0.138,9.38,20.0,0.03,2.7,106,settled,High Point Panthers,2.62,2026-12-29T04:02:23+00:00
 2026-12-28T21:32:33+00:00,7830213,Stonehill Skyhawks vs. Dartmouth Big Green,Stonehill Skyhawks vs. Dartmouth Big Green,sports v3,sports_fees_v3,1,Dartmouth Big Green,0.78,12,0.132,9.49,454.54,0.03,21.5,0,open,,,
@@ -1554,3 +1554,4 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-29T03:02:25+00:00,7830292,San Diego State Aztecs vs. UCLA Bruins,San Diego State Aztecs vs. UCLA Bruins,sports v3,sports_fees_v3,1,UCLA Bruins,0.81,12,0.114,9.83,455.26,0.02,24.0,17,open,,,
 2026-12-29T03:47:25+00:00,7830230,Yale Bulldogs vs. San Francisco Dons,Yale Bulldogs vs. San Francisco Dons,sports v3,sports_fees_v3,1,San Francisco Dons,0.7,14,0.21,10.01,934.29,0.02,23.2,275,open,,,
 2026-12-29T04:47:21+00:00,7830289,Quinnipiac Bobcats vs. Rider Broncs,Quinnipiac Bobcats vs. Rider Broncs,sports v3,sports_fees_v3,0,Quinnipiac Bobcats,0.71,14,0.203,10.14,2328.01,0.02,19.2,47,open,,,
+2026-12-29T05:07:08+00:00,7518571,Next Grok Model (4.8+) released on...?,"Will the next Grok model (4.8+) be released on December 29, 2026?",tech,tech_fees,NO,No,0.926,10,0.037,9.3,1678.049787,0.008,23.9,75937,open,,,

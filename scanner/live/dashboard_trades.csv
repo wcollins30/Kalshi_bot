@@ -2610,8 +2610,8 @@ Polymarket favorite,Polymarket: sports v3,2026-12-27T23:02,2026-12-29T03:17,7808
 Polymarket favorite,Polymarket: sports v3,2026-12-27T23:02,2026-12-29T01:02,7808706,Vermont Catamounts vs. Dartmouth Big Green (W),0,Vermont Catamounts,0.71,14,10.14,23.5,settled,Vermont Catamounts,1,3.86
 Polymarket favorite,Polymarket: culture,2026-12-27T23:32,2026-12-28T17:17,7298988,"Will ""Werwulf"" score at least 80 on the Rotten Tomatoes Tomatometer?",YES,Yes,0.953,10,9.53,15.5,settled,Yes,1,0.47
 Polymarket favorite,Polymarket: sports v3,2026-12-28T00:02,2026-12-29T04:02,7808673,Notre Dame Fighting Irish vs. Pittsburgh Panthers (W),0,Notre Dame Fighting Irish,0.979,10,9.8,24.0,settled,Notre Dame Fighting Irish,1,0.2
-Polymarket favorite,Polymarket: sports v3,2026-12-28T00:32,,7808435,Campbell Fighting Camels vs. Mississippi State Bulldogs,1,Mississippi State Bulldogs,0.95,10,9.53,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-28T00:32,,7808437,Stetson Hatters vs. Central Arkansas Bears,1,Central Arkansas Bears,0.9,11,9.96,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-28T00:32,2026-12-29T04:47,7808435,Campbell Fighting Camels vs. Mississippi State Bulldogs,1,Mississippi State Bulldogs,0.95,10,9.53,24.0,settled,Mississippi State Bulldogs,1,0.48
+Polymarket favorite,Polymarket: sports v3,2026-12-28T00:32,2026-12-29T04:47,7808437,Stetson Hatters vs. Central Arkansas Bears,1,Central Arkansas Bears,0.9,11,9.96,24.0,settled,Central Arkansas Bears,1,1.04
 Polymarket favorite,Polymarket: sports v3,2026-12-28T00:32,2026-12-28T23:32,7808644,NJIT Highlanders vs. Drexel Dragons (W),1,Drexel Dragons,0.83,12,10.06,19.0,settled,Drexel Dragons,1,1.94
 Polymarket favorite,Polymarket: sports v3,2026-12-28T00:32,,7808688,Louisiana-Monroe Warhawks vs. Arkansas Razorbacks (W),1,Arkansas Razorbacks,0.979,10,9.8,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-28T01:02,,7808442,West Florida Argonauts vs. Tarleton State Texans,1,Tarleton State Texans,0.75,13,9.91,24.0,open,,,
@@ -2636,7 +2636,7 @@ Favorite rule,Diesel,2026-12-28T13:02,,KXDIESELD-26DEC29-T4.915,"Will Diesel Pri
 Favorite rule,Diesel,2026-12-28T13:17,,KXDIESELD-26DEC29-T4.890,"Will Diesel Price on December 29, 2026 be above $4.890?",YES,YES,0.91,10,9.16,15.7,open,,,
 Favorite rule,Diesel,2026-12-28T13:32,,KXDIESELD-26DEC29-T4.910,"Will Diesel Price on December 29, 2026 be above $4.910?",NO,NO,0.86,11,9.56,15.4,open,,,
 Favorite rule,Diesel,2026-12-28T13:32,,KXDIESELD-26DEC29-T4.895,"Will Diesel Price on December 29, 2026 be above $4.895?",YES,YES,0.78,12,9.51,15.4,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-28T14:02,,7809070,Giants vs. Lions,1,Lions,0.74,13,9.79,11.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-28T14:02,2026-12-29T04:47,7809070,Giants vs. Lions,1,Lions,0.74,13,9.79,11.2,settled,Lions,1,3.21
 Polymarket favorite,Polymarket: sports v3,2026-12-28T14:02,2026-12-29T00:48,7826775,Spread: Army (-16.5),1,Virginia Tech,0.84,11,9.33,5.0,settled,Virginia Tech,1,1.67
 Polymarket favorite,Polymarket: sports v3,2026-12-28T14:02,2026-12-29T00:48,7826776,Spread: Army (-13.5),1,Virginia Tech,0.76,13,10.04,5.0,settled,Army,0,-10.04
 Polymarket favorite,Polymarket: sports v3,2026-12-28T14:02,2026-12-29T00:48,7826778,Spread: Army (-10.5),1,Virginia Tech,0.72,13,9.54,5.0,settled,Army,0,-9.54
@@ -2686,23 +2686,23 @@ Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7830186,Virginia Cav
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7830470,Mount St. Mary's Mountaineers vs. Marist Red Foxes (W),1,Marist Red Foxes,0.86,11,9.54,22.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7830532,Howard Bison vs. Chicago State Cougars (W),0,Howard Bison,0.98,10,9.81,22.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7830559,USC Trojans vs. Wisconsin Badgers (W),0,USC Trojans,0.95,10,9.53,23.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7842334,Spread: Giants (-1.5),1,Lions,0.78,12,9.49,4.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7842336,Spread: Giants (-2.5),1,Lions,0.78,12,9.49,4.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7842339,Spread: Giants (-3.5),1,Lions,0.85,11,9.43,4.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7842341,Spread: Giants (-4.5),1,Lions,0.87,11,9.64,4.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7842344,Spread: Giants (-5.5),1,Lions,0.88,11,9.75,4.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,2026-12-29T04:47,7842334,Spread: Giants (-1.5),1,Lions,0.78,12,9.49,4.2,settled,Lions,1,2.51
+Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,2026-12-29T04:47,7842336,Spread: Giants (-2.5),1,Lions,0.78,12,9.49,4.2,settled,Lions,1,2.51
+Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,2026-12-29T04:47,7842339,Spread: Giants (-3.5),1,Lions,0.85,11,9.43,4.2,settled,Lions,1,1.57
+Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,2026-12-29T04:47,7842341,Spread: Giants (-4.5),1,Lions,0.87,11,9.64,4.2,settled,Lions,1,1.36
+Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,2026-12-29T04:47,7842344,Spread: Giants (-5.5),1,Lions,0.88,11,9.75,4.2,settled,Lions,1,1.25
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7842346,Spread: Giants (-6.5),1,Lions,0.89,11,9.85,4.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7842349,Spread: Giants (-7.5),1,Lions,0.92,10,9.24,4.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7842351,Spread: Giants (-8.5),1,Lions,0.93,10,9.34,4.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7842353,Spread: Giants (-9.5),1,Lions,0.93,10,9.34,4.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,2026-12-29T04:47,7842351,Spread: Giants (-8.5),1,Lions,0.93,10,9.34,4.2,settled,Lions,1,0.66
+Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,2026-12-29T04:47,7842353,Spread: Giants (-9.5),1,Lions,0.93,10,9.34,4.2,settled,Lions,1,0.66
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7842356,Spread: Giants (-10.5),1,Lions,0.94,10,9.43,4.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7842357,Spread: Giants (-13.5),1,Lions,0.96,10,9.62,4.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,2026-12-29T04:47,7842357,Spread: Giants (-13.5),1,Lions,0.96,10,9.62,4.2,settled,Lions,1,0.38
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:17,2026-12-29T04:02,7808438,Pfeiffer Falcons vs. High Point Panthers,1,High Point Panthers,0.77,12,9.38,2.7,settled,High Point Panthers,1,2.62
 Favorite rule,Trump approval,2026-12-28T21:32,,KXTRUMPAPPROVE-26DEC29-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 29, 2026?",NO,NO,0.93,10,9.35,20.4,open,,,
 Favorite rule,Trump approval,2026-12-28T21:32,,KXTRUMPAPPROVE-26DEC29-E37.4,"Will Trump's RCP approval average be exactly 37.4 on Dec 29, 2026?",NO,NO,0.98,10,9.82,20.4,open,,,
 Favorite rule,Trump approval,2026-12-28T21:32,,KXTRUMPAPPROVE-26DEC29-A38.0,"Will Trump's RCP approval average be above 38.0 on Dec 29, 2026?",NO,NO,0.96,10,9.63,20.4,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:32,,7830213,Stonehill Skyhawks vs. Dartmouth Big Green,1,Dartmouth Big Green,0.78,12,9.49,21.5,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-28T21:32,,7842358,Spread: Giants (-14.5),1,Lions,0.969,10,9.71,3.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-28T21:32,2026-12-29T04:47,7842358,Spread: Giants (-14.5),1,Lions,0.969,10,9.71,3.7,settled,Lions,1,0.29
 Gas trader,Gas state change,2026-12-28T21:46,,KXAAAGASCDPA-26DEC29-LD,:: $3.5797/gal or less,NO,NO,0.98,10,9.82,,open,,,
 Favorite rule,Trump approval,2026-12-28T21:47,,KXTRUMPAPPROVE-26DEC29-E37.9,"Will Trump's RCP approval average be exactly 37.9 on Dec 29, 2026?",NO,NO,0.9,11,9.97,20.2,open,,,
 Gas trader,Gas daily (national),2026-12-28T22:01,,KXAAAGASD-26DEC29-3.3250,Above 3.3250,NO,NO,0.8,12,9.74,,open,,,
@@ -2753,3 +2753,5 @@ Polymarket favorite,Polymarket: sports v3,2026-12-29T03:02,,7830195,South Dakota
 Polymarket favorite,Polymarket: sports v3,2026-12-29T03:02,,7830196,Air Force Falcons vs. Utah Utes,1,Utah Utes,0.87,11,9.64,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T03:02,,7830292,San Diego State Aztecs vs. UCLA Bruins,1,UCLA Bruins,0.81,12,9.83,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T03:47,,7830230,Yale Bulldogs vs. San Francisco Dons,1,San Francisco Dons,0.7,14,10.01,23.2,open,,,
+Favorite rule,Trump approval,2026-12-29T04:47,,KXTRUMPAPPROVE-26DEC29-U37.4,"Will Trump's RCP approval average be below 37.4 on Dec 29, 2026?",NO,NO,0.98,10,9.82,13.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-29T04:47,,7830289,Quinnipiac Bobcats vs. Rider Broncs,0,Quinnipiac Bobcats,0.71,14,10.14,19.2,open,,,

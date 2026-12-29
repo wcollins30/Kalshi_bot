@@ -7,9 +7,10 @@ from zoneinfo import ZoneInfo
 
 HOME = os.environ.get("BOTS_HOME", "/home/bot"); LINK = os.environ.get("LINK_STATE", "/var/lib/kalshi-link/state.json")
 COINS = ("BTC", "ETH", "SOL"); FULL = dict(BTC="Bitcoin", ETH="Ethereum", SOL="Solana")
-LINE = "-" * 50
+LINE = "-" * 56
 CENTRAL = ZoneInfo("America/Chicago")
 saved = {}
+calls = {}                                     # coin -> (window, last call), so the call stays up in the quiet last minute
 
 
 def rows(path):
@@ -24,6 +25,9 @@ def num(x):
 
 
 def pct(x): return "  --" if x is None else f"{x * 100:3.0f}%"
+def call(p):
+    """The side it leans to and how sure it is: 0.34 -> 'Lower 66%'."""
+    return "--" if p is None else f"Higher {p * 100:.0f}%" if p >= 0.5 else f"Lower {(1 - p) * 100:.0f}%"
 def money(x): return f"{'-' if x < 0 else '+'}${abs(x):,.2f}"
 
 
@@ -40,13 +44,15 @@ def now_part(s, now, coin):
     left = max(0, int(s["left"])); L = [f"Window ends in {left // 60}:{left % 60:02d}"]
     if s["index"] is None: return L + ["Joined mid-window. Predictions start with the", "next one."]
     lead = s["index"] - s["strike"]
-    L += [f"{FULL[coin]} {dollars(s['index'], coin)}, {'ahead' if lead >= 0 else 'behind'} by {dollars(abs(lead), coin)}", f"Needs to finish at {dollars(s['strike'], coin)} or higher for YES", "", "CHANCE OF YES"]
+    L += [f"{FULL[coin]} {dollars(s['index'], coin)}, {'ahead' if lead >= 0 else 'behind'} by {dollars(abs(lead), coin)}", f"Target: {dollars(s['strike'], coin)}", "", "CHANCE IT FINISHES HIGHER (YES)"]
     k = None if s["yes_bid"] is None else (s["yes_bid"] + s["yes_ask"]) / 2
     if s["learner"] is not None: note = ""
     elif left < 60: note = "  (quiet in the last minute)"
     elif not s["has_weights"]: note = "  (still studying)"
     else: note = "  (missing data)"
     L += [f"  Learner {pct(s['learner'])}{note}", f"  Formula {pct(s['model'])}" + ("" if s["model"] is not None else "  (warming up)"), f"  Kalshi  {pct(k)}"]
+    if s["learner"] is not None:
+        L += ["", "PREDICTION FOR THIS WINDOW", f"  {call(s['learner'])}", f"  Likely finish {dollars(s['index'] - s['likely'], coin)} to {dollars(s['index'] + s['likely'], coin)}"]
     if s["learner"] is not None and k is not None:
         d = (s["learner"] - k) * 100
         L += ["", "WHAT THE LEARNER IS THINKING", "  " + ("About the same as Kalshi." if abs(d) < 3 else f"YES is {abs(d):.0f} points {'more' if d > 0 else 'less'} likely than Kalshi says.")]
@@ -58,17 +64,14 @@ def now_part(s, now, coin):
 
 def past_part(checks):
     done = [c for c in checks if c["secs_left"] == "300" and c["result"] in ("yes", "no")][-5:]
-    L = ["LAST 5 WINDOWS (chance of YES, 5 min left)"]
+    L = ["LAST 5 WINDOWS (calls with 5 min left)"]
     if not done: return L + ["  None finished yet."]
-    L.append("  Ended  Learner  Formula  Kalshi  Result")
-    hits = []
+    L.append(f"  {'Ended':<8}{'Learner':<15}{'Formula':<15}Kalshi")
+    mark = lambda p, c: "--" if p is None else call(p) + (" +" if (p >= 0.5) == (c["result"] == "yes") else " -")
     for c in reversed(done):
-        p = num(c["learner"]); k = (float(c["yes_bid"]) + float(c["yes_ask"])) / 2
-        ok = None if p is None else (p >= 0.5) == (c["result"] == "yes"); hits += [] if ok is None else [ok]
         end = dt.datetime.fromtimestamp(int(c["open"]) + 900, CENTRAL).strftime("%I:%M")
-        L.append(f"  {end}  {pct(p):>6}  {pct(num(c['model'])):>7}  {pct(k):>6}   {c['result'].upper():<3} " + ("" if ok is None else "right" if ok else "WRONG"))
-    if hits: L.append(f"  Learner picked the right side {sum(hits)} of {len(hits)}.")
-    return L
+        L.append(f"  {end:<8}{mark(num(c['learner']), c):<15}{mark(num(c['model']), c):<15}{mark((float(c['yes_bid']) + float(c['yes_ask'])) / 2, c)}")
+    return L + ["  (+ called it right, - called it wrong)"]
 
 
 ODDS = {"Learner": lambda c: float(c["learner"]), "Formula": lambda c: float(c["model"]),
@@ -146,7 +149,7 @@ def one_coin(coin, now, height=999):
 def everything(now, height=999):
     fs = {c: files(now, c) for c in COINS}; ls = {c: live(c) for c in COINS}
     ok = {c: ls[c] is not None and now - ls[c]["time"] <= 90 for c in COINS}; left = [ls[c]["left"] - (now - ls[c]["time"]) for c in COINS if ok[c]]
-    row = lambda name, f: f"{name:<14}" + "".join(f"{f(c):>12}" for c in COINS)
+    row = lambda name, f: f"{name:<14}" + "".join(f"{f(c):>14}" for c in COINS)
     kalshi = lambda s: None if s["yes_bid"] is None else (s["yes_bid"] + s["yes_ask"]) / 2
     def see(key):
         def cell(c):
@@ -158,18 +161,22 @@ def everything(now, height=999):
             if key == "lead": return dollars(s["index"] - s["strike"], c, True)
             if key == "kalshi": return pct(kalshi(s)).strip()
             if key in ("learner", "model"): return pct(s[key]).strip()
+            if key == "call":
+                if s["learner"] is not None: calls[c] = (s["ticker"], call(s["learner"]))
+                held = calls.get(c); return held[1] if held and held[0] == s["ticker"] else "--"
             if s["learner"] is None: return "quiet" if s["left"] < 60 and s["has_weights"] else "--"
             if key == "gap":
                 if kalshi(s) is None: return "--"
                 d = round((kalshi(s) - s["learner"]) * 100); return "about right" if abs(d) < 3 else f"{abs(d)} too {'high' if d > 0 else 'low'}"
-            if key == "likely": return dollars(s["likely"], c)
+            if key in ("low", "high"): return dollars(s["index"] + (s["likely"] if key == "high" else -s["likely"]), c)
             if key == "mood": return "calm" if s["jumpy"] < 0.7 else "jumpy" if s["jumpy"] > 1.4 else "normal"
             return ("up " if s["m5"] >= 0 else "down ") + dollars(abs(s["m5"] * s["index"]), c)
         return cell
     clock = f"{int(max(0, max(left))) // 60}:{int(max(0, max(left))) % 60:02d}" if left else "--"
-    top = [f"KALSHI BOTS - PAPER ONLY{when(now):>26}", LINE, f"{'Ends in ' + clock:<14}" + "".join(f"{c:>12}" for c in COINS), row("Price", see("price")), row("vs target", see("lead")),
-           "CHANCE OF YES", row("  Learner", see("learner")), row("  Formula", see("model")), row("  Kalshi", see("kalshi"))]
-    think = ["WHAT THE LEARNERS ARE THINKING", row("  Kalshi is", see("gap")), row("  Normal move", see("likely")), row("  Mood", see("mood")), row("  Last 5 min", see("last"))]
+    top = [f"KALSHI BOTS - PAPER ONLY{when(now):>32}", LINE, f"{'Ends in ' + clock:<14}" + "".join(f"{c:>14}" for c in COINS), row("Price", see("price")), row("vs target", see("lead")),
+           "CHANCE IT FINISHES HIGHER (YES)", row("  Learner", see("learner")), row("  Formula", see("model")), row("  Kalshi", see("kalshi"))]
+    guess = ["LEARNER'S PREDICTION FOR THIS WINDOW", row("  Call", see("call")), row("  Likely low", see("low")), row("  Likely high", see("high"))]
+    think = ["WHAT THE LEARNERS ARE THINKING", row("  Kalshi is", see("gap")), row("  Mood", see("mood")), row("  Last 5 min", see("last"))]
     g = {c: fs[c]["grade"] for c in COINS}; bets = {c: [t for t in fs[c]["trades"] if t["kind"] == "bet" and t["status"] == "settled"] for c in COINS}
     score = ["SCORE (average miss, lower is better)", *[row(f"  {k}", lambda c, k=k: f"{g[c]['miss'][k]:.3f}" if g[c] else "--") for k in ODDS],
              row("  Windows", lambda c: f"{g[c]['n'] if g[c] else 0:,}")]
@@ -181,13 +188,13 @@ def everything(now, height=999):
         def cell(c):
             if i >= len(done[c]): return "--"
             x = done[c][i]; p = num(x["learner"])
-            return f"{pct(p).strip()} {x['result'].upper():<3}" + (" " if p is None else "+" if (p >= 0.5) == (x["result"] == "yes") else "x")
+            return "--" if p is None else call(p) + (" +" if (p >= 0.5) == (x["result"] == "yes") else " -")
         return cell
-    last = ["LAST 5: learner's odds, result (+ right, x wrong)", *[row(f"  {['Newest', '2nd', '3rd', '4th', '5th'][i]}", past(i)) for i in range(5)]]
+    last = ["LAST 5 CALLS, 5 min left (+ right, - wrong)", *[row(f"  {['Newest', '2nd', '3rd', '4th', '5th'][i]}", past(i)) for i in range(5)]]
     study = ["LEARNERS LAST STUDIED", *[f"  {c}  " + (when(dt.datetime.fromisoformat(fs[c]["hist"][-1]["trained"]).timestamp()) if fs[c]["hist"] else "not yet") for c in COINS]]
     try: st = json.load(open(LINK)); link = ["GITHUB LINK", "  " + str(st.get("note", "on"))[:56]]
     except (OSError, ValueError): link = ["GITHUB LINK", "  Not set up yet."]
-    return fit(top, [think, play, score, last, study, link], ["Up close: bots btc, bots eth, bots sol. Ctrl+C closes."], height, "bots once")
+    return fit(top, [guess, think, play, score, last, study, link], ["Up close: bots btc, bots eth, bots sol. Ctrl+C closes."], height, "bots once")
 
 
 def files_rain(now):

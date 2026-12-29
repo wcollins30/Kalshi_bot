@@ -1,1 +1,2 @@
 opened,ticker,kind,side,price,model_chance,edge,secs_left,strike,index_est,sigma,yes_bid,yes_ask,qty,contracts,fee,cost,status,result,pnl,settled
+2026-12-29T20:01:34+00:00,KXSOL15M-26DEC291515-15,bet,YES,0.42,0.5354,0.098,806,58.9025,58.91521,0.0053377,0.41,0.42,760.0,23,0.4,10.06,open,,,

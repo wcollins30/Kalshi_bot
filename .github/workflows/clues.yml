@@ -1,0 +1,33 @@
+name: Lab - do new clues help the learners (one-off, past data)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "lab/clues.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lab-clues
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install numpy
+      - run: python lab/clues.py
+      - name: Save the report
+        run: |
+          git config user.name "kalshi-paper-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add lab/out
+          git commit -qm "Lab: clue test report [skip ci]"
+          for k in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && break; sleep $((RANDOM % 15 + 5)); done

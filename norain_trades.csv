@@ -1,0 +1,4 @@
+opened,event,ticker,title,side,price,spread,hours_left,qty_at_price,stake,contracts,fee,cost,flat10_contracts,flat10_fee,flat10_cost,status,result,pnl,flat10_pnl,settled
+2026-12-29T17:27:03+00:00,KXRAIN-26DEC29,KXRAIN-26DEC29-TTN,"Will it rain in Trenton on Dec 29, 2026?",NO,0.86,0.01,11.55,55.0,20,23,0.2,19.98,11,0.1,9.56,open,,,,
+2026-12-29T17:27:05+00:00,KXRAIN-26DEC29,KXRAIN-26DEC29-NYC,"Will it rain in New York City on Dec 29, 2026?",NO,0.98,0.01,11.55,2023.82,10,10,0.02,9.82,10,0.02,9.82,open,,,,
+2026-12-29T17:27:07+00:00,KXRAIN-26DEC29,KXRAIN-26DEC29-CLT,"Will it rain in Charlotte on Dec 29, 2026?",NO,0.91,0.01,11.53,21.3,10,10,0.06,9.16,10,0.06,9.16,open,,,,

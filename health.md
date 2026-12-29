@@ -1,7 +1,7 @@
 # Server health
 
-Written 2026-12-29 19:57 UTC. Up 0.1 days. Load 0.02.
-Memory free 530 of 961 MB. Disk free 26.7 of 30.1 GB.
+Written 2026-12-29 20:12 UTC. Up 0.1 days. Load 0.00.
+Memory free 559 of 961 MB. Disk free 26.7 of 30.1 GB.
 Code version 206db57. Last update news (2026-12-29 19:57 UTC): Installed 206db57: btc15/watch.py. Restarted: nothing.
 
 ## norain-bot: active
@@ -9,8 +9,6 @@ Code version 206db57. Last update news (2026-12-29 19:57 UTC): Installed 206db57
 Restarted by itself 1 times. Memory 14 MB.
 
 ```
-2026-12-29T11:29:23-06:00  norain-bot.service: Scheduled restart job, restart counter is at 1.
-2026-12-29T11:29:23-06:00  Started norain-bot.service - Kalshi no-rain PAPER bot.
 2026-12-29T11:29:23-06:00  no-rain paper bot started: 3 bets on file, 3 open. PAPER ONLY.
 2026-12-29T11:29:27-06:00  check ok: 40 rain markets looked at, 3 bets open
 2026-12-29T11:29:28-06:00  backed up to GitHub
@@ -34,6 +32,8 @@ Restarted by itself 1 times. Memory 14 MB.
 2026-12-29T13:35:28-06:00  backed up to GitHub
 2026-12-29T13:38:27-06:00  check ok: 38 rain markets looked at, 5 bets open
 2026-12-29T13:48:57-06:00  check ok: 38 rain markets looked at, 5 bets open
+2026-12-29T13:59:27-06:00  check ok: 38 rain markets looked at, 5 bets open
+2026-12-29T14:09:57-06:00  check ok: 38 rain markets looked at, 5 bets open
 ```
 
 ## btc15-bot: active
@@ -41,8 +41,6 @@ Restarted by itself 1 times. Memory 14 MB.
 Restarted by itself 0 times. Memory 26 MB.
 
 ```
-2026-12-29T12:53:05-06:00  Started btc15-bot.service - Kalshi 15-minute Bitcoin PAPER bot.
-2026-12-29T12:53:05-06:00  bitcoin model bot started: 0 bets on file, 0 open. PAPER ONLY. Watching prices for 10 minutes before any bet.
 2026-12-29T12:53:15-06:00  check ok: 0 rows on file, 0 model checks scored
 2026-12-29T12:53:26-06:00  backed up to GitHub
 2026-12-29T12:57:13-06:00  learner: refit on 17079 windows in 187s; unseen-data miss: formula 0.1295, learner 0.1287
@@ -64,11 +62,15 @@ Restarted by itself 0 times. Memory 26 MB.
 2026-12-29T13:46:18-06:00  paper bet KXBTC15M-26DEC291500-00 NO at 43c, model says 50%
 2026-12-29T13:53:16-06:00  check ok: 6 rows on file, 20 model checks scored
 2026-12-29T13:53:28-06:00  backed up to GitHub
+2026-12-29T14:00:11-06:00  settled KXBTC15M-26DEC291500-00 bet LOST $-10.29
+2026-12-29T14:01:29-06:00  missed KXBTC15M-26DEC291515-15 YES at 64c, model says 73%
+2026-12-29T14:08:16-06:00  check ok: 7 rows on file, 27 model checks scored
+2026-12-29T14:11:25-06:00  paper bet KXBTC15M-26DEC291515-15 NO at 8c, model says 15%
 ```
 
 ## eth15-bot: active
 
-Restarted by itself 0 times. Memory 24 MB.
+Restarted by itself 0 times. Memory 25 MB.
 
 ```
 2026-12-29T13:41:32-06:00  Started eth15-bot.service - Kalshi PAPER bot eth15-bot (from server/bots.txt).
@@ -79,11 +81,16 @@ Restarted by itself 0 times. Memory 24 MB.
 2026-12-29T13:46:13-06:00  learner: using new weights
 2026-12-29T13:52:39-06:00  missed KXETH15M-26DEC291500-00 NO at 5c, model says 10%
 2026-12-29T13:56:42-06:00  check ok: 1 rows on file, 0 model checks scored
+2026-12-29T14:00:14-06:00  settled KXETH15M-26DEC291500-00 missed LOST $-10.67
+2026-12-29T14:01:34-06:00  missed KXETH15M-26DEC291515-15 YES at 41c, model says 54%
+2026-12-29T14:09:28-06:00  paper bet KXETH15M-26DEC291515-15 NO at 12c, model says 19%
+2026-12-29T14:11:42-06:00  check ok: 3 rows on file, 3 model checks scored
+2026-12-29T14:11:54-06:00  backed up to GitHub
 ```
 
 ## sol15-bot: active
 
-Restarted by itself 0 times. Memory 23 MB.
+Restarted by itself 0 times. Memory 24 MB.
 
 ```
 2026-12-29T13:41:33-06:00  Started sol15-bot.service - Kalshi PAPER bot sol15-bot (from server/bots.txt).
@@ -93,4 +100,7 @@ Restarted by itself 0 times. Memory 23 MB.
 2026-12-29T13:49:39-06:00  learner: refit on 17077 windows in 211s; unseen-data miss: formula 0.1277, learner 0.1272
 2026-12-29T13:49:55-06:00  learner: using new weights
 2026-12-29T13:56:43-06:00  check ok: 0 rows on file, 0 model checks scored
+2026-12-29T14:01:34-06:00  paper bet KXSOL15M-26DEC291515-15 YES at 42c, model says 54%
+2026-12-29T14:11:43-06:00  check ok: 1 rows on file, 3 model checks scored
+2026-12-29T14:11:55-06:00  backed up to GitHub
 ```

@@ -64,14 +64,21 @@ def past_part(checks):
 
 
 def score_part(checks):
+    """Learner, formula and Kalshi graded on exactly the same moments."""
     xs = [c for c in checks if num(c["learner"]) is not None and c["result"] in ("yes", "no")]
     if not xs: return ["SCORE", "  Nothing to score yet."]
-    miss = lambda f: sum((f(c) - (c["result"] == "yes")) ** 2 for c in xs) / len(xs)
-    s = {"Learner": miss(lambda c: float(c["learner"])), "Formula": miss(lambda c: float(c["model"])),
-         "Kalshi": miss(lambda c: (float(c["yes_bid"]) + float(c["yes_ask"])) / 2)}
-    n = len({c["ticker"] for c in xs})
-    return [f"SCORE over {n:,} windows (lower is better)", "  " + "   ".join(f"{k} {v:.3f}" for k, v in s.items()),
-            f"  Best so far: {min(s, key=s.get)}. " + (f"Too early to judge ({n:,} of 2,000)." if n < 2000 else "Ready to judge.")]
+    odds = {"Learner": lambda c: float(c["learner"]), "Formula": lambda c: float(c["model"]),
+            "Kalshi": lambda c: (float(c["yes_bid"]) + float(c["yes_ask"])) / 2}
+    wins = {}
+    for c in xs: wins.setdefault(c["ticker"], []).append(c)
+    miss = lambda f, cs: sum((f(c) - (c["result"] == "yes")) ** 2 for c in cs) / len(cs)
+    avg = {k: miss(f, xs) for k, f in odds.items()}
+    right = {k: sum(1 if (f(c) > 0.5) == (c["result"] == "yes") else 0 for c in xs if f(c) != 0.5) / max(sum(f(c) != 0.5 for c in xs), 1) for k, f in odds.items()}
+    beat = {k: sum(miss(odds[k], cs) < miss(odds["Kalshi"], cs) for cs in wins.values()) for k in ("Learner", "Formula")}
+    n = len(wins); row = lambda name, cells: f"  {name:<18}" + "".join(f"{c:>9}" for c in cells)
+    return [f"SCORE over {n:,} window{'s' if n != 1 else ''}", row("", odds), row("Miss (lower=best)", [f"{v:.3f}" for v in avg.values()]),
+            row("Right side", [f"{v:.0%}" for v in right.values()]), row("Closer than Kalshi", [f"{v / n:.0%}" for v in beat.values()] + ["--"]),
+            f"  Best so far: {min(avg, key=avg.get)}. " + (f"Too early to judge ({n:,} of 2,000)." if n < 2000 else "Ready to judge.")]
 
 
 def bets_part(trades):

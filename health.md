@@ -1,15 +1,14 @@
 # Server health
 
-Written 2026-12-29 19:41 UTC. Up 0.1 days. Load 0.12.
-Memory free 574 of 961 MB. Disk free 26.7 of 30.1 GB.
-Code version 27da9fb. Last update news (2026-12-29 19:41 UTC): Started sol15-bot.
+Written 2026-12-29 19:54 UTC. Up 0.1 days. Load 0.04.
+Memory free 531 of 961 MB. Disk free 26.7 of 30.1 GB.
+Code version 5158faf. Last update news (2026-12-29 19:54 UTC): Installed 5158faf: btc15/watch.py. Restarted: nothing.
 
 ## norain-bot: active
 
 Restarted by itself 1 times. Memory 14 MB.
 
 ```
-2026-12-29T11:29:07-06:00  norain-bot.service: Failed with result 'signal'.
 2026-12-29T11:29:23-06:00  norain-bot.service: Scheduled restart job, restart counter is at 1.
 2026-12-29T11:29:23-06:00  Started norain-bot.service - Kalshi no-rain PAPER bot.
 2026-12-29T11:29:23-06:00  no-rain paper bot started: 3 bets on file, 3 open. PAPER ONLY.
@@ -34,6 +33,7 @@ Restarted by itself 1 times. Memory 14 MB.
 2026-12-29T13:27:57-06:00  check ok: 38 rain markets looked at, 5 bets open
 2026-12-29T13:35:28-06:00  backed up to GitHub
 2026-12-29T13:38:27-06:00  check ok: 38 rain markets looked at, 5 bets open
+2026-12-29T13:48:57-06:00  check ok: 38 rain markets looked at, 5 bets open
 ```
 
 ## btc15-bot: active
@@ -59,22 +59,36 @@ Restarted by itself 0 times. Memory 26 MB.
 2026-12-29T13:33:30-06:00  missed KXBTC15M-26DEC291445-45 YES at 62c, model says 70%
 2026-12-29T13:36:08-06:00  paper bet KXBTC15M-26DEC291445-45 YES at 78c, model says 84%
 2026-12-29T13:38:16-06:00  check ok: 5 rows on file, 12 model checks scored
+2026-12-29T13:45:14-06:00  settled KXBTC15M-26DEC291445-45 missed WON $5.81
+2026-12-29T13:45:14-06:00  settled KXBTC15M-26DEC291445-45 bet WON $2.49
+2026-12-29T13:46:18-06:00  paper bet KXBTC15M-26DEC291500-00 NO at 43c, model says 50%
+2026-12-29T13:53:16-06:00  check ok: 6 rows on file, 20 model checks scored
+2026-12-29T13:53:28-06:00  backed up to GitHub
 ```
 
 ## eth15-bot: active
 
-Restarted by itself 0 times. Memory 16 MB.
+Restarted by itself 0 times. Memory 24 MB.
 
 ```
 2026-12-29T13:41:32-06:00  Started eth15-bot.service - Kalshi PAPER bot eth15-bot (from server/bots.txt).
 2026-12-29T13:41:32-06:00  ETH model bot started: 0 bets on file, 0 open. PAPER ONLY. Watching prices for 10 minutes before any bet.
+2026-12-29T13:41:42-06:00  check ok: 0 rows on file, 0 model checks scored
+2026-12-29T13:41:53-06:00  backed up to GitHub
+2026-12-29T13:46:07-06:00  learner: refit on 17079 windows in 215s; unseen-data miss: formula 0.1241, learner 0.1228
+2026-12-29T13:46:13-06:00  learner: using new weights
+2026-12-29T13:52:39-06:00  missed KXETH15M-26DEC291500-00 NO at 5c, model says 10%
 ```
 
 ## sol15-bot: active
 
-Restarted by itself 0 times. Memory 16 MB.
+Restarted by itself 0 times. Memory 23 MB.
 
 ```
 2026-12-29T13:41:33-06:00  Started sol15-bot.service - Kalshi PAPER bot sol15-bot (from server/bots.txt).
 2026-12-29T13:41:33-06:00  SOL model bot started: 0 bets on file, 0 open. PAPER ONLY. Watching prices for 10 minutes before any bet.
+2026-12-29T13:41:43-06:00  check ok: 0 rows on file, 0 model checks scored
+2026-12-29T13:41:54-06:00  backed up to GitHub
+2026-12-29T13:49:39-06:00  learner: refit on 17077 windows in 211s; unseen-data miss: formula 0.1277, learner 0.1272
+2026-12-29T13:49:55-06:00  learner: using new weights
 ```

@@ -447,6 +447,7 @@ class Bot:
         # the learner was never trained inside the final minute, so it stays silent there
         seen = self.learner.think(left, idx, m["strike"], self.prices["coinbase"], now) if idx is not None and left >= 58 else {}
         m["raw"].append([round(now, 2), m["ticker"], round(left, 1), last["coinbase"], last["bitstamp"], r(idx, 2), r(p, 4), seen.get("learner", ""), *(book or ["", "", "", ""])])
+        self.show(now, left, idx, p, book, seen)
         before, m["left"] = m["left"], left
         if p is not None and book and before is not None:
             for mark in CHECK_AT:
@@ -469,6 +470,20 @@ class Bot:
         if self.has("bet"): return
         bet = best_bet(p, book, left)
         if bet: self.pending = (bet, now, idx, sig)
+
+    def show(self, now, left, idx, p, book, seen):
+        """Save what the live screen (watch.py) shows. Never raises."""
+        try:
+            m, w = self.m, self.learner.weights; s = dict(time=now, ticker=m["ticker"], left=left, strike=m["strike"], index=idx, model=p,
+                learner=seen.get("learner"), yes_bid=book and book[0], yes_ask=book and book[2], has_weights=bool(w))
+            if s["learner"] is not None:
+                ms = [float(seen[k]) for k in ("ms5", "ms15", "ms60", "ms240", "ms1440")]
+                s.update(likely=idx * learner.likely_move(w["move"], learner.vol_inputs(ms, now), left),
+                         jumpy=math.sqrt(ms[1] / max(ms[4], 1e-12)), m5=float(seen["m5"]))
+            path = os.path.join(DATA, "raw", "live.json")
+            with open(path + ".tmp", "w") as fh: json.dump(s, fh)
+            os.replace(path + ".tmp", path)
+        except Exception as ex: self.problem("live screen (bot not affected)", ex)
 
     def settle(self, now):
         open_rows = {r["ticker"] for r in self.files.rows if r["status"] == "open"} - ({self.m["ticker"]} if self.m else set())

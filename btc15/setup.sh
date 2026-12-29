@@ -65,6 +65,8 @@ PrivateTmp=yes
 [Install]
 WantedBy=multi-user.target
 U
+  printf '#!/bin/sh\nexec /usr/bin/python3 -B %s/watch.py "$@"\n' "$CODE" > "${BTC15_CMD:-/usr/local/bin/btc}"
+  chmod 755 "${BTC15_CMD:-/usr/local/bin/btc}"      # type btc to open the live screen
   systemctl daemon-reload
   systemctl enable -q btc15-bot
   systemctl restart btc15-bot

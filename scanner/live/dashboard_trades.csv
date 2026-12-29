@@ -2628,8 +2628,8 @@ Polymarket favorite,Polymarket: tech,2026-12-28T05:02,,7518570,"Will the next Gr
 Polymarket favorite,Polymarket: no fee,2026-12-28T05:02,2026-12-28T19:47,7710267,"Shipping targeted in Hormuz on December 28, 2026?",YES,Yes,0.76,13,9.88,23.9,settled,Yes,1,3.12
 Favorite rule,Rain,2026-12-28T06:02,2026-12-29T13:02,KXRAIN-26DEC28-SGF,"Will it rain in Springfield on Dec 28, 2026?",NO,No rain,0.93,10,9.35,24.0,settled,no,1,0.65
 Rain storm filter,Rain,2026-12-28T06:17,2026-12-29T13:02,KXRAIN-26DEC28-SGF,Rain in SGF on 2026-12-28,NO,No rain,0.93,10,9.35,23.7,settled,no,1,0.65
-Favorite rule,Rain,2026-12-28T08:02,,KXRAIN-26DEC28-SEA,"Will it rain in Seattle on Dec 28, 2026?",YES,Rain,0.93,10,9.35,24.0,open,,,
-Favorite rule,Rain,2026-12-28T08:02,,KXRAIN-26DEC28-LAX,"Will it rain in Los Angeles on Dec 28, 2026?",YES,Rain,0.86,11,9.56,24.0,open,,,
+Favorite rule,Rain,2026-12-28T08:02,2026-12-29T15:17,KXRAIN-26DEC28-SEA,"Will it rain in Seattle on Dec 28, 2026?",YES,Rain,0.93,10,9.35,24.0,settled,yes,1,0.65
+Favorite rule,Rain,2026-12-28T08:02,2026-12-29T15:17,KXRAIN-26DEC28-LAX,"Will it rain in Los Angeles on Dec 28, 2026?",YES,Rain,0.86,11,9.56,24.0,settled,yes,1,1.44
 Favorite rule,Rain,2026-12-28T12:32,,KXRAIN-26DEC28-SAN,"Will it rain in San Diego on Dec 28, 2026?",NO,No rain,0.7,14,10.01,19.5,open,,,
 Favorite rule,Diesel,2026-12-28T13:02,2026-12-29T14:02,KXDIESELD-26DEC29-T4.920,"Will Diesel Price on December 29, 2026 be above $4.920?",NO,NO,0.98,10,9.82,15.9,settled,no,1,0.18
 Favorite rule,Diesel,2026-12-28T13:02,2026-12-29T14:02,KXDIESELD-26DEC29-T4.915,"Will Diesel Price on December 29, 2026 be above $4.915?",NO,NO,0.95,10,9.54,15.9,settled,no,1,0.46

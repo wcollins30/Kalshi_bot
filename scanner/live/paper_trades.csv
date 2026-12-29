@@ -824,3 +824,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-29T07:47:00+00:00,KXRAIN,KXRAIN-26DEC29,KXRAIN-26DEC29-CLT,"Will it rain in Charlotte on Dec 29, 2026?",NO,0.98,10,0.02,9.82,1511.26,0.01,21.2,open,,,,,,,
 2026-12-29T08:02:01+00:00,KXRAIN,KXRAIN-26DEC29,KXRAIN-26DEC29-SAN,"Will it rain in San Diego on Dec 29, 2026?",YES,0.85,11,0.1,9.45,13.36,0.02,24.0,open,,,,40,0.8,38,56
 2026-12-29T08:02:01+00:00,KXRAIN,KXRAIN-26DEC29,KXRAIN-26DEC29-LAX,"Will it rain in Los Angeles on Dec 29, 2026?",YES,0.95,10,0.04,9.54,204.71,0.01,24.0,open,,,,57,16.0,85,95
+2026-12-29T08:47:00+00:00,KXRAIN,KXRAIN-26DEC29,KXRAIN-26DEC29-PHIL,"Will it rain in Philadelphia on Dec 29, 2026?",NO,0.71,14,0.21,10.15,25.0,0.01,20.2,open,,,,40,0.0,74,52

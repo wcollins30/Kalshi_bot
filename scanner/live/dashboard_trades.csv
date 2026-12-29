@@ -2631,19 +2631,19 @@ Rain storm filter,Rain,2026-12-28T06:17,2026-12-29T13:02,KXRAIN-26DEC28-SGF,Rain
 Favorite rule,Rain,2026-12-28T08:02,,KXRAIN-26DEC28-SEA,"Will it rain in Seattle on Dec 28, 2026?",YES,Rain,0.93,10,9.35,24.0,open,,,
 Favorite rule,Rain,2026-12-28T08:02,,KXRAIN-26DEC28-LAX,"Will it rain in Los Angeles on Dec 28, 2026?",YES,Rain,0.86,11,9.56,24.0,open,,,
 Favorite rule,Rain,2026-12-28T12:32,,KXRAIN-26DEC28-SAN,"Will it rain in San Diego on Dec 28, 2026?",NO,No rain,0.7,14,10.01,19.5,open,,,
-Favorite rule,Diesel,2026-12-28T13:02,,KXDIESELD-26DEC29-T4.920,"Will Diesel Price on December 29, 2026 be above $4.920?",NO,NO,0.98,10,9.82,15.9,open,,,
-Favorite rule,Diesel,2026-12-28T13:02,,KXDIESELD-26DEC29-T4.915,"Will Diesel Price on December 29, 2026 be above $4.915?",NO,NO,0.95,10,9.54,15.9,open,,,
-Favorite rule,Diesel,2026-12-28T13:17,,KXDIESELD-26DEC29-T4.890,"Will Diesel Price on December 29, 2026 be above $4.890?",YES,YES,0.91,10,9.16,15.7,open,,,
-Favorite rule,Diesel,2026-12-28T13:32,,KXDIESELD-26DEC29-T4.910,"Will Diesel Price on December 29, 2026 be above $4.910?",NO,NO,0.86,11,9.56,15.4,open,,,
-Favorite rule,Diesel,2026-12-28T13:32,,KXDIESELD-26DEC29-T4.895,"Will Diesel Price on December 29, 2026 be above $4.895?",YES,YES,0.78,12,9.51,15.4,open,,,
+Favorite rule,Diesel,2026-12-28T13:02,2026-12-29T14:02,KXDIESELD-26DEC29-T4.920,"Will Diesel Price on December 29, 2026 be above $4.920?",NO,NO,0.98,10,9.82,15.9,settled,no,1,0.18
+Favorite rule,Diesel,2026-12-28T13:02,2026-12-29T14:02,KXDIESELD-26DEC29-T4.915,"Will Diesel Price on December 29, 2026 be above $4.915?",NO,NO,0.95,10,9.54,15.9,settled,no,1,0.46
+Favorite rule,Diesel,2026-12-28T13:17,2026-12-29T14:02,KXDIESELD-26DEC29-T4.890,"Will Diesel Price on December 29, 2026 be above $4.890?",YES,YES,0.91,10,9.16,15.7,settled,yes,1,0.84
+Favorite rule,Diesel,2026-12-28T13:32,2026-12-29T14:02,KXDIESELD-26DEC29-T4.910,"Will Diesel Price on December 29, 2026 be above $4.910?",NO,NO,0.86,11,9.56,15.4,settled,yes,0,-9.56
+Favorite rule,Diesel,2026-12-28T13:32,2026-12-29T14:02,KXDIESELD-26DEC29-T4.895,"Will Diesel Price on December 29, 2026 be above $4.895?",YES,YES,0.78,12,9.51,15.4,settled,yes,1,2.49
 Polymarket favorite,Polymarket: sports v3,2026-12-28T14:02,2026-12-29T04:47,7809070,Giants vs. Lions,1,Lions,0.74,13,9.79,11.2,settled,Lions,1,3.21
 Polymarket favorite,Polymarket: sports v3,2026-12-28T14:02,2026-12-29T00:48,7826775,Spread: Army (-16.5),1,Virginia Tech,0.84,11,9.33,5.0,settled,Virginia Tech,1,1.67
 Polymarket favorite,Polymarket: sports v3,2026-12-28T14:02,2026-12-29T00:48,7826776,Spread: Army (-13.5),1,Virginia Tech,0.76,13,10.04,5.0,settled,Army,0,-10.04
 Polymarket favorite,Polymarket: sports v3,2026-12-28T14:02,2026-12-29T00:48,7826778,Spread: Army (-10.5),1,Virginia Tech,0.72,13,9.54,5.0,settled,Army,0,-9.54
 Polymarket favorite,Polymarket: no fee,2026-12-28T14:17,,7492170,Israel military action against Lebanon on December 28?,YES,Yes,0.72,13,9.36,14.7,open,,,
 Favorite rule,Rain,2026-12-28T14:32,2026-12-29T13:02,KXRAIN-26DEC28-MCI,"Will it rain in Kansas City on Dec 28, 2026?",NO,No rain,0.73,13,9.67,15.4,settled,yes,0,-9.67
-Favorite rule,Diesel,2026-12-28T14:47,,KXDIESELD-26DEC29-T4.905,"Will Diesel Price on December 29, 2026 be above $4.905?",YES,YES,0.71,14,10.15,14.2,open,,,
-Favorite rule,Diesel,2026-12-28T14:47,,KXDIESELD-26DEC29-T4.900,"Will Diesel Price on December 29, 2026 be above $4.900?",YES,YES,0.88,11,9.77,14.2,open,,,
+Favorite rule,Diesel,2026-12-28T14:47,2026-12-29T14:02,KXDIESELD-26DEC29-T4.905,"Will Diesel Price on December 29, 2026 be above $4.905?",YES,YES,0.71,14,10.15,14.2,settled,yes,1,3.85
+Favorite rule,Diesel,2026-12-28T14:47,2026-12-29T14:02,KXDIESELD-26DEC29-T4.900,"Will Diesel Price on December 29, 2026 be above $4.900?",YES,YES,0.88,11,9.77,14.2,settled,yes,1,1.23
 Favorite rule,Rain,2026-12-28T15:47,2026-12-29T13:02,KXRAIN-26DEC28-MIN,"Will it rain in Minneapolis on Dec 28, 2026?",YES,Rain,0.73,13,9.67,14.2,settled,yes,1,3.33
 Favorite rule,TSA daily,2026-12-28T16:47,,KXTSAD-26DEC28-T2800000,"At least 2,800,000 passengers TSA passenger screenings on December 28, 2026?",NO,NO,0.81,12,9.85,19.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-28T16:47,2026-12-29T05:07,7809469,Exact Margin: Giants by 1-6,NO,No,0.9,11,9.96,8.5,settled,No,1,1.04
@@ -2777,3 +2777,4 @@ Favorite rule,Diesel,2026-12-29T13:17,,KXDIESELD-26DEC30-T4.915,"Will Diesel Pri
 Favorite rule,Diesel,2026-12-29T13:17,,KXDIESELD-26DEC30-T4.900,"Will Diesel Price on December 30, 2026 be above $4.900?",YES,YES,0.83,12,10.08,15.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T13:32,,7830197,Akron Zips vs. Massachusetts Minutemen,0,Akron Zips,0.74,13,9.79,10.5,open,,,
 Favorite rule,Diesel,2026-12-29T13:47,,KXDIESELD-26DEC30-T4.910,"Will Diesel Price on December 30, 2026 be above $4.910?",NO,NO,0.82,12,9.97,15.2,open,,,
+Favorite rule,Diesel,2026-12-29T14:02,,KXDIESELD-26DEC30-T4.920,"Will Diesel Price on December 30, 2026 be above $4.920?",NO,NO,0.98,10,9.82,14.9,open,,,

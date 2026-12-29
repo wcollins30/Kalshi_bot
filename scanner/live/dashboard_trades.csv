@@ -2671,7 +2671,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-28T19:03,2026-12-29T05:07,7809
 Polymarket favorite,Polymarket: sports v3,2026-12-28T19:03,2026-12-29T03:47,7826877,Spread: Arizona (-20.5),1,Duke,0.7,14,10.01,2.9,settled,Duke,1,3.99
 Gas trader,Gas state change,2026-12-28T19:16,2026-12-29T11:16,KXAAAGASCDMN-26DEC29-LI,:: $3.0557/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-28T19:16,2026-12-29T11:01,KXAAAGASCDOK-26DEC29-LI,:: $2.8561/gal or more,NO,NO,0.96,10,9.63,,settled,no,1,0.37
-Gas trader,Gas state change,2026-12-28T19:16,,KXAAAGASCDVT-26DEC29-LI,:: Up 1.5¢/gal or more,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-28T19:16,2026-12-29T13:46,KXAAAGASCDVT-26DEC29-LI,:: Up 1.5¢/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-28T19:17,,KXTRUMPAPPROVE-26DEC29-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 29, 2026?",NO,NO,0.84,11,9.35,22.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-28T19:17,2026-12-29T03:47,7826866,Spread: Arizona (-5.5),0,Arizona,0.7,14,10.01,2.7,settled,Arizona,1,3.99
 Favorite rule,Trump approval,2026-12-28T19:32,,KXTRUMPAPPROVE-26DEC29-E37.5,"Will Trump's RCP approval average be exactly 37.5 on Dec 29, 2026?",NO,NO,0.98,10,9.82,22.4,open,,,
@@ -2776,3 +2776,4 @@ Favorite rule,Diesel,2026-12-29T13:02,,KXDIESELD-26DEC30-T4.895,"Will Diesel Pri
 Favorite rule,Diesel,2026-12-29T13:17,,KXDIESELD-26DEC30-T4.915,"Will Diesel Price on December 30, 2026 be above $4.915?",NO,NO,0.82,12,9.97,15.7,open,,,
 Favorite rule,Diesel,2026-12-29T13:17,,KXDIESELD-26DEC30-T4.900,"Will Diesel Price on December 30, 2026 be above $4.900?",YES,YES,0.83,12,10.08,15.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T13:32,,7830197,Akron Zips vs. Massachusetts Minutemen,0,Akron Zips,0.74,13,9.79,10.5,open,,,
+Favorite rule,Diesel,2026-12-29T13:47,,KXDIESELD-26DEC30-T4.910,"Will Diesel Price on December 30, 2026 be above $4.910?",NO,NO,0.82,12,9.97,15.2,open,,,

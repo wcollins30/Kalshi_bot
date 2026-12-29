@@ -19,6 +19,9 @@ still there on the next look, about a second later. The first miss in each marke
 Files in the data folder (branch btc15-data): btc15_trades.csv, btc15_summary.md, checks/DATE.csv (model vs market odds
 at fixed times in every window, the real test of the model). raw/ holds every second and stays on the server.
 
+Coins: Bitcoin by default. server/bots.txt starts the same bot for ETH and SOL, each with its own data folder, branch,
+learner and score.
+
 A second model that learns (learner.py) works out its own odds every second too, and they are
 saved beside the formula's and Kalshi's. It never bets and never changes
 the formula or the bets above; if it breaks, this bot carries on without it."""
@@ -27,19 +30,22 @@ import subprocess, sys, threading, time, traceback
 from urllib.parse import urlsplit
 import learner
 
-DATA = os.environ.get("BTC15_DATA", "/home/bot/btc15-data")
-BRANCH = "btc15-data"
+COIN = os.environ.get("BOT_SETTING") or "BTC"
+# digits kept, starting guess for index tracking error (0.01% units), how far the two exchanges' moves may differ
+DIGITS, TRACK_BP, MAX_DISAGREE = {"BTC": (2, 0.6, 0.0005), "ETH": (3, 0.8, 0.0008), "SOL": (5, 1.5, 0.0015)}[COIN]
+NAME = f"{COIN.lower()}15"
+DATA = os.environ.get("BOT_DATA") or os.environ.get("BTC15_DATA", "/home/bot/btc15-data")
+BRANCH = f"{NAME}-data"
 KALSHI = os.environ.get("BTC15_KALSHI", "https://external-api.kalshi.com/trade-api/v2,https://api.elections.kalshi.com/trade-api/v2").split(",")
 COINBASE = os.environ.get("BTC15_COINBASE", "https://api.exchange.coinbase.com")
 BITSTAMP = os.environ.get("BTC15_BITSTAMP", "https://www.bitstamp.net")
-SERIES = "KXBTC15M"
+SERIES = f"KX{COIN}15M"
 
 STAKE, MIN_EDGE, LO, HI, MAX_GAP = 10, 0.05, 0.05, 0.95, 0.03
 MIN_LEFT, MAX_LEFT = 30, 840
 CHECK_AT = (720, 600, 480, 300, 180, 120, 60, 30)      # seconds left at which model and market odds are scored
 WARMUP = 600                                            # seconds of prices needed before the model speaks
-TRACK_BP, TRACK_PRIOR = 0.6, 10                         # starting guess for index tracking error, worth 10 observations
-MAX_DISAGREE = 0.0005                                   # exchanges' moves differ by more than 0.05%: don't trust them
+TRACK_PRIOR = 10                                        # the starting guess for tracking error is worth 10 observations
 BACKUP_SECONDS, RAW_DAYS = 1800, 60
 EPS = 1e-9
 
@@ -163,11 +169,11 @@ def mid(bid, ask):
 
 
 def coinbase(site):
-    d = site.get("/products/BTC-USD/book?level=1"); return mid(d["bids"][0][0], d["asks"][0][0])
+    d = site.get(f"/products/{COIN}-USD/book?level=1"); return mid(d["bids"][0][0], d["asks"][0][0])
 
 
 def bitstamp(site):
-    d = site.get("/api/v2/ticker/btcusd/"); return mid(d["bid"], d["ask"])
+    d = site.get(f"/api/v2/ticker/{COIN.lower()}usd/"); return mid(d["bid"], d["ask"])
 
 
 def kalshi_book(site, ticker):
@@ -192,7 +198,7 @@ def write_safely(path, text):
 class Files:
     def __init__(self):
         os.makedirs(os.path.join(DATA, "checks"), exist_ok=True); os.makedirs(os.path.join(DATA, "raw"), exist_ok=True)
-        self.ledger = os.path.join(DATA, "btc15_trades.csv"); self.rows = []
+        self.ledger = os.path.join(DATA, f"{NAME}_trades.csv"); self.rows = []
         if os.path.exists(self.ledger):
             with open(self.ledger, newline="") as fh:
                 rd = csv.DictReader(fh); self.rows = list(rd)
@@ -242,7 +248,7 @@ class Files:
             won = sum((r["result"] == "yes") == (r["side"] == "YES") for r in xs)
             return f"| {kind} | {len(xs)} | {won} ({won / len(xs):.0%}) | {sum(float(r['model_chance']) for r in xs) / len(xs):.0%} | ${pnl:,.2f} ({pnl / cost * 100:+.1f}%) |"
         s = self.score; n = max(s["n"], 1)
-        L = ["# 15-minute Bitcoin model bot: PAPER results", "",
+        L = [f"# 15-minute {COIN} model bot: PAPER results", "",
              f"Last good check {iso(now)[:16]} UTC. Fake money, live prices, $10 per bet, fees included.", "",
              "| | Settled | Won | Model expected | Profit |", "|---|---|---|---|---|", line("bet"), line("missed"), "",
              "\"missed\" = the price was gone a second later, so it does NOT count. It shows what we couldn't get.", "",
@@ -257,7 +263,7 @@ class Files:
               if self.lscore["n"] else "No learner checks scored yet."), "",
              "Rule set before its first check: judge once, after 2,000 windows (about three weeks). It earns pretend bets only if "
              "its average miss beats BOTH the formula and Kalshi's price, each with t >= 2 counted by day."]
-        write_safely(os.path.join(DATA, "btc15_summary.md"), "\n".join(L) + "\n")
+        write_safely(os.path.join(DATA, f"{NAME}_summary.md"), "\n".join(L) + "\n")
 
 
 def git(*args):
@@ -269,9 +275,9 @@ def backup_forever():
     time.sleep(20)
     while True:
         try:
-            git("add", "--", "btc15_trades.csv", "btc15_summary.md", "checks",
+            git("add", "--", f"{NAME}_trades.csv", f"{NAME}_summary.md", "checks",
                 *(f for f in ("learner_report.md", "learner_history.csv", "learner_weights.json") if os.path.exists(os.path.join(DATA, f))))
-            if git("diff", "--cached", "--quiet").returncode: git("commit", "-qm", "Bitcoin model paper results [skip ci]")
+            if git("diff", "--cached", "--quiet").returncode: git("commit", "-qm", f"{COIN} model paper results [skip ci]")
             r = git("push", "-q", "origin", f"HEAD:refs/heads/{BRANCH}")
             log("backed up to GitHub" if not r.returncode else "backup: push failed, will retry: " + r.stderr.strip()[-300:])
         except (OSError, subprocess.SubprocessError) as ex: log("backup failed, will retry:", ex)
@@ -304,7 +310,7 @@ class Learner:
         now = time.time(); keep = dict(self.minutes)
         start = max(max(keep, default=0) - 120, now - 1500 * 60)
         while start < now:
-            for c in learner.candles(COINBASE, start, min(start + 299 * 60, now)):
+            for c in learner.candles(COINBASE, COIN, start, min(start + 299 * 60, now)):
                 if c[0] + 60 <= now: keep[int(c[0])] = float(c[4])
             start += 300 * 60
         self.minutes = {t: p for t, p in keep.items() if t > now - 1500 * 60}
@@ -317,7 +323,7 @@ class Learner:
         if self.job is None and now >= self.next_fit:
             age = now - self.loaded if self.loaded else math.inf
             if age >= 86000:
-                self.job = subprocess.Popen([sys.executable, "-B", learner.__file__, DATA, COINBASE], preexec_fn=lambda: os.nice(10))
+                self.job = subprocess.Popen([sys.executable, "-B", learner.__file__, DATA, COINBASE, COIN], preexec_fn=lambda: os.nice(10))
                 self.next_fit = now + 86400
             else: self.next_fit = now + 86000 - age
 
@@ -406,7 +412,7 @@ class Bot:
         side, _, win, _, _ = bet; c = contracts_for(price); fee = taker_fee(c, price)
         self.files.rows.append(dict(opened=iso(now), ticker=self.m["ticker"], kind=kind, side=side, price=price,
             model_chance=round(win, 4), edge=round(win - price - fee / c, 4), secs_left=round(self.m["close"] - now), strike=self.m["strike"],
-            index_est=round(idx, 2), sigma=round(sig, 4), yes_bid=book[0], yes_ask=book[2], qty=book[3] if side == "YES" else book[1],
+            index_est=round(idx, DIGITS), sigma=round(sig, DIGITS + 2), yes_bid=book[0], yes_ask=book[2], qty=book[3] if side == "YES" else book[1],
             contracts=c, fee=fee, cost=round(c * price + fee, 2), status="open", result="", pnl="", settled=""))
         self.files.save()
         log(f"{'paper bet' if kind == 'bet' else 'missed'} {self.m['ticker']} {side} at {price * 100:.0f}c, model says {win:.0%}")
@@ -446,7 +452,7 @@ class Bot:
         r = lambda x, n: "" if x is None else round(x, n)
         # the learner was never trained inside the final minute, so it stays silent there
         seen = self.learner.think(left, idx, m["strike"], self.prices["coinbase"], now) if idx is not None and left >= 58 else {}
-        m["raw"].append([round(now, 2), m["ticker"], round(left, 1), last["coinbase"], last["bitstamp"], r(idx, 2), r(p, 4), seen.get("learner", ""), *(book or ["", "", "", ""])])
+        m["raw"].append([round(now, 2), m["ticker"], round(left, 1), last["coinbase"], last["bitstamp"], r(idx, DIGITS), r(p, 4), seen.get("learner", ""), *(book or ["", "", "", ""])])
         self.show(now, left, idx, p, book, seen)
         before, m["left"] = m["left"], left
         if p is not None and book and before is not None:
@@ -518,7 +524,7 @@ class Bot:
 
     def run(self):
         rows = self.files.rows
-        log(f"bitcoin model bot started: {sum(r['kind'] == 'bet' for r in rows)} bets on file, "
+        log(f"{COIN} model bot started: {sum(r['kind'] == 'bet' for r in rows)} bets on file, "
             f"{sum(r['status'] == 'open' for r in rows)} open. PAPER ONLY. Watching prices for {WARMUP // 60} minutes before any bet.")
         self.last_msg = time.time() - 890; pinged = 0
         while True:
@@ -532,6 +538,6 @@ class Bot:
 
 if __name__ == "__main__":
     bot = Bot()
-    if os.environ.get("BTC15_BACKUP") == "1": threading.Thread(target=backup_forever, daemon=True).start()
+    if "1" in (os.environ.get("BTC15_BACKUP"), os.environ.get("BOT_BACKUP")): threading.Thread(target=backup_forever, daemon=True).start()
     threading.Thread(target=bot.learner.forever, daemon=True).start()
     bot.run()

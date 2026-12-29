@@ -5,10 +5,10 @@ Two small models, refitted from scratch once a day (python3 learner.py), newest 
      the hour of the day and weekends.
   2. The chance of YES, from how far ahead or behind Bitcoin is relative to (1), plus its last 1, 5 and 15 minute moves.
      It starts at the plain formula and only moves away from it as far as the data supports.
-Trained on Coinbase one-minute prices (last 180 days) and on the bot's own scored checks with Kalshi's real results.
+Each coin has its own learner. Trained on Coinbase one-minute prices (last 180 days) and on the bot's own scored checks with Kalshi's real results.
 Before each refit it is tested on the newest 20% of history, which that test's training never saw: learner_report.md.
 Only the Python standard library is used."""
-import array, csv, datetime as dt, glob, json, math, os, sys, time, urllib.request
+import array, csv, datetime as dt, fcntl, glob, json, math, os, sys, time, urllib.request
 
 DAYS, HALF_LIFE = 180, 45                 # days of history; a 45-day-old window counts half as much as today's
 MARKS = (720, 600, 480, 300, 180, 120, 60)
@@ -106,13 +106,13 @@ def odds_slope(s, y):
 
 # ---------------------------------------------------------------- history
 
-def candles(base, start, end):
+def candles(base, coin, start, end):
     q = "granularity=60&start=%s&end=%s" % tuple(dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") for t in (start, end))
-    req = urllib.request.Request(f"{base}/products/BTC-USD/candles?{q}", headers={"User-Agent": "kalshi-paper-bot/btc15"})
+    req = urllib.request.Request(f"{base}/products/{coin}-USD/candles?{q}", headers={"User-Agent": "kalshi-paper-bot/btc15"})
     with urllib.request.urlopen(req, timeout=15) as r: return json.load(r)       # [time, low, high, open, close, volume]
 
 
-def update_history(data, base):
+def update_history(data, base, coin):
     """raw/minutes.csv: minute, open, close. Downloads only what is missing. Returns {minute: (open, close)}."""
     path = os.path.join(data, "raw", "minutes.csv"); have = {}
     if os.path.exists(path):
@@ -126,7 +126,7 @@ def update_history(data, base):
     while cur < now:
         end = min(cur + 299 * 60, now)
         try:
-            for r in candles(base, cur, end):
+            for r in candles(base, coin, cur, end):
                 if first <= r[0] < now: have[int(r[0])] = (float(r[3]), float(r[4]))
             bad = 0; cur = end + 60
         except Exception as ex:
@@ -186,8 +186,10 @@ def train(ws, own, now, until=None):
     return dict(move=wv, odds=fit(a, NS, S0, 20, odds_slope))
 
 
-def main(data, base):
-    began = time.time(); have = update_history(data, base); now = time.time()
+def main(data, base, coin="BTC"):
+    turn = open(os.path.join(os.path.dirname(os.path.abspath(data)), ".learner-turn"), "w")
+    fcntl.flock(turn, fcntl.LOCK_EX)              # coins study one at a time, so a small server never runs out of memory
+    began = time.time(); have = update_history(data, base, coin); now = time.time()
     if len(have) < 20 * 1440: raise SystemExit("learner: not enough history yet")
     ws = list(windows(have)); own = list(own_checks(data)); opens = sorted({w[0] for w in ws}); cut = opens[int(len(opens) * 0.8)]
     trial = train(ws, own, cut, cut); n = f = l = 0
@@ -209,9 +211,9 @@ def main(data, base):
     with open(os.path.join(data, "learner_report.md"), "w") as fh:
         fh.write(f"# What the learner learned\n\nLast refit {day} UTC on {len(opens):,} windows ({w['own_windows']:,} from this bot's own records). It only watches; it never bets.\n\n"
                  f"Test on the newest 20% of history, unseen in that test's training ({n:,} checks, average miss, lower is better): formula {f / n:.4f}, learner {l / n:.4f}.\n\n"
-                 "This test has no Kalshi prices in it. Beating the formula here does not mean beating Kalshi; that is scored live in btc15_summary.md.\n")
+                 "This test has no Kalshi prices in it. Beating the formula here does not mean beating Kalshi; that is scored live in the summary file.\n")
     print(f"learner: refit on {len(opens)} windows in {time.time() - began:.0f}s; unseen-data miss: formula {f / n:.4f}, learner {l / n:.4f}", flush=True)
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2])
+    main(*sys.argv[1:4])

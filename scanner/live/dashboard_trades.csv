@@ -2680,7 +2680,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-28T20:02,2026-12-29T03:47,7826
 Gas trader,Gas state change,2026-12-28T20:16,2026-12-29T11:01,KXAAAGASCDNM-26DEC29-SD,:: Above $3.2060 through $3.2160/gal,NO,NO,0.95,10,9.54,,settled,no,1,0.46
 Gas trader,Gas state change,2026-12-28T20:16,2026-12-29T11:01,KXAAAGASCDNM-26DEC29-LD,:: $3.2060/gal or less,YES,YES,0.9,11,9.97,,settled,yes,1,1.03
 Polymarket favorite,Polymarket: sports v3,2026-12-28T20:32,2026-12-29T03:47,7826860,Spread: Duke (-0.5),1,Arizona,0.83,12,10.06,1.5,settled,Arizona,1,1.94
-Gas trader,Gas state change,2026-12-28T20:46,,KXAAAGASCDAR-26DEC29-LI,:: $2.9063/gal or more,NO,NO,0.9,11,9.97,,open,,,
+Gas trader,Gas state change,2026-12-28T20:46,2026-12-29T11:46,KXAAAGASCDAR-26DEC29-LI,:: $2.9063/gal or more,NO,NO,0.9,11,9.97,,settled,no,1,1.03
 Gas trader,Gas state change,2026-12-28T20:46,2026-12-29T11:16,KXAAAGASCDOH-26DEC29-SD,:: Above $2.7678 through $2.7778/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7830186,Virginia Cavaliers vs. Clemson Tigers,0,Virginia Cavaliers,0.84,11,9.33,20.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7830470,Mount St. Mary's Mountaineers vs. Marist Red Foxes (W),1,Marist Red Foxes,0.86,11,9.54,22.0,open,,,
@@ -2703,7 +2703,7 @@ Favorite rule,Trump approval,2026-12-28T21:32,,KXTRUMPAPPROVE-26DEC29-E37.4,"Wil
 Favorite rule,Trump approval,2026-12-28T21:32,,KXTRUMPAPPROVE-26DEC29-A38.0,"Will Trump's RCP approval average be above 38.0 on Dec 29, 2026?",NO,NO,0.96,10,9.63,20.4,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:32,,7830213,Stonehill Skyhawks vs. Dartmouth Big Green,1,Dartmouth Big Green,0.78,12,9.49,21.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:32,2026-12-29T04:47,7842358,Spread: Giants (-14.5),1,Lions,0.969,10,9.71,3.7,settled,Lions,1,0.29
-Gas trader,Gas state change,2026-12-28T21:46,,KXAAAGASCDPA-26DEC29-LD,:: $3.5797/gal or less,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-28T21:46,2026-12-29T11:46,KXAAAGASCDPA-26DEC29-LD,:: $3.5797/gal or less,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-28T21:47,,KXTRUMPAPPROVE-26DEC29-E37.9,"Will Trump's RCP approval average be exactly 37.9 on Dec 29, 2026?",NO,NO,0.9,11,9.97,20.2,open,,,
 Gas trader,Gas daily (national),2026-12-28T22:01,,KXAAAGASD-26DEC29-3.3250,Above 3.3250,NO,NO,0.8,12,9.74,,open,,,
 Gas trader,Gas daily (national),2026-12-28T22:01,,KXAAAGASD-26DEC29-3.3200,Above 3.3200,YES,YES,0.97,10,9.73,,open,,,

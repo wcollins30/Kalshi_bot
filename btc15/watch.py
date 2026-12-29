@@ -10,7 +10,7 @@ COINS = ("BTC", "ETH", "SOL"); FULL = dict(BTC="Bitcoin", ETH="Ethereum", SOL="S
 LINE = "-" * 56
 CENTRAL = ZoneInfo("America/Chicago")
 saved = {}
-calls = {}                                     # coin -> (window, last call), so the call stays up in the quiet last minute
+calls = {}                                     # coin -> window, seconds left when last seen, and the call locked at 5 minutes left
 
 
 def rows(path):
@@ -161,21 +161,18 @@ def everything(now, height=999):
             if key == "lead": return dollars(s["index"] - s["strike"], c, True)
             if key == "kalshi": return pct(kalshi(s)).strip()
             if key in ("learner", "model"): return pct(s[key]).strip()
-            if key == "call":
-                if s["learner"] is not None: calls[c] = (s["ticker"], call(s["learner"]))
-                held = calls.get(c); return held[1] if held and held[0] == s["ticker"] else "--"
+            if key == "call": return locked(c, s)
             if s["learner"] is None: return "quiet" if s["left"] < 60 and s["has_weights"] else "--"
             if key == "gap":
                 if kalshi(s) is None: return "--"
                 d = round((kalshi(s) - s["learner"]) * 100); return "about right" if abs(d) < 3 else f"{abs(d)} too {'high' if d > 0 else 'low'}"
-            if key in ("low", "high"): return dollars(s["index"] + (s["likely"] if key == "high" else -s["likely"]), c)
             if key == "mood": return "calm" if s["jumpy"] < 0.7 else "jumpy" if s["jumpy"] > 1.4 else "normal"
             return ("up " if s["m5"] >= 0 else "down ") + dollars(abs(s["m5"] * s["index"]), c)
         return cell
     clock = f"{int(max(0, max(left))) // 60}:{int(max(0, max(left))) % 60:02d}" if left else "--"
     top = [f"KALSHI BOTS - PAPER ONLY{when(now):>32}", LINE, f"{'Ends in ' + clock:<14}" + "".join(f"{c:>14}" for c in COINS), row("Price", see("price")), row("vs target", see("lead")),
            "CHANCE IT FINISHES HIGHER (YES)", row("  Learner", see("learner")), row("  Formula", see("model")), row("  Kalshi", see("kalshi"))]
-    guess = ["LEARNER'S PREDICTION FOR THIS WINDOW", row("  Call", see("call")), row("  Likely low", see("low")), row("  Likely high", see("high"))]
+    guess = ["CALL FOR THIS WINDOW (locks at 5 min left)", row("  Learner", see("call"))]
     think = ["WHAT THE LEARNERS ARE THINKING", row("  Kalshi is", see("gap")), row("  Mood", see("mood")), row("  Last 5 min", see("last"))]
     g = {c: fs[c]["grade"] for c in COINS}; bets = {c: [t for t in fs[c]["trades"] if t["kind"] == "bet" and t["status"] == "settled"] for c in COINS}
     score = ["SCORE (average miss, lower is better)", *[row(f"  {k}", lambda c, k=k: f"{g[c]['miss'][k]:.3f}" if g[c] else "--") for k in ODDS],
@@ -190,11 +187,20 @@ def everything(now, height=999):
             x = done[c][i]; p = num(x["learner"])
             return "--" if p is None else call(p) + (" +" if (p >= 0.5) == (x["result"] == "yes") else " -")
         return cell
-    last = ["LAST 5 CALLS, 5 min left (+ right, - wrong)", *[row(f"  {['Newest', '2nd', '3rd', '4th', '5th'][i]}", past(i)) for i in range(5)]]
+    last = ["LAST 5 CALLS (+ right, - wrong)", *[row(f"  {['Newest', '2nd', '3rd', '4th', '5th'][i]}", past(i)) for i in range(5)]]
     study = ["LEARNERS LAST STUDIED", *[f"  {c}  " + (when(dt.datetime.fromisoformat(fs[c]["hist"][-1]["trained"]).timestamp()) if fs[c]["hist"] else "not yet") for c in COINS]]
     try: st = json.load(open(LINK)); link = ["GITHUB LINK", "  " + str(st.get("note", "on"))[:56]]
     except (OSError, ValueError): link = ["GITHUB LINK", "  Not set up yet."]
     return fit(top, [guess, think, play, score, last, study, link], ["Up close: bots btc, bots eth, bots sol. Ctrl+C closes."], height, "bots once")
+
+
+def locked(coin, s):
+    """The learner's call the moment 5 minutes are left, the same one the last-5 list grades. It never changes after that."""
+    k = calls.get(coin)
+    if not k or k["window"] != s["ticker"]: k = calls[coin] = dict(window=s["ticker"], left=None, call=None)
+    if k["call"] is None and k["left"] is not None and k["left"] > 300 >= s["left"] > 290 and s["learner"] is not None: k["call"] = call(s["learner"])
+    if s["left"] > 300 or k["call"] is None: k["left"] = s["left"] if s["left"] > 300 else k["left"]
+    return k["call"] or ("at 5:00" if s["left"] > 300 else "not seen")
 
 
 def files_rain(now):

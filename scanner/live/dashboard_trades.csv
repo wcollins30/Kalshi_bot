@@ -2790,3 +2790,5 @@ Favorite rule,Trump approval,2026-12-29T18:03,,KXTRUMPAPPROVE-26DEC30-A38.1,"Wil
 Favorite rule,Trump approval,2026-12-29T18:17,,KXTRUMPAPPROVE-26DEC30-U37.5,"Will Trump's RCP approval average be below 37.5 on Dec 30, 2026?",NO,NO,0.98,10,9.82,23.7,open,,,
 Favorite rule,Trump approval,2026-12-29T18:17,,KXTRUMPAPPROVE-26DEC30-E37.6,"Will Trump's RCP approval average be exactly 37.6 on Dec 30, 2026?",NO,NO,0.92,10,9.26,23.7,open,,,
 Favorite rule,Trump approval,2026-12-29T18:17,,KXTRUMPAPPROVE-26DEC30-E37.5,"Will Trump's RCP approval average be exactly 37.5 on Dec 30, 2026?",NO,NO,0.97,10,9.73,23.7,open,,,
+Gas trader,Gas state change,2026-12-29T19:16,,KXAAAGASCDMN-26DEC30-LD,:: $3.0188/gal or less,NO,NO,0.91,10,9.16,,open,,,
+Gas trader,Gas state change,2026-12-29T19:16,,KXAAAGASCDTX-26DEC30-LD,:: $2.9192/gal or less,NO,NO,0.98,10,9.82,,open,,,

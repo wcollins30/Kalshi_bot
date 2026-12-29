@@ -2801,3 +2801,5 @@ Gas trader,Gas state change,2026-12-29T20:01,,KXAAAGASCDOK-26DEC30-SI,:: $2.8376
 Polymarket favorite,Polymarket: sports v3,2026-12-29T20:02,,7830989,Nets vs. Trail Blazers,1,Trail Blazers,0.77,12,9.38,7.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T20:02,,7830996,76ers vs. Kings,0,76ers,0.78,12,9.49,7.0,open,,,
 Gas trader,Gas state change,2026-12-29T20:31,,KXAAAGASCDVT-26DEC30-SI,:: $3.5354 to below $3.5454/gal,NO,NO,0.96,10,9.63,,open,,,
+Gas trader,Gas state change,2026-12-29T21:01,,KXAAAGASCDLA-26DEC30-LD,:: $2.9677/gal or less,NO,NO,0.96,10,9.63,,open,,,
+Gas trader,Gas state change,2026-12-29T21:01,,KXAAAGASCDMT-26DEC30-LI,:: $3.2987/gal or more,NO,NO,0.97,10,9.73,,open,,,

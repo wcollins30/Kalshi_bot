@@ -1,1 +1,4 @@
 opened,ticker,kind,side,price,model_chance,edge,secs_left,strike,index_est,sigma,yes_bid,yes_ask,qty,contracts,fee,cost,status,result,pnl,settled
+2026-12-29T19:52:39+00:00,KXETH15M-26DEC291500-00,missed,NO,0.051,0.1045,0.0501,441,1523.58,1526.299,0.10621,0.949,0.95,50.13,196,0.67,10.67,settled,yes,-10.67,2026-12-29T20:00:14+00:00
+2026-12-29T20:01:34+00:00,KXETH15M-26DEC291515-15,missed,YES,0.41,0.5437,0.1166,806,1529.41,1529.785,0.12772,0.41,0.42,2274.11,24,0.41,10.25,open,,,
+2026-12-29T20:09:28+00:00,KXETH15M-26DEC291515-15,bet,NO,0.12,0.1942,0.0667,332,1529.41,1531.255,0.12627,0.88,0.89,840.8,83,0.62,10.58,open,,,

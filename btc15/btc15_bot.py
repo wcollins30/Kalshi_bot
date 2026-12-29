@@ -19,7 +19,8 @@ still there on the next look, about a second later. The first miss in each marke
 Files in the data folder (branch btc15-data): btc15_trades.csv, btc15_summary.md, checks/DATE.csv (model vs market odds
 at fixed times in every window, the real test of the model). raw/ holds every second and stays on the server.
 
-A second model that learns (learner.py) writes its own odds next to these once per check. It never bets and never changes
+A second model that learns (learner.py) works out its own odds every second too, and they are
+saved beside the formula's and Kalshi's. It never bets and never changes
 the formula or the bets above; if it breaks, this bot carries on without it."""
 import collections, concurrent.futures as cf, csv, datetime as dt, glob, gzip, http.client, io, json, math, os, socket
 import subprocess, sys, threading, time, traceback
@@ -46,7 +47,7 @@ FIELDS = ["opened", "ticker", "kind", "side", "price", "model_chance", "edge", "
           "yes_bid", "yes_ask", "qty", "contracts", "fee", "cost", "status", "result", "pnl", "settled"]
 CHECK_FIELDS = ["ticker", "open", "secs_left", "model", "yes_bid", "yes_ask", "learner", "lead", "ms5", "ms15", "ms60", "ms240", "ms1440",
                 "m1", "m5", "m15", "result"]
-RAW_FIELDS = ["time", "ticker", "secs_left", "coinbase", "bitstamp", "index_est", "model", "yes_bid", "yes_bid_qty", "yes_ask", "yes_ask_qty"]
+RAW_FIELDS = ["time", "ticker", "secs_left", "coinbase", "bitstamp", "index_est", "model", "learner", "yes_bid", "yes_bid_qty", "yes_ask", "yes_ask_qty"]
 
 
 def log(*a):
@@ -291,7 +292,7 @@ def still_alive():
 class Learner:
     """Keeps a day of one-minute prices, refits once a day in a separate low-priority process, and gives its odds."""
     def __init__(self):
-        self.minutes, self.weights, self.loaded, self.job, self.next_fit = {}, None, 0, None, time.time() + 60
+        self.minutes, self.weights, self.loaded, self.job, self.next_fit = {}, None, 0, None, time.time() + 60; self.last_err = 0
 
     def forever(self):
         while True:
@@ -341,7 +342,9 @@ class Learner:
                        **{k: f"{v:.8f}" for k, v in zip(("m1", "m5", "m15"), back)})
             if self.weights: out["learner"] = round(learner.odds(self.weights, secs_left, lead, ms, back, now)[0], 4)
             return out
-        except Exception as ex: log(f"learner check problem, betting not affected: {type(ex).__name__} {ex}"); return {}
+        except Exception as ex:
+            if now - self.last_err >= 60: self.last_err = now; log(f"learner check problem, betting not affected: {type(ex).__name__} {ex}")
+            return {}
 
 
 # ---------------------------------------------------------------- the bot
@@ -441,14 +444,16 @@ class Bot:
         m = self.m; left = m["close"] - now; idx, sig, p = self.model(now)
         last = {k: q[-1][1] if q and now - q[-1][0] <= 3 else "" for k, q in self.prices.items()}
         r = lambda x, n: "" if x is None else round(x, n)
-        m["raw"].append([round(now, 2), m["ticker"], round(left, 1), last["coinbase"], last["bitstamp"], r(idx, 2), r(p, 4), *(book or ["", "", "", ""])])
+        # the learner was never trained inside the final minute, so it stays silent there
+        seen = self.learner.think(left, idx, m["strike"], self.prices["coinbase"], now) if idx is not None and left >= 58 else {}
+        m["raw"].append([round(now, 2), m["ticker"], round(left, 1), last["coinbase"], last["bitstamp"], r(idx, 2), r(p, 4), seen.get("learner", ""), *(book or ["", "", "", ""])])
         before, m["left"] = m["left"], left
         if p is not None and book and before is not None:
             for mark in CHECK_AT:
                 if before > mark >= left and before - left < 10:
                     row = dict.fromkeys(CHECK_FIELDS, "")
                     row.update(ticker=m["ticker"], open=int(m["open"]), secs_left=mark, model=round(p, 4), yes_bid=book[0], yes_ask=book[2])
-                    if mark >= 60: row.update(self.learner.think(left, idx, m["strike"], self.prices["coinbase"], now))
+                    if mark >= 60: row.update(seen)
                     m["checks"].append(row)
         if self.pending:                                    # last second's order "arrives" now
             bet, sent, old_idx, old_sig = self.pending

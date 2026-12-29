@@ -1,13 +1,14 @@
 """Live dashboard. On the server type:  bots       everything on one screen (btc does the same)
                                      bots eth   one coin up close: btc, eth or sol
 Ctrl+C closes it; the bots keep running.
-Read-only: it shows what the bots save and can't change anything."""
-import csv, datetime as dt, glob, json, os, shutil, sys, time
+Read-only: it shows what the bots save and can't change anything. While open, it also looks up current prices for open
+no-rain bets once a minute (public Kalshi prices, no key)."""
+import csv, datetime as dt, glob, json, math, os, shutil, sys, threading, time, urllib.request
 from zoneinfo import ZoneInfo
 
 HOME = os.environ.get("BOTS_HOME", "/home/bot"); LINK = os.environ.get("LINK_STATE", "/var/lib/kalshi-link/state.json")
 COINS = ("BTC", "ETH", "SOL"); FULL = dict(BTC="Bitcoin", ETH="Ethereum", SOL="Solana")
-LINE = "-" * 46
+LINE = "-" * 50
 CENTRAL = ZoneInfo("America/Chicago")
 saved = {}
 
@@ -141,12 +142,55 @@ def one_coin(coin, now, height=999):
                [past_part(f["checks"]), score_part(f["grade"]), bets_part(f["trades"]), study], ["Ctrl+C closes this. The bot keeps running."], height, f"bots {coin.lower()} once")
 
 
+# ---------------------------------------------------------------- open bets
+
+KALSHI = os.environ.get("BOTS_KALSHI", "https://api.elections.kalshi.com/trade-api/v2")
+prices = {}                                                    # no-rain ticker -> what one contract could be sold for now
+
+
+def sell_now(t, bid):
+    """Profit if the bet were sold right now at the best offer, after the selling fee."""
+    c = int(t["contracts"]); return c * bid - math.ceil(0.07 * c * bid * (1 - bid) * 100 - 1e-9) / 100 - float(t["cost"])
+
+
+def look_up_rain():
+    """Beside the screen, so a slow answer never freezes it."""
+    while True:
+        for t in [t for t in files_rain(time.time()) if t["status"] == "open"][:40]:
+            try:
+                q = urllib.request.Request(f"{KALSHI}/markets/{t['ticker']}", headers={"User-Agent": "kalshi-paper-bot/screen"})
+                with urllib.request.urlopen(q, timeout=8) as a: prices[t["ticker"]] = num((json.load(a).get("market") or {}).get("no_bid_dollars"))
+            except (OSError, ValueError): pass
+            time.sleep(0.3)
+        time.sleep(60)
+
+
+def open_bets(now, ls, room=6):
+    line = lambda who, t, bid, wait: (f"  {who:<9}{t['side']:<4}{float(t['price']) * 100:>3.0f}c  " + (f"now {bid * 100:>3.0f}c {money(sell_now(t, bid)):>9}" if bid is not None else wait),
+                                      None if bid is None else sell_now(t, bid))
+    coins, rain = [], []
+    for c in COINS:
+        for t in files(now, c)["trades"]:
+            if t["kind"] != "bet" or t["status"] != "open": continue
+            s = ls[c]; bid = None; here = s and s.get("ticker") == t["ticker"] and now - s["time"] <= 15
+            if here and s["yes_bid"] is not None: bid = s["yes_bid"] if t["side"] == "YES" else round(1 - s["yes_ask"], 4)
+            coins.append(line(c, t, bid, "no price" if here else "waiting for result"))
+    for t in files_rain(now):
+        if t["status"] == "open": rain.append(line("Rain " + t["ticker"].split("-")[-1][:4], t, prices.get(t["ticker"]), "looking up price"))
+    rain.sort(key=lambda x: (x[1] is None, x[1] or 0))              # worst first
+    every = coins + rain; known = [v for _, v in every if v is not None]
+    L = ["OPEN BETS (profit if sold right now)", *[x for x, _ in coins], *[x for x, _ in rain[:room]]]
+    if len(rain) > room: L.append(f"  ...and {len(rain) - room} more no-rain bets")
+    return L + ([f"  Total for {len(known)} of {len(every)}: {money(sum(known))}"] if every else ["  None right now."])
+
+
 # ---------------------------------------------------------------- everything on one screen
 
 def everything(now, height=999):
     fs = {c: files(now, c) for c in COINS}; ls = {c: live(c) for c in COINS}
     ok = {c: ls[c] is not None and now - ls[c]["time"] <= 90 for c in COINS}; left = [ls[c]["left"] - (now - ls[c]["time"]) for c in COINS if ok[c]]
-    row = lambda name, f: f"{name:<14}" + "".join(f"{f(c):>11}" for c in COINS)
+    row = lambda name, f: f"{name:<14}" + "".join(f"{f(c):>12}" for c in COINS)
+    kalshi = lambda s: None if s["yes_bid"] is None else (s["yes_bid"] + s["yes_ask"]) / 2
     def see(key):
         def cell(c):
             s = ls[c]
@@ -155,12 +199,26 @@ def everything(now, height=999):
             if s["index"] is None: return "waiting"
             if key == "price": return dollars(s["index"], c)
             if key == "lead": return dollars(s["index"] - s["strike"], c, True)
-            if key == "kalshi": return pct(None if s["yes_bid"] is None else (s["yes_bid"] + s["yes_ask"]) / 2).strip()
-            return pct(s[key]).strip()
+            if key == "kalshi": return pct(kalshi(s)).strip()
+            if key in ("learner", "model"): return pct(s[key]).strip()
+            if s["learner"] is None: return "quiet" if s["left"] < 60 and s["has_weights"] else "--"
+            if key == "gap":
+                if kalshi(s) is None: return "--"
+                d = round((kalshi(s) - s["learner"]) * 100); return "about right" if abs(d) < 3 else f"{abs(d)} too {'high' if d > 0 else 'low'}"
+            if key == "likely": return dollars(s["likely"], c)
+            if key == "mood": return "calm" if s["jumpy"] < 0.7 else "jumpy" if s["jumpy"] > 1.4 else "normal"
+            return ("up " if s["m5"] >= 0 else "down ") + dollars(abs(s["m5"] * s["index"]), c)
         return cell
     clock = f"{int(max(0, max(left))) // 60}:{int(max(0, max(left))) % 60:02d}" if left else "--"
-    top = [f"KALSHI BOTS - PAPER ONLY{when(now):>23}", LINE, f"This window ends in {clock}", row("", str), row("Price", see("price")), row("vs target", see("lead")),
+    top = [f"KALSHI BOTS - PAPER ONLY{when(now):>26}", LINE, f"{'Ends in ' + clock:<14}" + "".join(f"{c:>12}" for c in COINS), row("Price", see("price")), row("vs target", see("lead")),
            "CHANCE OF YES", row("  Learner", see("learner")), row("  Formula", see("model")), row("  Kalshi", see("kalshi"))]
+    think = ["WHAT THE LEARNERS ARE THINKING", row("  Kalshi is", see("gap")), row("  Normal move", see("likely")), row("  Mood", see("mood")), row("  Last 5 min", see("last"))]
+    g = {c: fs[c]["grade"] for c in COINS}; bets = {c: [t for t in fs[c]["trades"] if t["kind"] == "bet" and t["status"] == "settled"] for c in COINS}
+    score = ["SCORE (average miss, lower is better)", *[row(f"  {k}", lambda c, k=k: f"{g[c]['miss'][k]:.3f}" if g[c] else "--") for k in ODDS],
+             row("  Windows", lambda c: f"{g[c]['n'] if g[c] else 0:,}")]
+    rd = [t for t in files_rain(now) if t["status"] == "settled"]
+    play = ["FINISHED BETS (coin bets are the formula's)", row("  Won", lambda c: f"{sum(float(t['pnl']) > 0 for t in bets[c])} of {len(bets[c])}"),
+            row("  Profit", lambda c: money(sum(float(t["pnl"]) for t in bets[c]))), f"  No-rain: {sum(float(t['pnl']) > 0 for t in rd)} of {len(rd)} won, {money(sum(float(t['pnl']) for t in rd))}"]
     done = {c: [x for x in fs[c]["checks"] if x["secs_left"] == "300" and x["result"] in ("yes", "no")][-5:][::-1] for c in COINS}
     def past(i):
         def cell(c):
@@ -168,19 +226,11 @@ def everything(now, height=999):
             x = done[c][i]; p = num(x["learner"])
             return f"{pct(p).strip()} {x['result'].upper():<3}" + (" " if p is None else "+" if (p >= 0.5) == (x["result"] == "yes") else "x")
         return cell
-    last = ["LAST 5: learner's chance of YES, then result", *[row(f"  {['Newest', '2nd', '3rd', '4th', '5th'][i]}", past(i)) for i in range(5)], "  (+ leaned the right way, x leaned wrong)"]
-    g = {c: fs[c]["grade"] for c in COINS}; bets = {c: [t for t in fs[c]["trades"] if t["kind"] == "bet"] for c in COINS}
-    fin = {c: [t for t in bets[c] if t["status"] == "settled"] for c in COINS}
-    score = ["SCORE: average miss, lower is better", *[row(f"  {k}", lambda c, k=k: f"{g[c]['miss'][k]:.3f}" if g[c] else "--") for k in ODDS],
-             row("  Best so far", lambda c: min(g[c]["miss"], key=g[c]["miss"].get) if g[c] else "--"), row("  Windows", lambda c: f"{g[c]['n'] if g[c] else 0:,}")]
-    play = ["PRETEND BETS (made by the formula)", row("  Won", lambda c: f"{sum(float(t['pnl']) > 0 for t in fin[c])} of {len(fin[c])}"),
-            row("  Profit", lambda c: money(sum(float(t["pnl"]) for t in fin[c]))), row("  Open", lambda c: str(len(bets[c]) - len(fin[c])))]
-    rain = files_rain(now); rd = [t for t in rain if t["status"] == "settled"]
-    wet = ["NO-RAIN BOT", f"  {len(rd)} finished, {sum(float(t['pnl']) > 0 for t in rd)} won, {money(sum(float(t['pnl']) for t in rd))}. {len(rain) - len(rd)} open."]
+    last = ["LAST 5: learner's odds, result (+ right, x wrong)", *[row(f"  {['Newest', '2nd', '3rd', '4th', '5th'][i]}", past(i)) for i in range(5)]]
     study = ["LEARNERS LAST STUDIED", *[f"  {c}  " + (when(dt.datetime.fromisoformat(fs[c]["hist"][-1]["trained"]).timestamp()) if fs[c]["hist"] else "not yet") for c in COINS]]
     try: st = json.load(open(LINK)); link = ["GITHUB LINK", "  " + str(st.get("note", "on"))[:56]]
     except (OSError, ValueError): link = ["GITHUB LINK", "  Not set up yet."]
-    return fit(top, [score, play, last, wet, study, link], ["Up close: bots btc, bots eth, bots sol", "Ctrl+C closes this. The bots keep running."], height, "bots once")
+    return fit(top, [think, open_bets(now, ls, 6 if height > 40 else 3), play, score, last, study, link], ["Up close: bots btc, bots eth, bots sol. Ctrl+C closes."], height, "bots once")
 
 
 def files_rain(now):
@@ -191,7 +241,10 @@ def files_rain(now):
 
 if __name__ == "__main__":
     pick = [a.upper() for a in sys.argv[1:] if a.upper() in COINS]; show = (lambda *a: one_coin(pick[0], *a)) if pick else everything
-    if "once" in sys.argv: print(show(time.time())); sys.exit()
+    if not pick: threading.Thread(target=look_up_rain, daemon=True).start()
+    if "once" in sys.argv:
+        if not pick: time.sleep(min(15, 1 + 0.6 * sum(t["status"] == "open" for t in files_rain(time.time()))))    # give the prices a moment
+        print(show(time.time())); sys.exit()
     try:
         while True:
             print("\033[H\033[2J" + show(time.time(), shutil.get_terminal_size((80, 24)).lines), flush=True); time.sleep(1)

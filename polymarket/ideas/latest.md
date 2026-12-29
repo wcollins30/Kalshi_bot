@@ -1,4 +1,4 @@
-# Polymarket idea scan — 2026-12-29 19:31 UTC
+# Polymarket idea scan — 2026-12-29 19:37 UTC
 
 1729 events, 7291 open markets (politics, elections, world). Candidates only: each needs research before it's a bet.
 
@@ -11,7 +11,7 @@
 | Will the Bharatiya Janata Party (BJP) win the most seats in the next Kolkata municipal ele | YES | 89c | 4c | 2 | $16,004 | $34 | -8c |
 | Cuba nationwide internet/power outage by December 31? | NO | 95c | 3c | 2 | $11,146 | $1,707 | +0c |
 | Will Belgium recognize Palestine before 2027? | NO | 98c | 2c | 2 | $25,038 | $0 | -4c |
-| Will Israel strike 4 countries in 2026? | YES | 96c | 2c | 2 | $28,988 | $433 | -3c |
+| Will Israel strike 4 countries in 2026? | YES | 96c | 2c | 2 | $28,962 | $433 | -3c |
 | Miguel Díaz-Canel out as President of Cuba by December 31? | NO | 98c | 1c | 2 | $49,430 | $66,052 | -5c |
 | US strike on Mexico by December 31? | NO | 98c | 2c | 2 | $34,126 | $3,403 | +2c |
 | Will Russia enter Khatnie by December 31, 2026? | NO | 97c | 2c | 2 | $3,324 | $0 | -3c |
@@ -20,7 +20,7 @@
 | Copper cable hit with Sec. 232 tariffs by December 31, 2026? | NO | 98c | 4c | 2 | $7,498 | $0 | -3c |
 | US-Canada diplomatic agreement to lower tariffs by December 31? | NO | 98c | 2c | 2 | $11,605 | $58 | -0c |
 | FTC opens investigation into AI book destruction in 2026? | NO | 99c | 4c | 2 | $4,296 | $0 | -46c |
-| EU country expels Russian ambassador by December 31? | NO | 98c | 2c | 2 | $13,842 | $5 | -1c |
+| EU country expels Russian ambassador by December 31? | NO | 98c | 2c | 2 | $13,748 | $5 | -1c |
 | US x Yemen ceasefire continues through December 31? | YES | 96c | 1c | 2 | $3,428 | $52 | -2c |
 | Will another state ban or pause police use of Flock cameras by December 31? | NO | 97c | 4c | 2 | $4,831 | $22 | +0c |
 | Will SCOTUS accept the Mahmoud Khalil case by December 31, 2026? | NO | 99c | 3c | 2 | $7,870 | $0 | -4c |
@@ -28,12 +28,12 @@
 | Shapiro's Democratic nomination odds dip to 4% by December 31? | NO | 97c | 2c | 2 | $31,335 | $400 | -1c |
 | Newsom's Democratic nomination odds dip to 8% by December 31? | NO | 98c | 3c | 2 | $29,919 | $253 | -0c |
 | Carlson's Republican nomination odds hit 5% by December 31? | NO | 97c | 3c | 2 | $28,448 | $145 | -5c |
-| Najib Razak released from house arrest by December 31, 2026? | NO | 98c | 3c | 2 | $6,234 | $22 | -2c |
+| Najib Razak released from house arrest by December 31, 2026? | NO | 98c | 3c | 2 | $6,237 | $22 | -1c |
 | Next Russia-Ukraine senior diplomatic meeting by December 31, 2026? | NO | 91c | 4c | 2 | $18,016 | $23,992 | -1c |
 | DOJ criminally charges Megaspeed by December 31, 2026? | NO | 98c | 2c | 2 | $6,973 | $0 | -17c |
 | Nvidia hit with a BIS export-control penalty by December 31, 2026? | NO | 98c | 2c | 2 | $15,671 | $0 | +0c |
 | Will Trump speak to Jensen Huang by December 31? | NO | 95c | 2c | 2 | $13,773 | $60 | -6c |
-| Russian missile or drone impact in an EU country by December 31, 2026? | NO | 89c | 2c | 2 | $5,854 | $4,637 | +1c |
+| Russian missile or drone impact in an EU country by December 31, 2026? | NO | 89c | 2c | 2 | $7,537 | $4,637 | +1c |
 | Military action against Saudi Oil Pipeline (East-West) by December 31? | NO | 95c | 1c | 2 | $8,969 | $1,003 | -8c |
 | US x Iran effective ceasefire continues through December 31, 2026? | YES | 95c | 2c | 2 | $36,558 | $90,710 | +23c |
 | Will Donald Trump publicly insult Greg Abbott by December 31, 2026? | NO | 96c | 3c | 2 | $4,906 | $0 | -0c |
@@ -74,30 +74,31 @@
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | 96c | +23c | +55c | $10,928 | 17.4 |
 | Will the US strike 9 countries in 2026? | 98c | +2c | +91c | $16,355 | 2.4 |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 30-35%? | 99c | -0c | +92c | $2,321 | -1.6 |
-| Will CXMT be removed from Chinese Military Companies list by June 30, 2027? | 99c | +0c | +74c | $1,876 | 183.4 |
+| Will CXMT be removed from Chinese Military Companies list by June 30, 2027? | 99c | +0c | +74c | $1,876 | 183.3 |
 | U.S. anti-cartel operation outside of the U.S. by December 31, 2026? | 18c | -20c | -17c | $1,714 | 2.4 |
 | Will Elon Musk post 65-89 tweets from December 28 to December 30, 2026? | 58c | +24c | +0c | $15,149 | 0.9 |
 | Will Trump not sign the chip export bill by January 8? | 96c | +1c | +45c | $4,084 | 10.4 |
-| Houthis capture Taiz city by March 31, 2027? | 80c | +5c | +35c | $4,113 | 92.4 |
+| Houthis capture Taiz city by March 31, 2027? | 80c | +5c | +35c | $4,113 | 92.3 |
 | Houthis capture Taiz city by January 31, 2027? | 68c | +0c | +44c | $9,931 | 33.4 |
-| Russia x Ukraine major prisoner exchange by December 31, 2026? | 99c | +5c | +31c | $15,211 | 2.4 |
+| Russia x Ukraine major prisoner exchange by December 31, 2026? | 99c | +5c | +31c | $15,209 | 2.4 |
 | Will Elon Musk post 280-299 tweets from December 25 to January 1, 2027? | 26c | +10c | +18c | $6,574 | 2.9 |
 | Democratic 2028 presidential odds 68-70% on January 1? | 64c | +18c | +0c | $2,727 | 2.9 |
-| US federally charges Cuba leader Miguel Diaz-Canel by June 30, 2027? | 45c | +12c | +10c | $1,364 | 183.4 |
-| Will Moonshot AI be added to the Chinese Military Companies list by June 30, 2027? | 14c | -13c | -8c | $4,109 | 183.4 |
+| US federally charges Cuba leader Miguel Diaz-Canel by June 30, 2027? | 45c | +12c | +10c | $1,364 | 183.3 |
+| Will the Bank of Japan increase the uncollateralized overnight call rate by 25 bps at the  | 73c | +7c | +22c | $1,139 | 79.2 |
+| Will Moonshot AI be added to the Chinese Military Companies list by June 30, 2027? | 14c | -13c | -8c | $4,109 | 183.3 |
 | Will the Bank of Japan make no change to the uncollateralized overnight call rate at the M | 24c | -6c | -23c | $2,540 | 79.2 |
 | Next Russia-Ukraine senior diplomatic meeting by January 31, 2027? | 56c | +11c | +12c | $2,568 | 33.4 |
-| Will Aleksandar Baucal be the next Serbian Minister of Foreign Affairs? | 44c | +2c | +30c | $2,051 | 92.4 |
-| Will John Whitmire win the 2027 Houston mayoral election? | 57c | +10c | +12c | $3,543 | 308.4 |
+| Will Aleksandar Baucal be the next Serbian Minister of Foreign Affairs? | 44c | +2c | +30c | $2,051 | 92.3 |
+| Will John Whitmire win the 2027 Houston mayoral election? | 57c | +10c | +12c | $3,543 | 308.3 |
 | Will Russia and Ukraine hold any diplomatic meeting by December 31, 2026? | 97c | +2c | +29c | $12,553 | 2.4 |
 | EU country blames Russia for new sabotage attack by December 31, 2026? | 26c | +12c | +8c | $8,732 | 2.4 |
 | Will Radomir Saičić receive between 80% and 85% of the vote in the first round of the 2026 | 1c | -1c | -29c | $8,308 | -1.8 |
 | US x Iran effective ceasefire continues through December 31, 2026? | 94c | +4c | +23c | $90,710 | 2.4 |
-| Russia x Ukraine prisoner exchange by December 31, 2026? | 98c | +1c | +28c | $12,595 | 2.4 |
+| Russia x Ukraine prisoner exchange by December 31, 2026? | 98c | +1c | +28c | $12,575 | 2.4 |
 | US x Cuba diplomatic meeting by January 31, 2027? | 26c | -14c | -2c | $2,464 | 33.4 |
 | US x Iran effective ceasefire continues through January 8, 2027? | 78c | +4c | +21c | $37,261 | 10.4 |
 | Will at least 10 ships transit the Strait of Hormuz on any day by January 31, 2027? | 22c | -13c | +0c | $1,833 | 33.4 |
-| Will Sheikh Hasina return to Bangladesh by March 31, 2027? | 14c | +0c | -23c | $1,984 | 92.4 |
+| Will Sheikh Hasina return to Bangladesh by March 31, 2027? | 14c | +0c | -23c | $1,984 | 92.3 |
 
 ## 3. Multi-candidate markets whose prices don't add to $1
 

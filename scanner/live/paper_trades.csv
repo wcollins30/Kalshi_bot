@@ -818,3 +818,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-29T05:02:01+00:00,KXRAIN,KXRAIN-26DEC29,KXRAIN-26DEC29-NYC,"Will it rain in New York City on Dec 29, 2026?",YES,0.72,13,0.19,9.55,25.0,0.02,24.0,open,,,,45,0.4,47,54
 2026-12-29T05:02:01+00:00,KXRAIN,KXRAIN-26DEC29,KXRAIN-26DEC29-LEX,"Will it rain in Lexington on Dec 29, 2026?",NO,0.94,10,0.04,9.44,602.0,0.01,24.0,open,,,,7,0.0,13,10
 2026-12-29T05:02:01+00:00,KXRAIN,KXRAIN-26DEC29,KXRAIN-26DEC29-DC,"Will it rain in Washington DC on Dec 29, 2026?",YES,0.86,11,0.1,9.56,90.0,0.01,24.0,open,,,,66,1.5,65,65
+2026-12-29T05:17:01+00:00,KXRAIN,KXRAIN-26DEC29,KXRAIN-26DEC29-EWR,"Will it rain in Newark on Dec 29, 2026?",NO,0.78,12,0.15,9.51,81.58,0.02,23.7,open,,,,26,0.0,46,69

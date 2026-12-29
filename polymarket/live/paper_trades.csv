@@ -1491,7 +1491,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2026-12-28T19:32:33+00:00,7826861,Duke vs. Arizona,Spread: Arizona (-0.5),sports v3,sports_fees_v3,0,Arizona,0.83,12,0.102,10.06,130.19,0.05,2.5,0,settled,Arizona,1.94,2026-12-29T03:47:25+00:00
 2026-12-28T20:02:32+00:00,7826880,Duke vs. Arizona,Duke vs. Arizona: O/U 31.5,sports v3,sports_fees_v3,0,Over,0.94,10,0.03,9.43,16196.04,0.01,2.0,2632,settled,Over,0.57,2026-12-29T03:47:25+00:00
 2026-12-28T20:32:34+00:00,7826860,Duke vs. Arizona,Spread: Duke (-0.5),sports v3,sports_fees_v3,1,Arizona,0.83,12,0.102,10.06,307.56,0.05,1.5,0,settled,Arizona,1.94,2026-12-29T03:47:25+00:00
-2026-12-28T21:02:33+00:00,7830186,Virginia Cavaliers vs. Clemson Tigers,Virginia Cavaliers vs. Clemson Tigers,sports v3,sports_fees_v3,0,Virginia Cavaliers,0.84,11,0.088,9.33,384.869525,0.01,20.0,569,open,,,
+2026-12-28T21:02:33+00:00,7830186,Virginia Cavaliers vs. Clemson Tigers,Virginia Cavaliers vs. Clemson Tigers,sports v3,sports_fees_v3,0,Virginia Cavaliers,0.84,11,0.088,9.33,384.869525,0.01,20.0,569,settled,Virginia Cavaliers,1.67,2026-12-29T21:17:21+00:00
 2026-12-28T21:02:33+00:00,7830470,Mount St. Mary's Mountaineers vs. Marist Red Foxes (W),Mount St. Mary's Mountaineers vs. Marist Red Foxes (W),sports v3,sports_fees_v3,1,Marist Red Foxes,0.86,11,0.077,9.54,17.86,0.03,22.0,0,open,,,
 2026-12-28T21:02:33+00:00,7830532,Howard Bison vs. Chicago State Cougars (W),Howard Bison vs. Chicago State Cougars (W),sports v3,sports_fees_v3,0,Howard Bison,0.98,10,0.01,9.81,100.0,0.029,22.0,0,open,,,
 2026-12-28T21:02:33+00:00,7830559,USC Trojans vs. Wisconsin Badgers (W),USC Trojans vs. Wisconsin Badgers (W),sports v3,sports_fees_v3,0,USC Trojans,0.95,10,0.025,9.53,229.94,0.02,23.0,0,open,,,

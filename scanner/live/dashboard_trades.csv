@@ -2682,7 +2682,7 @@ Gas trader,Gas state change,2026-12-28T20:16,2026-12-29T11:01,KXAAAGASCDNM-26DEC
 Polymarket favorite,Polymarket: sports v3,2026-12-28T20:32,2026-12-29T03:47,7826860,Spread: Duke (-0.5),1,Arizona,0.83,12,10.06,1.5,settled,Arizona,1,1.94
 Gas trader,Gas state change,2026-12-28T20:46,2026-12-29T11:46,KXAAAGASCDAR-26DEC29-LI,:: $2.9063/gal or more,NO,NO,0.9,11,9.97,,settled,no,1,1.03
 Gas trader,Gas state change,2026-12-28T20:46,2026-12-29T11:16,KXAAAGASCDOH-26DEC29-SD,:: Above $2.7678 through $2.7778/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
-Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7830186,Virginia Cavaliers vs. Clemson Tigers,0,Virginia Cavaliers,0.84,11,9.33,20.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,2026-12-29T21:17,7830186,Virginia Cavaliers vs. Clemson Tigers,0,Virginia Cavaliers,0.84,11,9.33,20.0,settled,Virginia Cavaliers,1,1.67
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7830470,Mount St. Mary's Mountaineers vs. Marist Red Foxes (W),1,Marist Red Foxes,0.86,11,9.54,22.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7830532,Howard Bison vs. Chicago State Cougars (W),0,Howard Bison,0.98,10,9.81,22.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7830559,USC Trojans vs. Wisconsin Badgers (W),0,USC Trojans,0.95,10,9.53,23.0,open,,,
@@ -2803,3 +2803,4 @@ Polymarket favorite,Polymarket: sports v3,2026-12-29T20:02,,7830996,76ers vs. Ki
 Gas trader,Gas state change,2026-12-29T20:31,,KXAAAGASCDVT-26DEC30-SI,:: $3.5354 to below $3.5454/gal,NO,NO,0.96,10,9.63,,open,,,
 Gas trader,Gas state change,2026-12-29T21:01,,KXAAAGASCDLA-26DEC30-LD,:: $2.9677/gal or less,NO,NO,0.96,10,9.63,,open,,,
 Gas trader,Gas state change,2026-12-29T21:01,,KXAAAGASCDMT-26DEC30-LI,:: $3.2987/gal or more,NO,NO,0.97,10,9.73,,open,,,
+Gas trader,Gas state change,2026-12-29T21:16,,KXAAAGASCDFL-26DEC30-SI,:: $3.2663 to below $3.2763/gal,NO,NO,0.98,10,9.82,,open,,,

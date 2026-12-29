@@ -15,6 +15,8 @@ SUMMARY = os.path.join(H, "live", "paper_summary.md")
 FIELDS = ["opened", "market_id", "event", "question", "category", "fee_type", "side", "outcome", "price", "shares", "fee",
           "cost", "qty_at_price", "spread", "hours_left", "volume24h", "status", "result", "pnl", "settled"]
 STAKE, MAX_GAP = 10.0, 0.05
+# No NEW bets from Jan 1, 2027 (midnight ET; Will, Dec 29 2026). Open bets still settle and old results stay.
+NO_NEW_BETS_FROM = dt.datetime(2027, 1, 1, 5, tzinfo=dt.timezone.utc)
 CRYPTO = re.compile(r"\b(up or down|bitcoin|btc|ethereum|eth|solana|sol|xrp|dogecoin|doge|crypto)\b", re.I)
 S = requests.Session(); S.headers["User-Agent"] = "polymarket-research/0.1 (paper study)"
 
@@ -138,7 +140,7 @@ def summary(led, now):
 
 def main():
     now = dt.datetime.now(dt.timezone.utc)
-    led = ledger(); n_set = settle(led, now); new = open_new(led, now); led += new
+    led = ledger(); n_set = settle(led, now); new = open_new(led, now) if now < NO_NEW_BETS_FROM else []; led += new
     os.makedirs(os.path.dirname(LEDGER), exist_ok=True)
     with open(LEDGER, "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=FIELDS); w.writeheader(); w.writerows(led)

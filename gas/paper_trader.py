@@ -25,6 +25,8 @@ import weather_backtest as wb  # noqa: E402
 ET = ZoneInfo("America/New_York")
 STAKE = 10.0
 MAX_SPREAD = 0.05
+# No NEW daily national gas bets from Jan 1, 2027 (Will, Dec 29 2026). Open bets still settle and old results stay.
+DAILY_NATIONAL_ENDS = dt.date(2027, 1, 1)
 LEDGER = os.path.join(HERE, "live", "paper_trades.csv")
 FIELDS = ["opened", "strategy", "series", "event", "ticker", "subtitle", "side", "price", "contracts", "fee", "cost",
           "qty_at_price", "spread", "status", "result", "pnl", "settled"]
@@ -47,7 +49,7 @@ def rule_for(series: str, event: str, now_et: dt.datetime):
     h = now_et.hour
     if series == "KXAAAGASW":
         return ("weekly_last24h", 0.70)
-    if series == "KXAAAGASD" and 17 <= h <= 21:
+    if series == "KXAAAGASD" and 17 <= h <= 21 and now_et.date() < DAILY_NATIONAL_ENDS:
         return ("daily_evening", 0.70)
     if series.startswith("KXAAAGASCD") and 14 <= h <= 16:
         return ("state_change_12h", 0.90)

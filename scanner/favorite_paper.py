@@ -16,6 +16,9 @@ LEDGER = os.path.join(H, "live", "paper_trades.csv")
 FIELDS = ["opened", "series", "event", "ticker", "title", "side", "price", "contracts", "fee", "cost", "qty_at_price", "spread",
           "hours_left", "status", "result", "pnl", "settled", "fc_pop", "fc_mm", "nws_pop", "nws_hr_pop"]
 STAKE, MAX_GAP = 10.0, 0.05
+# No NEW bets on these from Jan 1, 2027 (midnight ET; Will, Dec 29 2026). Open bets still settle and old results stay.
+JAN1 = dt.datetime(2027, 1, 1, 5, tzinfo=dt.timezone.utc)
+NO_NEW_BETS_FROM = {"KXDIESELD": JAN1, "KXTRUMPAPPROVE": JAN1}
 
 def ledger():
     return list(csv.DictReader(open(LEDGER))) if os.path.exists(LEDGER) else []
@@ -35,6 +38,7 @@ def main():
     # open
     new = []
     for s in series:
+        if s in NO_NEW_BETS_FROM and now >= NO_NEW_BETS_FROM[s]: continue
         res = wb.kalshi("/markets", {"series_ticker": s, "status": "open", "limit": 1000})
         for m in (res or {}).get("markets", []) if res and "__error__" not in res else []:
             if m["ticker"] in have: continue

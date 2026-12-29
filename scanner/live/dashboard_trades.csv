@@ -2683,8 +2683,8 @@ Polymarket favorite,Polymarket: sports v3,2026-12-28T20:32,2026-12-29T03:47,7826
 Gas trader,Gas state change,2026-12-28T20:46,2026-12-29T11:46,KXAAAGASCDAR-26DEC29-LI,:: $2.9063/gal or more,NO,NO,0.9,11,9.97,,settled,no,1,1.03
 Gas trader,Gas state change,2026-12-28T20:46,2026-12-29T11:16,KXAAAGASCDOH-26DEC29-SD,:: Above $2.7678 through $2.7778/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,2026-12-29T21:17,7830186,Virginia Cavaliers vs. Clemson Tigers,0,Virginia Cavaliers,0.84,11,9.33,20.0,settled,Virginia Cavaliers,1,1.67
-Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7830470,Mount St. Mary's Mountaineers vs. Marist Red Foxes (W),1,Marist Red Foxes,0.86,11,9.54,22.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7830532,Howard Bison vs. Chicago State Cougars (W),0,Howard Bison,0.98,10,9.81,22.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,2026-12-29T23:17,7830470,Mount St. Mary's Mountaineers vs. Marist Red Foxes (W),1,Marist Red Foxes,0.86,11,9.54,22.0,settled,Marist Red Foxes,1,1.46
+Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,2026-12-29T23:17,7830532,Howard Bison vs. Chicago State Cougars (W),0,Howard Bison,0.98,10,9.81,22.0,settled,Howard Bison,1,0.19
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7830559,USC Trojans vs. Wisconsin Badgers (W),0,USC Trojans,0.95,10,9.53,23.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,2026-12-29T04:47,7842334,Spread: Giants (-1.5),1,Lions,0.78,12,9.49,4.2,settled,Lions,1,2.51
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,2026-12-29T04:47,7842336,Spread: Giants (-2.5),1,Lions,0.78,12,9.49,4.2,settled,Lions,1,2.51
@@ -2701,7 +2701,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-28T21:17,2026-12-29T04:02,7808
 Favorite rule,Trump approval,2026-12-28T21:32,2026-12-29T18:03,KXTRUMPAPPROVE-26DEC29-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 29, 2026?",NO,NO,0.93,10,9.35,20.4,settled,no,1,0.65
 Favorite rule,Trump approval,2026-12-28T21:32,2026-12-29T18:03,KXTRUMPAPPROVE-26DEC29-E37.4,"Will Trump's RCP approval average be exactly 37.4 on Dec 29, 2026?",NO,NO,0.98,10,9.82,20.4,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-28T21:32,2026-12-29T18:03,KXTRUMPAPPROVE-26DEC29-A38.0,"Will Trump's RCP approval average be above 38.0 on Dec 29, 2026?",NO,NO,0.96,10,9.63,20.4,settled,no,1,0.37
-Polymarket favorite,Polymarket: sports v3,2026-12-28T21:32,,7830213,Stonehill Skyhawks vs. Dartmouth Big Green,1,Dartmouth Big Green,0.78,12,9.49,21.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-28T21:32,2026-12-29T23:17,7830213,Stonehill Skyhawks vs. Dartmouth Big Green,1,Dartmouth Big Green,0.78,12,9.49,21.5,settled,Stonehill Skyhawks,0,-9.49
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:32,2026-12-29T04:47,7842358,Spread: Giants (-14.5),1,Lions,0.969,10,9.71,3.7,settled,Lions,1,0.29
 Gas trader,Gas state change,2026-12-28T21:46,2026-12-29T11:46,KXAAAGASCDPA-26DEC29-LD,:: $3.5797/gal or less,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Favorite rule,Trump approval,2026-12-28T21:47,2026-12-29T18:03,KXTRUMPAPPROVE-26DEC29-E37.9,"Will Trump's RCP approval average be exactly 37.9 on Dec 29, 2026?",NO,NO,0.9,11,9.97,20.2,settled,no,1,1.03
@@ -2722,7 +2722,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-29T00:02,,7830491,Central Arka
 Polymarket favorite,Polymarket: sports v3,2026-12-29T00:02,,7830512,Oregon State Beavers vs. Columbia Lions (W),1,Columbia Lions,0.76,13,10.04,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T00:02,,7830566,Rutgers Scarlet Knights vs. Indiana Hoosiers (W),1,Indiana Hoosiers,0.81,12,9.83,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T00:02,,7830610,Murray State Racers vs. Southern Illinois Salukis (W),0,Murray State Racers,0.85,11,9.43,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-29T00:17,,7830185,Houston Christian Huskies vs. Oklahoma State Cowboys,1,Oklahoma State Cowboys,0.98,10,9.81,18.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-29T00:17,2026-12-29T23:17,7830185,Houston Christian Huskies vs. Oklahoma State Cowboys,1,Oklahoma State Cowboys,0.98,10,9.81,18.7,settled,Oklahoma State Cowboys,1,0.19
 Polymarket favorite,Polymarket: sports v3,2026-12-29T00:17,,7830544,Maryland Eastern Shore Hawks vs. Towson Tigers (W),1,Towson Tigers,0.91,10,9.14,19.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T00:17,,7830973,Clippers vs. Pacers,1,Pacers,0.71,14,10.14,23.7,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T00:17,2026-12-29T11:32,7848154,Will Melbourne Victory FC vs. Wellington Phoenix FC end in a draw?,NO,No,0.73,13,9.67,8.5,settled,No,1,3.33
@@ -2822,3 +2822,6 @@ Polymarket favorite,Polymarket: sports v3,2026-12-29T23:02,,7854462,Furman Palad
 Polymarket favorite,Polymarket: sports v3,2026-12-29T23:02,,7854800,High Point Panthers vs. Winthrop Eagles (W),0,High Point Panthers,0.8,12,9.72,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T23:02,,7854809,Dayton Flyers vs. George Mason Patriots (W),1,George Mason Patriots,0.77,12,9.38,18.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T23:02,,7871305,Will Brisbane Roar FC vs. Perth Glory FC end in a draw?,NO,No,0.75,13,9.91,9.6,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-29T23:17,,7854695,Holy Cross Crusaders vs. Army Black Knights (W),1,Army Black Knights,0.83,12,10.06,23.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-29T23:17,,7854839,Duquesne Dukes vs. Richmond Spiders (W),1,Richmond Spiders,0.87,11,9.64,23.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-29T23:17,,7871306,Will Perth Glory FC win on 2026-12-30?,NO,No,0.77,12,9.38,9.4,open,,,

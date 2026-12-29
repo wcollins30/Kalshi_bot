@@ -2609,7 +2609,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-27T23:02,2026-12-29T01:02,7808
 Polymarket favorite,Polymarket: sports v3,2026-12-27T23:02,2026-12-29T03:17,7808674,Syracuse Orange vs. Duke Blue Devils (W),1,Duke Blue Devils,0.95,10,9.53,24.0,settled,Duke Blue Devils,1,0.48
 Polymarket favorite,Polymarket: sports v3,2026-12-27T23:02,2026-12-29T01:02,7808706,Vermont Catamounts vs. Dartmouth Big Green (W),0,Vermont Catamounts,0.71,14,10.14,23.5,settled,Vermont Catamounts,1,3.86
 Polymarket favorite,Polymarket: culture,2026-12-27T23:32,2026-12-28T17:17,7298988,"Will ""Werwulf"" score at least 80 on the Rotten Tomatoes Tomatometer?",YES,Yes,0.953,10,9.53,15.5,settled,Yes,1,0.47
-Polymarket favorite,Polymarket: sports v3,2026-12-28T00:02,,7808673,Notre Dame Fighting Irish vs. Pittsburgh Panthers (W),0,Notre Dame Fighting Irish,0.979,10,9.8,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-28T00:02,2026-12-29T04:02,7808673,Notre Dame Fighting Irish vs. Pittsburgh Panthers (W),0,Notre Dame Fighting Irish,0.979,10,9.8,24.0,settled,Notre Dame Fighting Irish,1,0.2
 Polymarket favorite,Polymarket: sports v3,2026-12-28T00:32,,7808435,Campbell Fighting Camels vs. Mississippi State Bulldogs,1,Mississippi State Bulldogs,0.95,10,9.53,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-28T00:32,,7808437,Stetson Hatters vs. Central Arkansas Bears,1,Central Arkansas Bears,0.9,11,9.96,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-28T00:32,2026-12-28T23:32,7808644,NJIT Highlanders vs. Drexel Dragons (W),1,Drexel Dragons,0.83,12,10.06,19.0,settled,Drexel Dragons,1,1.94
@@ -2697,7 +2697,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7842351,Spread: Gian
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7842353,Spread: Giants (-9.5),1,Lions,0.93,10,9.34,4.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7842356,Spread: Giants (-10.5),1,Lions,0.94,10,9.43,4.2,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,,7842357,Spread: Giants (-13.5),1,Lions,0.96,10,9.62,4.2,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-28T21:17,,7808438,Pfeiffer Falcons vs. High Point Panthers,1,High Point Panthers,0.77,12,9.38,2.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-28T21:17,2026-12-29T04:02,7808438,Pfeiffer Falcons vs. High Point Panthers,1,High Point Panthers,0.77,12,9.38,2.7,settled,High Point Panthers,1,2.62
 Favorite rule,Trump approval,2026-12-28T21:32,,KXTRUMPAPPROVE-26DEC29-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 29, 2026?",NO,NO,0.93,10,9.35,20.4,open,,,
 Favorite rule,Trump approval,2026-12-28T21:32,,KXTRUMPAPPROVE-26DEC29-E37.4,"Will Trump's RCP approval average be exactly 37.4 on Dec 29, 2026?",NO,NO,0.98,10,9.82,20.4,open,,,
 Favorite rule,Trump approval,2026-12-28T21:32,,KXTRUMPAPPROVE-26DEC29-A38.0,"Will Trump's RCP approval average be above 38.0 on Dec 29, 2026?",NO,NO,0.96,10,9.63,20.4,open,,,

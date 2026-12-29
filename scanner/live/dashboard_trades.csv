@@ -2666,15 +2666,15 @@ Polymarket favorite,Polymarket: sports v3,2026-12-28T18:02,2026-12-29T03:47,7826
 Polymarket favorite,Polymarket: sports v3,2026-12-28T18:02,2026-12-29T03:47,7826865,Spread: Arizona (-4.5),0,Arizona,0.71,14,10.14,4.0,settled,Arizona,1,3.86
 Gas trader,Gas state change,2026-12-28T19:01,2026-12-29T11:01,KXAAAGASCDDE-26DEC29-LI,:: $3.1322/gal or more,NO,NO,0.97,10,9.73,,settled,no,1,0.27
 Gas trader,Gas state change,2026-12-28T19:01,2026-12-29T11:16,KXAAAGASCDMT-26DEC29-LD,:: $3.2725/gal or less,NO,NO,0.92,10,9.26,,settled,no,1,0.74
-Favorite rule,Trump approval,2026-12-28T19:02,,KXTRUMPAPPROVE-26DEC29-E37.6,"Will Trump's RCP approval average be exactly 37.6 on Dec 29, 2026?",NO,NO,0.93,10,9.35,22.9,open,,,
+Favorite rule,Trump approval,2026-12-28T19:02,2026-12-29T18:03,KXTRUMPAPPROVE-26DEC29-E37.6,"Will Trump's RCP approval average be exactly 37.6 on Dec 29, 2026?",NO,NO,0.93,10,9.35,22.9,settled,no,1,0.65
 Polymarket favorite,Polymarket: sports v3,2026-12-28T19:03,2026-12-29T05:07,7809471,Exact Margin: Lions by 1-6,NO,No,0.82,12,9.95,6.2,settled,No,1,2.05
 Polymarket favorite,Polymarket: sports v3,2026-12-28T19:03,2026-12-29T03:47,7826877,Spread: Arizona (-20.5),1,Duke,0.7,14,10.01,2.9,settled,Duke,1,3.99
 Gas trader,Gas state change,2026-12-28T19:16,2026-12-29T11:16,KXAAAGASCDMN-26DEC29-LI,:: $3.0557/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-28T19:16,2026-12-29T11:01,KXAAAGASCDOK-26DEC29-LI,:: $2.8561/gal or more,NO,NO,0.96,10,9.63,,settled,no,1,0.37
 Gas trader,Gas state change,2026-12-28T19:16,2026-12-29T13:46,KXAAAGASCDVT-26DEC29-LI,:: Up 1.5¢/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
-Favorite rule,Trump approval,2026-12-28T19:17,,KXTRUMPAPPROVE-26DEC29-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 29, 2026?",NO,NO,0.84,11,9.35,22.7,open,,,
+Favorite rule,Trump approval,2026-12-28T19:17,2026-12-29T18:03,KXTRUMPAPPROVE-26DEC29-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 29, 2026?",NO,NO,0.84,11,9.35,22.7,settled,no,1,1.65
 Polymarket favorite,Polymarket: sports v3,2026-12-28T19:17,2026-12-29T03:47,7826866,Spread: Arizona (-5.5),0,Arizona,0.7,14,10.01,2.7,settled,Arizona,1,3.99
-Favorite rule,Trump approval,2026-12-28T19:32,,KXTRUMPAPPROVE-26DEC29-E37.5,"Will Trump's RCP approval average be exactly 37.5 on Dec 29, 2026?",NO,NO,0.98,10,9.82,22.4,open,,,
+Favorite rule,Trump approval,2026-12-28T19:32,2026-12-29T18:03,KXTRUMPAPPROVE-26DEC29-E37.5,"Will Trump's RCP approval average be exactly 37.5 on Dec 29, 2026?",NO,NO,0.98,10,9.82,22.4,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-28T19:32,2026-12-29T03:47,7826861,Spread: Arizona (-0.5),0,Arizona,0.83,12,10.06,2.5,settled,Arizona,1,1.94
 Polymarket favorite,Polymarket: sports v3,2026-12-28T20:02,2026-12-29T03:47,7826880,Duke vs. Arizona: O/U 31.5,0,Over,0.94,10,9.43,2.0,settled,Over,1,0.57
 Gas trader,Gas state change,2026-12-28T20:16,2026-12-29T11:01,KXAAAGASCDNM-26DEC29-SD,:: Above $3.2060 through $3.2160/gal,NO,NO,0.95,10,9.54,,settled,no,1,0.46
@@ -2698,13 +2698,13 @@ Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,2026-12-29T04:47,7842
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,2026-12-29T05:07,7842356,Spread: Giants (-10.5),1,Lions,0.94,10,9.43,4.2,settled,Lions,1,0.57
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:02,2026-12-29T04:47,7842357,Spread: Giants (-13.5),1,Lions,0.96,10,9.62,4.2,settled,Lions,1,0.38
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:17,2026-12-29T04:02,7808438,Pfeiffer Falcons vs. High Point Panthers,1,High Point Panthers,0.77,12,9.38,2.7,settled,High Point Panthers,1,2.62
-Favorite rule,Trump approval,2026-12-28T21:32,,KXTRUMPAPPROVE-26DEC29-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 29, 2026?",NO,NO,0.93,10,9.35,20.4,open,,,
-Favorite rule,Trump approval,2026-12-28T21:32,,KXTRUMPAPPROVE-26DEC29-E37.4,"Will Trump's RCP approval average be exactly 37.4 on Dec 29, 2026?",NO,NO,0.98,10,9.82,20.4,open,,,
-Favorite rule,Trump approval,2026-12-28T21:32,,KXTRUMPAPPROVE-26DEC29-A38.0,"Will Trump's RCP approval average be above 38.0 on Dec 29, 2026?",NO,NO,0.96,10,9.63,20.4,open,,,
+Favorite rule,Trump approval,2026-12-28T21:32,2026-12-29T18:03,KXTRUMPAPPROVE-26DEC29-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 29, 2026?",NO,NO,0.93,10,9.35,20.4,settled,no,1,0.65
+Favorite rule,Trump approval,2026-12-28T21:32,2026-12-29T18:03,KXTRUMPAPPROVE-26DEC29-E37.4,"Will Trump's RCP approval average be exactly 37.4 on Dec 29, 2026?",NO,NO,0.98,10,9.82,20.4,settled,no,1,0.18
+Favorite rule,Trump approval,2026-12-28T21:32,2026-12-29T18:03,KXTRUMPAPPROVE-26DEC29-A38.0,"Will Trump's RCP approval average be above 38.0 on Dec 29, 2026?",NO,NO,0.96,10,9.63,20.4,settled,no,1,0.37
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:32,,7830213,Stonehill Skyhawks vs. Dartmouth Big Green,1,Dartmouth Big Green,0.78,12,9.49,21.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-28T21:32,2026-12-29T04:47,7842358,Spread: Giants (-14.5),1,Lions,0.969,10,9.71,3.7,settled,Lions,1,0.29
 Gas trader,Gas state change,2026-12-28T21:46,2026-12-29T11:46,KXAAAGASCDPA-26DEC29-LD,:: $3.5797/gal or less,NO,NO,0.98,10,9.82,,settled,no,1,0.18
-Favorite rule,Trump approval,2026-12-28T21:47,,KXTRUMPAPPROVE-26DEC29-E37.9,"Will Trump's RCP approval average be exactly 37.9 on Dec 29, 2026?",NO,NO,0.9,11,9.97,20.2,open,,,
+Favorite rule,Trump approval,2026-12-28T21:47,2026-12-29T18:03,KXTRUMPAPPROVE-26DEC29-E37.9,"Will Trump's RCP approval average be exactly 37.9 on Dec 29, 2026?",NO,NO,0.9,11,9.97,20.2,settled,no,1,1.03
 Gas trader,Gas daily (national),2026-12-28T22:01,2026-12-29T14:16,KXAAAGASD-26DEC29-3.3250,Above 3.3250,NO,NO,0.8,12,9.74,,settled,yes,0,-9.74
 Gas trader,Gas daily (national),2026-12-28T22:01,2026-12-29T14:16,KXAAAGASD-26DEC29-3.3200,Above 3.3200,YES,YES,0.97,10,9.73,,settled,yes,1,0.27
 Polymarket favorite,Polymarket: sports v3,2026-12-28T23:02,,7830261,Coppin State Eagles vs. UMBC Retrievers,1,UMBC Retrievers,0.74,13,9.79,24.0,open,,,
@@ -2753,7 +2753,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-29T03:02,,7830195,South Dakota
 Polymarket favorite,Polymarket: sports v3,2026-12-29T03:02,,7830196,Air Force Falcons vs. Utah Utes,1,Utah Utes,0.87,11,9.64,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T03:02,,7830292,San Diego State Aztecs vs. UCLA Bruins,1,UCLA Bruins,0.81,12,9.83,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T03:47,,7830230,Yale Bulldogs vs. San Francisco Dons,1,San Francisco Dons,0.7,14,10.01,23.2,open,,,
-Favorite rule,Trump approval,2026-12-29T04:47,,KXTRUMPAPPROVE-26DEC29-U37.4,"Will Trump's RCP approval average be below 37.4 on Dec 29, 2026?",NO,NO,0.98,10,9.82,13.2,open,,,
+Favorite rule,Trump approval,2026-12-29T04:47,2026-12-29T18:03,KXTRUMPAPPROVE-26DEC29-U37.4,"Will Trump's RCP approval average be below 37.4 on Dec 29, 2026?",NO,NO,0.98,10,9.82,13.2,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-29T04:47,,7830289,Quinnipiac Bobcats vs. Rider Broncs,0,Quinnipiac Bobcats,0.71,14,10.14,19.2,open,,,
 Favorite rule,Rain,2026-12-29T05:02,,KXRAIN-26DEC29-TTN,"Will it rain in Trenton on Dec 29, 2026?",NO,No rain,0.84,11,9.35,24.0,open,,,
 Favorite rule,Rain,2026-12-29T05:02,,KXRAIN-26DEC29-SDF,"Will it rain in Louisville on Dec 29, 2026?",NO,No rain,0.97,10,9.73,24.0,open,,,
@@ -2764,7 +2764,7 @@ Rain storm filter,Rain,2026-12-29T05:02,,KXRAIN-26DEC29-SDF,Rain in SDF on 2026-
 Rain storm filter,Rain,2026-12-29T05:02,,KXRAIN-26DEC29-LEX,Rain in LEX on 2026-12-29,NO,No rain,0.94,10,9.44,24.0,open,,,
 Polymarket favorite,Polymarket: tech,2026-12-29T05:07,,7518571,"Will the next Grok model (4.8+) be released on December 29, 2026?",NO,No,0.926,10,9.3,23.9,open,,,
 Favorite rule,Rain,2026-12-29T05:17,,KXRAIN-26DEC29-EWR,"Will it rain in Newark on Dec 29, 2026?",NO,No rain,0.78,12,9.51,23.7,open,,,
-Favorite rule,Trump approval,2026-12-29T05:32,,KXTRUMPAPPROVE-26DEC29-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Dec 29, 2026?",NO,NO,0.72,13,9.55,12.4,open,,,
+Favorite rule,Trump approval,2026-12-29T05:32,2026-12-29T18:03,KXTRUMPAPPROVE-26DEC29-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Dec 29, 2026?",NO,NO,0.72,13,9.55,12.4,settled,yes,0,-9.55
 Favorite rule,Rain,2026-12-29T06:17,,KXRAIN-26DEC29-MCI,"Will it rain in Kansas City on Dec 29, 2026?",NO,No rain,0.97,10,9.73,23.7,open,,,
 Favorite rule,Rain,2026-12-29T07:47,,KXRAIN-26DEC29-CLT,"Will it rain in Charlotte on Dec 29, 2026?",NO,No rain,0.98,10,9.82,21.2,open,,,
 Favorite rule,Rain,2026-12-29T08:02,,KXRAIN-26DEC29-SAN,"Will it rain in San Diego on Dec 29, 2026?",YES,Rain,0.85,11,9.45,24.0,open,,,
@@ -2782,3 +2782,8 @@ Polymarket favorite,Polymarket: sports v3,2026-12-29T14:32,,7830277,Valparaiso B
 Polymarket favorite,Polymarket: sports v3,2026-12-29T16:32,,7830267,Bethune-Cookman Wildcats vs. Cincinnati Bearcats,1,Cincinnati Bearcats,0.979,10,9.8,5.5,open,,,
 Favorite rule,Rain,2026-12-29T17:32,,KXRAIN-26DEC29-PIT,"Will it rain in Pittsburgh on Dec 29, 2026?",NO,No rain,0.7,14,10.01,11.5,open,,,
 Rain storm filter,Rain,2026-12-29T17:32,,KXRAIN-26DEC29-PIT,Rain in PIT on 2026-12-29,NO,No rain,0.71,14,10.15,11.5,open,,,
+Favorite rule,Trump approval,2026-12-29T18:03,,KXTRUMPAPPROVE-26DEC30-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 30, 2026?",NO,NO,0.97,10,9.73,23.9,open,,,
+Favorite rule,Trump approval,2026-12-29T18:03,,KXTRUMPAPPROVE-26DEC30-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 30, 2026?",NO,NO,0.93,10,9.35,23.9,open,,,
+Favorite rule,Trump approval,2026-12-29T18:03,,KXTRUMPAPPROVE-26DEC30-E37.9,"Will Trump's RCP approval average be exactly 37.9 on Dec 30, 2026?",NO,NO,0.85,11,9.45,23.9,open,,,
+Favorite rule,Trump approval,2026-12-29T18:03,,KXTRUMPAPPROVE-26DEC30-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 30, 2026?",NO,NO,0.86,11,9.56,23.9,open,,,
+Favorite rule,Trump approval,2026-12-29T18:03,,KXTRUMPAPPROVE-26DEC30-A38.1,"Will Trump's RCP approval average be above 38.1 on Dec 30, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,

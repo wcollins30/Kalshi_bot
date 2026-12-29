@@ -1,9 +1,8 @@
 """Live dashboard. On the server type:  bots       everything on one screen (btc does the same)
                                      bots eth   one coin up close: btc, eth or sol
 Ctrl+C closes it; the bots keep running.
-Read-only: it shows what the bots save and can't change anything. While open, it also looks up current prices for open
-no-rain bets once a minute (public Kalshi prices, no key)."""
-import csv, datetime as dt, glob, json, math, os, shutil, sys, threading, time, urllib.request
+Read-only: it shows what the bots save and can't change anything."""
+import csv, datetime as dt, glob, json, os, shutil, sys, time
 from zoneinfo import ZoneInfo
 
 HOME = os.environ.get("BOTS_HOME", "/home/bot"); LINK = os.environ.get("LINK_STATE", "/var/lib/kalshi-link/state.json")
@@ -142,48 +141,6 @@ def one_coin(coin, now, height=999):
                [past_part(f["checks"]), score_part(f["grade"]), bets_part(f["trades"]), study], ["Ctrl+C closes this. The bot keeps running."], height, f"bots {coin.lower()} once")
 
 
-# ---------------------------------------------------------------- open bets
-
-KALSHI = os.environ.get("BOTS_KALSHI", "https://api.elections.kalshi.com/trade-api/v2")
-prices = {}                                                    # no-rain ticker -> what one contract could be sold for now
-
-
-def sell_now(t, bid):
-    """Profit if the bet were sold right now at the best offer, after the selling fee."""
-    c = int(t["contracts"]); return c * bid - math.ceil(0.07 * c * bid * (1 - bid) * 100 - 1e-9) / 100 - float(t["cost"])
-
-
-def look_up_rain():
-    """Beside the screen, so a slow answer never freezes it."""
-    while True:
-        for t in [t for t in files_rain(time.time()) if t["status"] == "open"][:40]:
-            try:
-                q = urllib.request.Request(f"{KALSHI}/markets/{t['ticker']}", headers={"User-Agent": "kalshi-paper-bot/screen"})
-                with urllib.request.urlopen(q, timeout=8) as a: prices[t["ticker"]] = num((json.load(a).get("market") or {}).get("no_bid_dollars"))
-            except (OSError, ValueError): pass
-            time.sleep(0.3)
-        time.sleep(60)
-
-
-def open_bets(now, ls, room=6):
-    line = lambda who, t, bid, wait: (f"  {who:<9}{t['side']:<4}{float(t['price']) * 100:>3.0f}c  " + (f"now {bid * 100:>3.0f}c {money(sell_now(t, bid)):>9}" if bid is not None else wait),
-                                      None if bid is None else sell_now(t, bid))
-    coins, rain = [], []
-    for c in COINS:
-        for t in files(now, c)["trades"]:
-            if t["kind"] != "bet" or t["status"] != "open": continue
-            s = ls[c]; bid = None; here = s and s.get("ticker") == t["ticker"] and now - s["time"] <= 15
-            if here and s["yes_bid"] is not None: bid = s["yes_bid"] if t["side"] == "YES" else round(1 - s["yes_ask"], 4)
-            coins.append(line(c, t, bid, "no price" if here else "waiting for result"))
-    for t in files_rain(now):
-        if t["status"] == "open": rain.append(line("Rain " + t["ticker"].split("-")[-1][:4], t, prices.get(t["ticker"]), "looking up price"))
-    rain.sort(key=lambda x: (x[1] is None, x[1] or 0))              # worst first
-    every = coins + rain; known = [v for _, v in every if v is not None]
-    L = ["OPEN BETS (profit if sold right now)", *[x for x, _ in coins], *[x for x, _ in rain[:room]]]
-    if len(rain) > room: L.append(f"  ...and {len(rain) - room} more no-rain bets")
-    return L + ([f"  Total for {len(known)} of {len(every)}: {money(sum(known))}"] if every else ["  None right now."])
-
-
 # ---------------------------------------------------------------- everything on one screen
 
 def everything(now, height=999):
@@ -230,7 +187,7 @@ def everything(now, height=999):
     study = ["LEARNERS LAST STUDIED", *[f"  {c}  " + (when(dt.datetime.fromisoformat(fs[c]["hist"][-1]["trained"]).timestamp()) if fs[c]["hist"] else "not yet") for c in COINS]]
     try: st = json.load(open(LINK)); link = ["GITHUB LINK", "  " + str(st.get("note", "on"))[:56]]
     except (OSError, ValueError): link = ["GITHUB LINK", "  Not set up yet."]
-    return fit(top, [think, open_bets(now, ls, 6 if height > 40 else 3), play, score, last, study, link], ["Up close: bots btc, bots eth, bots sol. Ctrl+C closes."], height, "bots once")
+    return fit(top, [think, play, score, last, study, link], ["Up close: bots btc, bots eth, bots sol. Ctrl+C closes."], height, "bots once")
 
 
 def files_rain(now):
@@ -241,10 +198,7 @@ def files_rain(now):
 
 if __name__ == "__main__":
     pick = [a.upper() for a in sys.argv[1:] if a.upper() in COINS]; show = (lambda *a: one_coin(pick[0], *a)) if pick else everything
-    if not pick: threading.Thread(target=look_up_rain, daemon=True).start()
-    if "once" in sys.argv:
-        if not pick: time.sleep(min(15, 1 + 0.6 * sum(t["status"] == "open" for t in files_rain(time.time()))))    # give the prices a moment
-        print(show(time.time())); sys.exit()
+    if "once" in sys.argv: print(show(time.time())); sys.exit()
     try:
         while True:
             print("\033[H\033[2J" + show(time.time(), shutil.get_terminal_size((80, 24)).lines), flush=True); time.sleep(1)

@@ -3,18 +3,20 @@
 Rule (locked Dec 23, 2026, found on Jul 15-Dec 3): 12 hours before a KXRAIN market closes, if "rain" is priced 50-70c (middle of bid and
 ask, ends included) with a gap of 5c or less, buy "no rain" at the ask, $10, whole contracts, hold to the end.
 There it made +$584 on 140 bets (81 won). That was picked from about 100 variations, so only new days count.
-Test days: Dec 4-30, 2026, scored once. Verdict, written Dec 29 before any of these days were pulled:
+Test days: Dec 4-28, 2026, scored once. (Was Dec 4-30 on Thursday; Will asked for it tonight, Dec 29, so the end date moved to the last
+settled day before any of these days were pulled. Nothing else changed.) Verdict, written Dec 29 before any of these days were pulled:
   PASS         a profit after fees even when paying 1 cent more. It earns a live PAPER rule, nothing more.
   NOT PASSED   anything else: drop it.
   TOO FEW      under 15 bets: no verdict; the days go on counting toward a later one.
 A pass on about 25 bets is weak evidence, so t is printed too. The other price bands are information only.
 Usage: python lab/rain_midday.py check   re-pulls Dec 1-3 (old data) and compares with the saved quotes. Scores nothing.
-       python lab/rain_midday.py score   waits until Dec 30 has settled, then writes scanner/out/rain_midday_report.md once."""
+       python lab/rain_midday.py score   writes scanner/out/rain_midday_report.md once.
+       python lab/rain_midday.py older   lists Kalshi's other rain series, for a later test on more days. Scores nothing."""
 import csv, datetime as dt, glob, math, os, sys, time
 
 H = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(H, ".."); OUT = os.path.join(ROOT, "scanner", "out")
-REPORT = os.path.join(OUT, "rain_midday_report.md"); FIRST, LAST = dt.date(2026, 12, 4), dt.date(2026, 12, 30)
-OPENS = dt.datetime(2026, 12, 31, 14, tzinfo=dt.timezone.utc)
+REPORT = os.path.join(OUT, "rain_midday_report.md"); FIRST, LAST = dt.date(2026, 12, 4), dt.date(2026, 12, 28)
+OPENS = dt.datetime(2026, 12, 29, 14, tzinfo=dt.timezone.utc)
 
 
 def fee(n, p): return math.ceil(0.07 * n * p * (1 - p) * 100 - 1e-9) / 100
@@ -62,7 +64,8 @@ def pull(first, last):
         c, o = (int(dt.datetime.fromisoformat(m[k].replace("Z", "+00:00")).timestamp()) for k in ("close_time", "open_time"))
         cs = hourly_candles("KXRAIN", m["ticker"], max(o, c - 30 * 3600), c + 3600); time.sleep(0.05); failed += cs is None; ts = c - 12 * 3600
         q = [x for x in cs or [] if x[0] and x[0] <= ts and ts - x[0] <= 7200 and x[1] is not None and x[2] is not None]
-        rows.append(dict(ticker=m["ticker"], city=p[0], day=p[1].isoformat(), result=m["result"], bid12=q[-1][1] if q else "", ask12=q[-1][2] if q else ""))
+        rows.append(dict(ticker=m["ticker"], city=p[0], day=p[1].isoformat(), result=m["result"], bid12=q[-1][1] if q else "", ask12=q[-1][2] if q else "", vol12=q[-1][4] if q else "",
+                         hourly=" ".join(f"{round((c - x[0]) / 3600)}:{x[1]}:{x[2]}" for x in cs or [] if x[0] and x[0] < c and x[1] is not None and x[2] is not None)))
     return rows, failed
 
 
@@ -99,4 +102,21 @@ def final():
     text = report(rows); open(REPORT, "w").write(text); print(text)
 
 
-if __name__ == "__main__": {"check": check, "score": final}[sys.argv[1]]()
+def older():
+    sys.path[:0] = [os.path.join(ROOT, "backtest")]
+    import weather_backtest as wb
+    found = {}
+    for q in ({"category": "Climate and Weather"}, {}):
+        cur = None
+        for _ in range(40):
+            res = wb.kalshi("/series", {"limit": 1000, **q, **({"cursor": cur} if cur else {})}) or {}
+            for x in res.get("series") or []:
+                if "rain" in (x.get("ticker", "") + " " + x.get("title", "")).lower().replace("ukrain", "").replace("train", "").replace("bahrain", "") and x.get("category") == "Climate and Weather": found[x["ticker"]] = x
+            cur = res.get("cursor")
+            if not cur: break
+    for t, x in sorted(found.items()):
+        ms = wb.list_settled_markets(t); d = sorted(m.get("close_time", "")[:10] for m in ms)
+        print("SERIES", t, "|", x.get("title"), "|", x.get("frequency"), "|", len(ms), "settled |", (d[0], d[-1]) if d else "", "|", ms[0]["ticker"] if ms else "", flush=True)
+
+
+if __name__ == "__main__": {"check": check, "score": final, "older": older}[sys.argv[1]]()

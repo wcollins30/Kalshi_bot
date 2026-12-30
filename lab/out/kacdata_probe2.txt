@@ -1,0 +1,16 @@
+== games that went wrong
+NFL games: 372 markets in their catalog we could use, 3 picked
+NBA games: 794 markets in their catalog we could use, 3 picked
+NFL games KXNFLGAME-26OCT18ARILAR-LAR 2026-10-17
+  order book: 931/931 minutes judged, exact 931, within 1c 931, crossed 0
+    5,011 messages, 2 mid-day snapshots, longest silence 370s
+NFL games KXNFLGAME-26OCT25DENARI-ARI 2026-10-24
+  order book: 660/660 minutes judged, exact 660, within 1c 660, crossed 0
+    6,736 messages, 0 mid-day snapshots, longest silence 417s
+NBA games KXNBAGAME-26NOV01BOSORL-BOS 2026-10-31
+  order book: 552/552 minutes judged, exact 552, within 1c 552, crossed 0
+    32,989 messages, 1 mid-day snapshots, longest silence 814s
+NBA games KXNBAGAME-26NOV06SASSAC-SAS 2026-11-06
+  order book: 1137/1137 minutes judged, exact 1137, within 1c 1137, crossed 0
+    23,547 messages, 1 mid-day snapshots, longest silence 216s
+Downloads used this time: 4

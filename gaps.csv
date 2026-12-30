@@ -1,3 +1,5 @@
 seen,kind,group,leg1,leg2,cost_with_fees,best_edge,usd_at_first,profit_at_first,usd_after_2s,profit_after_2s,copy_age_s,minutes_left,paid
-2026-12-30T18:02:27+00:00,coins,HYPE 64.9788,Kalshi KXHYPE15M-26DEC301315-15 yes,Polymarket cpchype-hype-updown-15m-2026-12-30-1800z no,0.9647,0.0353,54.74,1.26,72.53,3.47,0.0,12.5,
-2026-12-30T18:10:44+00:00,coins,ZEC 939.323,Kalshi KXZEC15M-26DEC301315-15 yes,Polymarket cpczec-zec-updown-15m-2026-12-30-1800z no,0.918,0.082,105.74,7.25,104.83,8.16,1.0,4.3,
+2026-12-30T18:02:27+00:00,coins,HYPE 64.9788,Kalshi KXHYPE15M-26DEC301315-15 yes,Polymarket cpchype-hype-updown-15m-2026-12-30-1800z no,0.9647,0.0353,54.74,1.26,72.53,3.47,0.0,12.5,1.0
+2026-12-30T18:10:44+00:00,coins,ZEC 939.323,Kalshi KXZEC15M-26DEC301315-15 yes,Polymarket cpczec-zec-updown-15m-2026-12-30-1800z no,0.918,0.082,105.74,7.25,104.83,8.16,1.0,4.3,1.0
+2026-12-30T18:37:25+00:00,coins,BTC 48391.8,Polymarket cpc-btc-updown-15m-2026-12-30-1830z yes,Kalshi KXBTC15M-26DEC301345-45 no,0.9202,0.0798,200.0,17.35,200.0,5.84,1.0,7.6,
+2026-12-30T18:57:20+00:00,coins,HYPE 64.8025,Polymarket cpchype-hype-updown-15m-2026-12-30-1845z yes,Kalshi KXHYPE15M-26DEC301400-00 no,0.9832,0.0168,19.66,0.34,19.66,0.34,1.0,2.7,

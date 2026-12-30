@@ -2719,7 +2719,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-28T23:47,2026-12-30T03:32,7830
 Gas trader,Gas daily (national),2026-12-29T00:01,2026-12-29T14:16,KXAAAGASD-26DEC29-3.3300,Above 3.3300,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-29T00:02,,7830278,Northern Iowa Panthers vs. Belmont Bruins,1,Belmont Bruins,0.71,14,10.14,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T00:02,,7830491,Central Arkansas Bears vs. Stetson Hatters (W),0,Central Arkansas Bears,0.84,11,9.33,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-29T00:02,,7830512,Oregon State Beavers vs. Columbia Lions (W),1,Columbia Lions,0.76,13,10.04,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-29T00:02,2026-12-30T04:02,7830512,Oregon State Beavers vs. Columbia Lions (W),1,Columbia Lions,0.76,13,10.04,24.0,settled,Columbia Lions,1,2.96
 Polymarket favorite,Polymarket: sports v3,2026-12-29T00:02,,7830566,Rutgers Scarlet Knights vs. Indiana Hoosiers (W),1,Indiana Hoosiers,0.81,12,9.83,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T00:02,,7830610,Murray State Racers vs. Southern Illinois Salukis (W),0,Murray State Racers,0.85,11,9.43,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T00:17,2026-12-29T23:17,7830185,Houston Christian Huskies vs. Oklahoma State Cowboys,1,Oklahoma State Cowboys,0.98,10,9.81,18.7,settled,Oklahoma State Cowboys,1,0.19
@@ -2746,7 +2746,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-29T02:02,,7830236,Southern Ill
 Polymarket favorite,Polymarket: sports v3,2026-12-29T02:02,,7830287,Lamar Cardinals vs. Boise State Broncos,1,Boise State Broncos,0.95,10,9.53,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T02:02,,7830296,Fresno State Bulldogs vs. UC Irvine Anteaters,1,UC Irvine Anteaters,0.87,11,9.64,24.0,open,,,
 Favorite rule,KXTRUMPACTD,2026-12-29T02:17,2026-12-29T15:02,KXTRUMPACTD-26DEC28-YES,"Will Trump issue a presidential action on Dec 28, 2026?",NO,NO,0.92,10,9.26,12.7,settled,no,1,0.74
-Polymarket favorite,Polymarket: sports v3,2026-12-29T02:47,,7830438,Tennessee Tech Golden Eagles vs. East Tennessee State Buccaneers (W),1,East Tennessee State Buccaneers,0.76,13,10.04,21.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-29T02:47,2026-12-30T04:02,7830438,Tennessee Tech Golden Eagles vs. East Tennessee State Buccaneers (W),1,East Tennessee State Buccaneers,0.76,13,10.04,21.2,settled,East Tennessee State Buccaneers,1,2.96
 Polymarket favorite,Polymarket: sports v3,2026-12-29T03:02,,7830191,Princeton Tigers vs. Saint Mary's Gaels,1,Saint Mary's Gaels,0.93,10,9.34,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T03:02,,7830192,UTSA Roadrunners vs. Minnesota Golden Gophers,1,Minnesota Golden Gophers,0.98,10,9.81,22.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T03:02,,7830195,South Dakota State Jackrabbits vs. Nevada Wolf Pack,1,Nevada Wolf Pack,0.94,10,9.43,24.0,open,,,
@@ -2794,7 +2794,7 @@ Gas trader,Gas state change,2026-12-29T19:16,,KXAAAGASCDMN-26DEC30-LD,:: $3.0188
 Gas trader,Gas state change,2026-12-29T19:16,,KXAAAGASCDTX-26DEC30-LD,:: $2.9192/gal or less,NO,NO,0.98,10,9.82,,open,,,
 Gas trader,Gas state change,2026-12-29T19:31,,KXAAAGASCDAL-26DEC30-LD,:: $3.0061/gal or less,NO,NO,0.98,10,9.82,,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T19:32,,7830248,South Dakota Coyotes vs. Iowa Hawkeyes,1,Iowa Hawkeyes,0.98,10,9.81,6.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-29T19:32,,7830984,Bucks vs. Thunder,1,Thunder,0.84,11,9.33,5.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-29T19:32,2026-12-30T04:02,7830984,Bucks vs. Thunder,1,Thunder,0.84,11,9.33,5.5,settled,Thunder,1,1.67
 Gas trader,Gas state change,2026-12-29T19:46,,KXAAAGASCDKY-26DEC30-SI,:: $2.9748 to below $2.9848/gal,NO,NO,0.98,10,9.82,,open,,,
 Favorite rule,Diesel,2026-12-29T19:47,,KXDIESELD-26DEC30-T4.905,"Will Diesel Price on December 30, 2026 be above $4.905?",NO,NO,0.75,13,9.93,9.2,open,,,
 Gas trader,Gas state change,2026-12-29T20:01,,KXAAAGASCDOK-26DEC30-SI,:: $2.8376 to below $2.8476/gal,NO,NO,0.9,11,9.97,,open,,,

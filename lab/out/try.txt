@@ -1,0 +1,41 @@
+RAIN RULES: If the total precipitation at CLIDJT in West Palm Beach in Dec 31, 2026 is strictly greater than 0 inches, then the market resolves to Yes. | Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market as reported by the Weather Company.
+
+Reading weather data
+Data for CLIDJT can be found at https://weather.com/kalshi.
+“Trace” amounts (T) and missing daily precipitation values are counted as 0 inches. 
+stations named: {'SLC': 'If the total precipitation at CLISLC in Salt Lake City in Dec 30, 2026 is strictly greater than 0 inches, then the market resolves to Yes.', 'NYC': 'If the total precipitation at CLINYC in New York City in Dec 30, 2026 is strictly greater than 0 inches, then the market resolves to Yes.', 'NAPA': 'If the total precipitation at CLIAPC in Napa in Dec 30, 2026 is strictly greater than 0 inches, then the market resolves to Yes.', 'MCI': 'If the total precipitation at CLIMCI in Kansas City in Dec 30, 2026 is strictly greater than 0 inches, then the market resolves to Yes.', 'HOU': 'If the total precipitation at CLIHOU in Houston in Dec 30, 2026 is strictly greater than 0 inches, then the market resolves to Yes.', 'DC': 'If the total precipitation at CLIDCA in Washington DC in Dec 30, 2026 is strictly greater than 0 inches, then the market resolves to Yes.', 'CLT': 'If the total precipitation at CLICLT in Charlotte in Dec 30, 2026 is strictly greater than 0 inches, then the market resolves to Yes.', 'CHI': 'If the total precipitation at CLIORD in Chicago in Dec 30, 2026 is strictly greater than 0 inches, then the market resolves to Yes.'}
+gap watcher started: 0 gaps on file. WATCHING ONLY.
+check ok: 1 looks, 27 questions being watched (18 coin and 98 games found), 0 gaps so far
+gap: Kalshi KXZEC15M-26DEC301230-30 yes + Polymarket cpczec-zec-updown-15m-2026-12-30-1715z no, 1.5c after fees, $1 there, $1 two seconds later
+gap: Polymarket cpcsol-sol-updown-15m-2026-12-30-1715z yes + Kalshi KXSOL15M-26DEC301230-30 no, 2.6c after fees, $67 there, $67 two seconds later
+slow or unreachable, carrying on: arket.us/v1/markets/cpc-btc-updown-15m-2026-12-30-1730z/book HTTPError 404
+slow or unreachable, carrying on: et.us/v1/markets/cpceth-eth-updown-15m-2026-12-30-1730z/book HTTPError 404
+slow or unreachable, carrying on: .us/v1/markets/cpchype-hype-updown-15m-2026-12-30-1730z/book HTTPError 404
+slow or unreachable, carrying on: et.us/v1/markets/cpczec-zec-updown-15m-2026-12-30-1730z/book HTTPError 404
+slow or unreachable, carrying on: arket.us/v1/markets/cpc-btc-updown-15m-2026-12-30-1730z/book HTTPError 404
+slow or unreachable, carrying on: et.us/v1/markets/cpceth-eth-updown-15m-2026-12-30-1730z/book HTTPError 404
+slow or unreachable, carrying on: .us/v1/markets/cpchype-hype-updown-15m-2026-12-30-1730z/book HTTPError 404
+slow or unreachable, carrying on: et.us/v1/markets/cpczec-zec-updown-15m-2026-12-30-1730z/book HTTPError 404
+slow or unreachable, carrying on: arket.us/v1/markets/cpc-btc-updown-15m-2026-12-30-1730z/book HTTPError 404
+slow or unreachable, carrying on: arket.us/v1/markets/cpc-btc-updown-15m-2026-12-30-1730z/book HTTPError 404
+
+== coin questions Counter({'BTC': 6, 'ETH': 5, 'SOL': 2, 'HYPE': 1, 'ZEC': 1}) [('BTC 48620.7', 1798652700.0), ('BTC 48800', 1798653600.0), ('BTC 48700', 1798653600.0), ('BTC 48600', 1798653600.0), ('BTC 48500', 1798653600.0), ('BTC 48400', 1798653600.0), ('ETH 1566.77', 1798652700.0), ('ETH 1575', 1798653600.0), ('ETH 1570', 1798653600.0), ('ETH 1565', 1798653600.0), ('ETH 1560', 1798653600.0), ('SOL 59.3765', 1798652700.0)]
+== games matched 98 of {('cfb', '2026-12-30'): 3, ('cfb', '2026-12-31'): 3, ('cbb', '2026-12-29'): 1, ('cbb', '2026-12-30'): 42, ('cbb', '2026-12-31'): 35, ('nba', '2026-12-31'): 6, ('nba', '2026-12-30'): 6, ('nhl', '2026-12-30'): 5, ('nhl', '2026-12-31'): 6}
+# Kalshi against Polymarket US: price gaps
+
+Last good check 2026-12-30T17:32:06+00:00. Watching only: no bets, fake or real. Same questions found right now: 15 coin, 98 games. Games left out because the names didn't match for sure: 28.
+
+| Day (UTC) | Fresh looks | Gaps of 1c+ | Most we could have made | Closest, coins | Closest, games |
+|---|---|---|---|---|---|
+| 2026-12-30 | 198 | 2 | $1.11 | +2.6c | -1.5c |
+
+"Closest" is what the best pair left per contract after both fees; below zero means the prices never disagreed enough.
+Pairs that have settled: 0; paid less than $1: 0. (Should be 0. Anything else means the two markets were not the same question.)
+
+The money column is an upper limit: up to $200 a gap, with Kalshi's prices read again 2 seconds later, but Polymarket's could not be (its free feed renews every 30 seconds).
+
+Rule set before the first look: judge once after 14 full days (0 so far). Go on only if the money column averages $17 a day or more and 10 of the 14 days had some. Otherwise stop.
+
+{'2026-12-30': {'coins': {'looks': 158, 'too_old': 54, 'over_1c': 2, 'over_0c': 5, 'best': 0.0264}, 'games': {'looks': 40, 'too_old': 21, 'over_1c': 0, 'over_0c': 0, 'best': -0.0147}}}
+{'seen': '2026-12-30T17:27:45+00:00', 'kind': 'coins', 'group': 'ZEC 947.33', 'leg1': 'Kalshi KXZEC15M-26DEC301230-30 yes', 'leg2': 'Polymarket cpczec-zec-updown-15m-2026-12-30-1715z no', 'cost_with_fees': 0.9852, 'best_edge': 0.0148, 'usd_at_first': 0.99, 'profit_at_first': 0.01, 'usd_after_2s': 0.99, 'profit_after_2s': 0.01, 'copy_age_s': 0.0, 'minutes_left': 2.2, 'paid': ''}
+{'seen': '2026-12-30T17:28:03+00:00', 'kind': 'coins', 'group': 'SOL 59.4107', 'leg1': 'Polymarket cpcsol-sol-updown-15m-2026-12-30-1715z yes', 'leg2': 'Kalshi KXSOL15M-26DEC301230-30 no', 'cost_with_fees': 0.9736, 'best_edge': 0.0264, 'usd_at_first': 66.55, 'profit_at_first': 1.45, 'usd_after_2s': 66.9, 'profit_after_2s': 1.1, 'copy_age_s': 1.0, 'minutes_left': 1.9, 'paid': ''}

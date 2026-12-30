@@ -1,15 +1,14 @@
 # Server health
 
-Written 2026-12-30 03:00 UTC. Up 0.4 days. Load 0.09.
-Memory free 537 of 961 MB. Disk free 26.7 of 30.1 GB.
-Code version 2ec4c05. Last update news (2026-12-30 02:44 UTC): Installed 2ec4c05: btc15/index_bot.py. Restarted: btc15-bot, eth15-bot, sol15-bot, index15-bot.
+Written 2026-12-30 03:06 UTC. Up 0.4 days. Load 0.11.
+Memory free 535 of 961 MB. Disk free 26.7 of 30.1 GB.
+Code version 126ec9a. Last update news (2026-12-30 03:06 UTC): Installed 126ec9a: btc15/watch.py. Restarted: nothing.
 
 ## norain-bot: active
 
 Restarted by itself 1 times. Memory 14 MB.
 
 ```
-2026-12-29T17:39:57-06:00  check ok: 38 rain markets looked at, 5 bets open
 2026-12-29T17:50:27-06:00  check ok: 38 rain markets looked at, 5 bets open
 2026-12-29T18:00:57-06:00  check ok: 38 rain markets looked at, 5 bets open
 2026-12-29T18:11:27-06:00  check ok: 38 rain markets looked at, 5 bets open
@@ -34,6 +33,7 @@ Restarted by itself 1 times. Memory 14 MB.
 2026-12-29T20:45:12-06:00  check ok: 37 rain markets looked at, 6 bets open
 2026-12-29T20:55:42-06:00  check ok: 37 rain markets looked at, 6 bets open
 2026-12-29T21:00:13-06:00  backed up to GitHub
+2026-12-29T21:06:12-06:00  check ok: 37 rain markets looked at, 6 bets open
 ```
 
 ## btc15-bot: active
@@ -41,7 +41,6 @@ Restarted by itself 1 times. Memory 14 MB.
 Restarted by itself 0 times. Memory 18 MB.
 
 ```
-2026-12-29T19:47:04-06:00  backed up to GitHub
 2026-12-29T20:01:53-06:00  check ok: 37 rows on file, 189 model checks scored
 2026-12-29T20:02:52-06:00  paper bet KXBTC15M-26DEC292115-15 YES at 39c, model says 47%
 2026-12-29T20:15:14-06:00  settled KXBTC15M-26DEC292115-15 bet WON $14.83
@@ -66,6 +65,7 @@ Restarted by itself 0 times. Memory 18 MB.
 2026-12-29T20:54:03-06:00  paper bet KXBTC15M-26DEC292200-00 YES at 33c, model says 45%
 2026-12-29T20:59:06-06:00  check ok: 42 rows on file, 202 model checks scored
 2026-12-29T21:00:07-06:00  settled KXBTC15M-26DEC292200-00 bet WON $19.63
+2026-12-29T21:02:21-06:00  paper bet KXBTC15M-26DEC292215-15 YES at 52c, model says 59%
 ```
 
 ## eth15-bot: active
@@ -73,7 +73,6 @@ Restarted by itself 0 times. Memory 18 MB.
 Restarted by itself 0 times. Memory 18 MB.
 
 ```
-2026-12-29T20:03:54-06:00  paper bet KXETH15M-26DEC292115-15 NO at 45c, model says 55%
 2026-12-29T20:15:13-06:00  settled KXETH15M-26DEC292115-15 bet LOST $-10.29
 2026-12-29T20:16:35-06:00  missed KXETH15M-26DEC292130-30 NO at 21c, model says 28%
 2026-12-29T20:16:53-06:00  check ok: 29 rows on file, 162 model checks scored
@@ -98,6 +97,7 @@ Restarted by itself 0 times. Memory 18 MB.
 2026-12-29T20:55:16-06:00  paper bet KXETH15M-26DEC292200-00 NO at 32c, model says 42%
 2026-12-29T20:59:06-06:00  check ok: 33 rows on file, 167 model checks scored
 2026-12-29T21:00:11-06:00  settled KXETH15M-26DEC292200-00 bet LOST $-10.4
+2026-12-29T21:02:21-06:00  missed KXETH15M-26DEC292215-15 YES at 52c, model says 59%
 ```
 
 ## index15-bot: active
@@ -105,9 +105,6 @@ Restarted by itself 0 times. Memory 18 MB.
 Restarted by itself 0 times. Memory 18 MB.
 
 ```
-2026-12-29T20:43:56-06:00  Stopping index15-bot.service - Kalshi PAPER bot index15-bot (from server/bots.txt)...
-2026-12-29T20:43:56-06:00  index15-bot.service: Deactivated successfully.
-2026-12-29T20:43:56-06:00  Stopped index15-bot.service - Kalshi PAPER bot index15-bot (from server/bots.txt).
 2026-12-29T20:43:56-06:00  index15-bot.service: Consumed 1.673s CPU time, 29.5M memory peak, 0B memory swap peak.
 2026-12-29T20:43:56-06:00  Started index15-bot.service - Kalshi PAPER bot index15-bot (from server/bots.txt).
 2026-12-29T20:43:56-06:00  Version 2 coin bot started. PAPER ONLY. Watching prices for 10 minutes before any bet.
@@ -130,6 +127,9 @@ Restarted by itself 0 times. Memory 18 MB.
 2026-12-29T21:00:17-06:00  settled catchup KXBTC15M-26DEC292200-00 WON $24.7
 2026-12-29T21:00:22-06:00  settled catchup KXSOL15M-26DEC292200-00 LOST $-10.25
 2026-12-29T21:00:22-06:00  settled level KXSOL15M-26DEC292200-00 LOST $-10.42
+2026-12-29T21:01:15-06:00  paper bet catchup KXETH15M-26DEC292215-15 YES at 49c, chance 54%
+2026-12-29T21:02:21-06:00  paper bet catchup KXSOL15M-26DEC292215-15 YES at 60c, chance 67%
+2026-12-29T21:02:40-06:00  paper bet catchup KXBTC15M-26DEC292215-15 YES at 53c, chance 59%
 ```
 
 ## sol15-bot: active

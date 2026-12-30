@@ -2807,7 +2807,7 @@ Gas trader,Gas state change,2026-12-29T21:16,2026-12-30T09:16,KXAAAGASCDFL-26DEC
 Gas trader,Gas state change,2026-12-29T21:46,2026-12-30T14:01,KXAAAGASCDMI-26DEC30-LD,:: Down 1.5¢/gal or more,YES,YES,0.95,10,9.54,,settled,yes,1,0.46
 Gas trader,Gas daily (national),2026-12-29T22:01,2026-12-30T14:16,KXAAAGASD-26DEC30-3.3400,Above 3.3400,NO,NO,0.88,11,9.77,,settled,no,1,1.23
 Gas trader,Gas daily (national),2026-12-29T22:01,2026-12-30T14:16,KXAAAGASD-26DEC30-3.3350,Above 3.3350,YES,YES,0.87,11,9.66,,settled,yes,1,1.34
-Polymarket favorite,Polymarket: sports v3,2026-12-29T22:02,,7854454,Stanford Cardinal vs. Notre Dame Fighting Irish,1,Notre Dame Fighting Irish,0.71,14,10.14,21.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-29T22:02,2026-12-30T23:02,7854454,Stanford Cardinal vs. Notre Dame Fighting Irish,1,Notre Dame Fighting Irish,0.71,14,10.14,21.0,settled,Notre Dame Fighting Irish,1,3.86
 Polymarket favorite,Polymarket: sports v3,2026-12-29T22:02,,7854469,Boston Terriers vs. Loyola Maryland Greyhounds,0,Boston Terriers,0.87,11,9.64,21.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T22:02,,7854499,Oregon Ducks vs. Ohio State Buckeyes,1,Ohio State Buckeyes,0.82,12,9.95,23.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T22:02,2026-12-30T21:02,7854514,Toledo Rockets vs. Michigan Wolverines,1,Michigan Wolverines,0.979,10,9.8,19.0,settled,Michigan Wolverines,1,0.2
@@ -2865,3 +2865,4 @@ Favorite rule,Trump approval,2026-12-30T20:17,,KXTRUMPAPPROVE-26DEC31-E38.0,"Wil
 Gas trader,Gas state change,2026-12-30T21:01,,KXAAAGASCDAZ-26DEC31-MC,:: Above $3.4305 and below $3.4405/gal,NO,NO,0.96,10,9.63,,open,,,
 Gas trader,Gas state change,2026-12-30T21:01,,KXAAAGASCDOR-26DEC31-LI,:: $3.7102/gal or more,NO,NO,0.98,10,9.82,,open,,,
 Gas trader,Gas daily (national),2026-12-30T22:46,,KXAAAGASD-26DEC31-3.3400,Above 3.3400,NO,NO,0.79,12,9.62,,open,,,
+Polymarket favorite,Polymarket: politics,2026-12-30T23:02,,1722538,Will France pass a national budget by December 31?,YES,Yes,0.98,10,9.8,23.9,open,,,

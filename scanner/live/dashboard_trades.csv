@@ -2842,3 +2842,6 @@ Rain storm filter,Rain,2026-12-30T07:17,,KXRAIN-26DEC30-DAL,Rain in DAL on 2026-
 Favorite rule,Rain,2026-12-30T08:02,,KXRAIN-26DEC30-SEA,"Will it rain in Seattle on Dec 30, 2026?",YES,Rain,0.91,10,9.16,24.0,open,,,
 Favorite rule,Rain,2026-12-30T08:02,,KXRAIN-26DEC30-SAN,"Will it rain in San Diego on Dec 30, 2026?",YES,Rain,0.92,10,9.26,24.0,open,,,
 Favorite rule,Rain,2026-12-30T09:02,,KXRAIN-26DEC30-WPB,"Will it rain in West Palm Beach on Dec 30, 2026?",YES,Rain,0.7,14,10.01,20.0,open,,,
+Favorite rule,Diesel,2026-12-30T13:17,,KXDIESELD-26DEC31-T4.895,"Will Diesel Price on December 31, 2026 be above $4.895?",NO,NO,0.93,10,9.35,15.7,open,,,
+Favorite rule,Diesel,2026-12-30T13:17,,KXDIESELD-26DEC31-T4.890,"Will Diesel Price on December 31, 2026 be above $4.890?",NO,NO,0.88,11,9.77,15.7,open,,,
+Favorite rule,Diesel,2026-12-30T13:17,,KXDIESELD-26DEC31-T4.875,"Will Diesel Price on December 31, 2026 be above $4.875?",YES,YES,0.93,10,9.35,15.7,open,,,

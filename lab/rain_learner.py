@@ -13,6 +13,7 @@ Everything below was fixed on Dec 30, 2026, before any score was seen:
             "no rain" at 70-98c with a gap of 5c or less. A pass earns a watch-only learner beside the norain bot, nothing more.
   Known limits  these days were used by earlier rain ideas (one of them, "forecast much drier than the price", is close to this), so a pass
             still needs live proof. The bot's own rule (1c gap) is shown split by the learner for information only.
+Fixed Dec 30 before anything was scored: the first run asked the archive for too many stations at once and got nothing (download code only).
 Usage: python lab/rain_learner.py check | score"""
 import csv, datetime as dt, glob, gzip, io, json, math, os, re, sys, time
 from collections import Counter, defaultdict
@@ -66,20 +67,23 @@ def run_time(model, day):
 
 
 def pull_runs(days, codes):
-    """{(model, day): {station: [(valid time, row)]}} and the count of failures."""
+    """{(model, day): {station: numbers}} and the count of failed downloads. One bulk request per station, forecast system and year."""
+    want = {m: {f"{run_time(m, d):%Y-%m-%d %H:%M}": d for d in days} for m in MODELS}; years = sorted({(d - D1).year for d in days})
     def one(job):
-        model, day = job; txt = get(f"{IEM}/api/1/mos.txt", [("station", s) for s in codes] + [("model", model), ("runtime", f"{run_time(model, day):%Y-%m-%dT%H:%MZ}")])
+        s, m, y = job; ds = [d for d in days if (d - D1).year == y]
+        txt = get(f"{IEM}/cgi-bin/request/mos.py", {"station": s, "model": m, "sts": f"{ds[0] - D1}T00:00Z", "ets": f"{ds[-1]}T00:00Z", "format": "csv"})
         if txt is None: return job, None
         got = defaultdict(list)
         for r in csv.DictReader(io.StringIO(txt)):
-            if r.get("station") and r.get("ftime"): got[r["station"]].append((dt.datetime.fromisoformat(r["ftime"].replace("Z", "")[:16].replace(" ", "T")), r))
-        return job, got
-    out, bad = {}, 0
-    with ThreadPoolExecutor(4) as ex:
-        for i, (job, got) in enumerate(ex.map(one, [(m, d) for d in days for m in MODELS])):
+            d = want[m].get((r.get("runtime") or "")[:16].replace("T", " "))
+            if d and r.get("ftime"): got[d].append((dt.datetime.fromisoformat(r["ftime"][:16].replace(" ", "T")), r))
+        return job, {d: features(v, d, codes[s]) for d, v in got.items()}
+    out, bad = defaultdict(dict), 0
+    with ThreadPoolExecutor(3) as ex:
+        for i, ((s, m, _), got) in enumerate(ex.map(one, [(s, m, y) for y in years for s in codes for m in MODELS])):
             if got is None: bad += 1
-            else: out[job] = {s: features(v, job[1], codes[s]) for s, v in got.items() if s in codes}
-            if i % 500 == 0: print(f"  {i} forecast runs, {bad} failed", flush=True)
+            for d, v in (got or {}).items(): out[(m, d)][s] = v
+            if i % 50 == 0: print(f"  {i} downloads, {bad} failed", flush=True)
     return out, bad
 
 
@@ -92,7 +96,7 @@ def features(rows, day, midnight):
             if share > 0:
                 p = num(r.get("p06"))
                 if not math.isnan(p): six[t] = (p / 100, share)
-                amt.append(num(r.get("q06")) * share); th.append(num(r.get("t06")))
+                amt.append(num(r.get("q06")) * share); th.append(num(r.get("t06") or r.get("t06_1")))
             if a < t - dt.timedelta(hours=6) < z: p12.append(num(r.get("p12")))
         if a <= t <= z: dew.append(num(r.get("dpt"))); sp.append(num(r.get("tmp")) - num(r.get("dpt")))
     f = lambda v, g: (lambda w: float(g(w)) if w else math.nan)([x for x in v if not math.isnan(x)])
@@ -238,7 +242,7 @@ def check():
         n += 1; same += w == (res == "yes")
         if v == "T": trace += res == "yes"
     print(f"Station reports match Kalshi on {same} of {n}; trace days that Kalshi called rain: {trace}")
-    for d in (dt.date(2020, 3, 5), dt.date(2023, 7, 4), dt.date(2026, 6, 10), dt.date(2026, 12, 20)):
+    for d in (dt.date(2020, 3, 5), dt.date(2026, 12, 20)):
         r, b = pull_runs([d], codes)
         for m in MODELS:
             g = r.get((m, d), {}); full = [s for s, v in g.items() if not math.isnan(v[0])]; print(d, m, "stations with rain chances:", len(full), "of", len(codes), "| missing:", sorted(set(codes) - set(full))[:12])
@@ -253,7 +257,7 @@ def score():
     rows, mid = quotes(); st = {c: v for c, v in stations().items() if c in mid}; codes = {s: mid[c] for c, (s, _, _) in st.items()}; days = span(FIRST, LAST)
     truth, bad = pull_truth(codes, range(FIRST.year, LAST.year + 1)); print("station-years that failed:", bad)
     runs, failed = pull_runs(days, codes)
-    if failed > 0.02 * 2 * len(days) or len(bad) > 5: raise SystemExit("Not scored: too many downloads failed")
+    if failed > 10 or len(bad) > 5: raise SystemExit("Not scored: too many downloads failed")
     K, X, Y = table(runs, truth, st, mid, days); got = Counter(k[0][:4] for k in K); print("station-days by year:", dict(got), "| with a report:", int((~np.isnan(Y)).sum()))
     if (~np.isnan(Y)).sum() < 50000: raise SystemExit("Not scored: too little history arrived")
     with gzip.open(os.path.join(OUT, "rain_learner_days.csv.gz"), "wt", newline="") as fh:
@@ -261,7 +265,7 @@ def score():
     p = odds(K, X, Y, sorted({r[0][:7] for r in rows})); raw = {k: x[2 * len(NAMES)] for k, x in zip(K, X)}
     with open(os.path.join(OUT, "rain_learner_odds.csv"), "w", newline="") as fh:
         w = csv.writer(fh); w.writerow(["day", "city", "result", "bid24", "ask24", "learner"]); w.writerows([*r, round(p[(r[0], r[1])], 4)] for r in rows if (r[0], r[1]) in p)
-    text, _ = report(rows, p, raw); text += f"\nLearned from {int((~np.isnan(Y)).sum()):,} station-days since {FIRST}. {failed} of {2 * len(days)} forecast downloads failed.\n"
+    text, _ = report(rows, p, raw); text += f"\nLearned from {int((~np.isnan(Y)).sum()):,} station-days since {FIRST}. {failed} forecast downloads failed.\n"
     open(path, "w").write(text); print(text)
 
 

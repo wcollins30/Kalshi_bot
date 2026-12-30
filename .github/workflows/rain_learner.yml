@@ -26,6 +26,7 @@ jobs:
       - run: python lab/rain_learner.py check
       - run: python lab/rain_learner.py score
       - name: Save the report
+        if: always()
         run: |
           git config user.name "kalshi-paper-bot"
           git config user.email "actions@users.noreply.github.com"

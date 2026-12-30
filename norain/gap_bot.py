@@ -15,7 +15,7 @@ later, up to $200 a gap, one gap per market per 5 minutes. After the result, it 
 
 Rule, set Dec 30, 2026 before the first look on the server: judge once after 14 full days. Go on (Will opens a Polymarket US account for its live feed, still paper) only if the
 money figure averages $17 a day or more (about the $500 a month he is after) and 10 of the 14 days had one. Otherwise stop. No loosening of the marks."""
-import collections, csv, datetime as dt, io, json, os, re, subprocess, time, traceback, urllib.parse, urllib.request
+import collections, csv, datetime as dt, io, json, os, re, subprocess, threading, time, traceback, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 import norain_bot as N
 
@@ -36,7 +36,42 @@ def http(url, heads=False):
     except (OSError, ValueError) as ex: raise Slow(f"{url.split('?')[0][-60:]} {type(ex).__name__} {getattr(ex, 'code', '')}")
 
 
-kal = lambda path, **p: http(K_BASE + path + "?" + urllib.parse.urlencode(p)); pol = lambda path, p=(): http(P_BASE + path + "?" + urllib.parse.urlencode(list(p)))
+pol = lambda path, p=(): http(P_BASE + path + "?" + urllib.parse.urlencode(list(p)))
+gate, quiet, listed, asked = threading.Lock(), dict(next=0.0, until=0.0, wait=30), {}, {}
+
+
+def kal(path, **p):
+    """Every request to Kalshi goes through here: never two within 0.4 seconds, and after a "too many requests" we stay away for 30 seconds, then 60, up to 10 minutes.
+    The coin bots share this server's address, so they come first. (Fixed Dec 30, 2026: the first version asked for its lists too fast and kept being refused.)"""
+    with gate:
+        if time.time() < quiet["until"]: raise Slow("waiting, Kalshi asked us to slow down")
+        time.sleep(min(max(quiet["next"] - time.time(), 0), 1)); quiet["next"] = time.time() + 0.4
+    try: b = http(K_BASE + path + "?" + urllib.parse.urlencode(p))
+    except Slow as ex:
+        with gate:
+            if "429" in str(ex) and time.time() >= quiet["until"]: quiet["until"] = time.time() + quiet["wait"]; log(f"Kalshi asked us to slow down, staying away for {quiet['wait']}s"); quiet["wait"] = min(quiet["wait"] * 2, 600)
+        raise
+    return b
+
+
+def kalshi_lists(now):
+    """Refreshes ONE of Kalshi's lists per call, the most overdue one, and keeps the rest: 15-minute markets once a window, hourly levels every 5 minutes, games every half hour."""
+    w = now // 900; plan = [(f"KX{c}15M", "15m", w) for c in COINS] + [(f"KX{c}D", "hour", now // 300) for c in HOURLY] + [(g, "games", now // 1800) for g in GAMES.values()]
+    todo = sorted((x for x in plan if listed.get(x[0], (None,))[0] != x[2]), key=lambda x: asked.get(x[0], 0))
+    if not todo: return False
+    name, kind, turn = todo[0]; asked[name] = now
+    if kind == "games":
+        got, cur = [], None
+        for _ in range(4):
+            x = kal("/events", series_ticker=name, status="open", with_nested_markets="true", limit=200, **({"cursor": cur} if cur else {})); got += x.get("events") or []; cur = x.get("cursor")
+            if not cur: break
+    else: got = kal("/markets", series_ticker=name, status="open", **(dict(limit=20) if kind == "15m" else dict(min_close_ts=int(now), max_close_ts=int(now) + 3700, limit=1000))).get("markets") or []
+    if kind == "15m" and not any(stamp(m["open_time"]) <= now < stamp(m["close_time"]) and m.get("floor_strike") for m in got): turn = -1      # not opened yet, or no target yet: ask again next round
+    keep = ("ticker", "event_ticker", "open_time", "close_time", "floor_strike", "strike_type", "yes_bid_dollars", "yes_ask_dollars", "rules_primary", "rules_secondary")
+    listed[name] = (turn, got if kind == "games" else [{k: m.get(k) for k in keep} for m in got]); quiet["wait"] = 30
+    return True
+
+
 rule = lambda m: " ".join(str(m.get(k) or "") for k in ("rules_primary", "rules_secondary", "description"))
 fee = lambda venue, p: (K_FEE if venue == "K" else P_FEE) * p * (1 - p)
 
@@ -46,16 +81,14 @@ def coin_groups(now):
     """{("BTC", end time): {(venue, id): level}}. A market is used only if its text names the CF Benchmarks index."""
     G = collections.defaultdict(dict)
     for c in COINS:
-        for m in kal("/markets", series_ticker=f"KX{c}15M", status="open", limit=20).get("markets") or []:
+        for m in listed.get(f"KX{c}15M", (0, []))[1]:
             z = stamp(m["close_time"])
             if m.get("floor_strike") and m.get("strike_type") == "greater_or_equal" and stamp(m["open_time"]) <= now < z and "CF Benchmarks" in rule(m): G[c, z][("K", m["ticker"])] = float(m["floor_strike"])
-        time.sleep(0.15)
         if c in HOURLY:
-            for m in kal("/markets", series_ticker=f"KX{c}D", status="open", min_close_ts=int(now), max_close_ts=int(now) + 3700, limit=1000).get("markets") or []:
+            for m in listed.get(f"KX{c}D", (0, []))[1]:
                 b, a = num(m.get("yes_bid_dollars")), num(m.get("yes_ask_dollars"))
                 if m.get("strike_type") == "greater" and m.get("floor_strike") is not None and b is not None and a is not None and a >= 0.06 and b <= 0.94 and "CF Benchmarks" in rule(m):
                     s = str(m["floor_strike"]); step = 10 ** -len(s.split(".")[1]) if "." in s else 0; G[c, stamp(m["close_time"])][("K", m["ticker"])] = round(float(s) + step, 8)      # "above 48,499.99" is "at or above 48,500"
-            time.sleep(0.15)
     off = 0
     while True:
         ms = pol("/markets", [("active", "true"), ("closed", "false"), ("categories", "crypto"), ("limit", 500), ("offset", off)]).get("markets") or []; off += len(ms)
@@ -95,10 +128,7 @@ def game_groups(now, games):
     """{("nba 26DEC30NOPDET", start): {(venue, id): "A" or "B"}}: A is Polymarket's long team. Both teams must match by name or by letters, or the game is left out."""
     G, left = {}, 0
     for lg, series in GAMES.items():
-        ev, cur = [], None
-        for _ in range(4):
-            r = kal("/events", series_ticker=series, status="open", with_nested_markets="true", limit=200, **({"cursor": cur} if cur else {})); ev += r.get("events") or []; cur = r.get("cursor"); time.sleep(0.15)
-            if not cur: break
+        ev = listed.get(series, (0, []))[1]
         for e in ev:
             m = re.match(r"\w+-(\d\d[A-Z]{3}\d\d)([A-Z0-9]+)$", e["event_ticker"]); ms = e.get("markets") or []
             if not m or len(ms) != 2: continue
@@ -223,29 +253,32 @@ def main(seconds=None):
             if a < due[name]: return
             due[name] = a + retry
             try: job(); due[name] = a + every
-            except Slow as ex: log(f"{name}: slow, will retry:", ex)
+            except Slow as ex:
+                if "waiting" not in str(ex): log(f"{name}: slow, will retry:", ex)
             except Exception: log(f"{name} failed, will retry:\n" + traceback.format_exc())
             N.still_alive()
         def coins(): nonlocal C; C = coin_groups(now)
         def listing(): nonlocal games; games = poly_games(now); due["games"] = 0
         def match(): nonlocal G, left; G, left = game_groups(now, games)
         busy = now % 900 < 20 or now % 900 > 895                      # quarter hours: every coin bot asks Kalshi for its new market then
-        if not busy: step("coins", 120, coins, 15); step("listing", 7200, listing, 300); step("games", 900, match)
-        if now % 900 < 40 and C and min(z for _, z in C) <= now: due["coins"] = 0
+        if not busy:
+            def lists():
+                if kalshi_lists(now): due["coins"] = min(due["coins"], a + 10); due["games"] = min(due["games"], a + 60)
+            step("Kalshi lists", 4, lists, 4); step("coins", 120, coins, 30); step("listing", 7200, listing, 300); step("games", 900, match)
         want = {("coins", k): v for k, v in C.items() if k[1] > now + 5 and 0.04 <= price_of.get(("coins", k), 0.5) <= 0.96}
         want.update({("games", k): v for k, v in G.items() if now - 4.5 * 3600 < k[1] < now + 3 * 3600 and 0.02 <= price_of.get(("games", k), 0.5) <= 0.98})
         ready = sorted((due_at.get(w, 0), w) for w in want if due_at.get(w, 0) <= now)
         try:
             for _, w in [] if busy else ready[:1]: due_at[w] = now + 30; due_at[w] = time.time() + look(*w, want[w]) + (30 if w[0] == "games" else 0); n += 1; good = time.time()
         except Slow as ex:
-            if "404" not in str(ex): log("slow or unreachable, carrying on:", ex); time.sleep(3)      # 404: a new window that Polymarket has not opened yet
+            if "404" not in str(ex) and "waiting" not in str(ex): log("slow or unreachable, carrying on:", ex); time.sleep(3)      # 404: a new window that Polymarket has not opened yet
         except Exception: log("look failed, carrying on:\n" + traceback.format_exc()); time.sleep(3)
         step("paid", 600, paid); step("report", 60, lambda: report(good, dict(coins=len(C), games=len(G)), left))
         if a >= due["log"]:
             log(f"check ok: {n} looks, {len(want)} questions being watched ({len(C)} coin and {len(G)} games found), {len(S['rows'])} gaps so far"); n = 0; due["log"] = a + 600
             for x in [x for x in due_at if x[1][1] < now - 6 * 3600]: due_at.pop(x, None); price_of.pop(x, None); last_gap.pop(x, None)
         if os.environ.get("BOT_BACKUP") == "1": step("backup", 1800, backup, 300)
-        N.still_alive(); time.sleep(max(0.05, 0.5 - (time.monotonic() - a)))      # at most two looks a second, so about two to four requests to each exchange
+        N.still_alive(); time.sleep(max(0.05, 1 - (time.monotonic() - a)))      # at most one look a second
     report(good, dict(coins=len(C), games=len(G)), left)
     return C, G, games
 

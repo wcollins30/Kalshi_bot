@@ -205,6 +205,11 @@ def scoreboard(now, fs):
     except (OSError, ValueError): cp = None
     off = " (off?)" if cp and now - cp["time"] > 300 else ""; q = cp["profit"] if cp else 0
     L.append(table("Copy bot" + off, ["", "", f"{cp['copied']:,.0f} copied" if cp else "", money(q) if cp else "--"], lambda i, t: by_sign(q, t) if i == 3 else dim(t), bad if off else None))
+    for name, folder, note, val in (("Rain-now bot", "rainfast", lambda x: f"{x['signals']} reports", lambda x: x["profit"] if x["bets"] else None), ("Gap watcher", "gaps", lambda x: f"{x['gaps']} gaps", lambda x: None)):
+        try: x = json.load(open(f"{HOME}/{folder}-data/live.json"))
+        except (OSError, ValueError): x = None
+        off = " (off?)" if x and now - x["time"] > 300 else ""; q = val(x) if x else None
+        L.append(table(name + off, ["", "", note(x) if x else "", money(q) if q is not None else "--"], lambda i, t, q=q: by_sign(q or 0, t) if i == 3 and q is not None else dim(t), bad if off else None))
     g = {c: fs[c]["grade"] for c in COINS}; L.append(table("AVERAGE MISS", [f"{g[c]['n']:,} windows" if g[c] else "--" for c in COINS] + ["low is good"], lambda i, t: dim(t), head))
     for k in ODDS:
         best = [bool(g[c]) and k == min(g[c]["miss"], key=g[c]["miss"].get) for c in COINS]

@@ -168,7 +168,7 @@ class Coin:
 
     def fresh(self):
         """Forget anything that depended on an unbroken connection."""
-        self.yes, self.no, self.ready, self.sid, self.seq, self.top = {}, {}, False, None, None, None
+        self.yes, self.no, self.ready, self.top = {}, {}, False, None
         self.past = collections.deque(); self.pending = {}
 
     def book(self):
@@ -263,23 +263,36 @@ def backup_forever():
 class Bot:
     def __init__(self):
         self.files = Files(); self.coins = {c: Coin(c) for c in COINS}; self.ws = None; self.site = B.Site(REST); self.pool = cf.ThreadPoolExecutor(1)
-        self.asked = {}; self.ids = 0; self.waiting = {}; self.settling = None; self.next_settle = 0; self.next_flush = 0; self.last_msg = 0; self.last_err = 0; self.timing = None; self.next_timing = time.time() + 90
+        self.asked = {}; self.ids = 0; self.no_books(); self.waiting = {}; self.settling = None; self.next_settle = 0; self.next_flush = 0; self.last_msg = 0; self.last_err = 0; self.timing = None; self.next_timing = time.time() + 90
 
     # -- the stream
     def tell(self, cmd, about=None, **params): self.ids += 1; self.asked[self.ids] = about; self.ws.send(dict(id=self.ids, cmd=cmd, params=params))
 
+    def no_books(self): self.sid = self.seq = None; self.queue, self.old = [], []
+
     def connect(self):
-        self.ws = Socket(WS_URL, sign("GET", urlsplit(WS_URL).path)); self.asked = {}
+        self.ws = Socket(WS_URL, sign("GET", urlsplit(WS_URL).path)); self.asked = {}; self.no_books()
         for c in self.coins.values(): c.fresh()
         self.tell("subscribe", "1hz", channels=["cfbenchmarks_value"], index_ids=list(BY_INDEX)); self.tell("subscribe", "5hz", channels=["cfbenchmarks_value_5hz"], index_ids=list(BY_INDEX))
         for c in self.coins.values():
             if c.m: self.watch(c)
         log("connected to Kalshi's live feed")
 
-    def watch(self, c): self.tell("subscribe", c.name, channels=["orderbook_delta"], market_tickers=[c.m["ticker"]])
+    def watch(self, c):
+        """All order books share one subscription, because Kalshi numbers their messages with one shared count."""
+        t = c.m["ticker"]
+        if self.sid is not None:
+            self.tell("update_subscription", "books", sids=[self.sid], market_tickers=[t], action="add_markets")
+            gone = [x for x in self.old if x != t]; self.old = []
+            if gone: self.tell("update_subscription", "books", sids=[self.sid], market_tickers=gone, action="delete_markets")
+        elif "books" in self.asked.values(): self.queue.append(c)
+        else: self.tell("subscribe", "books", channels=["orderbook_delta"], market_tickers=[t])
 
     def hear(self, x):
         kind, m, now = x.get("type"), x.get("msg") or {}, time.time()
+        if self.sid is not None and x.get("sid") == self.sid and x.get("seq") is not None:      # books and their confirmations, one count
+            if self.seq is not None and x["seq"] != self.seq + 1 and not (x["seq"] == self.seq and not kind.startswith("orderbook")): raise ConnectionError(f"missed an order book message: expected {self.seq + 1}, got {x['seq']} ({kind})")
+            self.seq = x["seq"]
         if kind == "cfbenchmarks_value_5hz": self.on_index(m, float(m["value_usd"]), int(m["source_ts_ms"]), now)
         elif kind == "cfbenchmarks_value":
             c = self.coins.get(BY_INDEX.get(m.get("index_id")))
@@ -290,22 +303,26 @@ class Bot:
                 if int(f["window_size"]) >= 60: c.boundary[round(src / 1000 / 900) * 900] = float(f["value"])
             self.on_index(m, value, src, now)
         elif kind in ("orderbook_snapshot", "orderbook_delta"):
-            c = next((c for c in self.coins.values() if c.sid == x.get("sid") and c.m and c.m["ticker"] == m.get("market_ticker")), None)
+            c = next((c for c in self.coins.values() if c.m and c.m["ticker"] == m.get("market_ticker")), None)
             if not c: return
             if kind == "orderbook_snapshot":
                 c.yes, c.no = ({round(float(p), 4): float(q) for p, q in m.get(k) or []} for k in ("yes_dollars_fp", "no_dollars_fp")); c.ready = True
             else:
-                if c.seq is not None and x["seq"] != c.seq + 1: raise ConnectionError("missed an order book message")
+                if not c.ready: return
                 side = c.yes if m["side"] == "yes" else c.no; p = round(float(m["price_dollars"]), 4); q = side.get(p, 0) + float(m["delta_fp"])
                 if q > 0.001: side[p] = q
                 else: side.pop(p, None)
-            c.seq = x["seq"]; b = c.book()
+            b = c.book()
             if b != c.top:
                 if b and (c.top is None or (b[0], b[2]) != (c.top[0], c.top[2])): self.files.lines.append(f"{now:.3f},{c.name},b,{b[0]},{b[2]},{c.m['close'] - now:.1f},")
                 c.top = b; self.decide(c, now)
         elif kind == "subscribed":
             about = self.asked.get(x.get("id"))
-            if about in self.coins: self.coins[about].sid = m.get("sid"); self.coins[about].seq = None
+            if about == "books":
+                self.sid = m.get("sid"); todo, self.queue = self.queue, []
+                for c in todo:
+                    if c.m: self.watch(c)
+        elif kind == "error" and self.asked.get(x.get("id")) == "books": raise ConnectionError(f"order books refused: code {m.get('code')} {str(m.get('msg'))[:80]}")
         elif kind == "error": self.problem("feed", RuntimeError(f"code {m.get('code')} {str(m.get('msg'))[:80]} (asked for {self.asked.get(x.get('id'))})"))
 
     def on_index(self, m, value, src, now):
@@ -375,7 +392,7 @@ class Bot:
         for c in self.coins.values():
             if c.m and now >= c.m["close"]:
                 self.waiting[c.m["ticker"]] = c.m
-                if c.sid is not None: self.tell("unsubscribe", sids=[c.sid])
+                self.old.append(c.m["ticker"])
                 c.m = None; c.fresh()
             if c.finding and c.finding.done():
                 job, c.finding = c.finding, None

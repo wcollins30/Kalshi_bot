@@ -2845,3 +2845,4 @@ Favorite rule,Rain,2026-12-30T09:02,,KXRAIN-26DEC30-WPB,"Will it rain in West Pa
 Favorite rule,Diesel,2026-12-30T13:17,,KXDIESELD-26DEC31-T4.895,"Will Diesel Price on December 31, 2026 be above $4.895?",NO,NO,0.93,10,9.35,15.7,open,,,
 Favorite rule,Diesel,2026-12-30T13:17,,KXDIESELD-26DEC31-T4.890,"Will Diesel Price on December 31, 2026 be above $4.890?",NO,NO,0.88,11,9.77,15.7,open,,,
 Favorite rule,Diesel,2026-12-30T13:17,,KXDIESELD-26DEC31-T4.875,"Will Diesel Price on December 31, 2026 be above $4.875?",YES,YES,0.93,10,9.35,15.7,open,,,
+Favorite rule,Diesel,2026-12-30T13:47,,KXDIESELD-26DEC31-T4.880,"Will Diesel Price on December 31, 2026 be above $4.880?",YES,YES,0.77,12,9.39,15.2,open,,,

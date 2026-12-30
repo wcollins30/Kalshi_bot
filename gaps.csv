@@ -13,7 +13,7 @@ seen,kind,group,leg1,leg2,cost_with_fees,best_edge,usd_at_first,profit_at_first,
 2026-12-30T19:52:21+00:00,coins,BTC 48306.6,Kalshi KXBTC15M-26DEC301500-00 yes,Polymarket cpc-btc-updown-15m-2026-12-30-1945z no,0.9845,0.0155,12.8,0.2,0.0,0.0,1.0,7.6,1.0
 2026-12-30T19:53:26+00:00,coins,BTC 48300,Polymarket cpc-btc-above-hr-2026-12-30-2000z-48300 yes,Kalshi KXBTCD-26DEC3015-T48299.99 no,0.9734,0.0266,48.67,1.33,200.0,6.8,1.0,6.6,1.0
 2026-12-30T19:57:52+00:00,coins,BTC 48306.6,Polymarket cpc-btc-updown-15m-2026-12-30-1945z yes,Kalshi KXBTC15M-26DEC301500-00 no,0.9852,0.0148,200.0,3.0,0.0,0.0,1.0,2.1,1.0
-2026-12-30T19:58:19+00:00,games,cbb 26DEC30CHATWCU,Kalshi KXNCAAMBGAME-26DEC30CHATWCU-WCU no,Polymarket aec-cbb-chat-wcar-2026-12-30 no,0.7498,0.2502,200.0,48.16,200.0,51.02,1.0,-118.3,
+2026-12-30T19:58:19+00:00,games,cbb 26DEC30CHATWCU,Kalshi KXNCAAMBGAME-26DEC30CHATWCU-WCU no,Polymarket aec-cbb-chat-wcar-2026-12-30 no,0.7498,0.2502,200.0,48.16,200.0,51.02,1.0,-118.3,1.0
 2026-12-30T20:11:58+00:00,coins,BNB 455.23,Polymarket cpcbnb-bnb-updown-15m-2026-12-30-2000z yes,Kalshi KXBNB15M-26DEC301515-15 no,0.9778,0.0222,35.97,0.66,0.0,0.0,1.0,3.0,1.0
 2026-12-30T20:12:56+00:00,coins,BTC 48351.1,Kalshi KXBTC15M-26DEC301515-15 yes,Polymarket cpc-btc-updown-15m-2026-12-30-2000z no,0.9035,0.0965,200.0,20.14,111.11,2.21,1.0,2.1,1.0
 2026-12-30T20:21:02+00:00,coins,SOL 58.7915,Polymarket cpcsol-sol-updown-15m-2026-12-30-2015z yes,Kalshi KXSOL15M-26DEC301530-30 no,0.9595,0.0405,137.11,4.09,137.11,4.09,1.0,9.0,1.0
@@ -37,3 +37,4 @@ seen,kind,group,leg1,leg2,cost_with_fees,best_edge,usd_at_first,profit_at_first,
 2026-12-30T21:51:02+00:00,coins,BTC 49000,Kalshi KXBTCD-26DEC3017-T48999.99 yes,Polymarket cpc-btc-above-day-2026-12-30-49000 no,0.9417,0.0583,189.87,10.13,200.0,14.14,1.0,9.0,1.0
 2026-12-30T21:51:45+00:00,coins,ETH 1572.36,Kalshi KXETH15M-26DEC301700-00 yes,Polymarket cpceth-eth-updown-15m-2026-12-30-2145z no,0.9712,0.0288,200.0,5.28,200.0,7.45,1.0,8.2,1.0
 2026-12-30T22:23:33+00:00,coins,SOL 60.0663,Kalshi KXSOL15M-26DEC301730-30 yes,Polymarket cpcsol-sol-updown-15m-2026-12-30-2215z no,0.9444,0.0556,38.98,0.8,4.71,0.07,1.0,6.4,1.0
+2026-12-30T23:08:34+00:00,coins,XRP 0.7527,Kalshi KXXRP15M-26DEC301815-15 yes,Polymarket cpcxrp-xrp-updown-15m-2026-12-30-2300z no,0.9872,0.0128,195.46,2.54,194.56,3.44,1.0,6.4,

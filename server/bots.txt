@@ -3,4 +3,5 @@
 # Each runs as the limited user "bot" with its own data folder and its own results branch (name-data).
 eth15 btc15/btc15_bot.py ETH
 sol15 btc15/btc15_bot.py SOL
+index15 btc15/index_bot.py
 # The no-rain and Bitcoin bots were set up by hand and are not listed here.

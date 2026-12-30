@@ -189,9 +189,10 @@ def everything(now, height=999):
         return cell
     last = ["LAST 5 CALLS (+ right, - wrong)", *[row(f"  {['Newest', '2nd', '3rd', '4th', '5th'][i]}", past(i)) for i in range(5)]]
     study = ["LEARNERS LAST STUDIED", *[f"  {c}  " + (when(dt.datetime.fromisoformat(fs[c]["hist"][-1]["trained"]).timestamp()) if fs[c]["hist"] else "not yet") for c in COINS]]
+    new = version_two(now, row)
     try: st = json.load(open(LINK)); link = ["GITHUB LINK", "  " + str(st.get("note", "on"))[:56]]
     except (OSError, ValueError): link = ["GITHUB LINK", "  Not set up yet."]
-    return fit(top, [guess, think, play, score, last, study, link], ["Up close: bots btc, bots eth, bots sol. Ctrl+C closes."], height, "bots once")
+    return fit(top, [guess, think, new, play, score, last, study, link], ["Up close: bots btc, bots eth, bots sol. Ctrl+C closes."], height, "bots once")
 
 
 def locked(coin, s):
@@ -201,6 +202,19 @@ def locked(coin, s):
     if k["call"] is None and k["left"] is not None and k["left"] > 300 >= s["left"] > 290 and s["learner"] is not None: k["call"] = call(s["learner"])
     if s["left"] > 300 or k["call"] is None: k["left"] = s["left"] if s["left"] > 300 else k["left"]
     return k["call"] or ("at 5:00" if s["left"] > 300 else "not seen")
+
+
+def version_two(now, row):
+    """The version 2 bot: its odds now and each rule's finished bets."""
+    f = saved.setdefault("two", dict(at=-1e9))
+    if not 0 <= now - f["at"] < 10: f.update(at=now, on=os.path.isdir(f"{HOME}/index15-data"), rows=rows(f"{HOME}/index15-data/index15_trades.csv"))
+    if not f["on"]: return ["VERSION 2 BOT", "  Not started yet."]
+    try: s = json.load(open(f"{HOME}/index15-data/raw/live.json"))
+    except (OSError, ValueError): return ["VERSION 2 BOT", "  Waiting for the Kalshi key."]
+    if now - s["time"] > 30: return ["VERSION 2 BOT", f"  NO UPDATE for {(now - s['time']) / 60:.0f} min."]
+    done = [t for t in f["rows"] if t["kind"] == "bet" and t["status"] == "settled"]; odds = lambda i: lambda c: pct(s["coins"][c]["odds"][i]).strip()
+    def rule(k): xs = [t for t in done if t["rule"] == k]; return f"  {k:<10}{sum(float(t['pnl']) > 0 for t in xs)} of {len(xs)} won, {money(sum(float(t['pnl']) for t in xs))}"
+    return ["VERSION 2 BOT (official index, pretend bets)", row("  Catch-up", odds(1)), row("  Level", odds(0)), *[rule(k) for k in ("catchup", "level", "lastmin")]]
 
 
 def files_rain(now):

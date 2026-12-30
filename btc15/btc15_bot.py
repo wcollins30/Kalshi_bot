@@ -28,6 +28,7 @@ the formula or the bets above; if it breaks, this bot carries on without it."""
 import collections, concurrent.futures as cf, csv, datetime as dt, glob, gzip, http.client, io, json, math, os, socket
 import subprocess, sys, threading, time, traceback
 from urllib.parse import urlsplit
+from zoneinfo import ZoneInfo
 import learner
 
 COIN = os.environ.get("BOT_SETTING") or "BTC"
@@ -295,6 +296,11 @@ def still_alive():
 
 # ---------------------------------------------------------------- the learner's side (runs beside the main loop)
 
+def midnight(now, days=1):
+    """The next midnight Central (days=1) or the last one (days=0)."""
+    d = dt.datetime.fromtimestamp(now, ZoneInfo("America/Chicago")); return dt.datetime.combine(d.date() + dt.timedelta(days), dt.time(), d.tzinfo).timestamp()
+
+
 class Learner:
     """Keeps a day of one-minute prices, refits once a day in a separate low-priority process, and gives its odds."""
     def __init__(self):
@@ -321,11 +327,9 @@ class Learner:
             if self.job.returncode: log("learner: refit failed, will retry in an hour"); self.next_fit = now + 3600
             self.job = None
         if self.job is None and now >= self.next_fit:
-            age = now - self.loaded if self.loaded else math.inf
-            if age >= 86000:
-                self.job = subprocess.Popen([sys.executable, "-B", learner.__file__, DATA, COINBASE, COIN], preexec_fn=lambda: os.nice(10))
-                self.next_fit = now + 86400
-            else: self.next_fit = now + 86000 - age
+            tonight = midnight(now)                                    # studies at midnight Central, or right away if it missed one
+            if self.loaded < midnight(now, 0): self.job = subprocess.Popen([sys.executable, "-B", learner.__file__, DATA, COINBASE, COIN], preexec_fn=lambda: os.nice(10))
+            self.next_fit = tonight
 
     def think(self, secs_left, idx, strike, prices, now):
         """Learner columns for one check; blanks if anything is missing. Never raises."""

@@ -1,23 +1,14 @@
 # Server health
 
-Written 2026-12-30 17:49 UTC. Up 1.0 days. Load 0.11.
-Memory free 418 of 961 MB. Disk free 26.6 of 30.1 GB.
-Code version cdbc38b. Last update news (2026-12-30 17:34 UTC): Started gaps-bot.
+Written 2026-12-30 17:59 UTC. Up 1.0 days. Load 0.16.
+Memory free 429 of 961 MB. Disk free 26.6 of 30.1 GB.
+Code version 3d114c9. Last update news (2026-12-30 17:59 UTC): Installed 3d114c9: norain/gap_bot.py. Restarted: norain-bot, copy-bot, rainfast-bot, gaps-bot.
 
 ## norain-bot: active
 
-Restarted by itself 0 times. Memory 14 MB.
+Restarted by itself 0 times. Memory 12 MB.
 
 ```
-2026-12-30T09:16:24-06:00  check ok: 38 rain markets looked at, 5 bets open
-2026-12-30T09:26:54-06:00  check ok: 38 rain markets looked at, 5 bets open
-2026-12-30T09:34:25-06:00  backed up to GitHub
-2026-12-30T09:37:24-06:00  check ok: 38 rain markets looked at, 5 bets open
-2026-12-30T09:47:54-06:00  check ok: 38 rain markets looked at, 5 bets open
-2026-12-30T09:58:24-06:00  check ok: 38 rain markets looked at, 5 bets open
-2026-12-30T10:08:54-06:00  check ok: 38 rain markets looked at, 5 bets open
-2026-12-30T10:19:24-06:00  check ok: 38 rain markets looked at, 5 bets open
-2026-12-30T10:29:54-06:00  check ok: 38 rain markets looked at, 5 bets open
 2026-12-30T10:34:25-06:00  backed up to GitHub
 2026-12-30T10:40:24-06:00  check ok: 38 rain markets looked at, 5 bets open
 2026-12-30T10:50:54-06:00  check ok: 38 rain markets looked at, 5 bets open
@@ -34,6 +25,15 @@ Restarted by itself 0 times. Memory 14 MB.
 2026-12-30T11:34:09-06:00  check ok: 38 rain markets looked at, 5 bets open
 2026-12-30T11:34:11-06:00  backed up to GitHub
 2026-12-30T11:44:40-06:00  check ok: 38 rain markets looked at, 5 bets open
+2026-12-30T11:55:09-06:00  check ok: 38 rain markets looked at, 5 bets open
+2026-12-30T11:59:00-06:00  Stopping norain-bot.service - Kalshi no-rain PAPER bot...
+2026-12-30T11:59:00-06:00  norain-bot.service: Deactivated successfully.
+2026-12-30T11:59:00-06:00  Stopped norain-bot.service - Kalshi no-rain PAPER bot.
+2026-12-30T11:59:00-06:00  norain-bot.service: Consumed 3.343s CPU time, 14.9M memory peak, 0B memory swap peak.
+2026-12-30T11:59:00-06:00  Started norain-bot.service - Kalshi no-rain PAPER bot.
+2026-12-30T11:59:01-06:00  no-rain paper bot started: 11 bets on file, 5 open. PAPER ONLY.
+2026-12-30T11:59:05-06:00  check ok: 38 rain markets looked at, 5 bets open
+2026-12-30T11:59:06-06:00  backed up to GitHub
 ```
 
 ## btc15-bot: active
@@ -70,18 +70,9 @@ Restarted by itself 0 times. Memory 23 MB.
 
 ## copy-bot: active
 
-Restarted by itself 0 times. Memory 20 MB.
+Restarted by itself 0 times. Memory 19 MB.
 
 ```
-2026-12-30T10:36:38-06:00  check ok: 62 new things copied or missed since the last note, 298 positions held
-2026-12-30T10:41:38-06:00  check ok: 27 new things copied or missed since the last note, 303 positions held
-2026-12-30T10:46:37-06:00  check ok: 11 new things copied or missed since the last note, 312 positions held
-2026-12-30T10:51:38-06:00  check ok: 26 new things copied or missed since the last note, 324 positions held
-2026-12-30T10:54:18-06:00  backed up to GitHub
-2026-12-30T10:56:38-06:00  check ok: 23 new things copied or missed since the last note, 328 positions held
-2026-12-30T11:01:37-06:00  check ok: 53 new things copied or missed since the last note, 332 positions held
-2026-12-30T11:06:38-06:00  check ok: 54 new things copied or missed since the last note, 342 positions held
-2026-12-30T11:11:37-06:00  check ok: 47 new things copied or missed since the last note, 352 positions held
 2026-12-30T11:14:19-06:00  backed up to GitHub
 2026-12-30T11:16:38-06:00  check ok: 27 new things copied or missed since the last note, 359 positions held
 2026-12-30T11:21:38-06:00  check ok: 25 new things copied or missed since the last note, 366 positions held
@@ -98,6 +89,15 @@ Restarted by itself 0 times. Memory 20 MB.
 2026-12-30T11:39:07-06:00  check ok: 26 new things copied or missed since the last note, 383 positions held
 2026-12-30T11:44:06-06:00  check ok: 16 new things copied or missed since the last note, 387 positions held
 2026-12-30T11:49:07-06:00  check ok: 14 new things copied or missed since the last note, 391 positions held
+2026-12-30T11:54:06-06:00  check ok: 25 new things copied or missed since the last note, 399 positions held
+2026-12-30T11:56:37-06:00  backed up to GitHub
+2026-12-30T11:59:01-06:00  Stopping copy-bot.service - Kalshi PAPER bot copy-bot (from server/bots.txt)...
+2026-12-30T11:59:01-06:00  copy-bot.service: Deactivated successfully.
+2026-12-30T11:59:01-06:00  Stopped copy-bot.service - Kalshi PAPER bot copy-bot (from server/bots.txt).
+2026-12-30T11:59:01-06:00  copy-bot.service: Consumed 12.116s CPU time, 22.9M memory peak, 0B memory swap peak.
+2026-12-30T11:59:01-06:00  Started copy-bot.service - Kalshi PAPER bot copy-bot (from server/bots.txt).
+2026-12-30T11:59:01-06:00  copy paper bot started: 2,287 copied so far. PAPER ONLY.
+2026-12-30T11:59:03-06:00  check ok: 8 new things copied or missed since the last note, 402 positions held
 ```
 
 ## eth15-bot: active
@@ -105,7 +105,6 @@ Restarted by itself 0 times. Memory 20 MB.
 Restarted by itself 0 times. Memory 22 MB.
 
 ```
-2026-12-30T10:35:24-06:00  missed KXETH15M-26DEC301145-45 NO at 34c, model says 47%
 2026-12-30T10:35:30-06:00  paper bet KXETH15M-26DEC301145-45 NO at 28c, model says 37%
 2026-12-30T10:45:19-06:00  settled KXETH15M-26DEC301145-45 missed WON $18.68
 2026-12-30T10:45:19-06:00  settled KXETH15M-26DEC301145-45 bet WON $24.7
@@ -130,38 +129,39 @@ Restarted by itself 0 times. Memory 22 MB.
 2026-12-30T11:46:29-06:00  missed KXETH15M-26DEC301300-00 NO at 55c, model says 63%
 2026-12-30T11:46:33-06:00  paper bet KXETH15M-26DEC301300-00 NO at 51c, model says 61%
 2026-12-30T11:48:44-06:00  check ok: 104 rows on file, 542 model checks scored
+2026-12-30T11:55:42-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 ```
 
 ## gaps-bot: active
 
-Restarted by itself 0 times. Memory 39 MB.
+Restarted by itself 0 times. Memory 38 MB.
 
 ```
-2026-12-30T11:44:07-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-30T11:44:22-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-30T11:44:36-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-30T11:44:52-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-30T11:44:54-06:00  check ok: 83 looks, 8 questions being watched (0 coin and 98 games found), 0 gaps so far
-2026-12-30T11:45:21-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-30T11:45:37-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-30T11:45:52-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-30T11:46:07-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-30T11:46:22-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-30T11:46:38-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-30T11:46:52-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-30T11:47:08-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-30T11:47:23-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-30T11:47:38-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-30T11:47:53-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-30T11:48:08-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-30T11:48:23-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-30T11:48:39-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-30T11:48:54-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-30T11:49:09-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-30T11:49:24-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-30T11:49:39-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-30T11:49:54-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-30T11:49:54-06:00  games: slow, will retry: https://external-api.kalshi.com/trade-api/v2/events HTTPError 429
+2026-12-30T11:55:27-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
+2026-12-30T11:55:42-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
+2026-12-30T11:55:57-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
+2026-12-30T11:55:58-06:00  games: slow, will retry: https://external-api.kalshi.com/trade-api/v2/events HTTPError 429
+2026-12-30T11:56:13-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
+2026-12-30T11:56:28-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
+2026-12-30T11:56:43-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
+2026-12-30T11:56:58-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
+2026-12-30T11:56:58-06:00  games: slow, will retry: https://external-api.kalshi.com/trade-api/v2/events HTTPError 429
+2026-12-30T11:57:13-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
+2026-12-30T11:57:28-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
+2026-12-30T11:57:43-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
+2026-12-30T11:57:58-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
+2026-12-30T11:57:58-06:00  games: slow, will retry: https://external-api.kalshi.com/trade-api/v2/events HTTPError 429
+2026-12-30T11:58:13-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
+2026-12-30T11:58:28-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
+2026-12-30T11:58:43-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
+2026-12-30T11:58:58-06:00  coins: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
+2026-12-30T11:58:58-06:00  games: slow, will retry: https://external-api.kalshi.com/trade-api/v2/events HTTPError 429
+2026-12-30T11:59:01-06:00  Stopping gaps-bot.service - Kalshi PAPER bot gaps-bot (from server/bots.txt)...
+2026-12-30T11:59:01-06:00  gaps-bot.service: Deactivated successfully.
+2026-12-30T11:59:01-06:00  Stopped gaps-bot.service - Kalshi PAPER bot gaps-bot (from server/bots.txt).
+2026-12-30T11:59:01-06:00  gaps-bot.service: Consumed 6.708s CPU time, 42.3M memory peak, 0B memory swap peak.
+2026-12-30T11:59:01-06:00  Started gaps-bot.service - Kalshi PAPER bot gaps-bot (from server/bots.txt).
+2026-12-30T11:59:01-06:00  gap watcher started: 0 gaps on file. WATCHING ONLY.
 ```
 
 ## index15-bot: active
@@ -201,7 +201,6 @@ Restarted by itself 0 times. Memory 34 MB.
 Restarted by itself 0 times. Memory 34 MB.
 
 ```
-2026-12-30T09:19:32-06:00  check ok: 11 rows on file, 282 model checks scored
 2026-12-30T09:34:32-06:00  check ok: 11 rows on file, 288 model checks scored
 2026-12-30T09:35:01-06:00  missed KXNEAR15M-26DEC301045-45 NO at 73c, model says 79%
 2026-12-30T09:35:03-06:00  backed up to GitHub
@@ -226,6 +225,7 @@ Restarted by itself 0 times. Memory 34 MB.
 2026-12-30T11:34:32-06:00  check ok: 14 rows on file, 343 model checks scored
 2026-12-30T11:35:09-06:00  backed up to GitHub
 2026-12-30T11:49:33-06:00  check ok: 14 rows on file, 349 model checks scored
+2026-12-30T11:52:31-06:00  bitstamp problem, carrying on: ValueError odd quote 2.43012/2.43556
 ```
 
 ## rainfast-bot: active
@@ -245,6 +245,14 @@ Restarted by itself 0 times. Memory 12 MB.
 2026-12-30T11:34:54-06:00  backed up to GitHub
 2026-12-30T11:36:21-06:00  weather reports unreachable, trying again: TimeoutError The read operation timed out
 2026-12-30T11:44:55-06:00  check ok: 107 reports from 43 stations, 86 rain markets open
+2026-12-30T11:54:55-06:00  check ok: 78 reports from 43 stations, 86 rain markets open
+2026-12-30T11:59:01-06:00  Stopping rainfast-bot.service - Kalshi PAPER bot rainfast-bot (from server/bots.txt)...
+2026-12-30T11:59:01-06:00  rainfast-bot.service: Deactivated successfully.
+2026-12-30T11:59:01-06:00  Stopped rainfast-bot.service - Kalshi PAPER bot rainfast-bot (from server/bots.txt).
+2026-12-30T11:59:01-06:00  Started rainfast-bot.service - Kalshi PAPER bot rainfast-bot (from server/bots.txt).
+2026-12-30T11:59:01-06:00  rain-now paper bot started: 6 reports on file. PAPER ONLY.
+2026-12-30T11:59:01-06:00  check ok: 105 reports from 43 stations, 86 rain markets open
+2026-12-30T11:59:02-06:00  backed up to GitHub
 ```
 
 ## sol15-bot: active
@@ -252,8 +260,6 @@ Restarted by itself 0 times. Memory 12 MB.
 Restarted by itself 0 times. Memory 23 MB.
 
 ```
-2026-12-30T10:35:04-06:00  missed KXSOL15M-26DEC301145-45 YES at 48c, model says 56%
-2026-12-30T10:36:27-06:00  paper bet KXSOL15M-26DEC301145-45 YES at 42c, model says 49%
 2026-12-30T10:45:21-06:00  settled KXSOL15M-26DEC301145-45 missed LOST $-9.95
 2026-12-30T10:45:21-06:00  settled KXSOL15M-26DEC301145-45 bet LOST $-10.06
 2026-12-30T10:48:44-06:00  check ok: 100 rows on file, 524 model checks scored
@@ -277,4 +283,6 @@ Restarted by itself 0 times. Memory 23 MB.
 2026-12-30T11:46:18-06:00  missed KXSOL15M-26DEC301300-00 NO at 57c, model says 64%
 2026-12-30T11:46:33-06:00  paper bet KXSOL15M-26DEC301300-00 NO at 57c, model says 64%
 2026-12-30T11:48:44-06:00  check ok: 108 rows on file, 551 model checks scored
+2026-12-30T11:51:10-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-30T11:52:56-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 ```

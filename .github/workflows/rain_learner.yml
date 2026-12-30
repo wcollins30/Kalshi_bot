@@ -1,0 +1,34 @@
+name: Lab - rain learner for the no rain bets (one-time test, past data)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "lab/rain_learner.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lab-rain-learner
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install numpy requests lightgbm scikit-learn
+      - run: python lab/rain_learner.py check
+      - run: python lab/rain_learner.py score
+      - name: Save the report
+        run: |
+          git config user.name "kalshi-paper-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add lab/out
+          git commit -qm "Lab: rain learner report [skip ci]"
+          for k in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && break; sleep $((RANDOM % 15 + 5)); done

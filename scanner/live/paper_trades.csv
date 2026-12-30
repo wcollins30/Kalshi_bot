@@ -861,3 +861,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-30T14:47:01+00:00,KXDIESELD,KXDIESELD-26DEC31,KXDIESELD-26DEC31-T4.900,"Will Diesel Price on December 31, 2026 be above $4.900?",NO,0.98,10,0.02,9.82,2000.0,0.01,14.2,open,,,,,,,
 2026-12-30T14:47:01+00:00,KXRAIN,KXRAIN-26DEC30,KXRAIN-26DEC30-LV,"Will it rain in Las Vegas on Dec 30, 2026?",NO,0.98,10,0.02,9.82,1648.64,0.01,17.2,open,,,,6,0.0,30,8
 2026-12-30T16:47:01+00:00,KXDIESELD,KXDIESELD-26DEC31,KXDIESELD-26DEC31-T4.885,"Will Diesel Price on December 31, 2026 be above $4.885?",NO,0.78,12,0.15,9.51,1000.0,0.03,12.2,open,,,,,,,
+2026-12-30T17:17:00+00:00,KXTSAD,KXTSAD-26DEC30,KXTSAD-26DEC30-T2800000,"At least 2,800,000 passengers TSA passenger screenings on December 30, 2026?",NO,0.8,12,0.14,9.74,100.0,0.04,18.7,open,,,,,,,

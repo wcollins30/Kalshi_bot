@@ -2750,8 +2750,8 @@ Polymarket favorite,Polymarket: sports v3,2026-12-29T02:47,2026-12-30T04:02,7830
 Polymarket favorite,Polymarket: sports v3,2026-12-29T03:02,2026-12-30T07:02,7830191,Princeton Tigers vs. Saint Mary's Gaels,1,Saint Mary's Gaels,0.93,10,9.34,24.0,settled,Saint Mary's Gaels,1,0.66
 Polymarket favorite,Polymarket: sports v3,2026-12-29T03:02,2026-12-30T05:02,7830192,UTSA Roadrunners vs. Minnesota Golden Gophers,1,Minnesota Golden Gophers,0.98,10,9.81,22.0,settled,Minnesota Golden Gophers,1,0.19
 Polymarket favorite,Polymarket: sports v3,2026-12-29T03:02,2026-12-30T07:17,7830195,South Dakota State Jackrabbits vs. Nevada Wolf Pack,1,Nevada Wolf Pack,0.94,10,9.43,24.0,settled,Nevada Wolf Pack,1,0.57
-Polymarket favorite,Polymarket: sports v3,2026-12-29T03:02,,7830196,Air Force Falcons vs. Utah Utes,1,Utah Utes,0.87,11,9.64,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-29T03:02,,7830292,San Diego State Aztecs vs. UCLA Bruins,1,UCLA Bruins,0.81,12,9.83,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-29T03:02,2026-12-30T08:02,7830196,Air Force Falcons vs. Utah Utes,1,Utah Utes,0.87,11,9.64,24.0,settled,Air Force Falcons,0,-9.64
+Polymarket favorite,Polymarket: sports v3,2026-12-29T03:02,2026-12-30T08:02,7830292,San Diego State Aztecs vs. UCLA Bruins,1,UCLA Bruins,0.81,12,9.83,24.0,settled,UCLA Bruins,1,2.17
 Polymarket favorite,Polymarket: sports v3,2026-12-29T03:47,2026-12-30T07:17,7830230,Yale Bulldogs vs. San Francisco Dons,1,San Francisco Dons,0.7,14,10.01,23.2,settled,San Francisco Dons,1,3.99
 Favorite rule,Trump approval,2026-12-29T04:47,2026-12-29T18:03,KXTRUMPAPPROVE-26DEC29-U37.4,"Will Trump's RCP approval average be below 37.4 on Dec 29, 2026?",NO,NO,0.98,10,9.82,13.2,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-29T04:47,2026-12-30T04:17,7830289,Quinnipiac Bobcats vs. Rider Broncs,0,Quinnipiac Bobcats,0.71,14,10.14,19.2,settled,Quinnipiac Bobcats,1,3.86
@@ -2839,3 +2839,5 @@ Favorite rule,Rain,2026-12-30T06:47,,KXRAIN-26DEC30-BOS,"Will it rain in Boston 
 Favorite rule,Rain,2026-12-30T07:02,,KXRAIN-26DEC30-SLC,"Will it rain in Salt Lake City on Dec 30, 2026?",NO,No rain,0.84,11,9.35,23.9,open,,,
 Favorite rule,Rain,2026-12-30T07:17,,KXRAIN-26DEC30-DAL,"Will it rain in Dallas on Dec 30, 2026?",NO,No rain,0.98,10,9.82,22.7,open,,,
 Rain storm filter,Rain,2026-12-30T07:17,,KXRAIN-26DEC30-DAL,Rain in DAL on 2026-12-30,NO,No rain,0.98,10,9.82,22.7,open,,,
+Favorite rule,Rain,2026-12-30T08:02,,KXRAIN-26DEC30-SEA,"Will it rain in Seattle on Dec 30, 2026?",YES,Rain,0.91,10,9.16,24.0,open,,,
+Favorite rule,Rain,2026-12-30T08:02,,KXRAIN-26DEC30-SAN,"Will it rain in San Diego on Dec 30, 2026?",YES,Rain,0.92,10,9.26,24.0,open,,,

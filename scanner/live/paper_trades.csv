@@ -851,3 +851,5 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-30T06:47:00+00:00,KXRAIN,KXRAIN-26DEC30,KXRAIN-26DEC30-BOS,"Will it rain in Boston on Dec 30, 2026?",NO,0.7,14,0.21,10.01,37.0,0.04,22.2,open,,,,15,0.0,41,32
 2026-12-30T07:02:00+00:00,KXRAIN,KXRAIN-26DEC30,KXRAIN-26DEC30-SLC,"Will it rain in Salt Lake City on Dec 30, 2026?",NO,0.84,11,0.11,9.35,30.0,0.03,23.9,open,,,,,,,
 2026-12-30T07:17:01+00:00,KXRAIN,KXRAIN-26DEC30,KXRAIN-26DEC30-DAL,"Will it rain in Dallas on Dec 30, 2026?",NO,0.98,10,0.02,9.82,510.0,0.01,22.7,open,,,,7,0.0,1,1
+2026-12-30T08:02:01+00:00,KXRAIN,KXRAIN-26DEC30,KXRAIN-26DEC30-SEA,"Will it rain in Seattle on Dec 30, 2026?",YES,0.91,10,0.06,9.16,185.0,0.01,24.0,open,,,,38,1.1,45,45
+2026-12-30T08:02:01+00:00,KXRAIN,KXRAIN-26DEC30,KXRAIN-26DEC30-SAN,"Will it rain in San Diego on Dec 30, 2026?",YES,0.92,10,0.06,9.26,100.0,0.02,24.0,open,,,,22,6.5,68,60

@@ -1,8 +1,8 @@
 # Server health
 
-Written 2026-12-30 03:06 UTC. Up 0.4 days. Load 0.11.
-Memory free 535 of 961 MB. Disk free 26.7 of 30.1 GB.
-Code version 126ec9a. Last update news (2026-12-30 03:06 UTC): Installed 126ec9a: btc15/watch.py. Restarted: nothing.
+Written 2026-12-30 03:10 UTC. Up 0.4 days. Load 0.13.
+Memory free 549 of 961 MB. Disk free 26.7 of 30.1 GB.
+Code version a0c48ac. Last update news (2026-12-30 03:10 UTC): Installed a0c48ac: btc15/watch.py. Restarted: nothing.
 
 ## norain-bot: active
 
@@ -105,7 +105,6 @@ Restarted by itself 0 times. Memory 18 MB.
 Restarted by itself 0 times. Memory 18 MB.
 
 ```
-2026-12-29T20:43:56-06:00  index15-bot.service: Consumed 1.673s CPU time, 29.5M memory peak, 0B memory swap peak.
 2026-12-29T20:43:56-06:00  Started index15-bot.service - Kalshi PAPER bot index15-bot (from server/bots.txt).
 2026-12-29T20:43:56-06:00  Version 2 coin bot started. PAPER ONLY. Watching prices for 10 minutes before any bet.
 2026-12-29T20:43:57-06:00  connected to Kalshi's live feed
@@ -130,6 +129,7 @@ Restarted by itself 0 times. Memory 18 MB.
 2026-12-29T21:01:15-06:00  paper bet catchup KXETH15M-26DEC292215-15 YES at 49c, chance 54%
 2026-12-29T21:02:21-06:00  paper bet catchup KXSOL15M-26DEC292215-15 YES at 60c, chance 67%
 2026-12-29T21:02:40-06:00  paper bet catchup KXBTC15M-26DEC292215-15 YES at 53c, chance 59%
+2026-12-29T21:08:21-06:00  paper bet level KXBTC15M-26DEC292215-15 YES at 57c, chance 65%
 ```
 
 ## sol15-bot: active

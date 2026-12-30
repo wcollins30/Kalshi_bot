@@ -1,0 +1,28 @@
+name: Catfish 1 - learn from the saved download (run 52783268339)
+on:
+  push:
+    branches: [catfish-run]
+    paths: [".github/workflows/catfish_learn.yml"]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  learn:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "trader-*", merge-multiple: true, run-id: "52783268339", github-token: "${{ github.token }}" }
+      - run: ls -la trader_*.csv.gz && test $(ls trader_*.csv.gz | wc -l) -eq 12
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install requests numpy pandas lightgbm
+      - run: python -u lab/trader.py
+      - name: Save the report
+        run: |
+          git config user.name "kalshi-paper-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add lab/out/trader.md
+          git commit -qm "Lab: Catfish 1 report [skip ci]" && git push -q

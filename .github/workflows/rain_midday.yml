@@ -1,0 +1,42 @@
+name: Rain is overpriced at midday (one-time test, past data)
+
+# A push only checks the download on old days. The test itself runs on Dec 31, 2026 and scores once; later runs do nothing.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 17 31 12 *"
+    - cron: "23 21 31 12 *"
+  push:
+    branches: [main]
+    paths:
+      - "lab/rain_midday.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rain-midday
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - if: github.event_name == 'push'
+        run: python lab/rain_midday.py check
+      - if: github.event_name != 'push'
+        run: python lab/rain_midday.py score
+      - name: Save the report
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "kalshi-paper-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add scanner/out/rain_midday_* 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -qm "Rain midday test report [skip ci]"
+          for k in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && break; sleep $((RANDOM % 15 + 5)); done

@@ -5,4 +5,5 @@ eth15 btc15/btc15_bot.py ETH
 sol15 btc15/btc15_bot.py SOL
 index15 btc15/index_bot.py
 near15 btc15/near_bot.py NEAR
+copy norain/copy_bot.py
 # The no-rain and Bitcoin bots were set up by hand and are not listed here.

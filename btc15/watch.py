@@ -184,6 +184,10 @@ def scoreboard(now, fs):
     off = "" if s and now - s["time"] <= 90 else " (off?)"
     L.append(table("NEAR bot" + off, ["", "", won(near) if near else "", money(n) if near else "--"], lambda i, t: by_sign(n, t) if i == 3 else dim(t), bad if off else None))
     r = total(rain); L.append(table("No-rain bot", ["", "", won(rain) if rain else "", money(r) if rain else "--"], lambda i, t: by_sign(r, t) if i == 3 else dim(t)))
+    try: cp = json.load(open(f"{HOME}/copy-data/live.json"))
+    except (OSError, ValueError): cp = None
+    off = " (off?)" if cp and now - cp["time"] > 300 else ""; q = cp["profit"] if cp else 0
+    L.append(table("Copy bot" + off, ["", "", f"{cp['copied']:,.0f} copied" if cp else "", money(q) if cp else "--"], lambda i, t: by_sign(q, t) if i == 3 else dim(t), bad if off else None))
     g = {c: fs[c]["grade"] for c in COINS}; L.append(table("AVERAGE MISS", [f"{g[c]['n']:,} windows" if g[c] else "--" for c in COINS] + ["low is good"], lambda i, t: dim(t), head))
     for k in ODDS:
         best = [bool(g[c]) and k == min(g[c]["miss"], key=g[c]["miss"].get) for c in COINS]

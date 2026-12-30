@@ -1,22 +1,22 @@
 # 15-minute BTC model bot: PAPER results
 
-Last good check 2026-12-30T02:16 UTC. Fake money, live prices, $10 per bet, fees included.
+Last good check 2026-12-30T02:44 UTC. Fake money, live prices, $10 per bet, fees included.
 
 | | Settled | Won | Model expected | Profit |
 |---|---|---|---|---|
-| bet | 28 | 17 (61%) | 64% | $8.69 (+3.1%) |
-| missed | 10 | 6 (60%) | 64% | $0.81 (+0.8%) |
+| bet | 29 | 18 (62%) | 65% | $11.30 (+3.9%) |
+| missed | 11 | 7 (64%) | 66% | $3.19 (+2.9%) |
 
 "missed" = the price was gone a second later, so it does NOT count. It shows what we couldn't get.
 
 ## Is the model better than the market?
 
-Average miss over 197 checks (lower is better): model 0.1502, Kalshi's price 0.1377.
+Average miss over 202 checks (lower is better): model 0.1481, Kalshi's price 0.1361.
 
 Rule set before the first bet: judge once, at 500 settled bets. Keep it only if the bets made money after fees with t >= 2 AND the model's average miss is lower than Kalshi's. Otherwise drop it.
 
 ## The learner (watches only, never bets)
 
-Average miss on the same 182 checks: learner 0.1575, formula 0.1545, Kalshi's price 0.1420.
+Average miss on the same 187 checks: learner 0.1551, formula 0.1522, Kalshi's price 0.1401.
 
 Rule set before its first check: judge once, after 2,000 windows (about three weeks). It earns pretend bets only if its average miss beats BOTH the formula and Kalshi's price, each with t >= 2 counted by day.

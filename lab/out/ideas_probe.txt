@@ -1,0 +1,145 @@
+Polymarket US open markets: 40000
+by category: [('sports', 32225), ('culture', 2292), ('politics', 1909), ('climate', 961), ('crypto', 881), ('macro', 765), ('technology', 446), ('finance', 290), ('geopolitics', 206), ('science', 25)]
+by slug start:
+   ('sports', 'futures', 'aachc-nfl') 1348
+   ('sports', 'basketball_team_full_game_total', 'tsc-cbb') 941
+   ('sports', 'basketball_team_full_game_spread', 'asc-cbb') 927
+   ('sports', 'futures', 'aachc-nba') 704
+   ('sports', 'futures', 'astatc-nfl') 702
+   ('sports', 'basketball_team_full_game_winner', 'aec-wcbb') 662
+   ('sports', 'football_team_full_game_spread', 'asc-nfl') 656
+   ('sports', 'basketball_team_full_game_winner', 'aec-cbb') 653
+   ('culture', 'futures', 'tac-oscars') 618
+   ('sports', 'football_team_full_game_spread', 'asc-cfb') 574
+   ('sports', 'football_team_points_full_game_total', 'tsc-nfl') 510
+   ('sports', 'football_team_first_half_spread', 'asc-nfl') 496
+   ('sports', 'football_team_second_half_spread', 'asc-nfl') 496
+   ('sports', 'football_team_full_game_total', 'tsc-nfl') 464
+   ('sports', 'soccer_game_exact_score', 'astatc-epl') 416
+   ('sports', 'hockey_team_total_goals', 'tsc-nhl') 384
+   ('sports', 'futures', 'ftsc-nfl') 372
+   ('sports', 'football_player_receiving_yards', 'astatc-nfl') 371
+   ('sports', 'futures', 'aachc-nhl') 369
+   ('sports', 'basketball_game_race_to_points', 'astatc-cbb') 360
+   ('sports', 'futures', 'tec-nhl') 357
+   ('sports', 'football_team_full_game_total', 'tsc-cfb') 353
+   ('politics', 'futures', 'pvwc-uspp') 343
+   ('sports', 'futures', 'tec-nba') 339
+   ('sports', 'football_player_touchdowns', 'astatc-nfl') 315
+   ('crypto', '', 'cpc-btc') 312
+   ('sports', 'football_team_points_full_game_total', 'tsc-cfb') 308
+   ('sports', 'futures', 'tec-cbb') 306
+   ('sports', 'futures', 'tec-nfl') 301
+   ('sports', 'soccer_game_exact_score', 'astatc-sea') 288
+   ('sports', 'hockey_team_full_game_total', 'tsc-nhl') 256
+   ('sports', 'football_player_receptions', 'astatc-nfl') 256
+   ('politics', 'futures', 'enwc-ussep') 253
+   ('sports', 'football_team_first_half_total', 'tsc-nfl') 240
+   ('sports', 'football_team_second_half_total', 'tsc-nfl') 240
+   ('sports', 'futures', 'aachc-epl') 238
+   ('sports', 'football_game_second_quarter_total', 'tsc-nfl') 235
+   ('sports', 'soccer_game_first_half_exact_score', 'astatc-epl') 234
+   ('sports', 'football_game_third_quarter_total', 'tsc-nfl') 231
+   ('sports', 'football_game_first_quarter_total', 'tsc-nfl') 229
+   ('sports', 'football_game_race_to_points', 'astatc-nfl') 225
+   ('crypto', '', 'cpceth-eth') 224
+   ('sports', 'football_game_fourth_quarter_total', 'tsc-nfl') 222
+   ('crypto', '', 'cpcsol-sol') 212
+   ('culture', 'futures', 'tac-cca') 208
+   ('sports', 'football_player_rushing_yards', 'astatc-nfl') 205
+   ('sports', 'football_team_first_half_total', 'tsc-cfb') 196
+   ('sports', 'futures', 'aachc-wk17') 194
+   ('sports', 'hockey_team_full_game_spread', 'asc-nhl') 192
+   ('culture', 'futures', 'tac-grammys') 187
+   ('sports', 'futures', 'ftsc-wk17') 187
+   ('sports', 'soccer_game_total_corners', 'astatc-epl') 182
+   ('sports', 'football_game_first_half_total', 'tsc-nfl') 176
+   ('sports', 'football_game_second_half_total', 'tsc-nfl') 176
+   ('sports', 'basketball_game_race_to_points', 'astatc-nba') 174
+   ('culture', 'futures', 'tac-globes') 170
+   ('sports', 'futures', 'fptc-nfl') 163
+   ('sports', 'football_player_team_first_touchdown', 'astatc-nfl') 163
+   ('technology', 'futures', 'aimsclmad-arena') 160
+   ('sports', 'soccer_game_exact_score', 'astatc-lal') 160
+   ('culture', 'futures', 'tac-bafta') 160
+   ('sports', 'soccer_team_full_game_total', 'tsc-epl') 156
+   ('sports', 'soccer_team_total_goals', 'tsc-epl') 156
+   ('climate', 'futures', 'tc-temp') 156
+   ('sports', 'football_game_first_half_total', 'tsc-cfb') 154
+   ('sports', 'futures', 'pntcbk-nba') 151
+   ('sports', 'football_player_first_touchdown', 'astatc-nfl') 151
+   ('sports', 'futures', 'aachc-wbc') 145
+   ('sports', 'soccer_game_exact_score', 'astatc-lg1') 144
+   ('sports', 'football_game_exact_margin', 'astatc-cfb') 140
+   ('sports', 'football_game_double_result', 'astatc-nfl') 135
+   ('sports', 'soccer_team_first_half_total', 'tsc-epl') 130
+   ('sports', 'soccer_team_second_half_total', 'tsc-epl') 130
+   ('sports', 'futures', 'tec-ufc') 129
+   ('sports', 'hockey_team_first_period_total', 'tsc-nhl') 128
+   ('sports', 'hockey_team_second_period_total', 'tsc-nhl') 128
+   ('sports', 'hockey_team_third_period_total', 'tsc-nhl') 128
+   ('sports', 'soccer_game_total_corners', 'astatc-sea') 126
+   ('sports', 'futures', 'arankc-epl') 120
+   ('sports', 'futures', 'tec-atp') 120
+   ('sports', 'futures', 'tec-wta') 120
+   ('politics', 'futures', 'cranc-uspres28') 119
+   ('sports', 'futures', 'aqc-nba') 116
+   ('sports', 'football_player_fantasy_points_ppr', 'astatc-nfl') 113
+   ('sports', 'soccer_team_full_game_spread', 'asc-epl') 108
+   ('sports', 'soccer_team_full_game_total', 'tsc-sea') 108
+   ('sports', 'soccer_team_total_goals', 'tsc-sea') 108
+   ('sports', 'football_game_exact_margin', 'astatc-nfl') 105
+   ('sports', 'soccer_team_first_half_spread', 'asc-epl') 104
+   ('sports', 'soccer_team_second_half_spread', 'asc-epl') 104
+== 'counter': 0
+== 'cs2': 18
+   {"slug": "asc-cs2-re-nem-2026-09-24-hcap-pos-1pt5", "q": "Will the Rune Eaters cover 1.5 vs the Team Nemesis in Rune Eaters vs. Team Nemesis?", "t": null, "type": "esports_series_map_handicap", "game": "2026-09-24T09:00:00Z", "end": "2026-10-08T13:00:00Z", "bid": null, "ask": null, "fee": 0.11, "leagues": "", "sides": [["+1.50", true, "0", "re", "Rune Eaters"], ["-1.50", false, "1", "nem", "Team Nemesis"]], "asset": null}
+   {"slug": "tsc-cs2-re-nem-2026-09-24-tot-2pt5", "q": "Will the total in Rune Eaters vs. Team Nemesis be more than 2.5?", "t": null, "type": "esports_series_total_maps", "game": "2026-09-24T09:00:00Z", "end": "2026-10-08T13:00:00Z", "bid": null, "ask": null, "fee": 0.11, "leagues": "", "sides": [["Over", true, "0", null, null], ["Under", false, "1", null, null]], "asset": null}
+   {"slug": "asc-cs2-re-nem-2026-09-24-m2rh-pos-4pt5", "q": "Will the Rune Eaters cover 4.5 vs the Team Nemesis in Rune Eaters vs. Team Nemesis - Map 2?", "t": null, "type": "esports_map_rounds_handicap_2", "game": "2026-09-24T09:00:00Z", "end": "2026-10-08T13:00:00Z", "bid": null, "ask": null, "fee": 0.11, "leagues": "", "sides": [["+4.50", true, "0", "re", "Rune Eaters"], ["-4.50", false, "1", "nem", "Team Nemesis"]], "asset": null}
+== 'valorant': 0
+== 'league of legends': 0
+== 'dota': 1
+   {"slug": "tac-steam-lol-2027-01-02-dot2", "q": "Steam Awards Winner: Labor of Love", "t": "Dota 2", "type": "futures", "game": "2026-12-10T05:00:00Z", "end": "2027-01-17T04:00:00Z", "bid": null, "ask": null, "fee": 0.11, "leagues": "", "sides": [["Yes", true, "0.9300", null, null], ["No", false, "0.92", null, null]], "asset": null}
+== 'esport': 8
+   {"slug": "astatc-r6-kz-lgd-2026-09-24-map2", "q": "Will KINGZERO eSports win Map 2 vs LGD Gaming?", "t": "Map 2 Winner", "type": "esports_map_winner_2", "game": "2026-09-24T09:00:00Z", "end": "2026-10-08T13:00:00Z", "bid": null, "ask": null, "fee": 0.11, "leagues": "", "sides": [["Yes", true, "0", null, null], ["No", false, "1", null, null]], "asset": null}
+   {"slug": "asc-r6-kz-lgd-2026-09-24-hcap-neg-1pt5", "q": "Will the KINGZERO eSports cover -1.5 vs the LGD Gaming in KINGZERO eSports vs. LGD Gaming?", "t": null, "type": "esports_series_map_handicap", "game": "2026-09-24T09:00:00Z", "end": "2026-10-08T13:00:00Z", "bid": null, "ask": null, "fee": 0.11, "leagues": "", "sides": [["-1.50", true, "0", "kz", "KINGZERO eSports"], ["+1.50", false, "1", "lgd", "LGD Gaming"]], "asset": null}
+   {"slug": "tsc-r6-kz-lgd-2026-09-24-tot-2pt5", "q": "Will the total in KINGZERO eSports vs. LGD Gaming be more than 2.5?", "t": null, "type": "esports_series_total_maps", "game": "2026-09-24T09:00:00Z", "end": "2026-10-08T13:00:00Z", "bid": null, "ask": null, "fee": 0.11, "leagues": "", "sides": [["Over", true, "0", null, null], ["Under", false, "1", null, null]], "asset": null}
+== 'nba': 1857
+   {"slug": "tec-nba-champ-2027-06-18-w-was", "q": "2027 NBA Champion", "t": "Washington Wizards", "type": "futures", "game": "2027-04-21T00:00:00Z", "end": "2027-07-03T03:00:00Z", "bid": null, "ask": "0.0100", "fee": 0.11, "leagues": "", "sides": [["Yes", true, "0.0100", "was", "Washington Wizards"], ["No", false, null, "was", "Washington Wizards"]], "asset": null}
+   {"slug": "tec-nba-champ-2027-06-18-w-uta", "q": "2027 NBA Champion", "t": "Utah Jazz", "type": "futures", "game": "2027-04-21T00:00:00Z", "end": "2027-07-03T03:00:00Z", "bid": null, "ask": "0.0100", "fee": 0.11, "leagues": "", "sides": [["Yes", true, "0.0100", "uta", "Utah Jazz"], ["No", false, null, "uta", "Utah Jazz"]], "asset": null}
+   {"slug": "tec-nba-champ-2027-06-18-w-tor", "q": "2027 NBA Champion", "t": "Toronto Raptors", "type": "futures", "game": "2027-04-21T00:00:00Z", "end": "2027-07-03T03:00:00Z", "bid": "0.0100", "ask": "0.0200", "fee": 0.11, "leagues": "", "sides": [["Yes", true, "0.0200", "tor", "Toronto Raptors"], ["No", false, "0.99", "tor", "Toronto Raptors"]], "asset": null}
+== 'ncaab': 0
+== 'cbb': 3996
+   {"slug": "tec-cbb-champ-2027-04-05-w-lsutig", "q": "2027 Men's College Basketball National Champion", "t": "LSU Tigers", "type": "futures", "game": "2027-03-19T16:00:00Z", "end": "2027-04-20T03:00:00Z", "bid": "0.0400", "ask": "0.0500", "fee": 0.11, "leagues": "", "sides": [["Yes", true, "0.0500", "lsu", "LSU"], ["No", false, "0.96", "lsu", "LSU"]], "asset": null}
+   {"slug": "tec-cbb-champ-2027-04-05-w-nebr", "q": "2027 Men's College Basketball National Champion", "t": "Nebraska", "type": "futures", "game": "2027-03-19T16:00:00Z", "end": "2027-04-20T03:00:00Z", "bid": null, "ask": "0.0100", "fee": 0.11, "leagues": "", "sides": [["Yes", true, "0.0100", "nebr", "Nebraska"], ["No", false, null, "nebr", "Nebraska"]], "asset": null}
+   {"slug": "tec-cbb-champ-2027-04-05-w-stmry", "q": "2027 Men's College Basketball National Champion", "t": "Saint Mary's", "type": "futures", "game": "2027-03-19T16:00:00Z", "end": "2027-04-20T03:00:00Z", "bid": null, "ask": "0.0100", "fee": 0.11, "leagues": "", "sides": [["Yes", true, "0.0100", "stmry", "Saint Mary's"], ["No", false, null, "stmry", "Saint Mary's"]], "asset": null}
+== 'nfl': 11138
+   {"slug": "tec-nfl-afcwest-2027-01-10-w-den", "q": "AFC West Division Winner", "t": "Broncos", "type": "futures", "game": "2026-09-10T00:20:00Z", "end": "2027-01-25T04:00:00Z", "bid": "0.8400", "ask": "0.8500", "fee": 0.11, "leagues": "", "sides": [["Yes", true, "0.8500", "den", "Denver Broncos"], ["No", false, "0.16", "den", "Denver Broncos"]], "asset": null}
+   {"slug": "tec-nfl-afcnorth-2027-01-10-w-pit", "q": "AFC North Division Winner", "t": "Steelers", "type": "futures", "game": "2026-09-10T00:20:00Z", "end": "2027-01-25T04:00:00Z", "bid": "0.0100", "ask": "0.0200", "fee": 0.11, "leagues": "", "sides": [["Yes", true, "0.0200", "pit", "Pittsburgh Steelers"], ["No", false, "0.99", "pit", "Pittsburgh Steelers"]], "asset": null}
+   {"slug": "tec-nfl-afcnorth-2027-01-10-w-cle", "q": "AFC North Division Winner", "t": "Browns", "type": "futures", "game": "2026-09-10T00:20:00Z", "end": "2027-01-25T04:00:00Z", "bid": "0.0300", "ask": "0.0400", "fee": 0.11, "leagues": "", "sides": [["Yes", true, "0.0400", "cle", "Cleveland Browns"], ["No", false, "0.97", "cle", "Cleveland Browns"]], "asset": null}
+== 'nhl': 2706
+   {"slug": "tec-nhl-eastconf-2027-05-19-w-was", "q": "NHL Eastern Conference Champion", "t": "Washington Capitals", "type": "futures", "game": "2027-04-19T00:20:00Z", "end": "2027-06-13T03:00:00Z", "bid": "0.0700", "ask": "0.0800", "fee": 0.11, "leagues": "", "sides": [["Yes", true, "0.0800", null, null], ["No", false, "0.93", null, null]], "asset": null}
+   {"slug": "tec-nhl-eastconf-2027-05-19-w-tor", "q": "NHL Eastern Conference Champion", "t": "Toronto Maple Leafs", "type": "futures", "game": "2027-04-19T00:20:00Z", "end": "2027-06-13T03:00:00Z", "bid": "0.0100", "ask": "0.0200", "fee": 0.11, "leagues": "", "sides": [["Yes", true, "0.0200", null, null], ["No", false, "0.99", null, null]], "asset": null}
+   {"slug": "tec-nhl-eastconf-2027-05-19-w-tb", "q": "NHL Eastern Conference Champion", "t": "Tampa Bay Lightning", "type": "futures", "game": "2027-04-19T00:20:00Z", "end": "2027-06-13T03:00:00Z", "bid": "0.1100", "ask": "0.1200", "fee": 0.11, "leagues": "", "sides": [["Yes", true, "0.1200", null, null], ["No", false, "0.89", null, null]], "asset": null}
+== 'tennis': 321
+   {"slug": "arankc-atp-2026-12-31-no1-tayfri", "q": "Men's Pro Tennis No. 1 on Dec 31, 2026", "t": "Taylor Fritz", "type": "futures", "game": "2026-07-12T15:00:00Z", "end": "2027-01-15T04:00:00Z", "bid": null, "ask": "0.0100", "fee": 0.11, "leagues": "", "sides": [["Yes", true, "0.0100", null, null], ["No", false, null, null, null]], "asset": null}
+   {"slug": "arankc-atp-2026-12-31-no1-novdjo", "q": "Men's Pro Tennis No. 1 on Dec 31, 2026", "t": "Novak Djokovic", "type": "futures", "game": "2026-07-12T15:00:00Z", "end": "2027-01-15T04:00:00Z", "bid": null, "ask": "0.0100", "fee": 0.11, "leagues": "", "sides": [["Yes", true, "0.0100", null, null], ["No", false, null, null, null]], "asset": null}
+   {"slug": "arankc-atp-2026-12-31-no1-lormus", "q": "Men's Pro Tennis No. 1 on Dec 31, 2026", "t": "Lorenzo Musetti", "type": "futures", "game": "2026-07-12T15:00:00Z", "end": "2027-01-15T04:00:00Z", "bid": null, "ask": "0.0100", "fee": 0.11, "leagues": "", "sides": [["Yes", true, "0.0100", null, null], ["No", false, null, null, null]], "asset": null}
+== 'rain': 34
+   {"slug": "opdc-zelenskyy-presuk-2027-06-30", "q": "Zelenskyy Officially Out as Ukraine President?", "t": "By June 30, 2027", "type": "futures", "game": "2027-07-01T03:59:00Z", "end": "2027-07-15T03:00:00Z", "bid": "0.1400", "ask": "0.1500", "fee": 0.11, "leagues": "", "sides": [["Yes", true, "0.1500", null, null], ["No", false, "0.86", null, null]], "asset": null}
+   {"slug": "opdc-zelenskyy-presuk-2026-12-31", "q": "Zelenskyy Officially Out as Ukraine President?", "t": "By December 31, 2026", "type": "futures", "game": "2027-07-01T03:59:00Z", "end": "2027-07-15T03:00:00Z", "bid": null, "ask": "0.0100", "fee": 0.11, "leagues": "", "sides": [["Yes", true, "0.0100", null, null], ["No", false, null, null, null]], "asset": null}
+   {"slug": "opdc-wrldld-2026-12-31-volzel", "q": "Which World Leaders Will Leave Office in 2026?", "t": "Volodymyr Zelenskyy - President of Ukraine", "type": "futures", "game": "2026-09-09T23:25:00Z", "end": "2027-01-15T04:00:00Z", "bid": null, "ask": "0.0100", "fee": 0.11, "leagues": "", "sides": [["Yes", true, "0.0100", null, null], ["No", false, null, null, null]], "asset": null}
+== 'temperature': 156
+   {"slug": "tc-temp-nychigh-2026-12-30-lt40f", "q": "Highest temperature in NYC on December 30?", "t": "39 or below", "type": "futures", "game": "2026-12-30T05:00:00Z", "end": "2026-12-31T10:00:00Z", "bid": null, "ask": "0.0100", "fee": 0.11, "leagues": "", "sides": [["Yes", true, "0.0100", null, null], ["No", false, null, null, null]], "asset": null}
+   {"slug": "tc-temp-nychigh-2026-12-30-gte40lt41f", "q": "Highest temperature in NYC on December 30?", "t": "40 to 41", "type": "futures", "game": "2026-12-30T05:00:00Z", "end": "2026-12-31T10:00:00Z", "bid": null, "ask": "0.0100", "fee": 0.11, "leagues": "", "sides": [["Yes", true, "0.0100", null, null], ["No", false, null, null, null]], "asset": null}
+   {"slug": "tc-temp-nychigh-2026-12-30-gte42lt43f", "q": "Highest temperature in NYC on December 30?", "t": "42 to 43", "type": "futures", "game": "2026-12-30T05:00:00Z", "end": "2026-12-31T10:00:00Z", "bid": "0.1200", "ask": "0.1500", "fee": 0.11, "leagues": "", "sides": [["Yes", true, "0.1500", null, null], ["No", false, "0.88", null, null]], "asset": null}
+== moneyline: 0
+Traceback (most recent call last):
+  File "/home/runner/work/Kalshi_bot/Kalshi_bot/lab/ideas_probe.py", line 24, in <module>
+    a = [m for m in al if (m.get("assetPriceTerms") or {}).get("horizon")]; print("== asset horizons:", collections.Counter((m["assetPriceTerms"].get("asset"), m["assetPriceTerms"].get("horizon"), m["assetPriceTerms"].get("indexSymbol")) for m in a).most_common(60))
+                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/collections/__init__.py", line 607, in __init__
+    self.update(iterable, **kwds)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/collections/__init__.py", line 699, in update
+    _count_elements(self, iterable)
+TypeError: unhashable type: 'dict'

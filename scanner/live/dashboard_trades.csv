@@ -2849,3 +2849,4 @@ Favorite rule,Diesel,2026-12-30T13:47,,KXDIESELD-26DEC31-T4.880,"Will Diesel Pri
 Favorite rule,Diesel,2026-12-30T14:47,,KXDIESELD-26DEC31-T4.900,"Will Diesel Price on December 31, 2026 be above $4.900?",NO,NO,0.98,10,9.82,14.2,open,,,
 Favorite rule,Rain,2026-12-30T14:47,,KXRAIN-26DEC30-LV,"Will it rain in Las Vegas on Dec 30, 2026?",NO,No rain,0.98,10,9.82,17.2,open,,,
 Rain storm filter,Rain,2026-12-30T14:47,,KXRAIN-26DEC30-LV,Rain in LV on 2026-12-30,NO,No rain,0.98,10,9.82,17.2,open,,,
+Favorite rule,Diesel,2026-12-30T16:47,,KXDIESELD-26DEC31-T4.885,"Will Diesel Price on December 31, 2026 be above $4.885?",NO,NO,0.78,12,9.51,12.2,open,,,

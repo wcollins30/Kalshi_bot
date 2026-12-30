@@ -1,10 +1,10 @@
-name: Lab - kacdata check (follow-up, up to 32 free downloads)
+name: Lab - kacdata check (follow-up, up to 8 free downloads)
 
 on:
   push:
     branches: [kacdata-check]
     paths:
-      - "lab/kacdata_probe.py"
+      - "lab/kacdata_probe2.py"
       - ".github/workflows/kacdata.yml"
 
 permissions:
@@ -25,7 +25,7 @@ jobs:
         run: |
           set -o pipefail
           mkdir -p lab/out
-          python lab/kacdata_probe.py 2>&1 | tee lab/out/kacdata_probe.txt
+          python lab/kacdata_probe2.py 2>&1 | tee lab/out/kacdata_probe2.txt
       - name: Save the report
         if: always()
         run: |

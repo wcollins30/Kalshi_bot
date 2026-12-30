@@ -1,0 +1,65 @@
+name: Lab - the money learner, version 1 (one-time test, past data)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "lab/trader.py"
+      - "lab/trader_data.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lab-trader
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - run: python lab/trader_data.py check
+  collect:
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - run: python lab/trader_data.py ${{ matrix.shard }} 12
+      - uses: actions/upload-artifact@v4
+        with: { name: "trader-${{ matrix.shard }}", path: "trader_*.csv.gz", retention-days: 30 }
+  learn:
+    needs: collect
+    if: ${{ !cancelled() && needs.check.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "trader-*", merge-multiple: true }
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install numpy pandas lightgbm
+      - run: python lab/trader.py
+      - name: Save the report
+        run: |
+          git config user.name "kalshi-paper-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add lab/out/trader.md
+          git commit -qm "Lab: money learner report [skip ci]"
+          for k in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && break; sleep $((RANDOM % 15 + 5)); done

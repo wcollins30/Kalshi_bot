@@ -2779,7 +2779,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-29T13:32,,7830197,Akron Zips v
 Favorite rule,Diesel,2026-12-29T13:47,,KXDIESELD-26DEC30-T4.910,"Will Diesel Price on December 30, 2026 be above $4.910?",NO,NO,0.82,12,9.97,15.2,open,,,
 Favorite rule,Diesel,2026-12-29T14:02,,KXDIESELD-26DEC30-T4.920,"Will Diesel Price on December 30, 2026 be above $4.920?",NO,NO,0.98,10,9.82,14.9,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T14:32,,7830277,Valparaiso Beacons vs. Bradley Braves,0,Valparaiso Beacons,0.71,14,10.14,11.5,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-29T16:32,,7830267,Bethune-Cookman Wildcats vs. Cincinnati Bearcats,1,Cincinnati Bearcats,0.979,10,9.8,5.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-29T16:32,2026-12-30T02:17,7830267,Bethune-Cookman Wildcats vs. Cincinnati Bearcats,1,Cincinnati Bearcats,0.979,10,9.8,5.5,settled,Cincinnati Bearcats,1,0.2
 Favorite rule,Rain,2026-12-29T17:32,,KXRAIN-26DEC29-PIT,"Will it rain in Pittsburgh on Dec 29, 2026?",NO,No rain,0.7,14,10.01,11.5,open,,,
 Rain storm filter,Rain,2026-12-29T17:32,,KXRAIN-26DEC29-PIT,Rain in PIT on 2026-12-29,NO,No rain,0.71,14,10.15,11.5,open,,,
 Favorite rule,Trump approval,2026-12-29T18:03,,KXTRUMPAPPROVE-26DEC30-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Dec 30, 2026?",NO,NO,0.97,10,9.73,23.9,open,,,

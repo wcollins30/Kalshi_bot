@@ -7,3 +7,4 @@ opened,event,ticker,title,side,price,spread,hours_left,qty_at_price,stake,contra
 2026-12-30T01:00:09+00:00,KXRAIN-26DEC29,KXRAIN-26DEC29-PHIL,"Will it rain in Philadelphia on Dec 29, 2026?",NO,0.7,0.01,4.0,203.66,20,28,0.42,20.02,14,0.21,10.01,open,,,,
 2026-12-30T05:06:09+00:00,KXRAIN-26DEC30,KXRAIN-26DEC30-DC,"Will it rain in Washington DC on Dec 30, 2026?",NO,0.76,0.01,23.9,275.0,20,26,0.34,20.1,13,0.17,10.05,open,,,,
 2026-12-30T07:08:26+00:00,KXRAIN-26DEC30,KXRAIN-26DEC30-DAL,"Will it rain in Dallas on Dec 30, 2026?",NO,0.98,0.01,22.86,1167.37,10,10,0.02,9.82,10,0.02,9.82,open,,,,
+2026-12-30T08:47:27+00:00,KXRAIN-26DEC30,KXRAIN-26DEC30-BOS,"Will it rain in Boston on Dec 30, 2026?",NO,0.7,0.01,20.21,423.5,20,28,0.42,20.02,14,0.21,10.01,open,,,,

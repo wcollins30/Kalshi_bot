@@ -2730,7 +2730,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-29T00:17,2026-12-30T01:02,7850
 Polymarket favorite,Polymarket: sports v3,2026-12-29T00:17,2026-12-30T01:02,7850203,Spread: East Carolina (-6.5),1,South Carolina,0.94,10,9.43,18.7,settled,South Carolina,1,0.57
 Polymarket favorite,Polymarket: sports v3,2026-12-29T00:17,2026-12-30T01:02,7850206,Spread: East Carolina (-3.5),1,South Carolina,0.9,11,9.96,18.7,settled,South Carolina,1,1.04
 Polymarket favorite,Polymarket: sports v3,2026-12-29T00:17,2026-12-30T01:02,7850209,Spread: East Carolina (-2.5),1,South Carolina,0.88,11,9.75,18.7,settled,South Carolina,1,1.25
-Polymarket favorite,Polymarket: sports v3,2026-12-29T00:32,,7830291,Northwestern State Demons vs. Stephen F. Austin Lumberjacks,1,Stephen F. Austin Lumberjacks,0.74,13,9.79,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-29T00:32,2026-12-30T05:02,7830291,Northwestern State Demons vs. Stephen F. Austin Lumberjacks,1,Stephen F. Austin Lumberjacks,0.74,13,9.79,24.0,settled,Northwestern State Demons,0,-9.79
 Polymarket favorite,Polymarket: sports v3,2026-12-29T00:32,2026-12-30T04:32,7830633,Belmont Bruins vs. Illinois State Redbirds (W),1,Illinois State Redbirds,0.81,12,9.83,24.0,settled,Belmont Bruins,0,-9.83
 Polymarket favorite,Polymarket: sports v3,2026-12-29T00:48,2026-12-30T04:32,7830434,Furman Paladins vs. UNCG Spartans (W),0,Furman Paladins,0.76,13,10.04,23.2,settled,UNCG Spartans,0,-10.04
 Polymarket favorite,Polymarket: sports v3,2026-12-29T01:02,,7830184,Oral Roberts Golden Eagles vs. TCU Horned Frogs,1,TCU Horned Frogs,0.98,10,9.81,24.0,open,,,
@@ -2748,7 +2748,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-29T02:02,,7830296,Fresno State
 Favorite rule,KXTRUMPACTD,2026-12-29T02:17,2026-12-29T15:02,KXTRUMPACTD-26DEC28-YES,"Will Trump issue a presidential action on Dec 28, 2026?",NO,NO,0.92,10,9.26,12.7,settled,no,1,0.74
 Polymarket favorite,Polymarket: sports v3,2026-12-29T02:47,2026-12-30T04:02,7830438,Tennessee Tech Golden Eagles vs. East Tennessee State Buccaneers (W),1,East Tennessee State Buccaneers,0.76,13,10.04,21.2,settled,East Tennessee State Buccaneers,1,2.96
 Polymarket favorite,Polymarket: sports v3,2026-12-29T03:02,,7830191,Princeton Tigers vs. Saint Mary's Gaels,1,Saint Mary's Gaels,0.93,10,9.34,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-29T03:02,,7830192,UTSA Roadrunners vs. Minnesota Golden Gophers,1,Minnesota Golden Gophers,0.98,10,9.81,22.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-29T03:02,2026-12-30T05:02,7830192,UTSA Roadrunners vs. Minnesota Golden Gophers,1,Minnesota Golden Gophers,0.98,10,9.81,22.0,settled,Minnesota Golden Gophers,1,0.19
 Polymarket favorite,Polymarket: sports v3,2026-12-29T03:02,,7830195,South Dakota State Jackrabbits vs. Nevada Wolf Pack,1,Nevada Wolf Pack,0.94,10,9.43,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T03:02,,7830196,Air Force Falcons vs. Utah Utes,1,Utah Utes,0.87,11,9.64,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T03:02,,7830292,San Diego State Aztecs vs. UCLA Bruins,1,UCLA Bruins,0.81,12,9.83,24.0,open,,,
@@ -2828,3 +2828,10 @@ Polymarket favorite,Polymarket: sports v3,2026-12-29T23:17,,7871306,Will Perth G
 Polymarket favorite,Polymarket: sports v3,2026-12-29T23:32,,7854838,Fordham Rams vs. Rhode Island Rams (W),1,Rhode Island Rams,0.98,10,9.81,23.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T23:32,,7854854,UCF Knights vs. Cincinnati Bearcats (W),1,Cincinnati Bearcats,0.76,13,10.04,24.0,open,,,
 Favorite rule,Trump approval,2026-12-30T03:17,,KXTRUMPAPPROVE-26DEC30-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Dec 30, 2026?",NO,NO,0.7,14,10.01,14.7,open,,,
+Favorite rule,Rain,2026-12-30T05:02,,KXRAIN-26DEC30-TTN,"Will it rain in Trenton on Dec 30, 2026?",YES,Rain,0.98,10,9.82,24.0,open,,,
+Favorite rule,Rain,2026-12-30T05:02,,KXRAIN-26DEC30-PHIL,"Will it rain in Philadelphia on Dec 30, 2026?",YES,Rain,0.94,10,9.44,24.0,open,,,
+Favorite rule,Rain,2026-12-30T05:02,,KXRAIN-26DEC30-NYC,"Will it rain in New York City on Dec 30, 2026?",YES,Rain,0.98,10,9.82,24.0,open,,,
+Favorite rule,Rain,2026-12-30T05:02,,KXRAIN-26DEC30-MIA,"Will it rain in Miami on Dec 30, 2026?",YES,Rain,0.79,12,9.62,24.0,open,,,
+Favorite rule,Rain,2026-12-30T05:02,,KXRAIN-26DEC30-EWR,"Will it rain in Newark on Dec 30, 2026?",YES,Rain,0.97,10,9.73,24.0,open,,,
+Favorite rule,Rain,2026-12-30T05:02,,KXRAIN-26DEC30-DC,"Will it rain in Washington DC on Dec 30, 2026?",NO,No rain,0.81,12,9.85,24.0,open,,,
+Rain storm filter,Rain,2026-12-30T05:02,,KXRAIN-26DEC30-DC,Rain in DC on 2026-12-30,NO,No rain,0.81,12,9.85,24.0,open,,,

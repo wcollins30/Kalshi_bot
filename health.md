@@ -1,6 +1,6 @@
 # Server health
 
-Written 2026-12-30 15:38 UTC. Up 0.9 days. Load 0.08.
+Written 2026-12-30 15:53 UTC. Up 0.9 days. Load 0.10.
 Memory free 473 of 961 MB. Disk free 26.6 of 30.1 GB.
 Code version 1ab43bc. Last update news (2026-12-30 13:51 UTC): Started copy-bot.
 
@@ -9,7 +9,6 @@ Code version 1ab43bc. Last update news (2026-12-30 13:51 UTC): Started copy-bot.
 Restarted by itself 0 times. Memory 14 MB.
 
 ```
-2026-12-30T07:25:39-06:00  check ok: 39 rain markets looked at, 4 bets open
 2026-12-30T07:36:09-06:00  check ok: 39 rain markets looked at, 4 bets open
 2026-12-30T07:46:39-06:00  check ok: 39 rain markets looked at, 4 bets open
 2026-12-30T07:50:49-06:00  Stopping norain-bot.service - Kalshi no-rain PAPER bot...
@@ -34,6 +33,7 @@ Restarted by itself 0 times. Memory 14 MB.
 2026-12-30T09:26:54-06:00  check ok: 38 rain markets looked at, 5 bets open
 2026-12-30T09:34:25-06:00  backed up to GitHub
 2026-12-30T09:37:24-06:00  check ok: 38 rain markets looked at, 5 bets open
+2026-12-30T09:47:54-06:00  check ok: 38 rain markets looked at, 5 bets open
 ```
 
 ## btc15-bot: active
@@ -41,11 +41,6 @@ Restarted by itself 0 times. Memory 14 MB.
 Restarted by itself 0 times. Memory 23 MB.
 
 ```
-2026-12-30T08:33:44-06:00  check ok: 102 rows on file, 500 model checks scored
-2026-12-30T08:34:14-06:00  backed up to GitHub
-2026-12-30T08:45:07-06:00  settled KXBTC15M-26DEC300945-45 missed LOST $-9.87
-2026-12-30T08:45:07-06:00  settled KXBTC15M-26DEC300945-45 bet WON $7.96
-2026-12-30T08:46:28-06:00  missed KXBTC15M-26DEC301000-00 YES at 31c, model says 39%
 2026-12-30T08:48:44-06:00  check ok: 103 rows on file, 508 model checks scored
 2026-12-30T08:52:50-06:00  paper bet KXBTC15M-26DEC301000-00 NO at 24c, model says 34%
 2026-12-30T09:00:15-06:00  settled KXBTC15M-26DEC301000-00 missed WON $21.6
@@ -66,6 +61,11 @@ Restarted by itself 0 times. Memory 23 MB.
 2026-12-30T09:33:45-06:00  check ok: 109 rows on file, 527 model checks scored
 2026-12-30T09:34:16-06:00  backed up to GitHub
 2026-12-30T09:35:05-06:00  paper bet KXBTC15M-26DEC301045-45 YES at 12c, model says 21%
+2026-12-30T09:45:07-06:00  settled KXBTC15M-26DEC301045-45 missed WON $19.63
+2026-12-30T09:45:07-06:00  settled KXBTC15M-26DEC301045-45 bet LOST $-10.58
+2026-12-30T09:47:36-06:00  missed KXBTC15M-26DEC301100-00 NO at 21c, model says 28%
+2026-12-30T09:47:45-06:00  paper bet KXBTC15M-26DEC301100-00 NO at 17c, model says 25%
+2026-12-30T09:48:45-06:00  check ok: 112 rows on file, 533 model checks scored
 ```
 
 ## copy-bot: active
@@ -73,9 +73,6 @@ Restarted by itself 0 times. Memory 23 MB.
 Restarted by itself 0 times. Memory 21 MB.
 
 ```
-2026-12-30T08:01:36-06:00  check ok: 48 new things copied or missed since the last note, 29 positions held
-2026-12-30T08:06:36-06:00  check ok: 121 new things copied or missed since the last note, 54 positions held
-2026-12-30T08:11:36-06:00  check ok: 30 new things copied or missed since the last note, 65 positions held
 2026-12-30T08:14:08-06:00  backed up to GitHub
 2026-12-30T08:16:36-06:00  check ok: 36 new things copied or missed since the last note, 75 positions held
 2026-12-30T08:21:37-06:00  check ok: 71 new things copied or missed since the last note, 84 positions held
@@ -98,6 +95,9 @@ Restarted by itself 0 times. Memory 21 MB.
 2026-12-30T09:31:37-06:00  check ok: 5 new things copied or missed since the last note, 195 positions held
 2026-12-30T09:34:13-06:00  backed up to GitHub
 2026-12-30T09:36:37-06:00  check ok: 28 new things copied or missed since the last note, 205 positions held
+2026-12-30T09:41:37-06:00  check ok: 65 new things copied or missed since the last note, 224 positions held
+2026-12-30T09:46:37-06:00  check ok: 79 new things copied or missed since the last note, 238 positions held
+2026-12-30T09:51:38-06:00  check ok: 86 new things copied or missed since the last note, 241 positions held
 ```
 
 ## eth15-bot: active
@@ -105,11 +105,6 @@ Restarted by itself 0 times. Memory 21 MB.
 Restarted by itself 0 times. Memory 22 MB.
 
 ```
-2026-12-30T08:04:13-06:00  backed up to GitHub
-2026-12-30T08:15:17-06:00  settled KXETH15M-26DEC300915-15 bet WON $7.96
-2026-12-30T08:16:02-06:00  paper bet KXETH15M-26DEC300930-30 YES at 85c, model says 94%
-2026-12-30T08:18:42-06:00  check ok: 81 rows on file, 453 model checks scored
-2026-12-30T08:30:07-06:00  settled KXETH15M-26DEC300930-30 bet WON $1.55
 2026-12-30T08:33:43-06:00  check ok: 81 rows on file, 458 model checks scored
 2026-12-30T08:34:15-06:00  backed up to GitHub
 2026-12-30T08:37:49-06:00  missed KXETH15M-26DEC300945-45 YES at 33c, model says 40%
@@ -130,26 +125,18 @@ Restarted by itself 0 times. Memory 22 MB.
 2026-12-30T09:30:16-06:00  settled KXETH15M-26DEC301030-30 bet LOST $-10.44
 2026-12-30T09:33:43-06:00  check ok: 87 rows on file, 487 model checks scored
 2026-12-30T09:34:17-06:00  backed up to GitHub
+2026-12-30T09:39:53-06:00  paper bet KXETH15M-26DEC301045-45 YES at 8c, model says 15%
+2026-12-30T09:45:14-06:00  settled KXETH15M-26DEC301045-45 bet LOST $-10.6
+2026-12-30T09:46:46-06:00  missed KXETH15M-26DEC301100-00 NO at 26c, model says 33%
+2026-12-30T09:46:50-06:00  paper bet KXETH15M-26DEC301100-00 NO at 24c, model says 34%
+2026-12-30T09:48:43-06:00  check ok: 90 rows on file, 492 model checks scored
 ```
 
 ## index15-bot: active
 
-Restarted by itself 0 times. Memory 28 MB.
+Restarted by itself 0 times. Memory 27 MB.
 
 ```
-2026-12-30T09:19:39-06:00  paper bet level KXBTC15M-26DEC301030-30 NO at 40c, chance 59%
-2026-12-30T09:19:39-06:00  paper bet catchup KXETH15M-26DEC301030-30 NO at 45c, chance 56%
-2026-12-30T09:19:39-06:00  paper bet level KXETH15M-26DEC301030-30 NO at 45c, chance 55%
-2026-12-30T09:19:39-06:00  paper bet catchup KXSOL15M-26DEC301030-30 NO at 53c, chance 60%
-2026-12-30T09:19:39-06:00  paper bet level KXSOL15M-26DEC301030-30 NO at 53c, chance 61%
-2026-12-30T09:29:07-06:00  paper bet lastmin KXBTC15M-26DEC301030-30 YES at 5c, chance 18%
-2026-12-30T09:29:07-06:00  paper bet lastmin KXSOL15M-26DEC301030-30 YES at 11c, chance 22%
-2026-12-30T09:29:11-06:00  paper bet lastmin KXETH15M-26DEC301030-30 YES at 24c, chance 37%
-2026-12-30T09:30:01-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-30T09:30:02-06:00  settled catchup KXBTC15M-26DEC301030-30 WON $6.28
-2026-12-30T09:30:02-06:00  settled level KXBTC15M-26DEC301030-30 WON $14.58
-2026-12-30T09:30:02-06:00  settled lastmin KXBTC15M-26DEC301030-30 LOST $-10.67
-2026-12-30T09:30:12-06:00  settled catchup KXSOL15M-26DEC301030-30 WON $8.14
 2026-12-30T09:30:12-06:00  settled level KXSOL15M-26DEC301030-30 WON $8.14
 2026-12-30T09:30:12-06:00  settled lastmin KXSOL15M-26DEC301030-30 LOST $-10.52
 2026-12-30T09:30:17-06:00  settled catchup KXETH15M-26DEC301030-30 WON $11.71
@@ -162,6 +149,19 @@ Restarted by itself 0 times. Memory 28 MB.
 2026-12-30T09:34:46-06:00  paper bet level KXBTC15M-26DEC301045-45 YES at 33c, chance 44%
 2026-12-30T09:34:46-06:00  paper bet level KXETH15M-26DEC301045-45 YES at 24c, chance 34%
 2026-12-30T09:37:58-06:00  backed up to GitHub
+2026-12-30T09:41:37-06:00  paper bet level KXSOL15M-26DEC301045-45 YES at 8c, chance 15%
+2026-12-30T09:45:01-06:00  finding the market problem, carrying on: BadReply 429
+2026-12-30T09:45:13-06:00  settled catchup KXSOL15M-26DEC301045-45 WON $8.78
+2026-12-30T09:45:13-06:00  settled level KXSOL15M-26DEC301045-45 LOST $-10.59
+2026-12-30T09:45:18-06:00  settled catchup KXBTC15M-26DEC301045-45 WON $11.94
+2026-12-30T09:45:18-06:00  settled level KXBTC15M-26DEC301045-45 LOST $-10.37
+2026-12-30T09:45:23-06:00  settled catchup KXETH15M-26DEC301045-45 WON $8.78
+2026-12-30T09:45:23-06:00  settled level KXETH15M-26DEC301045-45 LOST $-10.37
+2026-12-30T09:46:01-06:00  paper bet level KXETH15M-26DEC301100-00 NO at 33c, chance 41%
+2026-12-30T09:46:07-06:00  paper bet level KXSOL15M-26DEC301100-00 NO at 37c, chance 44%
+2026-12-30T09:46:37-06:00  paper bet catchup KXBTC15M-26DEC301100-00 NO at 31c, chance 36%
+2026-12-30T09:47:44-06:00  paper bet level KXBTC15M-26DEC301100-00 NO at 16c, chance 23%
+2026-12-30T09:48:29-06:00  check ok: Connected. 320 bets on file
 ```
 
 ## near15-bot: active
@@ -169,11 +169,6 @@ Restarted by itself 0 times. Memory 28 MB.
 Restarted by itself 0 times. Memory 34 MB.
 
 ```
-2026-12-30T07:34:58-06:00  backed up to GitHub
-2026-12-30T07:40:01-06:00  paper bet KXNEAR15M-26DEC300845-45 YES at 41c, model says 51%
-2026-12-30T07:45:14-06:00  settled KXNEAR15M-26DEC300845-45 bet LOST $-10.25
-2026-12-30T07:49:30-06:00  check ok: 8 rows on file, 239 model checks scored
-2026-12-30T08:04:31-06:00  check ok: 8 rows on file, 247 model checks scored
 2026-12-30T08:04:59-06:00  backed up to GitHub
 2026-12-30T08:16:25-06:00  bitstamp problem, carrying on: ValueError odd quote 2.45435/2.45945
 2026-12-30T08:19:31-06:00  check ok: 8 rows on file, 254 model checks scored
@@ -194,6 +189,11 @@ Restarted by itself 0 times. Memory 34 MB.
 2026-12-30T09:34:32-06:00  check ok: 11 rows on file, 288 model checks scored
 2026-12-30T09:35:01-06:00  missed KXNEAR15M-26DEC301045-45 NO at 73c, model says 79%
 2026-12-30T09:35:03-06:00  backed up to GitHub
+2026-12-30T09:40:01-06:00  paper bet KXNEAR15M-26DEC301045-45 NO at 77c, model says 88%
+2026-12-30T09:45:14-06:00  settled KXNEAR15M-26DEC301045-45 missed WON $3.33
+2026-12-30T09:45:14-06:00  settled KXNEAR15M-26DEC301045-45 bet WON $2.61
+2026-12-30T09:49:32-06:00  check ok: 13 rows on file, 294 model checks scored
+2026-12-30T09:51:34-06:00  bitstamp problem, carrying on: ValueError odd quote 2.43538/2.44191
 ```
 
 ## sol15-bot: active
@@ -201,11 +201,6 @@ Restarted by itself 0 times. Memory 34 MB.
 Restarted by itself 0 times. Memory 22 MB.
 
 ```
-2026-12-30T08:15:07-06:00  settled KXSOL15M-26DEC300915-15 bet WON $4.86
-2026-12-30T08:16:01-06:00  missed KXSOL15M-26DEC300930-30 YES at 82c, model says 89%
-2026-12-30T08:16:06-06:00  paper bet KXSOL15M-26DEC300930-30 YES at 79c, model says 88%
-2026-12-30T08:18:43-06:00  check ok: 89 rows on file, 459 model checks scored
-2026-12-30T08:30:09-06:00  settled KXSOL15M-26DEC300930-30 missed WON $2.03
 2026-12-30T08:30:09-06:00  settled KXSOL15M-26DEC300930-30 bet WON $2.38
 2026-12-30T08:31:28-06:00  paper bet KXSOL15M-26DEC300945-45 YES at 51c, model says 60%
 2026-12-30T08:33:43-06:00  check ok: 90 rows on file, 465 model checks scored
@@ -226,4 +221,9 @@ Restarted by itself 0 times. Memory 22 MB.
 2026-12-30T09:32:04-06:00  missed KXSOL15M-26DEC301045-45 NO at 48c, model says 56%
 2026-12-30T09:33:43-06:00  check ok: 95 rows on file, 493 model checks scored
 2026-12-30T09:34:17-06:00  backed up to GitHub
+2026-12-30T09:41:32-06:00  paper bet KXSOL15M-26DEC301045-45 YES at 12c, model says 18%
+2026-12-30T09:45:09-06:00  settled KXSOL15M-26DEC301045-45 missed WON $10.05
+2026-12-30T09:45:09-06:00  settled KXSOL15M-26DEC301045-45 bet LOST $-10.58
+2026-12-30T09:46:36-06:00  paper bet KXSOL15M-26DEC301100-00 NO at 31c, model says 39%
+2026-12-30T09:48:43-06:00  check ok: 97 rows on file, 499 model checks scored
 ```

@@ -1,7 +1,7 @@
 # What the learner learned
 
-Last refit 2026-12-29T19:49+00:00 UTC on 17,077 windows (0 from this bot's own records). It only watches; it never bets.
+Last refit 2026-12-30T06:00+00:00 UTC on 17,078 windows (37 from this bot's own records). It only watches; it never bets.
 
-Test on the newest 20% of history, unseen in that test's training (23,912 checks, average miss, lower is better): formula 0.1277, learner 0.1272.
+Test on the newest 20% of history, unseen in that test's training (23,912 checks, average miss, lower is better): formula 0.1275, learner 0.1271.
 
 This test has no Kalshi prices in it. Beating the formula here does not mean beating Kalshi; that is scored live in the summary file.

@@ -1,0 +1,60 @@
+== KXBTC15M
+  catalog example: KXBTC15M-26OCT020445-45 | recorded 2026-10-02 00:00:00+00:00 to 2026-10-02 00:00:00+00:00 | market 2026-10-02 08:30:00+00:00 to 2026-10-02 08:45:00+00:00
+  settled markets Kalshi lists: 376
+  order book: 14/14 minutes judged, exact 14, within 1c 14, crossed 0
+    797,399 messages, 1 mid-day snapshots, longest silence 1s
+  order book: 14/14 minutes judged, exact 14, within 1c 14, crossed 0
+    570,119 messages, 1 mid-day snapshots, longest silence 1s
+  order book: 14/14 minutes judged, exact 14, within 1c 14, crossed 0
+    1,111,690 messages, 5 mid-day snapshots, longest silence 10s
+  order book: 14/14 minutes judged, exact 14, within 1c 14, crossed 0
+    672,192 messages, 1 mid-day snapshots, longest silence 1s
+  tried 4
+== KXETH15M
+  catalog example: KXETH15M-26OCT020445-45 | recorded 2026-10-02 00:00:00+00:00 to 2026-10-02 00:00:00+00:00 | market 2026-10-02 08:30:00+00:00 to 2026-10-02 08:45:00+00:00
+  settled markets Kalshi lists: 376
+  order book: 14/14 minutes judged, exact 14, within 1c 14, crossed 0
+    259,525 messages, 3 mid-day snapshots, longest silence 6s
+    trades 4628/4628
+  order book: 14/14 minutes judged, exact 14, within 1c 14, crossed 0
+    139,297 messages, 2 mid-day snapshots, longest silence 1s
+    trades 3783/3783
+  order book: 14/14 minutes judged, exact 14, within 1c 14, crossed 0
+    321,271 messages, 5 mid-day snapshots, longest silence 10s
+    trades 7568/7568
+  order book: 14/14 minutes judged, exact 14, within 1c 14, crossed 0
+    307,993 messages, 2 mid-day snapshots, longest silence 1s
+    trades 10790/10790
+  tried 4
+== KXSOL15M
+  catalog example: KXSOL15M-26OCT020445-45 | recorded 2026-10-02 00:00:00+00:00 to 2026-10-02 00:00:00+00:00 | market 2026-10-02 08:30:00+00:00 to 2026-10-02 08:45:00+00:00
+  settled markets Kalshi lists: 376
+  order book: 14/14 minutes judged, exact 14, within 1c 14, crossed 0
+    166,259 messages, 2 mid-day snapshots, longest silence 1s
+    trades 5625/5625
+  order book: 14/14 minutes judged, exact 14, within 1c 14, crossed 0
+    155,162 messages, 2 mid-day snapshots, longest silence 1s
+    trades 3976/3976
+  order book: 14/14 minutes judged, exact 14, within 1c 14, crossed 0
+    177,226 messages, 5 mid-day snapshots, longest silence 2s
+    trades 4054/4054
+  order book: 14/14 minutes judged, exact 14, within 1c 14, crossed 0
+    157,614 messages, 2 mid-day snapshots, longest silence 1s
+    trades 3670/3670
+  tried 4
+== busiest games
+NFL games: 372 markets in their catalog we could use, 3 picked
+NBA games: 794 markets in their catalog we could use, 3 picked
+NFL games KXNFLGAME-26DEC06JACCHI-CHI 2026-12-05
+  order book: 997/997 minutes judged, exact 997, within 1c 997, crossed 0
+    13,045 messages, 0 mid-day snapshots, longest silence 228s
+    crossed stretches (UTC start, minutes): []
+    exact when not crossed: 997/997
+  ticker file: 997/997 minutes judged, exact 997, within 1c 997, crossed 0
+NBA games KXNBAGAME-26NOV09DENHOU-HOU 2026-11-09
+  order book: 1190/1190 minutes judged, exact 1190, within 1c 1190, crossed 0
+    66,711 messages, 0 mid-day snapshots, longest silence 327s
+    crossed stretches (UTC start, minutes): []
+    exact when not crossed: 1190/1190
+  ticker file: 1190/1190 minutes judged, exact 1189, within 1c 1190, crossed 0
+Downloads used this time: 28

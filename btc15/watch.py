@@ -2,7 +2,7 @@
                                      bots eth   one coin up close: btc, eth, sol or near
 Ctrl+C closes it; the bots keep running.
 Read-only: it shows what the bots save and can't change anything."""
-import csv, datetime as dt, glob, json, os, shutil, sys, time
+import csv, datetime as dt, glob, json, math, os, shutil, sys, time
 from zoneinfo import ZoneInfo
 
 HOME = os.environ.get("BOTS_HOME", "/home/bot"); LINK = os.environ.get("LINK_STATE", "/var/lib/kalshi-link/state.json")
@@ -106,6 +106,23 @@ def grade(checks):
                 beat={k: sum(miss(ODDS[k], cs) < miss(ODDS["Kalshi"], cs) for cs in wins.values()) / len(wins) for k in ("Learner", "Formula")})
 
 
+def learner_bets(checks):
+    """What the learner's own bets would have made, by the NEAR bot's rule, from the odds and prices saved at 12, 10, 8, 5, 3, 2 and 1 minutes left:
+    the first moment in a window with 5+ points of edge after fees, gap 5c or less, 5-95c, $10. Finished windows only. Unlike a live bet, it can't
+    check that the price was still there a second later, so it flatters the learner a little. Same shape as a finished bet, so the scoreboard can add it up."""
+    out, done = [], set()
+    for c in sorted(checks, key=lambda c: (int(c["open"] or 0), -int(c["secs_left"]))):
+        q, b, a = num(c["learner"]), num(c["yes_bid"]), num(c["yes_ask"])
+        if c["ticker"] in done or c["result"] not in ("yes", "no") or None in (q, b, a) or a - b > 0.05 + 1e-9: continue
+        best = None
+        for side, p, w in (("yes", a, q), ("no", round(1 - b, 4), 1 - q)):
+            if not 0.05 - 1e-9 <= p <= 0.95 + 1e-9: continue
+            n = max(int(10 / p + 1e-9), 1); fee = math.ceil(0.07 * n * p * (1 - p) * 100 - 1e-9) / 100; edge = w - p - fee / n
+            if edge >= 0.05 and (best is None or edge > best[0]): best = (edge, round(n * (side == c["result"]) - n * p - fee, 2))
+        if best: done.add(c["ticker"]); out.append(dict(pnl=best[1]))
+    return out
+
+
 def score_part(g):
     if not g: return ["SCORE", "  Nothing to score yet."]
     n = g["n"]; row = lambda name, cells: f"  {name:<18}" + "".join(f"{c:>9}" for c in cells)
@@ -131,7 +148,7 @@ def files(now, coin):
         checks = [r for p in sorted(glob.glob(f"{data}/checks/*.csv")) for r in rows(p)]
         f.update(at=now, checks=sorted(checks, key=lambda c: int(c["open"] or 0)), trades=rows(f"{data}/{coin.lower()}15_trades.csv"),
                  hist=rows(f"{data}/learner_history.csv"), on=os.path.isdir(data))
-        f["grade"] = grade(f["checks"])
+        f["grade"], f["lbets"] = grade(f["checks"]), learner_bets(f["checks"])
     return f
 
 
@@ -179,7 +196,7 @@ def scoreboard(now, fs):
     def pair(name, by, label=None):
         cols = [by[c] for c in COINS]; cols.append([t for x in cols for t in x]); m = [total(x) for x in cols]
         return [table(name, [money(v) if x else "--" for v, x in zip(m, cols)], lambda i, t: by_sign(m[i], t), label), table("  bets won", [won(x) for x in cols], label=dim)]
-    L = [table("SCOREBOARD", [*COINS, "ALL"], lambda i, t: head(t), head), *pair("First bots", done)]
+    L = [table("SCOREBOARD", [*COINS, "ALL"], lambda i, t: head(t), head), *pair("First bots", done), *pair("Learners would", {c: fs[c]["lbets"] for c in COINS})]
     near = [t for t in files(now, "NEAR")["trades"] if t["kind"] == "bet" and t["status"] == "settled"]; n = total(near); s = live("NEAR")
     off = "" if s and now - s["time"] <= 90 else " (off?)"
     L.append(table("NEAR bot" + off, ["", "", won(near) if near else "", money(n) if near else "--"], lambda i, t: by_sign(n, t) if i == 3 else dim(t), bad if off else None))

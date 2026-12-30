@@ -2791,19 +2791,19 @@ Favorite rule,Trump approval,2026-12-29T18:17,,KXTRUMPAPPROVE-26DEC30-U37.5,"Wil
 Favorite rule,Trump approval,2026-12-29T18:17,,KXTRUMPAPPROVE-26DEC30-E37.6,"Will Trump's RCP approval average be exactly 37.6 on Dec 30, 2026?",NO,NO,0.92,10,9.26,23.7,open,,,
 Favorite rule,Trump approval,2026-12-29T18:17,,KXTRUMPAPPROVE-26DEC30-E37.5,"Will Trump's RCP approval average be exactly 37.5 on Dec 30, 2026?",NO,NO,0.97,10,9.73,23.7,open,,,
 Gas trader,Gas state change,2026-12-29T19:16,,KXAAAGASCDMN-26DEC30-LD,:: $3.0188/gal or less,NO,NO,0.91,10,9.16,,open,,,
-Gas trader,Gas state change,2026-12-29T19:16,,KXAAAGASCDTX-26DEC30-LD,:: $2.9192/gal or less,NO,NO,0.98,10,9.82,,open,,,
-Gas trader,Gas state change,2026-12-29T19:31,,KXAAAGASCDAL-26DEC30-LD,:: $3.0061/gal or less,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-29T19:16,2026-12-30T09:16,KXAAAGASCDTX-26DEC30-LD,:: $2.9192/gal or less,NO,NO,0.98,10,9.82,,settled,no,1,0.18
+Gas trader,Gas state change,2026-12-29T19:31,2026-12-30T09:31,KXAAAGASCDAL-26DEC30-LD,:: $3.0061/gal or less,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-29T19:32,2026-12-30T05:33,7830248,South Dakota Coyotes vs. Iowa Hawkeyes,1,Iowa Hawkeyes,0.98,10,9.81,6.0,settled,Iowa Hawkeyes,1,0.19
 Polymarket favorite,Polymarket: sports v3,2026-12-29T19:32,2026-12-30T04:02,7830984,Bucks vs. Thunder,1,Thunder,0.84,11,9.33,5.5,settled,Thunder,1,1.67
-Gas trader,Gas state change,2026-12-29T19:46,,KXAAAGASCDKY-26DEC30-SI,:: $2.9748 to below $2.9848/gal,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-29T19:46,2026-12-30T09:31,KXAAAGASCDKY-26DEC30-SI,:: $2.9748 to below $2.9848/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Favorite rule,Diesel,2026-12-29T19:47,,KXDIESELD-26DEC30-T4.905,"Will Diesel Price on December 30, 2026 be above $4.905?",NO,NO,0.75,13,9.93,9.2,open,,,
-Gas trader,Gas state change,2026-12-29T20:01,,KXAAAGASCDOK-26DEC30-SI,:: $2.8376 to below $2.8476/gal,NO,NO,0.9,11,9.97,,open,,,
+Gas trader,Gas state change,2026-12-29T20:01,2026-12-30T09:31,KXAAAGASCDOK-26DEC30-SI,:: $2.8376 to below $2.8476/gal,NO,NO,0.9,11,9.97,,settled,no,1,1.03
 Polymarket favorite,Polymarket: sports v3,2026-12-29T20:02,2026-12-30T05:47,7830989,Nets vs. Trail Blazers,1,Trail Blazers,0.77,12,9.38,7.0,settled,Trail Blazers,1,2.62
 Polymarket favorite,Polymarket: sports v3,2026-12-29T20:02,2026-12-30T06:02,7830996,76ers vs. Kings,0,76ers,0.78,12,9.49,7.0,settled,76ers,1,2.51
-Gas trader,Gas state change,2026-12-29T20:31,,KXAAAGASCDVT-26DEC30-SI,:: $3.5354 to below $3.5454/gal,NO,NO,0.96,10,9.63,,open,,,
-Gas trader,Gas state change,2026-12-29T21:01,,KXAAAGASCDLA-26DEC30-LD,:: $2.9677/gal or less,NO,NO,0.96,10,9.63,,open,,,
-Gas trader,Gas state change,2026-12-29T21:01,,KXAAAGASCDMT-26DEC30-LI,:: $3.2987/gal or more,NO,NO,0.97,10,9.73,,open,,,
-Gas trader,Gas state change,2026-12-29T21:16,,KXAAAGASCDFL-26DEC30-SI,:: $3.2663 to below $3.2763/gal,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-29T20:31,2026-12-30T09:31,KXAAAGASCDVT-26DEC30-SI,:: $3.5354 to below $3.5454/gal,NO,NO,0.96,10,9.63,,settled,no,1,0.37
+Gas trader,Gas state change,2026-12-29T21:01,2026-12-30T09:31,KXAAAGASCDLA-26DEC30-LD,:: $2.9677/gal or less,NO,NO,0.96,10,9.63,,settled,no,1,0.37
+Gas trader,Gas state change,2026-12-29T21:01,2026-12-30T09:31,KXAAAGASCDMT-26DEC30-LI,:: $3.2987/gal or more,NO,NO,0.97,10,9.73,,settled,no,1,0.27
+Gas trader,Gas state change,2026-12-29T21:16,2026-12-30T09:16,KXAAAGASCDFL-26DEC30-SI,:: $3.2663 to below $3.2763/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-29T21:46,,KXAAAGASCDMI-26DEC30-LD,:: Down 1.5¢/gal or more,YES,YES,0.95,10,9.54,,open,,,
 Gas trader,Gas daily (national),2026-12-29T22:01,,KXAAAGASD-26DEC30-3.3400,Above 3.3400,NO,NO,0.88,11,9.77,,open,,,
 Gas trader,Gas daily (national),2026-12-29T22:01,,KXAAAGASD-26DEC30-3.3350,Above 3.3350,YES,YES,0.87,11,9.66,,open,,,

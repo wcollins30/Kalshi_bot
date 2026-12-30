@@ -10,7 +10,7 @@ buy YES if the ask is 97c or less, $10, only if that many contracts are offered 
 Reports that arrived over 3 minutes before we saw them (after a restart) are skipped.
 Verdict, once: at 60 settled bets, or on June 30, 2027 if that comes first. Keep only with a profit after fees and t of 2 or better by day. Under 20 bets by then
 means the chance is too rare to matter: drop it. No changes to the rule before that."""
-import csv, datetime as dt, io, json, math, os, re, subprocess, sys, time, traceback, urllib.request
+import csv, datetime as dt, io, json, os, re, subprocess, sys, time, traceback, urllib.request
 import norain_bot as N
 
 DATA = os.environ.get("BOT_DATA", "/tmp/rainfast-data"); BRANCH = os.environ.get("BOT_BRANCH", "rainfast-data"); utc = dt.timezone.utc

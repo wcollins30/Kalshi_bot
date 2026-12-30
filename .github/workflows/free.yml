@@ -1,0 +1,33 @@
+name: Lab - does a learner with no formula do better (one-off, past data)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "lab/free.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lab-free
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install numpy lightgbm
+      - run: python lab/free.py
+      - name: Save the report
+        run: |
+          git config user.name "kalshi-paper-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add lab/out
+          git commit -qm "Lab: free learner report [skip ci]"
+          for k in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && break; sleep $((RANDOM % 15 + 5)); done

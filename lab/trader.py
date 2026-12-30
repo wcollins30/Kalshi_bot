@@ -2,6 +2,7 @@
 
 Everything below was fixed before any of its data was downloaded:
   Goal      the most profit after fees. At each moment it may buy YES, buy NO or pass. Nobody tells it when or why.
+  Data fix  Dec 30, before anything was learned or scored: the first download was too thin, see trader_data.py. Nothing below changed.
   Sees      Kalshi only: the price and gap, how they moved, volume, open interest, the last 200 trades (sizes, who was buying), time left by the
             schedule, time of day, kind of market. Up to 14 of the busiest repeating series from every category and rhythm (42 for sports).
   Trades    at the prices really on offer one minute after it looks, taker fee, $10, held to the result. One bet a market, three an event at most.

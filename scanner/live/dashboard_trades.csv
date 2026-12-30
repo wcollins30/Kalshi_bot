@@ -2707,10 +2707,10 @@ Gas trader,Gas state change,2026-12-28T21:46,2026-12-29T11:46,KXAAAGASCDPA-26DEC
 Favorite rule,Trump approval,2026-12-28T21:47,2026-12-29T18:03,KXTRUMPAPPROVE-26DEC29-E37.9,"Will Trump's RCP approval average be exactly 37.9 on Dec 29, 2026?",NO,NO,0.9,11,9.97,20.2,settled,no,1,1.03
 Gas trader,Gas daily (national),2026-12-28T22:01,2026-12-29T14:16,KXAAAGASD-26DEC29-3.3250,Above 3.3250,NO,NO,0.8,12,9.74,,settled,yes,0,-9.74
 Gas trader,Gas daily (national),2026-12-28T22:01,2026-12-29T14:16,KXAAAGASD-26DEC29-3.3200,Above 3.3200,YES,YES,0.97,10,9.73,,settled,yes,1,0.27
-Polymarket favorite,Polymarket: sports v3,2026-12-28T23:02,,7830261,Coppin State Eagles vs. UMBC Retrievers,1,UMBC Retrievers,0.74,13,9.79,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-28T23:02,2026-12-30T03:02,7830261,Coppin State Eagles vs. UMBC Retrievers,1,UMBC Retrievers,0.74,13,9.79,24.0,settled,Coppin State Eagles,0,-9.79
 Polymarket favorite,Polymarket: sports v3,2026-12-28T23:02,,7830424,Samford Bulldogs vs. Chattanooga Mocs (W),1,Chattanooga Mocs,0.77,12,9.38,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-28T23:02,,7830427,Mercer Bears vs. Western Carolina Catamounts (W),1,Western Carolina Catamounts,0.85,11,9.43,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-28T23:02,,7830457,Merrimack College Warriors vs. Iona Gaels (W),1,Iona Gaels,0.96,10,9.62,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-28T23:02,2026-12-30T03:02,7830457,Merrimack College Warriors vs. Iona Gaels (W),1,Iona Gaels,0.96,10,9.62,24.0,settled,Iona Gaels,1,0.38
 Polymarket favorite,Polymarket: sports v3,2026-12-28T23:02,,7830465,Fairfield Stags vs. Siena Saints (W),0,Fairfield Stags,0.979,10,9.8,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-28T23:02,,7830591,Michigan State Spartans vs. Michigan Wolverines (W),1,Michigan Wolverines,0.95,10,9.53,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-28T23:32,,7830193,Radford Highlanders vs. Maryland Terrapins,1,Maryland Terrapins,0.96,10,9.62,24.0,open,,,
@@ -2724,7 +2724,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-29T00:02,,7830566,Rutgers Scar
 Polymarket favorite,Polymarket: sports v3,2026-12-29T00:02,,7830610,Murray State Racers vs. Southern Illinois Salukis (W),0,Murray State Racers,0.85,11,9.43,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T00:17,2026-12-29T23:17,7830185,Houston Christian Huskies vs. Oklahoma State Cowboys,1,Oklahoma State Cowboys,0.98,10,9.81,18.7,settled,Oklahoma State Cowboys,1,0.19
 Polymarket favorite,Polymarket: sports v3,2026-12-29T00:17,2026-12-30T00:17,7830544,Maryland Eastern Shore Hawks vs. Towson Tigers (W),1,Towson Tigers,0.91,10,9.14,19.7,settled,Towson Tigers,1,0.85
-Polymarket favorite,Polymarket: sports v3,2026-12-29T00:17,,7830973,Clippers vs. Pacers,1,Pacers,0.71,14,10.14,23.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-29T00:17,2026-12-30T03:02,7830973,Clippers vs. Pacers,1,Pacers,0.71,14,10.14,23.7,settled,Pacers,1,3.86
 Polymarket favorite,Polymarket: sports v3,2026-12-29T00:17,2026-12-29T11:32,7848154,Will Melbourne Victory FC vs. Wellington Phoenix FC end in a draw?,NO,No,0.73,13,9.67,8.5,settled,No,1,3.33
 Polymarket favorite,Polymarket: sports v3,2026-12-29T00:17,2026-12-30T01:02,7850200,East Carolina vs. South Carolina,1,South Carolina,0.83,12,10.06,18.7,settled,South Carolina,1,1.94
 Polymarket favorite,Polymarket: sports v3,2026-12-29T00:17,2026-12-30T01:02,7850203,Spread: East Carolina (-6.5),1,South Carolina,0.94,10,9.43,18.7,settled,South Carolina,1,0.57
@@ -2740,7 +2740,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-29T01:02,,7830214,Chicago Stat
 Polymarket favorite,Polymarket: sports v3,2026-12-29T01:02,,7830279,UIC Flames vs. Murray State Racers,1,Murray State Racers,0.87,11,9.64,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T01:02,,7830280,Illinois State Redbirds vs. Evansville Purple Aces,0,Illinois State Redbirds,0.74,13,9.79,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T01:02,,7830310,Omaha Mavericks vs. Kansas State Wildcats,1,Kansas State Wildcats,0.96,10,9.62,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-29T01:32,,7830208,Maine Black Bears vs. Brown Bears,1,Brown Bears,0.8,12,9.72,21.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-29T01:32,2026-12-30T03:02,7830208,Maine Black Bears vs. Brown Bears,1,Brown Bears,0.8,12,9.72,21.5,settled,Brown Bears,1,2.28
 Polymarket favorite,Polymarket: sports v3,2026-12-29T02:02,,7830190,Pacific Tigers vs. Utah State Aggies,1,Utah State Aggies,0.98,10,9.81,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T02:02,,7830236,Southern Illinois Salukis vs. Arizona State Sun Devils,1,Arizona State Sun Devils,0.95,10,9.53,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T02:02,,7830287,Lamar Cardinals vs. Boise State Broncos,1,Boise State Broncos,0.95,10,9.53,24.0,open,,,

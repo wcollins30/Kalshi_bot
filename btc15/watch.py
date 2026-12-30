@@ -1,12 +1,12 @@
 """Live dashboard. On the server type:  bots       everything on one screen (btc does the same)
-                                     bots eth   one coin up close: btc, eth or sol
+                                     bots eth   one coin up close: btc, eth, sol or near
 Ctrl+C closes it; the bots keep running.
 Read-only: it shows what the bots save and can't change anything."""
 import csv, datetime as dt, glob, json, os, shutil, sys, time
 from zoneinfo import ZoneInfo
 
 HOME = os.environ.get("BOTS_HOME", "/home/bot"); LINK = os.environ.get("LINK_STATE", "/var/lib/kalshi-link/state.json")
-COINS = ("BTC", "ETH", "SOL"); FULL = dict(BTC="Bitcoin", ETH="Ethereum", SOL="Solana")
+COINS = ("BTC", "ETH", "SOL"); FULL = dict(BTC="Bitcoin", ETH="Ethereum", SOL="Solana", NEAR="NEAR")
 WIDE = 70; LINE = "─" * WIDE
 PLAIN = not sys.stdout.isatty() or "NO_COLOR" in os.environ
 if os.environ.get("FORCE_COLOR"): PLAIN = False
@@ -42,7 +42,7 @@ def money(x): return f"{'-' if x < 0 else '+'}${abs(x):,.2f}"
 
 
 def dollars(x, coin, sign=False):
-    d = {"BTC": 0, "ETH": 2, "SOL": 3}[coin]; v = f"${abs(x):,.{d}f}"
+    d = {"BTC": 0, "ETH": 2, "SOL": 3, "NEAR": 4}[coin]; v = f"${abs(x):,.{d}f}"
     return ("-" if x < 0 else "+") + v if sign else v
 
 
@@ -114,9 +114,9 @@ def score_part(g):
             f"  Best so far: {min(g['miss'], key=g['miss'].get)}. " + (f"Too early to judge ({n:,} of 2,000)." if n < 2000 else "Ready to judge.")]
 
 
-def bets_part(trades):
+def bets_part(trades, by="formula"):
     b = [t for t in trades if t["kind"] == "bet"]; done = [t for t in b if t["status"] == "settled"]
-    L = ["PRETEND BETS (made by the formula)"]
+    L = [f"PRETEND BETS (made by the {by})"]
     if not b: return L + ["  None yet."]
     L.append(f"  {len(done)} finished, {sum(float(t['pnl']) > 0 for t in done)} won, {money(sum(float(t['pnl']) for t in done))}. {len(b) - len(done)} open.")
     for t in b[-3:][::-1]:
@@ -159,7 +159,7 @@ def one_coin(coin, now, height=999):
              else "First study session not finished yet."]
     s = live(coin); caps = lambda L: [head(L[0]), *L[1:]] if L else L
     return fit([head(f"{FULL[coin].upper()} BOT") + dim("  paper only"), LINE, *caps(score_part(f["grade"])), LINE, *now_part(s, now, coin)],
-               [caps(bets_part(f["trades"])), caps(past_part(f["checks"])), caps(thinking_part(s, now, coin)), study], ["Ctrl+C closes this. The bot keeps running."], height, f"bots {coin.lower()} once")
+               [caps(bets_part(f["trades"], "learner" if coin == "NEAR" else "formula")), caps(past_part(f["checks"])), caps(thinking_part(s, now, coin)), study], ["Ctrl+C closes this. The bot keeps running."], height, f"bots {coin.lower()} once")
 
 
 # ---------------------------------------------------------------- everything on one screen
@@ -180,6 +180,9 @@ def scoreboard(now, fs):
         cols = [by[c] for c in COINS]; cols.append([t for x in cols for t in x]); m = [total(x) for x in cols]
         return [table(name, [money(v) if x else "--" for v, x in zip(m, cols)], lambda i, t: by_sign(m[i], t), label), table("  bets won", [won(x) for x in cols], label=dim)]
     L = [table("SCOREBOARD", [*COINS, "ALL"], lambda i, t: head(t), head), *pair("First bots", done)]
+    near = [t for t in files(now, "NEAR")["trades"] if t["kind"] == "bet" and t["status"] == "settled"]; n = total(near); s = live("NEAR")
+    off = "" if s and now - s["time"] <= 90 else " (off?)"
+    L.append(table("NEAR bot" + off, ["", "", won(near) if near else "", money(n) if near else "--"], lambda i, t: by_sign(n, t) if i == 3 else dim(t), bad if off else None))
     r = total(rain); L.append(table("No-rain bot", ["", "", won(rain) if rain else "", money(r) if rain else "--"], lambda i, t: by_sign(r, t) if i == 3 else dim(t)))
     g = {c: fs[c]["grade"] for c in COINS}; L.append(table("AVERAGE MISS", [f"{g[c]['n']:,} windows" if g[c] else "--" for c in COINS] + ["low is good"], lambda i, t: dim(t), head))
     for k in ODDS:
@@ -226,7 +229,7 @@ def everything(now, height=999):
     study = [head("LEARNERS LAST STUDIED"), *[f"  {c}  " + (when(dt.datetime.fromisoformat(fs[c]["hist"][-1]["trained"]).timestamp()) if fs[c]["hist"] else "not yet") for c in COINS]]
     try: st = json.load(open(LINK)); link = [head("GITHUB LINK"), "  " + str(st.get("note", "on"))[:WIDE - 2]]
     except (OSError, ValueError): link = [head("GITHUB LINK"), "  Not set up yet."]
-    return fit(top, [last, rules, study, link], [dim("Up close: bots btc, bots eth, bots sol. Ctrl+C closes.")], height, "bots once")
+    return fit(top, [last, rules, study, link], [dim("Up close: bots btc, bots eth, bots sol, bots near. Ctrl+C closes.")], height, "bots once")
 
 
 def locked(coin, s):
@@ -255,7 +258,7 @@ def files_rain(now):
 
 
 if __name__ == "__main__":
-    pick = [a.upper() for a in sys.argv[1:] if a.upper() in COINS]; show = (lambda *a: one_coin(pick[0], *a)) if pick else everything
+    pick = [a.upper() for a in sys.argv[1:] if a.upper() in FULL]; show = (lambda *a: one_coin(pick[0], *a)) if pick else everything
     if "once" in sys.argv: print(show(time.time())); sys.exit()
     try:
         print("\033[2J", end="")

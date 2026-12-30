@@ -33,7 +33,7 @@ import learner
 
 COIN = os.environ.get("BOT_SETTING") or "BTC"
 # digits kept, starting guess for index tracking error (0.01% units), how far the two exchanges' moves may differ
-DIGITS, TRACK_BP, MAX_DISAGREE = {"BTC": (2, 0.6, 0.0005), "ETH": (3, 0.8, 0.0008), "SOL": (5, 1.5, 0.0015)}[COIN]
+DIGITS, TRACK_BP, MAX_DISAGREE = {"BTC": (2, 0.6, 0.0005), "ETH": (3, 0.8, 0.0008), "SOL": (5, 1.5, 0.0015), "NEAR": (5, 3, 0.0025)}[COIN]
 NAME = f"{COIN.lower()}15"
 DATA = os.environ.get("BOT_DATA") or os.environ.get("BTC15_DATA", "/home/bot/btc15-data")
 BRANCH = f"{NAME}-data"
@@ -49,6 +49,12 @@ WARMUP = 600                                            # seconds of prices need
 TRACK_PRIOR = 10                                        # the starting guess for tracking error is worth 10 observations
 BACKUP_SECONDS, RAW_DAYS = 1800, 60
 EPS = 1e-9
+STUDY = learner.__file__                                # what runs the nightly study (near_bot.py has its own)
+RULE = ("Rule set before the first bet: judge once, at 500 settled bets. Keep it only if the bets made money after fees with "
+        "t >= 2 AND the model's average miss is lower than Kalshi's. Otherwise drop it.")
+LEARNER_TITLE = "## The learner (watches only, never bets)"
+LEARNER_RULE = ("Rule set before its first check: judge once, after 2,000 windows (about three weeks). It earns pretend bets only if "
+                "its average miss beats BOTH the formula and Kalshi's price, each with t >= 2 counted by day.")
 
 FIELDS = ["opened", "ticker", "kind", "side", "price", "model_chance", "edge", "secs_left", "strike", "index_est", "sigma",
           "yes_bid", "yes_ask", "qty", "contracts", "fee", "cost", "status", "result", "pnl", "settled"]
@@ -256,14 +262,11 @@ class Files:
              "## Is the model better than the market?", "",
              (f"Average miss over {s['n']} checks (lower is better): model {s['model'] / n:.4f}, Kalshi's price {s['market'] / n:.4f}."
               if s["n"] else "No finished windows scored yet."), "",
-             "Rule set before the first bet: judge once, at 500 settled bets. Keep it only if the bets made money after fees with "
-             "t >= 2 AND the model's average miss is lower than Kalshi's. Otherwise drop it.", "",
-             "## The learner (watches only, never bets)", "",
+             RULE, "", LEARNER_TITLE, "",
              ("Average miss on the same {} checks: learner {:.4f}, formula {:.4f}, Kalshi's price {:.4f}.".format(
                  self.lscore["n"], *(self.lscore[k] / self.lscore["n"] for k in ("learner", "model", "market")))
               if self.lscore["n"] else "No learner checks scored yet."), "",
-             "Rule set before its first check: judge once, after 2,000 windows (about three weeks). It earns pretend bets only if "
-             "its average miss beats BOTH the formula and Kalshi's price, each with t >= 2 counted by day."]
+             LEARNER_RULE]
         write_safely(os.path.join(DATA, f"{NAME}_summary.md"), "\n".join(L) + "\n")
 
 
@@ -328,7 +331,7 @@ class Learner:
             self.job = None
         if self.job is None and now >= self.next_fit:
             tonight = midnight(now)                                    # studies at midnight Central, or right away if it missed one
-            if self.loaded < midnight(now, 0): self.job = subprocess.Popen([sys.executable, "-B", learner.__file__, DATA, COINBASE, COIN], preexec_fn=lambda: os.nice(10))
+            if self.loaded < midnight(now, 0): self.job = subprocess.Popen([sys.executable, "-B", STUDY, DATA, COINBASE, COIN], preexec_fn=lambda: os.nice(10))
             self.next_fit = tonight
 
     def think(self, secs_left, idx, strike, prices, now):
@@ -478,8 +481,12 @@ class Bot:
             elif not self.has("missed"): self.record("missed", now, bet, limit, book, old_idx, old_sig)
             return
         if self.has("bet"): return
-        bet = best_bet(p, book, left)
+        bet = self.choose(p, seen, book, left, before)
         if bet: self.pending = (bet, now, idx, sig)
+
+    def choose(self, p, seen, book, left, before):
+        """The formula's bet. near_bot.py replaces this."""
+        return best_bet(p, book, left)
 
     def show(self, now, left, idx, p, book, seen):
         """Save what the live screen (watch.py) shows. Never raises."""

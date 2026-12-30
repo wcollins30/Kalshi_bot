@@ -2835,3 +2835,4 @@ Favorite rule,Rain,2026-12-30T05:02,,KXRAIN-26DEC30-MIA,"Will it rain in Miami o
 Favorite rule,Rain,2026-12-30T05:02,,KXRAIN-26DEC30-EWR,"Will it rain in Newark on Dec 30, 2026?",YES,Rain,0.97,10,9.73,24.0,open,,,
 Favorite rule,Rain,2026-12-30T05:02,,KXRAIN-26DEC30-DC,"Will it rain in Washington DC on Dec 30, 2026?",NO,No rain,0.81,12,9.85,24.0,open,,,
 Rain storm filter,Rain,2026-12-30T05:02,,KXRAIN-26DEC30-DC,Rain in DC on 2026-12-30,NO,No rain,0.81,12,9.85,24.0,open,,,
+Favorite rule,Rain,2026-12-30T06:47,,KXRAIN-26DEC30-BOS,"Will it rain in Boston on Dec 30, 2026?",NO,No rain,0.7,14,10.01,22.2,open,,,

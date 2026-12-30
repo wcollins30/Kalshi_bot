@@ -172,20 +172,20 @@ def table(name, cells, paint=None, label=None):
 
 
 def scoreboard(now, fs):
-    """Always on screen, first thing. Only finished bets and finished windows count, so it moves only when something settles."""
+    """(version 2's two lines, the rest of the score). Always on screen. Only finished bets and finished windows count, so it moves only when something settles."""
     two, state = version_two(now); done = {c: [t for t in fs[c]["trades"] if t["kind"] == "bet" and t["status"] == "settled"] for c in COINS}
     second = {c: [t for t in two if t["coin"] == c] for c in COINS}; rain = [t for t in files_rain(now) if t["status"] == "settled"]
     total = lambda xs: sum(float(t["pnl"]) for t in xs); won = lambda xs: f"{sum(float(t['pnl']) > 0 for t in xs)} of {len(xs)}" if xs else "--"
     def pair(name, by, label=None):
         cols = [by[c] for c in COINS]; cols.append([t for x in cols for t in x]); m = [total(x) for x in cols]
         return [table(name, [money(v) if x else "--" for v, x in zip(m, cols)], lambda i, t: by_sign(m[i], t), label), table("  bets won", [won(x) for x in cols], label=dim)]
-    L = [table("SCOREBOARD", [*COINS, "ALL"], lambda i, t: head(t), head), *pair("First bots", done), *pair("Version 2" + state, second, bad if state else None)]
+    L = [table("SCOREBOARD", [*COINS, "ALL"], lambda i, t: head(t), head), *pair("First bots", done)]
     r = total(rain); L.append(table("No-rain bot", ["", "", won(rain) if rain else "", money(r) if rain else "--"], lambda i, t: by_sign(r, t) if i == 3 else dim(t)))
     g = {c: fs[c]["grade"] for c in COINS}; L.append(table("AVERAGE MISS", [f"{g[c]['n']:,} windows" if g[c] else "--" for c in COINS] + ["low is good"], lambda i, t: dim(t), head))
     for k in ODDS:
         best = [bool(g[c]) and k == min(g[c]["miss"], key=g[c]["miss"].get) for c in COINS]
         L.append(table("  " + k, [f"{g[c]['miss'][k]:.3f}" if g[c] else "--" for c in COINS], lambda i, t, b=best: good(t) if b[i] else t))
-    return L
+    return pair("Version 2" + (state or " score"), second, bad if state else lambda t: tint("1", t)), L
 
 
 def everything(now, height=999):
@@ -207,9 +207,10 @@ def everything(now, height=999):
         v = see(key); return table(name, v, lambda i, t: bad(t) if v[i] == "off?" else (good(t) if v[i][0] == "+" else bad(t) if v[i][0] == "-" and v[i] != "--" else t) if key == "lead" else tint("1", t) if key == "call" else t)
     clock = f"{int(max(0, max(left))) // 60}:{int(max(0, max(left))) % 60:02d}" if left else "--"
     title = head("KALSHI BOTS") + dim("  paper only") + f"{when(now):>{WIDE - 23}}"
-    top = [title, LINE, *scoreboard(now, fs)]
-    current = [table("NOW, ends in " + clock, COINS, lambda i, t: head(t), head), show("Price", "price"), show("Ahead or behind", "lead"),
-               show("Learner says up", "learner"), show("Formula says up", "model"), show("Kalshi says up", "kalshi"), show("Learner's call", "call")]
+    two_score, score = scoreboard(now, fs)
+    current = [table("NOW, ends in " + clock, [*COINS, "ALL"], lambda i, t: head(t), head), show("Price", "price"), show("Ahead or behind", "lead"),
+               show("Learner says up", "learner"), show("Formula says up", "model"), show("Kalshi says up", "kalshi"), show("Learner's call", "call"), *two_score]
+    top = [title, LINE, *current, LINE, *score]
     done = {c: [x for x in fs[c]["checks"] if x["secs_left"] == "300" and x["result"] in ("yes", "no")][-5:][::-1] for c in COINS}
     def past(i):
         v = []
@@ -225,7 +226,7 @@ def everything(now, height=999):
     study = [head("LEARNERS LAST STUDIED"), *[f"  {c}  " + (when(dt.datetime.fromisoformat(fs[c]["hist"][-1]["trained"]).timestamp()) if fs[c]["hist"] else "not yet") for c in COINS]]
     try: st = json.load(open(LINK)); link = [head("GITHUB LINK"), "  " + str(st.get("note", "on"))[:WIDE - 2]]
     except (OSError, ValueError): link = [head("GITHUB LINK"), "  Not set up yet."]
-    return fit(top, [current, last, rules, study, link], [dim("Up close: bots btc, bots eth, bots sol. Ctrl+C closes.")], height, "bots once")
+    return fit(top, [last, rules, study, link], [dim("Up close: bots btc, bots eth, bots sol. Ctrl+C closes.")], height, "bots once")
 
 
 def locked(coin, s):

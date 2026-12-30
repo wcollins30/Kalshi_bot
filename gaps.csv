@@ -34,6 +34,6 @@ seen,kind,group,leg1,leg2,cost_with_fees,best_edge,usd_at_first,profit_at_first,
 2026-12-30T21:23:12+00:00,coins,BTC 48364.2,Polymarket cpc-btc-updown-15m-2026-12-30-2115z yes,Kalshi KXBTC15M-26DEC301630-30 no,0.9823,0.0177,126.34,2.28,0.0,0.0,1.0,6.8,1.0
 2026-12-30T21:23:34+00:00,coins,SOL 58.8528,Polymarket cpcsol-sol-updown-15m-2026-12-30-2115z yes,Kalshi KXSOL15M-26DEC301630-30 no,0.9618,0.0382,106.88,2.32,200.0,4.82,1.0,6.4,1.0
 2026-12-30T21:24:15+00:00,coins,ZEC 949.724,Polymarket cpczec-zec-updown-15m-2026-12-30-2115z yes,Kalshi KXZEC15M-26DEC301630-30 no,0.9747,0.0253,0.97,0.03,0.0,0.0,1.0,5.7,1.0
-2026-12-30T21:51:02+00:00,coins,BTC 49000,Kalshi KXBTCD-26DEC3017-T48999.99 yes,Polymarket cpc-btc-above-day-2026-12-30-49000 no,0.9417,0.0583,189.87,10.13,200.0,14.14,1.0,9.0,
+2026-12-30T21:51:02+00:00,coins,BTC 49000,Kalshi KXBTCD-26DEC3017-T48999.99 yes,Polymarket cpc-btc-above-day-2026-12-30-49000 no,0.9417,0.0583,189.87,10.13,200.0,14.14,1.0,9.0,1.0
 2026-12-30T21:51:45+00:00,coins,ETH 1572.36,Kalshi KXETH15M-26DEC301700-00 yes,Polymarket cpceth-eth-updown-15m-2026-12-30-2145z no,0.9712,0.0288,200.0,5.28,200.0,7.45,1.0,8.2,1.0
-2026-12-30T22:23:33+00:00,coins,SOL 60.0663,Kalshi KXSOL15M-26DEC301730-30 yes,Polymarket cpcsol-sol-updown-15m-2026-12-30-2215z no,0.9444,0.0556,38.98,0.8,4.71,0.07,1.0,6.4,
+2026-12-30T22:23:33+00:00,coins,SOL 60.0663,Kalshi KXSOL15M-26DEC301730-30 yes,Polymarket cpcsol-sol-updown-15m-2026-12-30-2215z no,0.9444,0.0556,38.98,0.8,4.71,0.07,1.0,6.4,1.0

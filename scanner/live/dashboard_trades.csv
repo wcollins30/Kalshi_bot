@@ -2798,7 +2798,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-29T19:32,2026-12-30T04:02,7830
 Gas trader,Gas state change,2026-12-29T19:46,,KXAAAGASCDKY-26DEC30-SI,:: $2.9748 to below $2.9848/gal,NO,NO,0.98,10,9.82,,open,,,
 Favorite rule,Diesel,2026-12-29T19:47,,KXDIESELD-26DEC30-T4.905,"Will Diesel Price on December 30, 2026 be above $4.905?",NO,NO,0.75,13,9.93,9.2,open,,,
 Gas trader,Gas state change,2026-12-29T20:01,,KXAAAGASCDOK-26DEC30-SI,:: $2.8376 to below $2.8476/gal,NO,NO,0.9,11,9.97,,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-29T20:02,,7830989,Nets vs. Trail Blazers,1,Trail Blazers,0.77,12,9.38,7.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-29T20:02,2026-12-30T05:47,7830989,Nets vs. Trail Blazers,1,Trail Blazers,0.77,12,9.38,7.0,settled,Trail Blazers,1,2.62
 Polymarket favorite,Polymarket: sports v3,2026-12-29T20:02,,7830996,76ers vs. Kings,0,76ers,0.78,12,9.49,7.0,open,,,
 Gas trader,Gas state change,2026-12-29T20:31,,KXAAAGASCDVT-26DEC30-SI,:: $3.5354 to below $3.5454/gal,NO,NO,0.96,10,9.63,,open,,,
 Gas trader,Gas state change,2026-12-29T21:01,,KXAAAGASCDLA-26DEC30-LD,:: $2.9677/gal or less,NO,NO,0.96,10,9.63,,open,,,

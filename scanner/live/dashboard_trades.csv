@@ -2708,11 +2708,11 @@ Favorite rule,Trump approval,2026-12-28T21:47,2026-12-29T18:03,KXTRUMPAPPROVE-26
 Gas trader,Gas daily (national),2026-12-28T22:01,2026-12-29T14:16,KXAAAGASD-26DEC29-3.3250,Above 3.3250,NO,NO,0.8,12,9.74,,settled,yes,0,-9.74
 Gas trader,Gas daily (national),2026-12-28T22:01,2026-12-29T14:16,KXAAAGASD-26DEC29-3.3200,Above 3.3200,YES,YES,0.97,10,9.73,,settled,yes,1,0.27
 Polymarket favorite,Polymarket: sports v3,2026-12-28T23:02,2026-12-30T03:02,7830261,Coppin State Eagles vs. UMBC Retrievers,1,UMBC Retrievers,0.74,13,9.79,24.0,settled,Coppin State Eagles,0,-9.79
-Polymarket favorite,Polymarket: sports v3,2026-12-28T23:02,,7830424,Samford Bulldogs vs. Chattanooga Mocs (W),1,Chattanooga Mocs,0.77,12,9.38,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-28T23:02,,7830427,Mercer Bears vs. Western Carolina Catamounts (W),1,Western Carolina Catamounts,0.85,11,9.43,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-28T23:02,2026-12-30T03:17,7830424,Samford Bulldogs vs. Chattanooga Mocs (W),1,Chattanooga Mocs,0.77,12,9.38,24.0,settled,Chattanooga Mocs,1,2.62
+Polymarket favorite,Polymarket: sports v3,2026-12-28T23:02,2026-12-30T03:17,7830427,Mercer Bears vs. Western Carolina Catamounts (W),1,Western Carolina Catamounts,0.85,11,9.43,24.0,settled,Western Carolina Catamounts,1,1.57
 Polymarket favorite,Polymarket: sports v3,2026-12-28T23:02,2026-12-30T03:02,7830457,Merrimack College Warriors vs. Iona Gaels (W),1,Iona Gaels,0.96,10,9.62,24.0,settled,Iona Gaels,1,0.38
-Polymarket favorite,Polymarket: sports v3,2026-12-28T23:02,,7830465,Fairfield Stags vs. Siena Saints (W),0,Fairfield Stags,0.979,10,9.8,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-28T23:02,,7830591,Michigan State Spartans vs. Michigan Wolverines (W),1,Michigan Wolverines,0.95,10,9.53,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-28T23:02,2026-12-30T03:17,7830465,Fairfield Stags vs. Siena Saints (W),0,Fairfield Stags,0.979,10,9.8,24.0,settled,Fairfield Stags,1,0.2
+Polymarket favorite,Polymarket: sports v3,2026-12-28T23:02,2026-12-30T03:17,7830591,Michigan State Spartans vs. Michigan Wolverines (W),1,Michigan Wolverines,0.95,10,9.53,24.0,settled,Michigan Wolverines,1,0.48
 Polymarket favorite,Polymarket: sports v3,2026-12-28T23:32,,7830193,Radford Highlanders vs. Maryland Terrapins,1,Maryland Terrapins,0.96,10,9.62,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-28T23:32,,7830282,Columbia Lions vs. Albany Great Danes,0,Columbia Lions,0.76,13,10.04,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-28T23:47,,7830586,Oregon Ducks vs. Ohio State Buckeyes (W),1,Ohio State Buckeyes,0.88,11,9.75,23.7,open,,,
@@ -2827,3 +2827,4 @@ Polymarket favorite,Polymarket: sports v3,2026-12-29T23:17,,7854839,Duquesne Duk
 Polymarket favorite,Polymarket: sports v3,2026-12-29T23:17,,7871306,Will Perth Glory FC win on 2026-12-30?,NO,No,0.77,12,9.38,9.4,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T23:32,,7854838,Fordham Rams vs. Rhode Island Rams (W),1,Rhode Island Rams,0.98,10,9.81,23.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T23:32,,7854854,UCF Knights vs. Cincinnati Bearcats (W),1,Cincinnati Bearcats,0.76,13,10.04,24.0,open,,,
+Favorite rule,Trump approval,2026-12-30T03:17,,KXTRUMPAPPROVE-26DEC30-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Dec 30, 2026?",NO,NO,0.7,14,10.01,14.7,open,,,

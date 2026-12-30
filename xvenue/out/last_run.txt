@@ -1,3 +1,3 @@
-2026-12-30T10:03+00:00 polymarket=18912 kalshi=16759 pairs=15 locked_edge>0=8
+2026-12-30T10:08+00:00 polymarket=18928 kalshi=16774 pairs=15 locked_edge>0=8
 sample kalshi: New England wins New England || Denver wins Denver || Tampa Bay wins Tampa Bay || Los Angeles R wins Los Angeles R || Los Angeles C wins Los Angeles C
 sample polymarket: Alperen Sengün: Points O/U 29.5 Alperen Sengün: Points O/U 29.5 || Amen Thompson: Points O/U 14.5 Amen Thompson: Points O/U 14.5 || Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?  || Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? 2 || Will there be no change in Fed interest rates after the January 2027 meeting? No

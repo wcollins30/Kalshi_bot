@@ -1,0 +1,35 @@
+name: Lab - kacdata check (uses up to 80 free downloads)
+
+on:
+  push:
+    branches: [kacdata-check]
+    paths:
+      - "lab/kacdata_check.py"
+      - ".github/workflows/kacdata.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests pandas pyarrow
+      - name: Compare with Kalshi
+        env:
+          KACDATA_KEY: ${{ secrets.KACDATA_KEY }}
+        run: |
+          set -o pipefail
+          mkdir -p lab/out
+          python lab/kacdata_check.py 2>&1 | tee lab/out/kacdata_log.txt
+      - name: Save the report
+        if: always()
+        run: |
+          git config user.name "kalshi-paper-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add lab/out/kacdata*
+          git commit -qm "Lab: kacdata check [skip ci]" && git push -q

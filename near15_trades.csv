@@ -1,1 +1,2 @@
 opened,ticker,kind,side,price,model_chance,edge,secs_left,strike,index_est,sigma,yes_bid,yes_ask,qty,contracts,fee,cost,status,result,pnl,settled
+2026-12-30T04:44:01+00:00,KXNEAR15M-26DEC292345-45,missed,YES,0.19,0.2676,0.0666,59,2.2365,2.23564,0.0002808,0.13,0.14,70.26,52,0.57,10.45,settled,no,-10.45,2026-12-30T04:45:14+00:00

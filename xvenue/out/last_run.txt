@@ -1,3 +1,3 @@
-2026-12-31T17:59+00:00 polymarket=27343 kalshi=18293 pairs=108 locked_edge>0=7
+2026-12-31T18:04+00:00 polymarket=27065 kalshi=18311 pairs=110 locked_edge>0=7
 sample kalshi: New England wins New England || Denver wins Denver || Tampa Bay wins Tampa Bay || Los Angeles R wins Los Angeles R || Los Angeles C wins Los Angeles C
 sample polymarket: US x Iran effective ceasefire continues through December 31, 2026? December 31,  || US x Iran effective ceasefire continues through January 31, 2027? January 31, 20 || US x Iran effective ceasefire continues through January 15, 2027? January 15, 20 || US x Iran effective ceasefire continues through January 8, 2027? January 8, 2027 || US x Iran effective ceasefire continues through February 28, 2027? February 28, 

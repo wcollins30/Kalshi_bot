@@ -2826,7 +2826,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-29T23:17,2026-12-31T03:02,7854
 Polymarket favorite,Polymarket: sports v3,2026-12-29T23:17,2026-12-31T03:17,7854839,Duquesne Dukes vs. Richmond Spiders (W),1,Richmond Spiders,0.87,11,9.64,23.7,settled,Duquesne Dukes,0,-9.64
 Polymarket favorite,Polymarket: sports v3,2026-12-29T23:17,2026-12-30T11:32,7871306,Will Perth Glory FC win on 2026-12-30?,NO,No,0.77,12,9.38,9.4,settled,Yes,0,-9.38
 Polymarket favorite,Polymarket: sports v3,2026-12-29T23:32,2026-12-31T03:02,7854838,Fordham Rams vs. Rhode Island Rams (W),1,Rhode Island Rams,0.98,10,9.81,23.5,settled,Rhode Island Rams,1,0.19
-Polymarket favorite,Polymarket: sports v3,2026-12-29T23:32,,7854854,UCF Knights vs. Cincinnati Bearcats (W),1,Cincinnati Bearcats,0.76,13,10.04,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-29T23:32,2026-12-31T03:47,7854854,UCF Knights vs. Cincinnati Bearcats (W),1,Cincinnati Bearcats,0.76,13,10.04,24.0,settled,Cincinnati Bearcats,1,2.96
 Favorite rule,Trump approval,2026-12-30T03:17,2026-12-30T18:02,KXTRUMPAPPROVE-26DEC30-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Dec 30, 2026?",NO,NO,0.7,14,10.01,14.7,settled,no,1,3.99
 Favorite rule,Rain,2026-12-30T05:02,,KXRAIN-26DEC30-TTN,"Will it rain in Trenton on Dec 30, 2026?",YES,Rain,0.98,10,9.82,24.0,open,,,
 Favorite rule,Rain,2026-12-30T05:02,,KXRAIN-26DEC30-PHIL,"Will it rain in Philadelphia on Dec 30, 2026?",YES,Rain,0.94,10,9.44,24.0,open,,,

@@ -6,7 +6,7 @@ accept US traders, so a good result here is a finding, not something to trade th
 Wallets: chosen once, on Sep-Nov 2026 results, before any copying: active wallets in the top third by trades per day, then the top fifth of
 those by profit per dollar traded (37 wallets), then the 12 with the most dollars traded.
 Copy: every buy and sell, any price, any size, in the same proportions. Each wallet is shrunk by one fixed number so that its normal day
-(Sep-Nov average) comes to about $1,000. We trade at the live offers when we see the trade (looking every 5 seconds) and pay Polymarket's
+(Sep-Nov average) comes to about $1,000. We trade at the live offers when we see the trade (looking every second or so) and pay Polymarket's
 taker fee. Splits and merges ($1 for a pair of shares) are copied at $1. Whatever is left is held to the result.
 Can't be copied, and counted as missed: selling shares we never had (bought before we started), empty books, combos and conversions,
 anything seen more than 10 minutes late.
@@ -14,6 +14,7 @@ anything seen more than 10 minutes late.
 Flattering to us: copies this small ignore the exchange's minimum order size and always fit in the book.
 Rule set Dec 30, 2026, before the first copy: judge once, after 21 full days, all 12 wallets together. Keep only with a profit after fees,
 open shares valued at what they could be sold for, and t >= 2 by day. No tuning and no dropping wallets before that.
+Dec 30, 2026, 7 pm CT, Will's idea: wallets that traded in the last hour are now checked every second (it was every 5 for all). Only the speed changed, not what is copied.
 Only the Python standard library. Settings: BOT_DATA, BOT_BRANCH, BOT_BACKUP=1."""
 import csv, datetime as dt, gzip, io, json, math, os, socket, subprocess, sys, threading, time, traceback
 import urllib.error, urllib.parse, urllib.request
@@ -29,9 +30,9 @@ WALLETS = {   # address: (name, dollars traded Sep-Nov)
     "0xc8ab97a9089a9ff7e6ef0688e6e591a066946418": ("ArmageddonRew", 17638480), "0xbca08c1bc204a34f2fddbe47b438b9bd42ac9705": ("Crevanor", 15319710),
     "0xc69bd5567b40ef4d11922eaa57e1f9be1c642076": ("vtcchampion52", 15236860), "0xc53375ff94e96100f2b30a4b5775db35218d69a9": ("dangerously", 15168110)}
 SCALE = {w: 1000 * 91 / v for w, (_, v) in WALLETS.items()}
-LOOK, TOO_LATE, OVERLAP, SETTLE, MARK, SAVE, BACKUP, NEED_DAYS = 5, 600, 180, 300, 900, 60, 1200, 21
+LOOK, QUIET, TOO_LATE, OVERLAP, SETTLE, MARK, SAVE, BACKUP, NEED_DAYS = 1, 5, 600, 180, 300, 900, 60, 1200, 21
 SUMS = ("copied", "missed_usd", "copied_usd", "fees", "cash", "their_cash")   # running totals per wallet
-S, markets, lags = {}, {}, []
+S, markets, lags, due = {}, {}, [], {}
 
 
 def log(*a): print(*a, flush=True)
@@ -142,9 +143,10 @@ def fetch(w):
 
 def look(raw):
     """One pass over the wallets: find what's new, get live prices for all of it at once, copy it."""
-    new = []
-    with ThreadPoolExecutor(4) as ex: jobs = {w: ex.submit(fetch, w) for w in WALLETS}
+    new = []; start = time.monotonic()
+    with ThreadPoolExecutor(6) as ex: jobs = {w: ex.submit(fetch, w) for w in WALLETS if start >= due.get(w, 0)}
     for w, j in jobs.items():
+        due[w] = start + (0 if time.time() - S["w"][w]["seen_to"] < 3600 else QUIET)
         try: xs = j.result()
         except Slow as e: log("a wallet lookup failed, carrying on:", e); continue
         keys = S["w"][w]["keys"]
@@ -283,7 +285,7 @@ def main():
         if start >= next_save: report(); save(raw); next_save = start + SAVE
         if start >= next_log: log(f"check ok: {n} new things copied or missed since the last note, {sum(len(a['pos']) for a in S['w'].values())} positions held"); n = 0; next_log = start + 300
         if "once" in sys.argv: return
-        time.sleep(max(1, LOOK - (time.monotonic() - start)))
+        time.sleep(max(0.2, LOOK - (time.monotonic() - start)))
 
 
 if __name__ == "__main__": main()

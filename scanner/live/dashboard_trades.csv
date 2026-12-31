@@ -2890,3 +2890,5 @@ Gas trader,Gas state change,2026-12-31T19:16,,KXAAAGASCDNM-27JAN01-SD,:: Above $
 Favorite rule,Diesel,2026-12-31T19:32,,KXDIESELD-27JAN01-T4.855,"Will Diesel Price on January 1, 2027 be above $4.855?",NO,NO,0.83,12,10.08,9.4,open,,,
 Favorite rule,Trump approval,2026-12-31T19:47,,KXTRUMPAPPROVE-27JAN01-A38.2,"Will Trump's RCP approval average be above 38.2 on Jan 1, 2027?",NO,NO,0.97,10,9.73,22.2,open,,,
 Gas trader,Gas state change,2026-12-31T20:01,,KXAAAGASCDFL-27JAN01-MC,:: Above $3.2221 and below $3.2321/gal,NO,NO,0.97,10,9.73,,open,,,
+Gas trader,Gas state change,2026-12-31T20:16,,KXAAAGASCDAL-27JAN01-LI,:: $3.0505/gal or more,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-31T20:16,,KXAAAGASCDCA-27JAN01-LD,:: $5.1629/gal or less,NO,NO,0.95,10,9.54,,open,,,

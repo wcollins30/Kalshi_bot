@@ -2836,7 +2836,7 @@ Favorite rule,Rain,2026-12-30T05:02,2026-12-31T13:02,KXRAIN-26DEC30-EWR,"Will it
 Favorite rule,Rain,2026-12-30T05:02,2026-12-31T13:02,KXRAIN-26DEC30-DC,"Will it rain in Washington DC on Dec 30, 2026?",NO,No rain,0.81,12,9.85,24.0,settled,no,1,2.15
 Rain storm filter,Rain,2026-12-30T05:02,2026-12-31T13:02,KXRAIN-26DEC30-DC,Rain in DC on 2026-12-30,NO,No rain,0.81,12,9.85,24.0,settled,no,1,2.15
 Favorite rule,Rain,2026-12-30T06:47,2026-12-31T13:02,KXRAIN-26DEC30-BOS,"Will it rain in Boston on Dec 30, 2026?",NO,No rain,0.7,14,10.01,22.2,settled,yes,0,-10.01
-Favorite rule,Rain,2026-12-30T07:02,,KXRAIN-26DEC30-SLC,"Will it rain in Salt Lake City on Dec 30, 2026?",NO,No rain,0.84,11,9.35,23.9,open,,,
+Favorite rule,Rain,2026-12-30T07:02,2026-12-31T14:17,KXRAIN-26DEC30-SLC,"Will it rain in Salt Lake City on Dec 30, 2026?",NO,No rain,0.84,11,9.35,23.9,settled,no,1,1.65
 Favorite rule,Rain,2026-12-30T07:17,2026-12-31T13:02,KXRAIN-26DEC30-DAL,"Will it rain in Dallas on Dec 30, 2026?",NO,No rain,0.98,10,9.82,22.7,settled,no,1,0.18
 Rain storm filter,Rain,2026-12-30T07:17,2026-12-31T13:02,KXRAIN-26DEC30-DAL,Rain in DAL on 2026-12-30,NO,No rain,0.98,10,9.82,22.7,settled,no,1,0.18
 Favorite rule,Rain,2026-12-30T08:02,,KXRAIN-26DEC30-SEA,"Will it rain in Seattle on Dec 30, 2026?",YES,Rain,0.91,10,9.16,24.0,open,,,
@@ -2850,10 +2850,10 @@ Favorite rule,Diesel,2026-12-30T14:47,2026-12-31T14:02,KXDIESELD-26DEC31-T4.900,
 Favorite rule,Rain,2026-12-30T14:47,,KXRAIN-26DEC30-LV,"Will it rain in Las Vegas on Dec 30, 2026?",NO,No rain,0.98,10,9.82,17.2,open,,,
 Rain storm filter,Rain,2026-12-30T14:47,,KXRAIN-26DEC30-LV,Rain in LV on 2026-12-30,NO,No rain,0.98,10,9.82,17.2,open,,,
 Favorite rule,Diesel,2026-12-30T16:47,2026-12-31T14:02,KXDIESELD-26DEC31-T4.885,"Will Diesel Price on December 31, 2026 be above $4.885?",NO,NO,0.78,12,9.51,12.2,settled,no,1,2.49
-Favorite rule,TSA daily,2026-12-30T17:17,,KXTSAD-26DEC30-T2800000,"At least 2,800,000 passengers TSA passenger screenings on December 30, 2026?",NO,NO,0.8,12,9.74,18.7,open,,,
+Favorite rule,TSA daily,2026-12-30T17:17,2026-12-31T14:17,KXTSAD-26DEC30-T2800000,"At least 2,800,000 passengers TSA passenger screenings on December 30, 2026?",NO,NO,0.8,12,9.74,18.7,settled,yes,0,-9.74
 Favorite rule,Trump approval,2026-12-30T18:02,,KXTRUMPAPPROVE-26DEC31-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 31, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
 Favorite rule,Trump approval,2026-12-30T18:02,,KXTRUMPAPPROVE-26DEC31-A38.0,"Will Trump's RCP approval average be above 38.0 on Dec 31, 2026?",NO,NO,0.92,10,9.26,23.9,open,,,
-Favorite rule,TSA daily,2026-12-30T18:02,,KXTSAD-26DEC30-T2700000,"At least 2,700,000 passengers TSA passenger screenings on December 30, 2026?",YES,YES,0.9,11,9.97,17.9,open,,,
+Favorite rule,TSA daily,2026-12-30T18:02,2026-12-31T14:17,KXTSAD-26DEC30-T2700000,"At least 2,700,000 passengers TSA passenger screenings on December 30, 2026?",YES,YES,0.9,11,9.97,17.9,settled,yes,1,1.03
 Gas trader,Gas state change,2026-12-30T19:16,2026-12-31T10:16,KXAAAGASCDMD-26DEC31-SI,:: $3.2542 to below $3.2642/gal,NO,NO,0.93,10,9.35,,settled,no,1,0.65
 Gas trader,Gas state change,2026-12-30T19:16,2026-12-31T10:16,KXAAAGASCDMO-26DEC31-LD,:: $2.9271/gal or less,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-30T19:31,2026-12-31T10:31,KXAAAGASCDLA-26DEC31-LD,:: $2.9859/gal or less,NO,NO,0.96,10,9.63,,settled,no,1,0.37
@@ -2864,7 +2864,7 @@ Gas trader,Gas state change,2026-12-30T20:16,2026-12-31T10:16,KXAAAGASCDMT-26DEC
 Favorite rule,Trump approval,2026-12-30T20:17,,KXTRUMPAPPROVE-26DEC31-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 31, 2026?",NO,NO,0.89,11,9.87,21.7,open,,,
 Gas trader,Gas state change,2026-12-30T21:01,2026-12-31T10:16,KXAAAGASCDAZ-26DEC31-MC,:: Above $3.4305 and below $3.4405/gal,NO,NO,0.96,10,9.63,,settled,no,1,0.37
 Gas trader,Gas state change,2026-12-30T21:01,2026-12-31T10:16,KXAAAGASCDOR-26DEC31-LI,:: $3.7102/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
-Gas trader,Gas daily (national),2026-12-30T22:46,,KXAAAGASD-26DEC31-3.3400,Above 3.3400,NO,NO,0.79,12,9.62,,open,,,
+Gas trader,Gas daily (national),2026-12-30T22:46,2026-12-31T14:16,KXAAAGASD-26DEC31-3.3400,Above 3.3400,NO,NO,0.79,12,9.62,,settled,no,1,2.38
 Polymarket favorite,Polymarket: politics,2026-12-30T23:02,2026-12-31T09:02,1722538,Will France pass a national budget by December 31?,YES,Yes,0.98,10,9.8,23.9,settled,Yes,1,0.2
 Polymarket favorite,Polymarket: finance prices,2026-12-30T23:17,,6612116,Will Space Exploration Technologies’ market capitalization be between $1.70T and $2.00T at the end of December 2026?,NO,No,0.81,12,9.83,17.7,open,,,
 Favorite rule,Trump approval,2026-12-31T02:32,,KXTRUMPAPPROVE-26DEC31-U37.4,"Will Trump's RCP approval average be below 37.4 on Dec 31, 2026?",NO,NO,0.96,10,9.63,15.4,open,,,

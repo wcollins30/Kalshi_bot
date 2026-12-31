@@ -770,3 +770,7 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-31T07:02:05+00:00,demo,KXRAIN-26DEC31-SLC,yes,0.88,11,pb-4002491a796b0800d6a46ec5,filled,,11.0,0.88,9.76,0.0,01a2cae7-e5c8-76b0-b056-22e18b0ad4dd
 2026-12-31T12:17:07+00:00,demo,KXRAIN-26DEC31-SEA,yes,0.78,12,pb-d46b132bbfb4209d001145d7,filled,,12.0,0.76,9.27,-2.0,01a2cc08-55a0-7a3c-b466-bcc5e6bf94d8
 2026-12-31T13:02:07+00:00,demo,KXRAIN-26DEC31-LV,no,0.76,13,pb-18155b31db5e2d7c15dcece5,filled,,13.0,0.76,10.05,0.0,01a2cc31-8880-755e-989e-d77297f37084
+2026-12-31T13:17:03+00:00,demo,KXDIESELD-27JAN01-T4.865,no,0.97,10,pb-5d5239d848d0160da900265a,no_fill,,0.0,0.0,0.0,,01a2cc3f-3098-7d00-aadf-15561c519862
+2026-12-31T13:17:03+00:00,demo,KXDIESELD-27JAN01-T4.840,yes,0.96,10,pb-b9708c3527a42745277196f8,no_fill,,0.0,0.0,0.0,,01a2cc3f-3480-7b43-be7f-f6abcb43857a
+2026-12-31T13:17:04+00:00,demo,KXDIESELD-27JAN01-T4.835,yes,0.98,10,pb-5d04158a400d7051bc71f99b,no_fill,,0.0,0.0,0.0,,01a2cc3f-3480-7da8-a7de-a729d0f5f776
+2026-12-31T13:17:08+00:00,demo,KXTRUMPAPPROVE-26DEC31-E37.9,yes,0.86,11,pb-2239ccee7404ebf4d0ab7d9d,error,"403 {""error"":{""code"":""Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions."",""message"":""Trading is not currently allowed in",0,,0,,

@@ -223,7 +223,7 @@ def copy_part(now):
     find = lambda pat: (re.search(pat, text) or [None, None])[1]; W = [(n, float(c.replace(",", "")), t, float(m.replace(",", ""))) for n, c, t, m in re.findall(r"^\| (\S+) \| ([\d,]+) \| ([\d,]+) \| ([+-][\d,.]+) \(", text, re.M)]
     traded = next((t for n, _, t, _ in W if n.startswith("**")), None); on = sorted((w for w in W if not w[0].startswith("**") and w[1]), key=lambda w: -w[3]); held, slow, days = find(r"positions worth (\$[\d,]+)"), find(r"a usual (\d+) seconds"), find(r"full days \((\d+) so far")
     row = lambda name, v, note, label: label(f"{name:<18}") + by_sign(v, f"{money(v):>13}") + dim("   " + note)
-    L = [row("COPY BOT" + (" (off?)" if now - x["time"] > 300 else ""), x["profit"], " · ".join([f"{x['copied']:,.0f} copies"] + ([f"${traded} traded"] if traded else [])), bad if now - x["time"] > 300 else head),
+    L = [row("COPY BOT" + (" (off?)" if now - x["time"] > 300 else ""), x["profit"], " · ".join([f"{x['copied']:,.0f} bets of $2.50"] + ([f"${traded} in all"] if traded else [])), bad if now - x["time"] > 300 else head),
          row("  at their prices", x["theirs"], " · ".join(([f"{held} open"] if held else []) + ([f"{slow}s late"] if slow else []) + ([f"day {days}/21"] if days else [])), dim)]
     cells = [(f"{n[:15]:<15}", v) for n, _, _, v in on]
     return L + ["  " + "  ".join(n + by_sign(v, f"{'-' if v < 0 else '+'}${abs(v):,.0f}".rjust(7)) for n, v in cells[k:k + 3]) for k in range(0, min(len(cells), 6), 3)]

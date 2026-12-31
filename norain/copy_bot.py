@@ -15,6 +15,12 @@ Flattering to us: copies this small ignore the exchange's minimum order size and
 Rule set Dec 30, 2026, before the first copy: judge once, after 21 full days, all 12 wallets together. Keep only with a profit after fees,
 open shares valued at what they could be sold for, and t >= 2 by day. No tuning and no dropping wallets before that.
 Dec 30, 2026, 7 pm CT, Will's idea: wallets that traded in the last hour are now checked every second (it was every 5 for all). Only the speed changed, not what is copied.
+REALISTIC BETS (Will's idea, Dec 30, 2026, about 7:15 pm CT; this is now the main record). The shrunken copies averaged 48 cents, too small to place for real. So from here
+on: the first time we see a wallet buy an outcome, we buy $2.50 of it at the live offers, plus the fee. One bet per wallet per outcome: more buys of the same thing add nothing.
+When the wallet sells part of what we saw it buy, we sell the same share of ours; otherwise it is held to the result. A split buys 2.50 pairs, a merge closes the same share of ours.
+RULE, set before its first bet: judge once after 21 full days, all wallets together. Keep only with a profit after fees, open bets valued at what they could be sold for, and
+t >= 2 by day. No tuning, no dropping wallets. The shrunken copies keep running beside it for information only and no longer get a verdict of their own.
+What this loses: a wallet's big bets no longer count more than its small ones.
 Only the Python standard library. Settings: BOT_DATA, BOT_BRANCH, BOT_BACKUP=1."""
 import csv, datetime as dt, gzip, io, json, math, os, socket, subprocess, sys, threading, time, traceback
 import urllib.error, urllib.parse, urllib.request
@@ -32,6 +38,7 @@ WALLETS = {   # address: (name, dollars traded Sep-Nov)
 SCALE = {w: 1000 * 91 / v for w, (_, v) in WALLETS.items()}
 LOOK, QUIET, TOO_LATE, OVERLAP, SETTLE, MARK, SAVE, BACKUP, NEED_DAYS = 1, 5, 600, 180, 300, 900, 60, 1200, 21
 SUMS = ("copied", "missed_usd", "copied_usd", "fees", "cash", "their_cash")   # running totals per wallet
+BET = 2.50
 S, markets, lags, due = {}, {}, [], {}
 
 
@@ -130,6 +137,43 @@ def trade(w, x, book):
     return side.lower(), q
 
 
+def spend(levels, usd):
+    """(money, shares) buying up to this many dollars from the offers, cheapest first."""
+    left, got = usd, 0.0
+    for p, q in levels:
+        x = min(q, left / p) if p > 0 else 0; got += x; left -= x * p
+        if left <= 1e-9: break
+    return usd - left, got
+
+
+def realistic(w, x, book, held):
+    """The same trade as a $2.50 bet. `held` is what the shrunken copy owned just before it, so we know what share of the position the wallet is selling."""
+    R = S["real"]; a = R["w"][w]; kind, side, tok, cid = x.get("type"), x.get("side"), str(x.get("token_id") or ""), str(x.get("condition_id") or "").lower(); n = float(x.get("size") or 0) * SCALE[w]; p = float(x.get("price") or 0); m = markets.get(cid); pos = a["pos"]
+    if x["timestamp"] < R["start"] or n <= 0 or x.get("is_combo") or not m or len(m["tokens"]) != 2 or time.time() - x["timestamp"] > TOO_LATE: return
+    why = lambda k: a["why"].__setitem__(k, a["why"].get(k, 0) + 1)
+    def cut(t, k): pos[t][0] -= k; (pos.pop(t) if pos[t][0] < 1e-9 else None)
+    if kind == "SPLIT":
+        if any(t in pos for t in m["tokens"]): return why("already had a bet on it")
+        for t in m["tokens"]: pos[t] = [BET, cid]
+        a["cash"] -= BET; a["their_cash"] -= BET; a["copied"] += 1; a["copied_usd"] += BET
+    elif kind == "MERGE":
+        both, ours = min(held.get(t, 0) for t in m["tokens"]), min(pos.get(t, [0])[0] for t in m["tokens"])
+        if both > 0 and ours > 0:
+            k = ours * min(n / both, 1); a["cash"] += k; a["their_cash"] += k
+            for t in m["tokens"]: cut(t, k)
+    elif kind == "TRADE" and tok in m["tokens"]:
+        asks, bids = book.get(tok) or ([], []); fee = lambda got, q: got * m["fee"] * q * (1 - q)
+        if side == "BUY":
+            if tok in pos: return why("already had a bet on it")
+            money, got = spend(asks, BET)
+            if got <= 1e-9 or money < BET * 0.8: return why("not enough on offer")
+            f = fee(got, money / got); pos[tok] = [got, cid]; a["cash"] -= money + f; a["their_cash"] -= got * p; a["fees"] += f; a["copied"] += 1; a["copied_usd"] += money
+        elif tok in pos and held.get(tok, 0) > 0:
+            k = pos[tok][0] * min(n / held[tok], 1); money, got = walk(bids, k)
+            if got <= 1e-9: return why("nobody to sell to")
+            f = fee(got, money / got); a["cash"] += money - f; a["their_cash"] += got * p; a["fees"] += f; cut(tok, got)
+
+
 def fetch(w):
     """Everything new this wallet did, oldest first."""
     since = max(S["w"][w]["seen_to"], S["start"]) - OVERLAP; out, cur = [], None
@@ -158,7 +202,9 @@ def look(raw):
     now = time.time(); b = books({str(x["token_id"]) for _, _, x in new if x.get("type") == "TRADE" and x.get("token_id")}); seen = time.time()
     learn_markets({str(x.get("condition_id") or "").lower() for _, _, x in new})
     for w, k, x in new:                                          # nothing is marked as done until its prices are in hand
-        a = S["w"][w]; a["keys"][k] = x["timestamp"]; a["seen_to"] = max(a["seen_to"], x["timestamp"]); lags.append(seen - x["timestamp"]); what, q = trade(w, x, b)
+        a = S["w"][w]; a["keys"][k] = x["timestamp"]; a["seen_to"] = max(a["seen_to"], x["timestamp"]); lags.append(seen - x["timestamp"]); c = str(x.get("condition_id") or "").lower(); held = {t: a["pos"].get(t, [0.0])[0] for t in (markets.get(c) or {}).get("tokens", [])}; what, q = trade(w, x, b)
+        try: realistic(w, x, b, held)
+        except Exception: log("realistic copy failed, carrying on:\n" + traceback.format_exc())
         raw.append(f"{x['timestamp']},{seen:.0f},{WALLETS[w][0]},{x.get('type')},{x.get('side')},{x.get('token_id')},{x.get('size')},{x.get('price')},{what},{'' if q is None else round(q, 4)}\n")
     del lags[:-5000]
     for a in S["w"].values():
@@ -169,28 +215,29 @@ def look(raw):
 def settle():
     """Pay out finished markets."""
     held = {}
-    for w, a in S["w"].items():
-        for t, (n, c) in a["pos"].items(): held.setdefault(c, []).append((w, t, n))
+    for A in (S["w"], S["real"]["w"]):
+        for a in A.values():
+            for t, (n, c) in a["pos"].items(): held.setdefault(c, []).append((a, t, n))
     count = 0
     for c, m in details(held, "true").items():
         try: pr = [float(v) for v in listed(m.get("outcomePrices"))]
         except (TypeError, ValueError): continue
         tk = [str(t) for t in listed(m.get("clobTokenIds"))]
         if c not in held or not m.get("closed") or len(pr) != 2 or len(tk) != 2 or abs(sum(pr) - 1) > 0.02 or not (max(pr) > 0.99 or abs(pr[0] - 0.5) < 1e-6): continue
-        for w, t, n in held[c]:
+        for a, t, n in held[c]:
             if t not in tk: continue
-            v = n * round(pr[tk.index(t)], 1); a = S["w"][w]; a["cash"] += v; a["their_cash"] += v; del a["pos"][t]; count += 1
+            v = n * round(pr[tk.index(t)], 1); a["cash"] += v; a["their_cash"] += v; del a["pos"][t]; count += 1
     return count
 
 
 def mark():
     """Value everything still held at what it could be sold for now, and note each wallet's running profit for the day."""
-    b = books({t for a in S["w"].values() for t in a["pos"]}); d = day()
-    for w, a in S["w"].items():
+    b = books({t for A in (S["w"], S["real"]["w"]) for a in A.values() for t in a["pos"]}); d = day()
+    for w, a, days in [(w, a, S["days"]) for w, a in S["w"].items()] + [(w, a, S["real"]["days"]) for w, a in S["real"]["w"].items()]:
         v = 0.0
         for t, (n, _) in a["pos"].items(): v += walk((b.get(t) or ([], []))[1], n)[0]
         a["open_value"] = v; a["snap"] = {k: a[k] for k in (*SUMS, "open_value")}
-        S["days"].setdefault(d, {})[WALLETS[w][0]] = [round(a["cash"] + v, 2), round(a["their_cash"] + v, 2), round(a["copied_usd"], 2)]
+        days.setdefault(d, {})[WALLETS[w][0]] = [round(a["cash"] + v, 2), round(a["their_cash"] + v, 2), round(a["copied_usd"], 2)]
 
 
 # ---------------------------------------------------------------- results
@@ -206,31 +253,34 @@ def load():
     except FileNotFoundError: S = dict(start=int(time.time()), w={}, days={})
     except (OSError, ValueError, EOFError): raise SystemExit("copy_state.json.gz looks damaged. Stopping instead of overwriting it.")
     for w in WALLETS: S["w"].setdefault(w, {**{k: 0.0 for k in SUMS}, "copied": 0, "seen_to": S["start"], "keys": {}, "pos": {}, "why": {}, "open_value": 0.0, "snap": {}})
+    R = S.setdefault("real", dict(start=int(time.time()), w={}, days={}))
+    for w in WALLETS: R["w"].setdefault(w, {**{k: 0.0 for k in SUMS}, "copied": 0, "pos": {}, "why": {}, "open_value": 0.0, "snap": {}})
 
 
-def by_day():
+def by_day(D):
     """[our change that day, all wallets] for full days only (not the first or today)."""
-    ds = sorted(S["days"]); tot = {d: sum(v[0] for v in S["days"][d].values()) for d in ds}; return [tot[b] - tot[a] for a, b in zip(ds, ds[1:]) if b < day()]
+    ds = sorted(D); tot = {d: sum(v[0] for v in D[d].values()) for d in ds}; return [tot[b] - tot[a] for a, b in zip(ds, ds[1:]) if b < day()]
 
 
 def report():
-    A = S["w"]; q = sorted(lags); ch = by_day(); n = len(ch); m = sum(ch) / n if n else 0; sd = math.sqrt(sum((c - m) ** 2 for c in ch) / (n - 1)) if n > 2 else 0; t = m / (sd / math.sqrt(n)) if sd else 0
+    A, old = S["real"]["w"], S["w"]; q = sorted(lags); ch = by_day(S["real"]["days"]); n = len(ch); m = sum(ch) / n if n else 0; sd = math.sqrt(sum((c - m) ** 2 for c in ch) / (n - 1)) if n > 2 else 0; t = m / (sd / math.sqrt(n)) if sd else 0
     def line(name, xs):
         c = lambda k: sum(a["snap"].get(k, 0) for a in xs); o, u = c("cash") + c("open_value"), c("copied_usd"); th = c("their_cash") + c("open_value"); pc = lambda v: f"{100 * v / u:+.2f}%" if u else "--"
-        return f"| {name} | {c('copied'):,.0f} | {u:,.0f} | {o:+,.2f} ({pc(o)}) | {th:+,.2f} ({pc(th)}) | {c('fees'):,.2f} | {100 * u / max(u + c('missed_usd'), 1e-9):.0f}% |"
+        return f"| {name} | {c('copied'):,.0f} | {u:,.0f} | {o:+,.2f} ({pc(o)}) | {th:+,.2f} ({pc(th)}) | {c('fees'):,.2f} | {sum(len(a['pos']) for a in xs):,} |"
     why = {}
     for a in A.values():
         for k, v in a["why"].items(): why[k] = why.get(k, 0) + v
-    L = ["# Copying everything 12 fast Polymarket wallets do: PAPER results", "", f"Last good check {time.strftime('%Y-%m-%d %H:%M', time.gmtime())} UTC. Started {day(S['start'])}. Fake money, live prices, fees included. Each wallet shrunk so a normal day is about $1,000.", "",
-         "| Wallet | Copied | $ traded | Our profit ($) | At their prices, no fee ($) | Fees ($) | Share copied |", "|---|---|---|---|---|---|---|", line("**all**", A.values())] + [line(WALLETS[w][0], [A[w]]) for w in WALLETS]
-    L += ["", "Percentages are per dollar traded. Shares still held are counted at what they could be sold for at the last 15-minute check.", "",
+    L = ["# Copying everything 12 fast Polymarket wallets do: PAPER results", "", f"Last good check {time.strftime('%Y-%m-%d %H:%M', time.gmtime())} UTC. Started {day(S['real']['start'])}. Fake money, live prices, fees included. Every bet is ${BET:.2f}, one per wallet per outcome.", "",
+         "| Wallet | Bets | $ bet | Our profit ($) | At their prices, no fee ($) | Fees ($) | Still open |", "|---|---|---|---|---|---|---|", line("**all**", A.values())] + [line(WALLETS[w][0], [A[w]]) for w in WALLETS]
+    L += ["", "Percentages are per dollar bet. Shares still held are counted at what they could be sold for at the last 15-minute check.", "",
           f"Judge once after {NEED_DAYS} full days ({n} so far): keep only with a profit after fees and t >= 2 by day (now {t:+.1f}). No tuning and no dropping wallets before that.",
           f"Still holding {sum(len(a['pos']) for a in A.values()):,} positions worth ${sum(a['open_value'] for a in A.values()):,.2f}."]
     if q: L.append(f"We see a trade a usual {q[len(q) // 2]:.0f} seconds after it happens (slowest tenth: {q[9 * len(q) // 10]:.0f}s or more).")
-    if why: L += ["", "Could not copy: " + ", ".join(f"{k} {v:,}" for k, v in sorted(why.items(), key=lambda z: -z[1])) + "."]
+    y = lambda k: sum(a["snap"].get(k, 0) for a in old.values()); L += ["", f"For information, the old shrunken copies (each wallet's normal day made about $1,000, since {day(S['start'])}): {y('copied'):,.0f} copied, ${y('copied_usd'):,.0f} traded, profit {y('cash') + y('open_value'):+,.2f}, at the wallets' own prices {y('their_cash') + y('open_value'):+,.2f}."]
+    if why: L += ["", "Passed over: " + ", ".join(f"{k} {v:,}" for k, v in sorted(why.items(), key=lambda z: -z[1])) + "."]
     write(F("copy_summary.md"), ("\n".join(L) + "\n").encode())
-    b = io.StringIO(newline=""); c = csv.writer(b); c.writerow(["day", "wallet", "our_profit", "their_profit", "usd_traded"]); c.writerows([d, w, *v] for d in sorted(S["days"]) for w, v in S["days"][d].items()); write(F("copy_days.csv"), b.getvalue().encode())
-    z = lambda k: sum(a["snap"].get(k, 0) for a in A.values()); write(F("live.json"), json.dumps(dict(time=time.time(), profit=z("cash") + z("open_value"), theirs=z("their_cash") + z("open_value"), copied=z("copied"))).encode())
+    b = io.StringIO(newline=""); c = csv.writer(b); c.writerow(["day", "wallet", "our_profit", "their_profit", "usd_traded"]); c.writerows([d, w, *v] for d in sorted(S["real"]["days"]) for w, v in S["real"]["days"][d].items()); write(F("copy_days.csv"), b.getvalue().encode())
+    z = lambda k: sum(a["snap"].get(k, 0) for a in A.values()); write(F("live.json"), json.dumps(dict(time=time.time(), profit=z("cash") + z("open_value"), theirs=z("their_cash") + z("open_value"), copied=z("copied"), shrunk=y("cash") + y("open_value"))).encode())
 
 
 def save(raw):

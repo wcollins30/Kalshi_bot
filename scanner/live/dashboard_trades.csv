@@ -2775,7 +2775,7 @@ Polymarket favorite,Polymarket: no fee,2026-12-29T12:32,2026-12-29T16:32,7492171
 Favorite rule,Diesel,2026-12-29T13:02,2026-12-30T14:02,KXDIESELD-26DEC30-T4.895,"Will Diesel Price on December 30, 2026 be above $4.895?",YES,YES,0.94,10,9.44,15.9,settled,yes,1,0.56
 Favorite rule,Diesel,2026-12-29T13:17,2026-12-30T14:02,KXDIESELD-26DEC30-T4.915,"Will Diesel Price on December 30, 2026 be above $4.915?",NO,NO,0.82,12,9.97,15.7,settled,no,1,2.03
 Favorite rule,Diesel,2026-12-29T13:17,2026-12-30T14:02,KXDIESELD-26DEC30-T4.900,"Will Diesel Price on December 30, 2026 be above $4.900?",YES,YES,0.83,12,10.08,15.7,settled,yes,1,1.92
-Polymarket favorite,Polymarket: sports v3,2026-12-29T13:32,,7830197,Akron Zips vs. Massachusetts Minutemen,0,Akron Zips,0.74,13,9.79,10.5,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-29T13:32,2026-12-31T03:17,7830197,Akron Zips vs. Massachusetts Minutemen,0,Akron Zips,0.74,13,9.79,10.5,settled,Akron Zips,1,3.21
 Favorite rule,Diesel,2026-12-29T13:47,2026-12-30T14:02,KXDIESELD-26DEC30-T4.910,"Will Diesel Price on December 30, 2026 be above $4.910?",NO,NO,0.82,12,9.97,15.2,settled,no,1,2.03
 Favorite rule,Diesel,2026-12-29T14:02,2026-12-30T14:02,KXDIESELD-26DEC30-T4.920,"Will Diesel Price on December 30, 2026 be above $4.920?",NO,NO,0.98,10,9.82,14.9,settled,no,1,0.18
 Polymarket favorite,Polymarket: sports v3,2026-12-29T14:32,2026-12-30T06:32,7830277,Valparaiso Beacons vs. Bradley Braves,0,Valparaiso Beacons,0.71,14,10.14,11.5,settled,Bradley Braves,0,-10.14
@@ -2819,11 +2819,11 @@ Polymarket favorite,Polymarket: sports v3,2026-12-29T22:32,2026-12-30T22:17,7854
 Polymarket favorite,Polymarket: sports v3,2026-12-29T22:32,2026-12-30T23:17,7854793,Presbyterian Blue Hose vs. Longwood Lancers (W),1,Longwood Lancers,0.96,10,9.62,20.5,settled,Longwood Lancers,1,0.38
 Polymarket favorite,Polymarket: sports v3,2026-12-29T23:02,,7854458,Tennessee Tech Golden Eagles vs. Wofford Terriers,0,Tennessee Tech Golden Eagles,0.82,12,9.95,24.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2026-12-29T23:02,,7854462,Furman Paladins vs. VMI Keydets,0,Furman Paladins,0.76,13,10.04,24.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2026-12-29T23:02,,7854800,High Point Panthers vs. Winthrop Eagles (W),0,High Point Panthers,0.8,12,9.72,24.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-29T23:02,2026-12-31T03:17,7854800,High Point Panthers vs. Winthrop Eagles (W),0,High Point Panthers,0.8,12,9.72,24.0,settled,Winthrop Eagles,0,-9.72
 Polymarket favorite,Polymarket: sports v3,2026-12-29T23:02,2026-12-30T21:17,7854809,Dayton Flyers vs. George Mason Patriots (W),1,George Mason Patriots,0.77,12,9.38,18.0,settled,Dayton Flyers,0,-9.38
 Polymarket favorite,Polymarket: sports v3,2026-12-29T23:02,2026-12-30T11:18,7871305,Will Brisbane Roar FC vs. Perth Glory FC end in a draw?,NO,No,0.75,13,9.91,9.6,settled,No,1,3.09
 Polymarket favorite,Polymarket: sports v3,2026-12-29T23:17,2026-12-31T03:02,7854695,Holy Cross Crusaders vs. Army Black Knights (W),1,Army Black Knights,0.83,12,10.06,23.7,settled,Army Black Knights,1,1.94
-Polymarket favorite,Polymarket: sports v3,2026-12-29T23:17,,7854839,Duquesne Dukes vs. Richmond Spiders (W),1,Richmond Spiders,0.87,11,9.64,23.7,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-29T23:17,2026-12-31T03:17,7854839,Duquesne Dukes vs. Richmond Spiders (W),1,Richmond Spiders,0.87,11,9.64,23.7,settled,Duquesne Dukes,0,-9.64
 Polymarket favorite,Polymarket: sports v3,2026-12-29T23:17,2026-12-30T11:32,7871306,Will Perth Glory FC win on 2026-12-30?,NO,No,0.77,12,9.38,9.4,settled,Yes,0,-9.38
 Polymarket favorite,Polymarket: sports v3,2026-12-29T23:32,2026-12-31T03:02,7854838,Fordham Rams vs. Rhode Island Rams (W),1,Rhode Island Rams,0.98,10,9.81,23.5,settled,Rhode Island Rams,1,0.19
 Polymarket favorite,Polymarket: sports v3,2026-12-29T23:32,,7854854,UCF Knights vs. Cincinnati Bearcats (W),1,Cincinnati Bearcats,0.76,13,10.04,24.0,open,,,

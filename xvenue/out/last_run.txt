@@ -1,3 +1,3 @@
-2026-12-31T23:48+00:00 polymarket=23237 kalshi=17790 pairs=33 locked_edge>0=5
+2026-12-31T23:53+00:00 polymarket=23002 kalshi=17762 pairs=35 locked_edge>0=5
 sample kalshi: New England wins New England || Denver wins Denver || Tampa Bay wins Tampa Bay || Los Angeles R wins Los Angeles R || Los Angeles C wins Los Angeles C
 sample polymarket: US x Iran effective ceasefire continues through December 31, 2026? December 31,  || US x Iran effective ceasefire continues through February 28, 2027? February 28,  || US x Iran effective ceasefire continues through March 31, 2027? March 31, 2027 || Grant Williams: Points O/U 4.5 Grant Williams: Points O/U 4.5 || Grant Williams: Rebounds O/U 1.5 Grant Williams: Rebounds O/U 1.5

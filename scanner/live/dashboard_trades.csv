@@ -2894,3 +2894,5 @@ Gas trader,Gas state change,2026-12-31T20:16,,KXAAAGASCDAL-27JAN01-LI,:: $3.0505
 Gas trader,Gas state change,2026-12-31T20:16,,KXAAAGASCDCA-27JAN01-LD,:: $5.1629/gal or less,NO,NO,0.95,10,9.54,,open,,,
 Gas trader,Gas state change,2026-12-31T21:16,,KXAAAGASCDMI-27JAN01-SD,:: Above $3.3556 through $3.3656/gal,NO,NO,0.94,10,9.44,,open,,,
 Gas trader,Gas state change,2026-12-31T21:31,,KXAAAGASCDCO-27JAN01-MC,:: Above $3.0682 and below $3.0782/gal,NO,NO,0.94,10,9.44,,open,,,
+Gas trader,Gas state change,2026-12-31T21:46,,KXAAAGASCDIN-27JAN01-LD,:: $3.4776/gal or less,NO,NO,0.95,10,9.54,,open,,,
+Gas trader,Gas state change,2026-12-31T21:46,,KXAAAGASCDNJ-27JAN01-LI,:: $3.3777/gal or more,NO,NO,0.98,10,9.82,,open,,,

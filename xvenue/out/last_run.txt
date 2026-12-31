@@ -1,3 +1,3 @@
-2026-12-31T20:54+00:00 polymarket=24302 kalshi=18715 pairs=31 locked_edge>0=5
+2026-12-31T20:59+00:00 polymarket=24423 kalshi=18624 pairs=34 locked_edge>0=4
 sample kalshi: New England wins New England || Denver wins Denver || Tampa Bay wins Tampa Bay || Los Angeles R wins Los Angeles R || Los Angeles C wins Los Angeles C
-sample polymarket: Victor Wembanyama: Points O/U 29.5 Victor Wembanyama: Points O/U 29.5 || Tobias Harris: Points O/U 10.5 Tobias Harris: Points O/U 10.5 || Julian Champagnie: Points O/U 9.5 Julian Champagnie: Points O/U 9.5 || Dylan Harper: Assists O/U 5.5 Dylan Harper: Assists O/U 5.5 || Devin Vassell: Points O/U 14.5 Devin Vassell: Points O/U 14.5
+sample polymarket: Victor Wembanyama: Points O/U 29.5 Victor Wembanyama: Points O/U 29.5 || Tobias Harris: Points O/U 10.5 Tobias Harris: Points O/U 10.5 || Julian Champagnie: Points O/U 9.5 Julian Champagnie: Points O/U 9.5 || Devin Vassell: Points O/U 14.5 Devin Vassell: Points O/U 14.5 || Naz Reid: Points O/U 14.5 Naz Reid: Points O/U 14.5

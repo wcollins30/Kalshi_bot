@@ -41,4 +41,5 @@ seen,kind,group,leg1,leg2,cost_with_fees,best_edge,usd_at_first,profit_at_first,
 2026-12-31T00:06:27+00:00,coins,DOGE 0.046981,Kalshi KXDOGE15M-26DEC301915-15 yes,Polymarket cpcdoge-doge-updown-15m-2026-12-31-0000z no,0.972,0.028,0.15,0.0,0.0,0.0,1.0,8.5,1.0
 2026-12-31T00:06:45+00:00,coins,ETH 1610,Polymarket cpceth-eth-above-hr-2026-12-31-0100z-1610 yes,Kalshi KXETHD-26DEC3020-T1609.99 no,0.9557,0.0443,49.79,1.21,49.79,1.21,0.0,53.2,
 2026-12-31T00:07:54+00:00,coins,BTC 49939.4,Polymarket cpc-btc-updown-15m-2026-12-31-0000z yes,Kalshi KXBTC15M-26DEC301915-15 no,0.9445,0.0555,200.0,10.88,200.0,8.68,1.0,7.1,1.0
-2026-12-31T00:36:58+00:00,coins,HYPE 66.8656,Polymarket cpchype-hype-updown-15m-2026-12-31-0030z yes,Kalshi KXHYPE15M-26DEC301945-45 no,0.9258,0.0742,58.22,2.78,40.01,0.99,1.0,8.0,
+2026-12-31T00:36:58+00:00,coins,HYPE 66.8656,Polymarket cpchype-hype-updown-15m-2026-12-31-0030z yes,Kalshi KXHYPE15M-26DEC301945-45 no,0.9258,0.0742,58.22,2.78,40.01,0.99,1.0,8.0,1.0
+2026-12-31T01:13:35+00:00,games,cbb 26DEC30USCPUR,Polymarket aec-cbb-usc-pur-2026-12-30 yes,Kalshi KXNCAAMBGAME-26DEC30USCPUR-PUR yes,0.9842,0.0158,200.0,3.22,0.0,0.0,0.0,-133.6,

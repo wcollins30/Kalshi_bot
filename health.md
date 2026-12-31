@@ -1,16 +1,14 @@
 # Server health
 
-Written 2026-12-31 10:02 UTC. Up 1.7 days. Load 0.06.
-Memory free 417 of 961 MB. Disk free 26.6 of 30.1 GB.
+Written 2026-12-31 10:17 UTC. Up 1.7 days. Load 0.38.
+Memory free 410 of 961 MB. Disk free 26.6 of 30.1 GB.
 Code version 1c07468. Last update news (2026-12-31 01:29 UTC): Installed 1c07468: btc15/watch.py, norain/copy_bot.py. Restarted: norain-bot, copy-bot, rainfast-bot, gaps-bot.
 
 ## norain-bot: active
 
-Restarted by itself 0 times. Memory 15 MB.
+Restarted by itself 0 times. Memory 16 MB.
 
 ```
-2026-12-31T00:17:35-06:00  check ok: 36 rain markets looked at, 7 bets open
-2026-12-31T00:28:05-06:00  check ok: 36 rain markets looked at, 7 bets open
 2026-12-31T00:38:35-06:00  check ok: 36 rain markets looked at, 7 bets open
 2026-12-31T00:49:05-06:00  check ok: 36 rain markets looked at, 7 bets open
 2026-12-31T00:59:35-06:00  check ok: 36 rain markets looked at, 7 bets open
@@ -34,6 +32,8 @@ Restarted by itself 0 times. Memory 15 MB.
 2026-12-31T03:37:06-06:00  check ok: 42 rain markets looked at, 7 bets open
 2026-12-31T03:47:35-06:00  check ok: 42 rain markets looked at, 7 bets open
 2026-12-31T03:58:06-06:00  check ok: 42 rain markets looked at, 7 bets open
+2026-12-31T04:04:06-06:00  backed up to GitHub
+2026-12-31T04:08:35-06:00  check ok: 42 rain markets looked at, 7 bets open
 ```
 
 ## btc15-bot: active
@@ -41,11 +41,6 @@ Restarted by itself 0 times. Memory 15 MB.
 Restarted by itself 0 times. Memory 23 MB.
 
 ```
-2026-12-31T02:17:04-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T02:18:16-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T02:18:54-06:00  check ok: 192 rows on file, 941 model checks scored, waiting for the next window
-2026-12-31T02:19:42-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T02:20:48-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 2026-12-31T02:22:00-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 2026-12-31T02:23:00-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 2026-12-31T02:24:08-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
@@ -66,6 +61,11 @@ Restarted by itself 0 times. Memory 23 MB.
 2026-12-31T03:34:59-06:00  backed up to GitHub
 2026-12-31T03:48:55-06:00  check ok: 192 rows on file, 941 model checks scored, waiting for the next window
 2026-12-31T04:01:05-06:00  paper bet KXBTC15M-26DEC310515-15 NO at 46c, model says 56%
+2026-12-31T04:03:55-06:00  check ok: 193 rows on file, 941 model checks scored
+2026-12-31T04:05:00-06:00  backed up to GitHub
+2026-12-31T04:06:46-06:00  settled KXBTC15M-26DEC310300-00 bet LOST $-9.72
+2026-12-31T04:15:15-06:00  settled KXBTC15M-26DEC310515-15 bet LOST $-10.03
+2026-12-31T04:17:01-06:00  missed KXBTC15M-26DEC310530-30 YES at 41c, model says 48%
 ```
 
 ## copy-bot: active
@@ -73,10 +73,6 @@ Restarted by itself 0 times. Memory 23 MB.
 Restarted by itself 0 times. Memory 32 MB.
 
 ```
-2026-12-31T02:24:36-06:00  check ok: 12 new things copied or missed since the last note, 414 positions held
-2026-12-31T02:29:37-06:00  check ok: 12 new things copied or missed since the last note, 416 positions held
-2026-12-31T02:31:40-06:00  backed up to GitHub
-2026-12-31T02:34:38-06:00  check ok: 7 new things copied or missed since the last note, 417 positions held
 2026-12-31T02:39:38-06:00  check ok: 17 new things copied or missed since the last note, 420 positions held
 2026-12-31T02:44:39-06:00  check ok: 3 new things copied or missed since the last note, 420 positions held
 2026-12-31T02:49:40-06:00  check ok: 7 new things copied or missed since the last note, 424 positions held
@@ -98,6 +94,10 @@ Restarted by itself 0 times. Memory 32 MB.
 2026-12-31T03:51:45-06:00  backed up to GitHub
 2026-12-31T03:54:49-06:00  check ok: 21 new things copied or missed since the last note, 445 positions held
 2026-12-31T03:59:50-06:00  check ok: 22 new things copied or missed since the last note, 449 positions held
+2026-12-31T04:04:51-06:00  check ok: 17 new things copied or missed since the last note, 454 positions held
+2026-12-31T04:09:52-06:00  check ok: 16 new things copied or missed since the last note, 458 positions held
+2026-12-31T04:11:46-06:00  backed up to GitHub
+2026-12-31T04:14:52-06:00  check ok: 19 new things copied or missed since the last note, 460 positions held
 ```
 
 ## eth15-bot: active
@@ -105,12 +105,6 @@ Restarted by itself 0 times. Memory 32 MB.
 Restarted by itself 0 times. Memory 23 MB.
 
 ```
-2026-12-31T02:13:47-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T02:15:01-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T02:16:13-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T02:17:21-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T02:18:29-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T02:18:50-06:00  check ok: 169 rows on file, 885 model checks scored, waiting for the next window
 2026-12-31T02:19:41-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 2026-12-31T02:20:49-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 2026-12-31T02:22:01-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
@@ -130,6 +124,12 @@ Restarted by itself 0 times. Memory 23 MB.
 2026-12-31T03:35:01-06:00  backed up to GitHub
 2026-12-31T03:48:51-06:00  check ok: 169 rows on file, 885 model checks scored, waiting for the next window
 2026-12-31T04:01:06-06:00  missed KXETH15M-26DEC310515-15 NO at 40c, model says 47%
+2026-12-31T04:03:51-06:00  check ok: 170 rows on file, 885 model checks scored
+2026-12-31T04:04:00-06:00  paper bet KXETH15M-26DEC310515-15 YES at 26c, model says 33%
+2026-12-31T04:05:02-06:00  backed up to GitHub
+2026-12-31T04:06:16-06:00  settled KXETH15M-26DEC310300-00 bet WON $34.55
+2026-12-31T04:15:14-06:00  settled KXETH15M-26DEC310515-15 missed LOST $-10.42
+2026-12-31T04:15:14-06:00  settled KXETH15M-26DEC310515-15 bet WON $27.6
 ```
 
 ## gaps-bot: active
@@ -137,8 +137,6 @@ Restarted by itself 0 times. Memory 23 MB.
 Restarted by itself 0 times. Memory 47 MB.
 
 ```
-2026-12-31T03:50:09-06:00  check ok: 0 looks, 0 questions being watched (0 coin and 56 games found), 105 gaps so far
-2026-12-31T03:50:24-06:00  Kalshi asked us to slow down, staying away for 30s
 2026-12-31T03:50:24-06:00  Kalshi lists: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
 2026-12-31T03:51:12-06:00  Kalshi asked us to slow down, staying away for 30s
 2026-12-31T03:51:12-06:00  Kalshi lists: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
@@ -162,31 +160,15 @@ Restarted by itself 0 times. Memory 47 MB.
 2026-12-31T03:59:16-06:00  Kalshi lists: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
 2026-12-31T04:00:07-06:00  backed up to GitHub
 2026-12-31T04:00:09-06:00  check ok: 0 looks, 0 questions being watched (0 coin and 56 games found), 105 gaps so far
+2026-12-31T04:09:28-06:00  gap: Polymarket cpczec-zec-updown-15m-2026-12-31-1000z yes + Kalshi KXZEC15M-26DEC310515-15 no, 1.6c after fees, $1 there, $1 two seconds later
+2026-12-31T04:10:09-06:00  check ok: 409 looks, 19 questions being watched (19 coin and 56 games found), 106 gaps so far
 ```
 
 ## index15-bot: active
 
-Restarted by itself 0 times. Memory 27 MB.
+Restarted by itself 0 times. Memory 36 MB.
 
 ```
-2026-12-31T03:48:29-06:00  check ok: Connected. 696 bets on file
-2026-12-31T03:48:52-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:49:29-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:50:11-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:50:50-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:51:22-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:51:57-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:52:30-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:53:01-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:53:32-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:54:08-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:54:40-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:55:24-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:56:12-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:56:50-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:57:30-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:58:05-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:58:44-06:00  finding the market problem, carrying on: BadReply 429
 2026-12-31T03:59:17-06:00  finding the market problem, carrying on: BadReply 429
 2026-12-31T03:59:59-06:00  finding the market problem, carrying on: BadReply 429
 2026-12-31T04:01:04-06:00  paper bet catchup KXBTC15M-26DEC310515-15 NO at 46c, chance 54%
@@ -194,6 +176,24 @@ Restarted by itself 0 times. Memory 27 MB.
 2026-12-31T04:01:08-06:00  paper bet level KXETH15M-26DEC310515-15 NO at 36c, chance 46%
 2026-12-31T04:01:08-06:00  paper bet catchup KXETH15M-26DEC310515-15 NO at 36c, chance 43%
 2026-12-31T04:01:11-06:00  paper bet catchup KXSOL15M-26DEC310515-15 NO at 28c, chance 33%
+2026-12-31T04:03:29-06:00  check ok: Connected. 701 bets on file
+2026-12-31T04:05:03-06:00  timing report written
+2026-12-31T04:06:05-06:00  settled catchup KXBTC15M-26DEC310300-00 WON $16.84
+2026-12-31T04:06:05-06:00  settled level KXBTC15M-26DEC310300-00 WON $26.49
+2026-12-31T04:06:10-06:00  settled catchup KXETH15M-26DEC310300-00 WON $27.6
+2026-12-31T04:06:10-06:00  settled level KXETH15M-26DEC310300-00 WON $22.61
+2026-12-31T04:06:15-06:00  settled catchup KXSOL15M-26DEC310300-00 WON $16.56
+2026-12-31T04:06:15-06:00  settled level KXSOL15M-26DEC310300-00 WON $16.56
+2026-12-31T04:07:37-06:00  paper bet level KXSOL15M-26DEC310515-15 NO at 16c, chance 22%
+2026-12-31T04:08:42-06:00  backed up to GitHub
+2026-12-31T04:15:16-06:00  settled catchup KXBTC15M-26DEC310515-15 LOST $-10.03
+2026-12-31T04:15:16-06:00  settled level KXBTC15M-26DEC310515-15 LOST $-10.03
+2026-12-31T04:15:21-06:00  settled level KXETH15M-26DEC310515-15 LOST $-10.16
+2026-12-31T04:15:21-06:00  settled catchup KXETH15M-26DEC310515-15 LOST $-10.16
+2026-12-31T04:15:26-06:00  settled catchup KXSOL15M-26DEC310515-15 LOST $-10.3
+2026-12-31T04:15:26-06:00  settled level KXSOL15M-26DEC310515-15 LOST $-10.51
+2026-12-31T04:16:14-06:00  paper bet catchup KXETH15M-26DEC310530-30 YES at 61c, chance 67%
+2026-12-31T04:16:42-06:00  paper bet catchup KXSOL15M-26DEC310530-30 NO at 40c, chance 45%
 ```
 
 ## near15-bot: active
@@ -201,8 +201,6 @@ Restarted by itself 0 times. Memory 27 MB.
 Restarted by itself 0 times. Memory 29 MB.
 
 ```
-2026-12-31T03:31:46-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T03:33:56-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 2026-12-31T03:34:41-06:00  check ok: 30 rows on file, 729 model checks scored, waiting for the next window
 2026-12-31T03:35:02-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 2026-12-31T03:35:47-06:00  backed up to GitHub
@@ -226,6 +224,8 @@ Restarted by itself 0 times. Memory 29 MB.
 2026-12-31T03:57:17-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 2026-12-31T03:58:17-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 2026-12-31T03:59:31-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-31T04:04:42-06:00  check ok: 30 rows on file, 729 model checks scored
+2026-12-31T04:05:48-06:00  backed up to GitHub
 ```
 
 ## rainfast-bot: active
@@ -233,7 +233,6 @@ Restarted by itself 0 times. Memory 29 MB.
 Restarted by itself 0 times. Memory 14 MB.
 
 ```
-2026-12-31T01:28:51-06:00  check ok: 91 reports from 43 stations, 49 rain markets open
 2026-12-31T01:28:52-06:00  backed up to GitHub
 2026-12-31T01:38:50-06:00  check ok: 94 reports from 43 stations, 49 rain markets open
 2026-12-31T01:48:50-06:00  check ok: 96 reports from 43 stations, 49 rain markets open
@@ -258,6 +257,7 @@ Restarted by itself 0 times. Memory 14 MB.
 2026-12-31T03:58:38-06:00  rain reported: KXRAIN-26DEC31-SFO 0.05 in, report 159s old, arrived 1s ago, ask 1.0, too late: price already up
 2026-12-31T03:58:51-06:00  check ok: 102 reports from 43 stations, 48 rain markets open
 2026-12-31T03:58:52-06:00  backed up to GitHub
+2026-12-31T04:08:55-06:00  check ok: 100 reports from 43 stations, 43 rain markets open
 ```
 
 ## sol15-bot: active
@@ -265,12 +265,6 @@ Restarted by itself 0 times. Memory 14 MB.
 Restarted by itself 0 times. Memory 22 MB.
 
 ```
-2026-12-31T03:28:37-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T03:29:51-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T03:31:03-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T03:32:13-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T03:33:43-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T03:33:51-06:00  check ok: 178 rows on file, 899 model checks scored, waiting for the next window
 2026-12-31T03:34:49-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 2026-12-31T03:35:00-06:00  backed up to GitHub
 2026-12-31T03:36:53-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
@@ -290,4 +284,10 @@ Restarted by itself 0 times. Memory 22 MB.
 2026-12-31T03:57:17-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 2026-12-31T03:58:47-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 2026-12-31T03:59:57-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-31T04:03:31-06:00  paper bet KXSOL15M-26DEC310515-15 NO at 32c, model says 41%
+2026-12-31T04:03:51-06:00  check ok: 179 rows on file, 899 model checks scored
+2026-12-31T04:05:01-06:00  backed up to GitHub
+2026-12-31T04:06:09-06:00  settled KXSOL15M-26DEC310300-00 missed LOST $-10.29
+2026-12-31T04:06:09-06:00  settled KXSOL15M-26DEC310300-00 bet LOST $-10.31
+2026-12-31T04:15:17-06:00  settled KXSOL15M-26DEC310515-15 bet LOST $-10.4
 ```

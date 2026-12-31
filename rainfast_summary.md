@@ -1,6 +1,6 @@
 # Rain the moment it's reported: PAPER results
 
-Last good check 2026-12-31T12:58:53+00:00. Fake money, live prices, $10 a bet, fees included.
+Last good check 2026-12-31T13:28:54+00:00. Fake money, live prices, $10 a bet, fees included.
 
 | | |
 |---|---|
@@ -9,7 +9,7 @@ Last good check 2026-12-31T12:58:53+00:00. Fake money, live prices, $10 a bet, f
 | too late: price already up | 6 |
 | Settled bets | 0, 0 won |
 | Profit | $0.00 |
-| Report right so far | 0 of 0 |
+| Report right so far | 3 of 3 |
 
 Usual delay from the report's time stamp to us: 3.1 minutes, of which our own part (after it was published): 14 seconds.
 

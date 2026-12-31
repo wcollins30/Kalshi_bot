@@ -36,7 +36,7 @@ WALLETS = {   # address: (name, dollars traded Sep-Nov)
     "0xc8ab97a9089a9ff7e6ef0688e6e591a066946418": ("ArmageddonRew", 17638480), "0xbca08c1bc204a34f2fddbe47b438b9bd42ac9705": ("Crevanor", 15319710),
     "0xc69bd5567b40ef4d11922eaa57e1f9be1c642076": ("vtcchampion52", 15236860), "0xc53375ff94e96100f2b30a4b5775db35218d69a9": ("dangerously", 15168110)}
 SCALE = {w: 1000 * 91 / v for w, (_, v) in WALLETS.items()}
-LOOK, QUIET, TOO_LATE, OVERLAP, SETTLE, MARK, SAVE, BACKUP, NEED_DAYS = 1, 5, 600, 180, 300, 900, 60, 1200, 21
+LOOK, QUIET, TOO_LATE, OVERLAP, SETTLE, MARK, SAVE, BACKUP, NEED_DAYS = 1, 5, 600, 180, 300, 60, 60, 1200, 21
 SUMS = ("copied", "missed_usd", "copied_usd", "fees", "cash", "their_cash")   # running totals per wallet
 BET = 2.50
 S, markets, lags, due = {}, {}, [], {}
@@ -272,7 +272,7 @@ def report():
         for k, v in a["why"].items(): why[k] = why.get(k, 0) + v
     L = ["# Copying everything 12 fast Polymarket wallets do: PAPER results", "", f"Last good check {time.strftime('%Y-%m-%d %H:%M', time.gmtime())} UTC. Started {day(S['real']['start'])}. Fake money, live prices, fees included. Every bet is ${BET:.2f}, one per wallet per outcome.", "",
          "| Wallet | Bets | $ bet | Our profit ($) | At their prices, no fee ($) | Fees ($) | Still open |", "|---|---|---|---|---|---|---|", line("**all**", A.values())] + [line(WALLETS[w][0], [A[w]]) for w in WALLETS]
-    L += ["", "Percentages are per dollar bet. Shares still held are counted at what they could be sold for at the last 15-minute check.", "",
+    L += ["", "Percentages are per dollar bet. Shares still held are counted at what they could be sold for about a minute ago.", "",
           f"Judge once after {NEED_DAYS} full days ({n} so far): keep only with a profit after fees and t >= 2 by day (now {t:+.1f}). No tuning and no dropping wallets before that.",
           f"Still holding {sum(len(a['pos']) for a in A.values()):,} positions worth ${sum(a['open_value'] for a in A.values()):,.2f}."]
     if q: L.append(f"We see a trade a usual {q[len(q) // 2]:.0f} seconds after it happens (slowest tenth: {q[9 * len(q) // 10]:.0f}s or more).")

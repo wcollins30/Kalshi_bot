@@ -879,3 +879,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-31T13:17:00+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-26DEC31,KXTRUMPAPPROVE-26DEC31-E37.9,"Will Trump's RCP approval average be exactly 37.9 on Dec 31, 2026?",YES,0.86,11,0.1,9.56,29.0,0.02,4.7,open,,,,,,,
 2026-12-31T13:32:01+00:00,KXDIESELD,KXDIESELD-27JAN01,KXDIESELD-27JAN01-T4.850,"Will Diesel Price on January 1, 2027 be above $4.850?",YES,0.75,13,0.18,9.93,1000.97,0.03,15.4,open,,,,,,,
 2026-12-31T13:32:01+00:00,KXDIESELD,KXDIESELD-27JAN01,KXDIESELD-27JAN01-T4.845,"Will Diesel Price on January 1, 2027 be above $4.845?",YES,0.91,10,0.06,9.16,1000.99,0.01,15.4,open,,,,,,,
+2026-12-31T15:47:00+00:00,KXRAIN,KXRAIN-26DEC31,KXRAIN-26DEC31-HOU,"Will it rain in Houston on Dec 31, 2026?",NO,0.98,10,0.02,9.82,604.0,0.01,14.2,open,,,,2,0.0,1,1

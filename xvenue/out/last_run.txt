@@ -1,3 +1,3 @@
-2026-12-31T06:27+00:00 polymarket=19083 kalshi=17599 pairs=15 locked_edge>0=8
+2026-12-31T09:16+00:00 polymarket=18415 kalshi=17614 pairs=11 locked_edge>0=4
 sample kalshi: New England wins New England || Denver wins Denver || Tampa Bay wins Tampa Bay || Los Angeles R wins Los Angeles R || Los Angeles C wins Los Angeles C
-sample polymarket: Miami (FL) vs. Utah: 1Q Moneyline 1Q Moneyline || Utah Total Touchdowns: O/U 3.5 Utah O/U 3.5 || 2H Spread: Utah (-0.5) 2H Spread -0.5 || 2H Spread: Utah (-1.5) 2H Spread -1.5 || 2H Spread: Utah (-2.5) 2H Spread -2.5
+sample polymarket: US x Iran effective ceasefire continues through December 31, 2026? December 31,  || US x Iran effective ceasefire continues through January 31, 2027? January 31, 20 || US x Iran effective ceasefire continues through January 15, 2027? January 15, 20 || US x Iran effective ceasefire continues through January 8, 2027? January 8, 2027 || US x Iran effective ceasefire continues through February 28, 2027? February 28, 

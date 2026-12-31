@@ -2854,16 +2854,16 @@ Favorite rule,TSA daily,2026-12-30T17:17,,KXTSAD-26DEC30-T2800000,"At least 2,80
 Favorite rule,Trump approval,2026-12-30T18:02,,KXTRUMPAPPROVE-26DEC31-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Dec 31, 2026?",NO,NO,0.98,10,9.82,23.9,open,,,
 Favorite rule,Trump approval,2026-12-30T18:02,,KXTRUMPAPPROVE-26DEC31-A38.0,"Will Trump's RCP approval average be above 38.0 on Dec 31, 2026?",NO,NO,0.92,10,9.26,23.9,open,,,
 Favorite rule,TSA daily,2026-12-30T18:02,,KXTSAD-26DEC30-T2700000,"At least 2,700,000 passengers TSA passenger screenings on December 30, 2026?",YES,YES,0.9,11,9.97,17.9,open,,,
-Gas trader,Gas state change,2026-12-30T19:16,,KXAAAGASCDMD-26DEC31-SI,:: $3.2542 to below $3.2642/gal,NO,NO,0.93,10,9.35,,open,,,
-Gas trader,Gas state change,2026-12-30T19:16,,KXAAAGASCDMO-26DEC31-LD,:: $2.9271/gal or less,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-30T19:16,2026-12-31T10:16,KXAAAGASCDMD-26DEC31-SI,:: $3.2542 to below $3.2642/gal,NO,NO,0.93,10,9.35,,settled,no,1,0.65
+Gas trader,Gas state change,2026-12-30T19:16,2026-12-31T10:16,KXAAAGASCDMO-26DEC31-LD,:: $2.9271/gal or less,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas state change,2026-12-30T19:31,,KXAAAGASCDLA-26DEC31-LD,:: $2.9859/gal or less,NO,NO,0.96,10,9.63,,open,,,
-Gas trader,Gas state change,2026-12-30T19:31,,KXAAAGASCDOK-26DEC31-LI,:: $2.8495/gal or more,NO,NO,0.95,10,9.54,,open,,,
+Gas trader,Gas state change,2026-12-30T19:31,2026-12-31T10:16,KXAAAGASCDOK-26DEC31-LI,:: $2.8495/gal or more,NO,NO,0.95,10,9.54,,settled,no,1,0.46
 Favorite rule,Trump approval,2026-12-30T19:32,,KXTRUMPAPPROVE-26DEC31-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Dec 31, 2026?",NO,NO,0.74,13,9.8,22.4,open,,,
-Gas trader,Gas state change,2026-12-30T19:46,,KXAAAGASCDSC-26DEC31-MC,:: Above $3.0258 and below $3.0358/gal,NO,NO,0.98,10,9.82,,open,,,
-Gas trader,Gas state change,2026-12-30T20:16,,KXAAAGASCDMT-26DEC31-SI,:: $3.2822 to below $3.2922/gal,NO,NO,0.97,10,9.73,,open,,,
+Gas trader,Gas state change,2026-12-30T19:46,2026-12-31T10:16,KXAAAGASCDSC-26DEC31-MC,:: Above $3.0258 and below $3.0358/gal,NO,NO,0.98,10,9.82,,settled,no,1,0.18
+Gas trader,Gas state change,2026-12-30T20:16,2026-12-31T10:16,KXAAAGASCDMT-26DEC31-SI,:: $3.2822 to below $3.2922/gal,NO,NO,0.97,10,9.73,,settled,no,1,0.27
 Favorite rule,Trump approval,2026-12-30T20:17,,KXTRUMPAPPROVE-26DEC31-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Dec 31, 2026?",NO,NO,0.89,11,9.87,21.7,open,,,
-Gas trader,Gas state change,2026-12-30T21:01,,KXAAAGASCDAZ-26DEC31-MC,:: Above $3.4305 and below $3.4405/gal,NO,NO,0.96,10,9.63,,open,,,
-Gas trader,Gas state change,2026-12-30T21:01,,KXAAAGASCDOR-26DEC31-LI,:: $3.7102/gal or more,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-30T21:01,2026-12-31T10:16,KXAAAGASCDAZ-26DEC31-MC,:: Above $3.4305 and below $3.4405/gal,NO,NO,0.96,10,9.63,,settled,no,1,0.37
+Gas trader,Gas state change,2026-12-30T21:01,2026-12-31T10:16,KXAAAGASCDOR-26DEC31-LI,:: $3.7102/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas daily (national),2026-12-30T22:46,,KXAAAGASD-26DEC31-3.3400,Above 3.3400,NO,NO,0.79,12,9.62,,open,,,
 Polymarket favorite,Polymarket: politics,2026-12-30T23:02,2026-12-31T09:02,1722538,Will France pass a national budget by December 31?,YES,Yes,0.98,10,9.8,23.9,settled,Yes,1,0.2
 Polymarket favorite,Polymarket: finance prices,2026-12-30T23:17,,6612116,Will Space Exploration Technologies’ market capitalization be between $1.70T and $2.00T at the end of December 2026?,NO,No,0.81,12,9.83,17.7,open,,,

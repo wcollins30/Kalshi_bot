@@ -244,10 +244,12 @@ GROUPS = (("BTC, ETH, SOL bots", ("BTC bot", "ETH bot", "SOL bot")), ("NEAR bot"
 
 
 def today_part(now):
-    t = dt.datetime.fromtimestamp(now, CENTRAL); start = t.replace(hour=0, minute=0, second=0, microsecond=0).timestamp(); L = [head("TODAY, SINCE MIDNIGHT") + dim("   finished bets, copy bot not included")]
+    t = dt.datetime.fromtimestamp(now, CENTRAL); start = t.replace(hour=0, minute=0, second=0, microsecond=0).timestamp(); L = [head("TODAY, SINCE MIDNIGHT") + dim("   finished bets")]
     for name, bots in GROUPS:
         xs = [b[3] for b in every_bet(now) if b[0] >= start and b[1] in bots]; m = sum(xs); L.append(f"  {name:<22}" + (by_sign(m, f"{money(m):>12}") + dim(f"   {sum(x > 0 for x in xs)} of {len(xs)} won") if xs else dim(f"{'--':>12}")))
-    return L
+    try: x = json.load(open(f"{HOME}/copy-data/live.json")); m, (n, w) = x["today"], x["done"]
+    except (OSError, ValueError, KeyError): return L + [f"  {'Copy bot':<22}" + dim(f"{'--':>12}")]
+    return L + [f"  {'Copy bot':<22}" + by_sign(m, f"{money(m):>12}") + dim(f"   {w} of {n} won, counts open bets too")]
 
 
 def latest_part(now, n=8):

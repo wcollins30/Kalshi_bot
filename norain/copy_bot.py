@@ -25,6 +25,7 @@ Only the Python standard library. Settings: BOT_DATA, BOT_BRANCH, BOT_BACKUP=1."
 import csv, datetime as dt, gzip, io, json, math, os, socket, subprocess, sys, threading, time, traceback
 import urllib.error, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
+from zoneinfo import ZoneInfo
 
 DATA = os.environ.get("BOT_DATA", "/home/bot/copy-data"); BRANCH = os.environ.get("BOT_BRANCH", "copy-data"); F = lambda n: os.path.join(DATA, n)
 API, GAMMA, CLOB = "https://data-api.polymarket.com/v2", "https://gamma-api.polymarket.com", "https://clob.polymarket.com"
@@ -38,7 +39,7 @@ WALLETS = {   # address: (name, dollars traded Sep-Nov)
 SCALE = {w: 1000 * 91 / v for w, (_, v) in WALLETS.items()}
 LOOK, QUIET, TOO_LATE, OVERLAP, SETTLE, MARK, SAVE, BACKUP, NEED_DAYS = 1, 5, 600, 180, 300, 60, 60, 1200, 21
 SUMS = ("copied", "missed_usd", "copied_usd", "fees", "cash", "their_cash")   # running totals per wallet
-BET = 2.50
+BET = 2.50; CENTRAL = ZoneInfo("America/Chicago"); side_job, pending = ThreadPoolExecutor(1), dict(job=None, next=0.0)
 S, markets, lags, due = {}, {}, [], {}
 
 
@@ -151,10 +152,10 @@ def realistic(w, x, book, held):
     R = S["real"]; a = R["w"][w]; kind, side, tok, cid = x.get("type"), x.get("side"), str(x.get("token_id") or ""), str(x.get("condition_id") or "").lower(); n = float(x.get("size") or 0) * SCALE[w]; p = float(x.get("price") or 0); m = markets.get(cid); pos = a["pos"]
     if x["timestamp"] < R["start"] or n <= 0 or x.get("is_combo") or not m or len(m["tokens"]) != 2 or time.time() - x["timestamp"] > TOO_LATE: return
     why = lambda k: a["why"].__setitem__(k, a["why"].get(k, 0) + 1)
-    def cut(t, k): pos[t][0] -= k; (pos.pop(t) if pos[t][0] < 1e-9 else None)
+    def cut(t, k): h = pos[t]; h[2:] = [x * (1 - k / h[0]) for x in h[2:]]; h[0] -= k; (pos.pop(t) if pos[t][0] < 1e-9 else None)
     if kind == "SPLIT":
         if any(t in pos for t in m["tokens"]): return why("already had a bet on it")
-        for t in m["tokens"]: pos[t] = [BET, cid]
+        for t in m["tokens"]: pos[t] = [BET, cid, BET / 2]
         a["cash"] -= BET; a["their_cash"] -= BET; a["copied"] += 1; a["copied_usd"] += BET
     elif kind == "MERGE":
         both, ours = min(held.get(t, 0) for t in m["tokens"]), min(pos.get(t, [0])[0] for t in m["tokens"])
@@ -167,7 +168,7 @@ def realistic(w, x, book, held):
             if tok in pos: return why("already had a bet on it")
             money, got = spend(asks, BET)
             if got <= 1e-9 or money < BET * 0.8: return why("not enough on offer")
-            f = fee(got, money / got); pos[tok] = [got, cid]; a["cash"] -= money + f; a["their_cash"] -= got * p; a["fees"] += f; a["copied"] += 1; a["copied_usd"] += money
+            f = fee(got, money / got); pos[tok] = [got, cid, money]; a["cash"] -= money + f; a["their_cash"] -= got * p; a["fees"] += f; a["copied"] += 1; a["copied_usd"] += money
         elif tok in pos and held.get(tok, 0) > 0:
             k = pos[tok][0] * min(n / held[tok], 1); money, got = walk(bids, k)
             if got <= 1e-9: return why("nobody to sell to")
@@ -217,7 +218,7 @@ def settle():
     held = {}
     for A in (S["w"], S["real"]["w"]):
         for a in A.values():
-            for t, (n, c) in a["pos"].items(): held.setdefault(c, []).append((a, t, n))
+            for t, (n, c, *_) in a["pos"].items(): held.setdefault(c, []).append((a, t, n))
     count = 0
     for c, m in details(held, "true").items():
         try: pr = [float(v) for v in listed(m.get("outcomePrices"))]
@@ -227,17 +228,32 @@ def settle():
         for a, t, n in held[c]:
             if t not in tk: continue
             v = n * round(pr[tk.index(t)], 1); a["cash"] += v; a["their_cash"] += v; del a["pos"][t]; count += 1
+            if any(a is x for x in S["real"]["w"].values()): z = S["real"].setdefault("done", [0, 0]); z[0] += 1; z[1] += v > n * .5 + 1e-9
     return count
 
 
-def mark():
+def today(): return dt.datetime.now(CENTRAL).date().isoformat()
+
+
+def recount():
+    """Once a minute, without holding up the copying: the prices are fetched on the side, and the adding up happens here when they are in."""
+    if pending["job"] is None:
+        if time.monotonic() >= pending["next"]: pending.update(next=time.monotonic() + MARK, job=side_job.submit(books, {t for A in (S["w"], S["real"]["w"]) for a in A.values() for t in a["pos"]}))
+    elif pending["job"].done():
+        job, pending["job"] = pending["job"], None; mark(job.result())
+
+
+def mark(b=None):
     """Value everything still held at what it could be sold for now, and note each wallet's running profit for the day."""
-    b = books({t for A in (S["w"], S["real"]["w"]) for a in A.values() for t in a["pos"]}); d = day()
+    b = b if b is not None else books({t for A in (S["w"], S["real"]["w"]) for a in A.values() for t in a["pos"]}); d = day(); R = S["real"]; last = sum(a["snap"].get("cash", 0) + a["snap"].get("open_value", 0) for a in R["w"].values())
     for w, a, days in [(w, a, S["days"]) for w, a in S["w"].items()] + [(w, a, S["real"]["days"]) for w, a in S["real"]["w"].items()]:
         v = 0.0
-        for t, (n, _) in a["pos"].items(): v += walk((b.get(t) or ([], []))[1], n)[0]
+        for t, h in a["pos"].items():
+            if t in b: h[2:] = [walk(b[t][1], h[0])[0]]                    # bought while the prices were on their way: use what we paid for it
+            v += h[2] if len(h) > 2 else 0.0
         a["open_value"] = v; a["snap"] = {k: a[k] for k in (*SUMS, "open_value")}
         days.setdefault(d, {})[WALLETS[w][0]] = [round(a["cash"] + v, 2), round(a["their_cash"] + v, 2), round(a["copied_usd"], 2)]
+    if today() not in R.setdefault("midnight", {}): R["midnight"] = {today(): 0.0 if dt.datetime.fromtimestamp(R["start"], CENTRAL).date().isoformat() == today() else last}; R["done"] = [0, 0]      # the profit when the day began, Central time
 
 
 # ---------------------------------------------------------------- results
@@ -280,7 +296,7 @@ def report():
     if why: L += ["", "Passed over: " + ", ".join(f"{k} {v:,}" for k, v in sorted(why.items(), key=lambda z: -z[1])) + "."]
     write(F("copy_summary.md"), ("\n".join(L) + "\n").encode())
     b = io.StringIO(newline=""); c = csv.writer(b); c.writerow(["day", "wallet", "our_profit", "their_profit", "usd_traded"]); c.writerows([d, w, *v] for d in sorted(S["real"]["days"]) for w, v in S["real"]["days"][d].items()); write(F("copy_days.csv"), b.getvalue().encode())
-    z = lambda k: sum(a["snap"].get(k, 0) for a in A.values()); write(F("live.json"), json.dumps(dict(time=time.time(), profit=z("cash") + z("open_value"), theirs=z("their_cash") + z("open_value"), copied=z("copied"), shrunk=y("cash") + y("open_value"))).encode())
+    z = lambda k: sum(a["snap"].get(k, 0) for a in A.values()); write(F("live.json"), json.dumps(dict(time=time.time(), profit=z("cash") + z("open_value"), theirs=z("their_cash") + z("open_value"), copied=z("copied"), shrunk=y("cash") + y("open_value"), today=z("cash") + z("open_value") - sum(S["real"].get("midnight", {}).values()), done=S["real"].get("done", [0, 0]))).encode())
 
 
 def save(raw):
@@ -318,7 +334,7 @@ def main():
     except OSError: pass
     os.makedirs(DATA, exist_ok=True); load(); log(f"copy paper bot started: {sum(a['copied'] for a in S['w'].values()):,} copied so far. PAPER ONLY.")
     if os.environ.get("BOT_BACKUP") == "1": threading.Thread(target=backup_forever, daemon=True).start()
-    jobs = {"settle": [SETTLE, 0.0, settle], "mark": [MARK, 0.0, mark]}; raw, next_save, next_log, n = [], 0.0, 0.0, 0
+    jobs = {"settle": [SETTLE, 0.0, settle], "recount": [0, 0.0, recount]}; raw, next_save, next_log, n = [], 0.0, 0.0, 0
     while True:
         start = time.monotonic()
         try: n += look(raw)

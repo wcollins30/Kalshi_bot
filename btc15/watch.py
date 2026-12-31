@@ -1,9 +1,9 @@
 """Live dashboard. On the server type:  bots       everything on one screen (btc does the same)
                                      bots eth   one coin up close: btc, eth, sol or near
+A wide window (fullscreen) shows two columns, a very wide one three.
 Ctrl+C closes it; the bots keep running.
 Read-only: it shows what the bots save and can't change anything."""
-import re
-import csv, datetime as dt, glob, json, math, os, shutil, sys, time
+import csv, datetime as dt, glob, json, math, os, re, shutil, sys, time
 from zoneinfo import ZoneInfo
 
 HOME = os.environ.get("BOTS_HOME", "/home/bot"); LINK = os.environ.get("LINK_STATE", "/var/lib/kalshi-link/state.json")
@@ -206,7 +206,7 @@ def scoreboard(now, fs):
         try: x = json.load(open(f"{HOME}/{folder}-data/live.json"))
         except (OSError, ValueError): x = None
         off = " (off?)" if x and now - x["time"] > 300 else ""; q = val(x) if x else None
-        L.append(table(name + off, ["", "", note(x) if x else "", money(q) if q is not None else "--"], lambda i, t, q=q: by_sign(q or 0, t) if i == 3 and q is not None else dim(t), bad if off else None))
+        L.append(table(name + off, ["", "", note(x) if x else "", money(q) if q is not None else f"${x['profit']:,.0f} at most" if x and folder == "gaps" else "--"], lambda i, t, q=q: by_sign(q or 0, t) if i == 3 and q is not None else dim(t), bad if off else None))
     g = {c: fs[c]["grade"] for c in COINS}; L.append(table("AVERAGE MISS", [f"{g[c]['n']:,} windows" if g[c] else "--" for c in COINS] + ["low is good"], lambda i, t: dim(t), head))
     for k in ODDS:
         best = [bool(g[c]) and k == min(g[c]["miss"], key=g[c]["miss"].get) for c in COINS]
@@ -224,12 +224,70 @@ def copy_part(now):
     traded = next((t for n, _, t, _ in W if n.startswith("**")), None); on = sorted((w for w in W if not w[0].startswith("**") and w[1]), key=lambda w: -w[3]); held, slow, days = find(r"positions worth (\$[\d,]+)"), find(r"a usual (\d+) seconds"), find(r"full days \((\d+) so far")
     row = lambda name, v, note, label: label(f"{name:<18}") + by_sign(v, f"{money(v):>13}") + dim("   " + note)
     L = [row("COPY BOT" + (" (off?)" if now - x["time"] > 300 else ""), x["profit"], " · ".join([f"{x['copied']:,.0f} copies"] + ([f"${traded} traded"] if traded else [])), bad if now - x["time"] > 300 else head),
-         row("  at their prices", x["theirs"], " · ".join(([f"{held} open"] if held else []) + ([f"{slow}s behind"] if slow else []) + ([f"day {days} of 21"] if days else [])), dim)]
+         row("  at their prices", x["theirs"], " · ".join(([f"{held} open"] if held else []) + ([f"{slow}s late"] if slow else []) + ([f"day {days}/21"] if days else [])), dim)]
     cells = [(f"{n[:15]:<15}", v) for n, _, _, v in on]
     return L + ["  " + "  ".join(n + by_sign(v, f"{'-' if v < 0 else '+'}${abs(v):,.0f}".rjust(7)) for n, v in cells[k:k + 3]) for k in range(0, min(len(cells), 6), 3)]
 
 
-def everything(now, height=999):
+def every_bet(now):
+    """Every paper bet of the bots on this server that has finished: (time, bot, what, profit), oldest first."""
+    f = saved.setdefault("bets", dict(at=-1e9))
+    if 0 <= now - f["at"] < 10: return f["rows"]
+    out = []; add = lambda name, ts, what: [out.append((dt.datetime.fromisoformat(t["settled"]).timestamp(), name, what(t), float(t["pnl"]))) for t in ts if t.get("status") == "settled" and t.get("kind", "bet") == "bet" and t.get("settled") and num(t["pnl"]) is not None]
+    side = lambda t: f"{'up' if t['side'] == 'YES' else 'down'} at {float(t['price']) * 100:.0f}c"
+    for c in (*COINS, "NEAR"): add(f"{c} bot", files(now, c)["trades"], side)
+    add("Version 2", version_two(now)[0], lambda t: f"{t['coin']} {side(t)}"); add("No-rain", files_rain(now), lambda t: f"{t['ticker'].split('-')[-1]} no rain at {float(t['price']) * 100:.0f}c"); add("Rain-now", rows(f"{HOME}/rainfast-data/rainfast.csv"), lambda t: f"{t['city']} rain at {float(t['ask']) * 100:.0f}c")
+    f.update(at=now, rows=sorted(out)); return f["rows"]
+
+
+GROUPS = (("BTC, ETH, SOL bots", ("BTC bot", "ETH bot", "SOL bot")), ("NEAR bot", ("NEAR bot",)), ("Version 2", ("Version 2",)), ("Rain bots", ("No-rain", "Rain-now")))
+
+
+def today_part(now):
+    t = dt.datetime.fromtimestamp(now, CENTRAL); start = t.replace(hour=0, minute=0, second=0, microsecond=0).timestamp(); L = [head("TODAY, SINCE MIDNIGHT") + dim("   finished bets, copy bot not included")]
+    for name, bots in GROUPS:
+        xs = [b[3] for b in every_bet(now) if b[0] >= start and b[1] in bots]; m = sum(xs); L.append(f"  {name:<22}" + (by_sign(m, f"{money(m):>12}") + dim(f"   {sum(x > 0 for x in xs)} of {len(xs)} won") if xs else dim(f"{'--':>12}")))
+    return L
+
+
+def latest_part(now, n=8):
+    xs = every_bet(now)[-n:][::-1]; return [head("LATEST RESULTS")] + [f"  {dim(dt.datetime.fromtimestamp(t, CENTRAL).strftime('%I:%M %p'))}  {bot:<10}{what:<26}" + by_sign(m, f"{money(m):>10}") for t, bot, what, m in xs] if xs else [head("LATEST RESULTS"), dim("  none yet")]
+
+
+def progress_part(now, fs):
+    """How far each test is from its one verdict. Not how well it is doing."""
+    count = lambda name: sum(b[1] == name for b in every_bet(now)); two = version_two(now)[0]; days = 0
+    try: days = int(re.search(r"full days \((\d+) so far", open(f"{HOME}/copy-data/copy_summary.md").read())[1])
+    except (OSError, TypeError): pass
+    try: gap = int(re.search(r"full days \((\d+) so far", open(f"{HOME}/gaps-data/gap_summary.md").read())[1])
+    except (OSError, TypeError): gap = 0
+    todo = [*[(f"{c} bot", count(f"{c} bot"), 500, "bets") for c in COINS], ("NEAR bot", count("NEAR bot"), 1000, "bets"), *[(f"Version 2 {k}", sum(t["rule"] == k for t in two), 1000, "bets") for k in ("catchup", "level", "lastmin")],
+            ("Learners", min([fs[c]["grade"]["n"] if fs[c]["grade"] else 0 for c in COINS]), 2000, "windows"), ("No-rain bot", count("No-rain"), 500, "bets"), ("Rain-now bot", count("Rain-now"), 60, "bets"), ("Copy bot", days, 21, "days"), ("Gap watcher", gap, 14, "days")]
+    L = [head("HOW CLOSE TO A VERDICT") + dim("   not how well it's doing")]
+    for name, a, b, unit in todo: k = min(int(20 * a / b + 1e-9), 20); L.append(f"  {name:<20}" + tint("36", "█" * k) + dim("░" * (20 - k)) + f"  {a:,} of {b:,} {unit}")
+    return L
+
+
+seen_len = lambda t: len(re.sub(r"\033\[[0-9;]*m", "", t))
+
+
+def side_by_side(title, columns, end, width, height):
+    """Columns of parts next to each other, centered. A part that doesn't fit the window's height is left out, never cut in half."""
+    full, cut = [], False
+    for parts in columns:
+        L = []
+        for p in parts:
+            if not p: continue
+            if len(L) + bool(L) + len(p) + 4 < height: L += ([LINE] if L else []) + p
+            else: cut = True
+        full.append(L)
+    n = len(columns); inner = n * WIDE + (n - 1) * 5; pad = " " * max((width - inner) // 2, 0); out = [title[0] + " " * max(inner - seen_len(title[0]) - seen_len(title[1]), 1) + title[1], "═" * inner]
+    for i in range(max(map(len, full))):
+        out.append(dim("  │  ").join((L[i] if i < len(L) else "") + " " * max(WIDE - seen_len(L[i] if i < len(L) else ""), 0) for L in full).rstrip())
+    return "\n".join(pad + x for x in out + ["═" * inner, *end, *([dim("Some parts don't fit this height. Zoom out a little to see them.")] if cut else [])])
+
+
+def everything(now, height=999, width=80):
     fs = {c: files(now, c) for c in COINS}; ls = {c: live(c) for c in COINS}
     ok = {c: ls[c] is not None and now - ls[c]["time"] <= 90 for c in COINS}; left = [ls[c]["left"] - (now - ls[c]["time"]) for c in COINS if ok[c]]
     def see(key):
@@ -247,7 +305,7 @@ def everything(now, height=999):
     def show(name, key):
         v = see(key); return table(name, v, lambda i, t: bad(t) if v[i] == "off?" else (good(t) if v[i][0] == "+" else bad(t) if v[i][0] == "-" and v[i] != "--" else t) if key == "lead" else tint("1", t) if key == "call" else t)
     clock = f"{int(max(0, max(left))) // 60}:{int(max(0, max(left))) % 60:02d}" if left else "--"
-    title = head("KALSHI BOTS") + dim("  paper only") + f"{when(now):>{WIDE - 23}}"
+    name = head("KALSHI BOTS") + dim("  paper only"); title = name + f"{when(now):>{WIDE - 23}}"
     two_score, score = scoreboard(now, fs)
     current = [table("NOW, ends in " + clock, [*COINS, "ALL"], lambda i, t: head(t), head), show("Price", "price"), show("Ahead or behind", "lead"),
                show("Learner says up", "learner"), show("Formula says up", "model"), show("Kalshi says up", "kalshi"), show("Learner's call", "call"), *two_score]
@@ -267,7 +325,10 @@ def everything(now, height=999):
     study = [head("LEARNERS LAST STUDIED"), *[f"  {c}  " + (when(dt.datetime.fromisoformat(fs[c]["hist"][-1]["trained"]).timestamp()) if fs[c]["hist"] else "not yet") for c in COINS]]
     try: st = json.load(open(LINK)); link = [head("GITHUB LINK"), "  " + str(st.get("note", "on"))[:WIDE - 2]]
     except (OSError, ValueError): link = [head("GITHUB LINK"), "  Not set up yet."]
-    return fit(top, [last, rules, study, link], [dim("Up close: bots btc, bots eth, bots sol, bots near. Ctrl+C closes.")], height, "bots once")
+    end = [dim("Up close: bots btc, bots eth, bots sol, bots near. Ctrl+C closes.")]; day, new, bars = today_part(now), latest_part(now), progress_part(now, fs)
+    if width >= 3 * WIDE + 10: return side_by_side((name, when(now)), [[copy_part(now), current, last, study], [score, day, link], [bars, latest_part(now, 14), rules]], end, width, height)
+    if width >= 2 * WIDE + 5: return side_by_side((name, when(now)), [[copy_part(now), current, score, study], [day, latest_part(now, 10), bars, last, rules, link]], end, width, height)
+    return fit(top, [day, new, last, bars, rules, study, link], end, height, "bots once")
 
 
 def locked(coin, s):
@@ -299,8 +360,11 @@ if __name__ == "__main__":
     pick = [a.upper() for a in sys.argv[1:] if a.upper() in FULL]; show = (lambda *a: one_coin(pick[0], *a)) if pick else everything
     if "once" in sys.argv: print(show(time.time())); sys.exit()
     try:
-        print("\033[2J", end="")
+        print("\033[?1049h\033[?25l\033[2J", end="")          # its own screen, no blinking cursor; your old screen comes back when you close it
         while True:
+            w, h = shutil.get_terminal_size((80, 24)); size = (h,) if pick else (h, w)
             # redraw in place, so nothing blinks or jumps
-            print("\033[H" + show(time.time(), shutil.get_terminal_size((80, 24)).lines).replace("\n", "\033[K\n") + "\033[K\033[J", flush=True); time.sleep(1)
-    except KeyboardInterrupt: print("\nClosed. The bots are still running.")
+            print("\033[H" + "\033[K\n".join(show(time.time(), *size).split("\n")[:h]) + "\033[K\033[J", end="", flush=True); time.sleep(1)
+    except KeyboardInterrupt: pass
+    finally: print("\033[?25h\033[?1049l", end="", flush=True)
+    print("Closed. The bots are still running.")

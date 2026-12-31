@@ -886,3 +886,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-31T18:47:00+00:00,KXDIESELD,KXDIESELD-27JAN01,KXDIESELD-27JAN01-T4.860,"Will Diesel Price on January 1, 2027 be above $4.860?",NO,0.88,11,0.09,9.77,1000.0,0.04,10.2,open,,,,,,,
 2026-12-31T19:32:01+00:00,KXDIESELD,KXDIESELD-27JAN01,KXDIESELD-27JAN01-T4.855,"Will Diesel Price on January 1, 2027 be above $4.855?",NO,0.83,12,0.12,10.08,1000.31,0.03,9.4,open,,,,,,,
 2026-12-31T19:47:00+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-27JAN01,KXTRUMPAPPROVE-27JAN01-A38.2,"Will Trump's RCP approval average be above 38.2 on Jan 1, 2027?",NO,0.97,10,0.03,9.73,198.0,0.03,22.2,open,,,,,,,
+2026-12-31T23:47:00+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-27JAN01,KXTRUMPAPPROVE-27JAN01-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Jan 1, 2027?",NO,0.73,13,0.18,9.67,263.5,0.01,18.2,open,,,,,,,

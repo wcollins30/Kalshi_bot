@@ -2866,7 +2866,7 @@ Gas trader,Gas state change,2026-12-30T21:01,2026-12-31T10:16,KXAAAGASCDAZ-26DEC
 Gas trader,Gas state change,2026-12-30T21:01,2026-12-31T10:16,KXAAAGASCDOR-26DEC31-LI,:: $3.7102/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas daily (national),2026-12-30T22:46,2026-12-31T14:16,KXAAAGASD-26DEC31-3.3400,Above 3.3400,NO,NO,0.79,12,9.62,,settled,no,1,2.38
 Polymarket favorite,Polymarket: politics,2026-12-30T23:02,2026-12-31T09:02,1722538,Will France pass a national budget by December 31?,YES,Yes,0.98,10,9.8,23.9,settled,Yes,1,0.2
-Polymarket favorite,Polymarket: finance prices,2026-12-30T23:17,,6612116,Will Space Exploration Technologies’ market capitalization be between $1.70T and $2.00T at the end of December 2026?,NO,No,0.81,12,9.83,17.7,open,,,
+Polymarket favorite,Polymarket: finance prices,2026-12-30T23:17,2026-12-31T23:17,6612116,Will Space Exploration Technologies’ market capitalization be between $1.70T and $2.00T at the end of December 2026?,NO,No,0.81,12,9.83,17.7,settled,No,1,2.17
 Favorite rule,Trump approval,2026-12-31T02:32,2026-12-31T18:02,KXTRUMPAPPROVE-26DEC31-U37.4,"Will Trump's RCP approval average be below 37.4 on Dec 31, 2026?",NO,NO,0.96,10,9.63,15.4,settled,no,1,0.37
 Favorite rule,Rain,2026-12-31T05:02,,KXRAIN-26DEC31-WPB,"Will it rain in West Palm Beach on Dec 31, 2026?",YES,Rain,0.91,10,9.16,24.0,open,,,
 Favorite rule,Rain,2026-12-31T05:02,,KXRAIN-26DEC31-MIA,"Will it rain in Miami on Dec 31, 2026?",NO,No rain,0.76,13,10.05,24.0,open,,,

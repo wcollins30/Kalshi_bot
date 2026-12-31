@@ -1,86 +1,86 @@
-# Big movers in the last 24h (2026-12-31T17:04+00:00)
+# Big movers in the last 24h (2026-12-31T18:04+00:00)
 
-214 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
+212 markets moved 12+ points with $500+ traded in 24h. Price = chance of YES.
 
 | Venue | Category | Event | Market | Day ago | Now | Move | Bid/Ask | 24h vol | Closes |
 |---|---|---|---|---|---|---|---|---|---|
-| Polymarket | politics | US x Iran effective ceasefire continues through December 31, 2026? | December 31, 2026 | 94c | 11c | -83 | 10c/11c | $1,502,560 | 2027-01-01 |
-| Polymarket | politics | Will the highest temperature in Paris be 9°C on December 31? | 9°C | 20c | 100c | +80 | 100c/100c | $4,488 | 2026-12-31 |
-| Polymarket | politics | Spread: Al Hazem SC (-1.5) | Al Hazem SC (-1.5) | 12c | 90c | +78 | 88c/91c | $12,050 | 2026-12-31 |
-| Polymarket | politics | Will the 5-year Treasury yield hit 5.00% before 2027? | 5.00% | 2c | 78c | +76 | 72c/84c | $8,416 | 2027-01-01 |
+| Polymarket | politics | Will the 5-year Treasury yield hit 5.00% before 2027? | 5.00% | 2c | 93c | +92 | 89c/98c | $9,464 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in Helsinki be 5°C on December 31? | 5°C | 16c | 99c | +84 | 98c/100c | $3,186 | 2026-12-31 |
+| Polymarket | politics | US x Iran effective ceasefire continues through December 31, 2026? | December 31, 2026 | 93c | 12c | -81 | 11c/12c | $1,554,677 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in Paris be 9°C on December 31? | 9°C | 19c | 100c | +81 | 100c/100c | $4,319 | 2026-12-31 |
+| Polymarket | politics | Will the highest temperature in Helsinki be 4°C on December 31? | 4°C | 76c | 0c | -76 | -/0c | $3,768 | 2026-12-31 |
+| Kalshi | Politics | How many presidential actions will Trump take this week? (12/27-1/2) | At least 5 | 8c | 82c | +74 | 80c/85c | $3,428 | 2027-01-03 |
+| Polymarket | politics | Will the highest temperature in Shenzhen be 20°C on January 1? | 20°C | 24c | 98c | +74 | 96c/99c | $6,883 | 2027-01-01 |
 | Kalshi | Politics | How many presidential actions will Trump take this week? (12/27-1/2) | At least 4 | 26c | 99c | +73 | 0c/100c | $8,032 | 2026-12-31 |
-| Polymarket | politics | Will the highest temperature in Hong Kong be 22°C on December 31? | 22°C | 27c | 100c | +73 | 100c/100c | $8,133 | 2026-12-31 |
-| Polymarket | politics | Will the 30-year Treasury yield hit 5.50% before 2027? | 5.50% | 27c | 99c | +72 | 98c/100c | $14,621 | 2027-01-01 |
-| Polymarket | politics | Alba Berlin vs. Rostock Seawolves |  | 72c | 0c | -72 | -/0c | $89,063 | 2027-01-07 |
-| Polymarket | politics | Will the highest temperature in Paris be 8°C on December 31? | 8°C | 72c | 0c | -72 | -/0c | $5,337 | 2026-12-31 |
-| Kalshi | Politics | How many presidential actions will Trump take this week? (12/27-1/2) | At least 5 | 8c | 79c | +71 | 78c/83c | $3,423 | 2027-01-03 |
-| Polymarket | politics | Will Al Hazem SC win on 2026-12-31? | Al Hazem SC | 29c | 99c | +70 | 99c/100c | $125,242 | 2026-12-31 |
-| Polymarket | politics | Will Gold (XAUUSD) hit (LOW) $3,500 in December? | ↓ $3,500 | 72c | 3c | -69 | 1c/5c | $2,807 | 2026-12-31 |
+| Polymarket | politics | Will the 30-year Treasury yield hit 5.50% before 2027? | 5.50% | 27c | 99c | +73 | 98c/100c | $14,558 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in Paris be 8°C on December 31? | 8°C | 72c | 0c | -72 | -/0c | $5,278 | 2026-12-31 |
+| Polymarket | politics | Will the highest temperature in Taipei be 17°C on January 1? | 17°C | 28c | 98c | +70 | 97c/99c | $5,945 | 2027-01-01 |
 | Polymarket | politics | Will the highest temperature in Karachi be 24°C on December 31? | 24°C | 32c | 100c | +68 | 100c/100c | $2,347 | 2026-12-31 |
-| Polymarket | politics | Will the highest temperature in Shenzhen be 20°C on January 1? | 20°C | 29c | 97c | +68 | 96c/98c | $6,761 | 2027-01-01 |
-| Polymarket | politics | Will the highest temperature in Lucknow be 19°C on December 31? | 19°C | 32c | 100c | +68 | 100c/100c | $3,876 | 2026-12-31 |
-| Polymarket | politics | U.S. anti-cartel operation outside of the U.S. by December 31, 2026? | December 31, 2026 | 17c | 84c | +68 | 82c/87c | $7,671 | 2027-01-01 |
-| Polymarket | politics | Will the highest temperature in Busan be 4°C on January 1? | 4°C | 32c | 99c | +67 | 98c/99c | $7,924 | 2027-01-01 |
-| Polymarket | politics | Will the highest temperature in Munich be 7°C on December 31? | 7°C | 34c | 100c | +66 | 100c/100c | $7,816 | 2026-12-31 |
-| Polymarket | politics | Al Kholood Saudi Club vs. Al Hazem SC: O/U 3.5 | O/U 3.5 | 34c | 100c | +65 | 100c/100c | $125,292 | 2026-12-31 |
-| Polymarket | politics | Will Amazon (AMZN) close at $265-$270 on the final day of trading of the week of Dec 28 – Jan 1? | $265-$270 | 17c | 82c | +64 | 79c/84c | $2,895 | 2026-12-31 |
-| Polymarket | politics | Will the highest temperature in Taipei be 17°C on January 1? | 17°C | 32c | 96c | +64 | 94c/98c | $5,276 | 2027-01-01 |
-| Kalshi | Politics | Trump's RCP approval average on Dec 31, 2026? | 37.9% | 36c | 99c | +63 | 98c/99c | $4,667 | 2026-12-31 |
-| Polymarket | politics | Will the highest temperature in Shanghai be 5°C on January 1? | 5°C | 35c | 96c | +61 | 94c/98c | $7,150 | 2027-01-01 |
-| Polymarket | politics | Will the highest temperature in Milan be 7°C on December 31? | 7°C | 40c | 100c | +59 | 100c/100c | $3,792 | 2026-12-31 |
-| Polymarket | politics | Will Grok 5 be released by March 31, 2027? | March 31 | 34c | 94c | +59 | 93c/94c | $14,803 | 2027-04-01 |
+| Polymarket | politics | WTI Crude Oil (WTI) closes above $80 on December 31? | $80 | 8c | 76c | +68 | 70c/83c | $3,770 | 2026-12-31 |
+| Polymarket | politics | U.S. anti-cartel operation outside of the U.S. by December 31, 2026? | December 31, 2026 | 18c | 85c | +68 | 83c/87c | $7,678 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in Munich be 7°C on December 31? | 7°C | 34c | 100c | +66 | 100c/100c | $7,710 | 2026-12-31 |
+| Polymarket | politics | Will the highest temperature in Busan be 4°C on January 1? | 4°C | 33c | 98c | +66 | 98c/99c | $7,929 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in Hong Kong be 22°C on December 31? | 22°C | 34c | 100c | +65 | 100c/100c | $8,133 | 2026-12-31 |
+| Polymarket | politics | Will the highest temperature in Lucknow be 19°C on December 31? | 19°C | 36c | 100c | +64 | 100c/100c | $3,692 | 2026-12-31 |
+| Polymarket | politics | Will Gold (XAUUSD) hit (LOW) $3,500 in December? | ↓ $3,500 | 64c | 3c | -61 | 0c/5c | $3,192 | 2026-12-31 |
+| Polymarket | politics | Will Grok 5 be released by March 31, 2027? | March 31 | 34c | 94c | +59 | 93c/94c | $15,093 | 2027-04-01 |
+| Polymarket | politics | Will the highest temperature in Shanghai be 5°C on January 1? | 5°C | 38c | 97c | +59 | 96c/98c | $7,406 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in Milan be 7°C on December 31? | 7°C | 42c | 100c | +58 | 99c/100c | $4,555 | 2026-12-31 |
 | Kalshi | Politics | How many presidential actions will Trump take this week? (12/27-1/2) | At least 3 | 42c | 99c | +57 | 0c/100c | $8,235 | 2026-12-31 |
-| Polymarket | politics | Will the highest temperature in Munich be 6°C on December 31? | 6°C | 56c | 0c | -56 | -/0c | $2,968 | 2026-12-31 |
-| Polymarket | politics | Will the highest temperature in Shanghai be 4°C on January 1? | 4°C | 54c | 0c | -53 | -/0c | $15,137 | 2027-01-01 |
-| Polymarket | politics | Will the highest temperature in Madrid be 11°C on December 31? | 11°C | 46c | 100c | +53 | 100c/100c | $3,538 | 2026-12-31 |
-| Polymarket | politics | US x Iran effective ceasefire continues through January 15, 2027? | January 15, 2027 | 60c | 8c | -52 | 7c/9c | $172,427 | 2027-01-16 |
-| Polymarket | politics | Will the highest temperature in Cape Town be 24°C on December 31? | 24°C | 48c | 100c | +51 | 99c/100c | $2,007 | 2026-12-31 |
-| Polymarket | politics | Will the highest temperature in Hong Kong be 23°C on December 31? | 23°C | 50c | 0c | -50 | 0c/0c | $6,879 | 2026-12-31 |
-| Polymarket | politics | UTR: Noah Zeiger vs. Maas Schotanus |  | 50c | 0c | -50 | -/1c | $27,747 | 2027-01-07 |
-| Polymarket | politics | Spread: Alba Berlin (-6.5) | Alba Berlin (-6.5) | 50c | 0c | -49 | -/0c | $11,477 | 2026-12-31 |
-| Polymarket | politics | USA 500 Up or Down on December 31? |  | 50c | 1c | -48 | 0c/2c | $11,421 | 2026-12-31 |
-| Polymarket | politics | Greta Thunberg arrested by December 31? | December 31 | 48c | 1c | -47 | 0c/1c | $16,046 | 2027-01-01 |
-| Polymarket | politics | Will Al Kholood Saudi Club win on 2026-12-31? | Al Kholood Saudi Club | 46c | 0c | -46 | -/0c | $230,261 | 2026-12-31 |
-| Polymarket | politics | Exact Score: Al Kholood Saudi Club 1 - 3 Al Hazem SC? | Al Kholood Saudi Club 1 - 3 Al Hazem SC | 3c | 49c | +46 | 14c/85c | $2,464 | 2026-12-31 |
-| Polymarket | politics | Micron (MU) Up or Down on December 31? |  | 50c | 4c | -46 | 1c/8c | $2,659 | 2026-12-31 |
-| Polymarket | politics | WTI Crude Oil (WTI) closes above $79 on December 31? | $79 | 48c | 94c | +46 | 88c/99c | $2,315 | 2026-12-31 |
-| Polymarket | politics | Al Kholood Saudi Club vs. Al Hazem SC: O/U 2.5 | O/U 2.5 | 56c | 100c | +43 | 100c/100c | $105,449 | 2026-12-31 |
-| Polymarket | politics | Will the price of Bitcoin be between $48,000 and $50,000 on December 31? | 48,000-50,000 | 56c | 100c | +43 | 100c/100c | $31,179 | 2026-12-31 |
-| Polymarket | politics | Alba Berlin vs. Rostock Seawolves: O/U 172.5 | O/U 172.5 | 56c | 100c | +43 | 100c/100c | $7,243 | 2026-12-31 |
-| Polymarket | politics | Will the highest temperature in Hong Kong be 20°C on January 1? | 20°C | 54c | 97c | +43 | 96c/98c | $10,205 | 2027-01-01 |
-| Polymarket | politics | Will the highest temperature in Shenzhen be 19°C on January 1? | 19°C | 43c | 0c | -43 | -/0c | $6,330 | 2027-01-01 |
-| Polymarket | politics | US x Iran effective ceasefire continues through January 8, 2027? | January 8, 2027 | 74c | 31c | -42 | 30c/32c | $328,739 | 2027-01-09 |
-| Polymarket | politics | Will the highest temperature in Warsaw be 8°C on December 31? | 8°C | 57c | 99c | +42 | 99c/100c | $2,832 | 2026-12-31 |
-| Polymarket | politics | Will the highest temperature in Madrid be 10°C on December 31? | 10°C | 42c | 0c | -42 | -/0c | $2,685 | 2026-12-31 |
-| Polymarket | politics | Al Kholood Saudi Club vs. Al Hazem SC: Both Teams to Score | Both Teams to Score | 60c | 100c | +40 | 100c/100c | $38,984 | 2026-12-31 |
-| Polymarket | politics | Ethereum Up or Down - December 31, 12:05PM-12:10PM ET |  | 50c | 10c | -40 | 9c/10c | $3,621 | 2026-12-31 |
-| Polymarket | politics | Will the Ornn H100 Index be between $2.50 and $2.75 on December 31, 2026? | $2.50-$2.75 | 46c | 86c | +40 | 81c/90c | $2,091 | 2027-01-01 |
-| Polymarket | politics | UTR: Ameia Sorey vs. Margaux Rouvroy |  | 51c | 12c | -40 | 10c/13c | $12,436 | 2027-01-06 |
-| Kalshi | Politics | How many Executive Orders will Trump sign this week? (12/27 - 1/2) | At least 2 | 35c | 73c | +38 | 73c/79c | $9,161 | 2027-01-16 |
+| Polymarket | politics | Will the highest temperature in Munich be 6°C on December 31? | 6°C | 56c | 0c | -56 | -/0c | $2,940 | 2026-12-31 |
+| Polymarket | politics | Will the highest temperature in Madrid be 11°C on December 31? | 11°C | 48c | 100c | +52 | 99c/100c | $3,737 | 2026-12-31 |
+| Polymarket | politics | Al Ittihad Saudi Club leading at halftime? | Al Ittihad Saudi Club | 48c | 100c | +51 | 100c/100c | $8,742 | 2026-12-31 |
+| Polymarket | politics | UTR: Ameia Sorey vs. Margaux Rouvroy |  | 51c | 100c | +49 | 100c/100c | $34,959 | 2027-01-06 |
+| Polymarket | politics | Will the highest temperature in Cape Town be 24°C on December 31? | 24°C | 51c | 100c | +49 | 100c/100c | $2,194 | 2026-12-31 |
+| Polymarket | politics | USA 500 Up or Down on December 31? |  | 50c | 1c | -49 | 0c/2c | $11,421 | 2026-12-31 |
+| Polymarket | politics | Will the highest temperature in Hong Kong be 23°C on December 31? | 23°C | 48c | 0c | -48 | 0c/1c | $6,805 | 2026-12-31 |
+| Polymarket | politics | Micron (MU) Up or Down on December 31? |  | 50c | 2c | -48 | 1c/4c | $2,659 | 2026-12-31 |
+| Polymarket | politics | Will the highest temperature in Shanghai be 4°C on January 1? | 4°C | 48c | 0c | -48 | -/0c | $14,799 | 2027-01-01 |
+| Polymarket | politics | US x Iran effective ceasefire continues through January 15, 2027? | January 15, 2027 | 56c | 10c | -47 | 9c/10c | $175,568 | 2027-01-16 |
+| Polymarket | politics | Ethereum Up or Down - December 31, 1:05PM-1:10PM ET |  | 50c | 97c | +47 | 96c/97c | $2,523 | 2026-12-31 |
+| Polymarket | politics | Greta Thunberg arrested by December 31? | December 31 | 47c | 1c | -46 | 0c/1c | $15,710 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in Buenos Aires be 28°C on December 31? | 28°C | 46c | 0c | -46 | -/0c | $4,069 | 2026-12-31 |
+| Polymarket | politics | WTI Crude Oil (WTI) closes above $79 on December 31? | $79 | 47c | 93c | +46 | 87c/99c | $2,315 | 2026-12-31 |
+| Polymarket | politics | Will the highest temperature in Shenzhen be 19°C on January 1? | 19°C | 44c | 0c | -44 | -/0c | $6,187 | 2027-01-01 |
+| Polymarket | politics | Will USD be between 2.5M and 3.0M Iranian rials on December 31? | 2.5 - 3.0M | 56c | 99c | +43 | 98c/99c | $17,952 | 2026-12-31 |
+| Polymarket | politics | Will the highest temperature in Hong Kong be 20°C on January 1? | 20°C | 55c | 98c | +43 | 97c/98c | $10,387 | 2027-01-01 |
+| Polymarket | politics | Will Bitcoin dip to $47,500 in December? | ↓ 47,500 | 52c | 9c | -43 | 9c/10c | $254,847 | 2027-01-01 |
+| Polymarket | politics | Will USD be between 3.0M and 3.5M Iranian rials on December 31? | 3.0 - 3.5M | 44c | 1c | -42 | 1c/2c | $17,474 | 2026-12-31 |
+| Polymarket | politics | Will the highest temperature in Warsaw be 8°C on December 31? | 8°C | 58c | 100c | +42 | 100c/100c | $2,797 | 2026-12-31 |
+| Polymarket | politics | Al Ittihad Saudi Club vs. Al Taawoun Saudi Club: 1st Half O/U 1.5 | 1st Half O/U 1.5 | 40c | 0c | -40 | -/0c | $9,765 | 2026-12-31 |
+| Polymarket | politics | Will Amazon (AMZN) close at $265-$270 on the final day of trading of the week of Dec 28 – Jan 1? | $265-$270 | 30c | 70c | +40 | 61c/79c | $2,895 | 2026-12-31 |
+| Polymarket | politics | Will the highest temperature in Madrid be 10°C on December 31? | 10°C | 40c | 0c | -40 | -/0c | $2,641 | 2026-12-31 |
+| Polymarket | politics | US x Iran effective ceasefire continues through January 8, 2027? | January 8, 2027 | 70c | 32c | -38 | 30c/33c | $330,103 | 2027-01-09 |
+| Polymarket | politics | Will Donald Trump publicly insult Jerome Powell by January 31, 2027? | Jerome Powell | 54c | 15c | -38 | 11c/19c | $7,017 | 2027-02-01 |
+| Kalshi | Politics | How many Executive Orders will Trump sign this week? (12/27 - 1/2) | At least 2 | 35c | 73c | +38 | 74c/80c | $9,161 | 2027-01-16 |
+| Polymarket | politics | World Juniors: A1 vs. B4 |  | 53c | 91c | +38 | 88c/94c | $4,533 | 2027-01-03 |
 | Polymarket | politics | Will the highest temperature in Milan be 6°C on December 31? | 6°C | 38c | 0c | -38 | -/0c | $4,220 | 2026-12-31 |
-| Polymarket | politics | Ethereum Up or Down - December 31, 12:00PM-12:15PM ET |  | 50c | 12c | -38 | 12c/13c | $4,554 | 2026-12-31 |
-| Polymarket | politics | World Juniors: A1 vs. B4 |  | 54c | 92c | +38 | 89c/94c | $4,533 | 2027-01-03 |
-| Polymarket | politics | Will the price of Solana be above $60 on December 31? | 60 | 38c | 0c | -37 | -/0c | $5,641 | 2026-12-31 |
-| Polymarket | politics | WTI Crude Oil (WTI) closes above $80 on December 31? | $80 | 48c | 85c | +37 | 78c/93c | $3,524 | 2026-12-31 |
-| Polymarket | politics | US x Iran effective ceasefire continues through January 31, 2027? | January 31, 2027 | 44c | 6c | -37 | 6c/7c | $142,729 | 2027-02-01 |
-| Polymarket | politics | Will the price of Solana be between $50 and $60 on December 31? | 50-60 | 63c | 100c | +37 | 100c/100c | $6,544 | 2026-12-31 |
-| Polymarket | politics | Will the price of Solana be between $60 and $70 on December 31? | 60-70 | 36c | 0c | -36 | -/0c | $4,795 | 2026-12-31 |
-| Polymarket | politics | Will the highest temperature in Taipei be 18°C on January 1? | 18°C | 38c | 3c | -35 | 1c/4c | $3,552 | 2027-01-01 |
-| Kalshi | Economics | US gas prices this week | Above 3.3400 | 45c | 79c | +34 | 79c/80c | $34,694 | 2027-01-04 |
-| Kalshi | Science and Technology | OpenAI’s share of requests for Jan 2, 2027 (Vercel) | Above 17.3% | 46c | 79c | +33 | 31c/45c | $734 | 2027-01-09 |
-| Polymarket | politics | Will the price of Bitcoin be above $40,000 on January 6? | 40,000 | 65c | 97c | +33 | 96c/98c | $9,600 | 2027-01-06 |
-| Polymarket | politics | Spread: Suns (-8.5) | Spread -8.5 | 32c | 0c | -32 | -/0c | $20,280 | 2026-12-31 |
+| Polymarket | politics | Will the Ornn H100 Index be between $2.50 and $2.75 on December 31, 2026? | $2.50-$2.75 | 47c | 85c | +38 | 83c/87c | $2,290 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in Taipei be 18°C on January 1? | 18°C | 39c | 2c | -37 | 0c/3c | $3,807 | 2027-01-01 |
+| Polymarket | politics | Will Gold (GC) dip to (LOW) $3,500 by end of December? | ↓ $3,500 | 38c | 1c | -37 | 0c/1c | $3,332 | 2026-12-31 |
+| Polymarket | politics | Will South Korea ETF (EWY) hit (HIGH) $126 in December? | ↑ $126 | 44c | 7c | -37 | 2c/12c | $2,919 | 2026-12-31 |
+| Polymarket | politics | Will the highest temperature in New York City be between 46°F and 47°F on December 31? | 46°F to 47°F | 38c | 74c | +37 | 70c/79c | $2,321 | 2026-12-31 |
+| Polymarket | politics | Al Ittihad Saudi Club vs. Al Taawoun Saudi Club: Draw at halftime? | Draw | 36c | 0c | -36 | -/0c | $3,316 | 2026-12-31 |
+| Polymarket | politics | Will the highest temperature in New York City be between 44°F and 45°F on December 31? | 44°F to 45°F | 58c | 24c | -34 | 19c/28c | $2,581 | 2026-12-31 |
+| Polymarket | politics | Will the highest temperature in London be 8°C on December 31? | 8°C | 66c | 99c | +34 | 99c/100c | $3,566 | 2026-12-31 |
+| Polymarket | politics | US x Iran effective ceasefire continues through January 31, 2027? | January 31, 2027 | 41c | 8c | -33 | 8c/8c | $148,556 | 2027-02-01 |
+| Kalshi | Politics | How many presidential actions will Trump take this week? (12/27-1/2) | At least 6 | 4c | 37c | +33 | 34c/37c | $945 | 2027-01-03 |
+| Kalshi | Science and Technology | OpenAI’s share of requests for Jan 2, 2027 (Vercel) | Above 17.3% | 46c | 79c | +33 | 29c/45c | $734 | 2027-01-09 |
+| Polymarket | politics | Will the highest temperature in Chongqing be 9°C on January 1? | 9°C | 41c | 74c | +33 | 72c/76c | $3,522 | 2027-01-01 |
+| Polymarket | politics | Spread: Suns (-8.5) | Spread -8.5 | 32c | 0c | -32 | -/0c | $20,190 | 2026-12-31 |
 | Polymarket | politics | Will Grok 5 be released by June 30, 2027? | June 30 | 63c | 96c | +32 | 95c/96c | $5,333 | 2027-07-01 |
-| Polymarket | politics | Will the highest temperature in London be 8°C on December 31? | 8°C | 67c | 99c | +32 | 99c/100c | $3,275 | 2026-12-31 |
-| Kalshi | Politics | How many presidential actions will Trump take this week? (12/27-1/2) | At least 6 | 4c | 36c | +32 | 34c/37c | $930 | 2027-01-03 |
-| Polymarket | politics | Will Donald Trump post 40-59 Truth Social posts from December 25 to January 1, 2027? | 40-59 | 22c | 52c | +30 | 49c/55c | $7,683 | 2027-01-01 |
-| Polymarket | politics | Will the highest temperature in London be 5°C on January 1? | 5°C | 16c | 47c | +30 | 45c/49c | $6,385 | 2027-01-01 |
-| Polymarket | politics | Will the price of Ethereum be between $1,500 and $1,600 on December 31? | 1,500-1,600 | 70c | 100c | +30 | 100c/100c | $15,876 | 2026-12-31 |
-| Polymarket | politics | Will the highest temperature in Hong Kong be 19°C on January 1? | 19°C | 30c | 0c | -30 | -/0c | $13,329 | 2027-01-01 |
-| Polymarket | politics | Bitcoin Up or Down - December 31, 12:05PM-12:10PM ET |  | 50c | 22c | -28 | 21c/22c | $31,668 | 2026-12-31 |
-| Polymarket | politics | Will the highest temperature in Chongqing be 9°C on January 1? | 9°C | 34c | 62c | +28 | 60c/64c | $3,757 | 2027-01-01 |
-| Polymarket | politics | Will the price of Bitcoin be above $48,000 on December 31? | 48,000 | 72c | 100c | +28 | 100c/100c | $173,013 | 2026-12-31 |
+| Polymarket | politics | Bitcoin Up or Down - December 31, 1:05PM-1:10PM ET |  | 50c | 82c | +32 | 81c/82c | $12,089 | 2026-12-31 |
+| Polymarket | politics | Will the highest temperature in Toronto be 4°C on December 31? | 4°C | 31c | 0c | -31 | -/0c | $2,200 | 2026-12-31 |
+| Polymarket | politics | Will the highest temperature in London be 5°C on January 1? | 5°C | 14c | 44c | +30 | 43c/46c | $6,723 | 2027-01-01 |
+| Polymarket | politics | UTR: Zechariah Hamrouni vs. Aaron Sandler |  | 49c | 19c | -30 | 15c/23c | $2,105 | 2027-01-06 |
 | Polymarket | politics | Spread: Suns (-10.5) | Spread -10.5 | 28c | 0c | -28 | -/0c | $15,068 | 2026-12-31 |
-| Polymarket | politics | Will the highest temperature in Busan be 5°C on January 1? | 5°C | 29c | 1c | -28 | 1c/2c | $5,509 | 2027-01-01 |
-| Polymarket | politics | Will Alphabet be the third-largest company in the world by market cap on December 31? | Alphabet | 40c | 12c | -28 | 9c/15c | $3,513 | 2027-01-01 |
-| Kalshi | Politics | Trump's RCP approval average on Dec 31, 2026? | 37.8% | 29c | 2c | -27 | 0c/4c | $1,626 | 2026-12-31 |
+| Polymarket | politics | Will the highest temperature in Busan be 5°C on January 1? | 5°C | 30c | 1c | -28 | 0c/2c | $5,368 | 2027-01-01 |
+| Kalshi | Politics | Traffic through the Suez Canal? (12/28 - 1/3) | Above 290 | 59c | 31c | -28 | 30c/31c | $5,233 | 2027-01-05 |
+| Polymarket | politics | Will Donald Trump post 40-59 Truth Social posts from December 25 to January 1, 2027? | 40-59 | 23c | 51c | +28 | 47c/55c | $8,071 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in London be 4°C on January 1? | 4°C | 4c | 32c | +28 | 31c/34c | $2,991 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in Hong Kong be 19°C on January 1? | 19°C | 28c | 0c | -27 | 0c/0c | $15,631 | 2027-01-01 |
+| Polymarket | politics | Will Bitcoin dip to $48,000 December 28-January 3? | ↓ 48,000 | 86c | 60c | -26 | 60c/61c | $41,306 | 2027-01-04 |
+| Polymarket | politics | Will the highest temperature in London be 7°C on December 31? | 7°C | 26c | 0c | -26 | -/0c | $4,440 | 2026-12-31 |
+| Polymarket | politics | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 31? | 64°F to 65°F | 48c | 74c | +26 | 69c/78c | $3,294 | 2026-12-31 |
+| Polymarket | politics | Bernard Cazeneuve drops out of French presidential election by December 31? | December 31 | 27c | 2c | -25 | 2c/2c | $2,421 | 2027-01-01 |
+| Polymarket | politics | Will the highest temperature in London be 7°C on January 1? | 7°C | 30c | 5c | -25 | 4c/6c | $3,567 | 2027-01-01 |

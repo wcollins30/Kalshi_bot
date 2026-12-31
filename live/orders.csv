@@ -769,3 +769,4 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2026-12-31T05:02:06+00:00,demo,KXRAIN-26DEC31-MIA,no,0.76,13,pb-29622c09c0f852237745d45c,filled,,13.0,0.76,10.05,0.0,01a2ca7a-0cb0-7a46-8f34-5c033d4fcf7c
 2026-12-31T07:02:05+00:00,demo,KXRAIN-26DEC31-SLC,yes,0.88,11,pb-4002491a796b0800d6a46ec5,filled,,11.0,0.88,9.76,0.0,01a2cae7-e5c8-76b0-b056-22e18b0ad4dd
 2026-12-31T12:17:07+00:00,demo,KXRAIN-26DEC31-SEA,yes,0.78,12,pb-d46b132bbfb4209d001145d7,filled,,12.0,0.76,9.27,-2.0,01a2cc08-55a0-7a3c-b466-bcc5e6bf94d8
+2026-12-31T13:02:07+00:00,demo,KXRAIN-26DEC31-LV,no,0.76,13,pb-18155b31db5e2d7c15dcece5,filled,,13.0,0.76,10.05,0.0,01a2cc31-8880-755e-989e-d77297f37084

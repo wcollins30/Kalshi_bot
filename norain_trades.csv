@@ -13,3 +13,4 @@ opened,event,ticker,title,side,price,spread,hours_left,qty_at_price,stake,contra
 2026-12-30T23:32:46+00:00,KXRAIN-26DEC30,KXRAIN-26DEC30-SEA,"Will it rain in Seattle on Dec 30, 2026?",NO,0.7,0.01,8.45,51.34,20,28,0.42,20.02,14,0.21,10.01,settled,no,7.98,3.99,2026-12-31T15:13:01+00:00
 2026-12-31T05:04:02+00:00,KXRAIN-26DEC31,KXRAIN-26DEC31-MIA,"Will it rain in Miami on Dec 31, 2026?",NO,0.75,0.01,23.93,61.0,20,26,0.35,19.85,13,0.18,9.93,open,,,,
 2026-12-31T13:25:48+00:00,KXRAIN-26DEC31,KXRAIN-26DEC31-LV,"Will it rain in Las Vegas on Dec 31, 2026?",NO,0.75,0.01,18.57,48.0,20,26,0.35,19.85,13,0.18,9.93,open,,,,
+2026-12-31T15:35:33+00:00,KXRAIN-26DEC31,KXRAIN-26DEC31-HOU,"Will it rain in Houston on Dec 31, 2026?",NO,0.98,0.01,14.41,24.0,10,10,0.02,9.82,10,0.02,9.82,open,,,,

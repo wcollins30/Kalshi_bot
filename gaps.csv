@@ -176,4 +176,7 @@ seen,kind,group,leg1,leg2,cost_with_fees,best_edge,usd_at_first,profit_at_first,
 2026-12-31T21:51:02+00:00,coins,SOL 59.9657,Kalshi KXSOL15M-26DEC311700-00 yes,Polymarket cpcsol-sol-updown-15m-2026-12-31-2145z no,0.97,0.03,200.0,3.45,200.0,3.45,1.0,9.0,1.0
 2026-12-31T21:51:08+00:00,coins,ETH 1596.64,Kalshi KXETH15M-26DEC311700-00 yes,Polymarket cpceth-eth-updown-15m-2026-12-31-2145z no,0.9605,0.0395,200.0,2.66,200.0,2.66,1.0,8.9,1.0
 2026-12-31T21:53:07+00:00,coins,BTC 49382.6,Kalshi KXBTC15M-26DEC311700-00 yes,Polymarket cpc-btc-updown-15m-2026-12-31-2145z no,0.9718,0.0282,200.0,4.21,200.0,6.41,1.0,6.9,1.0
-2026-12-31T22:16:04+00:00,coins,SOL 60.2115,Kalshi KXSOL15M-26DEC311730-30 yes,Polymarket cpcsol-sol-updown-15m-2026-12-31-2215z no,0.9745,0.0255,4.02,0.11,4.02,0.11,1.0,13.9,
+2026-12-31T22:16:04+00:00,coins,SOL 60.2115,Kalshi KXSOL15M-26DEC311730-30 yes,Polymarket cpcsol-sol-updown-15m-2026-12-31-2215z no,0.9745,0.0255,4.02,0.11,4.02,0.11,1.0,13.9,1.0
+2026-12-31T22:43:27+00:00,coins,BTC 49500,Polymarket cpc-btc-above-hr-2026-12-31-2300z-49500 yes,Kalshi KXBTCD-26DEC3118-T49499.99 no,0.9686,0.0314,16.68,0.32,16.68,0.32,1.0,16.5,
+2026-12-31T22:53:50+00:00,games,cbb 26DEC31UNFAC,Polymarket aec-cbb-nfl-abchr-2026-12-31 yes,Kalshi KXNCAAMBGAME-26DEC31UNFAC-UNF no,0.9882,0.0118,60.28,0.72,60.28,0.72,1.0,-113.8,
+2026-12-31T22:57:10+00:00,coins,ETH 1607.56,Kalshi KXETH15M-26DEC311800-00 yes,Polymarket cpceth-eth-updown-15m-2026-12-31-2245z no,0.9387,0.0613,200.0,7.08,200.0,7.22,1.0,2.8,

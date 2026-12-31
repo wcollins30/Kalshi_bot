@@ -1,12 +1,12 @@
 # Server health
 
-Written 2026-12-31 00:56 UTC. Up 1.3 days. Load 0.39.
-Memory free 396 of 961 MB. Disk free 26.6 of 30.1 GB.
-Code version cf8c52e. Last update news (2026-12-31 00:56 UTC): Installed cf8c52e: norain/copy_bot.py. Restarted: norain-bot, copy-bot, rainfast-bot, gaps-bot.
+Written 2026-12-31 01:00 UTC. Up 1.3 days. Load 0.26.
+Memory free 384 of 961 MB. Disk free 26.6 of 30.1 GB.
+Code version 2f7eb13. Last update news (2026-12-31 01:00 UTC): Installed 2f7eb13: btc15/watch.py. Restarted: nothing.
 
 ## norain-bot: active
 
-Restarted by itself 0 times. Memory 12 MB.
+Restarted by itself 0 times. Memory 13 MB.
 
 ```
 2026-12-30T16:42:35-06:00  check ok: 38 rain markets looked at, 5 bets open
@@ -70,10 +70,9 @@ Restarted by itself 0 times. Memory 26 MB.
 
 ## copy-bot: active
 
-Restarted by itself 0 times. Memory 24 MB.
+Restarted by itself 0 times. Memory 25 MB.
 
 ```
-2026-12-30T17:44:06-06:00  check ok: 22 new things copied or missed since the last note, 704 positions held
 2026-12-30T17:49:04-06:00  check ok: 36 new things copied or missed since the last note, 711 positions held
 2026-12-30T17:54:05-06:00  check ok: 23 new things copied or missed since the last note, 718 positions held
 2026-12-30T17:59:05-06:00  check ok: 56 new things copied or missed since the last note, 731 positions held
@@ -98,6 +97,7 @@ Restarted by itself 0 times. Memory 24 MB.
 2026-12-30T18:56:13-06:00  Started copy-bot.service - Kalshi PAPER bot copy-bot (from server/bots.txt).
 2026-12-30T18:56:13-06:00  copy paper bot started: 5,573 copied so far. PAPER ONLY.
 2026-12-30T18:56:16-06:00  check ok: 0 new things copied or missed since the last note, 841 positions held
+2026-12-30T18:58:44-06:00  backed up to GitHub
 ```
 
 ## eth15-bot: active
@@ -105,7 +105,6 @@ Restarted by itself 0 times. Memory 24 MB.
 Restarted by itself 0 times. Memory 25 MB.
 
 ```
-2026-12-30T17:34:38-06:00  backed up to GitHub
 2026-12-30T17:36:01-06:00  missed KXETH15M-26DEC301845-45 YES at 45c, model says 52%
 2026-12-30T17:36:39-06:00  paper bet KXETH15M-26DEC301845-45 NO at 23c, model says 44%
 2026-12-30T17:45:09-06:00  settled KXETH15M-26DEC301845-45 missed WON $11.71
@@ -130,11 +129,12 @@ Restarted by itself 0 times. Memory 25 MB.
 2026-12-30T18:45:05-06:00  settled KXETH15M-26DEC301945-45 bet WON $12.71
 2026-12-30T18:47:21-06:00  paper bet KXETH15M-26DEC302000-00 YES at 39c, model says 48%
 2026-12-30T18:48:47-06:00  check ok: 138 rows on file, 711 model checks scored
+2026-12-30T19:00:00-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 ```
 
 ## gaps-bot: active
 
-Restarted by itself 0 times. Memory 38 MB.
+Restarted by itself 0 times. Memory 41 MB.
 
 ```
 2026-12-30T17:30:03-06:00  check ok: 592 looks, 52 questions being watched (16 coin and 103 games found), 39 gaps so far
@@ -166,10 +166,9 @@ Restarted by itself 0 times. Memory 38 MB.
 
 ## index15-bot: active
 
-Restarted by itself 0 times. Memory 43 MB.
+Restarted by itself 0 times. Memory 44 MB.
 
 ```
-2026-12-30T18:30:13-06:00  settled catchup KXSOL15M-26DEC301930-30 LOST $-10.39
 2026-12-30T18:30:13-06:00  settled level KXSOL15M-26DEC301930-30 LOST $-10.49
 2026-12-30T18:30:18-06:00  settled catchup KXBTC15M-26DEC301930-30 WON $3.99
 2026-12-30T18:31:00-06:00  paper bet level KXSOL15M-26DEC301945-45 YES at 49c, chance 58%
@@ -194,6 +193,7 @@ Restarted by itself 0 times. Memory 43 MB.
 2026-12-30T18:48:33-06:00  paper bet catchup KXETH15M-26DEC302000-00 NO at 75c, chance 80%
 2026-12-30T18:50:05-06:00  paper bet catchup KXSOL15M-26DEC302000-00 NO at 78c, chance 82%
 2026-12-30T18:51:12-06:00  paper bet catchup KXBTC15M-26DEC302000-00 YES at 39c, chance 45%
+2026-12-30T19:00:01-06:00  finding the market problem, carrying on: BadReply 429
 ```
 
 ## near15-bot: active
@@ -230,7 +230,7 @@ Restarted by itself 0 times. Memory 37 MB.
 
 ## rainfast-bot: active
 
-Restarted by itself 0 times. Memory 11 MB.
+Restarted by itself 0 times. Memory 12 MB.
 
 ```
 2026-12-30T16:59:32-06:00  backed up to GitHub

@@ -2809,7 +2809,7 @@ Gas trader,Gas daily (national),2026-12-29T22:01,2026-12-30T14:16,KXAAAGASD-26DE
 Gas trader,Gas daily (national),2026-12-29T22:01,2026-12-30T14:16,KXAAAGASD-26DEC30-3.3350,Above 3.3350,YES,YES,0.87,11,9.66,,settled,yes,1,1.34
 Polymarket favorite,Polymarket: sports v3,2026-12-29T22:02,2026-12-30T23:02,7854454,Stanford Cardinal vs. Notre Dame Fighting Irish,1,Notre Dame Fighting Irish,0.71,14,10.14,21.0,settled,Notre Dame Fighting Irish,1,3.86
 Polymarket favorite,Polymarket: sports v3,2026-12-29T22:02,2026-12-30T23:17,7854469,Boston Terriers vs. Loyola Maryland Greyhounds,0,Boston Terriers,0.87,11,9.64,21.0,settled,Boston Terriers,1,1.36
-Polymarket favorite,Polymarket: sports v3,2026-12-29T22:02,,7854499,Oregon Ducks vs. Ohio State Buckeyes,1,Ohio State Buckeyes,0.82,12,9.95,23.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2026-12-29T22:02,2026-12-31T01:17,7854499,Oregon Ducks vs. Ohio State Buckeyes,1,Ohio State Buckeyes,0.82,12,9.95,23.0,settled,Ohio State Buckeyes,1,2.05
 Polymarket favorite,Polymarket: sports v3,2026-12-29T22:02,2026-12-30T21:02,7854514,Toledo Rockets vs. Michigan Wolverines,1,Michigan Wolverines,0.979,10,9.8,19.0,settled,Michigan Wolverines,1,0.2
 Polymarket favorite,Polymarket: sports v3,2026-12-29T22:02,2026-12-30T22:48,7854701,American Eagles vs. Lehigh Mountain Hawks (W),1,Lehigh Mountain Hawks,0.97,10,9.71,21.0,settled,Lehigh Mountain Hawks,1,0.29
 Favorite rule,KXTRUMPACTD,2026-12-29T22:32,2026-12-30T15:02,KXTRUMPACTD-26DEC29-YES,"Will Trump issue a presidential action on Dec 29, 2026?",NO,NO,0.84,11,9.35,16.5,settled,no,1,1.65

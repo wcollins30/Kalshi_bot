@@ -14,3 +14,4 @@ opened,event,ticker,title,side,price,spread,hours_left,qty_at_price,stake,contra
 2026-12-31T05:04:02+00:00,KXRAIN-26DEC31,KXRAIN-26DEC31-MIA,"Will it rain in Miami on Dec 31, 2026?",NO,0.75,0.01,23.93,61.0,20,26,0.35,19.85,13,0.18,9.93,open,,,,
 2026-12-31T13:25:48+00:00,KXRAIN-26DEC31,KXRAIN-26DEC31-LV,"Will it rain in Las Vegas on Dec 31, 2026?",NO,0.75,0.01,18.57,48.0,20,26,0.35,19.85,13,0.18,9.93,open,,,,
 2026-12-31T15:35:33+00:00,KXRAIN-26DEC31,KXRAIN-26DEC31-HOU,"Will it rain in Houston on Dec 31, 2026?",NO,0.98,0.01,14.41,24.0,10,10,0.02,9.82,10,0.02,9.82,open,,,,
+2026-12-31T22:14:31+00:00,KXRAIN-26DEC31,KXRAIN-26DEC31-SLC,"Will it rain in Salt Lake City on Dec 31, 2026?",NO,0.72,0.01,8.74,31.93,20,27,0.39,19.83,13,0.19,9.55,open,,,,

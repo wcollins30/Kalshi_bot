@@ -1,29 +1,29 @@
 # Copying everything 12 fast Polymarket wallets do: PAPER results
 
-Last good check 2026-12-31 19:31 UTC. Started 2026-12-31. Fake money, live prices, fees included. Every bet is $2.50, one per wallet per outcome.
+Last good check 2026-12-31 19:51 UTC. Started 2026-12-31. Fake money, live prices, fees included. Every bet is $2.50, one per wallet per outcome.
 
 | Wallet | Bets | $ bet | Our profit ($) | At their prices, no fee ($) | Fees ($) | Still open |
 |---|---|---|---|---|---|---|
-| **all** | 1,538 | 3,845 | -378.06 (-9.83%) | -130.41 (-3.39%) | 88.76 | 862 |
-| HomeRunHazard | 687 | 1,718 | -85.88 (-5.00%) | +4.77 (+0.28%) | 41.83 | 623 |
-| BreakTheBank | 8 | 20 | +9.01 (+45.07%) | +10.09 (+50.43%) | 0.60 | 6 |
-| keeptheblueflag | 338 | 845 | -138.88 (-16.44%) | -84.78 (-10.03%) | 23.76 | 56 |
+| **all** | 1,572 | 3,930 | -369.87 (-9.41%) | -117.60 (-2.99%) | 90.82 | 893 |
+| HomeRunHazard | 705 | 1,762 | -74.39 (-4.22%) | +18.21 (+1.03%) | 42.90 | 641 |
+| BreakTheBank | 10 | 25 | +4.23 (+16.92%) | +5.47 (+21.89%) | 0.72 | 8 |
+| keeptheblueflag | 345 | 862 | -135.95 (-15.76%) | -80.63 (-9.35%) | 24.20 | 61 |
 | wr0ngw4yb3tt0r | 0 | 0 | +0.00 (--) | +0.00 (--) | 0.00 | 0 |
 | takeormake | 0 | 0 | +0.00 (--) | +0.00 (--) | 0.00 | 0 |
 | iii252 | 0 | 0 | +0.00 (--) | +0.00 (--) | 0.00 | 0 |
 | aaaa298 | 0 | 0 | +0.00 (--) | +0.00 (--) | 0.00 | 0 |
-| monkeymashing | 70 | 175 | -29.29 (-16.74%) | -14.07 (-8.04%) | 3.83 | 59 |
-| ArmageddonRew | 94 | 235 | -30.34 (-12.91%) | -11.79 (-5.02%) | 0.77 | 88 |
-| Crevanor | 341 | 852 | -102.69 (-12.05%) | -34.63 (-4.06%) | 17.98 | 30 |
+| monkeymashing | 71 | 178 | -32.17 (-18.12%) | -16.87 (-9.50%) | 3.90 | 60 |
+| ArmageddonRew | 96 | 240 | -25.64 (-10.68%) | -6.97 (-2.91%) | 0.84 | 89 |
+| Crevanor | 345 | 862 | -105.95 (-12.28%) | -36.82 (-4.27%) | 18.25 | 34 |
 | vtcchampion52 | 0 | 0 | +0.00 (--) | +0.00 (--) | 0.00 | 0 |
 | dangerously | 0 | 0 | +0.00 (--) | +0.00 (--) | 0.00 | 0 |
 
 Percentages are per dollar bet. Shares still held are counted at what they could be sold for about a minute ago.
 
 Judge once after 21 full days (0 so far): keep only with a profit after fees and t >= 2 by day (now +0.0). No tuning and no dropping wallets before that.
-Still holding 862 positions worth $2,026.92.
+Still holding 893 positions worth $2,119.42.
 We see a trade a usual 10 seconds after it happens (slowest tenth: 17s or more).
 
-For information, the old shrunken copies (each wallet's normal day made about $1,000, since 2026-12-30): 12,163 copied, $7,088 traded, profit +1,516.19, at the wallets' own prices +1,831.68.
+For information, the old shrunken copies (each wallet's normal day made about $1,000, since 2026-12-30): 12,324 copied, $7,656 traded, profit +1,191.27, at the wallets' own prices +1,526.68.
 
-Passed over: already had a bet on it 4,881, not enough on offer 16.
+Passed over: already had a bet on it 4,999, not enough on offer 16.

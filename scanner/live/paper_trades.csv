@@ -882,3 +882,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2026-12-31T15:47:00+00:00,KXRAIN,KXRAIN-26DEC31,KXRAIN-26DEC31-HOU,"Will it rain in Houston on Dec 31, 2026?",NO,0.98,10,0.02,9.82,604.0,0.01,14.2,open,,,,2,0.0,1,1
 2026-12-31T18:02:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-27JAN01,KXTRUMPAPPROVE-27JAN01-E38.2,"Will Trump's RCP approval average be exactly 38.2 on Jan 1, 2027?",NO,0.98,10,0.02,9.82,10.0,0.03,23.9,open,,,,,,,
 2026-12-31T18:02:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-27JAN01,KXTRUMPAPPROVE-27JAN01-E37.7,"Will Trump's RCP approval average be exactly 37.7 on Jan 1, 2027?",NO,0.98,10,0.02,9.82,10.0,0.05,23.9,open,,,,,,,
+2026-12-31T18:17:01+00:00,KXTRUMPAPPROVE,KXTRUMPAPPROVE-27JAN01,KXTRUMPAPPROVE-27JAN01-E38.1,"Will Trump's RCP approval average be exactly 38.1 on Jan 1, 2027?",NO,0.98,10,0.02,9.82,10.0,0.04,23.7,open,,,,,,,

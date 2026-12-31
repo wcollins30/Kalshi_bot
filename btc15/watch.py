@@ -2,6 +2,7 @@
                                      bots eth   one coin up close: btc, eth, sol or near
 Ctrl+C closes it; the bots keep running.
 Read-only: it shows what the bots save and can't change anything."""
+import re
 import csv, datetime as dt, glob, json, math, os, shutil, sys, time
 from zoneinfo import ZoneInfo
 
@@ -201,10 +202,6 @@ def scoreboard(now, fs):
     off = "" if s and now - s["time"] <= 90 else " (off?)"
     L.append(table("NEAR bot" + off, ["", "", won(near) if near else "", money(n) if near else "--"], lambda i, t: by_sign(n, t) if i == 3 else dim(t), bad if off else None))
     r = total(rain); L.append(table("No-rain bot", ["", "", won(rain) if rain else "", money(r) if rain else "--"], lambda i, t: by_sign(r, t) if i == 3 else dim(t)))
-    try: cp = json.load(open(f"{HOME}/copy-data/live.json"))
-    except (OSError, ValueError): cp = None
-    off = " (off?)" if cp and now - cp["time"] > 300 else ""; q = cp["profit"] if cp else 0
-    L.append(table("Copy bot" + off, ["", "", f"{cp['copied']:,.0f} copied" if cp else "", money(q) if cp else "--"], lambda i, t: by_sign(q, t) if i == 3 else dim(t), bad if off else None))
     for name, folder, note, val in (("Rain-now bot", "rainfast", lambda x: f"{x['signals']} reports", lambda x: x["profit"] if x["bets"] else None), ("Gap watcher", "gaps", lambda x: f"{x['gaps']} gaps", lambda x: None)):
         try: x = json.load(open(f"{HOME}/{folder}-data/live.json"))
         except (OSError, ValueError): x = None
@@ -215,6 +212,21 @@ def scoreboard(now, fs):
         best = [bool(g[c]) and k == min(g[c]["miss"], key=g[c]["miss"].get) for c in COINS]
         L.append(table("  " + k, [f"{g[c]['miss'][k]:.3f}" if g[c] else "--" for c in COINS], lambda i, t, b=best: good(t) if b[i] else t))
     return pair("Version 2" + (state or " score"), second, bad if state else lambda t: tint("1", t)), L
+
+
+def copy_part(now):
+    """The copy bot, at the top of the screen (Will's ask, Dec 30, 2026). Reads its live totals and its summary, which it rewrites every minute."""
+    try: x = json.load(open(f"{HOME}/copy-data/live.json"))
+    except (OSError, ValueError): return [head("COPY BOT") + dim("  no numbers yet")]
+    try: text = open(f"{HOME}/copy-data/copy_summary.md").read()
+    except OSError: text = ""
+    find = lambda pat: (re.search(pat, text) or [None, None])[1]; W = [(n, float(c.replace(",", "")), t, float(m.replace(",", ""))) for n, c, t, m in re.findall(r"^\| (\S+) \| ([\d,]+) \| ([\d,]+) \| ([+-][\d,.]+) \(", text, re.M)]
+    traded = next((t for n, _, t, _ in W if n.startswith("**")), None); on = sorted((w for w in W if not w[0].startswith("**") and w[1]), key=lambda w: -w[3]); held, slow, days = find(r"positions worth (\$[\d,]+)"), find(r"a usual (\d+) seconds"), find(r"full days \((\d+) so far")
+    row = lambda name, v, note, label: label(f"{name:<18}") + by_sign(v, f"{money(v):>13}") + dim("   " + note)
+    L = [row("COPY BOT" + (" (off?)" if now - x["time"] > 300 else ""), x["profit"], " · ".join([f"{x['copied']:,.0f} copies"] + ([f"${traded} traded"] if traded else [])), bad if now - x["time"] > 300 else head),
+         row("  at their prices", x["theirs"], " · ".join(([f"{held} open"] if held else []) + ([f"{slow}s behind"] if slow else []) + ([f"day {days} of 21"] if days else [])), dim)]
+    cells = [(f"{n[:15]:<15}", v) for n, _, _, v in on]
+    return L + ["  " + "  ".join(n + by_sign(v, f"{'-' if v < 0 else '+'}${abs(v):,.0f}".rjust(7)) for n, v in cells[k:k + 3]) for k in range(0, min(len(cells), 6), 3)]
 
 
 def everything(now, height=999):
@@ -239,7 +251,7 @@ def everything(now, height=999):
     two_score, score = scoreboard(now, fs)
     current = [table("NOW, ends in " + clock, [*COINS, "ALL"], lambda i, t: head(t), head), show("Price", "price"), show("Ahead or behind", "lead"),
                show("Learner says up", "learner"), show("Formula says up", "model"), show("Kalshi says up", "kalshi"), show("Learner's call", "call"), *two_score]
-    top = [title, LINE, *current, LINE, *score]
+    top = [title, LINE, *copy_part(now), LINE, *current, LINE, *score]
     done = {c: [x for x in fs[c]["checks"] if x["secs_left"] == "300" and x["result"] in ("yes", "no")][-5:][::-1] for c in COINS}
     def past(i):
         v = []

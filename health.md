@@ -1,6 +1,6 @@
 # Server health
 
-Written 2026-12-31 09:16 UTC. Up 1.7 days. Load 0.00.
+Written 2026-12-31 09:31 UTC. Up 1.7 days. Load 0.00.
 Memory free 411 of 961 MB. Disk free 26.6 of 30.1 GB.
 Code version 1c07468. Last update news (2026-12-31 01:29 UTC): Installed 1c07468: btc15/watch.py, norain/copy_bot.py. Restarted: norain-bot, copy-bot, rainfast-bot, gaps-bot.
 
@@ -9,7 +9,6 @@ Code version 1c07468. Last update news (2026-12-31 01:29 UTC): Installed 1c07468
 Restarted by itself 0 times. Memory 15 MB.
 
 ```
-2026-12-30T23:46:04-06:00  check ok: 26 rain markets looked at, 7 bets open
 2026-12-30T23:56:34-06:00  check ok: 26 rain markets looked at, 7 bets open
 2026-12-31T00:04:05-06:00  backed up to GitHub
 2026-12-31T00:07:05-06:00  check ok: 36 rain markets looked at, 7 bets open
@@ -34,6 +33,7 @@ Restarted by itself 0 times. Memory 15 MB.
 2026-12-31T03:04:07-06:00  backed up to GitHub
 2026-12-31T03:05:35-06:00  check ok: 42 rain markets looked at, 7 bets open
 2026-12-31T03:16:07-06:00  check ok: 42 rain markets looked at, 7 bets open
+2026-12-31T03:26:35-06:00  check ok: 42 rain markets looked at, 7 bets open
 ```
 
 ## btc15-bot: active
@@ -41,7 +41,6 @@ Restarted by itself 0 times. Memory 15 MB.
 Restarted by itself 0 times. Memory 23 MB.
 
 ```
-2026-12-31T02:07:48-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 2026-12-31T02:09:20-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 2026-12-31T02:10:28-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 2026-12-31T02:13:04-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
@@ -66,6 +65,7 @@ Restarted by itself 0 times. Memory 23 MB.
 2026-12-31T02:48:54-06:00  check ok: 192 rows on file, 941 model checks scored, waiting for the next window
 2026-12-31T03:03:55-06:00  check ok: 192 rows on file, 941 model checks scored, waiting for the next window
 2026-12-31T03:04:58-06:00  backed up to GitHub
+2026-12-31T03:18:55-06:00  check ok: 192 rows on file, 941 model checks scored, waiting for the next window
 ```
 
 ## copy-bot: active
@@ -73,10 +73,6 @@ Restarted by itself 0 times. Memory 23 MB.
 Restarted by itself 0 times. Memory 32 MB.
 
 ```
-2026-12-31T01:39:29-06:00  check ok: 4 new things copied or missed since the last note, 396 positions held
-2026-12-31T01:44:29-06:00  check ok: 9 new things copied or missed since the last note, 399 positions held
-2026-12-31T01:49:30-06:00  check ok: 14 new things copied or missed since the last note, 401 positions held
-2026-12-31T01:51:38-06:00  backed up to GitHub
 2026-12-31T01:54:31-06:00  check ok: 2 new things copied or missed since the last note, 402 positions held
 2026-12-31T01:59:32-06:00  check ok: 11 new things copied or missed since the last note, 406 positions held
 2026-12-31T02:04:33-06:00  check ok: 0 new things copied or missed since the last note, 406 positions held
@@ -98,6 +94,10 @@ Restarted by itself 0 times. Memory 32 MB.
 2026-12-31T03:09:42-06:00  check ok: 2 new things copied or missed since the last note, 427 positions held
 2026-12-31T03:11:42-06:00  backed up to GitHub
 2026-12-31T03:14:43-06:00  check ok: 14 new things copied or missed since the last note, 429 positions held
+2026-12-31T03:19:44-06:00  check ok: 5 new things copied or missed since the last note, 432 positions held
+2026-12-31T03:24:45-06:00  check ok: 4 new things copied or missed since the last note, 431 positions held
+2026-12-31T03:29:45-06:00  check ok: 8 new things copied or missed since the last note, 433 positions held
+2026-12-31T03:31:44-06:00  backed up to GitHub
 ```
 
 ## eth15-bot: active
@@ -105,8 +105,6 @@ Restarted by itself 0 times. Memory 32 MB.
 Restarted by itself 0 times. Memory 23 MB.
 
 ```
-2026-12-31T02:05:33-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T02:06:41-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 2026-12-31T02:07:49-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 2026-12-31T02:08:57-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 2026-12-31T02:10:17-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
@@ -130,6 +128,8 @@ Restarted by itself 0 times. Memory 23 MB.
 2026-12-31T03:03:51-06:00  check ok: 169 rows on file, 885 model checks scored, waiting for the next window
 2026-12-31T03:05:00-06:00  backed up to GitHub
 2026-12-31T03:08:17-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-31T03:18:51-06:00  check ok: 169 rows on file, 885 model checks scored, waiting for the next window
+2026-12-31T03:23:17-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 ```
 
 ## gaps-bot: active
@@ -137,31 +137,31 @@ Restarted by itself 0 times. Memory 23 MB.
 Restarted by itself 0 times. Memory 47 MB.
 
 ```
-2026-12-31T03:05:20-06:00  Kalshi asked us to slow down, staying away for 60s
-2026-12-31T03:05:20-06:00  Kalshi lists: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-31T03:06:32-06:00  Kalshi asked us to slow down, staying away for 30s
-2026-12-31T03:06:32-06:00  Kalshi lists: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-31T03:07:04-06:00  Kalshi asked us to slow down, staying away for 60s
-2026-12-31T03:07:04-06:00  Kalshi lists: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-31T03:08:32-06:00  Kalshi asked us to slow down, staying away for 30s
-2026-12-31T03:08:32-06:00  Kalshi lists: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-31T03:09:16-06:00  Kalshi asked us to slow down, staying away for 30s
-2026-12-31T03:09:16-06:00  Kalshi lists: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-31T03:09:48-06:00  Kalshi asked us to slow down, staying away for 60s
-2026-12-31T03:09:48-06:00  Kalshi lists: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-31T03:10:08-06:00  check ok: 0 looks, 0 questions being watched (0 coin and 56 games found), 105 gaps so far
-2026-12-31T03:11:04-06:00  Kalshi asked us to slow down, staying away for 30s
-2026-12-31T03:11:04-06:00  Kalshi lists: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-31T03:12:12-06:00  Kalshi asked us to slow down, staying away for 30s
-2026-12-31T03:12:12-06:00  Kalshi lists: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-31T03:12:56-06:00  Kalshi asked us to slow down, staying away for 30s
-2026-12-31T03:12:56-06:00  Kalshi lists: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-31T03:13:48-06:00  Kalshi asked us to slow down, staying away for 30s
-2026-12-31T03:13:48-06:00  Kalshi lists: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-31T03:14:28-06:00  Kalshi asked us to slow down, staying away for 30s
-2026-12-31T03:14:28-06:00  Kalshi lists: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
-2026-12-31T03:16:04-06:00  Kalshi asked us to slow down, staying away for 30s
-2026-12-31T03:16:04-06:00  Kalshi lists: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
+2026-12-31T03:22:00-06:00  Kalshi lists: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
+2026-12-31T03:22:44-06:00  Kalshi asked us to slow down, staying away for 30s
+2026-12-31T03:22:44-06:00  Kalshi lists: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
+2026-12-31T03:23:28-06:00  Kalshi asked us to slow down, staying away for 30s
+2026-12-31T03:23:28-06:00  Kalshi lists: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
+2026-12-31T03:24:16-06:00  Kalshi asked us to slow down, staying away for 30s
+2026-12-31T03:24:16-06:00  Kalshi lists: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
+2026-12-31T03:24:52-06:00  Kalshi asked us to slow down, staying away for 30s
+2026-12-31T03:24:52-06:00  Kalshi lists: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
+2026-12-31T03:25:36-06:00  Kalshi asked us to slow down, staying away for 30s
+2026-12-31T03:25:36-06:00  Kalshi lists: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
+2026-12-31T03:26:28-06:00  Kalshi asked us to slow down, staying away for 30s
+2026-12-31T03:26:28-06:00  Kalshi lists: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
+2026-12-31T03:27:24-06:00  Kalshi asked us to slow down, staying away for 30s
+2026-12-31T03:27:24-06:00  Kalshi lists: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
+2026-12-31T03:28:00-06:00  Kalshi asked us to slow down, staying away for 30s
+2026-12-31T03:28:00-06:00  Kalshi lists: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
+2026-12-31T03:28:40-06:00  Kalshi asked us to slow down, staying away for 30s
+2026-12-31T03:28:40-06:00  Kalshi lists: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
+2026-12-31T03:30:07-06:00  backed up to GitHub
+2026-12-31T03:30:09-06:00  check ok: 0 looks, 0 questions being watched (0 coin and 56 games found), 105 gaps so far
+2026-12-31T03:30:32-06:00  Kalshi asked us to slow down, staying away for 30s
+2026-12-31T03:30:32-06:00  Kalshi lists: slow, will retry: https://external-api.kalshi.com/trade-api/v2/events HTTPError 429
+2026-12-31T03:31:04-06:00  Kalshi asked us to slow down, staying away for 60s
+2026-12-31T03:31:04-06:00  Kalshi lists: slow, will retry: https://external-api.kalshi.com/trade-api/v2/markets HTTPError 429
 ```
 
 ## index15-bot: active
@@ -169,31 +169,31 @@ Restarted by itself 0 times. Memory 47 MB.
 Restarted by itself 0 times. Memory 27 MB.
 
 ```
-2026-12-31T03:03:19-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:03:29-06:00  check ok: Connected. 696 bets on file
-2026-12-31T03:04:03-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:04:43-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:05:20-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:05:58-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:06:37-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:06:45-06:00  connected to Kalshi's live feed
-2026-12-31T03:07:15-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:07:47-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:08:17-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:08:40-06:00  backed up to GitHub
-2026-12-31T03:08:50-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:09:32-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:10:02-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:10:39-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:11:16-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:12:01-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:12:43-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:13:24-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:14:15-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:14:46-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:15:21-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:15:53-06:00  finding the market problem, carrying on: BadReply 429
-2026-12-31T03:16:32-06:00  finding the market problem, carrying on: BadReply 429
+2026-12-31T03:17:13-06:00  finding the market problem, carrying on: BadReply 429
+2026-12-31T03:17:48-06:00  finding the market problem, carrying on: BadReply 429
+2026-12-31T03:18:29-06:00  check ok: Connected. 696 bets on file
+2026-12-31T03:18:31-06:00  finding the market problem, carrying on: BadReply 429
+2026-12-31T03:19:03-06:00  finding the market problem, carrying on: BadReply 429
+2026-12-31T03:19:40-06:00  finding the market problem, carrying on: BadReply 429
+2026-12-31T03:20:16-06:00  finding the market problem, carrying on: BadReply 429
+2026-12-31T03:20:57-06:00  finding the market problem, carrying on: BadReply 429
+2026-12-31T03:21:35-06:00  finding the market problem, carrying on: BadReply 429
+2026-12-31T03:22:14-06:00  finding the market problem, carrying on: BadReply 429
+2026-12-31T03:22:47-06:00  finding the market problem, carrying on: BadReply 429
+2026-12-31T03:23:25-06:00  finding the market problem, carrying on: BadReply 429
+2026-12-31T03:24:03-06:00  finding the market problem, carrying on: BadReply 429
+2026-12-31T03:24:42-06:00  finding the market problem, carrying on: BadReply 429
+2026-12-31T03:25:25-06:00  finding the market problem, carrying on: BadReply 429
+2026-12-31T03:26:01-06:00  finding the market problem, carrying on: BadReply 429
+2026-12-31T03:26:32-06:00  finding the market problem, carrying on: BadReply 429
+2026-12-31T03:27:12-06:00  finding the market problem, carrying on: BadReply 429
+2026-12-31T03:27:46-06:00  finding the market problem, carrying on: BadReply 429
+2026-12-31T03:28:27-06:00  finding the market problem, carrying on: BadReply 429
+2026-12-31T03:29:04-06:00  finding the market problem, carrying on: BadReply 429
+2026-12-31T03:29:36-06:00  finding the market problem, carrying on: BadReply 429
+2026-12-31T03:30:16-06:00  finding the market problem, carrying on: BadReply 429
+2026-12-31T03:30:56-06:00  finding the market problem, carrying on: BadReply 429
+2026-12-31T03:31:28-06:00  finding the market problem, carrying on: BadReply 429
 ```
 
 ## near15-bot: active
@@ -201,19 +201,6 @@ Restarted by itself 0 times. Memory 27 MB.
 Restarted by itself 0 times. Memory 29 MB.
 
 ```
-2026-12-31T02:44:58-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T02:45:58-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T02:47:00-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T02:49:02-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T02:49:41-06:00  check ok: 30 rows on file, 729 model checks scored, waiting for the next window
-2026-12-31T02:51:18-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T02:53:32-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T02:54:46-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T02:55:50-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T02:57:16-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T02:58:18-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T03:01:02-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T03:02:02-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 2026-12-31T03:03:16-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 2026-12-31T03:04:41-06:00  check ok: 30 rows on file, 729 model checks scored, waiting for the next window
 2026-12-31T03:05:32-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
@@ -226,6 +213,19 @@ Restarted by itself 0 times. Memory 29 MB.
 2026-12-31T03:13:36-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 2026-12-31T03:14:58-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 2026-12-31T03:16:06-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-31T03:17:12-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-31T03:18:54-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-31T03:19:41-06:00  check ok: 30 rows on file, 729 model checks scored, waiting for the next window
+2026-12-31T03:20:04-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-31T03:21:20-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-31T03:22:26-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-31T03:23:52-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-31T03:25:18-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-31T03:26:32-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-31T03:27:36-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-31T03:28:48-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-31T03:30:30-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-31T03:31:46-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 ```
 
 ## rainfast-bot: active
@@ -233,10 +233,6 @@ Restarted by itself 0 times. Memory 29 MB.
 Restarted by itself 0 times. Memory 14 MB.
 
 ```
-2026-12-31T00:20:19-06:00  weather reports unreachable, trying again: HTTPError HTTP Error 502: Bad Gateway
-2026-12-31T00:28:50-06:00  check ok: 92 reports from 43 stations, 53 rain markets open
-2026-12-31T00:28:51-06:00  backed up to GitHub
-2026-12-31T00:38:49-06:00  check ok: 91 reports from 43 stations, 53 rain markets open
 2026-12-31T00:48:49-06:00  check ok: 90 reports from 43 stations, 53 rain markets open
 2026-12-31T00:55:49-06:00  rain reported: KXRAIN-26DEC31-WPB 0.01 in, report 170s old, arrived 7s ago, ask 1.0, too late: price already up
 2026-12-31T00:58:50-06:00  check ok: 86 reports from 43 stations, 53 rain markets open
@@ -258,6 +254,10 @@ Restarted by itself 0 times. Memory 14 MB.
 2026-12-31T02:58:51-06:00  check ok: 99 reports from 43 stations, 48 rain markets open
 2026-12-31T02:58:52-06:00  backed up to GitHub
 2026-12-31T03:08:50-06:00  check ok: 103 reports from 43 stations, 48 rain markets open
+2026-12-31T03:18:50-06:00  check ok: 103 reports from 43 stations, 48 rain markets open
+2026-12-31T03:28:52-06:00  check ok: 103 reports from 43 stations, 48 rain markets open
+2026-12-31T03:28:53-06:00  backed up to GitHub
+2026-12-31T03:29:05-06:00  rain reported: KXRAIN-26DEC31-LAX 0.14 in, report 185s old, arrived 21s ago, ask 1.0, too late: price already up
 ```
 
 ## sol15-bot: active
@@ -265,19 +265,6 @@ Restarted by itself 0 times. Memory 14 MB.
 Restarted by itself 0 times. Memory 22 MB.
 
 ```
-2026-12-31T02:48:15-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T02:48:51-06:00  check ok: 178 rows on file, 899 model checks scored, waiting for the next window
-2026-12-31T02:50:33-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T02:51:59-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T02:53:07-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T02:54:21-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T02:56:29-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T02:57:31-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T02:58:47-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T02:59:51-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T03:00:57-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T03:02:03-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
-2026-12-31T03:03:17-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 2026-12-31T03:03:51-06:00  check ok: 178 rows on file, 899 model checks scored, waiting for the next window
 2026-12-31T03:04:55-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 2026-12-31T03:04:58-06:00  backed up to GitHub
@@ -290,4 +277,17 @@ Restarted by itself 0 times. Memory 22 MB.
 2026-12-31T03:13:51-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 2026-12-31T03:15:19-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 2026-12-31T03:16:45-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-31T03:17:49-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-31T03:18:51-06:00  check ok: 178 rows on file, 899 model checks scored, waiting for the next window
+2026-12-31T03:18:57-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-31T03:20:31-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-31T03:21:35-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-31T03:22:49-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-31T03:24:03-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-31T03:25:03-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-31T03:26:13-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-31T03:27:13-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-31T03:28:37-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-31T03:29:51-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
+2026-12-31T03:31:03-06:00  kalshi (pausing 10 seconds) problem, carrying on: BadReply 429
 ```

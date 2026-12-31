@@ -1,14 +1,14 @@
 # Kalshi against Polymarket US: price gaps
 
-Last good check 2026-12-31T16:59:50+00:00. Watching only: no bets, fake or real. Same questions found right now: 14 coin, 69 games. Games left out because the names didn't match for sure: 21.
+Last good check 2026-12-31T17:29:39+00:00. Watching only: no bets, fake or real. Same questions found right now: 19 coin, 73 games. Games left out because the names didn't match for sure: 23.
 
 | Day (UTC) | Fresh looks | Gaps of 1c+ | Most we could have made | Closest, coins | Closest, games |
 |---|---|---|---|---|---|
 | 2026-12-30 | 3,969 | 39 | $230.72 | +33.0c | +25.0c |
-| 2026-12-31 | 8,707 | 109 | $467.57 | +31.2c | +19.4c |
+| 2026-12-31 | 8,805 | 110 | $472.29 | +31.2c | +19.4c |
 
 "Closest" is what the best pair left per contract after both fees; below zero means the prices never disagreed enough.
-Pairs that have settled: 139; paid less than $1: 0. (Should be 0. Anything else means the two markets were not the same question.)
+Pairs that have settled: 148; paid less than $1: 0. (Should be 0. Anything else means the two markets were not the same question.)
 
 The money column is an upper limit: up to $200 a gap, with Kalshi's prices read again 2 seconds later, but Polymarket's could not be (its free feed renews every 30 seconds).
 

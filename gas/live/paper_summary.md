@@ -1,20 +1,20 @@
 # Gas favorite strategy: live PAPER results
 
-Updated 2027-01-01 04:16 ET. Fake money, real live prices. $10 per trade.
+Updated 2027-01-01 04:31 ET. Fake money, real live prices. $10 per trade.
 
-- Settled: 257 trades, won 245 (95.3%), P&L $9.25 (+0.4% of money risked)
+- Settled: 258 trades, won 246 (95.3%), P&L $9.43 (+0.4% of money risked)
 - Backtest expectation: roughly +2% to +5% of money risked, win rate ~94-97%
   - daily_evening: 49 trades, won 44, P&L $-8.08
-  - state_change_12h: 200 trades, won 194, P&L $18.39
+  - state_change_12h: 201 trades, won 195, P&L $18.57
   - weekly_last24h: 8 trades, won 7, P&L $-1.06
-- Open: 3 trades, $29.03 at risk
+- Open: 2 trades, $19.21 at risk
 
 | Opened (ET) | Strategy | Market | Side | Price | Contracts | Result | P&L |
 |---|---|---|---|---|---|---|---|
 | 12-31 20:46 | daily_evening | KXAAAGASD-27JAN01-3.3350 Above $3.3350 | YES | 77c | 12 | open |  |
 | 12-31 17:46 | daily_evening | KXAAAGASD-27JAN01-3.3400 Above $3.3400 | NO | 98c | 10 | open |  |
 | 12-31 16:46 | state_change_12h | KXAAAGASCDIN-27JAN01-LD :: $3.4776/gal or less | NO | 95c | 10 | no | 0.46 |
-| 12-31 16:46 | state_change_12h | KXAAAGASCDNJ-27JAN01-LI :: $3.3777/gal or more | NO | 98c | 10 | open |  |
+| 12-31 16:46 | state_change_12h | KXAAAGASCDNJ-27JAN01-LI :: $3.3777/gal or more | NO | 98c | 10 | no | 0.18 |
 | 12-31 16:31 | state_change_12h | KXAAAGASCDCO-27JAN01-MC :: Above $3.0682 and below $3.0782/gal | NO | 94c | 10 | no | 0.56 |
 | 12-31 16:16 | state_change_12h | KXAAAGASCDMI-27JAN01-SD :: Above $3.3556 through $3.3656/gal | NO | 94c | 10 | no | 0.56 |
 | 12-31 15:16 | state_change_12h | KXAAAGASCDAL-27JAN01-LI :: $3.0505/gal or more | NO | 98c | 10 | no | 0.18 |

@@ -1,15 +1,14 @@
 # Server health
 
-Written 2027-01-01 23:43 UTC. Up 3.3 days. Load 0.12.
-Memory free 392 of 961 MB. Disk free 26.5 of 30.1 GB.
+Written 2027-01-01 23:58 UTC. Up 3.3 days. Load 0.10.
+Memory free 387 of 961 MB. Disk free 26.5 of 30.1 GB.
 Code version 1c07468. Last update news (2026-12-31 01:29 UTC): Installed 1c07468: btc15/watch.py, norain/copy_bot.py. Restarted: norain-bot, copy-bot, rainfast-bot, gaps-bot.
 
 ## norain-bot: active
 
-Restarted by itself 0 times. Memory 17 MB.
+Restarted by itself 0 times. Memory 16 MB.
 
 ```
-2027-01-01T14:43:04-06:00  check ok: 31 rain markets looked at, 12 bets open
 2027-01-01T14:53:34-06:00  check ok: 31 rain markets looked at, 12 bets open
 2027-01-01T14:57:17-06:00  paper bet KXRAIN-27JAN01-PHX no rain at 71c, $20 stake, 10.05h left
 2027-01-01T14:57:19-06:00  check ok: 31 rain markets looked at, 13 bets open
@@ -34,17 +33,14 @@ Restarted by itself 0 times. Memory 17 MB.
 2027-01-01T17:29:35-06:00  backed up to GitHub
 2027-01-01T17:32:34-06:00  check ok: 29 rain markets looked at, 14 bets open
 2027-01-01T17:43:04-06:00  check ok: 29 rain markets looked at, 14 bets open
+2027-01-01T17:53:34-06:00  check ok: 29 rain markets looked at, 14 bets open
 ```
 
 ## btc15-bot: active
 
-Restarted by itself 0 times. Memory 34 MB.
+Restarted by itself 0 times. Memory 24 MB.
 
 ```
-2027-01-01T16:04:13-06:00  check ok: 375 rows on file, 1917 model checks scored
-2027-01-01T16:06:23-06:00  backed up to GitHub
-2027-01-01T16:15:17-06:00  settled KXBTC15M-27JAN011715-15 bet WON $11.71
-2027-01-01T16:16:40-06:00  paper bet KXBTC15M-27JAN011730-30 NO at 32c, model says 40%
 2027-01-01T16:19:13-06:00  check ok: 376 rows on file, 1924 model checks scored
 2027-01-01T16:30:09-06:00  settled KXBTC15M-27JAN011730-30 bet LOST $-10.4
 2027-01-01T16:31:46-06:00  missed KXBTC15M-27JAN011745-45 YES at 22c, model says 29%
@@ -66,17 +62,17 @@ Restarted by itself 0 times. Memory 34 MB.
 2027-01-01T17:31:20-06:00  paper bet KXBTC15M-27JAN011845-45 NO at 36c, model says 43%
 2027-01-01T17:34:13-06:00  check ok: 382 rows on file, 1955 model checks scored
 2027-01-01T17:36:26-06:00  backed up to GitHub
+2027-01-01T17:45:20-06:00  settled KXBTC15M-27JAN011845-45 bet LOST $-10.16
+2027-01-01T17:49:13-06:00  check ok: 382 rows on file, 1961 model checks scored
+2027-01-01T17:49:14-06:00  missed KXBTC15M-27JAN011900-00 NO at 23c, model says 30%
+2027-01-01T17:49:29-06:00  paper bet KXBTC15M-27JAN011900-00 NO at 23c, model says 31%
 ```
 
 ## copy-bot: active
 
-Restarted by itself 0 times. Memory 40 MB.
+Restarted by itself 0 times. Memory 36 MB.
 
 ```
-2027-01-01T16:03:54-06:00  check ok: 28 new things copied or missed since the last note, 862 positions held
-2027-01-01T16:08:55-06:00  check ok: 25 new things copied or missed since the last note, 867 positions held
-2027-01-01T16:13:52-06:00  backed up to GitHub
-2027-01-01T16:13:56-06:00  check ok: 35 new things copied or missed since the last note, 880 positions held
 2027-01-01T16:18:57-06:00  check ok: 62 new things copied or missed since the last note, 903 positions held
 2027-01-01T16:23:57-06:00  check ok: 37 new things copied or missed since the last note, 913 positions held
 2027-01-01T16:28:58-06:00  check ok: 47 new things copied or missed since the last note, 914 positions held
@@ -98,17 +94,17 @@ Restarted by itself 0 times. Memory 40 MB.
 2027-01-01T17:33:56-06:00  backed up to GitHub
 2027-01-01T17:34:03-06:00  check ok: 79 new things copied or missed since the last note, 783 positions held
 2027-01-01T17:39:04-06:00  check ok: 37 new things copied or missed since the last note, 795 positions held
+2027-01-01T17:44:05-06:00  check ok: 38 new things copied or missed since the last note, 801 positions held
+2027-01-01T17:49:05-06:00  check ok: 47 new things copied or missed since the last note, 810 positions held
+2027-01-01T17:53:57-06:00  backed up to GitHub
+2027-01-01T17:54:06-06:00  check ok: 34 new things copied or missed since the last note, 788 positions held
 ```
 
 ## eth15-bot: active
 
-Restarted by itself 0 times. Memory 32 MB.
+Restarted by itself 0 times. Memory 24 MB.
 
 ```
-2027-01-01T16:00:19-06:00  settled KXETH15M-27JAN011700-00 bet WON $26.49
-2027-01-01T16:02:43-06:00  paper bet KXETH15M-27JAN011715-15 NO at 40c, model says 51%
-2027-01-01T16:04:07-06:00  check ok: 342 rows on file, 1796 model checks scored
-2027-01-01T16:06:24-06:00  backed up to GitHub
 2027-01-01T16:15:10-06:00  settled KXETH15M-27JAN011715-15 bet WON $14.58
 2027-01-01T16:16:46-06:00  paper bet KXETH15M-27JAN011730-30 NO at 34c, model says 43%
 2027-01-01T16:19:07-06:00  check ok: 343 rows on file, 1803 model checks scored
@@ -130,18 +126,17 @@ Restarted by itself 0 times. Memory 32 MB.
 2027-01-01T17:31:17-06:00  paper bet KXETH15M-27JAN011845-45 NO at 40c, model says 48%
 2027-01-01T17:34:07-06:00  check ok: 347 rows on file, 1834 model checks scored
 2027-01-01T17:36:27-06:00  backed up to GitHub
+2027-01-01T17:45:13-06:00  settled KXETH15M-27JAN011845-45 bet LOST $-10.42
+2027-01-01T17:49:07-06:00  check ok: 347 rows on file, 1841 model checks scored
+2027-01-01T17:49:15-06:00  missed KXETH15M-27JAN011900-00 NO at 28c, model says 36%
+2027-01-01T17:49:21-06:00  paper bet KXETH15M-27JAN011900-00 NO at 30c, model says 38%
 ```
 
 ## gaps-bot: active
 
-Restarted by itself 0 times. Memory 51 MB.
+Restarted by itself 0 times. Memory 47 MB.
 
 ```
-2027-01-01T16:11:25-06:00  check ok: 581 looks, 33 questions being watched (22 coin and 169 games found), 375 gaps so far
-2027-01-01T16:21:26-06:00  check ok: 503 looks, 31 questions being watched (22 coin and 169 games found), 375 gaps so far
-2027-01-01T16:30:42-06:00  backed up to GitHub
-2027-01-01T16:31:27-06:00  check ok: 417 looks, 30 questions being watched (18 coin and 168 games found), 375 gaps so far
-2027-01-01T16:33:34-06:00  gap: Kalshi KXSOL15M-27JAN011745-45 yes + Polymarket cpcsol-sol-updown-15m-2027-01-01-2230z no, 1.6c after fees, $168 there, $200 two seconds later
 2027-01-01T16:38:21-06:00  gap: Kalshi KXETH15M-27JAN011745-45 yes + Polymarket cpceth-eth-updown-15m-2027-01-01-2230z no, 3.4c after fees, $200 there, $200 two seconds later
 2027-01-01T16:40:30-06:00  gap: Polymarket cpchype-hype-updown-15m-2027-01-01-2230z yes + Kalshi KXHYPE15M-27JAN011745-45 no, 2.6c after fees, $19 there, $0 two seconds later
 2027-01-01T16:40:35-06:00  gap: Kalshi KXSOL15M-27JAN011745-45 yes + Polymarket cpcsol-sol-updown-15m-2027-01-01-2230z no, 2.9c after fees, $102 there, $172 two seconds later
@@ -162,26 +157,18 @@ Restarted by itself 0 times. Memory 51 MB.
 2027-01-01T17:30:43-06:00  backed up to GitHub
 2027-01-01T17:31:30-06:00  check ok: 416 looks, 31 questions being watched (23 coin and 165 games found), 387 gaps so far
 2027-01-01T17:41:30-06:00  check ok: 488 looks, 25 questions being watched (18 coin and 165 games found), 387 gaps so far
+2027-01-01T17:46:54-06:00  gap: Polymarket cpceth-eth-updown-15m-2027-01-01-2345z yes + Kalshi KXETH15M-27JAN011900-00 no, 1.4c after fees, $23 there, $0 two seconds later
+2027-01-01T17:49:15-06:00  gap: Polymarket cpc-btc-above-hr-2027-01-02-0000z-47400 yes + Kalshi KXBTCD-27JAN0119-T47399.99 no, 6.4c after fees, $200 there, $49 two seconds later
+2027-01-01T17:50:04-06:00  gap: Kalshi KXBTCD-27JAN0119-T47299.99 yes + Polymarket cpc-btc-above-hr-2027-01-02-0000z-47300 no, 3.0c after fees, $200 there, $0 two seconds later
+2027-01-01T17:51:31-06:00  check ok: 338 looks, 20 questions being watched (11 coin and 165 games found), 390 gaps so far
+2027-01-01T17:54:55-06:00  gap: Kalshi KXETH15M-27JAN011900-00 yes + Polymarket cpceth-eth-updown-15m-2027-01-01-2345z no, 5.9c after fees, $200 there, $0 two seconds later
 ```
 
 ## index15-bot: active
 
-Restarted by itself 0 times. Memory 64 MB.
+Restarted by itself 0 times. Memory 31 MB.
 
 ```
-2027-01-01T17:15:10-06:00  settled catchup KXSOL15M-27JAN011815-15 LOST $-10.29
-2027-01-01T17:15:10-06:00  settled level KXSOL15M-27JAN011815-15 LOST $-10.56
-2027-01-01T17:15:15-06:00  settled catchup KXBTC15M-27JAN011815-15 LOST $-10.37
-2027-01-01T17:15:15-06:00  settled level KXBTC15M-27JAN011815-15 LOST $-10.62
-2027-01-01T17:16:02-06:00  paper bet catchup KXBTC15M-27JAN011830-30 NO at 49c, chance 55%
-2027-01-01T17:16:17-06:00  paper bet catchup KXETH15M-27JAN011830-30 YES at 40c, chance 46%
-2027-01-01T17:16:21-06:00  paper bet level KXETH15M-27JAN011830-30 NO at 60c, chance 71%
-2027-01-01T17:16:22-06:00  paper bet level KXBTC15M-27JAN011830-30 NO at 62c, chance 69%
-2027-01-01T17:17:10-06:00  paper bet level KXSOL15M-27JAN011830-30 NO at 72c, chance 81%
-2027-01-01T17:17:11-06:00  paper bet catchup KXSOL15M-27JAN011830-30 NO at 72c, chance 78%
-2027-01-01T17:18:30-06:00  check ok: Connected. 1641 bets on file
-2027-01-01T17:30:06-06:00  settled catchup KXETH15M-27JAN011830-30 LOST $-10.42
-2027-01-01T17:30:06-06:00  settled level KXETH15M-27JAN011830-30 WON $6.13
 2027-01-01T17:30:11-06:00  settled level KXSOL15M-27JAN011830-30 WON $3.45
 2027-01-01T17:30:11-06:00  settled catchup KXSOL15M-27JAN011830-30 WON $3.45
 2027-01-01T17:30:16-06:00  settled catchup KXBTC15M-27JAN011830-30 WON $9.85
@@ -194,15 +181,26 @@ Restarted by itself 0 times. Memory 64 MB.
 2027-01-01T17:34:28-06:00  paper bet level KXBTC15M-27JAN011845-45 NO at 30c, chance 37%
 2027-01-01T17:34:55-06:00  paper bet catchup KXETH15M-27JAN011845-45 YES at 47c, chance 55%
 2027-01-01T17:40:10-06:00  backed up to GitHub
+2027-01-01T17:45:11-06:00  settled level KXSOL15M-27JAN011845-45 LOST $-10.25
+2027-01-01T17:45:11-06:00  settled catchup KXSOL15M-27JAN011845-45 WON $9.85
+2027-01-01T17:45:16-06:00  settled catchup KXBTC15M-27JAN011845-45 LOST $-9.95
+2027-01-01T17:45:16-06:00  settled level KXBTC15M-27JAN011845-45 LOST $-10.39
+2027-01-01T17:45:21-06:00  settled level KXETH15M-27JAN011845-45 LOST $-10.24
+2027-01-01T17:45:21-06:00  settled catchup KXETH15M-27JAN011845-45 WON $10.76
+2027-01-01T17:47:02-06:00  paper bet catchup KXBTC15M-27JAN011900-00 NO at 63c, chance 69%
+2027-01-01T17:47:13-06:00  paper bet catchup KXSOL15M-27JAN011900-00 YES at 26c, chance 31%
+2027-01-01T17:47:29-06:00  paper bet catchup KXETH15M-27JAN011900-00 NO at 62c, chance 69%
+2027-01-01T17:48:30-06:00  check ok: Connected. 1650 bets on file
+2027-01-01T17:49:13-06:00  paper bet level KXETH15M-27JAN011900-00 NO at 27c, chance 39%
+2027-01-01T17:49:13-06:00  paper bet level KXBTC15M-27JAN011900-00 NO at 23c, chance 32%
+2027-01-01T17:49:13-06:00  paper bet level KXSOL15M-27JAN011900-00 NO at 43c, chance 51%
 ```
 
 ## near15-bot: active
 
-Restarted by itself 0 times. Memory 35 MB.
+Restarted by itself 0 times. Memory 22 MB.
 
 ```
-2027-01-01T14:37:10-06:00  backed up to GitHub
-2027-01-01T14:49:56-06:00  check ok: 64 rows on file, 1648 model checks scored
 2027-01-01T15:04:56-06:00  check ok: 64 rows on file, 1654 model checks scored
 2027-01-01T15:07:11-06:00  backed up to GitHub
 2027-01-01T15:17:54-06:00  bitstamp problem, carrying on: ValueError odd quote 2.59869/2.60405
@@ -226,14 +224,15 @@ Restarted by itself 0 times. Memory 35 MB.
 2027-01-01T17:19:57-06:00  check ok: 66 rows on file, 1712 model checks scored
 2027-01-01T17:34:57-06:00  check ok: 66 rows on file, 1720 model checks scored
 2027-01-01T17:37:16-06:00  backed up to GitHub
+2027-01-01T17:44:48-06:00  bitstamp problem, carrying on: ValueError odd quote 2.58781/2.59335
+2027-01-01T17:49:57-06:00  check ok: 66 rows on file, 1726 model checks scored
 ```
 
 ## rainfast-bot: active
 
-Restarted by itself 0 times. Memory 16 MB.
+Restarted by itself 0 times. Memory 14 MB.
 
 ```
-2027-01-01T15:11:33-06:00  check ok: 105 reports from 43 stations, 86 rain markets open
 2027-01-01T15:21:33-06:00  check ok: 109 reports from 43 stations, 86 rain markets open
 2027-01-01T15:31:04-06:00  backed up to GitHub
 2027-01-01T15:31:33-06:00  check ok: 111 reports from 43 stations, 86 rain markets open
@@ -258,16 +257,14 @@ Restarted by itself 0 times. Memory 16 MB.
 2027-01-01T17:31:48-06:00  check ok: 96 reports from 43 stations, 86 rain markets open
 2027-01-01T17:34:48-06:00  weather reports unreachable, trying again: TimeoutError The read operation timed out
 2027-01-01T17:41:51-06:00  check ok: 96 reports from 43 stations, 86 rain markets open
+2027-01-01T17:51:51-06:00  check ok: 84 reports from 43 stations, 86 rain markets open
 ```
 
 ## sol15-bot: active
 
-Restarted by itself 0 times. Memory 30 MB.
+Restarted by itself 0 times. Memory 22 MB.
 
 ```
-2027-01-01T16:16:55-06:00  paper bet KXSOL15M-27JAN011730-30 NO at 32c, model says 41%
-2027-01-01T16:19:09-06:00  check ok: 352 rows on file, 1829 model checks scored
-2027-01-01T16:30:12-06:00  settled KXSOL15M-27JAN011730-30 bet LOST $-10.4
 2027-01-01T16:31:54-06:00  paper bet KXSOL15M-27JAN011745-45 YES at 15c, model says 23%
 2027-01-01T16:34:09-06:00  check ok: 353 rows on file, 1835 model checks scored
 2027-01-01T16:36:24-06:00  backed up to GitHub
@@ -290,4 +287,7 @@ Restarted by itself 0 times. Memory 30 MB.
 2027-01-01T17:31:56-06:00  paper bet KXSOL15M-27JAN011845-45 NO at 44c, model says 53%
 2027-01-01T17:34:10-06:00  check ok: 359 rows on file, 1859 model checks scored
 2027-01-01T17:36:27-06:00  backed up to GitHub
+2027-01-01T17:45:08-06:00  settled KXSOL15M-27JAN011845-45 bet LOST $-10.06
+2027-01-01T17:49:10-06:00  check ok: 359 rows on file, 1865 model checks scored
+2027-01-01T17:49:15-06:00  paper bet KXSOL15M-27JAN011900-00 NO at 42c, model says 50%
 ```

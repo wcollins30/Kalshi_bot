@@ -2895,7 +2895,7 @@ Gas trader,Gas state change,2026-12-31T20:16,2027-01-01T09:01,KXAAAGASCDCA-27JAN
 Gas trader,Gas state change,2026-12-31T21:16,2027-01-01T09:01,KXAAAGASCDMI-27JAN01-SD,:: Above $3.3556 through $3.3656/gal,NO,NO,0.94,10,9.44,,settled,no,1,0.56
 Gas trader,Gas state change,2026-12-31T21:31,2027-01-01T08:46,KXAAAGASCDCO-27JAN01-MC,:: Above $3.0682 and below $3.0782/gal,NO,NO,0.94,10,9.44,,settled,no,1,0.56
 Gas trader,Gas state change,2026-12-31T21:46,2027-01-01T09:01,KXAAAGASCDIN-27JAN01-LD,:: $3.4776/gal or less,NO,NO,0.95,10,9.54,,settled,no,1,0.46
-Gas trader,Gas state change,2026-12-31T21:46,,KXAAAGASCDNJ-27JAN01-LI,:: $3.3777/gal or more,NO,NO,0.98,10,9.82,,open,,,
+Gas trader,Gas state change,2026-12-31T21:46,2027-01-01T09:31,KXAAAGASCDNJ-27JAN01-LI,:: $3.3777/gal or more,NO,NO,0.98,10,9.82,,settled,no,1,0.18
 Gas trader,Gas daily (national),2026-12-31T22:46,,KXAAAGASD-27JAN01-3.3400,Above $3.3400,NO,NO,0.98,10,9.82,,open,,,
 Favorite rule,Trump approval,2026-12-31T23:47,,KXTRUMPAPPROVE-27JAN01-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Jan 1, 2027?",NO,NO,0.73,13,9.67,18.2,open,,,
 Favorite rule,Trump approval,2027-01-01T00:17,,KXTRUMPAPPROVE-27JAN01-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Jan 1, 2027?",NO,NO,0.98,10,9.82,17.7,open,,,
@@ -2925,9 +2925,9 @@ Polymarket favorite,Polymarket: sports v3,2027-01-01T04:02,2027-01-01T08:47,7927
 Polymarket favorite,Polymarket: sports v3,2027-01-01T04:02,,7927197,Western Sydney Wanderers FC vs. Macarthur FC: O/U 4.5,1,Under,0.75,13,9.91,4.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2027-01-01T04:02,,7927198,Western Sydney Wanderers FC vs. Macarthur FC: O/U 5.5,1,Under,0.88,11,9.75,4.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2027-01-01T04:02,,7927199,Western Sydney Wanderers FC vs. Macarthur FC: O/U 6.5,1,Under,0.947,10,9.5,4.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2027-01-01T04:02,,7927203,Western Sydney Wanderers FC vs. Macarthur FC: 1st Half O/U 0.5,0,Over,0.79,12,9.61,4.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2027-01-01T04:02,,7927205,Western Sydney Wanderers FC vs. Macarthur FC: 1st Half O/U 2.5,1,Under,0.81,12,9.83,4.0,open,,,
-Polymarket favorite,Polymarket: sports v3,2027-01-01T04:02,,7927206,Western Sydney Wanderers FC vs. Macarthur FC: 1st Half O/U 3.5,1,Under,0.94,10,9.43,4.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2027-01-01T04:02,2027-01-01T09:32,7927203,Western Sydney Wanderers FC vs. Macarthur FC: 1st Half O/U 0.5,0,Over,0.79,12,9.61,4.0,settled,Over,1,2.39
+Polymarket favorite,Polymarket: sports v3,2027-01-01T04:02,2027-01-01T09:32,7927205,Western Sydney Wanderers FC vs. Macarthur FC: 1st Half O/U 2.5,1,Under,0.81,12,9.83,4.0,settled,Over,0,-9.83
+Polymarket favorite,Polymarket: sports v3,2027-01-01T04:02,2027-01-01T09:32,7927206,Western Sydney Wanderers FC vs. Macarthur FC: 1st Half O/U 3.5,1,Under,0.94,10,9.43,4.0,settled,Under,1,0.57
 Polymarket favorite,Polymarket: sports v3,2027-01-01T04:02,2027-01-01T09:18,7927208,Western Sydney Wanderers FC vs. Macarthur FC: Western Sydney Wanderers FC O/U 0.5,0,Over,0.9,11,9.96,4.0,settled,Over,1,1.04
 Polymarket favorite,Polymarket: sports v3,2027-01-01T04:02,,7927212,Western Sydney Wanderers FC vs. Macarthur FC: Western Sydney Wanderers FC O/U 4.5,1,Under,0.94,10,9.43,4.0,open,,,
 Polymarket favorite,Polymarket: sports v3,2027-01-01T04:17,2027-01-01T09:18,7927194,Western Sydney Wanderers FC vs. Macarthur FC: O/U 1.5,0,Over,0.86,11,9.54,3.7,settled,Over,1,1.46

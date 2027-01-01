@@ -24,3 +24,4 @@ opened,event,ticker,title,side,price,spread,hours_left,qty_at_price,stake,contra
 2027-01-01T06:01:48+00:00,KXRAIN-27JAN01,KXRAIN-27JAN01-CLL,"Will it rain in College Station on Jan 1, 2027?",NO,0.98,0.01,23.97,102.0,10,10,0.02,9.82,10,0.02,9.82,open,,,,
 2027-01-01T06:12:16+00:00,KXRAIN-27JAN01,KXRAIN-27JAN01-SATX,"Will it rain in San Antonio on Jan 1, 2027?",NO,0.98,0.01,23.8,20.0,10,10,0.02,9.82,10,0.02,9.82,open,,,,
 2027-01-01T08:03:17+00:00,KXRAIN-27JAN01,KXRAIN-27JAN01-SEA,"Will it rain in Seattle on Jan 1, 2027?",NO,0.88,0.01,23.95,41.0,20,22,0.17,19.53,11,0.09,9.77,open,,,,
+2027-01-01T11:20:33+00:00,KXRAIN-27JAN01,KXRAIN-27JAN01-HOU,"Will it rain in Houston on Jan 1, 2027?",NO,0.77,0.01,18.66,27.0,20,25,0.31,19.56,12,0.15,9.39,open,,,,

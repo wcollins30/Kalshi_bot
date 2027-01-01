@@ -347,5 +347,8 @@ seen,kind,group,leg1,leg2,cost_with_fees,best_edge,usd_at_first,profit_at_first,
 2027-01-01T18:58:32+00:00,coins,BTC 49012.5,Kalshi KXBTC15M-27JAN011400-00 yes,Polymarket cpc-btc-updown-15m-2027-01-01-1845z no,0.9881,0.0119,52.13,0.63,0.0,0.0,1.0,1.5,1.0
 2027-01-01T19:07:01+00:00,coins,BTC 48973.6,Kalshi KXBTC15M-27JAN011415-15 yes,Polymarket cpc-btc-updown-15m-2027-01-01-1900z no,0.9632,0.0368,200.0,4.6,17.7,0.3,1.0,8.0,1.0
 2027-01-01T19:19:44+00:00,coins,DOGE 0.045974,Polymarket cpcdoge-doge-updown-15m-2027-01-01-1915z yes,Kalshi KXDOGE15M-27JAN011430-30 no,0.9646,0.0354,29.23,0.77,19.6,0.4,1.0,10.3,1.0
-2027-01-01T19:51:03+00:00,coins,SOL 60.8603,Kalshi KXSOL15M-27JAN011500-00 yes,Polymarket cpcsol-sol-updown-15m-2027-01-01-1945z no,0.9868,0.0132,0.99,0.01,152.45,3.63,1.0,8.9,
-2027-01-01T19:55:58+00:00,coins,HYPE 73.1032,Kalshi KXHYPE15M-27JAN011500-00 yes,Polymarket cpchype-hype-updown-15m-2027-01-01-1945z no,0.98,0.02,40.4,0.6,0.0,0.0,1.0,4.0,
+2027-01-01T19:51:03+00:00,coins,SOL 60.8603,Kalshi KXSOL15M-27JAN011500-00 yes,Polymarket cpcsol-sol-updown-15m-2027-01-01-1945z no,0.9868,0.0132,0.99,0.01,152.45,3.63,1.0,8.9,1.0
+2027-01-01T19:55:58+00:00,coins,HYPE 73.1032,Kalshi KXHYPE15M-27JAN011500-00 yes,Polymarket cpchype-hype-updown-15m-2027-01-01-1945z no,0.98,0.02,40.4,0.6,0.0,0.0,1.0,4.0,1.0
+2027-01-01T20:09:34+00:00,coins,SOL 60.7122,Kalshi KXSOL15M-27JAN011515-15 yes,Polymarket cpcsol-sol-updown-15m-2027-01-01-2000z no,0.9226,0.0774,200.0,15.77,200.0,18.28,1.0,5.4,
+2027-01-01T20:15:42+00:00,coins,HYPE 72.7653,Polymarket cpchype-hype-updown-15m-2027-01-01-2015z yes,Kalshi KXHYPE15M-27JAN011530-30 no,0.9887,0.0113,19.77,0.23,19.58,0.42,0.0,14.3,
+2027-01-01T20:19:07+00:00,coins,BTC 49003.3,Polymarket cpc-btc-updown-15m-2027-01-01-2015z yes,Kalshi KXBTC15M-27JAN011530-30 no,0.9436,0.0564,200.0,10.0,200.0,14.48,1.0,10.9,

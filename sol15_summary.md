@@ -1,22 +1,22 @@
 # 15-minute SOL model bot: PAPER results
 
-Last good check 2027-01-01T09:34 UTC. Fake money, live prices, $10 per bet, fees included.
+Last good check 2027-01-01T10:04 UTC. Fake money, live prices, $10 per bet, fees included.
 
 | | Settled | Won | Model expected | Profit |
 |---|---|---|---|---|
-| bet | 219 | 86 (39%) | 52% | $-489.62 (-21.9%) |
+| bet | 220 | 87 (40%) | 52% | $-481.84 (-21.5%) |
 | missed | 72 | 34 (47%) | 55% | $-71.98 (-9.9%) |
 
 "missed" = the price was gone a second later, so it does NOT count. It shows what we couldn't get.
 
 ## Is the model better than the market?
 
-Average miss over 1511 checks (lower is better): model 0.1240, Kalshi's price 0.1200.
+Average miss over 1524 checks (lower is better): model 0.1232, Kalshi's price 0.1193.
 
 Rule set before the first bet: judge once, at 500 settled bets. Keep it only if the bets made money after fees with t >= 2 AND the model's average miss is lower than Kalshi's. Otherwise drop it.
 
 ## The learner (watches only, never bets)
 
-Average miss on the same 1465 checks: learner 0.1240, formula 0.1248, Kalshi's price 0.1222.
+Average miss on the same 1478 checks: learner 0.1232, formula 0.1239, Kalshi's price 0.1214.
 
 Rule set before its first check: judge once, after 2,000 windows (about three weeks). It earns pretend bets only if its average miss beats BOTH the formula and Kalshi's price, each with t >= 2 counted by day.

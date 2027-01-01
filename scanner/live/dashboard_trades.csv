@@ -2953,3 +2953,4 @@ Favorite rule,Rain,2027-01-01T07:17,,KXRAIN-27JAN01-SLC,"Will it rain in Salt La
 Favorite rule,Rain,2027-01-01T08:02,,KXRAIN-27JAN01-SFO,"Will it rain in San Francisco on Jan 1, 2027?",YES,Rain,0.79,12,9.62,24.0,open,,,
 Favorite rule,Rain,2027-01-01T08:17,,KXRAIN-27JAN01-SEA,"Will it rain in Seattle on Jan 1, 2027?",NO,No rain,0.88,11,9.77,23.7,open,,,
 Rain storm filter,Rain,2027-01-01T08:17,,KXRAIN-27JAN01-SEA,Rain in SEA on 2027-01-01,NO,No rain,0.88,11,9.77,23.7,open,,,
+Favorite rule,Rain,2027-01-01T10:02,,KXRAIN-27JAN01-NAPA,"Will it rain in Napa on Jan 1, 2027?",YES,Rain,0.73,13,9.67,21.9,open,,,

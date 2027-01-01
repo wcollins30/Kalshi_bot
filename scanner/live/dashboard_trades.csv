@@ -2943,3 +2943,7 @@ Rain storm filter,Rain,2027-01-01T05:02,,KXRAIN-27JAN01-SDF,Rain in SDF on 2027-
 Rain storm filter,Rain,2027-01-01T05:02,,KXRAIN-27JAN01-PIT,Rain in PIT on 2027-01-01,NO,No rain,0.98,10,9.82,24.0,open,,,
 Rain storm filter,Rain,2027-01-01T05:02,,KXRAIN-27JAN01-LEX,Rain in LEX on 2027-01-01,NO,No rain,0.87,11,9.66,24.0,open,,,
 Rain storm filter,Rain,2027-01-01T05:02,,KXRAIN-27JAN01-CLE,Rain in CLE on 2027-01-01,NO,No rain,0.85,11,9.45,24.0,open,,,
+Favorite rule,Rain,2027-01-01T06:02,,KXRAIN-27JAN01-MIN,"Will it rain in Minneapolis on Jan 1, 2027?",NO,No rain,0.98,10,9.82,24.0,open,,,
+Favorite rule,Rain,2027-01-01T06:02,,KXRAIN-27JAN01-CLL,"Will it rain in College Station on Jan 1, 2027?",NO,No rain,0.98,10,9.82,24.0,open,,,
+Favorite rule,Rain,2027-01-01T06:02,,KXRAIN-27JAN01-AUS,"Will it rain in Austin on Jan 1, 2027?",NO,No rain,0.98,10,9.82,24.0,open,,,
+Rain storm filter,Rain,2027-01-01T06:02,,KXRAIN-27JAN01-MIN,Rain in MIN on 2027-01-01,NO,No rain,0.98,10,9.82,24.0,open,,,

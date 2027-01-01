@@ -901,3 +901,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2027-01-01T08:02:00+00:00,KXRAIN,KXRAIN-27JAN01,KXRAIN-27JAN01-SFO,"Will it rain in San Francisco on Jan 1, 2027?",YES,0.79,12,0.14,9.62,100.44,0.02,24.0,open,,,,60,15.6,34,34
 2027-01-01T08:17:00+00:00,KXRAIN,KXRAIN-27JAN01,KXRAIN-27JAN01-SEA,"Will it rain in Seattle on Jan 1, 2027?",NO,0.88,11,0.09,9.77,43.0,0.01,23.7,open,,,,7,0.0,10,7
 2027-01-01T10:02:01+00:00,KXRAIN,KXRAIN-27JAN01,KXRAIN-27JAN01-NAPA,"Will it rain in Napa on Jan 1, 2027?",YES,0.73,13,0.18,9.67,26.0,0.05,21.9,open,,,,,,,
+2027-01-01T10:47:00+00:00,KXRAIN,KXRAIN-27JAN01,KXRAIN-27JAN01-HOU,"Will it rain in Houston on Jan 1, 2027?",NO,0.73,13,0.18,9.67,52.0,0.04,19.2,open,,,,13,0.4,22,22

@@ -2640,7 +2640,7 @@ Polymarket favorite,Polymarket: sports v3,2026-12-28T14:02,2026-12-29T04:47,7809
 Polymarket favorite,Polymarket: sports v3,2026-12-28T14:02,2026-12-29T00:48,7826775,Spread: Army (-16.5),1,Virginia Tech,0.84,11,9.33,5.0,settled,Virginia Tech,1,1.67
 Polymarket favorite,Polymarket: sports v3,2026-12-28T14:02,2026-12-29T00:48,7826776,Spread: Army (-13.5),1,Virginia Tech,0.76,13,10.04,5.0,settled,Army,0,-10.04
 Polymarket favorite,Polymarket: sports v3,2026-12-28T14:02,2026-12-29T00:48,7826778,Spread: Army (-10.5),1,Virginia Tech,0.72,13,9.54,5.0,settled,Army,0,-9.54
-Polymarket favorite,Polymarket: no fee,2026-12-28T14:17,,7492170,Israel military action against Lebanon on December 28?,YES,Yes,0.72,13,9.36,14.7,open,,,
+Polymarket favorite,Polymarket: no fee,2026-12-28T14:17,2027-01-01T00:17,7492170,Israel military action against Lebanon on December 28?,YES,Yes,0.72,13,9.36,14.7,settled,No,0,-9.36
 Favorite rule,Rain,2026-12-28T14:32,2026-12-29T13:02,KXRAIN-26DEC28-MCI,"Will it rain in Kansas City on Dec 28, 2026?",NO,No rain,0.73,13,9.67,15.4,settled,yes,0,-9.67
 Favorite rule,Diesel,2026-12-28T14:47,2026-12-29T14:02,KXDIESELD-26DEC29-T4.905,"Will Diesel Price on December 29, 2026 be above $4.905?",YES,YES,0.71,14,10.15,14.2,settled,yes,1,3.85
 Favorite rule,Diesel,2026-12-28T14:47,2026-12-29T14:02,KXDIESELD-26DEC29-T4.900,"Will Diesel Price on December 29, 2026 be above $4.900?",YES,YES,0.88,11,9.77,14.2,settled,yes,1,1.23
@@ -2898,3 +2898,4 @@ Gas trader,Gas state change,2026-12-31T21:46,,KXAAAGASCDIN-27JAN01-LD,:: $3.4776
 Gas trader,Gas state change,2026-12-31T21:46,,KXAAAGASCDNJ-27JAN01-LI,:: $3.3777/gal or more,NO,NO,0.98,10,9.82,,open,,,
 Gas trader,Gas daily (national),2026-12-31T22:46,,KXAAAGASD-27JAN01-3.3400,Above $3.3400,NO,NO,0.98,10,9.82,,open,,,
 Favorite rule,Trump approval,2026-12-31T23:47,,KXTRUMPAPPROVE-27JAN01-E37.8,"Will Trump's RCP approval average be exactly 37.8 on Jan 1, 2027?",NO,NO,0.73,13,9.67,18.2,open,,,
+Favorite rule,Trump approval,2027-01-01T00:17,,KXTRUMPAPPROVE-27JAN01-E38.0,"Will Trump's RCP approval average be exactly 38.0 on Jan 1, 2027?",NO,NO,0.98,10,9.82,17.7,open,,,

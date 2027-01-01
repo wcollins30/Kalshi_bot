@@ -1,6 +1,6 @@
 # 15-minute ETH model bot: PAPER results
 
-Last good check 2027-01-01T16:34 UTC. Fake money, live prices, $10 per bet, fees included.
+Last good check 2027-01-01T17:04 UTC. Fake money, live prices, $10 per bet, fees included.
 
 | | Settled | Won | Model expected | Profit |
 |---|---|---|---|---|
@@ -11,12 +11,12 @@ Last good check 2027-01-01T16:34 UTC. Fake money, live prices, $10 per bet, fees
 
 ## Is the model better than the market?
 
-Average miss over 1663 checks (lower is better): model 0.1260, Kalshi's price 0.1230.
+Average miss over 1674 checks (lower is better): model 0.1252, Kalshi's price 0.1223.
 
 Rule set before the first bet: judge once, at 500 settled bets. Keep it only if the bets made money after fees with t >= 2 AND the model's average miss is lower than Kalshi's. Otherwise drop it.
 
 ## The learner (watches only, never bets)
 
-Average miss on the same 1618 checks: learner 0.1274, formula 0.1265, Kalshi's price 0.1246.
+Average miss on the same 1629 checks: learner 0.1266, formula 0.1258, Kalshi's price 0.1238.
 
 Rule set before its first check: judge once, after 2,000 windows (about three weeks). It earns pretend bets only if its average miss beats BOTH the formula and Kalshi's price, each with t >= 2 counted by day.

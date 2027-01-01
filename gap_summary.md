@@ -1,15 +1,16 @@
 # Kalshi against Polymarket US: price gaps
 
-Last good check 2026-12-31T23:59:33+00:00. Watching only: no bets, fake or real. Same questions found right now: 10 coin, 52 games. Games left out because the names didn't match for sure: 4.
+Last good check 2027-01-01T00:29:36+00:00. Watching only: no bets, fake or real. Same questions found right now: 15 coin, 49 games. Games left out because the names didn't match for sure: 4.
 
 | Day (UTC) | Fresh looks | Gaps of 1c+ | Most we could have made | Closest, coins | Closest, games |
 |---|---|---|---|---|---|
 | 2026-12-30 | 3,969 | 39 | $230.72 | +33.0c | +25.0c |
-| 2026-12-31 | 11,295 | 149 | $664.63 | +31.2c | +19.4c |
+| 2026-12-31 | 11,297 | 149 | $664.63 | +31.2c | +19.4c |
+| 2027-01-01 | 215 | 5 | $9.33 | +9.6c | -0.4c |
 
 "Closest" is what the best pair left per contract after both fees; below zero means the prices never disagreed enough.
-Pairs that have settled: 181; paid less than $1: 0. (Should be 0. Anything else means the two markets were not the same question.)
+Pairs that have settled: 187; paid less than $1: 0. (Should be 0. Anything else means the two markets were not the same question.)
 
 The money column is an upper limit: up to $200 a gap, with Kalshi's prices read again 2 seconds later, but Polymarket's could not be (its free feed renews every 30 seconds).
 
-Rule set before the first look: judge once after 14 full days (0 so far). Go on only if the money column averages $17 a day or more and 10 of the 14 days had some. Otherwise stop.
+Rule set before the first look: judge once after 14 full days (1 so far). Go on only if the money column averages $17 a day or more and 10 of the 14 days had some. Otherwise stop.

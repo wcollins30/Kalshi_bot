@@ -1,6 +1,6 @@
 # 15-minute NEAR model bot: PAPER results
 
-Last good check 2027-01-01T19:34 UTC. Fake money, live prices, $10 per bet, fees included.
+Last good check 2027-01-01T20:04 UTC. Fake money, live prices, $10 per bet, fees included.
 
 | | Settled | Won | Model expected | Profit |
 |---|---|---|---|---|
@@ -11,12 +11,12 @@ Last good check 2027-01-01T19:34 UTC. Fake money, live prices, $10 per bet, fees
 
 ## Is the model better than the market?
 
-Average miss over 1615 checks (lower is better): model 0.1182, Kalshi's price 0.1179.
+Average miss over 1626 checks (lower is better): model 0.1176, Kalshi's price 0.1173.
 
 Rule set before the first bet: judge once, at 1,000 settled bets. Keep it only with a profit after fees and t >= 2 counted by day. Otherwise drop it. No tuning before that.
 
 ## The learner (it makes the bets on this coin)
 
-Average miss on the same 1568 checks: learner 0.1180, formula 0.1193, Kalshi's price 0.1191.
+Average miss on the same 1579 checks: learner 0.1174, formula 0.1187, Kalshi's price 0.1185.
 
 These accuracy numbers are information only. The bets are what is judged.

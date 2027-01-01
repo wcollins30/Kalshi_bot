@@ -1,30 +1,30 @@
 # Version 2 coin bot (official index + live books): PAPER results
 
-Written 2027-01-01T03:08 UTC. Connected. Fake money, live prices, $10 a bet, fees included.
+Written 2027-01-01T03:38 UTC. Connected. Fake money, live prices, $10 a bet, fees included.
 
 | Rule | Coin | Settled | Won | Profit | t | Gain 15s later, after fees | t |
 |---|---|---|---|---|---|---|---|
-| catchup | BTC | 182 | 83 | -$275.27 (-14.9%) |  | -1.4c |  |
-| catchup | ETH | 182 | 93 | $27.16 (+1.5%) |  | -0.9c |  |
-| catchup | SOL | 181 | 84 | -$184.23 (-10.0%) |  | -1.7c |  |
-| catchup | **all** | 545 | 260 | -$432.34 (-7.8%) | -1.6 | -1.4c | -5.3 |
-| level | BTC | 167 | 79 | -$122.62 (-7.2%) |  | -2.5c |  |
-| level | ETH | 170 | 78 | -$9.79 (-0.6%) |  | -2.0c |  |
-| level | SOL | 169 | 64 | -$425.35 (-24.6%) |  | -1.3c |  |
-| level | **all** | 506 | 221 | -$557.76 (-10.8%) | -1.7 | -2.0c | -7.0 |
-| lastmin | BTC | 27 | 6 | -$124.28 (-44.5%) |  |  |  |
+| catchup | BTC | 184 | 83 | -$295.19 (-15.8%) |  | -1.5c |  |
+| catchup | ETH | 184 | 94 | $29.62 (+1.6%) |  | -0.8c |  |
+| catchup | SOL | 183 | 85 | -$186.49 (-10.1%) |  | -1.7c |  |
+| catchup | **all** | 551 | 262 | -$452.06 (-8.1%) | -1.7 | -1.3c | -5.3 |
+| level | BTC | 169 | 80 | -$128.06 (-7.5%) |  | -2.4c |  |
+| level | ETH | 172 | 79 | -$5.08 (-0.3%) |  | -2.1c |  |
+| level | SOL | 171 | 64 | -$445.80 (-25.5%) |  | -1.3c |  |
+| level | **all** | 512 | 223 | -$578.94 (-11.1%) | -1.8 | -1.9c | -6.9 |
+| lastmin | BTC | 29 | 7 | -$127.85 (-42.6%) |  |  |  |
 | lastmin | ETH | 25 | 6 | -$45.58 (-17.6%) |  |  |  |
 | lastmin | SOL | 25 | 9 | -$28.97 (-11.3%) |  |  |  |
-| lastmin | **all** | 77 | 21 | -$198.83 (-25.0%) | -1.4 |  |  |
+| lastmin | **all** | 79 | 22 | -$202.40 (-24.8%) | -1.4 |  |  |
 
-Prices gone half a second later (do not count): catchup 153, level 152, lastmin 52.
+Prices gone half a second later (do not count): catchup 154, level 157, lastmin 55.
 
 ## Odds compared with Kalshi's price (average miss, lower is better)
 
-- BTC: 1077 checks. Our level 0.1271, catch-up 0.1252, Kalshi 0.1249.
-- ETH: 1058 checks. Our level 0.1300, catch-up 0.1308, Kalshi 0.1304.
-- SOL: 1056 checks. Our level 0.1231, catch-up 0.1208, Kalshi 0.1212.
+- BTC: 1089 checks. Our level 0.1290, catch-up 0.1270, Kalshi 0.1268.
+- ETH: 1070 checks. Our level 0.1311, catch-up 0.1319, Kalshi 0.1314.
+- SOL: 1068 checks. Our level 0.1235, catch-up 0.1212, Kalshi 0.1215.
 
-Index check: our copy of the target differed from Kalshi's by 0.0820 hundredths of a percent on average over 540 windows since the last restart.
+Index check: our copy of the target differed from Kalshi's by 0.0816 hundredths of a percent on average over 546 windows since the last restart.
 
 Rule set before the first bet: judge each rule once, coins together, at 1,000 settled bets, counting each window once. catchup and level need a profit after fees AND a gain above zero with t >= 2.5; lastmin needs a profit with t >= 2.5. Otherwise drop it. No tuning before that.

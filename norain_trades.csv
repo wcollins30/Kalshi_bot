@@ -19,3 +19,5 @@ opened,event,ticker,title,side,price,spread,hours_left,qty_at_price,stake,contra
 2027-01-01T05:00:16+00:00,KXRAIN-27JAN01,KXRAIN-27JAN01-PIT,"Will it rain in Pittsburgh on Jan 1, 2027?",NO,0.98,0.01,24.0,551.0,10,10,0.02,9.82,10,0.02,9.82,open,,,,
 2027-01-01T05:00:17+00:00,KXRAIN-27JAN01,KXRAIN-27JAN01-LEX,"Will it rain in Lexington on Jan 1, 2027?",NO,0.87,0.01,24.0,743.0,20,22,0.18,19.32,11,0.09,9.66,open,,,,
 2027-01-01T05:19:47+00:00,KXRAIN-27JAN01,KXRAIN-27JAN01-CLE,"Will it rain in Cleveland on Jan 1, 2027?",NO,0.85,0.01,23.67,38.0,20,23,0.21,19.76,11,0.1,9.45,open,,,,
+2027-01-01T06:00:17+00:00,KXRAIN-27JAN01,KXRAIN-27JAN01-MIN,"Will it rain in Minneapolis on Jan 1, 2027?",NO,0.98,0.01,24.0,500.0,10,10,0.02,9.82,10,0.02,9.82,open,,,,
+2027-01-01T06:00:19+00:00,KXRAIN-27JAN01,KXRAIN-27JAN01-AUS,"Will it rain in Austin on Jan 1, 2027?",NO,0.98,0.01,23.99,161.21,10,10,0.02,9.82,10,0.02,9.82,open,,,,

@@ -2957,3 +2957,4 @@ Favorite rule,Rain,2027-01-01T10:02,,KXRAIN-27JAN01-NAPA,"Will it rain in Napa o
 Favorite rule,Rain,2027-01-01T10:47,,KXRAIN-27JAN01-HOU,"Will it rain in Houston on Jan 1, 2027?",NO,No rain,0.73,13,9.67,19.2,open,,,
 Favorite rule,Rain,2027-01-01T12:02,,KXRAIN-27JAN01-PHX,"Will it rain in Phoenix on Jan 1, 2027?",NO,No rain,0.72,13,9.55,19.0,open,,,
 Rain storm filter,Rain,2027-01-01T12:02,,KXRAIN-27JAN01-PHX,Rain in PHX on 2027-01-01,NO,No rain,0.71,14,10.15,19.0,open,,,
+Favorite rule,KXARTISTSTREAMSY,2027-01-01T15:02,,KXARTISTSTREAMSY-MICHAE26DEC31-40.0M,"Will Michael Bibi have 40000000 Streams on Luminate during January 01 - December 31, 2026?",NO,NO,0.98,10,9.82,24.0,open,,,

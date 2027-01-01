@@ -1,6 +1,6 @@
 # What the learner learned
 
-Last refit 2026-12-31T06:00+00:00 UTC on 17,077 windows (133 from this bot's own records). It only watches; it never bets.
+Last refit 2027-01-01T06:00+00:00 UTC on 17,078 windows (221 from this bot's own records). It only watches; it never bets.
 
 Test on the newest 20% of history, unseen in that test's training (23,912 checks, average miss, lower is better): formula 0.1267, learner 0.1262.
 

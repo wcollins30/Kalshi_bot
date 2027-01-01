@@ -2962,3 +2962,5 @@ Rain storm filter,Rain,2027-01-01T19:02,,KXRAIN-27JAN01-SFO,Rain in SFO on 2027-
 Gas trader,Gas state change,2027-01-01T19:16,,KXAAAGASCDKY-27JAN02-SI,:: $3.0312 to below $3.0412/gal,NO,NO,0.95,10,9.54,,open,,,
 Gas trader,Gas state change,2027-01-01T19:31,,KXAAAGASCDDE-27JAN02-LI,:: $3.1198/gal or more,NO,NO,0.94,10,9.44,,open,,,
 Gas trader,Gas state change,2027-01-01T20:01,,KXAAAGASCDNV-27JAN02-LI,:: $4.2017/gal or more,NO,NO,0.93,10,9.35,,open,,,
+Gas trader,Gas state change,2027-01-01T20:16,,KXAAAGASCDMO-27JAN02-SD,:: Above $2.9606 through $2.9706/gal,NO,NO,0.9,11,9.97,,open,,,
+Gas trader,Gas state change,2027-01-01T20:16,,KXAAAGASCDOK-27JAN02-LI,:: $2.8268/gal or more,NO,NO,0.98,10,9.82,,open,,,

@@ -2965,3 +2965,5 @@ Gas trader,Gas state change,2027-01-01T20:01,,KXAAAGASCDNV-27JAN02-LI,:: $4.2017
 Gas trader,Gas state change,2027-01-01T20:16,,KXAAAGASCDMO-27JAN02-SD,:: Above $2.9606 through $2.9706/gal,NO,NO,0.9,11,9.97,,open,,,
 Gas trader,Gas state change,2027-01-01T20:16,,KXAAAGASCDOK-27JAN02-LI,:: $2.8268/gal or more,NO,NO,0.98,10,9.82,,open,,,
 Favorite rule,TSA daily,2027-01-01T21:47,,KXTSAD-27JAN01-T2200000,"At least 2,200,000 passengers TSA passenger screenings on January 01, 2027?",YES,YES,0.82,12,9.97,14.2,open,,,
+Favorite rule,Rain,2027-01-01T22:32,,KXRAIN-27JAN01-ATL,"Will it rain in Atlanta on Jan 1, 2027?",NO,No rain,0.98,10,9.82,6.5,open,,,
+Rain storm filter,Rain,2027-01-01T22:32,,KXRAIN-27JAN01-ATL,Rain in ATL on 2027-01-01,NO,No rain,0.98,10,9.82,6.5,open,,,

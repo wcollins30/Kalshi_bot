@@ -2959,3 +2959,4 @@ Favorite rule,Rain,2027-01-01T12:02,,KXRAIN-27JAN01-PHX,"Will it rain in Phoenix
 Rain storm filter,Rain,2027-01-01T12:02,,KXRAIN-27JAN01-PHX,Rain in PHX on 2027-01-01,NO,No rain,0.71,14,10.15,19.0,open,,,
 Favorite rule,KXARTISTSTREAMSY,2027-01-01T15:02,,KXARTISTSTREAMSY-MICHAE26DEC31-40.0M,"Will Michael Bibi have 40000000 Streams on Luminate during January 01 - December 31, 2026?",NO,NO,0.98,10,9.82,24.0,open,,,
 Rain storm filter,Rain,2027-01-01T19:02,,KXRAIN-27JAN01-SFO,Rain in SFO on 2027-01-01,NO,No rain,0.84,11,9.35,13.0,open,,,
+Gas trader,Gas state change,2027-01-01T19:16,,KXAAAGASCDKY-27JAN02-SI,:: $3.0312 to below $3.0412/gal,NO,NO,0.95,10,9.54,,open,,,

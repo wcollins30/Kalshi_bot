@@ -2995,3 +2995,5 @@ Favorite rule,Rain,2027-01-02T08:02,,KXRAIN-27JAN02-SLC,"Will it rain in Salt La
 Favorite rule,Rain,2027-01-02T08:02,,KXRAIN-27JAN02-SEA,"Will it rain in Seattle on Jan 2, 2027?",YES,Rain,0.71,14,10.15,24.0,open,,,
 Favorite rule,Rain,2027-01-02T08:02,,KXRAIN-27JAN02-LV,"Will it rain in Las Vegas on Jan 2, 2027?",YES,Rain,0.72,13,9.55,24.0,open,,,
 Favorite rule,Rain,2027-01-02T08:02,,KXRAIN-27JAN02-LAX,"Will it rain in Los Angeles on Jan 2, 2027?",NO,No rain,0.86,11,9.56,24.0,open,,,
+Favorite rule,Rain,2027-01-02T08:17,,KXRAIN-27JAN02-MKE,"Will it rain in Milwaukee on Jan 2, 2027?",NO,No rain,0.86,11,9.56,21.7,open,,,
+Rain storm filter,Rain,2027-01-02T08:18,,KXRAIN-27JAN02-MKE,Rain in MKE on 2027-01-02,NO,No rain,0.87,11,9.66,21.7,open,,,

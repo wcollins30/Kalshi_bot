@@ -1,12 +1,12 @@
 # Rain the moment it's reported: PAPER results
 
-Last good check 2027-01-02T09:32:01+00:00. Fake money, live prices, $10 a bet, fees included.
+Last good check 2027-01-02T10:02:01+00:00. Fake money, live prices, $10 a bet, fees included.
 
 | | |
 |---|---|
-| Stations that reported rain | 20 |
+| Stations that reported rain | 22 |
 | skipped: we saw it late | 6 |
-| too late: price already up | 14 |
+| too late: price already up | 16 |
 | Settled bets | 0, 0 won |
 | Profit | $0.00 |
 | Report right so far | 13 of 13 |

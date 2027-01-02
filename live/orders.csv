@@ -803,3 +803,4 @@ time,mode,ticker,side,signal_price,count,client_order_id,status,reason,filled,av
 2027-01-01T15:03:36+00:00,demo,KXARTISTSTREAMSY-MICHAE26DEC31-40.0M,no,0.98,10,pb-7b4792a79a33c62a7262b1cd,error,"403 {""error"":{""code"":""Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions."",""message"":""Trading is not currently allowed in",0,,0,,
 2027-01-01T21:47:08+00:00,demo,KXTSAD-27JAN01-T2200000,yes,0.82,12,pb-d64a861ca5e1636806c53fe0,no_fill,,0.0,0.0,0.0,,01a2d338-8b60-767b-9e3b-48022b2b78ec
 2027-01-01T22:32:05+00:00,demo,KXRAIN-27JAN01-ATL,no,0.98,10,pb-0678ee464fea321ed16b1509,filled,,10.0,0.98,9.81,0.0,01a2d361-b288-7a7d-affe-af79677cf840
+2027-01-02T04:02:30+00:00,demo,KXARTISTSTREAMSY-BUNNY26DEC31-32.0B,yes,0.96,10,pb-330778f561b77682778ac981,no_fill,,0.0,0.0,0.0,,01a2d490-33f0-7104-b9c1-2ca6c9c78052

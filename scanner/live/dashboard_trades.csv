@@ -2912,7 +2912,7 @@ Polymarket favorite,Polymarket: sports v3,2027-01-01T04:02,2027-01-01T22:02,7895
 Polymarket favorite,Polymarket: sports v3,2027-01-01T04:02,2027-01-02T01:02,7895882,Oregon Ducks vs. Penn State Nittany Lions (W),0,Oregon Ducks,0.963,10,9.65,17.0,settled,Oregon Ducks,1,0.35
 Polymarket favorite,Polymarket: sports v3,2027-01-01T04:02,2027-01-02T00:47,7908836,Spurs vs. Wizards,0,Spurs,0.85,11,9.43,18.0,settled,Spurs,1,1.57
 Polymarket favorite,Polymarket: sports v3,2027-01-01T04:02,2027-01-02T03:32,7908840,Clippers vs. Raptors,1,Raptors,0.75,13,9.91,20.5,settled,Raptors,1,3.09
-Polymarket favorite,Polymarket: sports v3,2027-01-01T04:02,,7908847,76ers vs. Bucks,0,76ers,0.83,12,10.06,21.0,open,,,
+Polymarket favorite,Polymarket: sports v3,2027-01-01T04:02,2027-01-02T04:02,7908847,76ers vs. Bucks,0,76ers,0.83,12,10.06,21.0,settled,76ers,1,1.94
 Polymarket favorite,Polymarket: sports v3,2027-01-01T04:02,,7908854,Mavericks vs. Rockets,1,Rockets,0.88,11,9.75,21.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2027-01-01T04:02,,7908861,Celtics vs. Jazz,0,Celtics,0.74,13,9.79,22.5,open,,,
 Polymarket favorite,Polymarket: sports v3,2027-01-01T04:02,2027-01-01T10:32,7909971,Will Western Sydney Wanderers FC vs. Macarthur FC end in a draw?,NO,No,0.8,12,9.72,4.0,settled,No,1,2.28
@@ -2932,7 +2932,7 @@ Polymarket favorite,Polymarket: sports v3,2027-01-01T04:02,2027-01-01T09:18,7927
 Polymarket favorite,Polymarket: sports v3,2027-01-01T04:02,2027-01-01T10:32,7927212,Western Sydney Wanderers FC vs. Macarthur FC: Western Sydney Wanderers FC O/U 4.5,1,Under,0.94,10,9.43,4.0,settled,Under,1,0.57
 Polymarket favorite,Polymarket: sports v3,2027-01-01T04:17,2027-01-01T09:18,7927194,Western Sydney Wanderers FC vs. Macarthur FC: O/U 1.5,0,Over,0.86,11,9.54,3.7,settled,Over,1,1.46
 Polymarket favorite,Polymarket: sports v3,2027-01-01T04:32,2027-01-01T22:02,7895849,Oregon State Beavers vs. Princeton Tigers (W),1,Princeton Tigers,0.75,13,9.91,13.5,settled,Princeton Tigers,1,3.09
-Polymarket favorite,Polymarket: sports v3,2027-01-01T04:47,,7895885,Valparaiso Beacons vs. Bradley Braves (W),1,Bradley Braves,0.8,12,9.72,19.2,open,,,
+Polymarket favorite,Polymarket: sports v3,2027-01-01T04:47,2027-01-02T04:02,7895885,Valparaiso Beacons vs. Bradley Braves (W),1,Bradley Braves,0.8,12,9.72,19.2,settled,Valparaiso Beacons,0,-9.72
 Polymarket favorite,Polymarket: sports v3,2027-01-01T04:47,2027-01-02T03:32,7908837,Magic vs. Pistons,1,Pistons,0.7,14,10.01,19.7,settled,Pistons,1,3.99
 Polymarket favorite,Polymarket: sports v3,2027-01-01T04:47,2027-01-01T10:47,7927211,Western Sydney Wanderers FC vs. Macarthur FC: Western Sydney Wanderers FC O/U 3.5,1,Under,0.84,11,9.33,3.2,settled,Under,1,1.67
 Favorite rule,Rain,2027-01-01T05:02,,KXRAIN-27JAN01-SDF,"Will it rain in Louisville on Jan 1, 2027?",NO,No rain,0.97,10,9.73,24.0,open,,,
@@ -2967,3 +2967,4 @@ Gas trader,Gas state change,2027-01-01T20:16,,KXAAAGASCDOK-27JAN02-LI,:: $2.8268
 Favorite rule,TSA daily,2027-01-01T21:47,,KXTSAD-27JAN01-T2200000,"At least 2,200,000 passengers TSA passenger screenings on January 01, 2027?",YES,YES,0.82,12,9.97,14.2,open,,,
 Favorite rule,Rain,2027-01-01T22:32,,KXRAIN-27JAN01-ATL,"Will it rain in Atlanta on Jan 1, 2027?",NO,No rain,0.98,10,9.82,6.5,open,,,
 Rain storm filter,Rain,2027-01-01T22:32,,KXRAIN-27JAN01-ATL,Rain in ATL on 2027-01-01,NO,No rain,0.98,10,9.82,6.5,open,,,
+Favorite rule,KXARTISTSTREAMSY,2027-01-02T04:02,,KXARTISTSTREAMSY-BUNNY26DEC31-32.0B,"Will Bad Bunny have 32000000000 Streams on Luminate during January 01 - December 31, 2026?",YES,YES,0.96,10,9.63,11.0,open,,,

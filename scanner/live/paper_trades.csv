@@ -928,3 +928,4 @@ opened,series,event,ticker,title,side,price,contracts,fee,cost,qty_at_price,spre
 2027-01-02T08:17:58+00:00,KXRAIN,KXRAIN-27JAN02,KXRAIN-27JAN02-MKE,"Will it rain in Milwaukee on Jan 2, 2027?",NO,0.86,11,0.1,9.56,12.0,0.03,21.7,open,,,,0,0.0,0,0
 2027-01-02T08:47:01+00:00,KXRAIN,KXRAIN-27JAN02,KXRAIN-27JAN02-NAPA,"Will it rain in Napa on Jan 2, 2027?",YES,0.75,13,0.18,9.93,512.0,0.03,23.2,open,,,,,,,
 2027-01-02T10:02:01+00:00,KXRAIN,KXRAIN-27JAN02,KXRAIN-27JAN02-ABQ,"Will it rain in Albuquerque on Jan 2, 2027?",YES,0.98,10,0.02,9.82,21.0,0.01,21.0,open,,,,70,4.3,93,93
+2027-01-02T10:47:03+00:00,KXRAIN,KXRAIN-27JAN02,KXRAIN-27JAN02-CLT,"Will it rain in Charlotte on Jan 2, 2027?",NO,0.98,10,0.02,9.82,858.0,0.01,18.2,open,,,,,,,

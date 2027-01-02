@@ -1594,7 +1594,7 @@ opened,market_id,event,question,category,fee_type,side,outcome,price,shares,fee,
 2027-01-01T04:02:19+00:00,7895853,Siena Saints vs. Iona Gaels (W),Siena Saints vs. Iona Gaels (W),sports v3,sports_fees_v3,1,Iona Gaels,0.81,12,0.114,9.83,100.0,0.03,14.0,4,settled,Iona Gaels,2.17,2027-01-01T22:02:58+00:00
 2027-01-01T04:02:19+00:00,7895869,Sacred Heart Pioneers vs. Niagara Purple Eagles (W),Sacred Heart Pioneers vs. Niagara Purple Eagles (W),sports v3,sports_fees_v3,0,Sacred Heart Pioneers,0.92,10,0.04,9.24,538.0,0.04,14.0,0,settled,Sacred Heart Pioneers,0.76,2027-01-01T22:02:58+00:00
 2027-01-01T04:02:19+00:00,7895882,Oregon Ducks vs. Penn State Nittany Lions (W),Oregon Ducks vs. Penn State Nittany Lions (W),sports v3,sports_fees_v3,0,Oregon Ducks,0.963,10,0.0185,9.65,12.0,0.017,17.0,0,open,,,
-2027-01-01T04:02:19+00:00,7908836,Spurs vs. Wizards,Spurs vs. Wizards,sports v3,sports_fees_v3,0,Spurs,0.85,11,0.0825,9.43,10542.046468,0.01,18.0,27363,open,,,
+2027-01-01T04:02:19+00:00,7908836,Spurs vs. Wizards,Spurs vs. Wizards,sports v3,sports_fees_v3,0,Spurs,0.85,11,0.0825,9.43,10542.046468,0.01,18.0,27363,settled,Spurs,1.57,2027-01-02T00:47:59+00:00
 2027-01-01T04:02:19+00:00,7908840,Clippers vs. Raptors,Clippers vs. Raptors,sports v3,sports_fees_v3,1,Raptors,0.75,13,0.1625,9.91,968.920004,0.01,20.5,1727,open,,,
 2027-01-01T04:02:19+00:00,7908847,76ers vs. Bucks,76ers vs. Bucks,sports v3,sports_fees_v3,0,76ers,0.83,12,0.102,10.06,2700.249772,0.01,21.0,6515,open,,,
 2027-01-01T04:02:19+00:00,7908854,Mavericks vs. Rockets,Mavericks vs. Rockets,sports v3,sports_fees_v3,1,Rockets,0.88,11,0.066,9.75,7496.74,0.01,21.5,29158,open,,,

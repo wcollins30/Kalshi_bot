@@ -2991,3 +2991,7 @@ Rain storm filter,Rain,2027-01-02T06:17,,KXRAIN-27JAN02-OKC,Rain in OKC on 2027-
 Favorite rule,Rain,2027-01-02T06:32,,KXRAIN-27JAN02-TTN,"Will it rain in Trenton on Jan 2, 2027?",YES,Rain,0.7,14,10.01,22.5,open,,,
 Favorite rule,Rain,2027-01-02T07:02,,KXRAIN-27JAN02-DEN,"Will it rain in Denver on Jan 2, 2027?",NO,No rain,0.87,11,9.66,24.0,open,,,
 Rain storm filter,Rain,2027-01-02T07:02,,KXRAIN-27JAN02-DEN,Rain in DEN on 2027-01-02,NO,No rain,0.87,11,9.66,24.0,open,,,
+Favorite rule,Rain,2027-01-02T08:02,,KXRAIN-27JAN02-SLC,"Will it rain in Salt Lake City on Jan 2, 2027?",YES,Rain,0.98,10,9.82,22.9,open,,,
+Favorite rule,Rain,2027-01-02T08:02,,KXRAIN-27JAN02-SEA,"Will it rain in Seattle on Jan 2, 2027?",YES,Rain,0.71,14,10.15,24.0,open,,,
+Favorite rule,Rain,2027-01-02T08:02,,KXRAIN-27JAN02-LV,"Will it rain in Las Vegas on Jan 2, 2027?",YES,Rain,0.72,13,9.55,24.0,open,,,
+Favorite rule,Rain,2027-01-02T08:02,,KXRAIN-27JAN02-LAX,"Will it rain in Los Angeles on Jan 2, 2027?",NO,No rain,0.86,11,9.56,24.0,open,,,

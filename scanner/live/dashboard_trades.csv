@@ -2987,3 +2987,4 @@ Favorite rule,Rain,2027-01-02T06:02,,KXRAIN-27JAN02-MCI,"Will it rain in Kansas 
 Favorite rule,Rain,2027-01-02T06:02,,KXRAIN-27JAN02-DAL,"Will it rain in Dallas on Jan 2, 2027?",NO,No rain,0.98,10,9.82,24.0,open,,,
 Favorite rule,Rain,2027-01-02T06:02,,KXRAIN-27JAN02-AUS,"Will it rain in Austin on Jan 2, 2027?",NO,No rain,0.96,10,9.63,24.0,open,,,
 Rain storm filter,Rain,2027-01-02T06:02,,KXRAIN-27JAN02-DAL,Rain in DAL on 2027-01-02,NO,No rain,0.98,10,9.82,24.0,open,,,
+Rain storm filter,Rain,2027-01-02T06:17,,KXRAIN-27JAN02-OKC,Rain in OKC on 2027-01-02,NO,No rain,0.87,11,9.66,23.7,open,,,

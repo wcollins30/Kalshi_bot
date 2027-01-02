@@ -43,3 +43,4 @@ opened,event,ticker,title,side,price,spread,hours_left,qty_at_price,stake,contra
 2027-01-02T07:00:18+00:00,KXRAIN-27JAN02,KXRAIN-27JAN02-DEN,"Will it rain in Denver on Jan 2, 2027?",NO,0.87,0.01,23.99,525.0,20,22,0.18,19.32,11,0.09,9.66,open,,,,
 2027-01-02T08:00:18+00:00,KXRAIN-27JAN02,KXRAIN-27JAN02-LAX,"Will it rain in Los Angeles on Jan 2, 2027?",NO,0.85,0.01,23.99,41.0,20,23,0.21,19.76,11,0.1,9.45,open,,,,
 2027-01-02T08:16:48+00:00,KXRAIN-27JAN02,KXRAIN-27JAN02-MKE,"Will it rain in Milwaukee on Jan 2, 2027?",NO,0.94,0.01,21.72,540.0,10,10,0.04,9.44,10,0.04,9.44,open,,,,
+2027-01-02T10:46:49+00:00,KXRAIN-27JAN02,KXRAIN-27JAN02-CLT,"Will it rain in Charlotte on Jan 2, 2027?",NO,0.98,0.01,18.2,858.0,10,10,0.02,9.82,10,0.02,9.82,open,,,,

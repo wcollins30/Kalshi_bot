@@ -1,6 +1,6 @@
 # "No rain" server bot: PAPER results
 
-Last good check 2027-01-02T10:16+00:00. Fake money, live prices. 70-98c, 1c gap, $20 under 90c, $10 at 90c and up.
+Last good check 2027-01-02T10:46+00:00. Fake money, live prices. 70-98c, 1c gap, $20 under 90c, $10 at 90c and up.
 
 | | Settled | Won | Profit | If every bet were $10 |
 |---|---|---|---|---|
@@ -8,4 +8,4 @@ Last good check 2027-01-02T10:16+00:00. Fake money, live prices. 70-98c, 1c gap,
 | Under 90c | 10 | 9 | $32.49 (+16.3%) | $16.03 (+16.2%) |
 | 90c and up | 6 | 6 | $1.83 (+3.1%) | $1.83 (+3.1%) |
 
-Open: 28 bets, $401.62 at risk.
+Open: 29 bets, $411.44 at risk.

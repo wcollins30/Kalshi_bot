@@ -2989,3 +2989,5 @@ Favorite rule,Rain,2027-01-02T06:02,,KXRAIN-27JAN02-AUS,"Will it rain in Austin 
 Rain storm filter,Rain,2027-01-02T06:02,,KXRAIN-27JAN02-DAL,Rain in DAL on 2027-01-02,NO,No rain,0.98,10,9.82,24.0,open,,,
 Rain storm filter,Rain,2027-01-02T06:17,,KXRAIN-27JAN02-OKC,Rain in OKC on 2027-01-02,NO,No rain,0.87,11,9.66,23.7,open,,,
 Favorite rule,Rain,2027-01-02T06:32,,KXRAIN-27JAN02-TTN,"Will it rain in Trenton on Jan 2, 2027?",YES,Rain,0.7,14,10.01,22.5,open,,,
+Favorite rule,Rain,2027-01-02T07:02,,KXRAIN-27JAN02-DEN,"Will it rain in Denver on Jan 2, 2027?",NO,No rain,0.87,11,9.66,24.0,open,,,
+Rain storm filter,Rain,2027-01-02T07:02,,KXRAIN-27JAN02-DEN,Rain in DEN on 2027-01-02,NO,No rain,0.87,11,9.66,24.0,open,,,
